@@ -118,8 +118,11 @@
       "lists": {
         "AI/GoogleAI.list": [
           {
-            "note": "geminiweb-pa serves Gemini in Chrome; robinfrontend-pa and proactivebackend-pa serve the Gemini app on Android. Code Assist and Antigravity call cloudcode-pa through prefixed sibling hosts such as daily-cloudcode-pa, which a suffix cannot reach, so it is a keyword.",
+            "note": "geminiweb-pa serves Gemini in Chrome; robinfrontend-pa and proactivebackend-pa serve the Gemini app on Android. Code Assist and Antigravity call cloudcode-pa through prefixed sibling hosts such as daily-cloudcode-pa, which a suffix cannot reach, so it is a keyword. accounts.google.com, oauth2.googleapis.com and www.googleapis.com carry the Google sign-in, token renewal and user info every one of these clients sends, and Google records the account's country there, so they take the same exit as the AI hosts.",
             "rules": [
+              "DOMAIN,accounts.google.com",
+              "DOMAIN,oauth2.googleapis.com",
+              "DOMAIN,www.googleapis.com",
               "DOMAIN,ai.google.dev",
               "DOMAIN,jules.google.com",
               "DOMAIN,antigravity.google",
