@@ -1,0 +1,32 @@
+{
+  "Library/Finance/Brokers.list": [
+    "DOMAIN-SUFFIX,futunn.com",
+    "DOMAIN-SUFFIX,lbctrl.com",
+    "DOMAIN-SUFFIX,lbkrs.com",
+    "DOMAIN-SUFFIX,longbridge.com",
+    "DOMAIN-SUFFIX,longportapp.com",
+    "DOMAIN-SUFFIX,pbkrs.com",
+    "DOMAIN-SUFFIX,wbrks.com"
+  ],
+  "Library/Media/HBO.list": [
+    "DOMAIN-SUFFIX,hbo.com",
+    "DOMAIN-SUFFIX,hbogo.com",
+    "DOMAIN-SUFFIX,hbomax.com",
+    "DOMAIN-SUFFIX,hbonow.com",
+    "DOMAIN-SUFFIX,max.com",
+    "DOMAIN-SUFFIX,warnermediacdn.com"
+  ],
+  "Library/Media/Hulu.list": [
+    "DOMAIN-SUFFIX,hulu.com",
+    "DOMAIN-SUFFIX,huluim.com",
+    "DOMAIN-SUFFIX,hulustream.com"
+  ],
+  "Library/Media/Bahamut.list": [
+    "DOMAIN-SUFFIX,bahamut.com.tw",
+    "DOMAIN-SUFFIX,gamer.com.tw"
+  ],
+  "Library/Media/Viu.list": [
+    "DOMAIN-SUFFIX,viu.com",
+    "DOMAIN-SUFFIX,viu.tv"
+  ]
+}
