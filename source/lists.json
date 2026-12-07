@@ -24,10 +24,10 @@
     "title": "tailnet address space",
     "kind": "service",
     "policy": "direct",
-    "policySuffix": " on macOS and a Tailscale policy on iOS",
-    "intro": "Referenced twice, once per platform, with a different policy each time. On macOS the native client owns this range outside Surge's virtual interface, so it expects DIRECT. On iOS the tunnel runs inside Surge as a Tailscale policy, because iOS allows only one VPN tunnel and installing the official client would displace Surge entirely.",
+    "policySuffix": " on mihomo routers and a Tailscale policy in Surge",
+    "intro": "Surge on every platform sends this range to its built-in Tailscale policy, so no native client's resolver answers DNS outside Surge. A mihomo router has no Tailscale policy, and the native client there owns the range, so it expects DIRECT.",
     "header": [
-      "The platform split cannot live inside this file: rule set files have no platform directive. Reference it twice instead, and let the profile generator resolve the directives."
+      "The split by client cannot live inside this file: rule set files carry no policy. Each profile names its own target when it references the file."
     ]
   },
   {
