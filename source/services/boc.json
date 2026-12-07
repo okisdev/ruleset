@@ -1,0 +1,37 @@
+{
+  "owner": {
+    "id": "boc",
+    "name": "Bank of China"
+  },
+  "services": [
+    {
+      "id": "bochk",
+      "name": "Bank of China (Hong Kong)",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "exit": "direct",
+      "routes": [
+        {
+          "note": "The proxy provider refuses bochk.com by name.",
+          "rules": [
+            "DOMAIN-SUFFIX,bochk.com",
+            "DOMAIN-SUFFIX,bocgroup.com",
+            "IP-CIDR,202.127.168.0/21,no-resolve"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boc",
+      "name": "Bank of China",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,boc.cn",
+        "DOMAIN-SUFFIX,bankofchina.com"
+      ]
+    }
+  ]
+}

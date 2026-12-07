@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "cmb",
+    "name": "China Merchants Bank"
+  },
+  "services": [
+    {
+      "id": "cmb-wing-lung",
+      "name": "CMB Wing Lung Bank",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,cmbwinglungbank.com"
+      ]
+    },
+    {
+      "id": "cmb",
+      "name": "China Merchants Bank",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,cmbchina.com",
+        "DOMAIN-SUFFIX,cmbchina.cn",
+        "DOMAIN-SUFFIX,cmbimg.com",
+        "DOMAIN-SUFFIX,cmbimg.cn"
+      ]
+    }
+  ]
+}

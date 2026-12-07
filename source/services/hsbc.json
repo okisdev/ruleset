@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "hsbc",
+    "name": "HSBC"
+  },
+  "services": [
+    {
+      "id": "hsbc-hk",
+      "name": "HSBC Hong Kong",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,hsbc.com.hk",
+        "DOMAIN-SUFFIX,hsbc.com",
+        "DOMAIN-SUFFIX,hsbc"
+      ]
+    },
+    {
+      "id": "hang-seng",
+      "name": "Hang Seng Bank",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,hangseng.com"
+      ]
+    },
+    {
+      "id": "hsbc-china",
+      "name": "HSBC China",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,hsbc.com.cn"
+      ]
+    }
+  ]
+}

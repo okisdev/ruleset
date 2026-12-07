@@ -1,4 +1,5 @@
 export const isText = (value) => typeof value === 'string' && value.trim() !== '' && !/[\r\n|]/.test(value);
+export const isId = (value) => typeof value === 'string' && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(value);
 
 export function validation() {
   const errors = [];

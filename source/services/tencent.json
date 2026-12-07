@@ -21,7 +21,10 @@
           "DOMAIN-SUFFIX,cdntips.net",
           "DOMAIN-SUFFIX,woa.com"
         ]
-      }
+      },
+      "names": [
+        "ios.crashsight.wetest.net"
+      ]
     },
     {
       "id": "wechat",

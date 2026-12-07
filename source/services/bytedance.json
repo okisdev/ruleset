@@ -31,8 +31,13 @@
           "DOMAIN-SUFFIX,bytemastatic.com",
           "DOMAIN-SUFFIX,bytescm.com",
           "DOMAIN-SUFFIX,bytetos.com",
+          "DOMAIN-SUFFIX,byteurl.cn",
+          "DOMAIN-SUFFIX,ctobsnssdk.com",
           "DOMAIN-SUFFIX,dailygn.com",
+          "DOMAIN-SUFFIX,doubaocdn.com",
+          "DOMAIN-SUFFIX,feishucdn.com",
           "DOMAIN-SUFFIX,ibytedapm.com",
+          "DOMAIN-SUFFIX,searchpstatp.com",
           "DOMAIN-SUFFIX,snssdk.com",
           "DOMAIN-SUFFIX,zijieapi.com",
           "DOMAIN-SUFFIX,zjcdn.com",
@@ -147,10 +152,17 @@
       "category": "productivity",
       "lists": {
         "Library/Platforms/ByteDance.list": [
-          "DOMAIN-SUFFIX,feishu.cn",
-          "DOMAIN-SUFFIX,larksuite.com"
+          "DOMAIN-SUFFIX,feishu.cn"
         ]
       }
+    },
+    {
+      "id": "lark",
+      "name": "Lark",
+      "category": "productivity",
+      "names": [
+        "larksuite.com"
+      ]
     },
     {
       "id": "jianying",

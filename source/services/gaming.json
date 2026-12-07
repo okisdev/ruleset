@@ -40,6 +40,19 @@
       }
     },
     {
+      "id": "infold-games",
+      "name": "Infold Games",
+      "category": "gaming",
+      "lists": {
+        "Library/Direct/Download.list": [
+          "DOMAIN-WILDCARD,x3en-client-*.infoldgames.com"
+        ]
+      },
+      "names": [
+        "infoldgames.com"
+      ]
+    },
+    {
       "id": "ea",
       "name": "EA",
       "category": "gaming",
@@ -110,6 +123,12 @@
       "name": "Bahamut",
       "zh": "巴哈姆特",
       "category": "gaming",
+      "subcategory": "streaming",
+      "region": "tw",
+      "routes": [
+        "DOMAIN-SUFFIX,bahamut.com.tw",
+        "DOMAIN-SUFFIX,gamer.com.tw"
+      ],
       "lists": {
         "Library/Media/Bahamut.list": [
           "DOMAIN-SUFFIX,bahamut.com.tw",

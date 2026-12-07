@@ -1,0 +1,33 @@
+{
+  "owner": {
+    "id": "pccw",
+    "name": "PCCW"
+  },
+  "services": [
+    {
+      "id": "viu",
+      "name": "Viu",
+      "category": "video",
+      "lists": {
+        "Library/Media/Viu.list": [
+          "DOMAIN-SUFFIX,viu.com"
+        ]
+      }
+    },
+    {
+      "id": "viutv",
+      "name": "ViuTV",
+      "category": "video",
+      "subcategory": "streaming",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,viu.tv"
+      ],
+      "lists": {
+        "Library/Media/Viu.list": [
+          "DOMAIN-SUFFIX,viu.tv"
+        ]
+      }
+    }
+  ]
+}

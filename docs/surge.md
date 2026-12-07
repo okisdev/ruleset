@@ -10,6 +10,7 @@ Each header opens with the kind of policy it expects. The profile binds that pol
 - **DIRECT or a proxy policy** allows either path.
 - **A proxy policy**, any proxy or group that leaves the country.
 - **A mainland policy**, the path for mainland services: DIRECT unless the profile routes mainland traffic elsewhere.
+- **A region policy** uses an exit in the region named in the manifest, or DIRECT when the gateway is in that region.
 - **A reject policy**, REJECT or a group that can be switched off, so a false positive can be tested without editing the profile.
 - **An AI policy**, a proxy whose exit region the AI providers serve.
 - **A streaming policy** and **a gaming policy**, a proxy chosen for that service.
@@ -25,7 +26,7 @@ Files that expect DIRECT expect it literally: a bank or a pin on DIRECT must not
 5. **Apple.** Apple China, Apple TV and News, Private Relay, then the company floor `Platforms/Apple.list` on DIRECT.
 6. **Microsoft.** The CDN, Xbox, then the company set, which works on DIRECT or a proxy policy.
 7. **Social, media, gaming, developer, finance.** One file per service.
-8. **Banks.** The proxied set, then the direct set; every bank takes one path by name.
+8. **Banks and payments.** Use the `Bank/` and `Payment/` entries in manifest order. Each bank or payment service takes one path by name.
 9. **Company-wide sets** after the more specific files, `Platforms/China.list` last among them, then `DOMAIN-SUFFIX,cn`.
 10. **Addresses.** The HTTP DNS service addresses on the reject policy, the Telegram prefixes, Alibaba's anycast space, `LAN`, `GEOIP,CN`, then `FINAL`.
 
@@ -37,7 +38,9 @@ iCloud content is held to TCP because direct QUIC can transfer slowly while its 
 
 ## Banks
 
-A bank ties a session to the address it sees, so each bank takes one path for its whole estate, decided by name. `Library/Bank/Direct.list` carries the mainland banks, UnionPay, ICBC Asia (which runs on its parent's mainland infrastructure) and Bank of China (Hong Kong) on DIRECT; `Library/Bank/Proxy.list` carries the Hong Kong and foreign banks, and AlipayHK, on a proxy policy. BOCHK is direct because a proxy provider can refuse `bochk.com` by name even when the bank accepts the exit and the direct path answers. The proxied set exists although `FINAL` is a proxy: mainland resolvers can hand Hong Kong bank edges mainland or Alibaba anycast addresses, which `GEOIP,CN` and `Geo/AlibabaCIDR.list` would send direct. A bank's second zones (a card or wealth app domain, a `.citic` host) are named as well, because a name the files miss reaches its path only through `DOMAIN-SUFFIX,cn` or `GEOIP,CN`.
+A bank ties a session to the address it sees, so each bank takes one path for its whole estate, decided by name. Match each bank’s names before the GEOIP and anycast rules because mainland resolvers can return mainland addresses for Hong Kong bank edges. Bind each regional list to an exit in the named region, including the mainland bank and payment lists. Bind `Bank/Direct.list` to DIRECT for Bank of China (Hong Kong), whose proxy provider refuses `bochk.com` by name, and ICBC Asia, which runs on its parent’s mainland infrastructure.
+
+Older profiles can continue referencing `Library/Bank/Proxy.list` followed by `Library/Bank/Direct.list` until they adopt the regional lists.
 
 ## What cannot live in a rule set
 
@@ -80,7 +83,7 @@ The port guards cover traffic that reaches a gateway without a name. Names in a 
 - The iCloud content QUIC guard precedes `Apple/iCloudContent.list`. Behind the pin it never sees a packet.
 - `AI/GoogleAI.list` precedes `Platforms/Google.list`, so the `.google` AI products keep their AI exit; `Platforms/GoogleChina.list` precedes it too.
 - The four Apple exceptions and `Proxy/SafeBrowsing.list` precede `Platforms/Apple.list`; the Microsoft CDN and Xbox precede `Platforms/Microsoft.list`; `Direct/Download.list` and `Direct/CDNChina.list` precede the company sets whose suffixes cover their hosts.
-- `Library/Bank/Proxy.list` precedes `Library/Bank/Direct.list`, so `www.asia.ccb.com` and `hk.bankcomm.com` keep the proxy instead of matching their mainland parents' suffixes.
+- `Bank/HK.list` precedes `Bank/CN.list` so `www.asia.ccb.com` and `hk.bankcomm.com` take the Hong Kong exit before their mainland parents’ suffixes match.
 - `Library/Geo/LAN.list` does not carry `100.64.0.0/10`. That range belongs to `Tailscale/Tailnet.list`.
 
 ## Checking a change

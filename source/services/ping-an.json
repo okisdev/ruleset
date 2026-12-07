@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "ping-an",
+    "name": "Ping An"
+  },
+  "services": [
+    {
+      "id": "pao-bank",
+      "name": "PAObank",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,paob.com.hk"
+      ]
+    },
+    {
+      "id": "ping-an",
+      "name": "Ping An",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,pingan.com",
+        "DOMAIN-SUFFIX,paxdn.com",
+        "DOMAIN-SUFFIX,orangebank.com.cn",
+        "DOMAIN-SUFFIX,sdb.com.cn"
+      ]
+    }
+  ]
+}

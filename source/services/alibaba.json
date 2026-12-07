@@ -15,6 +15,7 @@
           "DOMAIN-SUFFIX,alicdn.com"
         ],
         "Library/Platforms/Alibaba.list": [
+          "DOMAIN-SUFFIX,aliapp.org",
           "DOMAIN-SUFFIX,alibaba.com",
           "DOMAIN-SUFFIX,alibaba-inc.com",
           "DOMAIN-SUFFIX,alibabachengdun.com",

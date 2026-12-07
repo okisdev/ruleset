@@ -1,0 +1,29 @@
+{
+  "owner": {
+    "id": "ant-group",
+    "name": "Ant Group",
+    "zh": "蚂蚁集团"
+  },
+  "services": [
+    {
+      "id": "ant-bank-hk",
+      "name": "Ant Bank (Hong Kong)",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,antbank.hk"
+      ]
+    },
+    {
+      "id": "alipay-hk",
+      "name": "AlipayHK",
+      "category": "finance",
+      "subcategory": "payment",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,alipay.hk"
+      ]
+    }
+  ]
+}

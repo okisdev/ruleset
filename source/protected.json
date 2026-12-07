@@ -58,5 +58,8 @@
   {"host": "hisearch-drcn.dt.dbankcloud.com", "list": "Library/Platforms/Huawei.list", "reason": "Huawei system search, in the same dt zone as the metrics collectors"},
   {"host": "store-drcn.hispace.dbankcloud.com", "list": "Library/Platforms/Huawei.list", "reason": "Huawei AppGallery store API"},
   {"host": "mixer.cupid.iqiyi.com", "reason": "iQIYI ad decision; refused, playback waits out the ad slot on a black screen"},
-  {"host": "slackb.com", "reason": "Slack links and client connectivity"}
+  {"host": "slackb.com", "reason": "Slack links and client connectivity"},
+  {"host": "puds.ucweb.com", "reason": "UC Browser and Quark upgrades and U4 WebView kernel downloads"},
+  {"host": "ucus.ucweb.com", "reason": "UC update service for UC Browser, Quark and apps embedding the UC SDK"},
+  {"host": "app.posthog.com", "reason": "PostHog dashboard, API and the legacy /decide feature flag endpoint; ingestion is i.posthog.com"}
 ]

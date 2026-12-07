@@ -2,7 +2,7 @@
 
 The library groups services by routing policy. The overlay precedes the library in the profile.
 
-Read `manifest.json` at the published base URL. Entries whose source paths begin with `Library/` give the expected policy and both client paths for each library list. [Published rulesets](../README.md#published-rulesets) · [Policy definitions](surge.md#policies)
+Read `manifest.json` at the published base URL. The `Library/` entries and the regional `Bank/` and `Payment/` entries give the expected policy and both client paths. [Published rulesets](../README.md#published-rulesets) · [Policy definitions](surge.md#policies)
 
 ## How to use it
 
@@ -15,7 +15,7 @@ Read `manifest.json` at the published base URL. Entries whose source paths begin
 
 A mainland service earns a file when a named policy avoids relying on GEOIP. A foreign service earns a file when its policy or matching differs from `FINAL`: a policy of its own kind (streaming, gaming, AI, either path for Microsoft), a direct path (downloads), a region pin, or `extended-matching` for clients that arrive with a bare address and an SNI. Developer service consoles and APIs can also take a stable proxy policy so a change to the catch-all group does not move them. Telemetry ingestion belongs in `Reject/Telemetry.list`. Other foreign services reach the proxy through `FINAL`.
 
-Banks are named whichever way they go. A bank ties a session to the address it sees, and GEOIP splits a bank's estate between the direct path and the proxy, so `Bank/Direct.list` and `Bank/Proxy.list` give every bank one path by name.
+Banks are named whichever way they go. A bank ties a session to the address it sees, and GEOIP can split its estate across exits. Bind the regional bank and payment lists in manifest order to give each service one path by name.
 
 ## Layout
 
@@ -29,7 +29,8 @@ Banks are named whichever way they go. A bank ties a session to the address it s
 | `Developer/` | Forges, clouds, design tools and developer service zones |
 | `Gaming/` | Stores, publishers and consoles |
 | `Finance/` | Payments, exchanges and Hong Kong brokerages |
-| `Bank/` | Banks, one path each: mainland banks and BOCHK direct, Hong Kong and foreign banks proxied |
+| `Bank/` (top level) | Banks by operating region, with BOCHK and ICBC Asia on DIRECT |
+| `Payment/` (top level) | UnionPay and its merchant services in China, AlipayHK in Hong Kong |
 | `Platforms/` | Company-wide sets. Place after the more specific files |
 | `Geo/` | LAN, Telegram DC prefixes and Alibaba's anycast space |
 | `Process/` | Download clients and proxy cores |
