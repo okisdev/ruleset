@@ -1,0 +1,29 @@
+{
+  "owner": {
+    "id": "ccb",
+    "name": "China Construction Bank"
+  },
+  "services": [
+    {
+      "id": "ccb-asia",
+      "name": "CCB Asia",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,asia.ccb.com",
+        "DOMAIN-SUFFIX,ccbasia.com"
+      ]
+    },
+    {
+      "id": "ccb",
+      "name": "China Construction Bank",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,ccb.com"
+      ]
+    }
+  ]
+}

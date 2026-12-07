@@ -1,0 +1,34 @@
+{
+  "owner": {
+    "id": "icbc",
+    "name": "Industrial and Commercial Bank of China"
+  },
+  "services": [
+    {
+      "id": "icbc-asia",
+      "name": "ICBC Asia",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "exit": "direct",
+      "routes": [
+        {
+          "note": "Its app and website run on its parent’s mainland infrastructure.",
+          "rules": [
+            "DOMAIN-SUFFIX,icbcasia.com"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "icbc",
+      "name": "Industrial and Commercial Bank of China",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,icbc.com.cn"
+      ]
+    }
+  ]
+}

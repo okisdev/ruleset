@@ -58,6 +58,7 @@
       "category": "productivity",
       "lists": {
         "Library/Platforms/NetEase.list": [
+          "DOMAIN-SUFFIX,ydstatic.com",
           "DOMAIN-SUFFIX,youdao.com"
         ]
       }

@@ -1,0 +1,32 @@
+{
+  "owner": {
+    "id": "unionpay",
+    "name": "China UnionPay"
+  },
+  "services": [
+    {
+      "id": "unionpay",
+      "name": "UnionPay",
+      "zh": "银联",
+      "category": "finance",
+      "subcategory": "payment",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,95516.com",
+        "DOMAIN-SUFFIX,unionpay.com",
+        "DOMAIN-SUFFIX,cup.com.cn",
+        "DOMAIN-SUFFIX,unionpayintl.com"
+      ]
+    },
+    {
+      "id": "china-unionpay-merchant-services",
+      "name": "China UnionPay Merchant Services",
+      "category": "finance",
+      "subcategory": "payment",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,chinaums.com"
+      ]
+    }
+  ]
+}

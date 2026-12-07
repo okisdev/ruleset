@@ -1,0 +1,32 @@
+{
+  "owner": {
+    "id": "citic",
+    "name": "China CITIC Bank"
+  },
+  "services": [
+    {
+      "id": "citic-international",
+      "name": "China CITIC Bank International",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,cncbinternational.com"
+      ]
+    },
+    {
+      "id": "citic",
+      "name": "China CITIC Bank",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,citicbank.com",
+        "DOMAIN-SUFFIX,citicbank.cn",
+        "DOMAIN-SUFFIX,bank.ecitic.com",
+        "DOMAIN-SUFFIX,tech.citic",
+        "DOMAIN-SUFFIX,cfhc.citic"
+      ]
+    }
+  ]
+}

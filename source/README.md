@@ -4,17 +4,35 @@ Edit routing lists, service identities and protected hosts in this directory. Ru
 
 ## Lists
 
-The array in `lists.json` defines profile order. Each entry has a relative `.list` path, a title, a kind, a policy and an array of header paragraphs. Set `sni` to `true` when the list needs matching on the TLS server name. It defaults to `false` in the manifest.
+The array in `lists.json` defines profile order. Each entry has a relative `.list` path, a title, a kind and an array of header paragraphs. Set `sni` to `true` when the list needs matching on the TLS server name. It defaults to `false` in the manifest.
 
-Choose a policy from `direct`, `direct-or-proxy`, `proxy`, `mainland`, `reject`, `ai`, `streaming` or `gaming`. The build writes the opening “Expects” sentence from this value. An optional `policySuffix` qualifies the policy phrase before its period, including the joining space or comma. An optional `intro` continues the opening paragraph after that sentence. The `header` array holds the subsequent paragraphs.
+For `policy` and `service` entries, choose a policy from `direct`, `direct-or-proxy`, `proxy`, `mainland`, `reject`, `ai`, `streaming` or `gaming`. The build writes the opening “Expects” sentence from this value. An optional `policySuffix` qualifies the policy phrase before its period, including the joining space or comma. An optional `intro` continues the opening paragraph after that sentence. The `header` array holds the subsequent paragraphs.
 
 A list of kind `policy` owns all its rules in `blocks`. This includes reject sets, certificate validation, geographic ranges and process names. A list of kind `service` draws rules from the services that reference its path. It may also own blocks for names whose operator is unknown. The build reports unclaimed names.
 
 A block has a `rules` array and an optional `note` that explains the rules. The build emits service blocks in source file order, followed by the list’s own blocks. When multiple services contribute, their names appear above their blocks.
 
+A `region` entry declares a unique kebab case `subcategory` ID at its `path`. It requires an English display name in `title` and a `header` array. It accepts optional `zh`, `intro`, `sni` and `legacy` keys and rejects `policy`, `policySuffix` and `blocks`. This entry groups bank routes at its position in the profile.
+
+```json
+{"path": "Bank.list", "kind": "region", "subcategory": "bank", "title": "Banks", "zh": "银行", "header": []}
+```
+
+The path stem names the output directory. Services with `exit` set to `direct` contribute to `Bank/Direct.list`, which comes first and expects DIRECT. Other services contribute to a list such as `Bank/HK.list`. Its `region` policy expects an exit in Hong Kong, or DIRECT when the gateway is in Hong Kong. The build emits only lists with routes, and each inherits `header`, `intro` and `sni` from the entry. Region names outside the built-in display table use the uppercase code.
+
+Within an entry, if a rule matches a subset of what a rule in another list matches, the list with the narrower rule comes first. Domain coverage follows exact, label suffix and wildcard matching. In wildcards, `*` matches zero or more characters and `?` matches one character, including dots. Address coverage follows prefix containment within each IP family. Among eligible lists, the build compares region codes by code point. Cycles and regional rules that would need to precede the direct list fail the build. Each rule and each IP network may appear in only one generated list.
+
+Set the optional `legacy` field on a region entry to keep two paths available for older profiles. Give it both paths, for example `{"proxy": "Library/Bank/Proxy.list", "direct": "Library/Bank/Direct.list"}`. Entries can share a path for the same policy. The build collects their blocks in region list order. Services in `cn` and services with `exit: "direct"` contribute to the direct path. All other routed services contribute to the proxy path. Both clients publish these files outside the manifest so new profiles use the region lists.
+
 ## Services
 
 A service represents one product. It has an `id`, an English `name`, an optional Chinese display name in `zh`, a `category`, and optional `lists` and `names`. Each key in `lists` names a list path and contains an array of rules or blocks. Use `names` for domains that identify the service independently of routing.
+
+For a regional service, set `subcategory` to an ID declared by a `region` entry and supply a lowercase ISO 3166-1 alpha-2 `region` code and a nonempty `routes` array. The `region`, `routes` and optional `exit` keys require `subcategory`. The `routes` array uses the same format as a `lists` value and accepts only `DOMAIN`, `DOMAIN-SUFFIX`, `DOMAIN-WILDCARD`, `IP-CIDR` and `IP-CIDR6`. CIDRs require `no-resolve`, zero host bits and canonical IPv6 text for IPv6 addresses. Use `lists` alongside `routes` for rules that belong in other service lists. The optional `exit` accepts only `"direct"` and keeps the service’s region in the catalog.
+
+```json
+{"id": "example-bank", "name": "Example Bank", "category": "finance", "subcategory": "bank", "region": "hk", "routes": ["DOMAIN-SUFFIX,bank.example"]}
+```
 
 A company with at least two services has a file named after its owner ID. The file contains the `owner` and its `services`. A service whose ID equals the owner ID holds the company’s shared names. Other services live in the file for their category. The categories are `ai`, `cloud`, `developer`, `finance`, `gaming`, `lifestyle`, `music`, `news`, `platform`, `productivity`, `shopping`, `social`, `storage` and `video`.
 
@@ -26,6 +44,6 @@ Each entry in `protected.json` records a `host`, the functional reason to protec
 
 ## Build outputs
 
-For each source path, the build emits a Surge list under `dist/surge/` and a classical YAML provider under `dist/mihomo/`. Both retain rule order and address options. The build also emits `dist/catalog/services.json` and copies `protected.json` verbatim.
+For each routing list, the build emits a Surge list under `dist/surge/` and a classical YAML provider under `dist/mihomo/`. Both retain rule order and address options. The build also emits `dist/catalog/services.json` and copies `protected.json` verbatim.
 
-`dist/manifest.json` lists both client paths in profile order. Resolve each path against the published base URL. [Published rulesets](../README.md#published-rulesets)
+`dist/manifest.json` lists both client paths in profile order. Entries generated from a `region` declaration also contain the `subcategory` ID and the lowercase `region` code. The direct list has `region` set to `null`. Resolve each path against the published base URL. [Published rulesets](../README.md#published-rulesets)

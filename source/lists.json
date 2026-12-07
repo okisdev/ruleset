@@ -40,7 +40,8 @@
       "The process rules cover a local Tailscale client that dials DERP relays by bare address and would otherwise reach the fallthrough proxy.",
       "The DERP relays double as STUN servers, so proxying them makes Tailscale advertise the proxy's address as its own endpoint. That defeats NAT traversal and pins every peer to relay. The guard that enforces this for the STUN port is a logical rule and cannot live in a rule set, so it stays inline in the profile:",
       "  AND,((PROTOCOL,UDP),(DEST-PORT,3478)),DIRECT",
-      "Only the DERP relay names are pinned here. The website and pkgs.tailscale.com are ordinary HTTPS that is slow on the direct path, so they reach a proxy through FINAL; log.tailscale.com is telemetry and lives in Library/Reject/Telemetry.list."
+      "Refresh the IPv4 and IPv6 rules from https://login.tailscale.com/derpmap/default to keep matching DERP relays by name and by their published addresses.",
+      "The website and pkgs.tailscale.com are ordinary HTTPS that is slow on the direct path, so they reach a proxy through FINAL. log.tailscale.com is telemetry and lives in Library/Reject/Telemetry.list."
     ]
   },
   {
@@ -552,7 +553,7 @@
     ],
     "blocks": [
       {
-        "note": "Developer tooling: wrangler, the Vercel CLI and Turborepo, Homebrew, 1Password, App Center, Tailscale's log service.",
+        "note": "Developer tooling: wrangler, the Vercel CLI, Next.js and Turborepo, Homebrew, 1Password, App Center, Tailscale's log service.",
         "rules": [
           "DOMAIN,analytics.brew.sh",
           "DOMAIN,b5x-sentry.1passwordservices.com",
@@ -560,6 +561,7 @@
           "DOMAIN,log.tailscale.com",
           "DOMAIN,sparrow.cloudflare.com",
           "DOMAIN,telemetry.1passwordservices.com",
+          "DOMAIN,telemetry.nextjs.org",
           "DOMAIN,telemetry.vercel.com"
         ]
       },
@@ -600,7 +602,6 @@
           "DOMAIN,api-js.mixpanel.com",
           "DOMAIN,api.mixpanel.com",
           "DOMAIN,api.openpanel.dev",
-          "DOMAIN,app.posthog.com",
           "DOMAIN,cdn.amplitude.com",
           "DOMAIN,cdn-settings.segment.com",
           "DOMAIN,crashlyticsreports-pa.googleapis.com",
@@ -621,6 +622,13 @@
           "DOMAIN,stats.cleanip.io",
           "DOMAIN,tag.unifyintent.com",
           "DOMAIN,w3-reporting-nel.reddit.com"
+        ]
+      },
+      {
+        "note": "MacPaw and ThinkingData analytics ingestion.",
+        "rules": [
+          "DOMAIN,api-lytics.macpaw.com",
+          "DOMAIN,global-receiver-ta.thinkingdata.cn"
         ]
       },
       {
@@ -658,7 +666,7 @@
         ]
       },
       {
-        "note": "Tencent: the mdt and beacon pipelines, Bugly crash reports, the WeChat web error reporter, P2P delivery statistics and the Kugou collector.",
+        "note": "Tencent: the mdt and beacon pipelines, Bugly and WeTest CrashSight crash reports, the WeChat web error reporter, P2P delivery statistics and the Kugou collector.",
         "rules": [
           "DOMAIN-SUFFIX,beacon.qq.com",
           "DOMAIN-SUFFIX,bugly.qq.com",
@@ -668,6 +676,7 @@
           "DOMAIN,badjs.weixinbridge.com",
           "DOMAIN,galileotelemetry.tencent.com",
           "DOMAIN,h.trace.qq.com",
+          "DOMAIN,ios.crashsight.wetest.net",
           "DOMAIN,nbcollect.kugou.com",
           "DOMAIN,report.idqqimg.com",
           "DOMAIN,report.tv.kohesport.qq.com",
@@ -688,6 +697,7 @@
           "DOMAIN,log5-applog-lf.fqnovel.com",
           "DOMAIN,mcs.zijieapi.com",
           "DOMAIN,mon.zijieapi.com",
+          "DOMAIN,tobapplog.ctobsnssdk.com",
           "DOMAIN,toblog.ctobsnssdk.com"
         ]
       },
@@ -717,11 +727,9 @@
           "DOMAIN,loggw-ex.alipay.com",
           "DOMAIN,logs.amap.com",
           "DOMAIN,openmonitor.alipay-eco.com",
-          "DOMAIN,puds.ucweb.com",
           "DOMAIN,px.ucweb.com",
           "DOMAIN,px.wpk.quark.cn",
           "DOMAIN,track.uc.cn",
-          "DOMAIN,ucus.ucweb.com",
           "DOMAIN,woodpecker.uc.cn",
           "DOMAIN,alivc-aio.cn-hangzhou.log.aliyuncs.com",
           "DOMAIN,alivc-aio.cn-hangzhou.dualstack.log.aliyuncs.com",
@@ -1303,6 +1311,16 @@
     ]
   },
   {
+    "path": "Streaming.list",
+    "kind": "region",
+    "subcategory": "streaming",
+    "title": "Region-locked streaming",
+    "zh": "地区限定流媒体",
+    "header": [
+      "These lists group services whose product serves a single market. Multi-market services such as HBO Max, Viu, Netflix, YouTube, Disney+, Spotify and Prime Video stay in their own lists so users can choose their exit."
+    ]
+  },
+  {
     "path": "Library/Media/HBO.list",
     "title": "HBO",
     "kind": "service",
@@ -1314,7 +1332,9 @@
     "title": "Hulu",
     "kind": "service",
     "policy": "streaming",
-    "header": []
+    "header": [
+      "This path remains available until profiles reference the region lists."
+    ]
   },
   {
     "path": "Library/Media/PrimeVideo.list",
@@ -1335,7 +1355,9 @@
     "title": "Bahamut",
     "kind": "service",
     "policy": "streaming",
-    "header": []
+    "header": [
+      "This path remains available until profiles reference the region lists."
+    ]
   },
   {
     "path": "Library/Media/Viu.list",
@@ -1664,174 +1686,51 @@
     ]
   },
   {
+    "path": "Broker.list",
+    "kind": "region",
+    "subcategory": "broker",
+    "title": "Brokerages",
+    "zh": "券商",
+    "header": [
+      "Futu and Longbridge are Hong Kong brokerages that refuse logins from a mainland address. Their apps can answer from mainland addresses, so match their names before GEOIP,CN. Brokerage logins and risk controls tie a session to the exit country and address they see, so keep each brokerage on one path. Mainland brokerages stay on the mainland path. GF Securities is in Platforms/China.list."
+    ]
+  },
+  {
     "path": "Library/Finance/Brokers.list",
     "title": "Brokerages",
     "kind": "service",
     "policy": "proxy",
     "header": [
-      "Futu and Longbridge are Hong Kong brokerages that refuse logins from a mainland address. Their apps can answer from mainland addresses and reach the direct path through GEOIP,CN unless matched by name. A brokerage ties a session to the address it sees, as a bank does, so each takes one path by name. Must precede GEOIP,CN. Mainland brokerages stay on the mainland path; GF Securities is in Platforms/China.list."
+      "Futu and Longbridge are Hong Kong brokerages that refuse logins from a mainland address. Their apps can answer from mainland addresses and reach the direct path through GEOIP,CN unless matched by name. A brokerage ties a session to the address it sees, as a bank does, so each takes one path by name. Must precede GEOIP,CN. Mainland brokerages stay on the mainland path; GF Securities is in Platforms/China.list.",
+      "This path remains available until profiles reference the region lists."
     ]
   },
   {
-    "path": "Library/Bank/Proxy.list",
-    "title": "Banks, proxied",
-    "kind": "policy",
-    "policy": "proxy",
-    "intro": "Must precede Bank/Direct.list, whose mainland suffixes would otherwise take CCB Asia and BoCom Hong Kong.",
+    "path": "Bank.list",
+    "kind": "region",
+    "subcategory": "bank",
+    "title": "Banks",
+    "zh": "银行",
+    "legacy": {
+      "proxy": "Library/Bank/Proxy.list",
+      "direct": "Library/Bank/Direct.list"
+    },
     "header": [
-      "A bank ties a session to the address it sees, so each bank takes one path for its whole estate, decided by name. Hong Kong and foreign banks take the proxy. GEOIP can split them: mainland resolvers hand some bank edges a mainland or Alibaba anycast address, sending those direct while the rest of the bank takes the proxy.",
-      "Analytics hosts such as smetrics.sc.com, svc2.sc.com, omns.americanexpress.com and analytics.chase.com are rejected by the reject layer, which this file follows, and stay rejected.",
-      "Scope: Hong Kong retail and virtual banks, and foreign banks. A Hong Kong arm with its own Hong Kong infrastructure belongs here even when a host sits under its mainland parent's zone: CCB Asia's www.asia.ccb.com resolves into CCB's Hong Kong network (AS38475), and BoCom Hong Kong's hk.bankcomm.com into the same Hong Kong range as bankcomm.com.hk. AlipayHK is a Hong Kong stored value licensee and sits here with HSBC's PayMe. Card networks are not banks and stay unclassified."
-    ],
-    "blocks": [
-      {
-        "note": "Hong Kong retail banks. HSBC's PayMe lives on HSBC's own top-level domain.",
-        "rules": [
-          "DOMAIN-SUFFIX,hsbc.com.hk",
-          "DOMAIN-SUFFIX,hsbc.com",
-          "DOMAIN-SUFFIX,hsbc",
-          "DOMAIN-SUFFIX,hangseng.com",
-          "DOMAIN-SUFFIX,sc.com",
-          "DOMAIN-SUFFIX,citibank.com.hk",
-          "DOMAIN-SUFFIX,dbs.com.hk",
-          "DOMAIN-SUFFIX,dbs.com",
-          "DOMAIN-SUFFIX,hkbea.com",
-          "DOMAIN-SUFFIX,chiyubank.com",
-          "DOMAIN-SUFFIX,ncb.com.hk",
-          "DOMAIN-SUFFIX,dahsing.com",
-          "DOMAIN-SUFFIX,chbank.com",
-          "DOMAIN-SUFFIX,fubonbank.com.hk",
-          "DOMAIN-SUFFIX,shacombank.com.hk",
-          "DOMAIN-SUFFIX,ocbc.com.hk",
-          "DOMAIN-SUFFIX,publicbank.com.hk"
-        ]
-      },
-      {
-        "note": "Hong Kong arms of mainland banks that run their own Hong Kong infrastructure",
-        "rules": [
-          "DOMAIN-SUFFIX,asia.ccb.com",
-          "DOMAIN-SUFFIX,ccbasia.com",
-          "DOMAIN-SUFFIX,hk.bankcomm.com",
-          "DOMAIN-SUFFIX,bankcomm.com.hk",
-          "DOMAIN-SUFFIX,cmbwinglungbank.com",
-          "DOMAIN-SUFFIX,cncbinternational.com"
-        ]
-      },
-      {
-        "note": "Hong Kong virtual banks",
-        "rules": [
-          "DOMAIN-SUFFIX,za.group",
-          "DOMAIN-SUFFIX,mox.com",
-          "DOMAIN-SUFFIX,livibank.com",
-          "DOMAIN-SUFFIX,welab.bank",
-          "DOMAIN-SUFFIX,airstarbank.com",
-          "DOMAIN-SUFFIX,fusionbank.com",
-          "DOMAIN-SUFFIX,paob.com.hk",
-          "DOMAIN-SUFFIX,antbank.hk"
-        ]
-      },
-      {
-        "note": "Hong Kong stored value",
-        "rules": [
-          "DOMAIN-SUFFIX,alipay.hk"
-        ]
-      },
-      {
-        "note": "Foreign banks",
-        "rules": [
-          "DOMAIN-SUFFIX,americanexpress.com",
-          "DOMAIN-SUFFIX,aexp-static.com",
-          "DOMAIN-SUFFIX,chase.com",
-          "DOMAIN-SUFFIX,barclays.co.uk",
-          "DOMAIN-SUFFIX,barclays.com"
-        ]
-      }
+      "A bank ties a session to the address it sees, so each bank takes one path for its whole estate, decided by name. GEOIP can split a bank’s hosts across exits when DNS returns mainland or anycast addresses for some of them."
     ]
   },
   {
-    "path": "Library/Bank/Direct.list",
-    "title": "Banks, direct",
-    "kind": "policy",
-    "policy": "direct",
-    "intro": "Must follow Bank/Proxy.list, which takes two Hong Kong arms out of their mainland parents' suffixes, and precede DOMAIN-SUFFIX,cn.",
+    "path": "Payment.list",
+    "kind": "region",
+    "subcategory": "payment",
+    "title": "Payments",
+    "zh": "支付",
+    "legacy": {
+      "proxy": "Library/Bank/Proxy.list",
+      "direct": "Library/Bank/Direct.list"
+    },
     "header": [
-      "A bank ties a session to the address it sees, so each bank takes one path for its whole estate, decided by name. This file holds the banks whose path is the real access network. It expects DIRECT rather than a mainland policy, so routing mainland traffic through a proxy never moves a bank.",
-      "Mainland banks and UnionPay take one direct path by name because their apps call each other inside a session. GEOIP can split a bank's hosts when DNS has no answer or its addresses vary. Hua Xia Bank's site answers on the direct path and can fail through a proxy exit.",
-      "Bank of China (Hong Kong) needs DIRECT because a proxy provider can refuse bochk.com by name even when BOCHK accepts the exit address. bocgroup.com serves from the same addresses with BOCHK's certificate, and 202.127.168.0/21 is BOCHK's allocation (netname BOCHKAS), so traffic that arrives by address takes the same path.",
-      "ICBC Asia runs on its parent's mainland infrastructure: mobilehk.icbc.com.cn and icbc-asia.icbc.com.cn use mainland carrier space, and www.icbcasia.com resolves into China Mobile space, so it stays with its parent. The Hong Kong arms with their own Hong Kong infrastructure are in Bank/Proxy.list.",
-      "A bank's second zones belong here too. A name this file misses reaches its path only through DOMAIN-SUFFIX,cn or GEOIP, so a mainland policy pointed at a proxy, or a missing DNS answer, can move it off the direct path. This covers China Minsheng's creditcard.cmbc.cn, CITIC's tech.citic and cfhc.citic, Ping An's pingan.com and orangebank.com.cn, China Merchants' cc.cmbchina.cn, UnionPay International, and Ping An Bank's sdb.com.cn inherited from Shenzhen Development Bank."
-    ],
-    "blocks": [
-      {
-        "note": "Bank of China (Hong Kong). The proxy provider refuses it.",
-        "rules": [
-          "DOMAIN-SUFFIX,bochk.com",
-          "DOMAIN-SUFFIX,bocgroup.com",
-          "IP-CIDR,202.127.168.0/21,no-resolve"
-        ]
-      },
-      {
-        "note": "ICBC Asia, on its parent's mainland infrastructure. Its app hosts sit under icbc.com.cn below.",
-        "rules": [
-          "DOMAIN-SUFFIX,icbcasia.com"
-        ]
-      },
-      {
-        "note": "State-owned banks",
-        "rules": [
-          "DOMAIN-SUFFIX,icbc.com.cn",
-          "DOMAIN-SUFFIX,ccb.com",
-          "DOMAIN-SUFFIX,abchina.com",
-          "DOMAIN-SUFFIX,abchina.com.cn",
-          "DOMAIN-SUFFIX,boc.cn",
-          "DOMAIN-SUFFIX,bankofchina.com",
-          "DOMAIN-SUFFIX,bankcomm.com",
-          "DOMAIN-SUFFIX,psbc.com"
-        ]
-      },
-      {
-        "note": "National joint-stock banks",
-        "rules": [
-          "DOMAIN-SUFFIX,cmbchina.com",
-          "DOMAIN-SUFFIX,cmbchina.cn",
-          "DOMAIN-SUFFIX,cmbimg.com",
-          "DOMAIN-SUFFIX,cmbimg.cn",
-          "DOMAIN-SUFFIX,citicbank.com",
-          "DOMAIN-SUFFIX,citicbank.cn",
-          "DOMAIN-SUFFIX,bank.ecitic.com",
-          "DOMAIN-SUFFIX,tech.citic",
-          "DOMAIN-SUFFIX,cfhc.citic",
-          "DOMAIN-SUFFIX,cib.com.cn",
-          "DOMAIN-SUFFIX,cmbc.com.cn",
-          "DOMAIN-SUFFIX,cmbc.cn",
-          "DOMAIN-SUFFIX,cebbank.com",
-          "DOMAIN-SUFFIX,spdb.com.cn",
-          "DOMAIN-SUFFIX,hxb.com.cn",
-          "DOMAIN-SUFFIX,cgbchina.com.cn",
-          "DOMAIN-SUFFIX,pingan.com",
-          "DOMAIN-SUFFIX,orangebank.com.cn",
-          "DOMAIN-SUFFIX,sdb.com.cn",
-          "DOMAIN-SUFFIX,czbank.com",
-          "DOMAIN-SUFFIX,cbhb.com.cn",
-          "DOMAIN-SUFFIX,hfbank.com.cn"
-        ]
-      },
-      {
-        "note": "Internet banks",
-        "rules": [
-          "DOMAIN-SUFFIX,webank.com",
-          "DOMAIN-SUFFIX,mybank.cn"
-        ]
-      },
-      {
-        "note": "UnionPay",
-        "rules": [
-          "DOMAIN-SUFFIX,95516.com",
-          "DOMAIN-SUFFIX,unionpay.com",
-          "DOMAIN-SUFFIX,cup.com.cn",
-          "DOMAIN-SUFFIX,unionpayintl.com"
-        ]
-      }
+      "Payment apps call bank services during a session. Match each provider’s names before GEOIP so changing addresses cannot split its traffic across exits."
     ]
   },
   {
@@ -1983,7 +1882,6 @@
       {
         "rules": [
           "DOMAIN-SUFFIX,300hu.com",
-          "DOMAIN-SUFFIX,95508.com",
           "DOMAIN-SUFFIX,cece.com",
           "DOMAIN-SUFFIX,dittocdn.com",
           "DOMAIN-SUFFIX,i-ttg.net",

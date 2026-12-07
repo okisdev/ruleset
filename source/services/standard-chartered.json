@@ -1,0 +1,28 @@
+{
+  "owner": {
+    "id": "standard-chartered",
+    "name": "Standard Chartered"
+  },
+  "services": [
+    {
+      "id": "standard-chartered-hk",
+      "name": "Standard Chartered Hong Kong",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,sc.com"
+      ]
+    },
+    {
+      "id": "mox-bank",
+      "name": "Mox Bank",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,mox.com"
+      ]
+    }
+  ]
+}

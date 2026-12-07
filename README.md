@@ -6,7 +6,7 @@ This repository publishes routing rules for Surge and mihomo, along with a servi
 
 The base URL is `https://ruleset.harisfox.com/latest/`. It serves the ruleset from the most recent successful deployment of `main`.
 
-Read `manifest.json` at the base URL. Its ordered `lists` array gives each list’s source path, title, expected policy, SNI flag and paths for both clients. Append the entry’s `surge` or `mihomo` path to the base URL, bind the policy to a profile group and reference the lists in array order. The first matching list wins.
+Read `manifest.json` at the base URL. Its ordered `lists` array gives each routing list’s path, title, expected policy, SNI flag and paths for both clients. Generated region lists include the `subcategory` ID and the required exit code in `region`. The subcategory’s direct list has `region: null`. Append the entry’s `surge` or `mihomo` path to the base URL, bind the policy to a profile group and reference the lists in array order. The first matching list wins.
 
 | Artifact | Path relative to the base URL | Use |
 | --- | --- | --- |

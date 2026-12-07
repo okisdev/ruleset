@@ -1,0 +1,29 @@
+{
+  "owner": {
+    "id": "bocom",
+    "name": "Bank of Communications"
+  },
+  "services": [
+    {
+      "id": "bocom-hk",
+      "name": "Bank of Communications Hong Kong",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "hk",
+      "routes": [
+        "DOMAIN-SUFFIX,hk.bankcomm.com",
+        "DOMAIN-SUFFIX,bankcomm.com.hk"
+      ]
+    },
+    {
+      "id": "bocom",
+      "name": "Bank of Communications",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,bankcomm.com"
+      ]
+    }
+  ]
+}
