@@ -23,7 +23,7 @@ Banks are named whichever way they go. A bank ties a session to the address it s
 | --- | --- |
 | `Reject/` | Ads, HTTP DNS, telemetry and unresolvable names |
 | `Direct/` | Private names, mainland CDN, downloads, certificate validation, NTP, carrier, Syncthing, Private Relay |
-| `Proxy/` | Speedtest, public DoH resolvers, Safe Browsing and app backends |
+| `Proxy/` | Speedtest, public DoH resolvers, Safe Browsing, the iTunes Store bag and app backends |
 | `Media/` | Streaming, split by service, plus Apple TV and News |
 | `Social/` | Messengers and social networks |
 | `Developer/` | Forges, clouds, design tools and developer service zones |

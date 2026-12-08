@@ -37,6 +37,7 @@
   {"host": "substack.com", "reason": "Substack reading"},
   {"host": "rr3---sn-oji3b5-5u.googlevideo.com", "list": "Library/Media/YouTube.list", "reason": "YouTube video delivery"},
   {"host": "bag.itunes.apple.com", "list": "Library/Platforms/Apple.list", "reason": "App Store and iTunes bag"},
+  {"host": "init.itunes.apple.com", "list": "Library/Proxy/iTunesBag.list", "reason": "iTunes Store bag for Music, TV and the macOS commerce daemon"},
   {"host": "tnc0-aliec2.zijieapi.com", "list": "Library/Platforms/ByteDance.list", "reason": "ByteDance network configuration; refused, the apps retry every few seconds and fall back to built-in endpoints"},
   {"host": "tnc0-alisc1.zijieapi.com", "list": "Library/Platforms/ByteDance.list", "reason": "ByteDance network configuration; refused, the apps retry every few seconds and fall back to built-in endpoints"},
   {"host": "abtest.alibaba.com", "list": "Library/Platforms/Alibaba.list", "reason": "Alibaba feature flags; a client that cannot fetch them changes behavior"},
