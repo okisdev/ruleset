@@ -22,7 +22,7 @@ Files that expect DIRECT expect it literally: a bank or a pin on DIRECT must not
 1. **Overlay.** Surge's built-in `SYSTEM` set, infrastructure, Tailscale, the transport guards, the iCloud content QUIC guard, the Apple pins, Apple Intelligence, the AI sets, the GitHub set, and the registries. It sits first so these rules win.
 2. **Local.** Proxy cores and download clients by process name, private names, LAN.
 3. **Reject.** The unresolvable names on REJECT, then the HTTP DNS, ads and telemetry sets on a reject policy that can be switched off, each with `extended-matching`. Every service list must follow this block.
-4. **Direct services.** Certificate validation, NTP, carrier, Syncthing, downloads, the mainland CDN, then the four proxy-side utility sets (speedtest, public DoH, Safe Browsing, app backends).
+4. **Direct services.** Certificate validation, NTP, carrier, Syncthing, downloads, the mainland CDN, then the five proxy-side utility sets (speedtest, public DoH, Safe Browsing, the iTunes Store bag, app backends).
 5. **Apple.** Apple China, Apple TV and News, Private Relay, then the company floor `Platforms/Apple.list` on DIRECT.
 6. **Microsoft.** The CDN, Xbox, then the company set, which works on DIRECT or a proxy policy.
 7. **Social, media, gaming, developer, finance.** One file per service.
@@ -82,7 +82,7 @@ The port guards cover traffic that reaches a gateway without a name. Names in a 
 - `Reject/HttpDNSCIDR.list` follows every name rule, so a named request that lands on one of its addresses is classified by its name.
 - The iCloud content QUIC guard precedes `Apple/iCloudContent.list`. Behind the pin it never sees a packet.
 - `AI/GoogleAI.list` precedes `Platforms/Google.list`, so the `.google` AI products keep their AI exit; `Platforms/GoogleChina.list` precedes it too.
-- The four Apple exceptions and `Proxy/SafeBrowsing.list` precede `Platforms/Apple.list`; the Microsoft CDN and Xbox precede `Platforms/Microsoft.list`; `Direct/Download.list` and `Direct/CDNChina.list` precede the company sets whose suffixes cover their hosts.
+- The four Apple exceptions, `Proxy/SafeBrowsing.list` and `Proxy/iTunesBag.list` precede `Platforms/Apple.list`; the Microsoft CDN and Xbox precede `Platforms/Microsoft.list`; `Direct/Download.list` and `Direct/CDNChina.list` precede the company sets whose suffixes cover their hosts.
 - `Bank/HK.list` precedes `Bank/CN.list` so `www.asia.ccb.com` and `hk.bankcomm.com` take the Hong Kong exit before their mainland parents’ suffixes match.
 - `Library/Geo/LAN.list` does not carry `100.64.0.0/10`. That range belongs to `Tailscale/Tailnet.list`.
 
