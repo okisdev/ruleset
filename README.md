@@ -24,6 +24,18 @@ The reject lists cover app telemetry, ad SDKs and HTTP DNS bypasses. Include a w
 
 Domain ownership is independent of routing policy and order. The catalog identifies a service, its owner when applicable, and its category. [Service catalog](docs/catalog.md)
 
+## Traffic review
+
+Run `node scripts/audit.mjs < /path/to/usage.json` from the repository root. Keep the input and report outside the repository. The command reads local source files and prints JSON without changing the rules.
+
+Use Unix milliseconds for the window and list the UTC dates with observations in `days`. Group flows by lowercase hostname, observed rule type (`FINAL`, `RULE-SET`, `OTHER` or `null` when unknown) and block status. Sum upload and download bytes within each group.
+
+```json
+{"from":0,"to":3600000,"days":["1970-01-01"],"hosts":[{"host":"cdn.example.org","rule":"FINAL","blocked":false,"flows":3,"bytes":4096}]}
+```
+
+Check missing UTC dates before comparing windows. Service coverage uses the bytes of exported hostnames. The FINAL rankings count only connections observed on FINAL and show the first domain match in the local lists. Profile overrides, process rules and IP routing can change the actual result. Review the top 20 entries per section against the gateway before changing a policy. A hostname pattern or a shared cloud domain alone does not establish a service's purpose.
+
 ## Build
 
 Edit the lists, services and protected hosts under `source/`. Run the build and tests from the repository root.

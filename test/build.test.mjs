@@ -110,6 +110,27 @@ for (const target of ['surge', 'mihomo']) {
     assert.deepEqual(parseLists(target), sourceLists());
   });
 
+  test(`${target} routes downloads by endpoint and keeps collectors separate from app traffic`, () => {
+    const match = createHostMatcher(parseLists(target));
+    const cases = {
+      'Library/Proxy/AppServices.list': ['v1.uhdnow.com', 'v1-vod1.uhdnow.com', 'v1-vod2.uhdnow.com', 'relay.gode.sh', 'accounts.assistant-ui.com'],
+      'Library/Direct/Download.list': ['www.uhdnow.com', 'smart.uhdnow.com', 'speed.uhdnow.com', 'edge.uhdnow.online'],
+      'Registries/Registries.list': ['releases.hashicorp.com'],
+      'Library/Developer/Notion.list': ['desktop-release.notion-static.com'],
+      'Apple/iCloudContent.list': ['content.icloud.com', 'p123-content.icloud.com', 'edge.icloud-content.com'],
+      'Library/Platforms/Apple.list': ['updates.cdn-apple.com', 'iosapps.itunes.apple.com', 'developer.apple.com'],
+      'Library/Platforms/Amazon.list': ['notary-submissions-prod.s3-accelerate.amazonaws.com'],
+      'Library/Reject/Telemetry.list': ['tdsdk.cpatrk.net', 'me.cpatrk.net', 'data-sdk-uuid-log.d.meituan.net', 'track.lc.quark.cn'],
+      'Library/Platforms/Meituan.list': ['p14.d.meituan.net', 'maplocatesdksnapshot.d.meituan.net'],
+    };
+    for (const [path, hosts] of Object.entries(cases)) {
+      for (const host of hosts) assert.equal(match(host)?.path, path, host);
+    }
+    for (const host of ['unlisted.uhdnow.com', 'developer.hashicorp.com', 'cloudflaremirrors.com', 'push.cpatrk.net', 'status-ipv6.jpush.cn']) {
+      assert.equal(match(host), undefined, host);
+    }
+  });
+
   test(`${target} publishes broker and streaming regions and preserves the original rules on the old paths`, () => {
     const snapshot = json(join(root, 'test/fixtures/legacy-broker-streaming-rules.json'));
     const providers = new Map(parseLists(target).map(({ path, rules }) => [path, rules]));

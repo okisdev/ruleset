@@ -46,7 +46,10 @@
         "Library/Platforms/China.list": [
           "DOMAIN-SUFFIX,jpush.io"
         ]
-      }
+      },
+      "names": [
+        "jpush.cn"
+      ]
     },
     {
       "id": "rongcloud",
@@ -57,6 +60,25 @@
         "Library/Platforms/China.list": [
           "DOMAIN-SUFFIX,rong-edge.com",
           "DOMAIN-SUFFIX,rongnav.com"
+        ]
+      }
+    },
+    {
+      "id": "surge",
+      "name": "Surge",
+      "category": "platform",
+      "names": [
+        "nssurge.com"
+      ]
+    },
+    {
+      "id": "nothing",
+      "name": "Nothing",
+      "category": "platform",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,nothing.tech",
+          "DOMAIN-SUFFIX,nothingtech.link"
         ]
       }
     }

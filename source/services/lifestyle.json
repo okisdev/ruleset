@@ -63,6 +63,20 @@
       }
     },
     {
+      "id": "petkit",
+      "name": "PETKIT",
+      "zh": "小佩",
+      "category": "lifestyle",
+      "names": [
+        "petkit.com",
+        "petkit.cn",
+        "api.petktasia.com",
+        "file.petktasia.com",
+        "petkit-cloud-storage-1-prod-sg.oss-ap-southeast-1.aliyuncs.com",
+        "petkit-cloud-storage-7-prod-sg.oss-ap-southeast-1.aliyuncs.com"
+      ]
+    },
+    {
       "id": "tesla",
       "name": "Tesla",
       "zh": "特斯拉",
@@ -70,13 +84,33 @@
       "lists": {
         "Library/Platforms/China.list": [
           "DOMAIN-SUFFIX,tesla.cn"
+        ],
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,tesla.com",
+          "DOMAIN-SUFFIX,tesla.services",
+          "DOMAIN-SUFFIX,teslamotors.com"
         ]
-      },
-      "names": [
-        "tesla.com",
-        "tesla.services",
-        "teslamotors.com"
-      ]
+      }
+    },
+    {
+      "id": "flighty",
+      "name": "Flighty",
+      "category": "lifestyle",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,flightyapp.com"
+        ]
+      }
+    },
+    {
+      "id": "oura",
+      "name": "Oura",
+      "category": "lifestyle",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,ouraring.com"
+        ]
+      }
     }
   ]
 }

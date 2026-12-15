@@ -26,6 +26,7 @@
           "DOMAIN-SUFFIX,notion.com",
           "DOMAIN-SUFFIX,notion.site",
           "DOMAIN-SUFFIX,notion.so",
+          "DOMAIN-SUFFIX,notion-static.com",
           "DOMAIN-SUFFIX,notionusercontent.com"
         ]
       }
@@ -84,11 +85,78 @@
       "lists": {
         "Library/Direct/Download.list": [
           "DOMAIN,store.setapp.com"
+        ],
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,setapp.com"
         ]
-      },
+      }
+    },
+    {
+      "id": "rex",
+      "name": "Rex",
+      "category": "productivity",
       "names": [
-        "setapp.com"
+        "dl.superlogical.com",
+        "blob.superlogical.com",
+        "pkgs.superlogical.com"
       ]
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "category": "productivity",
+      "names": [
+        "paper.design"
+      ]
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "category": "productivity",
+      "names": [
+        "linear.app"
+      ]
+    },
+    {
+      "id": "istat-menus",
+      "name": "iStat Menus",
+      "category": "productivity",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,istatmenus.app"
+        ]
+      }
+    },
+    {
+      "id": "cleanshot",
+      "name": "CleanShot",
+      "category": "productivity",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,cleanshot.cloud"
+        ]
+      }
+    },
+    {
+      "id": "things",
+      "name": "Things",
+      "category": "productivity",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,culturedcode.com"
+        ]
+      }
+    },
+    {
+      "id": "popclip",
+      "name": "PopClip",
+      "category": "productivity",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,pilotmoon.com",
+          "DOMAIN-SUFFIX,popclip.app"
+        ]
+      }
     }
   ]
 }

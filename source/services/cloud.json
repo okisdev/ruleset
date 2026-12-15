@@ -351,6 +351,14 @@
           "DOMAIN-SUFFIX,psdb.cloud"
         ]
       }
+    },
+    {
+      "id": "cloudflare-mirrors",
+      "name": "Cloudflare Mirrors",
+      "category": "cloud",
+      "names": [
+        "cloudflaremirrors.com"
+      ]
     }
   ]
 }

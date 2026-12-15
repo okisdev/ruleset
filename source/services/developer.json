@@ -419,6 +419,112 @@
           "DOMAIN-SUFFIX,expo.dev"
         ]
       }
+    },
+    {
+      "id": "hashicorp",
+      "name": "HashiCorp",
+      "category": "developer",
+      "lists": {
+        "Registries/Registries.list": [
+          {
+            "note": "releases.hashicorp.com serves the official product binaries and their checksums.",
+            "rules": [
+              "DOMAIN,releases.hashicorp.com"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gode",
+      "name": "Gode",
+      "category": "developer",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,gode.sh"
+        ]
+      }
+    },
+    {
+      "id": "assistant-ui",
+      "name": "assistant-ui",
+      "category": "developer",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,assistant-ui.com",
+          "DOMAIN-SUFFIX,assistant-api.com",
+          "DOMAIN-SUFFIX,assistant-billing.dev",
+          "DOMAIN-SUFFIX,aui.dev",
+          "DOMAIN-SUFFIX,auiusercontent.com"
+        ]
+      }
+    },
+    {
+      "id": "reason-machines",
+      "name": "Reason Machines",
+      "category": "developer",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,reasonmachines.com",
+          "DOMAIN-SUFFIX,reason.bot"
+        ]
+      }
+    },
+    {
+      "id": "boat",
+      "name": "Boat",
+      "category": "developer",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,boat.dev"
+        ]
+      }
+    },
+    {
+      "id": "rupic",
+      "name": "Rupic",
+      "category": "developer",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,rupic.dev"
+        ]
+      }
+    },
+    {
+      "id": "tokens",
+      "name": "Tokens",
+      "category": "developer",
+      "names": [
+        "tokens.ci"
+      ]
+    },
+    {
+      "id": "openwrt",
+      "name": "OpenWrt",
+      "category": "developer",
+      "names": [
+        "openwrt.org"
+      ]
+    },
+    {
+      "id": "braze",
+      "name": "Braze",
+      "category": "developer",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,braze.com"
+        ]
+      }
+    },
+    {
+      "id": "intercom",
+      "name": "Intercom",
+      "category": "developer",
+      "lists": {
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN-SUFFIX,intercom.io"
+        ]
+      }
     }
   ]
 }
