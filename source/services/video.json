@@ -124,6 +124,27 @@
           "DOMAIN-SUFFIX,wasu.tv"
         ]
       }
+    },
+    {
+      "id": "uhdnow",
+      "name": "UHD Now",
+      "category": "video",
+      "lists": {
+        "Library/Direct/Download.list": [
+          "DOMAIN,www.uhdnow.com",
+          "DOMAIN,smart.uhdnow.com",
+          "DOMAIN,speed.uhdnow.com",
+          "DOMAIN-SUFFIX,uhdnow.online"
+        ],
+        "Library/Proxy/AppServices.list": [
+          "DOMAIN,v1.uhdnow.com",
+          "DOMAIN,v1-vod1.uhdnow.com",
+          "DOMAIN,v1-vod2.uhdnow.com"
+        ]
+      },
+      "names": [
+        "uhdnow.com"
+      ]
     }
   ]
 }

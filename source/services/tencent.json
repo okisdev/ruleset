@@ -20,10 +20,14 @@
           "DOMAIN-SUFFIX,tencent.com",
           "DOMAIN-SUFFIX,cdntips.net",
           "DOMAIN-SUFFIX,woa.com"
+        ],
+        "Library/Direct/CDNChina.list": [
+          "DOMAIN-SUFFIX,tcdnos.com"
         ]
       },
       "names": [
-        "ios.crashsight.wetest.net"
+        "ios.crashsight.wetest.net",
+        "rdt.tfogc.com"
       ]
     },
     {

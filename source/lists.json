@@ -729,6 +729,7 @@
           "DOMAIN,openmonitor.alipay-eco.com",
           "DOMAIN,px.ucweb.com",
           "DOMAIN,px.wpk.quark.cn",
+          "DOMAIN,track.lc.quark.cn",
           "DOMAIN,track.uc.cn",
           "DOMAIN,woodpecker.uc.cn",
           "DOMAIN,alivc-aio.cn-hangzhou.log.aliyuncs.com",
@@ -764,6 +765,7 @@
         "rules": [
           "DOMAIN-SUFFIX,dreport.meituan.net",
           "DOMAIN,catfront.dianping.com",
+          "DOMAIN,data-sdk-uuid-log.d.meituan.net",
           "DOMAIN,hermes.jd.com",
           "DOMAIN,mllog.jd.com",
           "DOMAIN,report.meituan.com",
@@ -786,6 +788,13 @@
           "DOMAIN,openrcv.baidu.com",
           "DOMAIN,push.zhanzhang.baidu.com",
           "DOMAIN,sentry.netease.com"
+        ]
+      },
+      {
+        "note": "TalkingData analytics. The SDK also uses this zone for configuration and push delivery.",
+        "rules": [
+          "DOMAIN,me.cpatrk.net",
+          "DOMAIN,tdsdk.cpatrk.net"
         ]
       },
       {
@@ -976,13 +985,6 @@
     "header": [
       "Mainland content hosts keep large objects on the local last mile. ctlcdn.cn and ctadns.cn are China Telecom CDN zones; NetEase Cloud Music streams through names such as m701.music.126.net.ctlcdn.cn.",
       "volcgslb.com and vedcdnlb.com are Volcano Engine CDN zones used by NetEase Cloud Music under names such as music.126.net.volcgslb.com; tcdnos.com carries app and game update downloads."
-    ],
-    "blocks": [
-      {
-        "rules": [
-          "DOMAIN-SUFFIX,tcdnos.com"
-        ]
-      }
     ]
   },
   {
@@ -1072,31 +1074,10 @@
   {
     "path": "Library/Proxy/AppServices.list",
     "title": "App services",
-    "kind": "policy",
+    "kind": "service",
     "policy": "proxy",
     "header": [
-      "Backends that desktop and mobile apps call independently of their main sites. Named so their exit is the profile's proxy policy instead of whatever the catch-all group is switched to."
-    ],
-    "blocks": [
-      {
-        "rules": [
-          "DOMAIN-SUFFIX,braze.com",
-          "DOMAIN-SUFFIX,intercom.io",
-          "DOMAIN-SUFFIX,istatmenus.app",
-          "DOMAIN-SUFFIX,cleanshot.cloud",
-          "DOMAIN-SUFFIX,culturedcode.com",
-          "DOMAIN-SUFFIX,flightyapp.com",
-          "DOMAIN-SUFFIX,nothing.tech",
-          "DOMAIN-SUFFIX,nothingtech.link",
-          "DOMAIN-SUFFIX,ouraring.com",
-          "DOMAIN-SUFFIX,pilotmoon.com",
-          "DOMAIN-SUFFIX,popclip.app",
-          "DOMAIN-SUFFIX,setapp.com",
-          "DOMAIN-SUFFIX,tesla.com",
-          "DOMAIN-SUFFIX,tesla.services",
-          "DOMAIN-SUFFIX,teslamotors.com"
-        ]
-      }
+      "Application backends and international media endpoints that need a proxy even when the profile changes its final policy."
     ]
   },
   {

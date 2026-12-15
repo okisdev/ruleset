@@ -22,7 +22,13 @@
           "DOMAIN-SUFFIX,jdpay.com",
           "DOMAIN-SUFFIX,jddebug.com"
         ]
-      }
+      },
+      "names": [
+        "jvod.300hu.com",
+        "vod.300hu.com",
+        "discover.300hu.com",
+        "img.300hu.com"
+      ]
     },
     {
       "id": "jd-cloud",

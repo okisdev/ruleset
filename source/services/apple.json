@@ -63,11 +63,6 @@
       "name": "iCloud",
       "category": "storage",
       "lists": {
-        "Apple/iCloudContent.list": [
-          "DOMAIN,content.icloud.com",
-          "DOMAIN-SUFFIX,icloud-content.com",
-          "DOMAIN-WILDCARD,p*-content.icloud.com"
-        ],
         "Library/Direct/PrivateRelay.list": [
           "DOMAIN,mask.icloud.com",
           "DOMAIN,mask-api.icloud.com",
@@ -76,11 +71,25 @@
         ],
         "Library/Platforms/Apple.list": [
           "DOMAIN-SUFFIX,icloud.com",
-          "DOMAIN-SUFFIX,icloud-content.com",
           "DOMAIN-SUFFIX,me.com"
         ],
         "Library/Platforms/AppleChina.list": [
           "DOMAIN-SUFFIX,icloud.com.cn"
+        ]
+      }
+    },
+    {
+      "id": "icloud-content",
+      "name": "iCloud Content",
+      "category": "storage",
+      "lists": {
+        "Apple/iCloudContent.list": [
+          "DOMAIN,content.icloud.com",
+          "DOMAIN-SUFFIX,icloud-content.com",
+          "DOMAIN-WILDCARD,p*-content.icloud.com"
+        ],
+        "Library/Platforms/Apple.list": [
+          "DOMAIN-SUFFIX,icloud-content.com"
         ]
       }
     },
@@ -135,6 +144,47 @@
           "DOMAIN,cp4.cloudflare.com"
         ]
       }
+    },
+    {
+      "id": "apple-software-update",
+      "name": "Apple Software Update",
+      "category": "platform",
+      "names": [
+        "updates.cdn-apple.com",
+        "swcdn.apple.com",
+        "swdownload.apple.com",
+        "swdist.apple.com",
+        "mesu.apple.com",
+        "swscan.apple.com"
+      ]
+    },
+    {
+      "id": "app-store",
+      "name": "App Store",
+      "category": "platform",
+      "names": [
+        "iosapps.itunes.apple.com",
+        "apps.apple.com",
+        "appstore.com",
+        "osxapps.itunes.apple.com"
+      ]
+    },
+    {
+      "id": "apple-developer",
+      "name": "Apple Developer",
+      "category": "developer",
+      "names": [
+        "developer.apple.com",
+        "appstoreconnect.apple.com"
+      ]
+    },
+    {
+      "id": "apple-notarization",
+      "name": "Apple Notarization",
+      "category": "developer",
+      "names": [
+        "notary-submissions-prod.s3-accelerate.amazonaws.com"
+      ]
     }
   ]
 }
