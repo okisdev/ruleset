@@ -111,6 +111,80 @@
           "DOMAIN-SUFFIX,ouraring.com"
         ]
       }
+    },
+    {
+      "id": "yuanfudao",
+      "name": "Yuanfudao",
+      "zh": "猿辅导",
+      "category": "lifestyle",
+      "lists": {
+        "Library/Direct/CDNChina.list": [
+          "DOMAIN-SUFFIX,fbcontent.cn"
+        ],
+        "Library/Platforms/China.list": [
+          "DOMAIN-SUFFIX,yuanfudao.com",
+          "DOMAIN-SUFFIX,ybccode.com",
+          "DOMAIN-SUFFIX,zhenguanyu.com"
+        ]
+      }
+    },
+    {
+      "id": "candysign",
+      "name": "CANDYSIGN",
+      "zh": "制糖工厂",
+      "category": "lifestyle",
+      "lists": {
+        "Library/Platforms/China.list": [
+          "DOMAIN-SUFFIX,thecandysign.com"
+        ]
+      }
+    },
+    {
+      "id": "tiantian",
+      "name": "Tiantian Lexue",
+      "zh": "天天乐学",
+      "category": "lifestyle",
+      "lists": {
+        "Library/Platforms/China.list": [
+          "DOMAIN-SUFFIX,6tiantian.com"
+        ]
+      }
+    },
+    {
+      "id": "pep",
+      "name": "People's Education Press",
+      "zh": "人民教育出版社",
+      "category": "lifestyle",
+      "names": [
+        "mypep.cn"
+      ]
+    },
+    {
+      "id": "autohome",
+      "name": "Autohome",
+      "zh": "汽车之家",
+      "category": "lifestyle",
+      "names": [
+        "autohome.com.cn",
+        "autoimg.cn",
+        "athm.cn"
+      ]
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "category": "lifestyle",
+      "names": [
+        "openstreetmap.org"
+      ]
+    },
+    {
+      "id": "met-no",
+      "name": "MET Norway",
+      "category": "lifestyle",
+      "names": [
+        "met.no"
+      ]
     }
   ]
 }

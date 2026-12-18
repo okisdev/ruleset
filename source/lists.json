@@ -337,8 +337,10 @@
           "DOMAIN,httpdns.volcengineapi.com",
           "DOMAIN,httpdns.yunxindns.com",
           "DOMAIN,httpdnsmultiapi.meituan.com",
+          "DOMAIN,httpdnsmultiapivip.meituan.com",
           "DOMAIN,resolve.umeng.com",
           "DOMAIN,resolver.mi.xiaomi.com",
+          "DOMAIN,resolvers-cn.httpdns.aliyuncs.com",
           "DOMAIN,udns.weixin.qq.com"
         ]
       },
@@ -449,15 +451,19 @@
           "DOMAIN-SUFFIX,uyunad.com",
           "DOMAIN-SUFFIX,yfanads.com",
           "DOMAIN,cpro.baidu.com",
+          "DOMAIN,ecmb.bdimg.com",
           "DOMAIN,mobads.baidu.com",
           "DOMAIN,mobads-logs.baidu.com",
           "DOMAIN,open.e.kuaishou.cn",
           "DOMAIN,open.e.kuaishou.com",
           "DOMAIN,open.kuaishouzt.com",
           "DOMAIN,open.kwaizt.com",
+          "DOMAIN,pgdt.gtimg.cn",
+          "DOMAIN,pgdt.ugdtimg.com",
           "DOMAIN,pos.baidu.com",
           "DOMAIN,sdk.e.qq.com",
-          "DOMAIN,sdkquic.e.qq.com"
+          "DOMAIN,sdkquic.e.qq.com",
+          "DOMAIN,sdkreport.e.qq.com"
         ]
       },
       {
@@ -509,6 +515,10 @@
           "DOMAIN-SUFFIX,media.net",
           "DOMAIN-SUFFIX,pbs.yahoo.com",
           "DOMAIN-SUFFIX,yjtag.yahoo.co.jp",
+          "DOMAIN,ad.tencentmusic.com",
+          "DOMAIN,adplatform-drcn.hihonorcdn.com",
+          "DOMAIN,ads-drcn.platform.hihonorcloud.com",
+          "DOMAIN,ads.cup.com.cn",
           "DOMAIN,adtrack.quark.cn",
           "DOMAIN,ads-api.x.com",
           "DOMAIN,alb.reddit.com",
@@ -525,6 +535,8 @@
           "DOMAIN,show.re.taobao.com",
           "DOMAIN,t-dsp.pinduoduo.com",
           "DOMAIN,ta.pinduoduo.com",
+          "DOMAIN,tmead.y.qq.com",
+          "DOMAIN,tracking.ads.honor.com",
           "DOMAIN-WILDCARD,ads-*.xhscdn.com",
           "DOMAIN-WILDCARD,ads*-normal-*.zijieapi.com",
           "DOMAIN,ad.zijieapi.com",
@@ -593,6 +605,7 @@
           "DOMAIN,analytics.adjust.io",
           "DOMAIN,analytics.ahrefs.com",
           "DOMAIN,analytics.chase.com",
+          "DOMAIN,analytics.95516.com",
           "DOMAIN,px.effirst.com",
           "DOMAIN,smetrics.sc.com",
           "DOMAIN,analytics.tiktok.com",
@@ -616,6 +629,7 @@
           "DOMAIN,metrics-fe-na1.hubspot.com",
           "DOMAIN,monorail-edge.shopifysvc.com",
           "DOMAIN,player.stats.live-video.net",
+          "DOMAIN,report.appmetrica.yandex.net",
           "DOMAIN,rum.hlx.page",
           "DOMAIN,snowplow-pixel.tradingview.com",
           "DOMAIN,spade.twitch.tv",
@@ -677,6 +691,7 @@
           "DOMAIN,galileotelemetry.tencent.com",
           "DOMAIN,h.trace.qq.com",
           "DOMAIN,ios.crashsight.wetest.net",
+          "DOMAIN,mobilelog.kugou.com",
           "DOMAIN,nbcollect.kugou.com",
           "DOMAIN,report.idqqimg.com",
           "DOMAIN,report.tv.kohesport.qq.com",
@@ -691,11 +706,14 @@
           "DOMAIN,analytics.oceanengine.com",
           "DOMAIN,apm.volccdn.com",
           "DOMAIN,apmplus.volces.com",
+          "DOMAIN,live-player-log-service.bytedance.com",
           "DOMAIN,log.byteoversea.com",
           "DOMAIN,log.snssdk.com",
+          "DOMAIN,log.zijieapi.com",
           "DOMAIN,log0-misc-hl.amemv.com",
           "DOMAIN,log5-applog-lf.fqnovel.com",
           "DOMAIN,mcs.zijieapi.com",
+          "DOMAIN,mon.snssdk.com",
           "DOMAIN,mon.zijieapi.com",
           "DOMAIN,tobapplog.ctobsnssdk.com",
           "DOMAIN,toblog.ctobsnssdk.com"
@@ -732,8 +750,11 @@
           "DOMAIN,track.lc.quark.cn",
           "DOMAIN,track.uc.cn",
           "DOMAIN,woodpecker.uc.cn",
+          "DOMAIN,admonitor-feedback.cn-hangzhou.log.aliyuncs.com",
+          "DOMAIN,aidevice.cn-hangzhou.log.aliyuncs.com",
           "DOMAIN,alivc-aio.cn-hangzhou.log.aliyuncs.com",
           "DOMAIN,alivc-aio.cn-hangzhou.dualstack.log.aliyuncs.com",
+          "DOMAIN,cainiao-app-logs.cn-zhangjiakou.log.aliyuncs.com",
           "DOMAIN,client-upload.cn-shanghai.log.aliyuncs.com",
           "DOMAIN,impaas-for-client.cn-shanghai.log.aliyuncs.com",
           "DOMAIN,videocloud.cn-hangzhou.log.aliyuncs.com",
@@ -748,6 +769,7 @@
           "DOMAIN-SUFFIX,tracking.miui.com",
           "DOMAIN,apm-rum.inf.miui.com",
           "DOMAIN,stat.youpin.mi.com",
+          "DOMAIN,tracker.ai.xiaomi.com",
           "DOMAIN,tracker.xiaomixiaoai.com"
         ]
       },
@@ -757,7 +779,17 @@
           "DOMAIN-WILDCARD,events-*.op.dbankcloud.cn",
           "DOMAIN-WILDCARD,logservice*.dbankcloud.cn",
           "DOMAIN-WILDCARD,metrics*.data.hicloud.com",
-          "DOMAIN-WILDCARD,metrics*.dt.dbankcloud.cn"
+          "DOMAIN-WILDCARD,metrics*.dt.dbankcloud.cn",
+          "DOMAIN,logservice.hicloud.com"
+        ]
+      },
+      {
+        "note": "Honor metrics, log uploads and APM. The platform and hispace zones also carry remote configuration, push routing and App Market APIs, and grs routes the services, so only the collectors are named.",
+        "rules": [
+          "DOMAIN-WILDCARD,logservice*.dt.hihonorcloud.com",
+          "DOMAIN-WILDCARD,metrics*.dt.hihonorcloud.com",
+          "DOMAIN,apm.yun.hihonor.com",
+          "DOMAIN,tracking-data.platform.hihonorcloud.com"
         ]
       },
       {
@@ -787,6 +819,7 @@
           "DOMAIN,hmma.baidu.com",
           "DOMAIN,openrcv.baidu.com",
           "DOMAIN,push.zhanzhang.baidu.com",
+          "DOMAIN,rlogs.youdao.com",
           "DOMAIN,sentry.netease.com"
         ]
       },
@@ -821,13 +854,16 @@
         ]
       },
       {
-        "note": "Trip.com, ShopBack, ifanr, RongCloud, Shujupie, 360, Yuanfudao's frog logger and Sogou input method reporting. Sogou's keyboard uploads input to its cloud service.",
+        "note": "Trip.com, ShopBack, ifanr, RongCloud, Shujupie, 360, Autohome, Yuanfudao's frog and Sentry loggers and Sogou input method reporting. Sogou's keyboard uploads input to its cloud service.",
         "rules": [
           "DOMAIN-SUFFIX,frog.yuanfudao.com",
+          "DOMAIN,al.autohome.com.cn",
           "DOMAIN,analytics.ifanrusercontent.com",
+          "DOMAIN,applogapi.autohome.com.cn",
           "DOMAIN,c.sayhi.360.cn",
           "DOMAIN,logcollection.ronghub.com",
           "DOMAIN,s.c-ctrip.com",
+          "DOMAIN,sentry-internet.yuanfudao.com",
           "DOMAIN,tracking.shopback.com",
           "DOMAIN,ubt-sgp.trip.com",
           "DOMAIN,umini.shujupie.com",
@@ -878,6 +914,7 @@
           "DOMAIN,crl3.digicert.com",
           "DOMAIN,crl4.digicert.com",
           "DOMAIN,crt.sectigo.com",
+          "DOMAIN,crt.usertrust.com",
           "DOMAIN,ocsp.comodoca.com",
           "DOMAIN,ocsp.digicert.cn",
           "DOMAIN,ocsp.digicert.com",
@@ -1878,7 +1915,7 @@
     "kind": "service",
     "policy": "mainland",
     "header": [
-      "Mainland services without a dedicated file: XGIMI, Coolapk, BOSS Zhipin, ifanr and its MinApp cloud, Cece, GF Securities, DiDi, Tesla China, Ping An 1QianBao, and the Getui, JPush and RongCloud push and messaging SDKs, whose statistics hosts sit in Reject/Telemetry.list. The owners of 300hu.com, dittocdn.com, ndcpp.com, sjxydc.com and i-ttg.net are unidentified; these hosts are classified by their mainland routing."
+      "Mainland services without a dedicated file: Honor, Yuanfudao, CANDYSIGN, Tiantian Lexue, CamScanner, XGIMI, Coolapk, BOSS Zhipin, ifanr and its MinApp cloud, Cece, GF Securities, DiDi, Tesla China, Ping An 1QianBao, and the Getui, JPush and RongCloud push and messaging SDKs, whose statistics hosts sit in Reject/Telemetry.list. The owners of 300hu.com, dittocdn.com, ndcpp.com, sjxydc.com and i-ttg.net are unidentified; these hosts are classified by their mainland routing."
     ],
     "blocks": [
       {

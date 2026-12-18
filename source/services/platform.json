@@ -81,6 +81,42 @@
           "DOMAIN-SUFFIX,nothingtech.link"
         ]
       }
+    },
+    {
+      "id": "honor",
+      "name": "Honor",
+      "zh": "荣耀",
+      "category": "platform",
+      "lists": {
+        "Library/Direct/CDNChina.list": [
+          "DOMAIN-SUFFIX,hihonorcdn.com"
+        ],
+        "Library/Platforms/China.list": [
+          "DOMAIN-SUFFIX,hihonor.com",
+          "DOMAIN-SUFFIX,hihonorcloud.com",
+          "DOMAIN-SUFFIX,honor.com"
+        ]
+      }
+    },
+    {
+      "id": "china-mobile",
+      "name": "China Mobile",
+      "zh": "中国移动",
+      "category": "platform",
+      "names": [
+        "10086.cn",
+        "migu.cn",
+        "cmecloud.cn",
+        "cmcc-cs.cn"
+      ]
+    },
+    {
+      "id": "home-assistant",
+      "name": "Home Assistant",
+      "category": "platform",
+      "names": [
+        "home-assistant.io"
+      ]
     }
   ]
 }

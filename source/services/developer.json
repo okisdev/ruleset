@@ -525,6 +525,22 @@
           "DOMAIN-SUFFIX,intercom.io"
         ]
       }
+    },
+    {
+      "id": "ipify",
+      "name": "ipify",
+      "category": "developer",
+      "names": [
+        "ipify.org"
+      ]
+    },
+    {
+      "id": "shadcn",
+      "name": "shadcn/ui",
+      "category": "developer",
+      "names": [
+        "shadcn.com"
+      ]
     }
   ]
 }
