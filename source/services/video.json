@@ -126,6 +126,17 @@
       }
     },
     {
+      "id": "cibn",
+      "name": "CIBN",
+      "zh": "国广视听",
+      "category": "video",
+      "lists": {
+        "Library/Media/China.list": [
+          "DOMAIN-SUFFIX,cibntv.net"
+        ]
+      }
+    },
+    {
       "id": "uhdnow",
       "name": "UHD Now",
       "category": "video",
@@ -144,6 +155,14 @@
       },
       "names": [
         "uhdnow.com"
+      ]
+    },
+    {
+      "id": "emby",
+      "name": "Emby",
+      "category": "video",
+      "names": [
+        "mb3admin.com"
       ]
     }
   ]

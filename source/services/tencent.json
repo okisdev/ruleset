@@ -47,6 +47,7 @@
           "DOMAIN-SUFFIX,weixin.com",
           "DOMAIN-SUFFIX,weixin.qq.com",
           "DOMAIN-SUFFIX,weixinbridge.com",
+          "DOMAIN-SUFFIX,wxlivecdn.com",
           "DOMAIN-SUFFIX,wxqcloud.qq.com.cn"
         ],
         "Library/Platforms/Tencent.list": [
@@ -133,6 +134,7 @@
           "DOMAIN-SUFFIX,qcloud.com",
           "DOMAIN-SUFFIX,qlivecdn.com",
           "DOMAIN-SUFFIX,tencent-cloud.net",
+          "DOMAIN-SUFFIX,tencentcos.cn",
           "DOMAIN-SUFFIX,tencentcs.com",
           "DOMAIN-SUFFIX,tliveapp.com",
           "DOMAIN-SUFFIX,tlivecdn.com",

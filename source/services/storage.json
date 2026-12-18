@@ -57,6 +57,17 @@
           "DOMAIN-SUFFIX,wenshushu.cn"
         ]
       }
+    },
+    {
+      "id": "synology",
+      "name": "Synology",
+      "zh": "群晖",
+      "category": "storage",
+      "names": [
+        "synology.com",
+        "synologydownload.com",
+        "synologyupdate.com"
+      ]
     }
   ]
 }

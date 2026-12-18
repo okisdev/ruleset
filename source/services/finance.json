@@ -307,7 +307,10 @@
       "subcategory": "bank",
       "region": "hk",
       "routes": [
-        "DOMAIN-SUFFIX,za.group"
+        "DOMAIN-SUFFIX,za.group",
+        "DOMAIN-SUFFIX,zainvest.group",
+        "DOMAIN-SUFFIX,zajourney.com",
+        "DOMAIN-SUFFIX,zaticdn.com"
       ]
     },
     {
@@ -513,6 +516,17 @@
       "region": "cn",
       "routes": [
         "DOMAIN-SUFFIX,mybank.cn"
+      ]
+    },
+    {
+      "id": "dongguan-bank",
+      "name": "Bank of Dongguan",
+      "zh": "东莞银行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,dongguanbank.cn"
       ]
     },
     {

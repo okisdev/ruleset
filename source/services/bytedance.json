@@ -103,6 +103,9 @@
       "zh": "西瓜视频",
       "category": "video",
       "lists": {
+        "Library/Direct/CDNChina.list": [
+          "DOMAIN-SUFFIX,bdxiguavod.com"
+        ],
         "Library/Platforms/ByteDance.list": [
           "DOMAIN-SUFFIX,bdxiguastatic.com",
           "DOMAIN-SUFFIX,ixigua.com"
@@ -239,6 +242,17 @@
           "DOMAIN-SUFFIX,fqnovel.com",
           "DOMAIN-SUFFIX,fqnovelpic.com",
           "DOMAIN-SUFFIX,qznovelvod.com"
+        ]
+      }
+    },
+    {
+      "id": "dongchedi",
+      "name": "Dongchedi",
+      "zh": "懂车帝",
+      "category": "lifestyle",
+      "lists": {
+        "Library/Direct/CDNChina.list": [
+          "DOMAIN-SUFFIX,dcarvod.com"
         ]
       }
     }
