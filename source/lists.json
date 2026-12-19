@@ -1287,10 +1287,21 @@
     "path": "Library/Social/WeChat.list",
     "title": "WeChat",
     "kind": "service",
+    "policy": "proxy",
+    "sni": true,
+    "header": [
+      "The international WeChat product. Must precede Social/Weixin.list, whose wechat.com suffix would otherwise keep these direct.",
+      "WeChat International accounts signal through Singapore Tencent Cloud hosts (sglong, sgshort, sgminorshort, sgreport, sgquic, paydns, dl.wechat.com) whose non-CN2 address pools (101.32.*, 161.120.*, 43.156.*) suffer 20-50% packet loss over mainland China Telecom direct. Media CDN hosts (*.cdn.wechat.com, mmhead.*.wechat.com) resolve to mainland edges and stay in Social/Weixin.list."
+    ]
+  },
+  {
+    "path": "Library/Social/Weixin.list",
+    "title": "Weixin",
+    "kind": "service",
     "policy": "mainland",
     "sni": true,
     "header": [
-      "The messenger subset can be steered without the rest of Tencent. The image hosts under qpic.cn and qlogo.cn and the mini program hosts under wxqcloud.qq.com.cn would otherwise depend on DOMAIN-SUFFIX,cn, which a client that dials by address with an SNI never meets."
+      "Mainland Weixin and shared mainland CDN edges. Must follow Social/WeChat.list so international signaling takes a proxy while mainland edges (*.cdn.wechat.com, weixin.qq.com) stay direct. The image hosts under qpic.cn and qlogo.cn and the mini program hosts under wxqcloud.qq.com.cn would otherwise depend on DOMAIN-SUFFIX,cn, which a client that dials by address with an SNI never meets."
     ]
   },
   {

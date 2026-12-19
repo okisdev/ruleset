@@ -73,5 +73,9 @@
   {"host": "slackb.com", "reason": "Slack links and client connectivity"},
   {"host": "puds.ucweb.com", "reason": "UC Browser and Quark upgrades and U4 WebView kernel downloads"},
   {"host": "ucus.ucweb.com", "reason": "UC update service for UC Browser, Quark and apps embedding the UC SDK"},
-  {"host": "app.posthog.com", "reason": "PostHog dashboard, API and the legacy /decide feature flag endpoint; ingestion is i.posthog.com"}
+  {"host": "app.posthog.com", "reason": "PostHog dashboard, API and the legacy /decide feature flag endpoint; ingestion is i.posthog.com"},
+  {"host": "sglong.wechat.com", "list": "Library/Social/WeChat.list", "reason": "WeChat International Singapore long-link; direct mainland telecom drops 20-50% to non-CN2 SG pools"},
+  {"host": "sgminorshort.wechat.com", "list": "Library/Social/WeChat.list", "reason": "WeChat International Singapore signaling; direct mainland telecom drops 50% and stalls launch"},
+  {"host": "c2c.cdn.wechat.com", "list": "Library/Social/Weixin.list", "reason": "WeChat media CDN resolves to mainland telecom edges and must stay direct"},
+  {"host": "long.weixin.qq.com", "list": "Library/Social/Weixin.list", "reason": "Mainland Weixin long-link stays direct"}
 ]
