@@ -33,6 +33,16 @@
         "DOMAIN-SUFFIX,orangebank.com.cn",
         "DOMAIN-SUFFIX,sdb.com.cn"
       ]
+    },
+    {
+      "id": "ping-an-bank",
+      "name": "Ping An Bank",
+      "zh": "平安银行",
+      "zhHant": "平安銀行",
+      "category": "finance",
+      "names": [
+        "bank.pingan.com"
+      ]
     }
   ]
 }

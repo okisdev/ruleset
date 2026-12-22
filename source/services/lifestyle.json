@@ -706,6 +706,23 @@
       "zh": "中国体育彩票",
       "zhHant": "中國體育彩票",
       "category": "lifestyle"
+    },
+    {
+      "id": "xunlong-shipping",
+      "name": "Xunlong Shipping",
+      "zh": "迅隆船务",
+      "zhHant": "迅隆船務",
+      "category": "lifestyle"
+    },
+    {
+      "id": "yuetong-card",
+      "name": "Yuetong Card",
+      "zh": "粤通卡",
+      "zhHant": "粵通卡",
+      "category": "lifestyle",
+      "names": [
+        "96533.com"
+      ]
     }
   ]
 }
