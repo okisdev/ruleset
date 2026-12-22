@@ -28,3 +28,7 @@ export function validation() {
   }
   return { fail, keys, finish };
 }
+
+export function isOfficialSource(value) {
+  return typeof value === 'string' && URL.canParse(value) && new URL(value).protocol === 'https:';
+}

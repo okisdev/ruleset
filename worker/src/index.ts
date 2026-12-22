@@ -21,6 +21,7 @@ function contentType(path: string): string {
   if (path.endsWith('.yaml')) return 'text/yaml; charset=utf-8';
   if (path.endsWith('.json')) return 'application/json; charset=utf-8';
   if (path.endsWith('.svg')) return 'image/svg+xml';
+  if (path.endsWith('.png')) return 'image/png';
   if (path.endsWith('.vcf')) return 'text/vcard; charset=utf-8';
   return 'application/octet-stream';
 }

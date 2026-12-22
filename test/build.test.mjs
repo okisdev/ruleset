@@ -296,7 +296,7 @@ function regionFixture() {
     writeFileSync(join(directory, 'services/finance.json'), JSON.stringify({ services: named }));
     writeFileSync(join(directory, 'protected.json'), '[]');
     writeFileSync(join(directory, 'merchants.json'), JSON.stringify({ types: [], brands: {} }));
-    writeFileSync(join(directory, 'icons/shared.json'), '{}');
+    for (const file of ['shared', 'sources']) writeFileSync(join(directory, `icons/${file}.json`), '{}');
     return buildArtifacts(loadSource(directory));
   }
   return { lists, services, build };

@@ -27,6 +27,13 @@ function broken(path, change) {
   } else writeFileSync(file, change);
   return () => loadSource(directory);
 }
+function pngOf(side) {
+  const png = Buffer.alloc(24);
+  Buffer.from('89504e470d0a1a0a', 'hex').copy(png);
+  png.writeUInt32BE(side, 16);
+  png.writeUInt32BE(side, 20);
+  return png;
+}
 const phone = (number, rest = {}) => ({ number, use: ['support'], source: 'https://example.com/', checked: '2026-12-22', ...rest });
 
 test('the service catalog keeps its shape and lists only services with a domain', () => {
@@ -69,6 +76,13 @@ test('a brand never borrows the icon of its owner', () => {
   assert.equal(brands.find(({ id }) => id === 'hang-seng').icon, undefined);
 });
 
+test('a png icon is published byte for byte', () => {
+  const { brands } = JSON.parse(files.get('catalog/brands.json'));
+  const { icon } = brands.find(({ id }) => id === 'keeta');
+  assert.equal(icon, 'icons/keeta.png');
+  assert.deepEqual(files.get(icon), readFileSync(join(source, icon)));
+});
+
 test('mainland numbers are dialled both ways and Hong Kong numbers only in full', () => {
   assert.deepEqual(callerNumbers({ region: 'cn', number: '95588' }), ['95588', '+8695588']);
   assert.deepEqual(callerNumbers({ region: 'cn', number: '02153395288' }), ['02153395288', '+862153395288']);
@@ -100,6 +114,10 @@ for (const [name, path, change, message] of [
   ['an alias of two brands', 'merchants.json', (value) => { value.brands.ikea.aliases = ['luckin']; }, /luckin already belongs to|already belongs to ikea/],
   ['a scripted icon', 'icons/icbc.svg', '<svg viewBox="0 0 1 1"><script>1</script></svg>', /not allowed/],
   ['an icon that loads a file', 'icons/icbc.svg', '<svg viewBox="0 0 1 1"><use href="https://example.com/a.svg#a"/></svg>', /not allowed/],
+  ['a png that is something else', 'icons/keeta.png', '<svg/>', /must be a png/],
+  ['an oversized png', 'icons/keeta.png', pngOf(512), /at most 256 pixels/],
+  ['a png without a source', 'icons/sources.json', (value) => { delete value.keeta; }, /keeta needs an https source/],
+  ['a source of no png', 'icons/sources.json', (value) => { value.icbc = 'https://example.com/'; }, /icbc has no png/],
   ['a service nothing identifies', 'services/lifestyle.json', (value) => { value.services.push({ id: 'ghost', name: 'Ghost', zh: 'Ghost', zhHant: 'Ghost', category: 'lifestyle' }); }, /ghost: needs a domain/],
 ]) {
   test(`rejects ${name}`, () => assert.throws(broken(path, change), message));
