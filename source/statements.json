@@ -1,0 +1,421 @@
+{
+  "agoda": [
+    "^Agoda"
+  ],
+  "airbnb": [
+    "^AIRBNB"
+  ],
+  "alittle-tea": [
+    "^1点点"
+  ],
+  "aliyun": [
+    "^阿里云(?!盘)"
+  ],
+  "amap": [
+    "高德打车",
+    "^高德信息技术",
+    "高德云信",
+    "^AMAP"
+  ],
+  "amazon": [
+    "^AMAZON\\b"
+  ],
+  "app-store": [
+    "^App ?Store\\b",
+    "^APPLE\\.COM/BILL",
+    "^Apple Services"
+  ],
+  "apple": [
+    "苹果电子产品",
+    "^APPLE( STORE|\\.COM/(?!BILL)|$)",
+    "^Apple Store官方"
+  ],
+  "blue-bottle-coffee": [
+    "^BLUE BOTTLE"
+  ],
+  "cainiao": [
+    "^菜鸟",
+    "杭州菜鸟"
+  ],
+  "cathay-pacific": [
+    "CATHAY PA"
+  ],
+  "china-mobile": [
+    "^中国移动(?!香港)"
+  ],
+  "china-mobile-hk": [
+    "^CHINA MOBILE (HK|HONG KONG)",
+    "^CMHK"
+  ],
+  "china-railway": [
+    "12306",
+    "^中国铁路网络"
+  ],
+  "china-southern-power-grid": [
+    "^广东电网",
+    "^南方电网"
+  ],
+  "china-sports-lottery": [
+    "^中国体育彩票"
+  ],
+  "china-telecom": [
+    "^中国电信"
+  ],
+  "china-unicom": [
+    "^中国联通",
+    "^中国联合网络通信",
+    "^CHINA UNICOM"
+  ],
+  "circle-k": [
+    "^CIRCLE K"
+  ],
+  "cloudflare": [
+    "^CLOUDFLARE(?! (MIRRORS|镜像|鏡像))"
+  ],
+  "clp-power": [
+    "^CLP POWER"
+  ],
+  "cmlink": [
+    "^CMLINK"
+  ],
+  "cotti-coffee": [
+    "^库迪",
+    "^COTTI ?COFFEE"
+  ],
+  "cu": [
+    "^BGF ?RETAIL"
+  ],
+  "cursor": [
+    "^CURSOR\\b"
+  ],
+  "damai": [
+    "^大麦",
+    "北京大麦文化"
+  ],
+  "dewu": [
+    "^(上海)?得物",
+    "^DE ?WU ?\\(HK\\)"
+  ],
+  "didi": [
+    "^滴滴(?!加油|代驾)",
+    "^DiDi \\(HK\\)",
+    "^DI ?DI (CHU ?XING|TAXI)",
+    "天津快智科技"
+  ],
+  "don-don-donki": [
+    "^DON DON DONKI"
+  ],
+  "dongguan-tong": [
+    "东莞通"
+  ],
+  "doordash": [
+    "^(BT\\*)?(DD \\*)?DOORDASH"
+  ],
+  "douyin-shop": [
+    "^抖音电商",
+    "格物致品",
+    "^抖店平台",
+    "^抖音小店",
+    "^Douyin E-commerce"
+  ],
+  "eleme": [
+    "^淘宝闪购",
+    "^饿了么",
+    "拉扎斯"
+  ],
+  "emart24": [
+    "^E-?MART ?24"
+  ],
+  "familymart": [
+    "^全家FamilyMart",
+    "FAMILY ?MART"
+  ],
+  "foodpanda": [
+    "^FOOD ?PANDA"
+  ],
+  "freshippo": [
+    "盒马"
+  ],
+  "goofish": [
+    "^闲鱼",
+    "杭州闲鱼"
+  ],
+  "google": [
+    "^GOOGLE$"
+  ],
+  "grab": [
+    "^Grab\\b"
+  ],
+  "gs25": [
+    "^GS25"
+  ],
+  "haidilao": [
+    "^海底捞"
+  ],
+  "hellobike": [
+    "^哈啰"
+  ],
+  "heytea": [
+    "^(App|香港)?喜茶",
+    "^HEYTEA"
+  ],
+  "hive-box": [
+    "^丰巢",
+    "深圳市丰巢"
+  ],
+  "hk-express": [
+    "^HK ?EXPRESS"
+  ],
+  "hong-kong-airlines": [
+    "^Hong Kong Airlines"
+  ],
+  "hopegoo": [
+    "^HOPEGOO"
+  ],
+  "ikea": [
+    "宜家(家居|电子商务|$)",
+    "^IKEA"
+  ],
+  "in-n-out": [
+    "^IN-N-OUT"
+  ],
+  "jd": [
+    "京东自营",
+    "京东旗舰店",
+    "京东官方",
+    "^京东(?!云)",
+    "京东商城",
+    "^网银国际购",
+    "JINGDONG",
+    "^JD\\b(?! CLOUD)",
+    "^江苏京东"
+  ],
+  "jie-parking": [
+    "^捷停车",
+    "顺易通信息科技"
+  ],
+  "joytel": [
+    "^JOYTEL"
+  ],
+  "keeta": [
+    "^Kangaroo Limited",
+    "^KEETA"
+  ],
+  "kfc": [
+    "^肯德基",
+    "^KFC\\b"
+  ],
+  "kmb": [
+    "^THE KOWLOON MOTOR BUS"
+  ],
+  "kuaidian": [
+    "^快电",
+    "嘉裕大数据"
+  ],
+  "lawson": [
+    "罗森",
+    "^LAWSON"
+  ],
+  "lime": [
+    "^LIME\\*"
+  ],
+  "lotte-duty-free": [
+    "^LOTTE DUTY FREE"
+  ],
+  "luckin-coffee": [
+    "^瑞幸",
+    "^luckin"
+  ],
+  "lyft": [
+    "^LYFT\\b"
+  ],
+  "mcdonalds": [
+    "^(?!.*美团).*麦当劳",
+    "金拱门",
+    "^MC ?DONALD"
+  ],
+  "meituan": [
+    "^数字人民币随用随充 美团",
+    "^美团",
+    "三快在线",
+    "钱袋宝",
+    "^MEI ?TUAN"
+  ],
+  "meiyijia": [
+    "美宜佳"
+  ],
+  "mixue": [
+    "^蜜雪冰城"
+  ],
+  "mtr": [
+    "^MTR\\b"
+  ],
+  "muji": [
+    "^无印良品",
+    "^MUJI"
+  ],
+  "netease-music": [
+    "^网易云音乐"
+  ],
+  "netflix": [
+    "^NETFLIX"
+  ],
+  "octopus": [
+    "^OCTOPUS",
+    "^OCL\\* OCTOPUS",
+    "^FPS QR OCTOPUS",
+    "Octopus Cards Limited"
+  ],
+  "ole": [
+    "^Ole'?精品超市"
+  ],
+  "oura": [
+    "^OURARING",
+    "^Oura$"
+  ],
+  "pinduoduo": [
+    "^拼多多",
+    "^PINDUODUO"
+  ],
+  "ping-an": [
+    "平安财产保险",
+    "^平安保险",
+    "^平安产险"
+  ],
+  "rainbow": [
+    "TIANHONG SHOPPING"
+  ],
+  "rentsmart": [
+    "RENTSMART"
+  ],
+  "safeway": [
+    "^SAFEWAY"
+  ],
+  "saizeriya": [
+    "萨莉亚",
+    "^SAIZERIYA"
+  ],
+  "sams-club": [
+    "山姆(会员|超市)"
+  ],
+  "seven-eleven": [
+    "^7-? ?ELEVEN",
+    "^SEVEN-? ?ELEVEN",
+    "^KOREA SEVEN",
+    "赛壹便利"
+  ],
+  "sf-express": [
+    "^顺丰",
+    "深圳市顺丰"
+  ],
+  "shenzhen-gas": [
+    "^深圳燃气"
+  ],
+  "shenzhen-tong": [
+    "^深圳通",
+    "深圳市深圳通"
+  ],
+  "star-charge": [
+    "^星星充电",
+    "^万帮"
+  ],
+  "starbucks": [
+    "星巴克",
+    "^STARBUCKS"
+  ],
+  "stripe": [
+    "^Stripe Inc"
+  ],
+  "sushiro": [
+    "寿司郎",
+    "^SUSHIRO"
+  ],
+  "taobao": [
+    "^淘宝平台",
+    "^淘宝$",
+    "^TAOBAO"
+  ],
+  "target": [
+    "^TARGET\\b"
+  ],
+  "teld": [
+    "^特来电"
+  ],
+  "tesla": [
+    "特斯拉",
+    "^Tesla"
+  ],
+  "tmall": [
+    "^天猫(超市|国际|$)",
+    "浙江天猫"
+  ],
+  "tmoney": [
+    "^주식회사 티머니"
+  ],
+  "trader-joes": [
+    "^TRADER JOE"
+  ],
+  "trip": [
+    "携程",
+    "TRIP\\.COM",
+    "^CTRIP",
+    "上海赫程国际",
+    "上海华程西南"
+  ],
+  "uber": [
+    "^UBER\\b(?! ?\\*? ?EATS)"
+  ],
+  "uber-eats": [
+    "^UBER ?\\*? ?EATS"
+  ],
+  "united-airlines": [
+    "^UNITED AIRLINES"
+  ],
+  "vercel": [
+    "^VERCEL"
+  ],
+  "walmart": [
+    "^沃尔玛",
+    "^WAL-?MART"
+  ],
+  "whole-foods": [
+    "^WHOLEFDS",
+    "^WHOLE ?FOODS"
+  ],
+  "x": [
+    "^X CORP"
+  ],
+  "xiaohongshu": [
+    "^小红书",
+    "^行吟信息"
+  ],
+  "xiaoju-charging": [
+    "^小桔(充电|新能源)"
+  ],
+  "xindiantu": [
+    "^新电途"
+  ],
+  "xpeng": [
+    "^小鹏充电"
+  ],
+  "xunlong-shipping": [
+    "^迅隆船务"
+  ],
+  "youku": [
+    "^优酷"
+  ],
+  "youtube": [
+    "^GOOGLE \\*YOUTUBE"
+  ],
+  "yuetong-card": [
+    "ETC通行费",
+    "^粤通卡",
+    "联合电子服务"
+  ],
+  "zhongan": [
+    "^众安(?!银行)"
+  ],
+  "ziroom": [
+    "自如(生活信息|$)"
+  ]
+}
