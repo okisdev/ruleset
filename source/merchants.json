@@ -773,6 +773,9 @@
       "type": "insurance",
       "about": "保险、银行和金融服务"
     },
+    "ping-an-bank": {
+      "type": "bank"
+    },
     "plasma": {
       "type": "bank"
     },
@@ -846,6 +849,10 @@
     "shenzhen-tong": {
       "type": "public-transport",
       "about": "深圳交通卡"
+    },
+    "sim": {
+      "type": "credit",
+      "about": "香港信用卡"
     },
     "standard-chartered-hk": {
       "type": "bank"
@@ -993,6 +1000,10 @@
       "type": "automaker",
       "about": "电动车和充电网络"
     },
+    "xunlong-shipping": {
+      "type": "public-transport",
+      "about": "深圳往返香港和澳门的渡轮"
+    },
     "youku": {
       "type": "streaming",
       "about": "视频会员"
@@ -1000,6 +1011,10 @@
     "youtube": {
       "type": "streaming",
       "about": "视频和流媒体会员"
+    },
+    "yuetong-card": {
+      "type": "parking",
+      "about": "广东的 ETC 通行卡"
     },
     "za-bank": {
       "type": "bank"

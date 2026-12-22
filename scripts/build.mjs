@@ -17,7 +17,7 @@ function build(check) {
   if (check) {
     const stale = [...files.keys()].filter((path) => {
       const file = join(dist, path);
-      return !existsSync(file) || readFileSync(file, 'utf8') !== files.get(path);
+      return !existsSync(file) || !readFileSync(file).equals(Buffer.from(files.get(path)));
     });
     for (const path of [...stale, ...strays]) console.error(`out of date: dist/${path}`);
     if (stale.length + strays.length) throw new Error('Rebuild dist/ with node scripts/build.mjs.');

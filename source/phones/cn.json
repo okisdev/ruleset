@@ -416,5 +416,25 @@
       "source": "https://www.10086.cn/support/service/channel/10086/",
       "checked": "2026-12-22"
     }
+  ],
+  "xunlong-shipping": [
+    {
+      "number": "4008831872",
+      "use": [
+        "support"
+      ],
+      "source": "https://web.cmskchp.com/about?code=GSJS",
+      "checked": "2026-12-22"
+    }
+  ],
+  "yuetong-card": [
+    {
+      "number": "96533",
+      "use": [
+        "support"
+      ],
+      "source": "https://iservice.96533.com/",
+      "checked": "2026-12-22"
+    }
   ]
 }

@@ -48,7 +48,7 @@ Each kind of brand data has its own path and refers to services by `id`. Names, 
 
 `merchants.json` declares merchant `types` and maps service IDs under `brands` to a `type`, an optional `about` line in Chinese and optional `aliases`. An alias is a public name of the brand other than its three names and belongs to one service. Never add a person, a private landlord or a name known only from someone's own payments.
 
-`icons/<id>.svg` holds the official vector logo of a service or an owner. Name it `<id>.mono.svg` when it has one color and should take the text color. Icons cannot contain scripts, embedded images or outside references. `icons/shared.json` maps a service ID to the ID whose icon it uses. An owner's icon does not apply to its services unless they are listed there.
+`icons/<id>.svg` holds the official vector logo of a service or an owner. Name it `<id>.mono.svg` when it has one color and should take the text color. An SVG cannot contain scripts, embedded images or outside references. Use `<id>.png` only when the brand offers no usable vector, at most 256 pixels on each side, and record the official page it came from in `icons/sources.json`. Check that the page belongs to the brand, because unrelated companies share names. `icons/shared.json` maps a service ID to the ID whose icon it uses. An owner's icon does not apply to its services unless they are listed there.
 
 ## Protected hosts
 

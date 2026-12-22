@@ -713,6 +713,16 @@
       "names": [
         "primecredit.com"
       ]
+    },
+    {
+      "id": "sim",
+      "name": "sim",
+      "zh": "sim",
+      "zhHant": "sim",
+      "category": "finance",
+      "names": [
+        "thesim.com"
+      ]
     }
   ]
 }
