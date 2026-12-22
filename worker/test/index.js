@@ -26,6 +26,7 @@ for (const [path, mime] of [
   ['catalog/services.json', 'application/json'],
   ['protected.json', 'application/json'],
   ['manifest.json', 'application/json'],
+  ['contacts/hk.vcf', 'text/vcard'],
 ]) {
   test(`serves ${path} with GET and HEAD`, async () => {
     const route = `/latest/${path}`;
@@ -92,4 +93,11 @@ test('rejects other methods before fetching assets', async () => {
     assert.equal(response.headers.get('Access-Control-Allow-Origin'), '*');
   }
   assert.deepEqual(binding.calls, []);
+});
+
+test('serves icons as images that cannot run anything', async () => {
+  const response = await worker.fetch(new Request(origin + '/latest/icons/icbc.svg'), { ASSETS: assets({ '/latest/icons/icbc.svg': '<svg/>' }) });
+  assert.equal(response.headers.get('Content-Type'), 'image/svg+xml');
+  assert.match(response.headers.get('Content-Security-Policy'), /^default-src 'none'/);
+  assert.equal(response.headers.get('X-Content-Type-Options'), 'nosniff');
 });
