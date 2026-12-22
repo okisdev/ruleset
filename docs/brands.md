@@ -8,11 +8,13 @@ Append each path to the published base URL. [Published rulesets](../README.md#pu
 
 - `types` contains the merchant types, each with an `id` and a name in every language.
 - `owners` contains the owners from the service catalog, with an `icon` when one exists.
-- `brands` contains every service with its catalog fields and an optional `type`, `about`, `aliases`, `icon` and `phones`. `domains` is empty for a brand without one.
+- `brands` contains every service with its catalog fields and an optional `type`, `about`, `aliases`, `statements`, `icon` and `phones`. `domains` is empty for a brand without one.
 
 An `icon` is a path relative to the base URL. A path ending in `.mono.svg` is a single color mark to draw in the text color. A path ending in `.png` is a bitmap, usually an app icon with its own background. Use the path as it is, because the extension varies. When a brand has no icon, show a generic one for its `type`.
 
 `name` is English, `zh` is Simplified Chinese and `zhHant` is Traditional Chinese. All three are always present. They repeat the name a brand uses when it has no Chinese one.
+
+`statements` holds regular expressions for how bank and card statements write the brand. Match each with the `i` and `u` flags against the merchant on the statement. When none matches, compare the merchant with the names and aliases.
 
 Each phone has a `region`, a national `number`, its `use`, the `source` that publishes it and the date it was `checked`.
 

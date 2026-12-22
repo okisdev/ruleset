@@ -83,6 +83,19 @@ test('a png icon is published byte for byte', () => {
   assert.deepEqual(files.get(icon), readFileSync(join(source, icon)));
 });
 
+test('a statement line leads to one brand', () => {
+  const { brands } = JSON.parse(files.get('catalog/brands.json'));
+  const read = (line) => brands
+    .filter(({ statements = [] }) => statements.some((pattern) => new RegExp(pattern, 'iu').test(line)))
+    .map(({ id }) => id);
+  assert.deepEqual(read('Kangaroo Limited'), ['keeta']);
+  assert.deepEqual(read('UBER *EATS'), ['uber-eats']);
+  assert.deepEqual(read('uber *trip'), ['uber']);
+  assert.deepEqual(read('APPLE.COM/BILL'), ['app-store']);
+  assert.deepEqual(read('美团App麦当劳麦乐送'), ['meituan']);
+  assert.deepEqual(read('Kangaroo Cafe'), []);
+});
+
 test('mainland numbers are dialled both ways and Hong Kong numbers only in full', () => {
   assert.deepEqual(callerNumbers({ region: 'cn', number: '95588' }), ['95588', '+8695588']);
   assert.deepEqual(callerNumbers({ region: 'cn', number: '02153395288' }), ['02153395288', '+862153395288']);
@@ -118,6 +131,10 @@ for (const [name, path, change, message] of [
   ['an oversized png', 'icons/keeta.png', pngOf(512), /at most 256 pixels/],
   ['a png without a source', 'icons/sources.json', (value) => { delete value.keeta; }, /keeta needs an https source/],
   ['a source of no png', 'icons/sources.json', (value) => { value.icbc = 'https://example.com/'; }, /icbc has no png/],
+  ['statements of an unknown id', 'statements.json', (value) => { value.nobody = ['^NOBODY']; }, /no service is called nobody/],
+  ['a broken pattern', 'statements.json', (value) => { value.ikea = ['^IKEA(']; }, /not a regular expression/],
+  ['a pattern that matches anything', 'statements.json', (value) => { value.ikea = ['IKEA|']; }, /matches anything/],
+  ['a pattern that takes the name of another brand', 'statements.json', (value) => { value.uber = ['^UBER']; }, /a name of uber-eats/],
   ['a service nothing identifies', 'services/lifestyle.json', (value) => { value.services.push({ id: 'ghost', name: 'Ghost', zh: 'Ghost', zhHant: 'Ghost', category: 'lifestyle' }); }, /ghost: needs a domain/],
 ]) {
   test(`rejects ${name}`, () => assert.throws(broken(path, change), message));
