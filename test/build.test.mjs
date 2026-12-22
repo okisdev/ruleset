@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, before, test } from 'node:test';
@@ -18,6 +18,7 @@ const json = (path) => JSON.parse(readFileSync(path, 'utf8'));
 
 before(() => {
   for (const dir of ['source', 'scripts', 'src']) cpSync(join(root, dir), join(fixture, dir), { recursive: true });
+  symlinkSync(join(root, 'node_modules'), join(fixture, 'node_modules'));
   execFileSync(process.execPath, ['scripts/build.mjs'], { cwd: fixture });
 });
 after(() => rmSync(fixture, { recursive: true, force: true }));
@@ -219,7 +220,7 @@ for (const target of ['surge', 'mihomo']) {
 
 test('catalog separates Viu and ViuTV under PCCW and leaves multi-market services unpinned', () => {
   const { owners, services } = json(join(dist, 'catalog/services.json'));
-  assert.deepEqual(owners.find(({ id }) => id === 'pccw'), { id: 'pccw', name: 'PCCW' });
+  assert.deepEqual(owners.find(({ id }) => id === 'pccw'), { id: 'pccw', name: 'PCCW', zh: '电讯盈科' });
   assert.deepEqual(services.find(({ id }) => id === 'viu'), {
     id: 'viu', name: 'Viu', owner: 'pccw', category: 'video', domains: ['viu.com'],
   });
@@ -276,7 +277,7 @@ test('an unsupported rule type or target has no silent fallback', () => {
 
 function regionFixture() {
   const directory = mkdtempSync(join(fixture, 'region-'));
-  mkdirSync(join(directory, 'services'));
+  for (const name of ['services', 'phones', 'icons']) mkdirSync(join(directory, name));
   const lists = [
     { path: 'Shared.list', title: 'Shared', kind: 'service', policy: 'direct', header: [] },
     { path: 'Bank.list', title: 'Banks', kind: 'region', subcategory: 'bank', zh: '银行', header: ['Bank routing.'] },
@@ -291,8 +292,11 @@ function regionFixture() {
   ];
   function build() {
     writeFileSync(join(directory, 'lists.json'), JSON.stringify(lists));
-    writeFileSync(join(directory, 'services/finance.json'), JSON.stringify({ services }));
+    const named = services.map((service) => ({ zh: service.name, zhHant: service.name, ...service }));
+    writeFileSync(join(directory, 'services/finance.json'), JSON.stringify({ services: named }));
     writeFileSync(join(directory, 'protected.json'), '[]');
+    writeFileSync(join(directory, 'merchants.json'), JSON.stringify({ types: [], brands: {} }));
+    writeFileSync(join(directory, 'icons/shared.json'), '{}');
     return buildArtifacts(loadSource(directory));
   }
   return { lists, services, build };

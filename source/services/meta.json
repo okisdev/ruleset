@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "meta",
-    "name": "Meta"
+    "name": "Meta",
+    "zh": "Meta",
+    "zhHant": "Meta"
   },
   "services": [
     {
       "id": "meta",
       "name": "Meta",
+      "zh": "Meta",
+      "zhHant": "Meta",
       "category": "platform",
       "lists": {
         "Library/Platforms/Meta.list": [
@@ -19,6 +23,8 @@
     {
       "id": "facebook",
       "name": "Facebook",
+      "zh": "Facebook",
+      "zhHant": "Facebook",
       "category": "social",
       "lists": {
         "Library/Social/Facebook.list": [
@@ -36,6 +42,8 @@
     {
       "id": "instagram",
       "name": "Instagram",
+      "zh": "Instagram",
+      "zhHant": "Instagram",
       "category": "social",
       "lists": {
         "Library/Social/Instagram.list": [
@@ -48,6 +56,8 @@
     {
       "id": "whatsapp",
       "name": "WhatsApp",
+      "zh": "WhatsApp",
+      "zhHant": "WhatsApp",
       "category": "social",
       "lists": {
         "Library/Social/WhatsApp.list": [
@@ -60,6 +70,8 @@
     {
       "id": "messenger",
       "name": "Messenger",
+      "zh": "Messenger",
+      "zhHant": "Messenger",
       "category": "social",
       "lists": {
         "Library/Platforms/Meta.list": [
@@ -70,6 +82,8 @@
     {
       "id": "threads",
       "name": "Threads",
+      "zh": "Threads",
+      "zhHant": "Threads",
       "category": "social",
       "lists": {
         "Library/Platforms/Meta.list": [
@@ -83,6 +97,8 @@
     {
       "id": "react-native",
       "name": "React Native",
+      "zh": "React Native",
+      "zhHant": "React Native",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -101,6 +117,8 @@
     {
       "id": "meta-ai",
       "name": "Meta AI",
+      "zh": "Meta AI",
+      "zhHant": "Meta AI",
       "category": "ai",
       "lists": {
         "AI/AI.list": [

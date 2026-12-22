@@ -2,13 +2,15 @@
   "owner": {
     "id": "tencent",
     "name": "Tencent",
-    "zh": "腾讯"
+    "zh": "腾讯",
+    "zhHant": "騰訊"
   },
   "services": [
     {
       "id": "tencent",
       "name": "Tencent",
       "zh": "腾讯",
+      "zhHant": "騰訊",
       "category": "platform",
       "lists": {
         "Library/Platforms/Tencent.list": [
@@ -34,6 +36,7 @@
       "id": "wechat",
       "name": "WeChat",
       "zh": "微信",
+      "zhHant": "微信",
       "category": "social",
       "lists": {
         "Library/Social/WeChat.list": [
@@ -72,6 +75,7 @@
       "id": "qq-mail",
       "name": "QQ Mail",
       "zh": "QQ 邮箱",
+      "zhHant": "QQ 郵箱",
       "category": "productivity",
       "lists": {
         "Library/Platforms/Tencent.list": [
@@ -87,6 +91,7 @@
       "id": "tencent-video",
       "name": "Tencent Video",
       "zh": "腾讯视频",
+      "zhHant": "騰訊視頻",
       "category": "video",
       "lists": {
         "Library/Media/China.list": [
@@ -100,6 +105,7 @@
       "id": "qq-music",
       "name": "QQ Music",
       "zh": "QQ 音乐",
+      "zhHant": "QQ 音樂",
       "category": "music",
       "lists": {
         "Library/Media/China.list": [
@@ -115,6 +121,7 @@
       "id": "kugou",
       "name": "Kugou",
       "zh": "酷狗音乐",
+      "zhHant": "酷狗音樂",
       "category": "music",
       "lists": {
         "Library/Media/China.list": [
@@ -126,6 +133,7 @@
       "id": "kuwo",
       "name": "Kuwo",
       "zh": "酷我音乐",
+      "zhHant": "酷我音樂",
       "category": "music",
       "lists": {
         "Library/Media/China.list": [
@@ -137,6 +145,7 @@
       "id": "tencent-cloud",
       "name": "Tencent Cloud",
       "zh": "腾讯云",
+      "zhHant": "騰訊雲",
       "category": "cloud",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -166,6 +175,7 @@
       "id": "myapp",
       "name": "Tencent App Store",
       "zh": "应用宝",
+      "zhHant": "應用寶",
       "category": "platform",
       "lists": {
         "Library/Platforms/Tencent.list": [
@@ -177,6 +187,7 @@
       "id": "weiyun",
       "name": "Weiyun",
       "zh": "微云",
+      "zhHant": "微雲",
       "category": "storage",
       "lists": {
         "Library/Direct/Download.list": [
@@ -187,6 +198,8 @@
     {
       "id": "wegame",
       "name": "WeGame",
+      "zh": "WeGame",
+      "zhHant": "WeGame",
       "category": "gaming",
       "lists": {
         "Library/Platforms/Tencent.list": [
@@ -202,6 +215,8 @@
     {
       "id": "riot",
       "name": "Riot Games",
+      "zh": "拳头游戏",
+      "zhHant": "Riot Games",
       "category": "gaming",
       "lists": {
         "Library/Gaming/Riot.list": [
@@ -212,6 +227,13 @@
           "DOMAIN-SUFFIX,valorant.com"
         ]
       }
+    },
+    {
+      "id": "wechat-pay-hk",
+      "name": "WeChat Pay HK",
+      "zh": "微信支付香港",
+      "zhHant": "微信支付香港",
+      "category": "finance"
     }
   ]
 }

@@ -2,13 +2,15 @@
   "owner": {
     "id": "meituan",
     "name": "Meituan",
-    "zh": "美团"
+    "zh": "美团",
+    "zhHant": "美團"
   },
   "services": [
     {
       "id": "meituan",
       "name": "Meituan",
       "zh": "美团",
+      "zhHant": "美團",
       "category": "lifestyle",
       "lists": {
         "Library/Platforms/Meituan.list": [
@@ -22,6 +24,7 @@
       "id": "dianping",
       "name": "Dianping",
       "zh": "大众点评",
+      "zhHant": "大眾點評",
       "category": "lifestyle",
       "lists": {
         "Library/Platforms/Meituan.list": [
@@ -29,6 +32,16 @@
           "DOMAIN-SUFFIX,dpfile.com"
         ]
       }
+    },
+    {
+      "id": "keeta",
+      "name": "Keeta",
+      "zh": "Keeta",
+      "zhHant": "Keeta",
+      "category": "lifestyle",
+      "names": [
+        "keeta.com"
+      ]
     }
   ]
 }

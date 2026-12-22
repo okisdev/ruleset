@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "icbc",
-    "name": "Industrial and Commercial Bank of China"
+    "name": "Industrial and Commercial Bank of China",
+    "zh": "工商银行",
+    "zhHant": "工商銀行"
   },
   "services": [
     {
       "id": "icbc-asia",
       "name": "ICBC Asia",
+      "zh": "工银亚洲",
+      "zhHant": "工銀亞洲",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -23,6 +27,8 @@
     {
       "id": "icbc",
       "name": "Industrial and Commercial Bank of China",
+      "zh": "工商银行",
+      "zhHant": "工商銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",

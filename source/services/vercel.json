@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "vercel",
-    "name": "Vercel"
+    "name": "Vercel",
+    "zh": "Vercel",
+    "zhHant": "Vercel"
   },
   "services": [
     {
       "id": "vercel",
       "name": "Vercel",
+      "zh": "Vercel",
+      "zhHant": "Vercel",
       "category": "developer",
       "lists": {
         "AI/AI.list": [
@@ -40,6 +44,8 @@
     {
       "id": "v0",
       "name": "v0",
+      "zh": "v0",
+      "zhHant": "v0",
       "category": "ai",
       "lists": {
         "AI/AI.list": [

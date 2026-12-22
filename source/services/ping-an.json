@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "ping-an",
-    "name": "Ping An"
+    "name": "Ping An",
+    "zh": "平安",
+    "zhHant": "平安"
   },
   "services": [
     {
       "id": "pao-bank",
       "name": "PAObank",
+      "zh": "平安壹账通银行",
+      "zhHant": "平安壹賬通銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -17,6 +21,8 @@
     {
       "id": "ping-an",
       "name": "Ping An",
+      "zh": "平安",
+      "zhHant": "平安",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",

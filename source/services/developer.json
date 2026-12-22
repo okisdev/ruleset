@@ -3,6 +3,8 @@
     {
       "id": "atlassian",
       "name": "Atlassian",
+      "zh": "Atlassian",
+      "zhHant": "Atlassian",
       "category": "developer",
       "lists": {
         "Library/Developer/Atlassian.list": [
@@ -18,6 +20,8 @@
     {
       "id": "gitlab",
       "name": "GitLab",
+      "zh": "GitLab",
+      "zhHant": "GitLab",
       "category": "developer",
       "lists": {
         "Library/Developer/GitLab.list": [
@@ -30,6 +34,8 @@
     {
       "id": "docker",
       "name": "Docker",
+      "zh": "Docker",
+      "zhHant": "Docker",
       "category": "developer",
       "lists": {
         "Library/Developer/Docker.list": [
@@ -42,6 +48,8 @@
     {
       "id": "jetbrains",
       "name": "JetBrains",
+      "zh": "JetBrains",
+      "zhHant": "JetBrains",
       "category": "developer",
       "lists": {
         "AI/AI.list": [
@@ -58,6 +66,8 @@
     {
       "id": "sentry",
       "name": "Sentry",
+      "zh": "Sentry",
+      "zhHant": "Sentry",
       "category": "developer",
       "lists": {
         "Library/Developer/Sentry.list": [
@@ -68,6 +78,8 @@
     {
       "id": "datadog",
       "name": "Datadog",
+      "zh": "Datadog",
+      "zhHant": "Datadog",
       "category": "developer",
       "lists": {
         "Library/Developer/Datadog.list": [
@@ -78,6 +90,8 @@
     {
       "id": "better-stack",
       "name": "Better Stack",
+      "zh": "Better Stack",
+      "zhHant": "Better Stack",
       "category": "developer",
       "lists": {
         "Library/Developer/BetterStack.list": [
@@ -89,6 +103,8 @@
     {
       "id": "infisical",
       "name": "Infisical",
+      "zh": "Infisical",
+      "zhHant": "Infisical",
       "category": "developer",
       "lists": {
         "Library/Developer/Infisical.list": [
@@ -99,6 +115,8 @@
     {
       "id": "wakatime",
       "name": "WakaTime",
+      "zh": "WakaTime",
+      "zhHant": "WakaTime",
       "category": "developer",
       "lists": {
         "Library/Developer/WakaTime.list": [
@@ -109,6 +127,8 @@
     {
       "id": "orbstack",
       "name": "OrbStack",
+      "zh": "OrbStack",
+      "zhHant": "OrbStack",
       "category": "developer",
       "lists": {
         "Library/Direct/Download.list": [
@@ -123,6 +143,8 @@
     {
       "id": "homebrew",
       "name": "Homebrew",
+      "zh": "Homebrew",
+      "zhHant": "Homebrew",
       "category": "developer",
       "lists": {
         "GitHub/GitHub.list": [
@@ -136,6 +158,8 @@
     {
       "id": "pypi",
       "name": "PyPI",
+      "zh": "PyPI",
+      "zhHant": "PyPI",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -147,6 +171,8 @@
     {
       "id": "crates",
       "name": "crates.io",
+      "zh": "crates.io",
+      "zhHant": "crates.io",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -162,6 +188,8 @@
     {
       "id": "yarn",
       "name": "Yarn",
+      "zh": "Yarn",
+      "zhHant": "Yarn",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -177,6 +205,8 @@
     {
       "id": "nodejs",
       "name": "Node.js",
+      "zh": "Node.js",
+      "zhHant": "Node.js",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -192,6 +222,8 @@
     {
       "id": "rust",
       "name": "Rust",
+      "zh": "Rust",
+      "zhHant": "Rust",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -205,6 +237,8 @@
     {
       "id": "debian",
       "name": "Debian",
+      "zh": "Debian",
+      "zhHant": "Debian",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -225,6 +259,8 @@
     {
       "id": "rubygems",
       "name": "RubyGems",
+      "zh": "RubyGems",
+      "zhHant": "RubyGems",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -236,6 +272,8 @@
     {
       "id": "maven-central",
       "name": "Maven Central",
+      "zh": "Maven Central",
+      "zhHant": "Maven Central",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -247,6 +285,8 @@
     {
       "id": "packagist",
       "name": "Packagist",
+      "zh": "Packagist",
+      "zhHant": "Packagist",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -257,6 +297,8 @@
     {
       "id": "hex",
       "name": "Hex",
+      "zh": "Hex",
+      "zhHant": "Hex",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -270,6 +312,8 @@
     {
       "id": "cocoapods",
       "name": "CocoaPods",
+      "zh": "CocoaPods",
+      "zhHant": "CocoaPods",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -283,6 +327,8 @@
     {
       "id": "anaconda",
       "name": "Anaconda",
+      "zh": "Anaconda",
+      "zhHant": "Anaconda",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -296,6 +342,8 @@
     {
       "id": "kernel-org",
       "name": "kernel.org",
+      "zh": "kernel.org",
+      "zhHant": "kernel.org",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -309,6 +357,8 @@
     {
       "id": "electron",
       "name": "Electron",
+      "zh": "Electron",
+      "zhHant": "Electron",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -322,6 +372,8 @@
     {
       "id": "linux-containers",
       "name": "Linux Containers",
+      "zh": "Linux Containers",
+      "zhHant": "Linux Containers",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -335,6 +387,8 @@
     {
       "id": "ubuntu",
       "name": "Ubuntu",
+      "zh": "Ubuntu",
+      "zhHant": "Ubuntu",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -351,6 +405,8 @@
     {
       "id": "alpine",
       "name": "Alpine Linux",
+      "zh": "Alpine Linux",
+      "zhHant": "Alpine Linux",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -365,6 +421,7 @@
       "id": "owned",
       "name": "Owned services",
       "zh": "自有服务",
+      "zhHant": "自有服務",
       "category": "developer",
       "lists": {
         "Library/Developer/Owned.list": [
@@ -379,6 +436,8 @@
     {
       "id": "jsr",
       "name": "JSR",
+      "zh": "JSR",
+      "zhHant": "JSR",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -389,6 +448,8 @@
     {
       "id": "kubernetes",
       "name": "Kubernetes",
+      "zh": "Kubernetes",
+      "zhHant": "Kubernetes",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -402,6 +463,8 @@
     {
       "id": "axiom",
       "name": "Axiom",
+      "zh": "Axiom",
+      "zhHant": "Axiom",
       "category": "developer",
       "lists": {
         "Library/Developer/Axiom.list": [
@@ -412,6 +475,8 @@
     {
       "id": "expo",
       "name": "Expo",
+      "zh": "Expo",
+      "zhHant": "Expo",
       "category": "developer",
       "lists": {
         "Library/Developer/Expo.list": [
@@ -423,6 +488,8 @@
     {
       "id": "hashicorp",
       "name": "HashiCorp",
+      "zh": "HashiCorp",
+      "zhHant": "HashiCorp",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -438,6 +505,8 @@
     {
       "id": "gode",
       "name": "Gode",
+      "zh": "Gode",
+      "zhHant": "Gode",
       "category": "developer",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -448,6 +517,8 @@
     {
       "id": "assistant-ui",
       "name": "assistant-ui",
+      "zh": "assistant-ui",
+      "zhHant": "assistant-ui",
       "category": "developer",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -462,6 +533,8 @@
     {
       "id": "reason-machines",
       "name": "Reason Machines",
+      "zh": "Reason Machines",
+      "zhHant": "Reason Machines",
       "category": "developer",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -473,6 +546,8 @@
     {
       "id": "boat",
       "name": "Boat",
+      "zh": "Boat",
+      "zhHant": "Boat",
       "category": "developer",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -483,6 +558,8 @@
     {
       "id": "rupic",
       "name": "Rupic",
+      "zh": "Rupic",
+      "zhHant": "Rupic",
       "category": "developer",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -493,6 +570,8 @@
     {
       "id": "tokens",
       "name": "Tokens",
+      "zh": "Tokens",
+      "zhHant": "Tokens",
       "category": "developer",
       "names": [
         "tokens.ci"
@@ -501,6 +580,8 @@
     {
       "id": "openwrt",
       "name": "OpenWrt",
+      "zh": "OpenWrt",
+      "zhHant": "OpenWrt",
       "category": "developer",
       "names": [
         "openwrt.org"
@@ -509,6 +590,8 @@
     {
       "id": "braze",
       "name": "Braze",
+      "zh": "Braze",
+      "zhHant": "Braze",
       "category": "developer",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -519,6 +602,8 @@
     {
       "id": "intercom",
       "name": "Intercom",
+      "zh": "Intercom",
+      "zhHant": "Intercom",
       "category": "developer",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -529,6 +614,8 @@
     {
       "id": "ipify",
       "name": "ipify",
+      "zh": "ipify",
+      "zhHant": "ipify",
       "category": "developer",
       "names": [
         "ipify.org"
@@ -537,6 +624,8 @@
     {
       "id": "shadcn",
       "name": "shadcn/ui",
+      "zh": "shadcn/ui",
+      "zhHant": "shadcn/ui",
       "category": "developer",
       "names": [
         "shadcn.com"

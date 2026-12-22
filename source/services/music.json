@@ -3,6 +3,8 @@
     {
       "id": "spotify",
       "name": "Spotify",
+      "zh": "Spotify",
+      "zhHant": "Spotify",
       "category": "music",
       "lists": {
         "Library/Media/Spotify.list": [

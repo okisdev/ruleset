@@ -3,6 +3,8 @@
     {
       "id": "telegram",
       "name": "Telegram",
+      "zh": "Telegram",
+      "zhHant": "Telegram",
       "category": "social",
       "lists": {
         "Library/Social/Telegram.list": [
@@ -21,6 +23,8 @@
     {
       "id": "discord",
       "name": "Discord",
+      "zh": "Discord",
+      "zhHant": "Discord",
       "category": "social",
       "lists": {
         "Library/Social/Discord.list": [
@@ -36,6 +40,8 @@
     {
       "id": "x",
       "name": "X",
+      "zh": "X",
+      "zhHant": "X",
       "category": "social",
       "lists": {
         "Library/Social/X.list": [
@@ -52,6 +58,8 @@
     {
       "id": "bluesky",
       "name": "Bluesky",
+      "zh": "Bluesky",
+      "zhHant": "Bluesky",
       "category": "social",
       "lists": {
         "Library/Social/Bluesky.list": [
@@ -64,6 +72,8 @@
     {
       "id": "line",
       "name": "LINE",
+      "zh": "LINE",
+      "zhHant": "LINE",
       "category": "social",
       "lists": {
         "Library/Social/Line.list": [
@@ -77,6 +87,8 @@
     {
       "id": "reddit",
       "name": "Reddit",
+      "zh": "Reddit",
+      "zhHant": "Reddit",
       "category": "social",
       "lists": {
         "Library/Social/Reddit.list": [
@@ -90,6 +102,8 @@
     {
       "id": "snapchat",
       "name": "Snapchat",
+      "zh": "Snapchat",
+      "zhHant": "Snapchat",
       "category": "social",
       "lists": {
         "Library/Social/Snap.list": [
@@ -103,6 +117,7 @@
       "id": "weibo",
       "name": "Weibo",
       "zh": "微博",
+      "zhHant": "微博",
       "category": "social",
       "lists": {
         "Library/Social/Weibo.list": [
@@ -118,6 +133,7 @@
       "id": "coolapk",
       "name": "Coolapk",
       "zh": "酷安",
+      "zhHant": "酷安",
       "category": "social",
       "lists": {
         "Library/Platforms/China.list": [

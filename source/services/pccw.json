@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "pccw",
-    "name": "PCCW"
+    "name": "PCCW",
+    "zh": "电讯盈科",
+    "zhHant": "電訊盈科"
   },
   "services": [
     {
       "id": "viu",
       "name": "Viu",
+      "zh": "Viu",
+      "zhHant": "Viu",
       "category": "video",
       "lists": {
         "Library/Media/Viu.list": [
@@ -17,6 +21,8 @@
     {
       "id": "viutv",
       "name": "ViuTV",
+      "zh": "ViuTV",
+      "zhHant": "ViuTV",
       "category": "video",
       "subcategory": "streaming",
       "region": "hk",
@@ -28,6 +34,16 @@
           "DOMAIN-SUFFIX,viu.tv"
         ]
       }
+    },
+    {
+      "id": "tap-and-go",
+      "name": "Tap & Go",
+      "zh": "拍住赏",
+      "zhHant": "拍住賞",
+      "category": "finance",
+      "names": [
+        "tapngo.com.hk"
+      ]
     }
   ]
 }

@@ -3,6 +3,8 @@
     {
       "id": "netflix",
       "name": "Netflix",
+      "zh": "Netflix",
+      "zhHant": "Netflix",
       "category": "video",
       "lists": {
         "Library/Media/Netflix.list": [
@@ -20,6 +22,8 @@
     {
       "id": "hbo-max",
       "name": "HBO Max",
+      "zh": "HBO Max",
+      "zhHant": "HBO Max",
       "category": "video",
       "lists": {
         "Library/Media/HBO.list": [
@@ -36,6 +40,7 @@
       "id": "bilibili",
       "name": "Bilibili",
       "zh": "哔哩哔哩",
+      "zhHant": "嗶哩嗶哩",
       "category": "video",
       "lists": {
         "Library/Media/Bilibili.list": [
@@ -54,6 +59,7 @@
       "id": "kuaishou",
       "name": "Kuaishou",
       "zh": "快手",
+      "zhHant": "快手",
       "category": "video",
       "lists": {
         "Library/Media/China.list": [
@@ -69,6 +75,7 @@
       "id": "mgtv",
       "name": "Mango TV",
       "zh": "芒果 TV",
+      "zhHant": "芒果 TV",
       "category": "video",
       "lists": {
         "Library/Media/China.list": [
@@ -81,6 +88,7 @@
       "id": "cctv",
       "name": "CCTV",
       "zh": "央视",
+      "zhHant": "央視",
       "category": "video",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -96,6 +104,7 @@
       "id": "letv",
       "name": "LeTV",
       "zh": "乐视视频",
+      "zhHant": "樂視視頻",
       "category": "video",
       "lists": {
         "Library/Media/China.list": [
@@ -107,6 +116,7 @@
       "id": "pptv",
       "name": "PPTV",
       "zh": "PP 视频",
+      "zhHant": "PP 視頻",
       "category": "video",
       "lists": {
         "Library/Media/China.list": [
@@ -118,6 +128,7 @@
       "id": "wasu",
       "name": "Wasu",
       "zh": "华数",
+      "zhHant": "華數",
       "category": "video",
       "lists": {
         "Library/Media/China.list": [
@@ -129,6 +140,7 @@
       "id": "cibn",
       "name": "CIBN",
       "zh": "国广视听",
+      "zhHant": "國廣視聽",
       "category": "video",
       "lists": {
         "Library/Media/China.list": [
@@ -139,6 +151,8 @@
     {
       "id": "uhdnow",
       "name": "UHD Now",
+      "zh": "UHD Now",
+      "zhHant": "UHD Now",
       "category": "video",
       "lists": {
         "Library/Direct/Download.list": [
@@ -160,6 +174,8 @@
     {
       "id": "emby",
       "name": "Emby",
+      "zh": "Emby",
+      "zhHant": "Emby",
       "category": "video",
       "names": [
         "mb3admin.com"

@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "ccb",
-    "name": "China Construction Bank"
+    "name": "China Construction Bank",
+    "zh": "建设银行",
+    "zhHant": "建設銀行"
   },
   "services": [
     {
       "id": "ccb-asia",
       "name": "CCB Asia",
+      "zh": "建行亚洲",
+      "zhHant": "建行亞洲",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -18,6 +22,8 @@
     {
       "id": "ccb",
       "name": "China Construction Bank",
+      "zh": "建设银行",
+      "zhHant": "建設銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",

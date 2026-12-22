@@ -1,5 +1,6 @@
 import type { InferEnv } from 'cf/config';
 import type config from '../cloudflare.config.ts';
+import { handleContacts, isContactsPath } from './carddav.ts';
 
 type Env = InferEnv<typeof config.worker>;
 
@@ -19,6 +20,8 @@ function contentType(path: string): string {
   if (path.endsWith('.list')) return 'text/plain; charset=utf-8';
   if (path.endsWith('.yaml')) return 'text/yaml; charset=utf-8';
   if (path.endsWith('.json')) return 'application/json; charset=utf-8';
+  if (path.endsWith('.svg')) return 'image/svg+xml';
+  if (path.endsWith('.vcf')) return 'text/vcard; charset=utf-8';
   return 'application/octet-stream';
 }
 
@@ -35,6 +38,7 @@ function errorResponse(method: string, status: 404 | 405): Response {
 export default {
   async fetch(request, env) {
     const { method } = request;
+    if (isContactsPath(request.url)) return handleContacts(request, env.ASSETS);
     if (method !== 'GET' && method !== 'HEAD') return errorResponse(method, 405);
 
     const route = /^https?:\/\/[^/?#]+\/latest\/([^?#]+)/.exec(request.url);
@@ -48,6 +52,10 @@ export default {
     response.headers.set('Access-Control-Allow-Origin', '*');
     response.headers.set('Cache-Control', 'public, max-age=300');
     response.headers.set('Content-Type', contentType(path));
+    if (path.endsWith('.svg')) {
+      response.headers.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'");
+      response.headers.set('X-Content-Type-Options', 'nosniff');
+    }
     return response;
   },
 } satisfies ExportedHandler<Env>;

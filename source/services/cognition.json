@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "cognition",
-    "name": "Cognition"
+    "name": "Cognition",
+    "zh": "Cognition",
+    "zhHant": "Cognition"
   },
   "services": [
     {
       "id": "devin",
       "name": "Devin",
+      "zh": "Devin",
+      "zhHant": "Devin",
       "category": "ai",
       "lists": {
         "AI/AI.list": [
@@ -20,6 +24,8 @@
     {
       "id": "windsurf",
       "name": "Windsurf",
+      "zh": "Windsurf",
+      "zhHant": "Windsurf",
       "category": "ai",
       "lists": {
         "AI/AI.list": [

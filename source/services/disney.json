@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "disney",
-    "name": "Disney"
+    "name": "Disney",
+    "zh": "迪士尼",
+    "zhHant": "迪士尼"
   },
   "services": [
     {
       "id": "disney-plus",
       "name": "Disney+",
+      "zh": "Disney+",
+      "zhHant": "Disney+",
       "category": "video",
       "lists": {
         "Library/Media/Disney.list": [
@@ -21,6 +25,8 @@
     {
       "id": "hulu",
       "name": "Hulu",
+      "zh": "Hulu",
+      "zhHant": "Hulu",
       "category": "video",
       "subcategory": "streaming",
       "region": "us",

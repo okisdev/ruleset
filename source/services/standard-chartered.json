@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "standard-chartered",
-    "name": "Standard Chartered"
+    "name": "Standard Chartered",
+    "zh": "渣打",
+    "zhHant": "渣打"
   },
   "services": [
     {
       "id": "standard-chartered-hk",
       "name": "Standard Chartered Hong Kong",
+      "zh": "渣打香港",
+      "zhHant": "渣打香港",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -17,6 +21,8 @@
     {
       "id": "mox-bank",
       "name": "Mox Bank",
+      "zh": "Mox Bank",
+      "zhHant": "Mox Bank",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",

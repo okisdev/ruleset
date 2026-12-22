@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "citic",
-    "name": "China CITIC Bank"
+    "name": "China CITIC Bank",
+    "zh": "中信银行",
+    "zhHant": "中信銀行"
   },
   "services": [
     {
       "id": "citic-international",
       "name": "China CITIC Bank International",
+      "zh": "信银国际",
+      "zhHant": "信銀國際",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -17,6 +21,8 @@
     {
       "id": "citic",
       "name": "China CITIC Bank",
+      "zh": "中信银行",
+      "zhHant": "中信銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",

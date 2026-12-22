@@ -1,0 +1,556 @@
+{
+  "airstar-bank": [
+    {
+      "number": "37181818",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "ant-bank-hk": [
+    {
+      "number": "23250303",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "bochk": [
+    {
+      "number": "39882388",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "25442222",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "bocom-hk": [
+    {
+      "number": "22395559",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "28368828",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "bank-of-east-asia": [
+    {
+      "number": "22111333",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "36082000",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "citic-international": [
+    {
+      "number": "22876767",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "36037899",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "ccb-asia": [
+    {
+      "number": "31795504",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "31795505",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "cmb": [
+    {
+      "number": "31195555",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "chiyu-bank": [
+    {
+      "number": "22323625",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "chong-hing-bank": [
+    {
+      "number": "37686888",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "37688811",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "citi-hk": [
+    {
+      "number": "28600370",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "28600333",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "cmb-wing-lung": [
+    {
+      "number": "23095555",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "37117900",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "dah-sing-bank": [
+    {
+      "number": "28288000",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "28288159",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "28288188",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "dbs-hk": [
+    {
+      "number": "22908345",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "28326603",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "fubon-bank-hk": [
+    {
+      "number": "25668181",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "25121131",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "fusion-bank": [
+    {
+      "number": "39766687",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "hang-seng": [
+    {
+      "number": "28220228",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "28360838",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "hsbc-hk": [
+    {
+      "number": "22333000",
+      "use": [
+        "support",
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "22333322",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "27488333",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "icbc-asia": [
+    {
+      "number": "21895588",
+      "use": [
+        "support",
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "livi-bank": [
+    {
+      "number": "29292998",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "mox-bank": [
+    {
+      "number": "28888228",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "nanyang-commercial-bank": [
+    {
+      "number": "26222633",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "ocbc-hk": [
+    {
+      "number": "31999188",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "31999000",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "pao-bank": [
+    {
+      "number": "37629900",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "public-bank-hk": [
+    {
+      "number": "81070818",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "shanghai-commercial-bank": [
+    {
+      "number": "28180282",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "28186328",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "28188236",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "standard-chartered-hk": [
+    {
+      "number": "28868868",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "28866016",
+      "use": [
+        "card-loss"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-report-loss-credit-card?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "welab-bank": [
+    {
+      "number": "38986988",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "za-bank": [
+    {
+      "number": "36653665",
+      "use": [
+        "support"
+      ],
+      "source": "https://api.hkma.gov.hk/public/bank-svf-info/hotlines-auth-retailbanks-rep?lang=en",
+      "checked": "2026-12-22"
+    }
+  ],
+  "alipay-hk": [
+    {
+      "number": "22453201",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hkma.gov.hk/media/eng/doc/key-functions/financial-infrastructure/List_of_SVF_Licensees.pdf",
+      "checked": "2026-12-22"
+    }
+  ],
+  "tap-and-go": [
+    {
+      "number": "28880000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hkma.gov.hk/media/eng/doc/key-functions/financial-infrastructure/List_of_SVF_Licensees.pdf",
+      "checked": "2026-12-22"
+    }
+  ],
+  "octopus": [
+    {
+      "number": "22662222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hkma.gov.hk/media/eng/doc/key-functions/financial-infrastructure/List_of_SVF_Licensees.pdf",
+      "checked": "2026-12-22"
+    }
+  ],
+  "paypal": [
+    {
+      "number": "35508574",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hkma.gov.hk/media/eng/doc/key-functions/financial-infrastructure/List_of_SVF_Licensees.pdf",
+      "checked": "2026-12-22"
+    }
+  ],
+  "wechat-pay-hk": [
+    {
+      "number": "39291666",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hkma.gov.hk/media/eng/doc/key-functions/financial-infrastructure/List_of_SVF_Licensees.pdf",
+      "checked": "2026-12-22"
+    }
+  ],
+  "cathay-pacific": [
+    {
+      "number": "27473338",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cathaypacific.com/cx/en_HK/contact-us.html",
+      "checked": "2026-12-22"
+    }
+  ],
+  "mtr": [
+    {
+      "number": "28818888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtr.com.hk/en/customer/main/contact_us.html",
+      "checked": "2026-12-22"
+    }
+  ],
+  "futu": [
+    {
+      "number": "25233588",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.futuhk.com/en/support",
+      "checked": "2026-12-22"
+    }
+  ],
+  "longbridge": [
+    {
+      "number": "26524496",
+      "use": [
+        "support"
+      ],
+      "source": "https://longbridge.com/hk/en/support",
+      "checked": "2026-12-22"
+    }
+  ],
+  "webull": [
+    {
+      "number": "38528500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.webull.hk/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "aeon-credit": [
+    {
+      "number": "28956262",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.aeon.com.hk/en/customer-service/contact-us.html",
+      "checked": "2026-12-22"
+    }
+  ]
+}

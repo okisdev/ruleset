@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "apple",
-    "name": "Apple"
+    "name": "Apple",
+    "zh": "苹果",
+    "zhHant": "蘋果"
   },
   "services": [
     {
       "id": "apple",
       "name": "Apple",
+      "zh": "苹果",
+      "zhHant": "蘋果",
       "category": "platform",
       "lists": {
         "Apple/AppleIntelligence.list": [
@@ -61,6 +65,8 @@
     {
       "id": "icloud",
       "name": "iCloud",
+      "zh": "iCloud",
+      "zhHant": "iCloud",
       "category": "storage",
       "lists": {
         "Library/Direct/PrivateRelay.list": [
@@ -81,6 +87,8 @@
     {
       "id": "icloud-content",
       "name": "iCloud Content",
+      "zh": "iCloud 内容",
+      "zhHant": "iCloud 內容",
       "category": "storage",
       "lists": {
         "Apple/iCloudContent.list": [
@@ -100,6 +108,8 @@
     {
       "id": "apple-tv",
       "name": "Apple TV",
+      "zh": "Apple TV",
+      "zhHant": "Apple TV",
       "category": "video",
       "lists": {
         "Library/Media/AppleMedia.list": [
@@ -116,6 +126,8 @@
     {
       "id": "apple-music",
       "name": "Apple Music",
+      "zh": "Apple Music",
+      "zhHant": "Apple Music",
       "category": "music",
       "names": [
         "music.apple.com"
@@ -124,6 +136,8 @@
     {
       "id": "apple-news",
       "name": "Apple News",
+      "zh": "Apple News",
+      "zhHant": "Apple News",
       "category": "news",
       "lists": {
         "Library/Media/AppleMedia.list": [
@@ -139,6 +153,8 @@
     {
       "id": "apple-intelligence",
       "name": "Apple Intelligence",
+      "zh": "Apple 智能",
+      "zhHant": "Apple 智能",
       "category": "ai",
       "lists": {
         "Apple/AppleIntelligence.list": [
@@ -152,6 +168,8 @@
     {
       "id": "apple-software-update",
       "name": "Apple Software Update",
+      "zh": "Apple 软件更新",
+      "zhHant": "Apple 軟件更新",
       "category": "platform",
       "names": [
         "updates.cdn-apple.com",
@@ -165,6 +183,8 @@
     {
       "id": "app-store",
       "name": "App Store",
+      "zh": "App Store",
+      "zhHant": "App Store",
       "category": "platform",
       "names": [
         "iosapps.itunes.apple.com",
@@ -176,6 +196,8 @@
     {
       "id": "apple-developer",
       "name": "Apple Developer",
+      "zh": "Apple 开发者",
+      "zhHant": "Apple 開發者",
       "category": "developer",
       "names": [
         "developer.apple.com",
@@ -185,6 +207,8 @@
     {
       "id": "apple-notarization",
       "name": "Apple Notarization",
+      "zh": "Apple 公证",
+      "zhHant": "Apple 公證",
       "category": "developer",
       "names": [
         "notary-submissions-prod.s3-accelerate.amazonaws.com"

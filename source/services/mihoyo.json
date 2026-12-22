@@ -2,13 +2,15 @@
   "owner": {
     "id": "mihoyo",
     "name": "miHoYo",
-    "zh": "米哈游"
+    "zh": "米哈游",
+    "zhHant": "米哈游"
   },
   "services": [
     {
       "id": "mihoyo",
       "name": "miHoYo",
       "zh": "米哈游",
+      "zhHant": "米哈游",
       "category": "gaming",
       "lists": {
         "Library/Gaming/miHoYo.list": [
@@ -21,6 +23,8 @@
     {
       "id": "hoyoverse",
       "name": "HoYoverse",
+      "zh": "HoYoverse",
+      "zhHant": "HoYoverse",
       "category": "gaming",
       "lists": {
         "Library/Gaming/HoYoverse.list": [

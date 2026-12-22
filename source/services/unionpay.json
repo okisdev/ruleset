@@ -1,13 +1,16 @@
 {
   "owner": {
     "id": "unionpay",
-    "name": "China UnionPay"
+    "name": "China UnionPay",
+    "zh": "银联",
+    "zhHant": "銀聯"
   },
   "services": [
     {
       "id": "unionpay",
       "name": "UnionPay",
       "zh": "银联",
+      "zhHant": "銀聯",
       "category": "finance",
       "subcategory": "payment",
       "region": "cn",
@@ -21,6 +24,8 @@
     {
       "id": "china-unionpay-merchant-services",
       "name": "China UnionPay Merchant Services",
+      "zh": "银联商务",
+      "zhHant": "銀聯商務",
       "category": "finance",
       "subcategory": "payment",
       "region": "cn",

@@ -1,0 +1,32 @@
+{
+  "owner": {
+    "id": "walmart",
+    "name": "Walmart",
+    "zh": "沃尔玛",
+    "zhHant": "沃爾瑪"
+  },
+  "services": [
+    {
+      "id": "walmart",
+      "name": "Walmart",
+      "zh": "沃尔玛",
+      "zhHant": "沃爾瑪",
+      "category": "shopping",
+      "names": [
+        "walmart.com",
+        "walmart.cn"
+      ]
+    },
+    {
+      "id": "sams-club",
+      "name": "Sam's Club",
+      "zh": "山姆会员商店",
+      "zhHant": "山姆會員商店",
+      "category": "shopping",
+      "names": [
+        "samsclub.com",
+        "samsclub.cn"
+      ]
+    }
+  ]
+}

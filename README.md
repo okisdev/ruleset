@@ -1,6 +1,6 @@
 # Ruleset
 
-This repository publishes routing rules for Surge and mihomo, along with a service catalog that identifies domain owners. Both clients use the same source rules and profile order.
+This repository publishes routing rules for Surge and mihomo, along with a service catalog that identifies domain owners and a brand directory with icons, merchant types and phone numbers. Both clients use the same source rules and profile order.
 
 ## Published rulesets
 
@@ -14,6 +14,8 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Surge list | `surge/AI/AI.list` | Reference the list with `RULE-SET` and use `extended-matching` when `sni` is true |
 | mihomo provider | `mihomo/AI/AI.yaml` | Configure a YAML rule provider with `behavior: classical` |
 | Service catalog | `catalog/services.json` | Identify a service by its longest matching domain |
+| Brand directory | `catalog/brands.json` | Look up a brand's type, aliases, icon and phone numbers by ID |
+| Contacts | `contacts/all.vcf` | Import brand numbers so a phone names the caller |
 | Protected hosts | `protected.json` | Identify hosts that must remain reachable and the reasons they are protected |
 
 ## Routing layers
@@ -22,7 +24,7 @@ The overlay covers tunnel transport, path faults, Apple push and iCloud content 
 
 The reject lists cover app telemetry, ad SDKs and HTTP DNS bypasses. Include a whole zone when its only purpose is advertising or analytics. Inside a company’s shared zone, include a specific host once its purpose has been confirmed on the gateway. Record functional hosts in the protected host list when narrowing a reject rule.
 
-Domain ownership is independent of routing policy and order. The catalog identifies a service, its owner when applicable, and its category. [Service catalog](docs/catalog.md)
+Domain ownership is independent of routing policy and order. The catalog identifies a service, its owner when applicable, and its category. [Service catalog](docs/catalog.md) · [Brand directory and contacts](docs/brands.md)
 
 ## Traffic review
 
@@ -44,4 +46,4 @@ Edit the lists, services and protected hosts under `source/`. Run the build and 
 node scripts/build.mjs && node --test
 ```
 
-The build writes both client targets, the catalog, protected hosts and the manifest under `dist/`. The Worker bundles these files as static assets. Git ignores the generated files. Run `node scripts/build.mjs --check` to verify an existing output tree. [Source format](source/README.md)
+The build writes both client targets, the catalog, brand directory, icons, contacts, protected hosts and the manifest under `dist/`. The Worker bundles these files as static assets. Git ignores the generated files. Run `node scripts/build.mjs --check` to verify an existing output tree. [Source format](source/README.md)

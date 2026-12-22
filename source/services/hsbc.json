@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "hsbc",
-    "name": "HSBC"
+    "name": "HSBC",
+    "zh": "汇丰",
+    "zhHant": "滙豐"
   },
   "services": [
     {
       "id": "hsbc-hk",
       "name": "HSBC Hong Kong",
+      "zh": "汇丰香港",
+      "zhHant": "滙豐香港",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -19,6 +23,8 @@
     {
       "id": "hang-seng",
       "name": "Hang Seng Bank",
+      "zh": "恒生银行",
+      "zhHant": "恒生銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -29,6 +35,8 @@
     {
       "id": "hsbc-china",
       "name": "HSBC China",
+      "zh": "汇丰中国",
+      "zhHant": "滙豐中國",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",

@@ -2,7 +2,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { isRegion } from './regions.mjs';
 import { domain } from './rules.mjs';
-import { isId, isText } from './validation.mjs';
+import { isId, nameError } from './validation.mjs';
 
 const categories = new Set([
   'ai',
@@ -51,21 +51,20 @@ export function loadCatalog(directory, { fail, keys }, subcategories, addBlock) 
     }
     const owner = group.owner;
     if (owner !== undefined) {
-      if (!keys(owner, ['id', 'name', 'zh'], `${file} owner`)) continue;
-      if (!isId(owner.id) || !isText(owner.name)) fail(`${file}: owner needs an id and a name`);
-      if (owner.zh !== undefined && !isText(owner.zh)) fail(`${file}: owner zh is one line of text`);
+      if (!keys(owner, ['id', 'name', 'zh', 'zhHant'], `${file} owner`)) continue;
+      if (!isId(owner.id)) fail(`${file}: owner needs an id`);
+      if (nameError(owner)) fail(`${file} owner: ${nameError(owner)}`);
       if (`${owner.id}.json` !== file) fail(`${file}: an owner's file is named after its id`);
       if (group.services.length < 2) fail(`${file}: an owner groups two or more services`);
-      owners.push({ id: owner.id, name: owner.name, ...(owner.zh ? { zh: owner.zh } : {}) });
+      owners.push({ id: owner.id, name: owner.name, zh: owner.zh, zhHant: owner.zhHant });
     }
     for (const service of group.services) {
       const where = `service ${service?.id}`;
-      if (!keys(service, ['id', 'name', 'zh', 'category', 'subcategory', 'region', 'exit', 'routes', 'lists', 'names'], where)) continue;
+      if (!keys(service, ['id', 'name', 'zh', 'zhHant', 'category', 'subcategory', 'region', 'exit', 'routes', 'lists', 'names'], where)) continue;
       if (!isId(service.id)) fail(`${file}: ${service.id} is not a lowercase kebab case id`);
       if (serviceIds.has(service.id)) fail(`${where}: duplicate id`);
       serviceIds.add(service.id);
-      if (!isText(service.name)) fail(`${where}: name is one line of text`);
-      if (service.zh !== undefined && !isText(service.zh)) fail(`${where}: zh is one line of text`);
+      if (nameError(service)) fail(`${where}: ${nameError(service)}`);
       if (!categories.has(service.category)) fail(`${where}: unknown category ${service.category}`);
       const { subcategory, region, exit, routes } = service;
       if (subcategory === undefined) {
@@ -95,7 +94,6 @@ export function loadCatalog(directory, { fail, keys }, subcategories, addBlock) 
           }
         }
       }
-      if (names.size === 0) fail(`${where}: no domain identifies it`);
       for (const name of names) {
         if (typeof name !== 'string' || !domain.test(name)) fail(`${where}: ${name} is not a lowercase domain`);
         const previous = domainOwner.get(name);
@@ -105,7 +103,8 @@ export function loadCatalog(directory, { fail, keys }, subcategories, addBlock) 
       services.push({
         id: service.id,
         name: service.name,
-        ...(service.zh ? { zh: service.zh } : {}),
+        zh: service.zh,
+        zhHant: service.zhHant,
         ...(owner ? { owner: owner.id } : {}),
         category: service.category,
         ...(subcategory !== undefined ? { subcategory } : {}),

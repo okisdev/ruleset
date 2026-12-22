@@ -3,6 +3,8 @@
     {
       "id": "raycast",
       "name": "Raycast",
+      "zh": "Raycast",
+      "zhHant": "Raycast",
       "category": "productivity",
       "lists": {
         "AI/AI.list": [
@@ -20,6 +22,8 @@
     {
       "id": "notion",
       "name": "Notion",
+      "zh": "Notion",
+      "zhHant": "Notion",
       "category": "productivity",
       "lists": {
         "Library/Developer/Notion.list": [
@@ -34,6 +38,8 @@
     {
       "id": "slack",
       "name": "Slack",
+      "zh": "Slack",
+      "zhHant": "Slack",
       "category": "productivity",
       "lists": {
         "Library/Developer/Slack.list": [
@@ -47,6 +53,8 @@
     {
       "id": "figma",
       "name": "Figma",
+      "zh": "Figma",
+      "zhHant": "Figma",
       "category": "productivity",
       "lists": {
         "Library/Developer/Figma.list": [
@@ -58,6 +66,8 @@
     {
       "id": "1password",
       "name": "1Password",
+      "zh": "1Password",
+      "zhHant": "1Password",
       "category": "productivity",
       "lists": {
         "Library/Developer/1Password.list": [
@@ -73,6 +83,8 @@
     {
       "id": "spark",
       "name": "Spark",
+      "zh": "Spark",
+      "zhHant": "Spark",
       "category": "productivity",
       "names": [
         "sparkmailapp.com"
@@ -81,6 +93,8 @@
     {
       "id": "setapp",
       "name": "Setapp",
+      "zh": "Setapp",
+      "zhHant": "Setapp",
       "category": "productivity",
       "lists": {
         "Library/Direct/Download.list": [
@@ -94,6 +108,8 @@
     {
       "id": "rex",
       "name": "Rex",
+      "zh": "Rex",
+      "zhHant": "Rex",
       "category": "productivity",
       "names": [
         "dl.superlogical.com",
@@ -104,6 +120,8 @@
     {
       "id": "paper",
       "name": "Paper",
+      "zh": "Paper",
+      "zhHant": "Paper",
       "category": "productivity",
       "names": [
         "paper.design"
@@ -112,6 +130,8 @@
     {
       "id": "linear",
       "name": "Linear",
+      "zh": "Linear",
+      "zhHant": "Linear",
       "category": "productivity",
       "names": [
         "linear.app"
@@ -120,6 +140,8 @@
     {
       "id": "istat-menus",
       "name": "iStat Menus",
+      "zh": "iStat Menus",
+      "zhHant": "iStat Menus",
       "category": "productivity",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -130,6 +152,8 @@
     {
       "id": "cleanshot",
       "name": "CleanShot",
+      "zh": "CleanShot",
+      "zhHant": "CleanShot",
       "category": "productivity",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -140,6 +164,8 @@
     {
       "id": "things",
       "name": "Things",
+      "zh": "Things",
+      "zhHant": "Things",
       "category": "productivity",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -150,6 +176,8 @@
     {
       "id": "popclip",
       "name": "PopClip",
+      "zh": "PopClip",
+      "zhHant": "PopClip",
       "category": "productivity",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -162,6 +190,7 @@
       "id": "camscanner",
       "name": "CamScanner",
       "zh": "扫描全能王",
+      "zhHant": "掃描全能王",
       "category": "productivity",
       "lists": {
         "Library/Platforms/China.list": [

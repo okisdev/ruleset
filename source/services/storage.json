@@ -3,6 +3,8 @@
     {
       "id": "syncthing",
       "name": "Syncthing",
+      "zh": "Syncthing",
+      "zhHant": "Syncthing",
       "category": "storage",
       "lists": {
         "Library/Direct/Syncthing.list": [
@@ -15,6 +17,7 @@
       "id": "123pan",
       "name": "123pan",
       "zh": "123 云盘",
+      "zhHant": "123 雲盤",
       "category": "storage",
       "lists": {
         "Library/Direct/Download.list": [
@@ -27,6 +30,7 @@
       "id": "lanzou",
       "name": "Lanzou",
       "zh": "蓝奏云",
+      "zhHant": "藍奏雲",
       "category": "storage",
       "lists": {
         "Library/Direct/Download.list": [
@@ -39,6 +43,7 @@
       "id": "xunlei",
       "name": "Xunlei",
       "zh": "迅雷",
+      "zhHant": "迅雷",
       "category": "storage",
       "lists": {
         "Library/Direct/Download.list": [
@@ -51,6 +56,7 @@
       "id": "wenshushu",
       "name": "Wenshushu",
       "zh": "文叔叔",
+      "zhHant": "文叔叔",
       "category": "storage",
       "lists": {
         "Library/Direct/Download.list": [
@@ -62,6 +68,7 @@
       "id": "synology",
       "name": "Synology",
       "zh": "群晖",
+      "zhHant": "群暉",
       "category": "storage",
       "names": [
         "synology.com",
