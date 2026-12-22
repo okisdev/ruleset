@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "microsoft",
-    "name": "Microsoft"
+    "name": "Microsoft",
+    "zh": "微软",
+    "zhHant": "微軟"
   },
   "services": [
     {
       "id": "microsoft",
       "name": "Microsoft",
+      "zh": "微软",
+      "zhHant": "微軟",
       "category": "platform",
       "lists": {
         "Library/Platforms/Microsoft.list": [
@@ -66,6 +70,8 @@
     {
       "id": "microsoft-365",
       "name": "Microsoft 365",
+      "zh": "Microsoft 365",
+      "zhHant": "Microsoft 365",
       "category": "productivity",
       "lists": {
         "Library/Platforms/Microsoft.list": [
@@ -95,6 +101,8 @@
     {
       "id": "onedrive",
       "name": "OneDrive",
+      "zh": "OneDrive",
+      "zhHant": "OneDrive",
       "category": "storage",
       "lists": {
         "Library/Platforms/Microsoft.list": [
@@ -108,6 +116,8 @@
     {
       "id": "azure",
       "name": "Azure",
+      "zh": "Azure",
+      "zhHant": "Azure",
       "category": "cloud",
       "lists": {
         "Library/Platforms/Microsoft.list": [
@@ -136,6 +146,8 @@
     {
       "id": "bing",
       "name": "Bing",
+      "zh": "必应",
+      "zhHant": "必應",
       "category": "platform",
       "lists": {
         "Library/Platforms/Microsoft.list": [
@@ -148,6 +160,8 @@
     {
       "id": "msn",
       "name": "MSN",
+      "zh": "MSN",
+      "zhHant": "MSN",
       "category": "news",
       "lists": {
         "Library/Platforms/Microsoft.list": [
@@ -158,6 +172,8 @@
     {
       "id": "visual-studio",
       "name": "Visual Studio",
+      "zh": "Visual Studio",
+      "zhHant": "Visual Studio",
       "category": "developer",
       "lists": {
         "Library/Platforms/Microsoft.list": [
@@ -176,6 +192,8 @@
     {
       "id": "github",
       "name": "GitHub",
+      "zh": "GitHub",
+      "zhHant": "GitHub",
       "category": "developer",
       "lists": {
         "AI/AI.list": [
@@ -205,6 +223,8 @@
     {
       "id": "npm",
       "name": "npm",
+      "zh": "npm",
+      "zhHant": "npm",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -228,6 +248,8 @@
     {
       "id": "linkedin",
       "name": "LinkedIn",
+      "zh": "领英",
+      "zhHant": "領英",
       "category": "social",
       "lists": {
         "Library/Social/LinkedIn.list": [
@@ -240,6 +262,8 @@
     {
       "id": "copilot",
       "name": "Copilot",
+      "zh": "Copilot",
+      "zhHant": "Copilot",
       "category": "ai",
       "lists": {
         "AI/AI.list": [
@@ -250,6 +274,8 @@
     {
       "id": "xbox",
       "name": "Xbox",
+      "zh": "Xbox",
+      "zhHant": "Xbox",
       "category": "gaming",
       "lists": {
         "Library/Gaming/Xbox.list": [
@@ -264,6 +290,8 @@
     {
       "id": "minecraft",
       "name": "Minecraft",
+      "zh": "我的世界",
+      "zhHant": "我的世界",
       "category": "gaming",
       "lists": {
         "Library/Gaming/Xbox.list": [
@@ -276,6 +304,8 @@
     {
       "id": "blizzard",
       "name": "Blizzard",
+      "zh": "暴雪",
+      "zhHant": "暴雪",
       "category": "gaming",
       "lists": {
         "Library/Gaming/Blizzard.list": [

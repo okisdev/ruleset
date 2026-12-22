@@ -3,6 +3,8 @@
     {
       "id": "speedtest",
       "name": "Speedtest",
+      "zh": "Speedtest",
+      "zhHant": "Speedtest",
       "category": "platform",
       "names": [
         "speedtest.net",
@@ -14,6 +16,7 @@
       "id": "qihoo",
       "name": "Qihoo 360",
       "zh": "360",
+      "zhHant": "360",
       "category": "platform",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -29,6 +32,7 @@
       "id": "getui",
       "name": "Getui",
       "zh": "个推",
+      "zhHant": "個推",
       "category": "platform",
       "lists": {
         "Library/Platforms/China.list": [
@@ -41,6 +45,7 @@
       "id": "jpush",
       "name": "JPush",
       "zh": "极光推送",
+      "zhHant": "極光推送",
       "category": "platform",
       "lists": {
         "Library/Platforms/China.list": [
@@ -55,6 +60,7 @@
       "id": "rongcloud",
       "name": "RongCloud",
       "zh": "融云",
+      "zhHant": "融雲",
       "category": "platform",
       "lists": {
         "Library/Platforms/China.list": [
@@ -66,6 +72,8 @@
     {
       "id": "surge",
       "name": "Surge",
+      "zh": "Surge",
+      "zhHant": "Surge",
       "category": "platform",
       "names": [
         "nssurge.com"
@@ -74,6 +82,8 @@
     {
       "id": "nothing",
       "name": "Nothing",
+      "zh": "Nothing",
+      "zhHant": "Nothing",
       "category": "platform",
       "lists": {
         "Library/Proxy/AppServices.list": [
@@ -86,6 +96,7 @@
       "id": "honor",
       "name": "Honor",
       "zh": "荣耀",
+      "zhHant": "榮耀",
       "category": "platform",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -102,6 +113,7 @@
       "id": "china-mobile",
       "name": "China Mobile",
       "zh": "中国移动",
+      "zhHant": "中國移動",
       "category": "platform",
       "names": [
         "10086.cn",
@@ -113,6 +125,8 @@
     {
       "id": "home-assistant",
       "name": "Home Assistant",
+      "zh": "Home Assistant",
+      "zhHant": "Home Assistant",
       "category": "platform",
       "names": [
         "home-assistant.io"

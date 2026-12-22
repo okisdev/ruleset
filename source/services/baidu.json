@@ -2,13 +2,15 @@
   "owner": {
     "id": "baidu",
     "name": "Baidu",
-    "zh": "百度"
+    "zh": "百度",
+    "zhHant": "百度"
   },
   "services": [
     {
       "id": "baidu",
       "name": "Baidu",
       "zh": "百度",
+      "zhHant": "百度",
       "category": "platform",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -29,6 +31,7 @@
       "id": "baidu-netdisk",
       "name": "Baidu Netdisk",
       "zh": "百度网盘",
+      "zhHant": "百度網盤",
       "category": "storage",
       "lists": {
         "Library/Direct/Download.list": [
@@ -44,6 +47,7 @@
       "id": "baidu-cloud",
       "name": "Baidu AI Cloud",
       "zh": "百度智能云",
+      "zhHant": "百度智能雲",
       "category": "cloud",
       "lists": {
         "Library/Platforms/Baidu.list": [
@@ -56,6 +60,7 @@
       "id": "iqiyi",
       "name": "iQIYI",
       "zh": "爱奇艺",
+      "zhHant": "愛奇藝",
       "category": "video",
       "lists": {
         "Library/Direct/CDNChina.list": [

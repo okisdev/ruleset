@@ -2,12 +2,15 @@
   "owner": {
     "id": "ant-group",
     "name": "Ant Group",
-    "zh": "蚂蚁集团"
+    "zh": "蚂蚁集团",
+    "zhHant": "螞蟻集團"
   },
   "services": [
     {
       "id": "ant-bank-hk",
       "name": "Ant Bank (Hong Kong)",
+      "zh": "蚂蚁银行（香港）",
+      "zhHant": "螞蟻銀行（香港）",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -18,6 +21,8 @@
     {
       "id": "alipay-hk",
       "name": "AlipayHK",
+      "zh": "支付宝香港",
+      "zhHant": "支付寶香港",
       "category": "finance",
       "subcategory": "payment",
       "region": "hk",

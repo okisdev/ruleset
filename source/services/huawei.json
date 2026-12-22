@@ -2,13 +2,15 @@
   "owner": {
     "id": "huawei",
     "name": "Huawei",
-    "zh": "华为"
+    "zh": "华为",
+    "zhHant": "華為"
   },
   "services": [
     {
       "id": "huawei",
       "name": "Huawei",
       "zh": "华为",
+      "zhHant": "華為",
       "category": "platform",
       "lists": {
         "Library/Platforms/Huawei.list": [
@@ -26,6 +28,7 @@
       "id": "huawei-cloud",
       "name": "Huawei Cloud",
       "zh": "华为云",
+      "zhHant": "華為雲",
       "category": "cloud",
       "lists": {
         "Library/Direct/CDNChina.list": [

@@ -2,13 +2,15 @@
   "owner": {
     "id": "bytedance",
     "name": "ByteDance",
-    "zh": "字节跳动"
+    "zh": "字节跳动",
+    "zhHant": "字節跳動"
   },
   "services": [
     {
       "id": "bytedance",
       "name": "ByteDance",
       "zh": "字节跳动",
+      "zhHant": "字節跳動",
       "category": "platform",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -52,6 +54,7 @@
       "id": "douyin",
       "name": "Douyin",
       "zh": "抖音",
+      "zhHant": "抖音",
       "category": "video",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -74,6 +77,7 @@
       "id": "douyin-shop",
       "name": "Douyin Shop",
       "zh": "抖音电商",
+      "zhHant": "抖音電商",
       "category": "shopping",
       "lists": {
         "Library/Platforms/ByteDance.list": [
@@ -89,6 +93,7 @@
       "id": "huoshan",
       "name": "Douyin Huoshan",
       "zh": "抖音火山版",
+      "zhHant": "抖音火山版",
       "category": "video",
       "lists": {
         "Library/Platforms/ByteDance.list": [
@@ -101,6 +106,7 @@
       "id": "xigua",
       "name": "Xigua Video",
       "zh": "西瓜视频",
+      "zhHant": "西瓜視頻",
       "category": "video",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -116,6 +122,7 @@
       "id": "toutiao",
       "name": "Toutiao",
       "zh": "今日头条",
+      "zhHant": "今日頭條",
       "category": "news",
       "lists": {
         "Library/Platforms/ByteDance.list": [
@@ -130,6 +137,7 @@
       "id": "pipix",
       "name": "Pipixia",
       "zh": "皮皮虾",
+      "zhHant": "皮皮蝦",
       "category": "social",
       "lists": {
         "Library/Platforms/ByteDance.list": [
@@ -141,6 +149,7 @@
       "id": "qishui",
       "name": "Qishui Music",
       "zh": "汽水音乐",
+      "zhHant": "汽水音樂",
       "category": "music",
       "lists": {
         "Library/Platforms/ByteDance.list": [
@@ -152,6 +161,7 @@
       "id": "feishu",
       "name": "Feishu",
       "zh": "飞书",
+      "zhHant": "飛書",
       "category": "productivity",
       "lists": {
         "Library/Platforms/ByteDance.list": [
@@ -162,6 +172,8 @@
     {
       "id": "lark",
       "name": "Lark",
+      "zh": "Lark",
+      "zhHant": "Lark",
       "category": "productivity",
       "names": [
         "larksuite.com"
@@ -171,6 +183,7 @@
       "id": "jianying",
       "name": "Jianying",
       "zh": "剪映",
+      "zhHant": "剪映",
       "category": "video",
       "names": [
         "jianying.com"
@@ -180,6 +193,7 @@
       "id": "doubao",
       "name": "Doubao",
       "zh": "豆包",
+      "zhHant": "豆包",
       "category": "ai",
       "lists": {
         "AI/AIChina.list": [
@@ -191,6 +205,7 @@
       "id": "jimeng",
       "name": "Jimeng",
       "zh": "即梦",
+      "zhHant": "即夢",
       "category": "ai",
       "lists": {
         "AI/AIChina.list": [
@@ -202,6 +217,7 @@
       "id": "volcengine",
       "name": "Volcano Engine",
       "zh": "火山引擎",
+      "zhHant": "火山引擎",
       "category": "cloud",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -218,6 +234,8 @@
     {
       "id": "tiktok",
       "name": "TikTok",
+      "zh": "TikTok",
+      "zhHant": "TikTok",
       "category": "video",
       "lists": {
         "Library/Media/TikTok.list": [
@@ -236,6 +254,7 @@
       "id": "fanqie",
       "name": "Fanqie Novel",
       "zh": "番茄小说",
+      "zhHant": "番茄小說",
       "category": "news",
       "lists": {
         "Library/Platforms/ByteDance.list": [
@@ -249,6 +268,7 @@
       "id": "dongchedi",
       "name": "Dongchedi",
       "zh": "懂车帝",
+      "zhHant": "懂車帝",
       "category": "lifestyle",
       "lists": {
         "Library/Direct/CDNChina.list": [

@@ -4,6 +4,7 @@
       "id": "sohu",
       "name": "Sohu",
       "zh": "搜狐",
+      "zhHant": "搜狐",
       "category": "news",
       "lists": {
         "Library/Media/China.list": [
@@ -16,6 +17,7 @@
       "id": "ifanr",
       "name": "ifanr",
       "zh": "爱范儿",
+      "zhHant": "愛范兒",
       "category": "news",
       "lists": {
         "Library/Platforms/China.list": [

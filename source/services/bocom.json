@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "bocom",
-    "name": "Bank of Communications"
+    "name": "Bank of Communications",
+    "zh": "交通银行",
+    "zhHant": "交通銀行"
   },
   "services": [
     {
       "id": "bocom-hk",
       "name": "Bank of Communications Hong Kong",
+      "zh": "交通银行（香港）",
+      "zhHant": "交通銀行（香港）",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -18,6 +22,8 @@
     {
       "id": "bocom",
       "name": "Bank of Communications",
+      "zh": "交通银行",
+      "zhHant": "交通銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",

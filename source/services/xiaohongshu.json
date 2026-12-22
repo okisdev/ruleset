@@ -2,13 +2,15 @@
   "owner": {
     "id": "xiaohongshu",
     "name": "Xiaohongshu",
-    "zh": "小红书"
+    "zh": "小红书",
+    "zhHant": "小紅書"
   },
   "services": [
     {
       "id": "xiaohongshu",
       "name": "Xiaohongshu",
       "zh": "小红书",
+      "zhHant": "小紅書",
       "category": "social",
       "lists": {
         "Library/Social/Xiaohongshu.list": [
@@ -22,6 +24,7 @@
       "id": "diandian",
       "name": "Diandian",
       "zh": "点点",
+      "zhHant": "點點",
       "category": "ai",
       "lists": {
         "AI/AIChina.list": [

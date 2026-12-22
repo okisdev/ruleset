@@ -1,0 +1,420 @@
+{
+  "icbc": [
+    {
+      "number": "95588",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.icbc.com.cn/icbc/%E5%AE%A2%E6%88%B7%E6%9C%8D%E5%8A%A1/default.htm",
+      "checked": "2026-12-22"
+    }
+  ],
+  "ccb": [
+    {
+      "number": "95533",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ccb.com/chn/home/index.shtml",
+      "checked": "2026-12-22"
+    }
+  ],
+  "agricultural-bank-of-china": [
+    {
+      "number": "95599",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.abchina.com/cn/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "boc": [
+    {
+      "number": "95566",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.boc.cn/",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "4006695566",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.boc.cn/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "bocom": [
+    {
+      "number": "95559",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bankcomm.com/BankCommSite/default.shtml",
+      "checked": "2026-12-22"
+    }
+  ],
+  "cmb": [
+    {
+      "number": "95555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cmbchina.com/",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "4008205555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cmbchina.com/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "postal-savings-bank-of-china": [
+    {
+      "number": "95580",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.psbc.com/cn/",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "4008895580",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.psbc.com/cn/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "industrial-bank": [
+    {
+      "number": "95561",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cib.com.cn/cn/aboutCIB/about/contact.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "4008895561",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cib.com.cn/cn/aboutCIB/about/contact.html",
+      "checked": "2026-12-22"
+    }
+  ],
+  "china-minsheng-bank": [
+    {
+      "number": "95568",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cmbc.com.cn/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "shanghai-pudong-development-bank": [
+    {
+      "number": "95528",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.spdb.com.cn/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "hua-xia-bank": [
+    {
+      "number": "95577",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hxb.com.cn/index.shtml",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "4006695577",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hxb.com.cn/index.shtml",
+      "checked": "2026-12-22"
+    }
+  ],
+  "china-zheshang-bank": [
+    {
+      "number": "95527",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.czbank.com/cn/index.shtml",
+      "checked": "2026-12-22"
+    }
+  ],
+  "china-bohai-bank": [
+    {
+      "number": "95541",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cbhb.com.cn/",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "4008895541",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cbhb.com.cn/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "citic": [
+    {
+      "number": "95558",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.citicbank.com/",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "4008895558",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.citicbank.com/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "ping-an": [
+    {
+      "number": "95511",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.pingan.com/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "zhongan": [
+    {
+      "number": "952299",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.zhongan.com/",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "10109955",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.zhongan.com/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "unionpay": [
+    {
+      "number": "95516",
+      "use": [
+        "support"
+      ],
+      "source": "https://cn.unionpay.com/upowhtml/cn/templates/index/index.html",
+      "checked": "2026-12-22"
+    }
+  ],
+  "wechat": [
+    {
+      "number": "95017",
+      "use": [
+        "support"
+      ],
+      "source": "https://kf.qq.com/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "zto": [
+    {
+      "number": "95311",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.zto.com/",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "95720",
+      "use": [
+        "outbound"
+      ],
+      "source": "https://www.zto.com/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "jd": [
+    {
+      "number": "950616",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.jdl.com/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "trip": [
+    {
+      "number": "95010",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ctrip.com/",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "4008306666",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ctrip.com/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "didi": [
+    {
+      "number": "4000000999",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.didiglobal.com/contact/contact-us",
+      "checked": "2026-12-22"
+    }
+  ],
+  "tesla": [
+    {
+      "number": "4009100707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tesla.cn/contact",
+      "checked": "2026-12-22"
+    }
+  ],
+  "apple": [
+    {
+      "number": "4006668800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.apple.com.cn/contact/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "huawei": [
+    {
+      "number": "950800",
+      "use": [
+        "support"
+      ],
+      "source": "https://consumer.huawei.com/cn/support/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "honor": [
+    {
+      "number": "95030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.honor.com/cn/support/",
+      "checked": "2026-12-22"
+    },
+    {
+      "number": "4000095030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.honor.com/cn/support/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "xiaomi": [
+    {
+      "number": "950816",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mi.com/service",
+      "checked": "2026-12-22"
+    }
+  ],
+  "pinduoduo": [
+    {
+      "number": "02153395288",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.pinduoduo.com/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "damai": [
+    {
+      "number": "10103721",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.damai.cn/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "china-railway": [
+    {
+      "number": "12306",
+      "use": [
+        "support"
+      ],
+      "source": "https://kyfw.12306.cn/otn/view/index.html",
+      "checked": "2026-12-22"
+    }
+  ],
+  "china-southern-power-grid": [
+    {
+      "number": "95598",
+      "use": [
+        "support"
+      ],
+      "source": "https://95598.csg.cn/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "ikea": [
+    {
+      "number": "4008002345",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ikea.cn/cn/zh/customer-service/contact-us/",
+      "checked": "2026-12-22"
+    }
+  ],
+  "china-mobile": [
+    {
+      "number": "10086",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.10086.cn/support/service/channel/10086/",
+      "checked": "2026-12-22"
+    }
+  ]
+}

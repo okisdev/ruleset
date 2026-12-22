@@ -2,13 +2,15 @@
   "owner": {
     "id": "xiaomi",
     "name": "Xiaomi",
-    "zh": "小米"
+    "zh": "小米",
+    "zhHant": "小米"
   },
   "services": [
     {
       "id": "xiaomi",
       "name": "Xiaomi",
       "zh": "小米",
+      "zhHant": "小米",
       "category": "platform",
       "lists": {
         "Library/Platforms/Xiaomi.list": [
@@ -30,6 +32,7 @@
       "id": "xiaomi-tv",
       "name": "Xiaomi TV",
       "zh": "小米电视",
+      "zhHant": "小米電視",
       "category": "video",
       "lists": {
         "Library/Platforms/Xiaomi.list": [
@@ -42,6 +45,7 @@
       "id": "xiao-ai",
       "name": "Xiao AI",
       "zh": "小爱同学",
+      "zhHant": "小愛同學",
       "category": "ai",
       "lists": {
         "Library/Platforms/Xiaomi.list": [
@@ -53,6 +57,7 @@
       "id": "xiaomi-ev",
       "name": "Xiaomi EV",
       "zh": "小米汽车",
+      "zhHant": "小米汽車",
       "category": "lifestyle",
       "lists": {
         "Library/Platforms/Xiaomi.list": [
@@ -64,6 +69,7 @@
       "id": "xiaomi-youpin",
       "name": "Xiaomi Youpin",
       "zh": "小米有品",
+      "zhHant": "小米有品",
       "category": "shopping",
       "lists": {
         "Library/Platforms/Xiaomi.list": [
@@ -74,6 +80,8 @@
     {
       "id": "xiaomi-mimo",
       "name": "Xiaomi MiMo",
+      "zh": "Xiaomi MiMo",
+      "zhHant": "Xiaomi MiMo",
       "category": "ai",
       "lists": {
         "Library/Platforms/Xiaomi.list": [

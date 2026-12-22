@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "amazon",
-    "name": "Amazon"
+    "name": "Amazon",
+    "zh": "亚马逊",
+    "zhHant": "亞馬遜"
   },
   "services": [
     {
       "id": "amazon",
       "name": "Amazon",
+      "zh": "亚马逊",
+      "zhHant": "亞馬遜",
       "category": "shopping",
       "lists": {
         "Library/Media/PrimeVideo.list": [
@@ -25,6 +29,8 @@
     {
       "id": "aws",
       "name": "AWS",
+      "zh": "亚马逊云科技",
+      "zhHant": "亞馬遜雲科技",
       "category": "cloud",
       "lists": {
         "Library/Platforms/Amazon.list": [
@@ -40,6 +46,8 @@
     {
       "id": "prime-video",
       "name": "Prime Video",
+      "zh": "Prime Video",
+      "zhHant": "Prime Video",
       "category": "video",
       "lists": {
         "Library/Media/PrimeVideo.list": [
@@ -53,6 +61,8 @@
     {
       "id": "twitch",
       "name": "Twitch",
+      "zh": "Twitch",
+      "zhHant": "Twitch",
       "category": "video",
       "lists": {
         "Library/Media/Twitch.list": [
@@ -62,6 +72,16 @@
           "DOMAIN-SUFFIX,twitchcdn.net"
         ]
       }
+    },
+    {
+      "id": "whole-foods",
+      "name": "Whole Foods Market",
+      "zh": "全食超市",
+      "zhHant": "全食超市",
+      "category": "shopping",
+      "names": [
+        "wholefoodsmarket.com"
+      ]
     }
   ]
 }

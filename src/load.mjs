@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { loadBrands } from './brands.mjs';
 import { loadCatalog, unclaimedNames } from './catalog.mjs';
 import { createHostMatcher } from './matcher.mjs';
 import { orderRegionLists, regionName, regionRuleError } from './regions.mjs';
@@ -179,6 +180,7 @@ export function loadSource(directory) {
   lists.push(...legacyLists.values());
   const protectedText = readFileSync(join(directory, 'protected.json'), 'utf8');
   checkProtected(JSON.parse(protectedText), lists, checks);
+  const brands = loadBrands(directory, catalog, checks);
   const unclassified = unclaimedNames(lists, domainOwner);
   const serviceNames = new Map(catalog.services.map((service) => [service.id, service.name]));
   for (const list of lists) {
@@ -194,5 +196,5 @@ export function loadSource(directory) {
     });
   }
   checks.finish();
-  return { lists, catalog, protectedText, unclassified, domainCount: domainOwner.size };
+  return { lists, catalog, brands, protectedText, unclassified, domainCount: domainOwner.size };
 }

@@ -2,13 +2,15 @@
   "owner": {
     "id": "jd",
     "name": "JD",
-    "zh": "京东"
+    "zh": "京东",
+    "zhHant": "京東"
   },
   "services": [
     {
       "id": "jd",
       "name": "JD",
       "zh": "京东",
+      "zhHant": "京東",
       "category": "shopping",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -34,6 +36,7 @@
       "id": "jd-cloud",
       "name": "JD Cloud",
       "zh": "京东云",
+      "zhHant": "京東雲",
       "category": "cloud",
       "lists": {
         "Library/Platforms/JD.list": [

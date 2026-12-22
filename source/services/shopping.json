@@ -4,6 +4,7 @@
       "id": "pinduoduo",
       "name": "Pinduoduo",
       "zh": "拼多多",
+      "zhHant": "拼多多",
       "category": "shopping",
       "lists": {
         "Library/Platforms/Pinduoduo.list": [
@@ -18,6 +19,7 @@
       "id": "dewu",
       "name": "Dewu",
       "zh": "得物",
+      "zhHant": "得物",
       "category": "shopping",
       "lists": {
         "Library/Platforms/China.list": [
@@ -26,6 +28,178 @@
           "DOMAIN-SUFFIX,poizon.com"
         ]
       }
+    },
+    {
+      "id": "target",
+      "name": "Target",
+      "zh": "塔吉特",
+      "zhHant": "塔吉特",
+      "category": "shopping",
+      "names": [
+        "target.com"
+      ]
+    },
+    {
+      "id": "ikea",
+      "name": "IKEA",
+      "zh": "宜家",
+      "zhHant": "宜家",
+      "category": "shopping",
+      "names": [
+        "ikea.com",
+        "ikea.cn"
+      ]
+    },
+    {
+      "id": "muji",
+      "name": "MUJI",
+      "zh": "无印良品",
+      "zhHant": "無印良品",
+      "category": "shopping",
+      "names": [
+        "muji.com",
+        "muji.com.cn"
+      ]
+    },
+    {
+      "id": "seven-eleven",
+      "name": "7-Eleven",
+      "zh": "7-Eleven",
+      "zhHant": "7-Eleven",
+      "category": "shopping",
+      "names": [
+        "7-eleven.com",
+        "7-eleven.com.hk"
+      ]
+    },
+    {
+      "id": "circle-k",
+      "name": "Circle K",
+      "zh": "OK便利店",
+      "zhHant": "OK便利店",
+      "category": "shopping",
+      "names": [
+        "circlek.com"
+      ]
+    },
+    {
+      "id": "safeway",
+      "name": "Safeway",
+      "zh": "西夫韦",
+      "zhHant": "西夫韋",
+      "category": "shopping",
+      "names": [
+        "safeway.com"
+      ]
+    },
+    {
+      "id": "trader-joes",
+      "name": "Trader Joe's",
+      "zh": "Trader Joe's",
+      "zhHant": "Trader Joe's",
+      "category": "shopping",
+      "names": [
+        "traderjoes.com"
+      ]
+    },
+    {
+      "id": "gs25",
+      "name": "GS25",
+      "zh": "GS25",
+      "zhHant": "GS25",
+      "category": "shopping",
+      "names": [
+        "gs25.gsretail.com"
+      ]
+    },
+    {
+      "id": "cu",
+      "name": "CU",
+      "zh": "CU",
+      "zhHant": "CU",
+      "category": "shopping",
+      "names": [
+        "bgfretail.com"
+      ]
+    },
+    {
+      "id": "emart24",
+      "name": "emart24",
+      "zh": "emart24",
+      "zhHant": "emart24",
+      "category": "shopping",
+      "names": [
+        "emart24.co.kr"
+      ]
+    },
+    {
+      "id": "lawson",
+      "name": "Lawson",
+      "zh": "罗森",
+      "zhHant": "羅森",
+      "category": "shopping",
+      "names": [
+        "lawson.co.jp",
+        "lawson.com.cn"
+      ]
+    },
+    {
+      "id": "familymart",
+      "name": "FamilyMart",
+      "zh": "全家",
+      "zhHant": "全家",
+      "category": "shopping",
+      "names": [
+        "family.co.jp",
+        "familymart.com.cn"
+      ]
+    },
+    {
+      "id": "meiyijia",
+      "name": "Meiyijia",
+      "zh": "美宜佳",
+      "zhHant": "美宜佳",
+      "category": "shopping",
+      "names": [
+        "meiyijia.com.cn"
+      ]
+    },
+    {
+      "id": "ole",
+      "name": "Ole'",
+      "zh": "Ole'",
+      "zhHant": "Ole'",
+      "category": "shopping"
+    },
+    {
+      "id": "don-don-donki",
+      "name": "Don Don Donki",
+      "zh": "Don Don Donki",
+      "zhHant": "Don Don Donki",
+      "category": "shopping",
+      "names": [
+        "dondondonki.com"
+      ]
+    },
+    {
+      "id": "lotte-duty-free",
+      "name": "Lotte Duty Free",
+      "zh": "乐天免税店",
+      "zhHant": "樂天免稅店",
+      "category": "shopping",
+      "names": [
+        "lottedfs.com"
+      ]
+    },
+    {
+      "id": "rainbow",
+      "name": "Rainbow",
+      "zh": "天虹",
+      "zhHant": "天虹",
+      "category": "shopping",
+      "names": [
+        "rainbow.cn"
+      ]
     }
   ]
 }

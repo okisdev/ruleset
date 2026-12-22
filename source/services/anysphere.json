@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "anysphere",
-    "name": "Anysphere"
+    "name": "Anysphere",
+    "zh": "Anysphere",
+    "zhHant": "Anysphere"
   },
   "services": [
     {
       "id": "cursor",
       "name": "Cursor",
+      "zh": "Cursor",
+      "zhHant": "Cursor",
       "category": "ai",
       "lists": {
         "AI/AI.list": [
@@ -26,6 +30,8 @@
     {
       "id": "supermaven",
       "name": "Supermaven",
+      "zh": "Supermaven",
+      "zhHant": "Supermaven",
       "category": "ai",
       "lists": {
         "AI/AI.list": [

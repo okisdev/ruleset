@@ -3,6 +3,8 @@
     {
       "id": "cloudflare",
       "name": "Cloudflare",
+      "zh": "Cloudflare",
+      "zhHant": "Cloudflare",
       "category": "cloud",
       "lists": {
         "AI/AI.list": [
@@ -33,6 +35,8 @@
     {
       "id": "akamai",
       "name": "Akamai",
+      "zh": "Akamai",
+      "zhHant": "Akamai",
       "category": "cloud",
       "names": [
         "akamai.net",
@@ -46,6 +50,8 @@
     {
       "id": "fastly",
       "name": "Fastly",
+      "zh": "Fastly",
+      "zhHant": "Fastly",
       "category": "cloud",
       "names": [
         "fastly.net",
@@ -57,6 +63,7 @@
       "id": "qiniu",
       "name": "Qiniu",
       "zh": "七牛云",
+      "zhHant": "七牛雲",
       "category": "cloud",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -69,6 +76,7 @@
       "id": "upyun",
       "name": "Upyun",
       "zh": "又拍云",
+      "zhHant": "又拍雲",
       "category": "cloud",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -80,6 +88,7 @@
       "id": "kingsoft-cloud",
       "name": "Kingsoft Cloud",
       "zh": "金山云",
+      "zhHant": "金山雲",
       "category": "cloud",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -91,6 +100,7 @@
       "id": "ctyun",
       "name": "China Telecom Cloud",
       "zh": "天翼云",
+      "zhHant": "天翼雲",
       "category": "cloud",
       "lists": {
         "Library/Direct/CDNChina.list": [
@@ -102,6 +112,8 @@
     {
       "id": "tailscale",
       "name": "Tailscale",
+      "zh": "Tailscale",
+      "zhHant": "Tailscale",
       "category": "cloud",
       "lists": {
         "Tailscale/Coordination.list": [
@@ -315,6 +327,8 @@
     {
       "id": "backblaze",
       "name": "Backblaze",
+      "zh": "Backblaze",
+      "zhHant": "Backblaze",
       "category": "cloud",
       "lists": {
         "Library/Direct/Download.list": [
@@ -325,6 +339,8 @@
     {
       "id": "neon",
       "name": "Neon",
+      "zh": "Neon",
+      "zhHant": "Neon",
       "category": "cloud",
       "lists": {
         "Library/Developer/Neon.list": [
@@ -335,6 +351,8 @@
     {
       "id": "supabase",
       "name": "Supabase",
+      "zh": "Supabase",
+      "zhHant": "Supabase",
       "category": "cloud",
       "names": [
         "supabase.co",
@@ -344,6 +362,8 @@
     {
       "id": "planetscale",
       "name": "PlanetScale",
+      "zh": "PlanetScale",
+      "zhHant": "PlanetScale",
       "category": "cloud",
       "lists": {
         "Library/Developer/PlanetScale.list": [
@@ -355,6 +375,8 @@
     {
       "id": "cloudflare-mirrors",
       "name": "Cloudflare Mirrors",
+      "zh": "Cloudflare 镜像",
+      "zhHant": "Cloudflare 鏡像",
       "category": "cloud",
       "names": [
         "cloudflaremirrors.com"

@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "google",
-    "name": "Google"
+    "name": "Google",
+    "zh": "谷歌",
+    "zhHant": "谷歌"
   },
   "services": [
     {
       "id": "google",
       "name": "Google",
+      "zh": "谷歌",
+      "zhHant": "谷歌",
       "category": "platform",
       "lists": {
         "Library/Platforms/Google.list": [
@@ -53,6 +57,8 @@
     {
       "id": "gmail",
       "name": "Gmail",
+      "zh": "Gmail",
+      "zhHant": "Gmail",
       "category": "productivity",
       "lists": {
         "Library/Platforms/Google.list": [
@@ -64,6 +70,8 @@
     {
       "id": "youtube",
       "name": "YouTube",
+      "zh": "YouTube",
+      "zhHant": "YouTube",
       "category": "video",
       "lists": {
         "Library/Media/YouTube.list": [
@@ -85,6 +93,8 @@
     {
       "id": "go-modules",
       "name": "Go modules",
+      "zh": "Go modules",
+      "zhHant": "Go modules",
       "category": "developer",
       "lists": {
         "Registries/Registries.list": [
@@ -102,6 +112,8 @@
     {
       "id": "firebase",
       "name": "Firebase",
+      "zh": "Firebase",
+      "zhHant": "Firebase",
       "category": "developer",
       "lists": {
         "Library/Platforms/Google.list": [
@@ -114,6 +126,8 @@
     {
       "id": "google-ai",
       "name": "Google AI",
+      "zh": "Google AI",
+      "zhHant": "Google AI",
       "category": "ai",
       "lists": {
         "AI/GoogleAI.list": [

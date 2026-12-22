@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "uber",
+    "name": "Uber",
+    "zh": "优步",
+    "zhHant": "優步"
+  },
+  "services": [
+    {
+      "id": "uber",
+      "name": "Uber",
+      "zh": "优步",
+      "zhHant": "優步",
+      "category": "lifestyle",
+      "names": [
+        "uber.com"
+      ]
+    },
+    {
+      "id": "uber-eats",
+      "name": "Uber Eats",
+      "zh": "Uber Eats",
+      "zhHant": "Uber Eats",
+      "category": "lifestyle",
+      "names": [
+        "ubereats.com"
+      ]
+    }
+  ]
+}

@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "cmb",
-    "name": "China Merchants Bank"
+    "name": "China Merchants Bank",
+    "zh": "招商银行",
+    "zhHant": "招商銀行"
   },
   "services": [
     {
       "id": "cmb-wing-lung",
       "name": "CMB Wing Lung Bank",
+      "zh": "招商永隆银行",
+      "zhHant": "招商永隆銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -17,6 +21,8 @@
     {
       "id": "cmb",
       "name": "China Merchants Bank",
+      "zh": "招商银行",
+      "zhHant": "招商銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",

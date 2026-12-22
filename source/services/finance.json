@@ -3,6 +3,8 @@
     {
       "id": "stripe",
       "name": "Stripe",
+      "zh": "Stripe",
+      "zhHant": "Stripe",
       "category": "finance",
       "lists": {
         "Library/Finance/Stripe.list": [
@@ -16,6 +18,8 @@
     {
       "id": "paypal",
       "name": "PayPal",
+      "zh": "贝宝",
+      "zhHant": "貝寶",
       "category": "finance",
       "lists": {
         "Library/Finance/PayPal.list": [
@@ -29,6 +33,8 @@
     {
       "id": "binance",
       "name": "Binance",
+      "zh": "币安",
+      "zhHant": "幣安",
       "category": "finance",
       "lists": {
         "Library/Finance/Binance.list": [
@@ -46,6 +52,8 @@
     {
       "id": "coinbase",
       "name": "Coinbase",
+      "zh": "Coinbase",
+      "zhHant": "Coinbase",
       "category": "finance",
       "lists": {
         "Library/Finance/Crypto.list": [
@@ -56,6 +64,8 @@
     {
       "id": "okx",
       "name": "OKX",
+      "zh": "欧易",
+      "zhHant": "歐易",
       "category": "finance",
       "lists": {
         "Library/Finance/Crypto.list": [
@@ -67,6 +77,8 @@
     {
       "id": "bybit",
       "name": "Bybit",
+      "zh": "Bybit",
+      "zhHant": "Bybit",
       "category": "finance",
       "lists": {
         "Library/Finance/Crypto.list": [
@@ -77,6 +89,8 @@
     {
       "id": "bitget",
       "name": "Bitget",
+      "zh": "Bitget",
+      "zhHant": "Bitget",
       "category": "finance",
       "lists": {
         "Library/Finance/Crypto.list": [
@@ -87,6 +101,8 @@
     {
       "id": "kraken",
       "name": "Kraken",
+      "zh": "Kraken",
+      "zhHant": "Kraken",
       "category": "finance",
       "lists": {
         "Library/Finance/Crypto.list": [
@@ -97,6 +113,8 @@
     {
       "id": "kucoin",
       "name": "KuCoin",
+      "zh": "库币",
+      "zhHant": "庫幣",
       "category": "finance",
       "lists": {
         "Library/Finance/Crypto.list": [
@@ -107,6 +125,8 @@
     {
       "id": "gate",
       "name": "Gate",
+      "zh": "Gate",
+      "zhHant": "Gate",
       "category": "finance",
       "lists": {
         "Library/Finance/Crypto.list": [
@@ -117,6 +137,8 @@
     {
       "id": "blockchain-com",
       "name": "Blockchain.com",
+      "zh": "Blockchain.com",
+      "zhHant": "Blockchain.com",
       "category": "finance",
       "lists": {
         "Library/Finance/Crypto.list": [
@@ -127,6 +149,8 @@
     {
       "id": "etherscan",
       "name": "Etherscan",
+      "zh": "Etherscan",
+      "zhHant": "Etherscan",
       "category": "finance",
       "lists": {
         "Library/Finance/Crypto.list": [
@@ -138,6 +162,7 @@
       "id": "futu",
       "name": "Futu",
       "zh": "富途",
+      "zhHant": "富途",
       "category": "finance",
       "subcategory": "broker",
       "region": "hk",
@@ -154,6 +179,7 @@
       "id": "longbridge",
       "name": "Longbridge",
       "zh": "长桥",
+      "zhHant": "長橋",
       "category": "finance",
       "subcategory": "broker",
       "region": "hk",
@@ -180,6 +206,7 @@
       "id": "yiqianbao",
       "name": "Ping An 1QianBao",
       "zh": "壹钱包",
+      "zhHant": "壹錢包",
       "category": "finance",
       "lists": {
         "Library/Platforms/China.list": [
@@ -192,6 +219,8 @@
     {
       "id": "citi-hk",
       "name": "Citi Hong Kong",
+      "zh": "花旗银行（香港）",
+      "zhHant": "花旗銀行（香港）",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -202,6 +231,8 @@
     {
       "id": "dbs-hk",
       "name": "DBS Hong Kong",
+      "zh": "星展银行（香港）",
+      "zhHant": "星展銀行（香港）",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -213,6 +244,8 @@
     {
       "id": "bank-of-east-asia",
       "name": "Bank of East Asia",
+      "zh": "东亚银行",
+      "zhHant": "東亞銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -223,6 +256,8 @@
     {
       "id": "chiyu-bank",
       "name": "Chiyu Banking Corporation",
+      "zh": "集友银行",
+      "zhHant": "集友銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -233,6 +268,8 @@
     {
       "id": "nanyang-commercial-bank",
       "name": "Nanyang Commercial Bank",
+      "zh": "南洋商业银行",
+      "zhHant": "南洋商業銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -243,6 +280,8 @@
     {
       "id": "dah-sing-bank",
       "name": "Dah Sing Bank",
+      "zh": "大新银行",
+      "zhHant": "大新銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -253,6 +292,8 @@
     {
       "id": "chong-hing-bank",
       "name": "Chong Hing Bank",
+      "zh": "创兴银行",
+      "zhHant": "創興銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -263,6 +304,8 @@
     {
       "id": "fubon-bank-hk",
       "name": "Fubon Bank (Hong Kong)",
+      "zh": "富邦银行（香港）",
+      "zhHant": "富邦銀行（香港）",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -273,6 +316,8 @@
     {
       "id": "shanghai-commercial-bank",
       "name": "Shanghai Commercial Bank",
+      "zh": "上海商业银行",
+      "zhHant": "上海商業銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -283,6 +328,8 @@
     {
       "id": "ocbc-hk",
       "name": "OCBC Hong Kong",
+      "zh": "华侨银行（香港）",
+      "zhHant": "華僑銀行（香港）",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -293,6 +340,8 @@
     {
       "id": "public-bank-hk",
       "name": "Public Bank (Hong Kong)",
+      "zh": "大众银行（香港）",
+      "zhHant": "大眾銀行（香港）",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -303,6 +352,8 @@
     {
       "id": "za-bank",
       "name": "ZA Bank",
+      "zh": "众安银行",
+      "zhHant": "眾安銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -316,6 +367,8 @@
     {
       "id": "livi-bank",
       "name": "livi bank",
+      "zh": "理慧银行",
+      "zhHant": "理慧銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -326,6 +379,8 @@
     {
       "id": "welab-bank",
       "name": "WeLab Bank",
+      "zh": "汇立银行",
+      "zhHant": "匯立銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -336,6 +391,8 @@
     {
       "id": "airstar-bank",
       "name": "Airstar Bank",
+      "zh": "天星银行",
+      "zhHant": "天星銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -346,6 +403,8 @@
     {
       "id": "fusion-bank",
       "name": "Fusion Bank",
+      "zh": "富融银行",
+      "zhHant": "富融銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -356,6 +415,8 @@
     {
       "id": "american-express",
       "name": "American Express",
+      "zh": "美国运通",
+      "zhHant": "美國運通",
       "category": "finance",
       "subcategory": "bank",
       "region": "us",
@@ -367,6 +428,8 @@
     {
       "id": "chase",
       "name": "Chase",
+      "zh": "大通银行",
+      "zhHant": "大通銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "us",
@@ -377,6 +440,8 @@
     {
       "id": "barclays",
       "name": "Barclays",
+      "zh": "巴克莱银行",
+      "zhHant": "巴克萊銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "gb",
@@ -388,6 +453,8 @@
     {
       "id": "agricultural-bank-of-china",
       "name": "Agricultural Bank of China",
+      "zh": "农业银行",
+      "zhHant": "農業銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -399,6 +466,8 @@
     {
       "id": "postal-savings-bank-of-china",
       "name": "Postal Savings Bank of China",
+      "zh": "邮储银行",
+      "zhHant": "郵儲銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -409,6 +478,8 @@
     {
       "id": "industrial-bank",
       "name": "Industrial Bank",
+      "zh": "兴业银行",
+      "zhHant": "興業銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -419,6 +490,8 @@
     {
       "id": "china-minsheng-bank",
       "name": "China Minsheng Bank",
+      "zh": "民生银行",
+      "zhHant": "民生銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -430,6 +503,8 @@
     {
       "id": "china-everbright-bank",
       "name": "China Everbright Bank",
+      "zh": "光大银行",
+      "zhHant": "光大銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -440,6 +515,8 @@
     {
       "id": "shanghai-pudong-development-bank",
       "name": "Shanghai Pudong Development Bank",
+      "zh": "浦发银行",
+      "zhHant": "浦發銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -450,6 +527,8 @@
     {
       "id": "hua-xia-bank",
       "name": "Hua Xia Bank",
+      "zh": "华夏银行",
+      "zhHant": "華夏銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -460,6 +539,8 @@
     {
       "id": "china-guangfa-bank",
       "name": "China Guangfa Bank",
+      "zh": "广发银行",
+      "zhHant": "廣發銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -471,6 +552,8 @@
     {
       "id": "china-zheshang-bank",
       "name": "China Zheshang Bank",
+      "zh": "浙商银行",
+      "zhHant": "浙商銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -481,6 +564,8 @@
     {
       "id": "china-bohai-bank",
       "name": "China Bohai Bank",
+      "zh": "渤海银行",
+      "zhHant": "渤海銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -491,6 +576,8 @@
     {
       "id": "hengfeng-bank",
       "name": "Hengfeng Bank",
+      "zh": "恒丰银行",
+      "zhHant": "恒豐銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -501,6 +588,8 @@
     {
       "id": "webank",
       "name": "WeBank",
+      "zh": "微众银行",
+      "zhHant": "微眾銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -511,6 +600,8 @@
     {
       "id": "mybank",
       "name": "MYbank",
+      "zh": "网商银行",
+      "zhHant": "網商銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -522,6 +613,7 @@
       "id": "dongguan-bank",
       "name": "Bank of Dongguan",
       "zh": "东莞银行",
+      "zhHant": "東莞銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
@@ -532,11 +624,94 @@
     {
       "id": "cfca",
       "name": "China Financial Certification Authority",
+      "zh": "中国金融认证中心",
+      "zhHant": "中國金融認證中心",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",
       "routes": [
         "DOMAIN-SUFFIX,cfca.com.cn"
+      ]
+    },
+    {
+      "id": "octopus",
+      "name": "Octopus",
+      "zh": "八达通",
+      "zhHant": "八達通",
+      "category": "finance",
+      "names": [
+        "octopus.com.hk"
+      ]
+    },
+    {
+      "id": "zhongan",
+      "name": "ZhongAn Insurance",
+      "zh": "众安保险",
+      "zhHant": "眾安保險",
+      "category": "finance",
+      "names": [
+        "zhongan.com"
+      ]
+    },
+    {
+      "id": "webull",
+      "name": "Webull",
+      "zh": "微牛",
+      "zhHant": "微牛",
+      "category": "finance",
+      "names": [
+        "webull.com",
+        "webull.hk"
+      ]
+    },
+    {
+      "id": "aeon-credit",
+      "name": "AEON Credit Service",
+      "zh": "AEON 信贷财务",
+      "zhHant": "AEON 信貸財務",
+      "category": "finance",
+      "names": [
+        "aeon.com.hk"
+      ]
+    },
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "zh": "Mercury",
+      "zhHant": "Mercury",
+      "category": "finance",
+      "names": [
+        "mercury.com"
+      ]
+    },
+    {
+      "id": "onekey",
+      "name": "OneKey",
+      "zh": "OneKey",
+      "zhHant": "OneKey",
+      "category": "finance",
+      "names": [
+        "onekey.so"
+      ]
+    },
+    {
+      "id": "plasma",
+      "name": "Plasma",
+      "zh": "Plasma",
+      "zhHant": "Plasma",
+      "category": "finance",
+      "names": [
+        "plasma.to"
+      ]
+    },
+    {
+      "id": "primecredit",
+      "name": "PrimeCredit",
+      "zh": "安信信贷",
+      "zhHant": "安信信貸",
+      "category": "finance",
+      "names": [
+        "primecredit.com"
       ]
     }
   ]

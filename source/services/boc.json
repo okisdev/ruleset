@@ -1,12 +1,16 @@
 {
   "owner": {
     "id": "boc",
-    "name": "Bank of China"
+    "name": "Bank of China",
+    "zh": "中国银行",
+    "zhHant": "中國銀行"
   },
   "services": [
     {
       "id": "bochk",
       "name": "Bank of China (Hong Kong)",
+      "zh": "中银香港",
+      "zhHant": "中銀香港",
       "category": "finance",
       "subcategory": "bank",
       "region": "hk",
@@ -25,6 +29,8 @@
     {
       "id": "boc",
       "name": "Bank of China",
+      "zh": "中国银行",
+      "zhHant": "中國銀行",
       "category": "finance",
       "subcategory": "bank",
       "region": "cn",

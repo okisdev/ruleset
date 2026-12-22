@@ -1,0 +1,1025 @@
+{
+  "types": [
+    {
+      "id": "online-shopping",
+      "name": "Online shopping",
+      "zh": "网购",
+      "zhHant": "網購"
+    },
+    {
+      "id": "supermarket",
+      "name": "Supermarket",
+      "zh": "超市",
+      "zhHant": "超市"
+    },
+    {
+      "id": "convenience-store",
+      "name": "Convenience store",
+      "zh": "便利店",
+      "zhHant": "便利店"
+    },
+    {
+      "id": "duty-free",
+      "name": "Duty free",
+      "zh": "免税店",
+      "zhHant": "免稅店"
+    },
+    {
+      "id": "household",
+      "name": "Household goods",
+      "zh": "日用百货",
+      "zhHant": "日用百貨"
+    },
+    {
+      "id": "furniture",
+      "name": "Furniture and appliances",
+      "zh": "家居家电",
+      "zhHant": "家居家電"
+    },
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "zh": "数码电子",
+      "zhHant": "數碼電子"
+    },
+    {
+      "id": "food-delivery",
+      "name": "Food delivery",
+      "zh": "外卖",
+      "zhHant": "外賣"
+    },
+    {
+      "id": "fast-food",
+      "name": "Fast food",
+      "zh": "快餐",
+      "zhHant": "快餐"
+    },
+    {
+      "id": "restaurant",
+      "name": "Restaurant",
+      "zh": "餐厅",
+      "zhHant": "餐廳"
+    },
+    {
+      "id": "cafe",
+      "name": "Coffee and tea",
+      "zh": "咖啡茶饮",
+      "zhHant": "咖啡茶飲"
+    },
+    {
+      "id": "travel",
+      "name": "Travel booking",
+      "zh": "旅行平台",
+      "zhHant": "旅行平台"
+    },
+    {
+      "id": "lodging",
+      "name": "Lodging",
+      "zh": "住宿",
+      "zhHant": "住宿"
+    },
+    {
+      "id": "airline",
+      "name": "Air tickets",
+      "zh": "机票",
+      "zhHant": "機票"
+    },
+    {
+      "id": "railway",
+      "name": "Railway",
+      "zh": "火车",
+      "zhHant": "火車"
+    },
+    {
+      "id": "public-transport",
+      "name": "Public transport",
+      "zh": "公共交通",
+      "zhHant": "公共交通"
+    },
+    {
+      "id": "ride-hailing",
+      "name": "Ride hailing",
+      "zh": "打车",
+      "zhHant": "打車"
+    },
+    {
+      "id": "bike-sharing",
+      "name": "Bike sharing",
+      "zh": "共享单车",
+      "zhHant": "共享單車"
+    },
+    {
+      "id": "charging",
+      "name": "Charging and fuel",
+      "zh": "充电加油",
+      "zhHant": "充電加油"
+    },
+    {
+      "id": "parking",
+      "name": "Parking and tolls",
+      "zh": "停车过路",
+      "zhHant": "停車過路"
+    },
+    {
+      "id": "automaker",
+      "name": "Automaker",
+      "zh": "汽车",
+      "zhHant": "汽車"
+    },
+    {
+      "id": "courier",
+      "name": "Courier",
+      "zh": "快递",
+      "zhHant": "快遞"
+    },
+    {
+      "id": "telecom",
+      "name": "Telecom",
+      "zh": "话费流量",
+      "zhHant": "話費流量"
+    },
+    {
+      "id": "utility",
+      "name": "Utilities",
+      "zh": "水电燃气",
+      "zhHant": "水電燃氣"
+    },
+    {
+      "id": "rental",
+      "name": "Rent",
+      "zh": "房租",
+      "zhHant": "房租"
+    },
+    {
+      "id": "software",
+      "name": "Software",
+      "zh": "软件服务",
+      "zhHant": "軟件服務"
+    },
+    {
+      "id": "streaming",
+      "name": "Media membership",
+      "zh": "影音会员",
+      "zhHant": "影音會員"
+    },
+    {
+      "id": "ticketing",
+      "name": "Event tickets",
+      "zh": "演出赛事",
+      "zhHant": "演出賽事"
+    },
+    {
+      "id": "lottery",
+      "name": "Lottery",
+      "zh": "彩票",
+      "zhHant": "彩票"
+    },
+    {
+      "id": "bank",
+      "name": "Bank",
+      "zh": "银行",
+      "zhHant": "銀行"
+    },
+    {
+      "id": "insurance",
+      "name": "Insurance",
+      "zh": "保险",
+      "zhHant": "保險"
+    },
+    {
+      "id": "payment",
+      "name": "Payment",
+      "zh": "支付",
+      "zhHant": "支付"
+    },
+    {
+      "id": "broker",
+      "name": "Broker",
+      "zh": "券商",
+      "zhHant": "券商"
+    },
+    {
+      "id": "crypto",
+      "name": "Crypto",
+      "zh": "加密货币",
+      "zhHant": "加密貨幣"
+    },
+    {
+      "id": "credit",
+      "name": "Consumer credit",
+      "zh": "消费信贷",
+      "zhHant": "消費信貸"
+    }
+  ],
+  "brands": {
+    "1688": {
+      "type": "online-shopping"
+    },
+    "aeon-credit": {
+      "type": "credit"
+    },
+    "agoda": {
+      "type": "travel",
+      "about": "酒店预订"
+    },
+    "agricultural-bank-of-china": {
+      "type": "bank"
+    },
+    "airbnb": {
+      "type": "lodging",
+      "about": "民宿预订"
+    },
+    "airstar-bank": {
+      "type": "bank",
+      "aliases": [
+        "EleBank"
+      ]
+    },
+    "alipay": {
+      "type": "payment",
+      "about": "移动支付"
+    },
+    "alipay-hk": {
+      "type": "payment",
+      "about": "支付宝的香港钱包"
+    },
+    "alittle-tea": {
+      "type": "cafe",
+      "about": "台式奶茶"
+    },
+    "aliyun": {
+      "type": "software",
+      "about": "云服务"
+    },
+    "amap": {
+      "type": "ride-hailing",
+      "about": "地图、导航和聚合打车"
+    },
+    "amazon": {
+      "type": "online-shopping",
+      "about": "综合电商"
+    },
+    "american-express": {
+      "type": "bank"
+    },
+    "ant-bank-hk": {
+      "type": "bank"
+    },
+    "app-store": {
+      "type": "software",
+      "about": "苹果的应用和订阅"
+    },
+    "apple": {
+      "type": "electronics",
+      "about": "苹果官方零售"
+    },
+    "bank-of-east-asia": {
+      "type": "bank"
+    },
+    "barclays": {
+      "type": "bank"
+    },
+    "binance": {
+      "type": "crypto"
+    },
+    "bitget": {
+      "type": "crypto"
+    },
+    "blue-bottle-coffee": {
+      "type": "cafe",
+      "about": "精品咖啡"
+    },
+    "boc": {
+      "type": "bank"
+    },
+    "bochk": {
+      "type": "bank"
+    },
+    "bocom": {
+      "type": "bank"
+    },
+    "bocom-hk": {
+      "type": "bank"
+    },
+    "bybit": {
+      "type": "crypto"
+    },
+    "cainiao": {
+      "type": "courier",
+      "about": "阿里的物流"
+    },
+    "cathay-pacific": {
+      "type": "airline",
+      "about": "香港的航空公司",
+      "aliases": [
+        "Cathay"
+      ]
+    },
+    "ccb": {
+      "type": "bank"
+    },
+    "ccb-asia": {
+      "type": "bank"
+    },
+    "cfca": {
+      "type": "bank"
+    },
+    "chase": {
+      "type": "bank"
+    },
+    "china-bohai-bank": {
+      "type": "bank"
+    },
+    "china-everbright-bank": {
+      "type": "bank"
+    },
+    "china-guangfa-bank": {
+      "type": "bank"
+    },
+    "china-minsheng-bank": {
+      "type": "bank"
+    },
+    "china-mobile": {
+      "type": "telecom",
+      "about": "电讯商"
+    },
+    "china-mobile-hk": {
+      "type": "telecom",
+      "about": "香港电讯商",
+      "aliases": [
+        "CMHK"
+      ]
+    },
+    "china-railway": {
+      "type": "railway",
+      "about": "中国铁路官方购票",
+      "aliases": [
+        "铁路12306"
+      ]
+    },
+    "china-southern-power-grid": {
+      "type": "utility",
+      "about": "广东等南方五省区的电网",
+      "aliases": [
+        "南网在线",
+        "广东电网",
+        "东莞供电局"
+      ]
+    },
+    "china-sports-lottery": {
+      "type": "lottery",
+      "about": "体彩",
+      "aliases": [
+        "体彩"
+      ]
+    },
+    "china-telecom": {
+      "type": "telecom",
+      "about": "电讯商"
+    },
+    "china-unicom": {
+      "type": "telecom",
+      "about": "电讯商"
+    },
+    "china-zheshang-bank": {
+      "type": "bank"
+    },
+    "chiyu-bank": {
+      "type": "bank"
+    },
+    "chong-hing-bank": {
+      "type": "bank"
+    },
+    "circle-k": {
+      "type": "convenience-store",
+      "about": "连锁便利店"
+    },
+    "citi-hk": {
+      "type": "bank"
+    },
+    "citic": {
+      "type": "bank"
+    },
+    "citic-international": {
+      "type": "bank"
+    },
+    "cloudflare": {
+      "type": "software",
+      "about": "域名、网络和托管"
+    },
+    "clp-power": {
+      "type": "utility",
+      "about": "香港的电力公司",
+      "aliases": [
+        "CLP"
+      ]
+    },
+    "cmb": {
+      "type": "bank"
+    },
+    "cmb-wing-lung": {
+      "type": "bank"
+    },
+    "cmlink": {
+      "type": "telecom",
+      "about": "中国移动的境外手机卡"
+    },
+    "coinbase": {
+      "type": "crypto"
+    },
+    "cotti-coffee": {
+      "type": "cafe",
+      "about": "连锁咖啡"
+    },
+    "cu": {
+      "type": "convenience-store",
+      "about": "韩国连锁便利店",
+      "aliases": [
+        "BGF Retail"
+      ]
+    },
+    "cursor": {
+      "type": "software",
+      "about": "代码编辑器"
+    },
+    "dah-sing-bank": {
+      "type": "bank"
+    },
+    "damai": {
+      "type": "ticketing",
+      "about": "演出票务",
+      "aliases": [
+        "大麦网"
+      ]
+    },
+    "dbs-hk": {
+      "type": "bank"
+    },
+    "dewu": {
+      "type": "online-shopping",
+      "about": "潮流鞋服和鉴定",
+      "aliases": [
+        "POIZON"
+      ]
+    },
+    "didi": {
+      "type": "ride-hailing",
+      "about": "网约车",
+      "aliases": [
+        "滴滴"
+      ]
+    },
+    "don-don-donki": {
+      "type": "supermarket",
+      "about": "日系折扣店",
+      "aliases": [
+        "DONKI"
+      ]
+    },
+    "dongguan-bank": {
+      "type": "bank"
+    },
+    "dongguan-tong": {
+      "type": "public-transport",
+      "about": "东莞交通卡"
+    },
+    "doordash": {
+      "type": "food-delivery",
+      "about": "美国外卖平台"
+    },
+    "douyin": {
+      "type": "streaming",
+      "about": "短视频和直播"
+    },
+    "douyin-shop": {
+      "type": "online-shopping",
+      "about": "直播和短视频电商",
+      "aliases": [
+        "抖音商城"
+      ]
+    },
+    "eleme": {
+      "type": "food-delivery",
+      "about": "外卖和即时配送，原饿了么",
+      "aliases": [
+        "淘宝闪购"
+      ]
+    },
+    "emart24": {
+      "type": "convenience-store",
+      "about": "韩国连锁便利店"
+    },
+    "familymart": {
+      "type": "convenience-store",
+      "about": "日系连锁便利店"
+    },
+    "foodpanda": {
+      "type": "food-delivery",
+      "about": "外卖平台"
+    },
+    "freshippo": {
+      "type": "supermarket",
+      "about": "阿里的生鲜超市",
+      "aliases": [
+        "盒马鲜生"
+      ]
+    },
+    "fubon-bank-hk": {
+      "type": "bank"
+    },
+    "fusion-bank": {
+      "type": "bank"
+    },
+    "futu": {
+      "type": "broker"
+    },
+    "gate": {
+      "type": "crypto"
+    },
+    "goofish": {
+      "type": "online-shopping",
+      "about": "二手交易平台"
+    },
+    "google": {
+      "type": "software",
+      "about": "搜索、云和软件服务"
+    },
+    "grab": {
+      "type": "ride-hailing",
+      "about": "东南亚的打车和外卖平台"
+    },
+    "gs25": {
+      "type": "convenience-store",
+      "about": "韩国连锁便利店"
+    },
+    "haidilao": {
+      "type": "restaurant",
+      "about": "火锅"
+    },
+    "hang-seng": {
+      "type": "bank"
+    },
+    "hellobike": {
+      "type": "bike-sharing",
+      "about": "共享单车",
+      "aliases": [
+        "哈啰出行"
+      ]
+    },
+    "hengfeng-bank": {
+      "type": "bank"
+    },
+    "heytea": {
+      "type": "cafe",
+      "about": "新式茶饮"
+    },
+    "hive-box": {
+      "type": "courier",
+      "about": "快递柜"
+    },
+    "hk-express": {
+      "type": "airline",
+      "about": "香港的廉价航空"
+    },
+    "hong-kong-airlines": {
+      "type": "airline",
+      "about": "香港的航空公司"
+    },
+    "honor": {
+      "type": "electronics"
+    },
+    "hopegoo": {
+      "type": "travel",
+      "about": "同程在香港的预订平台"
+    },
+    "hsbc-china": {
+      "type": "bank"
+    },
+    "hsbc-hk": {
+      "type": "bank"
+    },
+    "hua-xia-bank": {
+      "type": "bank"
+    },
+    "huawei": {
+      "type": "electronics"
+    },
+    "icbc": {
+      "type": "bank"
+    },
+    "icbc-asia": {
+      "type": "bank"
+    },
+    "ikea": {
+      "type": "furniture",
+      "about": "家具和家居用品",
+      "aliases": [
+        "宜家家居"
+      ]
+    },
+    "in-n-out": {
+      "type": "fast-food",
+      "about": "美国西岸的汉堡"
+    },
+    "industrial-bank": {
+      "type": "bank"
+    },
+    "jd": {
+      "type": "online-shopping",
+      "about": "综合电商",
+      "aliases": [
+        "JINGDONG",
+        "京东商城"
+      ]
+    },
+    "jie-parking": {
+      "type": "parking",
+      "about": "停车缴费"
+    },
+    "joytel": {
+      "type": "telecom",
+      "about": "旅行上网卡"
+    },
+    "keeta": {
+      "type": "food-delivery",
+      "about": "美团在香港的外卖平台"
+    },
+    "kfc": {
+      "type": "fast-food",
+      "about": "炸鸡"
+    },
+    "kmb": {
+      "type": "public-transport",
+      "about": "香港九龙巴士"
+    },
+    "kraken": {
+      "type": "crypto"
+    },
+    "kuaidian": {
+      "type": "charging",
+      "about": "聚合充电"
+    },
+    "kucoin": {
+      "type": "crypto"
+    },
+    "lawson": {
+      "type": "convenience-store",
+      "about": "日系连锁便利店"
+    },
+    "lime": {
+      "type": "bike-sharing",
+      "about": "共享滑板车和单车"
+    },
+    "livi-bank": {
+      "type": "bank"
+    },
+    "longbridge": {
+      "type": "broker"
+    },
+    "lotte-duty-free": {
+      "type": "duty-free",
+      "about": "韩国乐天免税店"
+    },
+    "luckin-coffee": {
+      "type": "cafe",
+      "about": "连锁咖啡",
+      "aliases": [
+        "luckin"
+      ]
+    },
+    "lyft": {
+      "type": "ride-hailing",
+      "about": "美国网约车"
+    },
+    "mcdonalds": {
+      "type": "fast-food",
+      "about": "汉堡",
+      "aliases": [
+        "金拱门"
+      ]
+    },
+    "meituan": {
+      "type": "food-delivery",
+      "about": "外卖、团购和本地生活"
+    },
+    "meiyijia": {
+      "type": "convenience-store",
+      "about": "广东的连锁便利店"
+    },
+    "mercury": {
+      "type": "bank"
+    },
+    "mixue": {
+      "type": "cafe",
+      "about": "平价茶饮和冰淇淋"
+    },
+    "mox-bank": {
+      "type": "bank"
+    },
+    "mtr": {
+      "type": "public-transport",
+      "about": "香港地铁"
+    },
+    "muji": {
+      "type": "household",
+      "about": "日系生活用品"
+    },
+    "mybank": {
+      "type": "bank"
+    },
+    "nanyang-commercial-bank": {
+      "type": "bank"
+    },
+    "netease-music": {
+      "type": "streaming",
+      "about": "音乐会员"
+    },
+    "netflix": {
+      "type": "streaming",
+      "about": "流媒体"
+    },
+    "ocbc-hk": {
+      "type": "bank"
+    },
+    "octopus": {
+      "type": "payment",
+      "about": "香港储值卡，用于交通和小额消费"
+    },
+    "okx": {
+      "type": "crypto"
+    },
+    "ole": {
+      "type": "supermarket",
+      "about": "华润的精品超市"
+    },
+    "onekey": {
+      "type": "crypto"
+    },
+    "oura": {
+      "type": "electronics",
+      "about": "智能戒指"
+    },
+    "pao-bank": {
+      "type": "bank"
+    },
+    "paypal": {
+      "type": "payment"
+    },
+    "pinduoduo": {
+      "type": "online-shopping",
+      "about": "综合电商"
+    },
+    "ping-an": {
+      "type": "insurance",
+      "about": "保险、银行和金融服务"
+    },
+    "plasma": {
+      "type": "bank"
+    },
+    "postal-savings-bank-of-china": {
+      "type": "bank"
+    },
+    "primecredit": {
+      "type": "credit",
+      "aliases": [
+        "安信"
+      ]
+    },
+    "public-bank-hk": {
+      "type": "bank"
+    },
+    "rainbow": {
+      "type": "household",
+      "about": "百货商场",
+      "aliases": [
+        "天虹商场",
+        "TIANHONG"
+      ]
+    },
+    "rentsmart": {
+      "type": "rental",
+      "about": "用信用卡交租的平台"
+    },
+    "safeway": {
+      "type": "supermarket",
+      "about": "美国连锁超市"
+    },
+    "saizeriya": {
+      "type": "restaurant",
+      "about": "平价意式餐厅"
+    },
+    "sams-club": {
+      "type": "supermarket",
+      "about": "沃尔玛旗下的会员制仓储店",
+      "aliases": [
+        "山姆"
+      ]
+    },
+    "seven-eleven": {
+      "type": "convenience-store",
+      "about": "连锁便利店",
+      "aliases": [
+        "7-11",
+        "SEVEN-ELEVEN"
+      ]
+    },
+    "sf-express": {
+      "type": "courier",
+      "about": "快递",
+      "aliases": [
+        "顺丰"
+      ]
+    },
+    "shanghai-commercial-bank": {
+      "type": "bank"
+    },
+    "shanghai-pudong-development-bank": {
+      "type": "bank"
+    },
+    "shenzhen-gas": {
+      "type": "utility",
+      "about": "管道燃气",
+      "aliases": [
+        "深圳市燃气集团"
+      ]
+    },
+    "shenzhen-tong": {
+      "type": "public-transport",
+      "about": "深圳交通卡"
+    },
+    "standard-chartered-hk": {
+      "type": "bank"
+    },
+    "star-charge": {
+      "type": "charging",
+      "about": "充电网络"
+    },
+    "starbucks": {
+      "type": "cafe",
+      "about": "连锁咖啡"
+    },
+    "stripe": {
+      "type": "software",
+      "about": "收款和公司注册"
+    },
+    "sushiro": {
+      "type": "restaurant",
+      "about": "回转寿司",
+      "aliases": [
+        "スシロー"
+      ]
+    },
+    "taobao": {
+      "type": "online-shopping",
+      "about": "综合电商"
+    },
+    "tap-and-go": {
+      "type": "payment"
+    },
+    "target": {
+      "type": "supermarket",
+      "about": "美国连锁百货超市"
+    },
+    "teld": {
+      "type": "charging",
+      "about": "充电网络"
+    },
+    "tesla": {
+      "type": "automaker",
+      "about": "电动车和充电网络"
+    },
+    "tmall": {
+      "type": "online-shopping",
+      "about": "品牌电商",
+      "aliases": [
+        "天猫超市",
+        "天猫国际"
+      ]
+    },
+    "tmoney": {
+      "type": "public-transport",
+      "about": "韩国交通卡"
+    },
+    "trader-joes": {
+      "type": "supermarket",
+      "about": "美国连锁超市"
+    },
+    "trip": {
+      "type": "travel",
+      "about": "机票、酒店和火车票",
+      "aliases": [
+        "Ctrip",
+        "携程旅行"
+      ]
+    },
+    "uber": {
+      "type": "ride-hailing",
+      "about": "网约车"
+    },
+    "uber-eats": {
+      "type": "food-delivery",
+      "about": "Uber 的外卖平台"
+    },
+    "unionpay": {
+      "type": "payment",
+      "about": "银行卡组织",
+      "aliases": [
+        "云闪付"
+      ]
+    },
+    "united-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "vercel": {
+      "type": "software",
+      "about": "网站托管"
+    },
+    "walmart": {
+      "type": "supermarket",
+      "about": "连锁大卖场",
+      "aliases": [
+        "WAL-MART"
+      ]
+    },
+    "webank": {
+      "type": "bank"
+    },
+    "webull": {
+      "type": "broker"
+    },
+    "wechat": {
+      "type": "payment",
+      "about": "即时通讯和移动支付"
+    },
+    "wechat-pay-hk": {
+      "type": "payment",
+      "about": "微信支付的香港钱包"
+    },
+    "welab-bank": {
+      "type": "bank"
+    },
+    "whole-foods": {
+      "type": "supermarket",
+      "about": "亚马逊旗下的有机超市",
+      "aliases": [
+        "WHOLEFDS",
+        "Whole Foods"
+      ]
+    },
+    "x": {
+      "type": "software",
+      "about": "社交平台会员"
+    },
+    "xiaohongshu": {
+      "type": "online-shopping",
+      "about": "内容社区和电商",
+      "aliases": [
+        "RedNote"
+      ]
+    },
+    "xiaoju-charging": {
+      "type": "charging",
+      "about": "滴滴的充电网络"
+    },
+    "xiaomi": {
+      "type": "electronics"
+    },
+    "xindiantu": {
+      "type": "charging",
+      "about": "聚合充电"
+    },
+    "xpeng": {
+      "type": "automaker",
+      "about": "电动车和充电网络"
+    },
+    "youku": {
+      "type": "streaming",
+      "about": "视频会员"
+    },
+    "youtube": {
+      "type": "streaming",
+      "about": "视频和流媒体会员"
+    },
+    "za-bank": {
+      "type": "bank"
+    },
+    "zhongan": {
+      "type": "insurance",
+      "about": "互联网保险",
+      "aliases": [
+        "众安"
+      ]
+    },
+    "ziroom": {
+      "type": "rental",
+      "about": "长租公寓"
+    },
+    "zto": {
+      "type": "courier",
+      "aliases": [
+        "中通"
+      ]
+    }
+  }
+}
