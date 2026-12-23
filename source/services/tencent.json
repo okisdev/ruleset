@@ -234,6 +234,16 @@
       "zh": "微信支付香港",
       "zhHant": "微信支付香港",
       "category": "finance"
+    },
+    {
+      "id": "weread",
+      "name": "WeRead",
+      "zh": "微信读书",
+      "zhHant": "微信讀書",
+      "category": "shopping",
+      "names": [
+        "weread.qq.com"
+      ]
     }
   ]
 }

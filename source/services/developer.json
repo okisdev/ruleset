@@ -630,6 +630,26 @@
       "names": [
         "shadcn.com"
       ]
+    },
+    {
+      "id": "resend",
+      "name": "Resend",
+      "zh": "Resend",
+      "zhHant": "Resend",
+      "category": "developer",
+      "names": [
+        "resend.com"
+      ]
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio",
+      "zh": "Twilio",
+      "zhHant": "Twilio",
+      "category": "developer",
+      "names": [
+        "twilio.com"
+      ]
     }
   ]
 }

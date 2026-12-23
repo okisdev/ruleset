@@ -1,0 +1,27 @@
+{
+  "owner": {
+    "id": "tam-jai-international",
+    "name": "Tam Jai International",
+    "zh": "谭仔国际",
+    "zhHant": "譚仔國際"
+  },
+  "services": [
+    {
+      "id": "tam-jai",
+      "name": "TamJai Yunnan Mixian",
+      "zh": "谭仔云南米线",
+      "zhHant": "譚仔雲南米線",
+      "category": "lifestyle"
+    },
+    {
+      "id": "tam-jai-samgor",
+      "name": "TamJai SamGor",
+      "zh": "谭仔三哥米线",
+      "zhHant": "譚仔三哥米線",
+      "category": "lifestyle",
+      "names": [
+        "tjsamgor.com"
+      ]
+    }
+  ]
+}

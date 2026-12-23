@@ -82,6 +82,26 @@
       "names": [
         "wholefoodsmarket.com"
       ]
+    },
+    {
+      "id": "one-medical",
+      "name": "One Medical",
+      "zh": "One Medical",
+      "zhHant": "One Medical",
+      "category": "lifestyle",
+      "names": [
+        "onemedical.com"
+      ]
+    },
+    {
+      "id": "audible",
+      "name": "Audible",
+      "zh": "Audible",
+      "zhHant": "Audible",
+      "category": "video",
+      "names": [
+        "audible.com"
+      ]
     }
   ]
 }

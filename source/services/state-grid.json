@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "state-grid",
+    "name": "State Grid",
+    "zh": "国家电网",
+    "zhHant": "國家電網"
+  },
+  "services": [
+    {
+      "id": "state-grid-ev",
+      "name": "State Grid EV",
+      "zh": "e充电",
+      "zhHant": "e充電",
+      "category": "lifestyle",
+      "names": [
+        "echargenet.com"
+      ]
+    },
+    {
+      "id": "state-grid",
+      "name": "State Grid",
+      "zh": "国家电网",
+      "zhHant": "國家電網",
+      "category": "lifestyle",
+      "names": [
+        "sgcc.com.cn",
+        "95598.cn"
+      ]
+    }
+  ]
+}

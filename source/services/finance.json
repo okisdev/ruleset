@@ -25,8 +25,7 @@
         "Library/Finance/PayPal.list": [
           "DOMAIN-SUFFIX,braintreegateway.com",
           "DOMAIN-SUFFIX,paypal.com",
-          "DOMAIN-SUFFIX,paypalobjects.com",
-          "DOMAIN-SUFFIX,venmo.com"
+          "DOMAIN-SUFFIX,paypalobjects.com"
         ]
       }
     },
@@ -722,6 +721,423 @@
       "category": "finance",
       "names": [
         "thesim.com"
+      ]
+    },
+    {
+      "id": "picc",
+      "name": "PICC",
+      "zh": "中国人民保险",
+      "zhHant": "中國人民保險",
+      "category": "finance",
+      "names": [
+        "picc.com",
+        "picc.com.cn",
+        "epicc.com.cn"
+      ]
+    },
+    {
+      "id": "china-life",
+      "name": "China Life",
+      "zh": "中国人寿",
+      "zhHant": "中國人壽",
+      "category": "finance",
+      "names": [
+        "chinalife.com.cn",
+        "e-chinalife.com"
+      ]
+    },
+    {
+      "id": "cpic",
+      "name": "CPIC",
+      "zh": "中国太平洋保险",
+      "zhHant": "中國太平洋保險",
+      "category": "finance",
+      "names": [
+        "cpic.com.cn"
+      ]
+    },
+    {
+      "id": "aia",
+      "name": "AIA",
+      "zh": "友邦保险",
+      "zhHant": "友邦保險",
+      "category": "finance",
+      "names": [
+        "aia.com",
+        "aia.com.hk",
+        "aia.com.cn"
+      ]
+    },
+    {
+      "id": "prudential-hk",
+      "name": "Prudential Hong Kong",
+      "zh": "英国保诚（香港）",
+      "zhHant": "英國保誠（香港）",
+      "category": "finance",
+      "names": [
+        "prudential.com.hk"
+      ]
+    },
+    {
+      "id": "manulife",
+      "name": "Manulife",
+      "zh": "宏利",
+      "zhHant": "宏利",
+      "category": "finance",
+      "names": [
+        "manulife.com",
+        "manulife.com.hk"
+      ]
+    },
+    {
+      "id": "axa",
+      "name": "AXA",
+      "zh": "安盛",
+      "zhHant": "安盛",
+      "category": "finance",
+      "names": [
+        "axa.com",
+        "axa.com.hk"
+      ]
+    },
+    {
+      "id": "bupa",
+      "name": "Bupa",
+      "zh": "保柏",
+      "zhHant": "保柏",
+      "category": "finance",
+      "names": [
+        "bupa.com",
+        "bupa.com.hk"
+      ]
+    },
+    {
+      "id": "bowtie",
+      "name": "Bowtie",
+      "zh": "保泰人寿",
+      "zhHant": "保泰人壽",
+      "category": "finance",
+      "names": [
+        "bowtie.com.hk"
+      ]
+    },
+    {
+      "id": "wise",
+      "name": "Wise",
+      "zh": "Wise",
+      "zhHant": "Wise",
+      "category": "finance",
+      "names": [
+        "wise.com",
+        "transferwise.com"
+      ]
+    },
+    {
+      "id": "revolut",
+      "name": "Revolut",
+      "zh": "Revolut",
+      "zhHant": "Revolut",
+      "category": "finance",
+      "names": [
+        "revolut.com"
+      ]
+    },
+    {
+      "id": "venmo",
+      "name": "Venmo",
+      "zh": "Venmo",
+      "zhHant": "Venmo",
+      "category": "finance",
+      "lists": {
+        "Library/Finance/PayPal.list": [
+          "DOMAIN-SUFFIX,venmo.com"
+        ]
+      }
+    },
+    {
+      "id": "paddle",
+      "name": "Paddle",
+      "zh": "Paddle",
+      "zhHant": "Paddle",
+      "category": "finance",
+      "names": [
+        "paddle.com",
+        "paddle.net"
+      ]
+    },
+    {
+      "id": "klarna",
+      "name": "Klarna",
+      "zh": "Klarna",
+      "zhHant": "Klarna",
+      "category": "finance",
+      "names": [
+        "klarna.com"
+      ]
+    },
+    {
+      "id": "kpay",
+      "name": "KPay",
+      "zh": "KPay",
+      "zhHant": "KPay",
+      "category": "finance",
+      "names": [
+        "kpay-group.com"
+      ]
+    },
+    {
+      "id": "bank-of-america",
+      "name": "Bank of America",
+      "zh": "美国银行",
+      "zhHant": "美國銀行",
+      "category": "finance",
+      "names": [
+        "bankofamerica.com",
+        "bofa.com"
+      ]
+    },
+    {
+      "id": "wells-fargo",
+      "name": "Wells Fargo",
+      "zh": "富国银行",
+      "zhHant": "富國銀行",
+      "category": "finance",
+      "names": [
+        "wellsfargo.com"
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "Citibank",
+      "zh": "花旗银行",
+      "zhHant": "花旗銀行",
+      "category": "finance",
+      "names": [
+        "citi.com",
+        "citibank.com"
+      ]
+    },
+    {
+      "id": "capital-one",
+      "name": "Capital One",
+      "zh": "第一资本",
+      "zhHant": "第一資本",
+      "category": "finance",
+      "names": [
+        "capitalone.com"
+      ]
+    },
+    {
+      "id": "discover",
+      "name": "Discover",
+      "zh": "发现卡",
+      "zhHant": "發現卡",
+      "category": "finance",
+      "names": [
+        "discover.com"
+      ]
+    },
+    {
+      "id": "us-bank",
+      "name": "U.S. Bank",
+      "zh": "美国合众银行",
+      "zhHant": "美國合眾銀行",
+      "category": "finance",
+      "names": [
+        "usbank.com"
+      ]
+    },
+    {
+      "id": "pnc",
+      "name": "PNC Bank",
+      "zh": "PNC Bank",
+      "zhHant": "PNC Bank",
+      "category": "finance",
+      "names": [
+        "pnc.com"
+      ]
+    },
+    {
+      "id": "ally",
+      "name": "Ally Bank",
+      "zh": "Ally Bank",
+      "zhHant": "Ally Bank",
+      "category": "finance",
+      "names": [
+        "ally.com"
+      ]
+    },
+    {
+      "id": "sofi",
+      "name": "SoFi",
+      "zh": "SoFi",
+      "zhHant": "SoFi",
+      "category": "finance",
+      "names": [
+        "sofi.com"
+      ]
+    },
+    {
+      "id": "chime",
+      "name": "Chime",
+      "zh": "Chime",
+      "zhHant": "Chime",
+      "category": "finance",
+      "names": [
+        "chime.com"
+      ]
+    },
+    {
+      "id": "charles-schwab",
+      "name": "Charles Schwab",
+      "zh": "嘉信理财",
+      "zhHant": "嘉信理財",
+      "category": "finance",
+      "names": [
+        "schwab.com"
+      ]
+    },
+    {
+      "id": "fidelity",
+      "name": "Fidelity",
+      "zh": "富达投资",
+      "zhHant": "富達投資",
+      "category": "finance",
+      "names": [
+        "fidelity.com"
+      ]
+    },
+    {
+      "id": "robinhood",
+      "name": "Robinhood",
+      "zh": "罗宾汉",
+      "zhHant": "羅賓漢",
+      "category": "finance",
+      "names": [
+        "robinhood.com"
+      ]
+    },
+    {
+      "id": "interactive-brokers",
+      "name": "Interactive Brokers",
+      "zh": "盈透证券",
+      "zhHant": "盈透證券",
+      "category": "finance",
+      "names": [
+        "interactivebrokers.com",
+        "ibkr.com"
+      ]
+    },
+    {
+      "id": "vanguard",
+      "name": "Vanguard",
+      "zh": "先锋领航",
+      "zhHant": "先鋒領航",
+      "category": "finance",
+      "names": [
+        "vanguard.com"
+      ]
+    },
+    {
+      "id": "zelle",
+      "name": "Zelle",
+      "zh": "Zelle",
+      "zhHant": "Zelle",
+      "category": "finance",
+      "names": [
+        "zellepay.com",
+        "zelle.com"
+      ]
+    },
+    {
+      "id": "affirm",
+      "name": "Affirm",
+      "zh": "Affirm",
+      "zhHant": "Affirm",
+      "category": "finance",
+      "names": [
+        "affirm.com"
+      ]
+    },
+    {
+      "id": "bilt",
+      "name": "Bilt",
+      "zh": "Bilt",
+      "zhHant": "Bilt",
+      "category": "finance",
+      "names": [
+        "bilt.com",
+        "biltrewards.com"
+      ]
+    },
+    {
+      "id": "toast",
+      "name": "Toast",
+      "zh": "Toast",
+      "zhHant": "Toast",
+      "category": "finance",
+      "names": [
+        "toasttab.com"
+      ]
+    },
+    {
+      "id": "western-union",
+      "name": "Western Union",
+      "zh": "西联汇款",
+      "zhHant": "西聯匯款",
+      "category": "finance",
+      "names": [
+        "westernunion.com"
+      ]
+    },
+    {
+      "id": "geico",
+      "name": "GEICO",
+      "zh": "GEICO",
+      "zhHant": "GEICO",
+      "category": "finance",
+      "names": [
+        "geico.com"
+      ]
+    },
+    {
+      "id": "progressive",
+      "name": "Progressive",
+      "zh": "Progressive",
+      "zhHant": "Progressive",
+      "category": "finance",
+      "names": [
+        "progressive.com"
+      ]
+    },
+    {
+      "id": "state-farm",
+      "name": "State Farm",
+      "zh": "State Farm",
+      "zhHant": "State Farm",
+      "category": "finance",
+      "names": [
+        "statefarm.com"
+      ]
+    },
+    {
+      "id": "allstate",
+      "name": "Allstate",
+      "zh": "好事达",
+      "zhHant": "好事達",
+      "category": "finance",
+      "names": [
+        "allstate.com"
+      ]
+    },
+    {
+      "id": "lemonade",
+      "name": "Lemonade",
+      "zh": "Lemonade",
+      "zhHant": "Lemonade",
+      "category": "finance",
+      "names": [
+        "lemonade.com"
       ]
     }
   ]

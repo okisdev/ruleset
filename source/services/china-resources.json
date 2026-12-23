@@ -1,0 +1,44 @@
+{
+  "owner": {
+    "id": "china-resources",
+    "name": "China Resources",
+    "zh": "华润",
+    "zhHant": "華潤"
+  },
+  "services": [
+    {
+      "id": "ole",
+      "name": "Ole'",
+      "zh": "Ole'",
+      "zhHant": "Ole'",
+      "category": "shopping"
+    },
+    {
+      "id": "cr-vanguard",
+      "name": "CR Vanguard",
+      "zh": "华润万家",
+      "zhHant": "華潤萬家",
+      "category": "shopping",
+      "names": [
+        "crv.com.cn"
+      ]
+    },
+    {
+      "id": "blt",
+      "name": "blt",
+      "zh": "blt",
+      "zhHant": "blt",
+      "category": "shopping"
+    },
+    {
+      "id": "mixc",
+      "name": "MixC",
+      "zh": "万象城",
+      "zhHant": "萬象城",
+      "category": "shopping",
+      "names": [
+        "mixcapp.com"
+      ]
+    }
+  ]
+}

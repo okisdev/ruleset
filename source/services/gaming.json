@@ -149,6 +149,37 @@
           "DOMAIN-SUFFIX,gamer.com.tw"
         ]
       }
+    },
+    {
+      "id": "taptap",
+      "name": "TapTap",
+      "zh": "TapTap",
+      "zhHant": "TapTap",
+      "category": "gaming",
+      "names": [
+        "taptap.cn",
+        "taptap.io"
+      ]
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "zh": "罗布乐思",
+      "zhHant": "羅布樂思",
+      "category": "gaming",
+      "names": [
+        "roblox.com"
+      ]
+    },
+    {
+      "id": "gog",
+      "name": "GOG",
+      "zh": "GOG",
+      "zhHant": "GOG",
+      "category": "gaming",
+      "names": [
+        "gog.com"
+      ]
     }
   ]
 }

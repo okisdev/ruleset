@@ -15,6 +15,36 @@
           "DOMAIN-SUFFIX,spotilocal.com"
         ]
       }
+    },
+    {
+      "id": "ximalaya",
+      "name": "Ximalaya",
+      "zh": "喜马拉雅",
+      "zhHant": "喜馬拉雅",
+      "category": "music",
+      "names": [
+        "ximalaya.com"
+      ]
+    },
+    {
+      "id": "xiaoyuzhou",
+      "name": "Xiaoyuzhou",
+      "zh": "小宇宙",
+      "zhHant": "小宇宙",
+      "category": "music",
+      "names": [
+        "xiaoyuzhoufm.com"
+      ]
+    },
+    {
+      "id": "kkbox",
+      "name": "KKBOX",
+      "zh": "KKBOX",
+      "zhHant": "KKBOX",
+      "category": "music",
+      "names": [
+        "kkbox.com"
+      ]
     }
   ]
 }

@@ -1,15 +1,120 @@
 {
+  "76": [
+    "^76 ?-"
+  ],
+  "1password": [
+    "^1PASSWORD"
+  ],
+  "24-hour-fitness": [
+    "^24 ?HOUR FIT"
+  ],
+  "2nd-street": [
+    "2ND ?STREET"
+  ],
+  "58-tongcheng": [
+    "^58同城"
+  ],
+  "759-store": [
+    "^759 ?STORE"
+  ],
+  "95fen": [
+    "^95分"
+  ],
+  "99-ranch": [
+    "^99 RANCH"
+  ],
+  "abc-mart": [
+    "^ABC-?MART"
+  ],
+  "abercrombie": [
+    "^ABERCROMBIE"
+  ],
+  "accor": [
+    "^(NOVOTEL|IBIS|SOFITEL)\\b"
+  ],
+  "adidas": [
+    "^ADIDAS",
+    "^阿迪达斯"
+  ],
+  "adobe": [
+    "^ADOBE\\b"
+  ],
+  "aeon": [
+    "^AEON (STORES|CITY|POS|STYLE|SUPER)",
+    "^永旺(?!信)"
+  ],
+  "aesop": [
+    "^AESOP\\b"
+  ],
+  "afdian": [
+    "^爱发电"
+  ],
+  "affirm": [
+    "^AFFIRM\\b"
+  ],
+  "afterpay": [
+    "^AFTERPAY"
+  ],
   "agoda": [
     "^Agoda"
   ],
+  "aia": [
+    "^AIA\\b",
+    "^友邦"
+  ],
+  "aier-eye": [
+    "爱尔眼科"
+  ],
+  "air-china": [
+    "^AIR CHINA",
+    "^中国国际航空"
+  ],
+  "airalo": [
+    "^AIRALO"
+  ],
+  "airasia": [
+    "^AIR ?ASIA"
+  ],
   "airbnb": [
     "^AIRBNB"
+  ],
+  "aji-ichiban": [
+    "^AJI ICHIBAN"
+  ],
+  "ajisen": [
+    "^AJISEN",
+    "^味千"
+  ],
+  "alamo": [
+    "^ALAMO RENT"
+  ],
+  "alaska-airlines": [
+    "^ALASKA AIR"
+  ],
+  "albertsons": [
+    "^ALBERTSONS"
+  ],
+  "aldi": [
+    "^ALDI\\b",
+    "^奥乐齐"
+  ],
+  "aliexpress": [
+    "^ALIEXPRESS"
   ],
   "alittle-tea": [
     "^1点点"
   ],
   "aliyun": [
     "^阿里云(?!盘)"
+  ],
+  "allbirds": [
+    "^ALLBIRDS"
+  ],
+  "allstate": [
+    "^ALLSTATE"
+  ],
+  "ally": [
+    "^ALLY (BANK|FINANCIAL)"
   ],
   "amap": [
     "高德打车",
@@ -19,6 +124,40 @@
   ],
   "amazon": [
     "^AMAZON\\b"
+  ],
+  "amc": [
+    "^AMC \\d"
+  ],
+  "american-airlines": [
+    "^AMERICAN AIR"
+  ],
+  "american-eagle": [
+    "^AMERICAN EAGLE (OUT|#|\\d)"
+  ],
+  "amex-travel": [
+    "^AMEXTRAVEL"
+  ],
+  "amtrak": [
+    "^AMTRAK"
+  ],
+  "ana": [
+    "^ALL NIPPON"
+  ],
+  "anker": [
+    "^ANKER"
+  ],
+  "anta": [
+    "^安踏"
+  ],
+  "anthropic": [
+    "^ANTHROPIC",
+    "^CLAUDE\\.AI"
+  ],
+  "anthropologie": [
+    "^ANTHROPOLOGIE"
+  ],
+  "apartments-com": [
+    "^APARTMENTS\\.COM"
   ],
   "app-store": [
     "^App ?Store\\b",
@@ -30,15 +169,296 @@
     "^APPLE( STORE|\\.COM/(?!BILL)|$)",
     "^Apple Store官方"
   ],
+  "arbys": [
+    "^ARBY'?S\\b"
+  ],
+  "arco": [
+    "^ARCO ?(#|\\d|AMPM)"
+  ],
+  "arcteryx": [
+    "^ARC'?TERYX",
+    "^始祖鸟"
+  ],
+  "ascott": [
+    "^雅诗阁",
+    "盛捷.*服务公寓"
+  ],
+  "asiana": [
+    "^ASIANA"
+  ],
+  "atour": [
+    "^亚朵"
+  ],
+  "att": [
+    "^AT ?& ?T\\b",
+    "^ATT\\*"
+  ],
+  "audible": [
+    "^AUDIBLE"
+  ],
+  "auntea-jenny": [
+    "^沪上阿姨"
+  ],
+  "autozone": [
+    "^AUTOZONE"
+  ],
+  "avis": [
+    "^AVIS\\b"
+  ],
+  "aws": [
+    "^AWS\\b",
+    "^AMAZON WEB SERVICES"
+  ],
+  "axa": [
+    "^AXA\\b"
+  ],
+  "axs": [
+    "^AXS\\.COM"
+  ],
+  "ba-nu": [
+    "^巴奴"
+  ],
+  "baidu-netdisk": [
+    "^百度网盘"
+  ],
+  "banana-republic": [
+    "^BANANA REPUBLIC"
+  ],
+  "bananain": [
+    "^蕉内"
+  ],
+  "bank-of-america": [
+    "^(BANK OF AMERICA|BOFA)\\b"
+  ],
+  "baos-pastry": [
+    "^鲍师傅"
+  ],
+  "barnes-noble": [
+    "^BARNES ?(&|AND) ?NOBLE"
+  ],
+  "bart": [
+    "^BART[- ](CLIPPER|\\w+ STATION)"
+  ],
+  "bath-body-works": [
+    "^BATH ?(&|AND) ?BODY"
+  ],
+  "beijing-subway": [
+    "^北京(市)?地铁"
+  ],
+  "beike": [
+    "^贝壳(找房|租房|省心租)"
+  ],
+  "belkin": [
+    "^BELKIN"
+  ],
+  "best-buy": [
+    "^BEST ?BUY\\b"
+  ],
+  "best-western": [
+    "^BEST WESTERN"
+  ],
+  "bestore": [
+    "^良品铺子"
+  ],
+  "bh-photo": [
+    "^B ?& ?H PHOTO"
+  ],
+  "bhg": [
+    "^BHG\\b"
+  ],
+  "bianlifeng": [
+    "^便利蜂"
+  ],
+  "bic-camera": [
+    "^BIC ?CAMERA"
+  ],
+  "big-c": [
+    "^BIG C\\b"
+  ],
+  "bilibili": [
+    "^哔哩哔哩",
+    "^BILIBILI"
+  ],
+  "bilt": [
+    "^BILT\\b"
+  ],
+  "bjango": [
+    "^BJANGO"
+  ],
+  "bjs-wholesale": [
+    "^BJ'?S WHOLESALE"
+  ],
+  "bloomingdales": [
+    "^BLOOMINGDALE"
+  ],
+  "blt": [
+    "^blt精品超市"
+  ],
   "blue-bottle-coffee": [
     "^BLUE BOTTLE"
+  ],
+  "bmw": [
+    "^BMW\\b"
+  ],
+  "bonjour": [
+    "^BONJOUR (COS|HK|HONG)"
+  ],
+  "booking": [
+    "^BOOKING\\.COM",
+    "^HOTEL AT BOOKING"
+  ],
+  "boots": [
+    "^BOOTS\\b"
+  ],
+  "boqii": [
+    "^波奇"
+  ],
+  "bose": [
+    "^BOSE\\b"
+  ],
+  "bosideng": [
+    "^波司登"
+  ],
+  "bowtie": [
+    "^BOWTIE"
+  ],
+  "brandy-melville": [
+    "^BRANDY MELVILLE"
+  ],
+  "breadtalk": [
+    "^BREADTALK",
+    "^面包新语"
+  ],
+  "british-airways": [
+    "^BRITISH AIRWAYS"
+  ],
+  "broadway-circuit": [
+    "^BROADWAY CIRCUIT"
+  ],
+  "broadway-hk": [
+    "^BROADWAY PHOTO"
+  ],
+  "budget": [
+    "^BUDGET (RENT|\\.COM)"
+  ],
+  "bupa": [
+    "^BUPA\\b"
+  ],
+  "burger-king": [
+    "^BURGER KING",
+    "^汉堡王"
+  ],
+  "busy-ming": [
+    "^零食很忙"
+  ],
+  "buyandship": [
+    "^BUYANDSHIP"
+  ],
+  "byd": [
+    "^比亚迪(汽车|股份|官方)",
+    "^BYD\\b"
+  ],
+  "cafe-de-coral": [
+    "^CAFE DE CORAL",
+    "^大家乐"
   ],
   "cainiao": [
     "^菜鸟",
     "杭州菜鸟"
   ],
+  "california-dmv": [
+    "^(STATE OF CALIF(ORNIA)? DMV|CA DMV)"
+  ],
+  "caltex": [
+    "^CALTEX"
+  ],
+  "canva": [
+    "^CANVA\\b"
+  ],
+  "caocao": [
+    "^曹操(出行|专车)"
+  ],
+  "capital-one": [
+    "^CAPITAL ONE"
+  ],
+  "car-inc": [
+    "^神州租车"
+  ],
+  "carousell": [
+    "^CAROUSELL"
+  ],
+  "cartier": [
+    "^CARTIER\\b",
+    "^卡地亚"
+  ],
+  "cash-app": [
+    "^CASH APP"
+  ],
   "cathay-pacific": [
     "CATHAY PA"
+  ],
+  "cava": [
+    "^CAVA (MEZZE|GRILL|\\d)"
+  ],
+  "cdf": [
+    "^(CDF|中免)"
+  ],
+  "cgv": [
+    "^CGV\\b"
+  ],
+  "chabaidao": [
+    "^茶百道"
+  ],
+  "chagee": [
+    "^霸王茶姬",
+    "^CHAGEE"
+  ],
+  "chanel": [
+    "^CHANEL\\b",
+    "^香奈儿"
+  ],
+  "chargepoint": [
+    "^CHARGEPOINT"
+  ],
+  "chargespot": [
+    "^CHARGE ?SPOT"
+  ],
+  "charles-schwab": [
+    "^(CHARLES )?SCHWAB"
+  ],
+  "cheesecake-factory": [
+    "^(THE )?CHEESECAKE FACTORY"
+  ],
+  "chevron": [
+    "^CHEVRON\\b"
+  ],
+  "chewy": [
+    "^CHEWY"
+  ],
+  "chick-fil-a": [
+    "^CHICK-?FIL-?A"
+  ],
+  "chime": [
+    "^CHIME\\b"
+  ],
+  "chimelong": [
+    "^\\p{Script=Han}{0,2}长隆"
+  ],
+  "china-airlines": [
+    "^CHINA AIRLINES"
+  ],
+  "china-broadnet": [
+    "^中国广电"
+  ],
+  "china-eastern": [
+    "^CHINA EASTERN",
+    "^(中国)?东方航空"
+  ],
+  "china-immigration": [
+    "出入境管理局$"
+  ],
+  "china-life": [
+    "^中国人寿"
   ],
   "china-mobile": [
     "^中国移动(?!香港)"
@@ -47,9 +467,16 @@
     "^CHINA MOBILE (HK|HONG KONG)",
     "^CMHK"
   ],
+  "china-post": [
+    "^中国邮政(?!储蓄|速递)"
+  ],
   "china-railway": [
     "12306",
     "^中国铁路网络"
+  ],
+  "china-southern": [
+    "^CHINA SOUTHERN(?! POWER)",
+    "^(中国)?南方航空"
   ],
   "china-southern-power-grid": [
     "^广东电网",
@@ -57,6 +484,10 @@
   ],
   "china-sports-lottery": [
     "^中国体育彩票"
+  ],
+  "china-tax": [
+    "^国家税务总局",
+    "^国家金库"
   ],
   "china-telecom": [
     "^中国电信"
@@ -66,8 +497,46 @@
     "^中国联合网络通信",
     "^CHINA UNICOM"
   ],
+  "china-welfare-lottery": [
+    "^中国福利彩票"
+  ],
+  "chipotle": [
+    "^CHIPOTLE"
+  ],
+  "choice-hotels": [
+    "^(COMFORT INN|QUALITY INN|CHOICE HOTELS)"
+  ],
+  "chow-sang-sang": [
+    "^周生生",
+    "^CHOW SANG SANG"
+  ],
+  "chow-tai-fook": [
+    "^周大福",
+    "^CHOW TAI FOOK (JEW|HK|HONG)"
+  ],
+  "cinemark": [
+    "^CINEMARK"
+  ],
   "circle-k": [
     "^CIRCLE K"
+  ],
+  "citi": [
+    "^CITI ?(CARD|AUTOPAY)"
+  ],
+  "citybus": [
+    "^CITYBUS"
+  ],
+  "cityline": [
+    "^CITYLINE"
+  ],
+  "citysuper": [
+    "^CITY ?'? ?SUPER\\b"
+  ],
+  "classpass": [
+    "^CLASSPASS"
+  ],
+  "clipper": [
+    "^CLIPPER (MOBILE|CARD|SYSTEM|TRANSIT)"
   ],
   "cloudflare": [
     "^CLOUDFLARE(?! (MIRRORS|镜像|鏡像))"
@@ -75,32 +544,217 @@
   "clp-power": [
     "^CLP POWER"
   ],
+  "club-sim": [
+    "^CLUB ?SIM"
+  ],
+  "cm-property": [
+    "^深圳招商物业",
+    "^招商积余"
+  ],
   "cmlink": [
     "^CMLINK"
+  ],
+  "cnooc": [
+    "^中(国)?海油"
+  ],
+  "coach": [
+    "^蔻驰",
+    "^COACH (HK|HONG|STORE|OUTLET)"
+  ],
+  "coco": [
+    "^COCO ?都可"
+  ],
+  "cold-storage": [
+    "^COLD STORAGE"
+  ],
+  "college-board": [
+    "^COLLEGE ?BOARD"
+  ],
+  "commercial-press-hk": [
+    "^(THE )?COMMERCIAL PRESS"
+  ],
+  "con-edison": [
+    "^CON ?ED(ISON)?\\b"
+  ],
+  "costa": [
+    "^COSTA COFFEE"
+  ],
+  "costco": [
+    "^COSTCO",
+    "^开市客"
+  ],
+  "cotai-water-jet": [
+    "^COTAI WATER"
   ],
   "cotti-coffee": [
     "^库迪",
     "^COTTI ?COFFEE"
   ],
+  "coucou": [
+    "^(湊湊|凑凑)"
+  ],
+  "country-garden-services": [
+    "^碧桂园(生活)?服务"
+  ],
+  "coursera": [
+    "^COURSERA"
+  ],
+  "cpic": [
+    "^(中国)?太平洋(保险|产险|财产|人寿)"
+  ],
+  "cr-vanguard": [
+    "华润万家",
+    "^CR VANGUARD"
+  ],
+  "crate-and-barrel": [
+    "^CRATE (&|AND) BARREL"
+  ],
+  "cricket": [
+    "^CRICKET WIRELESS"
+  ],
+  "crocs": [
+    "^CROCS\\b"
+  ],
+  "crumbl": [
+    "^CRUMBL\\b"
+  ],
+  "crunchyroll": [
+    "^CRUNCHYROLL"
+  ],
+  "csg-ev": [
+    "^南网电动"
+  ],
+  "csl": [
+    "^CSL (MOBILE|HK|HONG)"
+  ],
   "cu": [
     "^BGF ?RETAIL"
   ],
+  "cuktech": [
+    "^CUKTECH",
+    "^酷态科"
+  ],
   "cursor": [
     "^CURSOR\\b"
+  ],
+  "cvs": [
+    "^CVS\\b"
+  ],
+  "da-mi-xian-sheng": [
+    "^大米先生"
+  ],
+  "dada": [
+    "^达达"
+  ],
+  "dairy-queen": [
+    "^DAIRY QUEEN"
+  ],
+  "daiso": [
+    "^DAISO",
+    "^大创生活"
   ],
   "damai": [
     "^大麦",
     "北京大麦文化"
   ],
+  "dangdang": [
+    "^当当"
+  ],
+  "daojia": [
+    "^(天鹅|五八|58)到家"
+  ],
+  "dashenlin": [
+    "^大参林"
+  ],
+  "decathlon": [
+    "^DECATHLON",
+    "^迪卡侬"
+  ],
+  "deepseek": [
+    "^DEEPSEEK",
+    "^深度求索",
+    "杭州深度求索"
+  ],
+  "dell": [
+    "^DELL\\b",
+    "^戴尔"
+  ],
+  "delta": [
+    "^DELTA AIR"
+  ],
+  "dennys": [
+    "^DENNY'?S\\b"
+  ],
+  "deppon": [
+    "^德邦(快递|物流)"
+  ],
   "dewu": [
     "^(上海)?得物",
     "^DE ?WU ?\\(HK\\)"
+  ],
+  "dfs": [
+    "^DFS\\b"
+  ],
+  "dhl": [
+    "^DHL\\b"
+  ],
+  "dianping": [
+    "^大众点评"
+  ],
+  "dicks": [
+    "^DICK'?S SPORTING"
+  ],
+  "dida": [
+    "^嘀嗒"
   ],
   "didi": [
     "^滴滴(?!加油|代驾)",
     "^DiDi \\(HK\\)",
     "^DI ?DI (CHU ?XING|TAXI)",
     "天津快智科技"
+  ],
+  "digitalocean": [
+    "^DIGITALOCEAN"
+  ],
+  "din-tai-fung": [
+    "^DIN TAI FUNG",
+    "^鼎泰丰"
+  ],
+  "dingdang": [
+    "^叮当(快药|智慧药房)"
+  ],
+  "dingdong-maicai": [
+    "^叮咚买菜"
+  ],
+  "discord": [
+    "^DISCORD"
+  ],
+  "discover": [
+    "^DISCOVER (E-PAY|BANK|CARD)"
+  ],
+  "disney-plus": [
+    "^DISNEY ?PLUS"
+  ],
+  "disneyland": [
+    "^DISNEYLAND (RES|PARK|TICKET)"
+  ],
+  "dji": [
+    "^DJI\\b",
+    "^大疆",
+    "DJI授权"
+  ],
+  "dmit": [
+    "^DMIT\\b"
+  ],
+  "dollar-general": [
+    "^DOLLAR ?GENERAL"
+  ],
+  "dollar-tree": [
+    "^DOLLAR ?TREE"
+  ],
+  "dominos": [
+    "^DOMINO'?S",
+    "^达美乐"
   ],
   "don-don-donki": [
     "^DON DON DONKI"
@@ -118,23 +772,217 @@
     "^抖音小店",
     "^Douyin E-commerce"
   ],
+  "dropbox": [
+    "^DROPBOX"
+  ],
+  "dunkin": [
+    "^DUNKIN"
+  ],
+  "duolingo": [
+    "^DUOLINGO"
+  ],
+  "dutch-bros": [
+    "^DUTCH BROS"
+  ],
+  "dyson": [
+    "^DYSON\\b",
+    "^戴森"
+  ],
+  "e-zpass": [
+    "^E-?Z ?-?PASS"
+  ],
+  "easy-joy": [
+    "^易捷"
+  ],
+  "ebay": [
+    "^EBAY\\b"
+  ],
+  "ehi": [
+    "^一嗨"
+  ],
+  "electrify-america": [
+    "^ELECTRIFY AMERICA"
+  ],
   "eleme": [
     "^淘宝闪购",
     "^饿了么",
     "拉扎斯"
   ],
+  "elong": [
+    "^艺龙"
+  ],
+  "emart": [
+    "^E-?MART\\b(?! ?24)"
+  ],
   "emart24": [
     "^E-?MART ?24"
+  ],
+  "emirates": [
+    "^EMIRATES (AIR|\\d)"
+  ],
+  "emperor-cinemas": [
+    "^英皇电影城",
+    "^EMPEROR CINEMA"
+  ],
+  "ems": [
+    "^中国邮政速递",
+    "^EMS\\b"
+  ],
+  "energy-monster": [
+    "^怪兽充电"
+  ],
+  "enterprise": [
+    "^ENTERPRISE RENT"
+  ],
+  "epic": [
+    "^EPIC ?GAMES"
+  ],
+  "equinox": [
+    "^EQUINOX\\b"
+  ],
+  "erewhon": [
+    "^EREWHON"
+  ],
+  "eslite": [
+    "^ESLITE",
+    "^诚品"
+  ],
+  "espn": [
+    "^ESPN\\b"
+  ],
+  "esso": [
+    "^ESSO\\b"
+  ],
+  "ets": [
+    "^ETS ?(TOEFL|GRE)"
+  ],
+  "etsy": [
+    "^ETSY\\b"
+  ],
+  "eva-air": [
+    "^EVA AIR"
+  ],
+  "eventbrite": [
+    "^(EB ?\\*|EVENTBRITE)"
+  ],
+  "evernote": [
+    "^EVERNOTE"
+  ],
+  "evgo": [
+    "^EVGO\\b"
+  ],
+  "expedia": [
+    "^EXPEDIA"
+  ],
+  "expressvpn": [
+    "^EXPRESSVPN"
+  ],
+  "exxonmobil": [
+    "^EXXON"
+  ],
+  "fairprice": [
+    "^(NTUC )?FAIRPRICE"
+  ],
+  "fairwood": [
+    "^FAIRWOOD\\b"
   ],
   "familymart": [
     "^全家FamilyMart",
     "FAMILY ?MART"
   ],
+  "fandango": [
+    "^FANDANGO"
+  ],
+  "fantawild": [
+    "^方特"
+  ],
+  "fastrak": [
+    "^FASTRAK"
+  ],
+  "fedex": [
+    "^FEDEX",
+    "^联邦快递"
+  ],
+  "fidelity": [
+    "^FIDELITY\\b"
+  ],
+  "figma": [
+    "^FIGMA"
+  ],
+  "five-below": [
+    "^FIVE BELOW"
+  ],
+  "five-guys": [
+    "^FIVE GUYS"
+  ],
+  "fliggy": [
+    "^飞猪"
+  ],
+  "fly-io": [
+    "^FLY\\.IO"
+  ],
   "foodpanda": [
     "^FOOD ?PANDA"
   ],
+  "foot-locker": [
+    "^FOOT ?LOCKER"
+  ],
+  "ford": [
+    "^FORD MOTOR"
+  ],
+  "fortress": [
+    "^FORTRESS (HK|HONG|\\()"
+  ],
   "freshippo": [
     "盒马"
+  ],
+  "frontier": [
+    "^FRONTIER AI"
+  ],
+  "gamestop": [
+    "^GAMESTOP"
+  ],
+  "gap": [
+    "^GAP\\b"
+  ],
+  "garmin": [
+    "^GARMIN"
+  ],
+  "geico": [
+    "^GEICO"
+  ],
+  "genki-sushi": [
+    "^GENKI SUSHI",
+    "^元气寿司"
+  ],
+  "giordano": [
+    "^GIORDANO\\b",
+    "^佐丹奴"
+  ],
+  "github": [
+    "^GITHUB"
+  ],
+  "glossier": [
+    "^GLOSSIER"
+  ],
+  "goat": [
+    "^GOAT (GROUP|\\*|\\.COM)"
+  ],
+  "godaddy": [
+    "^(DNH\\*)?GODADDY"
+  ],
+  "gog": [
+    "^GOG\\.COM",
+    "^GOG SP"
+  ],
+  "gojek": [
+    "^GOJEK"
+  ],
+  "gongcha": [
+    "^GONG ?CHA\\b"
+  ],
+  "goodrx": [
+    "^GOODRX"
   ],
   "goofish": [
     "^闲鱼",
@@ -143,34 +991,250 @@
   "google": [
     "^GOOGLE$"
   ],
+  "gopuff": [
+    "^GO ?PUFF"
+  ],
   "grab": [
     "^Grab\\b"
+  ],
+  "grandmas-home": [
+    "^外婆家"
+  ],
+  "greater-bay-airlines": [
+    "^GREATER BAY AIR"
+  ],
+  "gree": [
+    "^格力(官方|电器|旗舰)"
+  ],
+  "green-tea": [
+    "^绿茶餐厅"
+  ],
+  "greyhound": [
+    "^GREYHOUND"
+  ],
+  "grubhub": [
+    "^GRUBHUB"
   ],
   "gs25": [
     "^GS25"
   ],
+  "gu": [
+    "^GU \\("
+  ],
+  "guangzhou-metro": [
+    "^广州(市)?地铁"
+  ],
+  "gucci": [
+    "^GUCCI\\b"
+  ],
+  "guming": [
+    "^古茗"
+  ],
+  "gyu-kaku": [
+    "^GYU-?KAKU"
+  ],
+  "h-e-b": [
+    "^H-?E-?B\\b"
+  ],
+  "haagen-dazs": [
+    "^H(A|Ä)AGEN",
+    "^哈根达斯"
+  ],
+  "habit-burger": [
+    "^(THE )?HABIT\\b"
+  ],
   "haidilao": [
     "^海底捞"
   ],
+  "haier": [
+    "^海尔(官方|智家|旗舰)"
+  ],
+  "hainan-airlines": [
+    "^HAINAN AIR",
+    "^海南航空"
+  ],
+  "haodf": [
+    "^好大夫"
+  ],
+  "happy-valley": [
+    "^\\p{Script=Han}{0,3}欢乐谷"
+  ],
+  "harbour-city": [
+    "^HARBOUR CITY"
+  ],
+  "harmay": [
+    "^HARMAY"
+  ],
+  "hawaiian-airlines": [
+    "^HAWAIIAN AIR"
+  ],
+  "hbo-max": [
+    "^HBO ?MAX"
+  ],
+  "hbx": [
+    "^(GALLERY )?HBX\\b"
+  ],
+  "helens": [
+    "^海伦司"
+  ],
   "hellobike": [
     "^哈啰"
+  ],
+  "hengdian-cinema": [
+    "^横店(电影|影视)",
+    "横店电影有限公司"
+  ],
+  "hermes": [
+    "^HERMES\\b",
+    "^爱马仕"
+  ],
+  "hertz": [
+    "^HERTZ\\b"
+  ],
+  "hetzner": [
+    "^HETZNER"
   ],
   "heytea": [
     "^(App|香港)?喜茶",
     "^HEYTEA"
   ],
+  "hilton": [
+    "^HILTON\\b",
+    "^希尔顿"
+  ],
   "hive-box": [
     "^丰巢",
     "深圳市丰巢"
   ],
+  "hk-disney": [
+    "^(HONG KONG|HK) DISNEYLAND"
+  ],
+  "hk-electric": [
+    "^(HK|HONGKONG) ELECTRIC"
+  ],
   "hk-express": [
     "^HK ?EXPRESS"
+  ],
+  "hk-government": [
+    "^IMMD\\b",
+    "^(INLAND REVENUE|TRANSPORT) DEP(T|ARTMENT)"
+  ],
+  "hk-ticketing": [
+    "^HK TICKETING"
+  ],
+  "hk-water": [
+    "^WATER SUPPLIES"
+  ],
+  "hkbn": [
+    "^HKBN",
+    "^HONG KONG BROADBAND"
+  ],
+  "hkjc": [
+    "^(THE )?(HONG KONG|HK|H K) JOCKEY"
+  ],
+  "hkt": [
+    "^HKT\\b",
+    "^HONG KONG TELECOMMUNICATIONS",
+    "^FPS QR HKT"
+  ],
+  "hktaxi": [
+    "^HKTAXI"
+  ],
+  "hktvmall": [
+    "^HKTV ?MALL",
+    "^HONG KONG TV SHOPPING"
+  ],
+  "hla": [
+    "^海澜之家"
+  ],
+  "hm": [
+    "^H ?& ?M\\b",
+    "^海恩斯莫里斯"
+  ],
+  "hmart": [
+    "^H ?MART\\b"
+  ],
+  "holafly": [
+    "^HOLAFLY"
+  ],
+  "holiland": [
+    "^好利来"
+  ],
+  "hollister": [
+    "^HOLLISTER (CO|#|\\d)"
+  ],
+  "home-depot": [
+    "^(THE )?HOME DEPOT"
+  ],
+  "homeinns": [
+    "^如家"
+  ],
+  "honeymoon-dessert": [
+    "^满记甜品",
+    "^HONEYMOON DESSERT"
   ],
   "hong-kong-airlines": [
     "^Hong Kong Airlines"
   ],
+  "hongkong-post": [
+    "^HONG ?KONG POST"
+  ],
   "hopegoo": [
     "^HOPEGOO"
+  ],
+  "hospital-authority": [
+    "^HOSPITAL AUTHORITY"
+  ],
+  "hotels-com": [
+    "^HOTELS\\.COM"
+  ],
+  "hotmaxx": [
+    "^好特卖"
+  ],
+  "hua-xiaozhu": [
+    "^花小猪"
+  ],
+  "huaxia-eye": [
+    "华厦眼科"
+  ],
+  "huazhu": [
+    "^华住",
+    "^汉庭",
+    "^全季酒店"
+  ],
+  "hulu": [
+    "^HULU\\b"
+  ],
+  "huolala": [
+    "^货拉拉"
+  ],
+  "hyatt": [
+    "^(PARK |GRAND )?HYATT\\b",
+    "^凯悦"
+  ],
+  "hyundai-duty-free": [
+    "^HYUNDAI DUTY"
+  ],
+  "i-t": [
+    "^I\\.T (E|HK|LTD|LIMITED)"
+  ],
+  "ichiran": [
+    "^ICHIRAN"
+  ],
+  "ielts": [
+    "^IELTS\\b"
+  ],
+  "iherb": [
+    "^IHERB"
+  ],
+  "ihg": [
+    "^(CROWNE PLAZA|HOLIDAY INN|INTERCONTINENTAL)"
+  ],
+  "ihop": [
+    "^IHOP\\b"
+  ],
+  "ikang": [
+    "^爱康"
   ],
   "ikea": [
     "宜家(家居|电子商务|$)",
@@ -179,60 +1243,368 @@
   "in-n-out": [
     "^IN-N-OUT"
   ],
+  "insta360": [
+    "^INSTA360"
+  ],
+  "instacart": [
+    "^INSTACART",
+    "^IC\\* ?INSTACART"
+  ],
+  "instinct": [
+    "^INSTINCT(天然百利|海外)"
+  ],
+  "interactive-brokers": [
+    "^INTERACTIVE BROK"
+  ],
+  "iqiyi": [
+    "^爱奇艺"
+  ],
+  "irs": [
+    "^IRS\\b",
+    "^USATAXPYMT"
+  ],
+  "isetan": [
+    "^ISETAN"
+  ],
+  "j-crew": [
+    "^J\\.? ?CREW\\b"
+  ],
+  "jack-in-the-box": [
+    "^JACK IN THE BOX"
+  ],
+  "jal": [
+    "^JAPAN AIRLINES"
+  ],
+  "japan-home": [
+    "^JAPAN HOME"
+  ],
   "jd": [
     "京东自营",
     "京东旗舰店",
     "京东官方",
-    "^京东(?!云)",
+    "^京东(?!云|养车|物流|快递|便利店|秒送)",
     "京东商城",
     "^网银国际购",
     "JINGDONG",
-    "^JD\\b(?! CLOUD)",
+    "^JD\\b(?! (CLOUD|AUTO|LOGISTICS))",
     "^江苏京东"
+  ],
+  "jd-auto": [
+    "^【?京东养车"
+  ],
+  "jd-logistics": [
+    "京邦达"
+  ],
+  "jersey-mikes": [
+    "^JERSEY MIKE"
+  ],
+  "jetblue": [
+    "^JETBLUE"
+  ],
+  "jetbrains": [
+    "^JETBRAINS"
   ],
   "jie-parking": [
     "^捷停车",
     "顺易通信息科技"
   ],
+  "jiedian": [
+    "^街电"
+  ],
+  "jiffy-lube": [
+    "^JIFFY LUBE"
+  ],
+  "jinjiang": [
+    "^锦江(酒店|国际|之星)"
+  ],
+  "jins": [
+    "^JINS\\b",
+    "^睛姿"
+  ],
+  "jollibee": [
+    "^JOLLIBEE"
+  ],
+  "joy-city": [
+    "^大悦城"
+  ],
   "joytel": [
     "^JOYTEL"
+  ],
+  "jr-east": [
+    "^SUICA",
+    "^MOBILE ?SUICA"
+  ],
+  "jt-express": [
+    "^极兔"
+  ],
+  "juewei": [
+    "^绝味(鸭脖|食品)"
+  ],
+  "juneyao": [
+    "^JUNEYAO",
+    "^吉祥航空"
+  ],
+  "k11": [
+    "^K11\\b"
+  ],
+  "kaiser-permanente": [
+    "^KAISER (PERM|FOUND)"
+  ],
+  "katinat": [
+    "^(CAFE )?KATINAT"
+  ],
+  "kayak": [
+    "^KAYAK\\.COM"
+  ],
+  "keep": [
+    "^KEEP(官方|会员)"
   ],
   "keeta": [
     "^Kangaroo Limited",
     "^KEETA"
   ],
+  "keytop": [
+    "^(速停车|科拓)",
+    "厦门科拓通讯"
+  ],
   "kfc": [
     "^肯德基",
     "^KFC\\b"
   ],
+  "kimi": [
+    "^月之暗面",
+    "北京月之暗面"
+  ],
+  "king-power": [
+    "^KING POWER"
+  ],
+  "kkbox": [
+    "^KKBOX"
+  ],
+  "kkday": [
+    "^KKDAY"
+  ],
+  "kkv": [
+    "^KKV"
+  ],
+  "klarna": [
+    "^KLARNA"
+  ],
+  "klook": [
+    "^KLOOK"
+  ],
   "kmb": [
     "^THE KOWLOON MOTOR BUS"
+  ],
+  "kohls": [
+    "^KOHL'?S\\b"
+  ],
+  "korean-air": [
+    "^KOREAN AIR"
+  ],
+  "krispy-kreme": [
+    "^KRISPY KREME"
+  ],
+  "kroger": [
+    "^KROGER\\b"
   ],
   "kuaidian": [
     "^快电",
     "嘉裕大数据"
   ],
+  "kuaishou": [
+    "^快手"
+  ],
+  "la-metro": [
+    "^TAP ?(LA|TO GO)"
+  ],
+  "labcorp": [
+    "^LABCORP"
+  ],
+  "ladwp": [
+    "^LADWP"
+  ],
+  "laiyifen": [
+    "^来伊份"
+  ],
+  "lalamove": [
+    "^LALAMOVE"
+  ],
+  "lane-crawford": [
+    "^LANE CRAWFORD"
+  ],
+  "lao-feng-xiang": [
+    "^老凤祥"
+  ],
+  "lao-xiang-ji": [
+    "^老乡鸡"
+  ],
+  "laobaixing": [
+    "^老百姓 ?(LBX|大药房)"
+  ],
   "lawson": [
     "罗森",
     "^LAWSON"
   ],
+  "lazada": [
+    "^LAZADA\\b"
+  ],
+  "lefit": [
+    "^乐刻"
+  ],
+  "lego": [
+    "^LEGO\\b",
+    "^乐高"
+  ],
+  "lemon-squeezy": [
+    "^LEMON ?SQUEEZY",
+    "^LEMSQZY"
+  ],
+  "lemonade": [
+    "^LEMONADE INS"
+  ],
+  "lenovo": [
+    "^LENOVO",
+    "^联想(官方|旗舰)"
+  ],
+  "levis": [
+    "^LEVI'?S\\b"
+  ],
+  "li-auto": [
+    "^理想汽车"
+  ],
+  "li-ning": [
+    "^李宁(官方|旗舰|体育|运动|YOUNG|\\()"
+  ],
+  "lianjia": [
+    "^链家"
+  ],
   "lime": [
     "^LIME\\*"
   ],
+  "lingnan-pass": [
+    "岭南通"
+  ],
+  "linkedin": [
+    "^LINKEDIN"
+  ],
+  "linlee": [
+    "^(App)?LINLEE"
+  ],
+  "little-caesars": [
+    "^LITTLE CAESAR"
+  ],
+  "loctek": [
+    "^乐歌"
+  ],
+  "logitech": [
+    "^LOGITECH",
+    "^罗技"
+  ],
+  "lord-stow": [
+    "^LORD STOW"
+  ],
   "lotte-duty-free": [
     "^LOTTE DUTY FREE"
+  ],
+  "louis-vuitton": [
+    "^LOUIS VUITTON"
+  ],
+  "lowes": [
+    "^LOWE'?S\\b"
+  ],
+  "lucid": [
+    "^LUCID (MOTORS|USA)"
   ],
   "luckin-coffee": [
     "^瑞幸",
     "^luckin"
   ],
+  "luk-fook": [
+    "^六福珠宝",
+    "^LUK ?FOOK"
+  ],
+  "lululemon": [
+    "^LULULEMON"
+  ],
+  "lush": [
+    "^LUSH\\b"
+  ],
+  "luxihe": [
+    "^泸溪河"
+  ],
   "lyft": [
     "^LYFT\\b"
+  ],
+  "m-stand": [
+    "^M ?STAND"
+  ],
+  "macau-pass": [
+    "^MACAU ?PASS"
+  ],
+  "macys": [
+    "^MACY'?S\\b"
+  ],
+  "mafengwo": [
+    "^马蜂窝"
+  ],
+  "manner-coffee": [
+    "^MANNER ?(COFFEE|咖啡)"
+  ],
+  "mannings": [
+    "^(万宁|萬寧)(中国|官方|海外|旗舰|[(（])",
+    "^MANNINGS\\b",
+    "^THE DAIRY FARM.*MANNIN"
+  ],
+  "manulife": [
+    "^MANULIFE"
+  ],
+  "maoyan": [
+    "^猫眼"
+  ],
+  "market-place": [
+    "^MARKET ?PLACE (BY JASONS|HK|HONG)"
+  ],
+  "marriott": [
+    "^MARRIOTT",
+    "^万豪"
+  ],
+  "marshalls": [
+    "^MARSHALLS"
+  ],
+  "matsumoto-kiyoshi": [
+    "^MATSUMOTO ?KIYOSHI",
+    "マツモトキヨシ"
+  ],
+  "matsuya": [
+    "^MATSUYA (?!GINZA)"
+  ],
+  "maxims-cakes": [
+    "^MAXIM'?S CAKES",
+    "^美心西饼"
+  ],
+  "maxims-mx": [
+    "^MAXIM'?S MX"
   ],
   "mcdonalds": [
     "^(?!.*美团).*麦当劳",
     "金拱门",
     "^MC ?DONALD"
+  ],
+  "mcl-cinemas": [
+    "^MCL CINEMA"
+  ],
+  "medium": [
+    "^MEDIUM (CORP|MONTHLY|ANNUAL)"
+  ],
+  "meijer": [
+    "^MEIJER"
+  ],
+  "meinian": [
+    "^美年大?健康"
+  ],
+  "meitu": [
+    "^美图"
   ],
   "meituan": [
     "^数字人民币随用随充 美团",
@@ -244,8 +1616,68 @@
   "meiyijia": [
     "美宜佳"
   ],
+  "mercedes-benz": [
+    "^MERCEDES"
+  ],
+  "mg-stationery": [
+    "^晨光(文具|生活馆)",
+    "^九木杂物社"
+  ],
+  "mgtv": [
+    "^芒果 ?TV"
+  ],
+  "michaels": [
+    "^MICHAELS (STORES|#|\\d)"
+  ],
+  "micro-center": [
+    "^MICRO ?CENTER"
+  ],
+  "microsoft": [
+    "^MICROSOFT(?!.*(365|AZURE|XBOX|ADVERTISING))",
+    "^MSFT\\b"
+  ],
+  "midea": [
+    "^美的(官方|集团|旗舰)"
+  ],
+  "midjourney": [
+    "^MIDJOURNEY"
+  ],
+  "miniso": [
+    "^MINISO",
+    "^名创优品"
+  ],
+  "ministop": [
+    "^(PAYOO\\*)?MINISTOP"
+  ],
+  "mint-mobile": [
+    "^MINT ?MOBILE"
+  ],
+  "mixc": [
+    "^\\p{Script=Han}{0,4}万象城(停车场|车场|$)",
+    "^\\p{Script=Han}{0,4}万象天地(停车场|车场|$)"
+  ],
   "mixue": [
     "^蜜雪冰城"
+  ],
+  "molly-tea": [
+    "^茉莉奶白"
+  ],
+  "momax": [
+    "^MOMAX"
+  ],
+  "motel-6": [
+    "^MOTEL ?6"
+  ],
+  "motianlun": [
+    "^摩天轮(票务|演出)"
+  ],
+  "msf": [
+    "^MEDECINS SANS",
+    "^无国界医生"
+  ],
+  "mta": [
+    "^MTA\\*(NYCT|OMNY|MNR|LIRR)",
+    "^OMNY"
   ],
   "mtr": [
     "^MTR\\b"
@@ -254,11 +1686,90 @@
     "^无印良品",
     "^MUJI"
   ],
+  "mujosh": [
+    "^木九十"
+  ],
+  "mytv-super": [
+    "^MYTV"
+  ],
+  "namecheap": [
+    "^NAME-?CHEAP"
+  ],
+  "national-car": [
+    "^NATIONAL CAR"
+  ],
+  "naturehike": [
+    "^(NATUREHIKE|挪客)"
+  ],
+  "nayuki": [
+    "^奈雪",
+    "^NAYUKI"
+  ],
+  "neiman-marcus": [
+    "^NEIMAN MARCUS"
+  ],
+  "neiwai": [
+    "^NEIWAI"
+  ],
+  "nepstar": [
+    "^海王星辰"
+  ],
   "netease-music": [
     "^网易云音乐"
   ],
+  "netease-yanxuan": [
+    "网易严选"
+  ],
   "netflix": [
     "^NETFLIX"
+  ],
+  "netlify": [
+    "^NETLIFY"
+  ],
+  "new-balance": [
+    "^NEW BALANCE"
+  ],
+  "new-oriental": [
+    "^新东方(?!烹饪)"
+  ],
+  "newegg": [
+    "^NEWEGG"
+  ],
+  "nike": [
+    "^NIKE\\b",
+    "^耐克"
+  ],
+  "nintendo": [
+    "^NINTENDO"
+  ],
+  "nio": [
+    "^蔚来"
+  ],
+  "nitori": [
+    "^NITORI",
+    "^宜得利",
+    "^似鸟"
+  ],
+  "nong-geng-ji": [
+    "^农耕记"
+  ],
+  "nordstrom": [
+    "^NORDSTROM"
+  ],
+  "nordvpn": [
+    "^NORDVPN"
+  ],
+  "notion": [
+    "^NOTION LABS"
+  ],
+  "now-tv": [
+    "^NOW TV"
+  ],
+  "oce": [
+    "^OCE(?! ?AN)"
+  ],
+  "ocean-park": [
+    "^OCEAN PARK"
   ],
   "octopus": [
     "^OCTOPUS",
@@ -266,12 +1777,148 @@
     "^FPS QR OCTOPUS",
     "Octopus Cards Limited"
   ],
+  "office-depot": [
+    "^OFFICE ?(DEPOT|MAX)"
+  ],
+  "okashi-land": [
+    "^OKASHI ?LAND"
+  ],
+  "old-navy": [
+    "^OLD NAVY"
+  ],
   "ole": [
     "^Ole'?精品超市"
+  ],
+  "olive-garden": [
+    "^OLIVE GARDEN"
+  ],
+  "olive-young": [
+    "^(CJ )?OLIVE ?YOUNG",
+    "올리브영"
+  ],
+  "one-medical": [
+    "^ONE MEDICAL"
+  ],
+  "oneplus": [
+    "^一加(官方|旗舰|手机)"
+  ],
+  "onewo": [
+    "^万物云",
+    "^万科物业"
+  ],
+  "openai": [
+    "^OPENAI",
+    "^CHATGPT"
+  ],
+  "openrouter": [
+    "^OPENROUTER"
+  ],
+  "oppo": [
+    "^OPPO\\b"
   ],
   "oura": [
     "^OURARING",
     "^Oura$"
+  ],
+  "p-cloud-parking": [
+    "^P云停车"
+  ],
+  "pacific-coffee": [
+    "^PACIFIC COFFEE",
+    "^太平洋咖啡"
+  ],
+  "paddle": [
+    "^PADDLE\\.NET$"
+  ],
+  "pagoda": [
+    "^百果园"
+  ],
+  "panda-express": [
+    "^PANDA EXPRESS"
+  ],
+  "pandora": [
+    "^PANDORA (JEW|STORE|HK)"
+  ],
+  "panera": [
+    "^PANERA"
+  ],
+  "pangdonglai": [
+    "^胖东来"
+  ],
+  "papa-johns": [
+    "^PAPA JOHN",
+    "^棒约翰"
+  ],
+  "paramount-plus": [
+    "^PARAMOUNT ?(\\+|PLUS)"
+  ],
+  "paris-baguette": [
+    "^PARIS ?BAGUETTE",
+    "^巴黎贝甜"
+  ],
+  "parkmobile": [
+    "^PARKMOBILE"
+  ],
+  "parknshop": [
+    "^PARK ?N ?SHOP",
+    "^百佳(超级|超市)"
+  ],
+  "patagonia": [
+    "^PATAGONIA\\b"
+  ],
+  "patreon": [
+    "^PATREON"
+  ],
+  "paybyphone": [
+    "^PAY ?BY ?PHONE"
+  ],
+  "payme": [
+    "^PAYME\\b"
+  ],
+  "peach": [
+    "^PEACH AVIATION"
+  ],
+  "peacock": [
+    "^PEACOCK\\b"
+  ],
+  "peets": [
+    "^PEET'?S",
+    "^皮爷"
+  ],
+  "peloton": [
+    "^PELOTON"
+  ],
+  "percent-arabica": [
+    "^% ?ARABICA"
+  ],
+  "perplexity": [
+    "^PERPLEXITY"
+  ],
+  "petco": [
+    "^PETCO\\b"
+  ],
+  "petkit": [
+    "^PETKIT",
+    "^小佩"
+  ],
+  "petrochina": [
+    "^中国石油(?!化工)"
+  ],
+  "petsmart": [
+    "^PETSMART"
+  ],
+  "pge": [
+    "^PG ?& ?E\\b",
+    "^PACIFIC GAS"
+  ],
+  "philz": [
+    "^PHILZ"
+  ],
+  "piaoxingqiu": [
+    "^票星球"
+  ],
+  "picc": [
+    "^中国(人民)?(人保|人民财产保险|人民保险)"
   ],
   "pinduoduo": [
     "^拼多多",
@@ -282,21 +1929,205 @@
     "^平安保险",
     "^平安产险"
   ],
+  "ping-an-health": [
+    "^平安(好医生|健康)"
+  ],
+  "pizza-hut": [
+    "^PIZZA ?HUT",
+    "^必胜(客|宅急送)"
+  ],
+  "planet-fitness": [
+    "^(PLANET FITNESS|PLANET FIT)"
+  ],
+  "playstation": [
+    "^PLAYSTATION"
+  ],
+  "pnc": [
+    "^PNC\\b"
+  ],
+  "poe": [
+    "^POE\\.COM"
+  ],
+  "poly-property": [
+    "^保利物业"
+  ],
+  "pop-mart": [
+    "^POP ?MART",
+    "^泡泡玛特"
+  ],
+  "popeyes": [
+    "^POPEYES"
+  ],
+  "porkbun": [
+    "^PORKBUN"
+  ],
+  "pp-parking": [
+    "^PP停车"
+  ],
+  "prime-video": [
+    "^PRIME ?VIDEO"
+  ],
+  "priority-pass": [
+    "^PRIORITY ?PASS"
+  ],
+  "progressive": [
+    "^PROGRESSIVE (INS|\\*)"
+  ],
+  "proton": [
+    "^PROTON (AG|\\*)"
+  ],
+  "prudential-hk": [
+    "^PRUDENTIAL (HK|HONG)"
+  ],
+  "public-storage": [
+    "^PUBLIC STORAGE"
+  ],
+  "publix": [
+    "^PUBLIX"
+  ],
+  "puma": [
+    "^PUMA\\b"
+  ],
+  "pure-fitness": [
+    "^PURE (FITNESS|YOGA)"
+  ],
+  "qatar-airways": [
+    "^QATAR AIR"
+  ],
+  "qiandama": [
+    "^(广州市)?钱大妈"
+  ],
+  "qq-music": [
+    "^QQ音乐",
+    "^腾讯音乐娱乐"
+  ],
+  "quark": [
+    "^夸克(?!quark)"
+  ],
+  "quest-diagnostics": [
+    "^QUEST DIAG"
+  ],
+  "qunar": [
+    "^去哪儿"
+  ],
+  "railway-app": [
+    "^RAILWAY\\.APP"
+  ],
   "rainbow": [
     "TIANHONG SHOPPING"
+  ],
+  "raising-canes": [
+    "^RAISING CANE"
+  ],
+  "rakuten": [
+    "^RAKUTEN (ICHIBA|JP|JAPAN)"
+  ],
+  "ralph-lauren": [
+    "^(POLO )?RALPH LAUREN"
+  ],
+  "ralphs": [
+    "^RALPHS\\b"
+  ],
+  "raycast": [
+    "^RAYCAST"
+  ],
+  "recreation-gov": [
+    "^RECREATION\\.GOV"
+  ],
+  "regal": [
+    "^REGAL (CINEMA|\\w+ ?STADIUM)"
+  ],
+  "rei": [
+    "^REI (#|CO-?OP|\\.COM)"
+  ],
+  "render": [
+    "^RENDER\\.COM"
   ],
   "rentsmart": [
     "RENTSMART"
   ],
+  "resend": [
+    "^RESEND\\b"
+  ],
+  "revolut": [
+    "^REVOLUT"
+  ],
+  "rivian": [
+    "^RIVIAN"
+  ],
+  "robinhood": [
+    "^ROBINHOOD"
+  ],
+  "roblox": [
+    "^ROBLOX"
+  ],
+  "ross": [
+    "^ROSS (STORES?|DRESS)"
+  ],
+  "royal-canin": [
+    "^ROYAL CANIN"
+  ],
+  "rt-mart": [
+    "^大润发"
+  ],
+  "ruipeng": [
+    "^瑞鹏"
+  ],
+  "run-yuan-si-ji": [
+    "^润园四季"
+  ],
   "safeway": [
     "^SAFEWAY"
+  ],
+  "saily": [
+    "^SAILY"
+  ],
+  "saint-honore": [
+    "^SAINT HONORE",
+    "^圣安娜"
   ],
   "saizeriya": [
     "萨莉亚",
     "^SAIZERIYA"
   ],
+  "saks": [
+    "^SAKS (FIFTH|OFF)"
+  ],
   "sams-club": [
     "山姆(会员|超市)"
+  ],
+  "samsung": [
+    "^SAMSUNG\\b",
+    "^三星(官方|电子|旗舰)"
+  ],
+  "sasa": [
+    "^SA SA\\b",
+    "^莎莎"
+  ],
+  "sce": [
+    "^SO(UTHERN)? ?CAL(IFORNIA)? EDISON"
+  ],
+  "scoot": [
+    "^SCOOT\\b"
+  ],
+  "seatgeek": [
+    "^SEATGEEK"
+  ],
+  "seaworld": [
+    "^SEAWORLD"
+  ],
+  "sees-candies": [
+    "^SEE'?S CAND"
+  ],
+  "semir": [
+    "^森马"
+  ],
+  "sephora": [
+    "^SEPHORA",
+    "^丝芙兰"
+  ],
+  "setapp": [
+    "^SETAPP"
   ],
   "seven-eleven": [
     "^7-? ?ELEVEN",
@@ -304,53 +2135,383 @@
     "^KOREA SEVEN",
     "赛壹便利"
   ],
+  "sexy-tea": [
+    "^茶颜悦色",
+    "^湖南茶悦"
+  ],
   "sf-express": [
     "^顺丰",
     "深圳市顺丰"
   ],
+  "shake-shack": [
+    "^SHAKE SHACK"
+  ],
+  "shanghai-disney": [
+    "^上海(国际)?(迪士尼|主题乐园)"
+  ],
+  "shanghai-metro": [
+    "^上海(市)?地铁"
+  ],
+  "shanghai-transport-card": [
+    "^上海(公共)?交通卡"
+  ],
+  "shangri-la": [
+    "^SHANGRI-?LA\\b"
+  ],
+  "shansong": [
+    "^闪送"
+  ],
+  "shaxian": [
+    "^沙县小吃"
+  ],
+  "sheetz": [
+    "^SHEETZ"
+  ],
+  "shein": [
+    "^SHEIN\\b"
+  ],
+  "shell": [
+    "^SHELL\\b",
+    "壳牌"
+  ],
+  "shenzhen-airlines": [
+    "^SHENZHEN AIR(?!PORT)",
+    "^深圳航空"
+  ],
   "shenzhen-gas": [
     "^深圳燃气"
+  ],
+  "shenzhen-metro": [
+    "^深圳(市)?地铁",
+    "SHENZHEN METRO"
   ],
   "shenzhen-tong": [
     "^深圳通",
     "深圳市深圳通"
   ],
+  "shenzhen-water": [
+    "^深圳(市)?水务"
+  ],
+  "shilla-duty-free": [
+    "SHILLA DUTY"
+  ],
+  "shopee": [
+    "^SHOPEE\\b"
+  ],
+  "shopify": [
+    "^SHOPIFY\\*"
+  ],
+  "showstart": [
+    "^秀动"
+  ],
+  "shuyi": [
+    "^书亦"
+  ],
+  "sichuan-airlines": [
+    "^SICHUAN AIR",
+    "^四川航空"
+  ],
+  "singapore-airlines": [
+    "^SINGAPORE AIR"
+  ],
+  "sinopec": [
+    "^中国石化(?!.*易捷)",
+    "^SINOPEC"
+  ],
+  "siriusxm": [
+    "^SIRIUS ?XM"
+  ],
+  "sisyphe": [
+    "^西西弗"
+  ],
+  "six-flags": [
+    "^SIX FLAGS"
+  ],
+  "sixt": [
+    "^SIXT\\b"
+  ],
+  "skechers": [
+    "^SKECHERS",
+    "^斯凯奇"
+  ],
+  "smartone": [
+    "^SMARTONE"
+  ],
+  "socalgas": [
+    "^SO ?CAL ?GAS"
+  ],
+  "sofi": [
+    "^SOFI\\b"
+  ],
+  "sogo-hk": [
+    "^SOGO\\b"
+  ],
+  "sonic": [
+    "^SONIC DRIVE"
+  ],
+  "sony": [
+    "^SONY (?!MUSIC|INTER)",
+    "^索尼(官方|中国|旗舰)"
+  ],
+  "southwest": [
+    "^SOUTHWES"
+  ],
+  "spaceship": [
+    "^SPACESHIP\\.COM"
+  ],
+  "spectrum": [
+    "^SPECTRUM (MOBILE|\\d)",
+    "^CHARTER COMM"
+  ],
+  "speedway": [
+    "^SPEEDWAY \\d"
+  ],
+  "spothero": [
+    "^SPOTHERO"
+  ],
+  "spotify": [
+    "^SPOTIFY"
+  ],
+  "spring-airlines": [
+    "^SPRING AIR",
+    "^春秋航空"
+  ],
+  "sprouts": [
+    "^SPROUTS\\b"
+  ],
+  "squarespace": [
+    "^SQSP"
+  ],
+  "sspai": [
+    "^少数派"
+  ],
+  "staples": [
+    "^STAPLES\\b"
+  ],
   "star-charge": [
     "^星星充电",
     "^万帮"
+  ],
+  "star-ferry": [
+    "^(THE )?STAR FERRY"
   ],
   "starbucks": [
     "星巴克",
     "^STARBUCKS"
   ],
+  "starlink": [
+    "^STARLINK"
+  ],
+  "starlux": [
+    "^STARLUX"
+  ],
+  "state-farm": [
+    "^STATE FARM"
+  ],
+  "state-grid": [
+    "^国家电网",
+    "^国网(?!智慧车)"
+  ],
+  "state-grid-ev": [
+    "^国网智慧车联网"
+  ],
+  "steam": [
+    "^STEAM ?(PURCHASE|GAMES)",
+    "^STEAMGAMES"
+  ],
+  "sto": [
+    "^申通快递"
+  ],
+  "stockx": [
+    "^STOCKX"
+  ],
+  "strava": [
+    "^STRAVA"
+  ],
   "stripe": [
     "^Stripe Inc"
+  ],
+  "stubhub": [
+    "^STUBHUB"
+  ],
+  "substack": [
+    "^SUBSTACK"
+  ],
+  "subway": [
+    "^SUBWAY (?!STATION|LINE)",
+    "^赛百味"
+  ],
+  "sukiya": [
+    "^食其家",
+    "^SUKIYA"
+  ],
+  "suning": [
+    "^苏宁"
+  ],
+  "supermonkey": [
+    "^超级猩猩"
+  ],
+  "surge": [
+    "^NSSURGE\\.COM",
+    "^SURGE NETWORKS"
   ],
   "sushiro": [
     "寿司郎",
     "^SUSHIRO"
+  ],
+  "swatch": [
+    "^SWATCH\\b"
+  ],
+  "sweetgreen": [
+    "^SWEETGREEN"
+  ],
+  "szdf": [
+    "深圳市国有免税"
+  ],
+  "t-mobile": [
+    "^T-?MOBILE"
+  ],
+  "t3-mobility": [
+    "^T3出行"
+  ],
+  "taco-bell": [
+    "^TACO BELL"
+  ],
+  "tai-er": [
+    "^太二"
+  ],
+  "taiwan-railway": [
+    "^TRA TW"
+  ],
+  "takashimaya": [
+    "^TAKASHIMAYA"
+  ],
+  "tam-jai": [
+    "^TAM ?JAI YUNNAN"
+  ],
+  "tam-jai-samgor": [
+    "^TAM ?JAI SAM ?GOR"
+  ],
+  "tanyu": [
+    "^探鱼"
   ],
   "taobao": [
     "^淘宝平台",
     "^淘宝$",
     "^TAOBAO"
   ],
+  "taopiaopiao": [
+    "^淘票票"
+  ],
+  "taptap": [
+    "^TAPTAP"
+  ],
   "target": [
     "^TARGET\\b"
   ],
+  "taskrabbit": [
+    "^TASKRABBIT"
+  ],
+  "tastien": [
+    "^塔斯汀"
+  ],
   "teld": [
     "^特来电"
+  ],
+  "telegram": [
+    "^TELEGRAM"
+  ],
+  "tello": [
+    "^TELLO\\b"
+  ],
+  "temu": [
+    "^TEMU\\b"
+  ],
+  "ten-ren": [
+    "^TEN REN"
+  ],
+  "tencent-cloud": [
+    "^腾讯云"
+  ],
+  "tencent-video": [
+    "^腾讯视频"
   ],
   "tesla": [
     "特斯拉",
     "^Tesla"
   ],
+  "texas-roadhouse": [
+    "^TEXAS ROADHOUSE"
+  ],
+  "thai-airways": [
+    "^THAI AIRWAYS"
+  ],
+  "the-body-shop": [
+    "^(THE )?BODY ?SHOP",
+    "^美体小铺"
+  ],
+  "the-container-store": [
+    "^(THE )?CONTAINER ?STORE"
+  ],
+  "the-north-face": [
+    "^THE NORTH FACE"
+  ],
+  "three-hk": [
+    "^HUTCHISON TEL"
+  ],
+  "three-squirrels": [
+    "^三只松鼠"
+  ],
+  "thsr": [
+    "^TAIWAN HIGH SPEED RAIL"
+  ],
+  "thumbtack": [
+    "^THUMBTACK"
+  ],
+  "tianfu": [
+    "天福便利店"
+  ],
+  "ticketmaster": [
+    "^TICKETMASTER"
+  ],
+  "tiffany": [
+    "^TIFFANY ?(&|AND) ?CO",
+    "^蒂芙尼"
+  ],
+  "tims": [
+    "^TIM HORTONS",
+    "^TIMS ?(天好|COFFEE)"
+  ],
+  "tj-maxx": [
+    "^T\\.?J\\.? ?MAXX"
+  ],
   "tmall": [
     "^天猫(超市|国际|$)",
     "浙江天猫"
   ],
+  "tmall-auto": [
+    "天猫养车"
+  ],
   "tmoney": [
     "^주식회사 티머니"
+  ],
+  "tongcheng": [
+    "^同程(?!付)",
+    "北京同程华鼎"
+  ],
+  "top-toy": [
+    "^TOP ?TOY"
+  ],
+  "towngas": [
+    "^TOWNGAS",
+    "^HONG ?KONG (&|AND) ?CHINA GAS"
+  ],
+  "toyota": [
+    "^TOYOTA\\b"
+  ],
+  "toys-r-us": [
+    "^TOYS ?.?R.? ?US",
+    "^玩具反斗城"
   ],
   "trader-joes": [
     "^TRADER JOE"
@@ -362,28 +2523,251 @@
     "上海赫程国际",
     "上海华程西南"
   ],
+  "tsui-wah": [
+    "^翠华餐厅",
+    "^TSUI WAH"
+  ],
+  "tuanyou": [
+    "^团油"
+  ],
+  "tuhu": [
+    "^途虎"
+  ],
+  "tujia": [
+    "^途家"
+  ],
+  "tuniu": [
+    "^途牛"
+  ],
+  "turbojet": [
+    "^TURBOJET"
+  ],
+  "turo": [
+    "^TURO\\b"
+  ],
+  "twilio": [
+    "^TWILIO"
+  ],
+  "twitch": [
+    "^TWITCH"
+  ],
+  "u-haul": [
+    "^U-?HAUL"
+  ],
   "uber": [
     "^UBER\\b(?! ?\\*? ?EATS)"
   ],
   "uber-eats": [
     "^UBER ?\\*? ?EATS"
   ],
+  "ubras": [
+    "^UBRAS"
+  ],
+  "udemy": [
+    "^UDEMY"
+  ],
+  "ugreen": [
+    "^UGREEN",
+    "^绿联"
+  ],
+  "ulta-beauty": [
+    "^ULTA\\b"
+  ],
+  "unicef": [
+    "^UNICEF"
+  ],
+  "uniqlo": [
+    "^UNIQLO",
+    "^优衣库",
+    "^迅销"
+  ],
   "united-airlines": [
     "^UNITED AIRLINES"
   ],
+  "universal-beijing": [
+    "^北京环球(度假|影城)"
+  ],
+  "universal-hollywood": [
+    "^UNIVERSAL STUDIOS? HOLLY"
+  ],
+  "universal-orlando": [
+    "^UNIVERSAL ORLANDO"
+  ],
+  "ups": [
+    "^UPS\\b"
+  ],
+  "upwork": [
+    "^UPWORK"
+  ],
+  "urban-outfitters": [
+    "^URBAN OUTFITTERS"
+  ],
+  "urbtix": [
+    "^URBTIX"
+  ],
+  "us-bank": [
+    "^U\\.?S\\.? BANK\\b"
+  ],
+  "us-mobile": [
+    "^US ?MOBILE\\b"
+  ],
+  "us-state-department": [
+    "^(US|U\\.S\\.) (DEPT|DEPARTMENT) OF STATE"
+  ],
+  "uscis": [
+    "^USCIS"
+  ],
+  "usps": [
+    "^USPS\\b"
+  ],
+  "vanguard": [
+    "^VANGUARD (BUY|GROUP|INV)"
+  ],
+  "venmo": [
+    "^VENMO"
+  ],
   "vercel": [
     "^VERCEL"
+  ],
+  "verizon": [
+    "^VERIZON",
+    "^VZW"
+  ],
+  "vfs-global": [
+    "^VF(S)? (GLOBAL|SERVICES)"
+  ],
+  "victorias-secret": [
+    "^VICTORIA'?S SECRET"
+  ],
+  "vietjet": [
+    "^VIETJET"
+  ],
+  "vietnam-airlines": [
+    "^VIETNAM AIR"
+  ],
+  "vipshop": [
+    "^唯品会"
+  ],
+  "visible": [
+    "^VISIBLE (SERVICE|\\*)"
+  ],
+  "vivo": [
+    "^VIVO(官方|旗舰)"
+  ],
+  "vmiss": [
+    "^VMISS"
+  ],
+  "vons": [
+    "^VONS\\b"
+  ],
+  "vrbo": [
+    "^VRBO"
+  ],
+  "vultr": [
+    "^VULTR"
+  ],
+  "wagas": [
+    "^WAGAS"
+  ],
+  "walgreens": [
+    "^WALGREENS"
+  ],
+  "wallace": [
+    "^华莱士"
   ],
   "walmart": [
     "^沃尔玛",
     "^WAL-?MART"
   ],
+  "walt-disney-world": [
+    "^(WALT )?DISNEY ?WORLD"
+  ],
+  "wanda-cinemas": [
+    "^万达(影城|电影)"
+  ],
+  "wanda-plaza": [
+    "万达广场$"
+  ],
+  "warby-parker": [
+    "^WARBY PARKER"
+  ],
+  "watsons": [
+    "^屈臣氏(?!.*(蒸馏水|苏打水|饮用水|集团|集團))",
+    "^WATSON'?S\\b(?! ?WATER)",
+    "^(广州|武汉)屈臣氏"
+  ],
+  "wawa": [
+    "^WAWA\\b"
+  ],
+  "wayfair": [
+    "^WAYFAIR"
+  ],
+  "waymo": [
+    "^WAYMO"
+  ],
+  "weee": [
+    "^(SAY)?WEEE\\b"
+  ],
+  "wegmans": [
+    "^WEGMANS"
+  ],
+  "wellcome": [
+    "^WELLCOME\\b"
+  ],
+  "wells-fargo": [
+    "^WELLS FARGO"
+  ],
+  "wendys": [
+    "^WENDY'?S\\b"
+  ],
+  "weread": [
+    "^微信读书"
+  ],
+  "west-elm": [
+    "^WEST ELM"
+  ],
+  "western-union": [
+    "^WESTERN UNION"
+  ],
   "whole-foods": [
     "^WHOLEFDS",
     "^WHOLE ?FOODS"
   ],
+  "wikimedia": [
+    "^WIKIMEDIA"
+  ],
+  "williams-sonoma": [
+    "^WILLIAMS[- ]SONOMA"
+  ],
+  "wingstop": [
+    "^WINGSTOP"
+  ],
+  "wise": [
+    "^WISE\\b(?! ?(TECH|CARE))"
+  ],
+  "wps": [
+    "^WPS\\b",
+    "^金山(WPS|办公)",
+    "金山WPS"
+  ],
+  "wyndham": [
+    "^WYNDHAM"
+  ],
   "x": [
     "^X CORP"
+  ],
+  "xfinity": [
+    "^(COMCAST|XFINITY)"
+  ],
+  "xiabu": [
+    "^呷哺"
+  ],
+  "xiamen-air": [
+    "^XIAMEN ?AIR",
+    "^厦门航空"
+  ],
+  "xiaodian": [
+    "^小电科技"
   ],
   "xiaohongshu": [
     "^小红书",
@@ -392,14 +2776,58 @@
   "xiaoju-charging": [
     "^小桔(充电|新能源)"
   ],
+  "xiaoyuzhou": [
+    "^小宇宙(FM|播客)"
+  ],
+  "xibei": [
+    "^西贝"
+  ],
+  "ximalaya": [
+    "^喜马拉雅"
+  ],
   "xindiantu": [
     "^新电途"
+  ],
+  "xita-laotaitai": [
+    "^(App)?西塔老太太"
   ],
   "xpeng": [
     "^小鹏充电"
   ],
+  "xueersi": [
+    "^学而思"
+  ],
+  "xunlei": [
+    "^迅雷",
+    "深圳市迅雷网络"
+  ],
   "xunlong-shipping": [
     "^迅隆船务"
+  ],
+  "yifeng": [
+    "^益丰(大)?药房"
+  ],
+  "yihetang": [
+    "^益禾堂"
+  ],
+  "yinxiang": [
+    "^印象笔记"
+  ],
+  "yixintang": [
+    "^一心堂"
+  ],
+  "yodobashi": [
+    "^YODOBASHI"
+  ],
+  "yonghe-king": [
+    "^永和大王"
+  ],
+  "yonghui": [
+    "^永辉超市"
+  ],
+  "yoshinoya": [
+    "^吉野家",
+    "^YOSHINOYA"
   ],
   "youku": [
     "^优酷"
@@ -407,15 +2835,63 @@
   "youtube": [
     "^GOOGLE \\*YOUTUBE"
   ],
+  "youzan": [
+    "^有赞"
+  ],
+  "yto": [
+    "^圆通"
+  ],
   "yuetong-card": [
     "ETC通行费",
     "^粤通卡",
     "联合电子服务"
   ],
+  "yunda": [
+    "^韵达"
+  ],
+  "zara": [
+    "^ZARA\\b"
+  ],
+  "zeekr": [
+    "^极氪"
+  ],
+  "zelle": [
+    "^ZELLE\\b"
+  ],
+  "zhao-yiming": [
+    "^赵一鸣零食"
+  ],
   "zhongan": [
     "^众安(?!银行)"
   ],
+  "zhou-hei-ya": [
+    "^周黑鸭"
+  ],
+  "zhuanzhuan": [
+    "^转转"
+  ],
+  "zhuomuniao": [
+    "^啄木鸟(维修|家庭)"
+  ],
+  "zillow": [
+    "^ZILLOW"
+  ],
+  "zipcar": [
+    "^ZIPCAR"
+  ],
   "ziroom": [
     "自如(生活信息|$)"
+  ],
+  "zkungfu": [
+    "^真功夫"
+  ],
+  "zocdoc": [
+    "^ZOCDOC"
+  ],
+  "zoom": [
+    "^ZOOM\\.(US|COM|VIDEO)"
+  ],
+  "zus-coffee": [
+    "^ZUS COFFEE"
   ]
 }

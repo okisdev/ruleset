@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "abercrombie",
+    "name": "Abercrombie & Fitch",
+    "zh": "Abercrombie & Fitch",
+    "zhHant": "Abercrombie & Fitch"
+  },
+  "services": [
+    {
+      "id": "abercrombie",
+      "name": "Abercrombie & Fitch",
+      "zh": "Abercrombie & Fitch",
+      "zhHant": "Abercrombie & Fitch",
+      "category": "shopping",
+      "names": [
+        "abercrombie.com"
+      ]
+    },
+    {
+      "id": "hollister",
+      "name": "Hollister",
+      "zh": "Hollister",
+      "zhHant": "Hollister",
+      "category": "shopping",
+      "names": [
+        "hollisterco.com"
+      ]
+    }
+  ]
+}

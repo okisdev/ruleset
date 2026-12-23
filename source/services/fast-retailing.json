@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "fast-retailing",
+    "name": "Fast Retailing",
+    "zh": "迅销",
+    "zhHant": "迅銷"
+  },
+  "services": [
+    {
+      "id": "uniqlo",
+      "name": "Uniqlo",
+      "zh": "优衣库",
+      "zhHant": "優衣庫",
+      "category": "shopping",
+      "names": [
+        "uniqlo.com",
+        "uniqlo.cn"
+      ]
+    },
+    {
+      "id": "gu",
+      "name": "GU",
+      "zh": "极优",
+      "zhHant": "極優",
+      "category": "shopping",
+      "names": [
+        "gu-global.com"
+      ]
+    }
+  ]
+}

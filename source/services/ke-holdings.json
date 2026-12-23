@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "ke-holdings",
+    "name": "KE Holdings",
+    "zh": "贝壳",
+    "zhHant": "貝殼"
+  },
+  "services": [
+    {
+      "id": "beike",
+      "name": "Beike",
+      "zh": "贝壳找房",
+      "zhHant": "貝殼找房",
+      "category": "lifestyle",
+      "names": [
+        "ke.com"
+      ]
+    },
+    {
+      "id": "lianjia",
+      "name": "Lianjia",
+      "zh": "链家",
+      "zhHant": "鏈家",
+      "category": "lifestyle",
+      "names": [
+        "lianjia.com"
+      ]
+    }
+  ]
+}

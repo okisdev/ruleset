@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "avis-budget",
+    "name": "Avis Budget Group",
+    "zh": "安飞士巴吉集团",
+    "zhHant": "安飛士巴吉集團"
+  },
+  "services": [
+    {
+      "id": "avis",
+      "name": "Avis",
+      "zh": "安飞士",
+      "zhHant": "安飛士",
+      "category": "lifestyle",
+      "names": [
+        "avis.com"
+      ]
+    },
+    {
+      "id": "budget",
+      "name": "Budget",
+      "zh": "Budget",
+      "zhHant": "Budget",
+      "category": "lifestyle",
+      "names": [
+        "budget.com"
+      ]
+    }
+  ]
+}

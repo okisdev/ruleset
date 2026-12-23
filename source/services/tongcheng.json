@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "tongcheng",
+    "name": "Tongcheng Travel",
+    "zh": "同程旅行",
+    "zhHant": "同程旅行"
+  },
+  "services": [
+    {
+      "id": "hopegoo",
+      "name": "HopeGoo",
+      "zh": "HopeGoo",
+      "zhHant": "HopeGoo",
+      "category": "lifestyle",
+      "names": [
+        "hopegoo.com"
+      ]
+    },
+    {
+      "id": "tongcheng",
+      "name": "Tongcheng Travel",
+      "zh": "同程旅行",
+      "zhHant": "同程旅行",
+      "category": "lifestyle",
+      "names": [
+        "ly.com"
+      ]
+    },
+    {
+      "id": "elong",
+      "name": "eLong",
+      "zh": "艺龙",
+      "zhHant": "藝龍",
+      "category": "lifestyle",
+      "names": [
+        "elong.com"
+      ]
+    }
+  ]
+}

@@ -43,6 +43,16 @@
       "routes": [
         "DOMAIN-SUFFIX,hsbc.com.cn"
       ]
+    },
+    {
+      "id": "payme",
+      "name": "PayMe",
+      "zh": "PayMe",
+      "zhHant": "PayMe",
+      "category": "finance",
+      "names": [
+        "payme.hsbc.com.hk"
+      ]
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "owner": {
+    "id": "as-watson",
+    "name": "AS Watson Group",
+    "zh": "屈臣氏集团",
+    "zhHant": "屈臣氏集團"
+  },
+  "services": [
+    {
+      "id": "watsons",
+      "name": "Watsons",
+      "zh": "屈臣氏",
+      "zhHant": "屈臣氏",
+      "category": "shopping",
+      "names": [
+        "watsons.com.hk",
+        "watsons.com.cn",
+        "watsons.com.tw",
+        "watsons.com.sg"
+      ]
+    },
+    {
+      "id": "parknshop",
+      "name": "PARKnSHOP",
+      "zh": "百佳",
+      "zhHant": "百佳",
+      "category": "shopping",
+      "names": [
+        "parknshop.com",
+        "pns.hk"
+      ]
+    },
+    {
+      "id": "fortress",
+      "name": "Fortress",
+      "zh": "丰泽",
+      "zhHant": "豐澤",
+      "category": "shopping",
+      "names": [
+        "fortress.com.hk"
+      ]
+    }
+  ]
+}

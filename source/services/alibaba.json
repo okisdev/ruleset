@@ -273,6 +273,44 @@
       "zh": "天猫",
       "zhHant": "天貓",
       "category": "shopping"
+    },
+    {
+      "id": "aliexpress",
+      "name": "AliExpress",
+      "zh": "速卖通",
+      "zhHant": "速賣通",
+      "category": "shopping",
+      "names": [
+        "aliexpress.com"
+      ]
+    },
+    {
+      "id": "taopiaopiao",
+      "name": "Taopiaopiao",
+      "zh": "淘票票",
+      "zhHant": "淘票票",
+      "category": "lifestyle",
+      "names": [
+        "taopiaopiao.com"
+      ]
+    },
+    {
+      "id": "fliggy",
+      "name": "Fliggy",
+      "zh": "飞猪",
+      "zhHant": "飛豬",
+      "category": "lifestyle",
+      "names": [
+        "fliggy.com",
+        "alitrip.com"
+      ]
+    },
+    {
+      "id": "tmall-auto",
+      "name": "Tmall Auto Care",
+      "zh": "天猫养车",
+      "zhHant": "天貓養車",
+      "category": "lifestyle"
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "tjx",
+    "name": "TJX",
+    "zh": "TJX",
+    "zhHant": "TJX"
+  },
+  "services": [
+    {
+      "id": "tj-maxx",
+      "name": "T.J. Maxx",
+      "zh": "T.J. Maxx",
+      "zhHant": "T.J. Maxx",
+      "category": "shopping",
+      "names": [
+        "tjmaxx.com",
+        "tjx.com"
+      ]
+    },
+    {
+      "id": "marshalls",
+      "name": "Marshalls",
+      "zh": "Marshalls",
+      "zhHant": "Marshalls",
+      "category": "shopping",
+      "names": [
+        "marshalls.com"
+      ]
+    }
+  ]
+}

@@ -43,6 +43,16 @@
       "names": [
         "bank.pingan.com"
       ]
+    },
+    {
+      "id": "ping-an-health",
+      "name": "Ping An Good Doctor",
+      "zh": "平安好医生",
+      "zhHant": "平安好醫生",
+      "category": "lifestyle",
+      "names": [
+        "jk.cn"
+      ]
     }
   ]
 }
