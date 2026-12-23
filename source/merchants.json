@@ -13,16 +13,58 @@
       "zhHant": "超市"
     },
     {
+      "id": "fresh-food",
+      "name": "Fresh food",
+      "zh": "生鲜水果",
+      "zhHant": "生鮮水果"
+    },
+    {
       "id": "convenience-store",
       "name": "Convenience store",
       "zh": "便利店",
       "zhHant": "便利店"
     },
     {
+      "id": "health-beauty",
+      "name": "Health and beauty",
+      "zh": "药妆个护",
+      "zhHant": "藥妝個護"
+    },
+    {
+      "id": "pharmacy",
+      "name": "Pharmacy",
+      "zh": "药店",
+      "zhHant": "藥房"
+    },
+    {
       "id": "duty-free",
       "name": "Duty free",
       "zh": "免税店",
       "zhHant": "免稅店"
+    },
+    {
+      "id": "mall",
+      "name": "Mall and department store",
+      "zh": "商场百货",
+      "zhHant": "商場百貨"
+    },
+    {
+      "id": "clothing",
+      "name": "Clothing and shoes",
+      "zh": "服饰鞋包",
+      "zhHant": "服飾鞋包"
+    },
+    {
+      "id": "jewelry",
+      "name": "Jewelry and watches",
+      "zh": "珠宝钟表",
+      "zhHant": "珠寶鐘錶"
+    },
+    {
+      "id": "sporting-goods",
+      "name": "Sporting goods",
+      "zh": "运动户外",
+      "zhHant": "運動戶外"
     },
     {
       "id": "household",
@@ -41,6 +83,24 @@
       "name": "Electronics",
       "zh": "数码电子",
       "zhHant": "數碼電子"
+    },
+    {
+      "id": "toys",
+      "name": "Toys",
+      "zh": "玩具潮玩",
+      "zhHant": "玩具潮玩"
+    },
+    {
+      "id": "books",
+      "name": "Books and stationery",
+      "zh": "图书文具",
+      "zhHant": "圖書文具"
+    },
+    {
+      "id": "pet",
+      "name": "Pets",
+      "zh": "宠物",
+      "zhHant": "寵物"
     },
     {
       "id": "food-delivery",
@@ -65,6 +125,18 @@
       "name": "Coffee and tea",
       "zh": "咖啡茶饮",
       "zhHant": "咖啡茶飲"
+    },
+    {
+      "id": "bakery",
+      "name": "Bakery and snacks",
+      "zh": "烘焙零食",
+      "zhHant": "烘焙零食"
+    },
+    {
+      "id": "bar",
+      "name": "Bar",
+      "zh": "酒吧",
+      "zhHant": "酒吧"
     },
     {
       "id": "travel",
@@ -109,10 +181,22 @@
       "zhHant": "共享單車"
     },
     {
+      "id": "car-rental",
+      "name": "Car rental",
+      "zh": "租车",
+      "zhHant": "租車"
+    },
+    {
       "id": "charging",
       "name": "Charging and fuel",
       "zh": "充电加油",
       "zhHant": "充電加油"
+    },
+    {
+      "id": "power-bank",
+      "name": "Power bank rental",
+      "zh": "共享充电宝",
+      "zhHant": "共享充電寶"
     },
     {
       "id": "parking",
@@ -125,6 +209,12 @@
       "name": "Automaker",
       "zh": "汽车",
       "zhHant": "汽車"
+    },
+    {
+      "id": "car-care",
+      "name": "Car care",
+      "zh": "汽车养护",
+      "zhHant": "汽車養護"
     },
     {
       "id": "courier",
@@ -145,10 +235,22 @@
       "zhHant": "水電燃氣"
     },
     {
+      "id": "property",
+      "name": "Property management",
+      "zh": "物业",
+      "zhHant": "物業"
+    },
+    {
       "id": "rental",
       "name": "Rent",
       "zh": "房租",
       "zhHant": "房租"
+    },
+    {
+      "id": "home-service",
+      "name": "Home services",
+      "zh": "生活服务",
+      "zhHant": "生活服務"
     },
     {
       "id": "software",
@@ -157,10 +259,22 @@
       "zhHant": "軟件服務"
     },
     {
+      "id": "ai",
+      "name": "Artificial intelligence",
+      "zh": "人工智能",
+      "zhHant": "人工智能"
+    },
+    {
       "id": "streaming",
       "name": "Media membership",
       "zh": "影音会员",
       "zhHant": "影音會員"
+    },
+    {
+      "id": "gaming",
+      "name": "Games",
+      "zh": "游戏",
+      "zhHant": "遊戲"
     },
     {
       "id": "ticketing",
@@ -169,10 +283,52 @@
       "zhHant": "演出賽事"
     },
     {
+      "id": "cinema",
+      "name": "Cinema",
+      "zh": "电影院",
+      "zhHant": "電影院"
+    },
+    {
+      "id": "attraction",
+      "name": "Attractions",
+      "zh": "景点乐园",
+      "zhHant": "景點樂園"
+    },
+    {
+      "id": "fitness",
+      "name": "Fitness",
+      "zh": "运动健身",
+      "zhHant": "運動健身"
+    },
+    {
       "id": "lottery",
       "name": "Lottery",
       "zh": "彩票",
       "zhHant": "彩票"
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "zh": "教育",
+      "zhHant": "教育"
+    },
+    {
+      "id": "healthcare",
+      "name": "Healthcare",
+      "zh": "医疗健康",
+      "zhHant": "醫療健康"
+    },
+    {
+      "id": "government",
+      "name": "Government",
+      "zh": "政务",
+      "zhHant": "政務"
+    },
+    {
+      "id": "charity",
+      "name": "Charity",
+      "zh": "公益慈善",
+      "zhHant": "公益慈善"
     },
     {
       "id": "bank",
@@ -212,11 +368,94 @@
     }
   ],
   "brands": {
+    "76": {
+      "type": "charging",
+      "about": "美国西岸的加油站"
+    },
     "1688": {
       "type": "online-shopping"
     },
+    "123pan": {
+      "type": "software"
+    },
+    "1password": {
+      "type": "software"
+    },
+    "24-hour-fitness": {
+      "type": "fitness",
+      "about": "美国的健身房"
+    },
+    "2nd-street": {
+      "type": "clothing",
+      "about": "日系二手服饰"
+    },
+    "58-tongcheng": {
+      "type": "home-service",
+      "about": "分类信息"
+    },
+    "759-store": {
+      "type": "supermarket",
+      "about": "香港的零食和杂货店",
+      "aliases": [
+        "阿信屋"
+      ]
+    },
+    "95fen": {
+      "type": "online-shopping",
+      "about": "二手潮流商品"
+    },
+    "99-ranch": {
+      "type": "supermarket",
+      "about": "美国的华人超市",
+      "aliases": [
+        "大华99"
+      ]
+    },
+    "abc-mart": {
+      "type": "clothing",
+      "about": "日本的鞋店"
+    },
+    "abercrombie": {
+      "type": "clothing",
+      "about": "美国的休闲服饰",
+      "aliases": [
+        "A&F"
+      ]
+    },
+    "accor": {
+      "type": "lodging",
+      "about": "酒店集团"
+    },
+    "adidas": {
+      "type": "clothing",
+      "about": "运动鞋服"
+    },
+    "adobe": {
+      "type": "software",
+      "about": "设计软件"
+    },
+    "aeon": {
+      "type": "supermarket",
+      "about": "日系综合超市"
+    },
     "aeon-credit": {
       "type": "credit"
+    },
+    "aesop": {
+      "type": "health-beauty",
+      "about": "澳洲的护肤品"
+    },
+    "afdian": {
+      "type": "software",
+      "about": "创作者赞助"
+    },
+    "affirm": {
+      "type": "payment",
+      "about": "美国的分期付款"
+    },
+    "afterpay": {
+      "type": "payment",
+      "about": "分期付款"
     },
     "agoda": {
       "type": "travel",
@@ -224,6 +463,38 @@
     },
     "agricultural-bank-of-china": {
       "type": "bank"
+    },
+    "ai21": {
+      "type": "ai"
+    },
+    "aia": {
+      "type": "insurance",
+      "about": "人身保险",
+      "aliases": [
+        "友邦"
+      ]
+    },
+    "aier-eye": {
+      "type": "healthcare",
+      "about": "眼科医院"
+    },
+    "air-china": {
+      "type": "airline",
+      "about": "国航",
+      "aliases": [
+        "国航"
+      ]
+    },
+    "airalo": {
+      "type": "telecom",
+      "about": "旅行 eSIM"
+    },
+    "airasia": {
+      "type": "airline",
+      "about": "亚航，廉价航空",
+      "aliases": [
+        "亚航"
+      ]
     },
     "airbnb": {
       "type": "lodging",
@@ -234,6 +505,43 @@
       "aliases": [
         "EleBank"
       ]
+    },
+    "aji-ichiban": {
+      "type": "bakery",
+      "about": "香港的零食店"
+    },
+    "ajisen": {
+      "type": "restaurant",
+      "about": "日式拉面"
+    },
+    "akamai": {
+      "type": "software"
+    },
+    "alamo": {
+      "type": "car-rental",
+      "about": "美国的自驾租车"
+    },
+    "alaska-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "albertsons": {
+      "type": "supermarket",
+      "about": "美国的连锁超市"
+    },
+    "aldi": {
+      "type": "supermarket",
+      "about": "德国的平价超市"
+    },
+    "aliexpress": {
+      "type": "online-shopping",
+      "about": "阿里的跨境电商",
+      "aliases": [
+        "全球速卖通"
+      ]
+    },
+    "alipan": {
+      "type": "software"
     },
     "alipay": {
       "type": "payment",
@@ -251,6 +559,17 @@
       "type": "software",
       "about": "云服务"
     },
+    "allbirds": {
+      "type": "clothing",
+      "about": "美国的羊毛鞋"
+    },
+    "allstate": {
+      "type": "insurance",
+      "about": "美国的车险和房屋险"
+    },
+    "ally": {
+      "type": "bank"
+    },
     "amap": {
       "type": "ride-hailing",
       "about": "地图、导航和聚合打车"
@@ -259,11 +578,64 @@
       "type": "online-shopping",
       "about": "综合电商"
     },
+    "amc": {
+      "type": "cinema",
+      "about": "美国的影院"
+    },
+    "american-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "american-eagle": {
+      "type": "clothing",
+      "about": "美国的休闲服饰"
+    },
     "american-express": {
       "type": "bank"
     },
+    "amex-travel": {
+      "type": "travel",
+      "about": "美国运通的旅行预订"
+    },
+    "amp": {
+      "type": "software"
+    },
+    "amtrak": {
+      "type": "railway",
+      "about": "美国的铁路"
+    },
+    "ana": {
+      "type": "airline",
+      "about": "日本的航空公司",
+      "aliases": [
+        "全日本空输"
+      ]
+    },
+    "anker": {
+      "type": "electronics",
+      "about": "充电配件",
+      "aliases": [
+        "安克创新"
+      ]
+    },
     "ant-bank-hk": {
       "type": "bank"
+    },
+    "anta": {
+      "type": "clothing",
+      "about": "运动鞋服"
+    },
+    "anthropic": {
+      "type": "ai",
+      "about": "Claude"
+    },
+    "anthropologie": {
+      "type": "clothing",
+      "about": "美国的女装和家居"
+    },
+    "apartments-com": {
+      "type": "rental",
+      "about": "美国的租房"
     },
     "app-store": {
       "type": "software",
@@ -273,21 +645,242 @@
       "type": "electronics",
       "about": "苹果官方零售"
     },
+    "apple-developer": {
+      "type": "software"
+    },
+    "apple-music": {
+      "type": "streaming"
+    },
+    "apple-tv": {
+      "type": "streaming"
+    },
+    "arbys": {
+      "type": "fast-food",
+      "about": "美国的三明治"
+    },
+    "arco": {
+      "type": "charging",
+      "about": "美国西岸的加油站"
+    },
+    "arcteryx": {
+      "type": "clothing",
+      "about": "户外服饰"
+    },
+    "ascott": {
+      "type": "lodging",
+      "about": "服务公寓，旗下有盛捷"
+    },
+    "asiana": {
+      "type": "airline",
+      "about": "韩国的航空公司"
+    },
+    "atlassian": {
+      "type": "software"
+    },
+    "atour": {
+      "type": "lodging",
+      "about": "酒店",
+      "aliases": [
+        "亚朵酒店"
+      ]
+    },
+    "att": {
+      "type": "telecom",
+      "about": "美国的电讯商"
+    },
+    "audible": {
+      "type": "streaming",
+      "about": "亚马逊的有声书"
+    },
+    "augment": {
+      "type": "software"
+    },
+    "auntea-jenny": {
+      "type": "cafe",
+      "about": "茶饮"
+    },
+    "autozone": {
+      "type": "car-care",
+      "about": "美国的汽车配件"
+    },
+    "avis": {
+      "type": "car-rental",
+      "about": "自驾租车"
+    },
+    "aws": {
+      "type": "software"
+    },
+    "axa": {
+      "type": "insurance",
+      "about": "保险"
+    },
+    "axiom": {
+      "type": "software"
+    },
+    "axs": {
+      "type": "ticketing",
+      "about": "演出票务"
+    },
+    "azure": {
+      "type": "software"
+    },
+    "ba-nu": {
+      "type": "restaurant",
+      "about": "火锅",
+      "aliases": [
+        "巴奴"
+      ]
+    },
+    "backblaze": {
+      "type": "software"
+    },
+    "baidu-cloud": {
+      "type": "software"
+    },
+    "baidu-netdisk": {
+      "type": "software"
+    },
+    "banana-republic": {
+      "type": "clothing",
+      "about": "美国的服饰"
+    },
+    "bananain": {
+      "type": "clothing",
+      "about": "内衣和家居服"
+    },
+    "bank-of-america": {
+      "type": "bank",
+      "aliases": [
+        "BofA"
+      ]
+    },
     "bank-of-east-asia": {
       "type": "bank"
+    },
+    "baos-pastry": {
+      "type": "bakery",
+      "about": "糕点",
+      "aliases": [
+        "鲍师傅"
+      ]
     },
     "barclays": {
       "type": "bank"
     },
+    "barnes-noble": {
+      "type": "books",
+      "about": "美国的连锁书店"
+    },
+    "bart": {
+      "type": "public-transport",
+      "about": "旧金山湾区地铁"
+    },
+    "bath-body-works": {
+      "type": "health-beauty",
+      "about": "美国的沐浴和香氛"
+    },
+    "beijing-subway": {
+      "type": "public-transport",
+      "about": "地铁"
+    },
+    "beike": {
+      "type": "rental",
+      "about": "租房和买房",
+      "aliases": [
+        "贝壳"
+      ]
+    },
+    "belkin": {
+      "type": "electronics",
+      "about": "充电和连接配件"
+    },
+    "best-buy": {
+      "type": "electronics",
+      "about": "美国的电器连锁"
+    },
+    "best-western": {
+      "type": "lodging",
+      "about": "酒店集团"
+    },
+    "bestore": {
+      "type": "bakery",
+      "about": "零食"
+    },
+    "better-stack": {
+      "type": "software"
+    },
+    "bh-photo": {
+      "type": "electronics",
+      "about": "美国的摄影器材店",
+      "aliases": [
+        "B&H"
+      ]
+    },
+    "bhg": {
+      "type": "supermarket",
+      "about": "连锁超市"
+    },
+    "bianlifeng": {
+      "type": "convenience-store",
+      "about": "连锁便利店"
+    },
+    "bic-camera": {
+      "type": "electronics",
+      "about": "日本的电器连锁",
+      "aliases": [
+        "ビックカメラ"
+      ]
+    },
+    "big-c": {
+      "type": "supermarket",
+      "about": "泰国的大卖场"
+    },
+    "bilibili": {
+      "type": "streaming"
+    },
+    "bilt": {
+      "type": "payment",
+      "about": "美国的房租积分",
+      "aliases": [
+        "Bilt Rewards"
+      ]
+    },
     "binance": {
       "type": "crypto"
+    },
+    "bird": {
+      "type": "ride-hailing",
+      "about": "共享滑板车"
     },
     "bitget": {
       "type": "crypto"
     },
+    "bjango": {
+      "type": "software",
+      "about": "Mac 软件"
+    },
+    "bjs-wholesale": {
+      "type": "supermarket",
+      "about": "美国的会员制仓储店"
+    },
+    "blizzard": {
+      "type": "gaming"
+    },
+    "bloomingdales": {
+      "type": "mall",
+      "about": "美国的百货公司"
+    },
+    "blt": {
+      "type": "supermarket",
+      "about": "华润的精品超市"
+    },
     "blue-bottle-coffee": {
       "type": "cafe",
       "about": "精品咖啡"
+    },
+    "bmw": {
+      "type": "automaker",
+      "about": "汽车"
     },
     "boc": {
       "type": "bank"
@@ -301,12 +894,135 @@
     "bocom-hk": {
       "type": "bank"
     },
+    "bolt": {
+      "type": "software"
+    },
+    "bonjour": {
+      "type": "health-beauty",
+      "about": "香港的化妆品连锁"
+    },
+    "booking": {
+      "type": "travel",
+      "about": "酒店预订"
+    },
+    "boots": {
+      "type": "health-beauty",
+      "about": "英国的药妆连锁"
+    },
+    "boqii": {
+      "type": "pet",
+      "about": "宠物用品",
+      "aliases": [
+        "波奇网"
+      ]
+    },
+    "bose": {
+      "type": "electronics",
+      "about": "耳机和音响"
+    },
+    "bosideng": {
+      "type": "clothing",
+      "about": "羽绒服"
+    },
+    "bowtie": {
+      "type": "insurance",
+      "about": "香港的线上保险"
+    },
+    "brandy-melville": {
+      "type": "clothing",
+      "about": "少女服饰"
+    },
+    "braze": {
+      "type": "software"
+    },
+    "breadtalk": {
+      "type": "bakery",
+      "about": "新加坡的面包店"
+    },
+    "british-airways": {
+      "type": "airline",
+      "about": "英航"
+    },
+    "broadway-circuit": {
+      "type": "cinema",
+      "about": "香港的影院"
+    },
+    "broadway-hk": {
+      "type": "household",
+      "about": "香港的电器连锁"
+    },
+    "budget": {
+      "type": "car-rental",
+      "about": "自驾租车"
+    },
+    "bupa": {
+      "type": "insurance",
+      "about": "医疗保险"
+    },
+    "burger-king": {
+      "type": "fast-food",
+      "about": "汉堡"
+    },
+    "busy-ming": {
+      "type": "bakery",
+      "about": "量贩零食"
+    },
+    "buyandship": {
+      "type": "online-shopping",
+      "about": "海外转运"
+    },
     "bybit": {
       "type": "crypto"
+    },
+    "byd": {
+      "type": "automaker",
+      "about": "电动车"
+    },
+    "cafe-de-coral": {
+      "type": "fast-food",
+      "about": "香港的快餐"
     },
     "cainiao": {
       "type": "courier",
       "about": "阿里的物流"
+    },
+    "california-dmv": {
+      "type": "government",
+      "about": "驾照和车辆登记"
+    },
+    "caltex": {
+      "type": "charging",
+      "about": "加油站"
+    },
+    "camscanner": {
+      "type": "software"
+    },
+    "canva": {
+      "type": "software",
+      "about": "在线设计"
+    },
+    "caocao": {
+      "type": "ride-hailing",
+      "about": "网约车"
+    },
+    "capital-one": {
+      "type": "bank"
+    },
+    "car-inc": {
+      "type": "car-rental",
+      "about": "自驾租车"
+    },
+    "carousell": {
+      "type": "online-shopping",
+      "about": "二手交易平台"
+    },
+    "cartier": {
+      "type": "jewelry",
+      "about": "珠宝和腕表"
+    },
+    "cash-app": {
+      "type": "payment",
+      "about": "美国的转账工具"
     },
     "cathay-pacific": {
       "type": "airline",
@@ -315,26 +1031,130 @@
         "Cathay"
       ]
     },
+    "cava": {
+      "type": "restaurant",
+      "about": "美国的地中海餐"
+    },
     "ccb": {
       "type": "bank"
     },
     "ccb-asia": {
       "type": "bank"
     },
+    "cdf": {
+      "type": "duty-free",
+      "about": "免税店",
+      "aliases": [
+        "中免",
+        "cdf免税店"
+      ]
+    },
+    "cerebras": {
+      "type": "ai"
+    },
     "cfca": {
       "type": "bank"
+    },
+    "cgv": {
+      "type": "cinema",
+      "about": "韩国的影院",
+      "aliases": [
+        "希杰希界维"
+      ]
+    },
+    "chabaidao": {
+      "type": "cafe",
+      "about": "茶饮"
+    },
+    "chagee": {
+      "type": "cafe",
+      "about": "新式茶饮"
+    },
+    "chanel": {
+      "type": "clothing",
+      "about": "奢侈品"
+    },
+    "character-ai": {
+      "type": "ai"
+    },
+    "chargepoint": {
+      "type": "charging",
+      "about": "美国的电动车充电"
+    },
+    "chargespot": {
+      "type": "power-bank",
+      "about": "日本和香港的共享充电宝"
+    },
+    "charles-schwab": {
+      "type": "broker",
+      "aliases": [
+        "Schwab"
+      ]
     },
     "chase": {
       "type": "bank"
     },
+    "cheesecake-factory": {
+      "type": "restaurant",
+      "about": "美国的西餐和蛋糕"
+    },
+    "chevron": {
+      "type": "charging",
+      "about": "加油站"
+    },
+    "chewy": {
+      "type": "pet",
+      "about": "美国的宠物用品电商"
+    },
+    "chick-fil-a": {
+      "type": "fast-food",
+      "about": "美国的炸鸡汉堡"
+    },
+    "chime": {
+      "type": "bank"
+    },
+    "chimelong": {
+      "type": "attraction",
+      "about": "主题乐园",
+      "aliases": [
+        "长隆集团"
+      ]
+    },
+    "china-airlines": {
+      "type": "airline",
+      "about": "台湾的航空公司",
+      "aliases": [
+        "华航"
+      ]
+    },
     "china-bohai-bank": {
       "type": "bank"
+    },
+    "china-broadnet": {
+      "type": "telecom",
+      "about": "电讯商"
+    },
+    "china-eastern": {
+      "type": "airline",
+      "about": "东航",
+      "aliases": [
+        "东航",
+        "东方航空"
+      ]
     },
     "china-everbright-bank": {
       "type": "bank"
     },
     "china-guangfa-bank": {
       "type": "bank"
+    },
+    "china-immigration": {
+      "type": "government",
+      "about": "护照和通行证"
+    },
+    "china-life": {
+      "type": "insurance",
+      "about": "人身保险"
     },
     "china-minsheng-bank": {
       "type": "bank"
@@ -350,11 +1170,23 @@
         "CMHK"
       ]
     },
+    "china-post": {
+      "type": "courier",
+      "about": "邮政快递"
+    },
     "china-railway": {
       "type": "railway",
       "about": "中国铁路官方购票",
       "aliases": [
         "铁路12306"
+      ]
+    },
+    "china-southern": {
+      "type": "airline",
+      "about": "南航",
+      "aliases": [
+        "南航",
+        "南方航空"
       ]
     },
     "china-southern-power-grid": {
@@ -373,6 +1205,10 @@
         "体彩"
       ]
     },
+    "china-tax": {
+      "type": "government",
+      "about": "税款"
+    },
     "china-telecom": {
       "type": "telecom",
       "about": "电讯商"
@@ -381,18 +1217,51 @@
       "type": "telecom",
       "about": "电讯商"
     },
+    "china-unionpay-merchant-services": {
+      "type": "payment"
+    },
+    "china-welfare-lottery": {
+      "type": "lottery",
+      "about": "福彩",
+      "aliases": [
+        "福彩"
+      ]
+    },
     "china-zheshang-bank": {
       "type": "bank"
+    },
+    "chipotle": {
+      "type": "fast-food",
+      "about": "美国的墨西哥卷饼"
     },
     "chiyu-bank": {
       "type": "bank"
     },
+    "choice-hotels": {
+      "type": "lodging",
+      "about": "酒店集团"
+    },
     "chong-hing-bank": {
       "type": "bank"
+    },
+    "chow-sang-sang": {
+      "type": "jewelry",
+      "about": "珠宝和黄金"
+    },
+    "chow-tai-fook": {
+      "type": "jewelry",
+      "about": "珠宝和黄金"
+    },
+    "cinemark": {
+      "type": "cinema",
+      "about": "美国的影院"
     },
     "circle-k": {
       "type": "convenience-store",
       "about": "连锁便利店"
+    },
+    "citi": {
+      "type": "bank"
     },
     "citi-hk": {
       "type": "bank"
@@ -402,6 +1271,29 @@
     },
     "citic-international": {
       "type": "bank"
+    },
+    "citybus": {
+      "type": "public-transport",
+      "about": "香港的巴士"
+    },
+    "cityline": {
+      "type": "ticketing",
+      "about": "香港的演出票务"
+    },
+    "citysuper": {
+      "type": "supermarket",
+      "about": "香港的精品超市"
+    },
+    "classpass": {
+      "type": "fitness",
+      "about": "健身课通票"
+    },
+    "cleanshot": {
+      "type": "software"
+    },
+    "clipper": {
+      "type": "public-transport",
+      "about": "旧金山湾区交通卡"
     },
     "cloudflare": {
       "type": "software",
@@ -414,6 +1306,14 @@
         "CLP"
       ]
     },
+    "club-sim": {
+      "type": "telecom",
+      "about": "香港的预付电话卡"
+    },
+    "cm-property": {
+      "type": "property",
+      "about": "物业"
+    },
     "cmb": {
       "type": "bank"
     },
@@ -424,12 +1324,144 @@
       "type": "telecom",
       "about": "中国移动的境外手机卡"
     },
+    "cnooc": {
+      "type": "charging",
+      "about": "加油站",
+      "aliases": [
+        "中海油"
+      ]
+    },
+    "coach": {
+      "type": "clothing",
+      "about": "箱包"
+    },
+    "coco": {
+      "type": "cafe",
+      "about": "台式奶茶",
+      "aliases": [
+        "CoCo奶茶"
+      ]
+    },
+    "coderabbit": {
+      "type": "software"
+    },
+    "cohere": {
+      "type": "ai"
+    },
     "coinbase": {
       "type": "crypto"
+    },
+    "cold-storage": {
+      "type": "supermarket",
+      "about": "新加坡和马来西亚的超市"
+    },
+    "college-board": {
+      "type": "education",
+      "about": "SAT 和 AP 考试"
+    },
+    "commercial-press-hk": {
+      "type": "books",
+      "about": "香港的书店"
+    },
+    "commune": {
+      "type": "bar",
+      "about": "餐酒吧",
+      "aliases": [
+        "COMMUNE幻师"
+      ]
+    },
+    "con-edison": {
+      "type": "utility",
+      "about": "纽约的电力和燃气",
+      "aliases": [
+        "ConEd"
+      ]
+    },
+    "continue": {
+      "type": "software"
+    },
+    "copilot": {
+      "type": "ai"
+    },
+    "costa": {
+      "type": "cafe",
+      "about": "英国的咖啡连锁",
+      "aliases": [
+        "COSTA"
+      ]
+    },
+    "costco": {
+      "type": "supermarket",
+      "about": "会员制仓储店"
+    },
+    "cotai-water-jet": {
+      "type": "public-transport",
+      "about": "港澳船票"
     },
     "cotti-coffee": {
       "type": "cafe",
       "about": "连锁咖啡"
+    },
+    "coucou": {
+      "type": "restaurant",
+      "about": "台式火锅",
+      "aliases": [
+        "湊湊"
+      ]
+    },
+    "country-garden-services": {
+      "type": "property",
+      "about": "物业"
+    },
+    "coursera": {
+      "type": "education",
+      "about": "在线课程"
+    },
+    "cpic": {
+      "type": "insurance",
+      "about": "车险和人身保险",
+      "aliases": [
+        "太平洋保险",
+        "太保"
+      ]
+    },
+    "cr-vanguard": {
+      "type": "supermarket",
+      "about": "连锁超市"
+    },
+    "crate-and-barrel": {
+      "type": "furniture",
+      "about": "美国的家居用品"
+    },
+    "cricket": {
+      "type": "telecom",
+      "about": "美国的手机卡"
+    },
+    "crocs": {
+      "type": "clothing",
+      "about": "洞洞鞋"
+    },
+    "crumbl": {
+      "type": "bakery",
+      "about": "美国的曲奇"
+    },
+    "crunchyroll": {
+      "type": "streaming",
+      "about": "动画会员"
+    },
+    "csg-ev": {
+      "type": "charging",
+      "about": "南方电网的充电网络",
+      "aliases": [
+        "顺易充"
+      ]
+    },
+    "csl": {
+      "type": "telecom",
+      "about": "香港电讯的手机服务"
+    },
+    "ctyun": {
+      "type": "software"
     },
     "cu": {
       "type": "convenience-store",
@@ -438,12 +1470,45 @@
         "BGF Retail"
       ]
     },
+    "cuktech": {
+      "type": "electronics",
+      "about": "充电配件"
+    },
     "cursor": {
       "type": "software",
       "about": "代码编辑器"
     },
+    "cvs": {
+      "type": "pharmacy",
+      "about": "美国的连锁药店",
+      "aliases": [
+        "CVS"
+      ]
+    },
+    "da-mi-xian-sheng": {
+      "type": "fast-food",
+      "about": "中式快餐"
+    },
+    "dada": {
+      "type": "courier",
+      "about": "同城配送",
+      "aliases": [
+        "达达"
+      ]
+    },
     "dah-sing-bank": {
       "type": "bank"
+    },
+    "dairy-queen": {
+      "type": "fast-food",
+      "about": "冰淇淋和汉堡",
+      "aliases": [
+        "DQ"
+      ]
+    },
+    "daiso": {
+      "type": "household",
+      "about": "日系百元店"
     },
     "damai": {
       "type": "ticketing",
@@ -452,8 +1517,64 @@
         "大麦网"
       ]
     },
+    "dangdang": {
+      "type": "books",
+      "about": "图书电商",
+      "aliases": [
+        "当当网"
+      ]
+    },
+    "daojia": {
+      "type": "home-service",
+      "about": "保洁和保姆",
+      "aliases": [
+        "58到家"
+      ]
+    },
+    "dashenlin": {
+      "type": "pharmacy",
+      "about": "连锁药店"
+    },
+    "datadog": {
+      "type": "software"
+    },
     "dbs-hk": {
       "type": "bank"
+    },
+    "decathlon": {
+      "type": "sporting-goods",
+      "about": "运动用品"
+    },
+    "deepgram": {
+      "type": "ai"
+    },
+    "deepinfra": {
+      "type": "ai"
+    },
+    "deepseek": {
+      "type": "ai"
+    },
+    "dell": {
+      "type": "electronics",
+      "about": "电脑"
+    },
+    "delta": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "dennys": {
+      "type": "restaurant",
+      "about": "美国的早餐和西餐"
+    },
+    "deppon": {
+      "type": "courier",
+      "about": "大件快递",
+      "aliases": [
+        "德邦"
+      ]
+    },
+    "devin": {
+      "type": "software"
     },
     "dewu": {
       "type": "online-shopping",
@@ -462,12 +1583,94 @@
         "POIZON"
       ]
     },
+    "dfs": {
+      "type": "duty-free",
+      "about": "奢侈品和免税店"
+    },
+    "dhl": {
+      "type": "courier",
+      "about": "国际快递"
+    },
+    "diandian": {
+      "type": "software"
+    },
+    "dianping": {
+      "type": "food-delivery",
+      "about": "点评和团购"
+    },
+    "dicks": {
+      "type": "sporting-goods",
+      "about": "美国的运动用品"
+    },
+    "dida": {
+      "type": "ride-hailing",
+      "about": "顺风车"
+    },
     "didi": {
       "type": "ride-hailing",
       "about": "网约车",
       "aliases": [
         "滴滴"
       ]
+    },
+    "digitalocean": {
+      "type": "software",
+      "about": "云服务器"
+    },
+    "din-tai-fung": {
+      "type": "restaurant",
+      "about": "小笼包"
+    },
+    "dingdang": {
+      "type": "pharmacy",
+      "about": "送药上门"
+    },
+    "dingdong-maicai": {
+      "type": "fresh-food",
+      "about": "生鲜配送"
+    },
+    "dingtalk": {
+      "type": "software"
+    },
+    "discord": {
+      "type": "software",
+      "about": "语音社群会员"
+    },
+    "discover": {
+      "type": "bank"
+    },
+    "disney-plus": {
+      "type": "streaming"
+    },
+    "disneyland": {
+      "type": "attraction",
+      "about": "加州的主题乐园"
+    },
+    "dji": {
+      "type": "electronics",
+      "about": "无人机和相机",
+      "aliases": [
+        "大疆创新"
+      ]
+    },
+    "dmit": {
+      "type": "software",
+      "about": "云服务器"
+    },
+    "docker": {
+      "type": "software"
+    },
+    "dollar-general": {
+      "type": "household",
+      "about": "美国的平价杂货店"
+    },
+    "dollar-tree": {
+      "type": "household",
+      "about": "美国的平价杂货店"
+    },
+    "dominos": {
+      "type": "fast-food",
+      "about": "比萨"
     },
     "don-don-donki": {
       "type": "supermarket",
@@ -487,6 +1690,9 @@
       "type": "food-delivery",
       "about": "美国外卖平台"
     },
+    "doubao": {
+      "type": "ai"
+    },
     "douyin": {
       "type": "streaming",
       "about": "短视频和直播"
@@ -498,6 +1704,55 @@
         "抖音商城"
       ]
     },
+    "dropbox": {
+      "type": "software",
+      "about": "网盘"
+    },
+    "dunkin": {
+      "type": "cafe",
+      "about": "甜甜圈和咖啡",
+      "aliases": [
+        "Dunkin' Donuts"
+      ]
+    },
+    "duolingo": {
+      "type": "education",
+      "about": "语言学习"
+    },
+    "dutch-bros": {
+      "type": "cafe",
+      "about": "美国的汽车穿梭咖啡"
+    },
+    "dyson": {
+      "type": "household",
+      "about": "吸尘器和吹风机"
+    },
+    "e-zpass": {
+      "type": "parking",
+      "about": "美国东部的公路通行费"
+    },
+    "ea": {
+      "type": "gaming"
+    },
+    "easy-joy": {
+      "type": "convenience-store",
+      "about": "中石化的便利店",
+      "aliases": [
+        "易捷便利店"
+      ]
+    },
+    "ebay": {
+      "type": "online-shopping",
+      "about": "综合电商"
+    },
+    "ehi": {
+      "type": "car-rental",
+      "about": "自驾租车"
+    },
+    "electrify-america": {
+      "type": "charging",
+      "about": "美国的电动车快充"
+    },
     "eleme": {
       "type": "food-delivery",
       "about": "外卖和即时配送，原饿了么",
@@ -505,17 +1760,203 @@
         "淘宝闪购"
       ]
     },
+    "elevenlabs": {
+      "type": "ai"
+    },
+    "elong": {
+      "type": "travel",
+      "about": "同程的酒店预订",
+      "aliases": [
+        "艺龙旅行"
+      ]
+    },
+    "emart": {
+      "type": "supermarket",
+      "about": "韩国的大卖场",
+      "aliases": [
+        "이마트"
+      ]
+    },
     "emart24": {
       "type": "convenience-store",
       "about": "韩国连锁便利店"
+    },
+    "emby": {
+      "type": "streaming"
+    },
+    "emirates": {
+      "type": "airline",
+      "about": "迪拜的航空公司"
+    },
+    "emperor-cinemas": {
+      "type": "cinema",
+      "about": "影院"
+    },
+    "ems": {
+      "type": "courier",
+      "about": "邮政特快专递"
+    },
+    "energy-monster": {
+      "type": "power-bank",
+      "about": "共享充电宝"
+    },
+    "enterprise": {
+      "type": "car-rental",
+      "about": "美国的自驾租车"
+    },
+    "epic": {
+      "type": "gaming"
+    },
+    "equinox": {
+      "type": "fitness",
+      "about": "美国的高级健身房"
+    },
+    "erewhon": {
+      "type": "supermarket",
+      "about": "洛杉矶的有机超市"
+    },
+    "eslite": {
+      "type": "books",
+      "about": "书店和生活百货",
+      "aliases": [
+        "诚品书店",
+        "誠品書店"
+      ]
+    },
+    "espn": {
+      "type": "streaming",
+      "about": "美国的体育频道"
+    },
+    "esso": {
+      "type": "charging",
+      "about": "加油站"
+    },
+    "ets": {
+      "type": "education",
+      "about": "托福和 GRE 考试"
+    },
+    "etsy": {
+      "type": "online-shopping",
+      "about": "手工和复古商品"
+    },
+    "eva-air": {
+      "type": "airline",
+      "about": "台湾的航空公司"
+    },
+    "eventbrite": {
+      "type": "ticketing",
+      "about": "活动报名"
+    },
+    "evernote": {
+      "type": "software",
+      "about": "笔记"
+    },
+    "evgo": {
+      "type": "charging",
+      "about": "美国的电动车快充"
+    },
+    "expedia": {
+      "type": "travel",
+      "about": "美国的旅行平台"
+    },
+    "expo": {
+      "type": "software"
+    },
+    "expressvpn": {
+      "type": "software",
+      "about": "VPN"
+    },
+    "exxonmobil": {
+      "type": "charging",
+      "about": "美国的加油站",
+      "aliases": [
+        "Exxon",
+        "Mobil"
+      ]
+    },
+    "fairprice": {
+      "type": "supermarket",
+      "about": "新加坡的超市"
+    },
+    "fairwood": {
+      "type": "fast-food",
+      "about": "香港的快餐"
+    },
+    "fal": {
+      "type": "ai"
     },
     "familymart": {
       "type": "convenience-store",
       "about": "日系连锁便利店"
     },
+    "fandango": {
+      "type": "ticketing",
+      "about": "美国的电影票"
+    },
+    "fantawild": {
+      "type": "attraction",
+      "about": "主题乐园"
+    },
+    "fastly": {
+      "type": "software"
+    },
+    "fastrak": {
+      "type": "parking",
+      "about": "加州的公路通行费"
+    },
+    "fedex": {
+      "type": "courier",
+      "about": "国际快递"
+    },
+    "feishu": {
+      "type": "software"
+    },
+    "fidelity": {
+      "type": "broker"
+    },
+    "figma": {
+      "type": "software"
+    },
+    "fireworks": {
+      "type": "ai"
+    },
+    "five-below": {
+      "type": "household",
+      "about": "美国的平价杂货店"
+    },
+    "five-guys": {
+      "type": "fast-food",
+      "about": "美国的汉堡"
+    },
+    "fliggy": {
+      "type": "travel",
+      "about": "阿里的旅行平台",
+      "aliases": [
+        "飞猪旅行"
+      ]
+    },
+    "flighty": {
+      "type": "software"
+    },
+    "fly-io": {
+      "type": "software",
+      "about": "应用托管"
+    },
     "foodpanda": {
       "type": "food-delivery",
       "about": "外卖平台"
+    },
+    "foot-locker": {
+      "type": "clothing",
+      "about": "美国的运动鞋店"
+    },
+    "ford": {
+      "type": "automaker",
+      "about": "汽车"
+    },
+    "fortress": {
+      "type": "household",
+      "about": "香港的电器连锁"
     },
     "freshippo": {
       "type": "supermarket",
@@ -523,6 +1964,10 @@
       "aliases": [
         "盒马鲜生"
       ]
+    },
+    "frontier": {
+      "type": "airline",
+      "about": "美国的廉价航空"
     },
     "fubon-bank-hk": {
       "type": "bank"
@@ -533,8 +1978,72 @@
     "futu": {
       "type": "broker"
     },
+    "gamestop": {
+      "type": "electronics",
+      "about": "美国的游戏零售"
+    },
+    "gap": {
+      "type": "clothing",
+      "about": "美国的休闲服饰"
+    },
+    "garmin": {
+      "type": "electronics",
+      "about": "运动手表"
+    },
     "gate": {
       "type": "crypto"
+    },
+    "geico": {
+      "type": "insurance",
+      "about": "美国的车险"
+    },
+    "genki-sushi": {
+      "type": "restaurant",
+      "about": "回转寿司"
+    },
+    "genspark": {
+      "type": "ai"
+    },
+    "giordano": {
+      "type": "clothing",
+      "about": "香港的休闲服饰"
+    },
+    "github": {
+      "type": "software"
+    },
+    "gitlab": {
+      "type": "software"
+    },
+    "glossier": {
+      "type": "health-beauty",
+      "about": "美国的化妆品"
+    },
+    "goat": {
+      "type": "clothing",
+      "about": "美国的球鞋交易平台"
+    },
+    "godaddy": {
+      "type": "software",
+      "about": "域名"
+    },
+    "gode": {
+      "type": "software"
+    },
+    "gog": {
+      "type": "gaming",
+      "about": "游戏平台"
+    },
+    "gojek": {
+      "type": "ride-hailing",
+      "about": "东南亚的打车和外卖平台"
+    },
+    "gongcha": {
+      "type": "cafe",
+      "about": "台式奶茶"
+    },
+    "goodrx": {
+      "type": "pharmacy",
+      "about": "美国的处方药折扣"
     },
     "goofish": {
       "type": "online-shopping",
@@ -544,20 +2053,137 @@
       "type": "software",
       "about": "搜索、云和软件服务"
     },
+    "google-ai": {
+      "type": "ai"
+    },
+    "gopuff": {
+      "type": "food-delivery",
+      "about": "美国的即时配送"
+    },
     "grab": {
       "type": "ride-hailing",
       "about": "东南亚的打车和外卖平台"
+    },
+    "grandmas-home": {
+      "type": "restaurant",
+      "about": "杭帮菜"
+    },
+    "greater-bay-airlines": {
+      "type": "airline",
+      "about": "香港的航空公司"
+    },
+    "gree": {
+      "type": "household",
+      "about": "空调"
+    },
+    "green-tea": {
+      "type": "restaurant",
+      "about": "江浙菜"
+    },
+    "greyhound": {
+      "type": "public-transport",
+      "about": "美国的长途巴士"
+    },
+    "groq": {
+      "type": "ai"
+    },
+    "grubhub": {
+      "type": "food-delivery",
+      "about": "美国的外卖平台"
     },
     "gs25": {
       "type": "convenience-store",
       "about": "韩国连锁便利店"
     },
+    "gu": {
+      "type": "clothing",
+      "about": "优衣库的姊妹品牌"
+    },
+    "guangzhou-metro": {
+      "type": "public-transport",
+      "about": "地铁"
+    },
+    "gucci": {
+      "type": "clothing",
+      "about": "奢侈品"
+    },
+    "guming": {
+      "type": "cafe",
+      "about": "平价茶饮"
+    },
+    "gyu-kaku": {
+      "type": "restaurant",
+      "about": "日式烤肉"
+    },
+    "h-e-b": {
+      "type": "supermarket",
+      "about": "美国德州的超市"
+    },
+    "haagen-dazs": {
+      "type": "bakery",
+      "about": "冰淇淋"
+    },
+    "habit-burger": {
+      "type": "fast-food",
+      "about": "美国西岸的汉堡"
+    },
     "haidilao": {
       "type": "restaurant",
       "about": "火锅"
     },
+    "haier": {
+      "type": "household",
+      "about": "家电"
+    },
+    "hainan-airlines": {
+      "type": "airline",
+      "about": "海航",
+      "aliases": [
+        "海航"
+      ]
+    },
     "hang-seng": {
       "type": "bank"
+    },
+    "haodf": {
+      "type": "healthcare",
+      "about": "线上问诊"
+    },
+    "happy-valley": {
+      "type": "attraction",
+      "about": "主题乐园"
+    },
+    "harbour-city": {
+      "type": "mall",
+      "about": "香港的商场"
+    },
+    "harmay": {
+      "type": "health-beauty",
+      "about": "化妆品集合店",
+      "aliases": [
+        "HARMAY话梅"
+      ]
+    },
+    "hashicorp": {
+      "type": "software"
+    },
+    "hawaiian-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "hbo-max": {
+      "type": "streaming"
+    },
+    "hbx": {
+      "type": "clothing",
+      "about": "香港的潮流服饰电商"
+    },
+    "helens": {
+      "type": "bar",
+      "about": "平价小酒馆",
+      "aliases": [
+        "Helens"
+      ]
     },
     "hellobike": {
       "type": "bike-sharing",
@@ -566,24 +2192,139 @@
         "哈啰出行"
       ]
     },
+    "hengdian-cinema": {
+      "type": "cinema",
+      "about": "影院",
+      "aliases": [
+        "横店电影城"
+      ]
+    },
     "hengfeng-bank": {
       "type": "bank"
+    },
+    "hermes": {
+      "type": "clothing",
+      "about": "奢侈品"
+    },
+    "hertz": {
+      "type": "car-rental",
+      "about": "自驾租车"
+    },
+    "hetzner": {
+      "type": "software",
+      "about": "云服务器"
     },
     "heytea": {
       "type": "cafe",
       "about": "新式茶饮"
     },
+    "hilton": {
+      "type": "lodging",
+      "about": "酒店集团"
+    },
     "hive-box": {
       "type": "courier",
       "about": "快递柜"
+    },
+    "hk-disney": {
+      "type": "attraction",
+      "about": "主题乐园"
+    },
+    "hk-electric": {
+      "type": "utility",
+      "about": "香港岛的电力公司"
     },
     "hk-express": {
       "type": "airline",
       "about": "香港的廉价航空"
     },
+    "hk-government": {
+      "type": "government",
+      "about": "签证、牌照和税款等政府收费",
+      "aliases": [
+        "香港政府"
+      ]
+    },
+    "hk-ticketing": {
+      "type": "ticketing",
+      "about": "香港的演出票务"
+    },
+    "hk-water": {
+      "type": "utility",
+      "about": "香港的自来水"
+    },
+    "hkbn": {
+      "type": "telecom",
+      "about": "香港的宽带"
+    },
+    "hkjc": {
+      "type": "lottery",
+      "about": "赛马、足球博彩和六合彩",
+      "aliases": [
+        "HKJC"
+      ]
+    },
+    "hkt": {
+      "type": "telecom",
+      "about": "香港电讯商",
+      "aliases": [
+        "Hong Kong Telecommunications"
+      ]
+    },
+    "hktaxi": {
+      "type": "ride-hailing",
+      "about": "香港的的士预约"
+    },
+    "hktvmall": {
+      "type": "supermarket",
+      "about": "香港的网上商场"
+    },
+    "hla": {
+      "type": "clothing",
+      "about": "男装"
+    },
+    "hm": {
+      "type": "clothing",
+      "about": "瑞典的快时尚"
+    },
+    "hmart": {
+      "type": "supermarket",
+      "about": "美国的韩国超市"
+    },
+    "holafly": {
+      "type": "telecom",
+      "about": "旅行 eSIM"
+    },
+    "holiland": {
+      "type": "bakery",
+      "about": "蛋糕"
+    },
+    "hollister": {
+      "type": "clothing",
+      "about": "美国的休闲服饰"
+    },
+    "home-depot": {
+      "type": "furniture",
+      "about": "美国的家装建材"
+    },
+    "homeinns": {
+      "type": "lodging",
+      "about": "如家等酒店",
+      "aliases": [
+        "如家"
+      ]
+    },
+    "honeymoon-dessert": {
+      "type": "bakery",
+      "about": "港式甜品"
+    },
     "hong-kong-airlines": {
       "type": "airline",
       "about": "香港的航空公司"
+    },
+    "hongkong-post": {
+      "type": "courier",
+      "about": "邮政"
     },
     "honor": {
       "type": "electronics"
@@ -591,6 +2332,24 @@
     "hopegoo": {
       "type": "travel",
       "about": "同程在香港的预订平台"
+    },
+    "hospital-authority": {
+      "type": "healthcare",
+      "about": "香港的公立医院",
+      "aliases": [
+        "医管局"
+      ]
+    },
+    "hotels-com": {
+      "type": "travel",
+      "about": "酒店预订"
+    },
+    "hotmaxx": {
+      "type": "supermarket",
+      "about": "折扣店"
+    },
+    "hoyoverse": {
+      "type": "gaming"
     },
     "hsbc-china": {
       "type": "bank"
@@ -601,14 +2360,90 @@
     "hua-xia-bank": {
       "type": "bank"
     },
+    "hua-xiaozhu": {
+      "type": "ride-hailing",
+      "about": "滴滴的平价网约车",
+      "aliases": [
+        "花小猪"
+      ]
+    },
     "huawei": {
       "type": "electronics"
+    },
+    "huawei-cloud": {
+      "type": "software"
+    },
+    "huaxia-eye": {
+      "type": "healthcare",
+      "about": "眼科医院"
+    },
+    "huazhu": {
+      "type": "lodging",
+      "about": "汉庭、全季、桔子等酒店",
+      "aliases": [
+        "华住"
+      ]
+    },
+    "hugging-face": {
+      "type": "ai"
+    },
+    "hulu": {
+      "type": "streaming"
+    },
+    "huolala": {
+      "type": "courier",
+      "about": "同城货运和搬家"
+    },
+    "hyatt": {
+      "type": "lodging",
+      "about": "酒店集团"
+    },
+    "hyundai-duty-free": {
+      "type": "duty-free",
+      "about": "韩国的免税店"
+    },
+    "i-t": {
+      "type": "clothing",
+      "about": "香港的服饰集合店"
     },
     "icbc": {
       "type": "bank"
     },
     "icbc-asia": {
       "type": "bank"
+    },
+    "ichiran": {
+      "type": "restaurant",
+      "about": "豚骨拉面",
+      "aliases": [
+        "一蘭"
+      ]
+    },
+    "icloud": {
+      "type": "software"
+    },
+    "ielts": {
+      "type": "education",
+      "about": "英语考试"
+    },
+    "iherb": {
+      "type": "online-shopping",
+      "about": "美国的保健品电商"
+    },
+    "ihg": {
+      "type": "lodging",
+      "about": "酒店集团"
+    },
+    "ihop": {
+      "type": "restaurant",
+      "about": "美国的松饼早餐"
+    },
+    "ikang": {
+      "type": "healthcare",
+      "about": "体检",
+      "aliases": [
+        "爱康"
+      ]
     },
     "ikea": {
       "type": "furniture",
@@ -624,6 +2459,72 @@
     "industrial-bank": {
       "type": "bank"
     },
+    "infisical": {
+      "type": "software"
+    },
+    "infold-games": {
+      "type": "gaming"
+    },
+    "insta360": {
+      "type": "electronics",
+      "about": "全景和运动相机",
+      "aliases": [
+        "影石Insta360"
+      ]
+    },
+    "instacart": {
+      "type": "supermarket",
+      "about": "美国的超市代购配送"
+    },
+    "instinct": {
+      "type": "pet",
+      "about": "宠物粮"
+    },
+    "interactive-brokers": {
+      "type": "broker",
+      "aliases": [
+        "IBKR"
+      ]
+    },
+    "intercom": {
+      "type": "software"
+    },
+    "iqiyi": {
+      "type": "streaming"
+    },
+    "irs": {
+      "type": "government",
+      "about": "美国的税款",
+      "aliases": [
+        "IRS"
+      ]
+    },
+    "isetan": {
+      "type": "mall",
+      "about": "日本的百货公司"
+    },
+    "istat-menus": {
+      "type": "software"
+    },
+    "j-crew": {
+      "type": "clothing",
+      "about": "美国的服饰"
+    },
+    "jack-in-the-box": {
+      "type": "fast-food",
+      "about": "美国的汉堡"
+    },
+    "jal": {
+      "type": "airline",
+      "about": "日航",
+      "aliases": [
+        "JAL"
+      ]
+    },
+    "japan-home": {
+      "type": "household",
+      "about": "香港的家居用品"
+    },
     "jd": {
       "type": "online-shopping",
       "about": "综合电商",
@@ -632,53 +2533,371 @@
         "京东商城"
       ]
     },
+    "jd-auto": {
+      "type": "car-care",
+      "about": "保养和洗车"
+    },
+    "jd-cloud": {
+      "type": "software"
+    },
+    "jd-logistics": {
+      "type": "courier",
+      "about": "快递",
+      "aliases": [
+        "京东快递"
+      ]
+    },
+    "jersey-mikes": {
+      "type": "fast-food",
+      "about": "美国的三明治"
+    },
+    "jetblue": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "jetbrains": {
+      "type": "software"
+    },
+    "jianying": {
+      "type": "software"
+    },
     "jie-parking": {
       "type": "parking",
       "about": "停车缴费"
+    },
+    "jiedian": {
+      "type": "power-bank",
+      "about": "共享充电宝"
+    },
+    "jiffy-lube": {
+      "type": "car-care",
+      "about": "美国的汽车保养"
+    },
+    "jimeng": {
+      "type": "ai"
+    },
+    "jinjiang": {
+      "type": "lodging",
+      "about": "锦江、维也纳、7天等酒店"
+    },
+    "jins": {
+      "type": "clothing",
+      "about": "日系眼镜"
+    },
+    "jollibee": {
+      "type": "fast-food",
+      "about": "菲律宾的炸鸡和快餐"
+    },
+    "joy-city": {
+      "type": "mall",
+      "about": "商场"
     },
     "joytel": {
       "type": "telecom",
       "about": "旅行上网卡"
     },
+    "jr-east": {
+      "type": "railway",
+      "about": "日本铁路和西瓜卡"
+    },
+    "jt-express": {
+      "type": "courier",
+      "about": "快递",
+      "aliases": [
+        "极兔"
+      ]
+    },
+    "juewei": {
+      "type": "bakery",
+      "about": "卤味"
+    },
+    "juneyao": {
+      "type": "airline",
+      "about": "上海的航空公司"
+    },
+    "k11": {
+      "type": "mall",
+      "about": "购物艺术中心"
+    },
+    "kaiser-permanente": {
+      "type": "healthcare",
+      "about": "美国的医疗和保险"
+    },
+    "katinat": {
+      "type": "cafe",
+      "about": "越南的咖啡和茶饮"
+    },
+    "kayak": {
+      "type": "travel",
+      "about": "美国的旅行比价"
+    },
+    "keep": {
+      "type": "fitness",
+      "about": "健身课程和用品"
+    },
     "keeta": {
       "type": "food-delivery",
       "about": "美团在香港的外卖平台"
+    },
+    "keytop": {
+      "type": "parking",
+      "about": "停车系统",
+      "aliases": [
+        "速停车"
+      ]
     },
     "kfc": {
       "type": "fast-food",
       "about": "炸鸡"
     },
+    "kimi": {
+      "type": "ai"
+    },
+    "king-power": {
+      "type": "duty-free",
+      "about": "泰国的免税店"
+    },
+    "kingsoft-cloud": {
+      "type": "software"
+    },
+    "kkbox": {
+      "type": "streaming",
+      "about": "音乐会员"
+    },
+    "kkday": {
+      "type": "travel",
+      "about": "景点门票和当地玩乐"
+    },
+    "kkv": {
+      "type": "household",
+      "about": "生活用品集合店"
+    },
+    "klarna": {
+      "type": "payment",
+      "about": "分期付款"
+    },
+    "klook": {
+      "type": "travel",
+      "about": "景点门票和当地玩乐",
+      "aliases": [
+        "KLOOK客路旅行"
+      ]
+    },
     "kmb": {
       "type": "public-transport",
       "about": "香港九龙巴士"
     },
+    "kohls": {
+      "type": "mall",
+      "about": "美国的百货公司"
+    },
+    "korean-air": {
+      "type": "airline",
+      "about": "韩国的航空公司"
+    },
+    "kpay": {
+      "type": "payment",
+      "about": "香港的商家收款工具"
+    },
     "kraken": {
       "type": "crypto"
+    },
+    "krispy-kreme": {
+      "type": "bakery",
+      "about": "美国的甜甜圈"
+    },
+    "kroger": {
+      "type": "supermarket",
+      "about": "美国的连锁超市"
     },
     "kuaidian": {
       "type": "charging",
       "about": "聚合充电"
     },
+    "kuaishou": {
+      "type": "streaming"
+    },
     "kucoin": {
       "type": "crypto"
+    },
+    "kugou": {
+      "type": "streaming"
+    },
+    "kuwo": {
+      "type": "streaming"
+    },
+    "la-metro": {
+      "type": "public-transport",
+      "about": "洛杉矶地铁和巴士"
+    },
+    "labcorp": {
+      "type": "healthcare",
+      "about": "美国的医学检验"
+    },
+    "ladwp": {
+      "type": "utility",
+      "about": "洛杉矶的水电"
+    },
+    "laiyifen": {
+      "type": "bakery",
+      "about": "零食"
+    },
+    "lalamove": {
+      "type": "courier",
+      "about": "同城货运"
+    },
+    "lane-crawford": {
+      "type": "mall",
+      "about": "香港的高级百货"
+    },
+    "lanzou": {
+      "type": "software"
+    },
+    "lao-feng-xiang": {
+      "type": "jewelry",
+      "about": "珠宝和黄金"
+    },
+    "lao-xiang-ji": {
+      "type": "fast-food",
+      "about": "中式快餐"
+    },
+    "laobaixing": {
+      "type": "pharmacy",
+      "about": "连锁药店",
+      "aliases": [
+        "老百姓"
+      ]
+    },
+    "lark": {
+      "type": "software"
     },
     "lawson": {
       "type": "convenience-store",
       "about": "日系连锁便利店"
     },
+    "lazada": {
+      "type": "online-shopping",
+      "about": "东南亚的综合电商"
+    },
+    "lefit": {
+      "type": "fitness",
+      "about": "月付健身房",
+      "aliases": [
+        "乐刻"
+      ]
+    },
+    "lego": {
+      "type": "toys",
+      "about": "积木"
+    },
+    "lemon-squeezy": {
+      "type": "software",
+      "about": "软件的代收款方"
+    },
+    "lemonade": {
+      "type": "insurance",
+      "about": "美国的租客险和宠物险"
+    },
+    "lenovo": {
+      "type": "electronics",
+      "about": "电脑"
+    },
+    "letv": {
+      "type": "streaming"
+    },
+    "levis": {
+      "type": "clothing",
+      "about": "牛仔服饰"
+    },
+    "li-auto": {
+      "type": "automaker",
+      "about": "增程和电动车"
+    },
+    "li-ning": {
+      "type": "clothing",
+      "about": "运动鞋服"
+    },
+    "lianjia": {
+      "type": "rental",
+      "about": "房产中介"
+    },
     "lime": {
       "type": "bike-sharing",
       "about": "共享滑板车和单车"
     },
+    "linear": {
+      "type": "software"
+    },
+    "lingnan-pass": {
+      "type": "public-transport",
+      "about": "广东交通卡",
+      "aliases": [
+        "羊城通"
+      ]
+    },
+    "linkedin": {
+      "type": "software",
+      "about": "职场社交会员"
+    },
+    "linlee": {
+      "type": "cafe",
+      "about": "手打柠檬茶",
+      "aliases": [
+        "LINLEE林里"
+      ]
+    },
+    "litellm": {
+      "type": "ai"
+    },
+    "little-caesars": {
+      "type": "fast-food",
+      "about": "美国的比萨"
+    },
     "livi-bank": {
       "type": "bank"
+    },
+    "lmarena": {
+      "type": "ai"
+    },
+    "lobehub": {
+      "type": "ai"
+    },
+    "loctek": {
+      "type": "furniture",
+      "about": "升降桌"
+    },
+    "logitech": {
+      "type": "electronics",
+      "about": "键鼠和外设"
     },
     "longbridge": {
       "type": "broker"
     },
+    "lord-stow": {
+      "type": "bakery",
+      "about": "澳门的葡式蛋挞"
+    },
     "lotte-duty-free": {
       "type": "duty-free",
       "about": "韩国乐天免税店"
+    },
+    "louis-vuitton": {
+      "type": "clothing",
+      "about": "奢侈品",
+      "aliases": [
+        "LV"
+      ]
+    },
+    "lovable": {
+      "type": "software"
+    },
+    "lowes": {
+      "type": "furniture",
+      "about": "美国的家装建材"
+    },
+    "lucid": {
+      "type": "automaker",
+      "about": "美国的电动车"
     },
     "luckin-coffee": {
       "type": "cafe",
@@ -687,15 +2906,146 @@
         "luckin"
       ]
     },
+    "luk-fook": {
+      "type": "jewelry",
+      "about": "珠宝和黄金"
+    },
+    "lululemon": {
+      "type": "clothing",
+      "about": "瑜伽和运动服饰",
+      "aliases": [
+        "露露乐蒙"
+      ]
+    },
+    "luma": {
+      "type": "ai"
+    },
+    "lush": {
+      "type": "health-beauty",
+      "about": "英国的手工护肤品"
+    },
+    "luxihe": {
+      "type": "bakery",
+      "about": "中式糕点"
+    },
     "lyft": {
       "type": "ride-hailing",
       "about": "美国网约车"
+    },
+    "m-stand": {
+      "type": "cafe",
+      "about": "精品咖啡"
+    },
+    "macau-pass": {
+      "type": "public-transport",
+      "about": "澳门的交通和支付卡",
+      "aliases": [
+        "MPay"
+      ]
+    },
+    "macys": {
+      "type": "mall",
+      "about": "美国的百货公司"
+    },
+    "mafengwo": {
+      "type": "travel",
+      "about": "旅行攻略和预订"
+    },
+    "manner-coffee": {
+      "type": "cafe",
+      "about": "平价精品咖啡",
+      "aliases": [
+        "Manner"
+      ]
+    },
+    "mannings": {
+      "type": "health-beauty",
+      "about": "香港的药妆和个人护理"
+    },
+    "manulife": {
+      "type": "insurance",
+      "about": "人身保险"
+    },
+    "manus": {
+      "type": "ai"
+    },
+    "maoyan": {
+      "type": "ticketing",
+      "about": "电影和演出票",
+      "aliases": [
+        "猫眼电影",
+        "猫眼娱乐"
+      ]
+    },
+    "market-place": {
+      "type": "supermarket",
+      "about": "香港的精品超市",
+      "aliases": [
+        "Market Place by Jasons"
+      ]
+    },
+    "marriott": {
+      "type": "lodging",
+      "about": "酒店集团",
+      "aliases": [
+        "万豪国际"
+      ]
+    },
+    "marshalls": {
+      "type": "mall",
+      "about": "美国的折扣百货"
+    },
+    "matsumoto-kiyoshi": {
+      "type": "health-beauty",
+      "about": "日本的药妆连锁",
+      "aliases": [
+        "マツモトキヨシ"
+      ]
+    },
+    "matsuya": {
+      "type": "fast-food",
+      "about": "日本的牛肉饭"
+    },
+    "maxims-cakes": {
+      "type": "bakery",
+      "about": "香港的饼店"
+    },
+    "maxims-mx": {
+      "type": "fast-food",
+      "about": "香港的快餐"
     },
     "mcdonalds": {
       "type": "fast-food",
       "about": "汉堡",
       "aliases": [
         "金拱门"
+      ]
+    },
+    "mcl-cinemas": {
+      "type": "cinema",
+      "about": "香港的影院"
+    },
+    "medium": {
+      "type": "software",
+      "about": "付费文章"
+    },
+    "meijer": {
+      "type": "supermarket",
+      "about": "美国中西部的大卖场"
+    },
+    "meinian": {
+      "type": "healthcare",
+      "about": "体检",
+      "aliases": [
+        "美年"
+      ]
+    },
+    "meitu": {
+      "type": "software",
+      "about": "修图软件",
+      "aliases": [
+        "美图秀秀",
+        "美图公司"
       ]
     },
     "meituan": {
@@ -706,15 +3056,108 @@
       "type": "convenience-store",
       "about": "广东的连锁便利店"
     },
+    "mercedes-benz": {
+      "type": "automaker",
+      "about": "汽车",
+      "aliases": [
+        "梅赛德斯-奔驰"
+      ]
+    },
     "mercury": {
       "type": "bank"
+    },
+    "meta-ai": {
+      "type": "ai"
+    },
+    "mg-stationery": {
+      "type": "books",
+      "about": "文具"
+    },
+    "mgtv": {
+      "type": "streaming"
+    },
+    "michaels": {
+      "type": "books",
+      "about": "美国的手工材料店"
+    },
+    "micro-center": {
+      "type": "electronics",
+      "about": "美国的电脑配件店"
+    },
+    "microsoft": {
+      "type": "software"
+    },
+    "microsoft-365": {
+      "type": "software"
+    },
+    "midea": {
+      "type": "household",
+      "about": "家电"
+    },
+    "midjourney": {
+      "type": "ai"
+    },
+    "mihoyo": {
+      "type": "gaming"
+    },
+    "minecraft": {
+      "type": "gaming"
+    },
+    "minimax": {
+      "type": "ai"
+    },
+    "miniso": {
+      "type": "household",
+      "about": "平价生活用品"
+    },
+    "ministop": {
+      "type": "convenience-store",
+      "about": "日系连锁便利店"
+    },
+    "mint-mobile": {
+      "type": "telecom",
+      "about": "美国的手机卡"
+    },
+    "mistral": {
+      "type": "ai"
+    },
+    "mixc": {
+      "type": "mall",
+      "about": "华润的商场",
+      "aliases": [
+        "华润万象生活"
+      ]
     },
     "mixue": {
       "type": "cafe",
       "about": "平价茶饮和冰淇淋"
     },
+    "molly-tea": {
+      "type": "cafe",
+      "about": "茶饮"
+    },
+    "momax": {
+      "type": "electronics",
+      "about": "香港的充电配件"
+    },
+    "motel-6": {
+      "type": "lodging",
+      "about": "美国的汽车旅馆"
+    },
+    "motianlun": {
+      "type": "ticketing",
+      "about": "演出票转让"
+    },
     "mox-bank": {
       "type": "bank"
+    },
+    "msf": {
+      "type": "charity",
+      "about": "医疗援助"
+    },
+    "mta": {
+      "type": "public-transport",
+      "about": "纽约地铁和巴士"
     },
     "mtr": {
       "type": "public-transport",
@@ -724,46 +3167,381 @@
       "type": "household",
       "about": "日系生活用品"
     },
+    "mujosh": {
+      "type": "clothing",
+      "about": "眼镜"
+    },
     "mybank": {
       "type": "bank"
     },
+    "mytv-super": {
+      "type": "streaming",
+      "about": "无线电视的流媒体"
+    },
+    "namecheap": {
+      "type": "software",
+      "about": "域名"
+    },
     "nanyang-commercial-bank": {
       "type": "bank"
+    },
+    "national-car": {
+      "type": "car-rental",
+      "about": "美国的自驾租车"
+    },
+    "naturehike": {
+      "type": "sporting-goods",
+      "about": "露营用品"
+    },
+    "nayuki": {
+      "type": "cafe",
+      "about": "新式茶饮",
+      "aliases": [
+        "奈雪"
+      ]
+    },
+    "nebius-token-factory": {
+      "type": "ai"
+    },
+    "neiman-marcus": {
+      "type": "mall",
+      "about": "美国的高级百货"
+    },
+    "neiwai": {
+      "type": "clothing",
+      "about": "内衣",
+      "aliases": [
+        "NEIWAI内外"
+      ]
+    },
+    "neon": {
+      "type": "software"
+    },
+    "nepstar": {
+      "type": "pharmacy",
+      "about": "连锁药店"
     },
     "netease-music": {
       "type": "streaming",
       "about": "音乐会员"
     },
+    "netease-yanxuan": {
+      "type": "household",
+      "about": "网易的生活用品电商"
+    },
     "netflix": {
       "type": "streaming",
       "about": "流媒体"
     },
+    "netlify": {
+      "type": "software",
+      "about": "网站托管"
+    },
+    "new-balance": {
+      "type": "clothing",
+      "about": "运动鞋服"
+    },
+    "new-oriental": {
+      "type": "education",
+      "about": "培训"
+    },
+    "newegg": {
+      "type": "electronics",
+      "about": "美国的电脑配件电商"
+    },
+    "nike": {
+      "type": "clothing",
+      "about": "运动鞋服"
+    },
+    "nintendo": {
+      "type": "gaming"
+    },
+    "nio": {
+      "type": "charging",
+      "about": "电动车和换电",
+      "aliases": [
+        "蔚来汽车"
+      ]
+    },
+    "nitori": {
+      "type": "household",
+      "about": "日系家居",
+      "aliases": [
+        "宜得利家居"
+      ]
+    },
+    "nong-geng-ji": {
+      "type": "restaurant",
+      "about": "湖南菜"
+    },
+    "nordstrom": {
+      "type": "mall",
+      "about": "美国的百货公司"
+    },
+    "nordvpn": {
+      "type": "software",
+      "about": "VPN"
+    },
+    "nothing": {
+      "type": "electronics"
+    },
+    "notion": {
+      "type": "software"
+    },
+    "now-tv": {
+      "type": "streaming",
+      "about": "香港的收费电视"
+    },
+    "npm": {
+      "type": "software"
+    },
+    "nvidia-nim": {
+      "type": "ai"
+    },
     "ocbc-hk": {
       "type": "bank"
+    },
+    "oce": {
+      "type": "household",
+      "about": "生活用品集合店"
+    },
+    "ocean-park": {
+      "type": "attraction",
+      "about": "主题乐园"
     },
     "octopus": {
       "type": "payment",
       "about": "香港储值卡，用于交通和小额消费"
     },
+    "office-depot": {
+      "type": "books",
+      "about": "美国的办公用品"
+    },
+    "okashi-land": {
+      "type": "bakery",
+      "about": "香港的零食店"
+    },
     "okx": {
       "type": "crypto"
+    },
+    "old-navy": {
+      "type": "clothing",
+      "about": "美国的平价服饰"
     },
     "ole": {
       "type": "supermarket",
       "about": "华润的精品超市"
     },
+    "olive-garden": {
+      "type": "restaurant",
+      "about": "美国的意大利菜"
+    },
+    "olive-young": {
+      "type": "health-beauty",
+      "about": "韩国的药妆连锁",
+      "aliases": [
+        "올리브영"
+      ]
+    },
+    "ollama": {
+      "type": "ai"
+    },
+    "one-medical": {
+      "type": "healthcare",
+      "about": "美国的诊所会员"
+    },
+    "onedrive": {
+      "type": "software"
+    },
     "onekey": {
       "type": "crypto"
+    },
+    "oneplus": {
+      "type": "electronics",
+      "about": "手机"
+    },
+    "onewo": {
+      "type": "property",
+      "about": "万科的物业",
+      "aliases": [
+        "万科物业"
+      ]
+    },
+    "openai": {
+      "type": "ai",
+      "about": "ChatGPT"
+    },
+    "openclaw": {
+      "type": "ai"
+    },
+    "opencode": {
+      "type": "software"
+    },
+    "openrouter": {
+      "type": "ai"
+    },
+    "oppo": {
+      "type": "electronics",
+      "about": "手机"
+    },
+    "orbstack": {
+      "type": "software"
     },
     "oura": {
       "type": "electronics",
       "about": "智能戒指"
     },
+    "p-cloud-parking": {
+      "type": "parking",
+      "about": "停车缴费"
+    },
+    "pacific-coffee": {
+      "type": "cafe",
+      "about": "香港的咖啡连锁"
+    },
+    "paddle": {
+      "type": "payment",
+      "about": "软件的代收款方"
+    },
+    "pagoda": {
+      "type": "fresh-food",
+      "about": "水果"
+    },
+    "panda-express": {
+      "type": "fast-food",
+      "about": "美国的中式快餐"
+    },
+    "pandora": {
+      "type": "jewelry",
+      "about": "丹麦的饰品"
+    },
+    "panera": {
+      "type": "fast-food",
+      "about": "美国的面包和三明治"
+    },
+    "pangdonglai": {
+      "type": "supermarket",
+      "about": "河南的超市和百货"
+    },
     "pao-bank": {
       "type": "bank"
     },
+    "papa-johns": {
+      "type": "fast-food",
+      "about": "比萨"
+    },
+    "paper": {
+      "type": "software"
+    },
+    "paramount-plus": {
+      "type": "streaming",
+      "about": "美国的流媒体"
+    },
+    "parasail": {
+      "type": "ai"
+    },
+    "paris-baguette": {
+      "type": "bakery",
+      "about": "韩系面包"
+    },
+    "parkmobile": {
+      "type": "parking",
+      "about": "美国的停车缴费"
+    },
+    "parknshop": {
+      "type": "supermarket",
+      "about": "香港的超市",
+      "aliases": [
+        "百佳超市"
+      ]
+    },
+    "patagonia": {
+      "type": "clothing",
+      "about": "户外服饰"
+    },
+    "patreon": {
+      "type": "software",
+      "about": "创作者赞助"
+    },
+    "paybyphone": {
+      "type": "parking",
+      "about": "停车缴费"
+    },
+    "payme": {
+      "type": "payment",
+      "about": "汇丰的香港钱包"
+    },
     "paypal": {
       "type": "payment"
+    },
+    "peach": {
+      "type": "airline",
+      "about": "日本的廉价航空"
+    },
+    "peacock": {
+      "type": "streaming",
+      "about": "美国的流媒体"
+    },
+    "peets": {
+      "type": "cafe",
+      "about": "美国的精品咖啡"
+    },
+    "peloton": {
+      "type": "fitness",
+      "about": "美国的家用健身器材和课程"
+    },
+    "pep": {
+      "type": "education"
+    },
+    "percent-arabica": {
+      "type": "cafe",
+      "about": "精品咖啡"
+    },
+    "perplexity": {
+      "type": "ai"
+    },
+    "petco": {
+      "type": "pet",
+      "about": "美国的宠物用品"
+    },
+    "petkit": {
+      "type": "pet",
+      "about": "智能宠物用品"
+    },
+    "petrochina": {
+      "type": "charging",
+      "about": "加油站",
+      "aliases": [
+        "中石油",
+        "昆仑好客"
+      ]
+    },
+    "petsmart": {
+      "type": "pet",
+      "about": "美国的宠物用品"
+    },
+    "pge": {
+      "type": "utility",
+      "about": "加州的电力和燃气",
+      "aliases": [
+        "Pacific Gas and Electric"
+      ]
+    },
+    "philz": {
+      "type": "cafe",
+      "about": "美国西岸的咖啡"
+    },
+    "piaoxingqiu": {
+      "type": "ticketing",
+      "about": "演出票务"
+    },
+    "picc": {
+      "type": "insurance",
+      "about": "车险和人身保险",
+      "aliases": [
+        "中国人保",
+        "人保"
+      ]
     },
     "pinduoduo": {
       "type": "online-shopping",
@@ -776,11 +3554,73 @@
     "ping-an-bank": {
       "type": "bank"
     },
+    "ping-an-health": {
+      "type": "healthcare",
+      "about": "线上问诊",
+      "aliases": [
+        "平安健康"
+      ]
+    },
+    "pizza-hut": {
+      "type": "fast-food",
+      "about": "比萨",
+      "aliases": [
+        "必胜宅急送"
+      ]
+    },
+    "planet-fitness": {
+      "type": "fitness",
+      "about": "美国的健身房"
+    },
+    "planetscale": {
+      "type": "software"
+    },
     "plasma": {
       "type": "bank"
     },
+    "playstation": {
+      "type": "gaming"
+    },
+    "pnc": {
+      "type": "bank"
+    },
+    "poe": {
+      "type": "ai"
+    },
+    "poke": {
+      "type": "ai"
+    },
+    "poly-property": {
+      "type": "property",
+      "about": "物业"
+    },
+    "pop-mart": {
+      "type": "toys",
+      "about": "潮流玩具"
+    },
+    "popclip": {
+      "type": "software"
+    },
+    "popeyes": {
+      "type": "fast-food",
+      "about": "炸鸡"
+    },
+    "porkbun": {
+      "type": "software",
+      "about": "域名"
+    },
     "postal-savings-bank-of-china": {
       "type": "bank"
+    },
+    "pp-parking": {
+      "type": "parking",
+      "about": "停车缴费"
+    },
+    "pptv": {
+      "type": "streaming"
+    },
+    "prime-video": {
+      "type": "streaming"
     },
     "primecredit": {
       "type": "credit",
@@ -788,28 +3628,205 @@
         "安信"
       ]
     },
+    "priority-pass": {
+      "type": "travel",
+      "about": "机场贵宾室"
+    },
+    "progressive": {
+      "type": "insurance",
+      "about": "美国的车险"
+    },
+    "proton": {
+      "type": "software",
+      "about": "加密邮箱和 VPN"
+    },
+    "prudential-hk": {
+      "type": "insurance",
+      "about": "人身保险"
+    },
     "public-bank-hk": {
       "type": "bank"
     },
+    "public-storage": {
+      "type": "home-service",
+      "about": "美国的自助仓储"
+    },
+    "publix": {
+      "type": "supermarket",
+      "about": "美国东南部的超市"
+    },
+    "puma": {
+      "type": "clothing",
+      "about": "运动鞋服"
+    },
+    "pure-fitness": {
+      "type": "fitness",
+      "about": "香港的健身房"
+    },
+    "qatar-airways": {
+      "type": "airline",
+      "about": "多哈的航空公司"
+    },
+    "qiandama": {
+      "type": "fresh-food",
+      "about": "社区生鲜"
+    },
+    "qiniu": {
+      "type": "software"
+    },
+    "qishui": {
+      "type": "streaming"
+    },
+    "qq-music": {
+      "type": "streaming"
+    },
+    "quark": {
+      "type": "software"
+    },
+    "quest-diagnostics": {
+      "type": "healthcare",
+      "about": "美国的医学检验"
+    },
+    "qunar": {
+      "type": "travel",
+      "about": "旅行平台",
+      "aliases": [
+        "去哪儿网"
+      ]
+    },
+    "qwen": {
+      "type": "ai"
+    },
+    "railway-app": {
+      "type": "software",
+      "about": "应用托管"
+    },
     "rainbow": {
-      "type": "household",
+      "type": "mall",
       "about": "百货商场",
       "aliases": [
         "天虹商场",
         "TIANHONG"
       ]
     },
+    "raising-canes": {
+      "type": "fast-food",
+      "about": "美国的炸鸡"
+    },
+    "rakuten": {
+      "type": "online-shopping",
+      "about": "日本的综合电商"
+    },
+    "ralph-lauren": {
+      "type": "clothing",
+      "about": "美国的服饰"
+    },
+    "ralphs": {
+      "type": "supermarket",
+      "about": "美国南加州的超市"
+    },
+    "raycast": {
+      "type": "software"
+    },
+    "recraft": {
+      "type": "ai"
+    },
+    "recreation-gov": {
+      "type": "travel",
+      "about": "美国国家公园和营地预订"
+    },
+    "regal": {
+      "type": "cinema",
+      "about": "美国的影院"
+    },
+    "rei": {
+      "type": "sporting-goods",
+      "about": "美国的户外用品"
+    },
+    "reka": {
+      "type": "ai"
+    },
+    "render": {
+      "type": "software",
+      "about": "应用托管"
+    },
     "rentsmart": {
       "type": "rental",
       "about": "用信用卡交租的平台"
+    },
+    "replicate": {
+      "type": "ai"
+    },
+    "resend": {
+      "type": "software",
+      "about": "邮件发送接口"
+    },
+    "revolut": {
+      "type": "payment",
+      "about": "欧洲的外币账户"
+    },
+    "rex": {
+      "type": "software"
+    },
+    "riot": {
+      "type": "gaming"
+    },
+    "rivian": {
+      "type": "automaker",
+      "about": "美国的电动车"
+    },
+    "robinhood": {
+      "type": "broker"
+    },
+    "roblox": {
+      "type": "gaming",
+      "about": "游戏平台"
+    },
+    "ross": {
+      "type": "mall",
+      "about": "美国的折扣百货"
+    },
+    "royal-canin": {
+      "type": "pet",
+      "about": "宠物粮"
+    },
+    "rt-mart": {
+      "type": "supermarket",
+      "about": "大卖场"
+    },
+    "ruipeng": {
+      "type": "pet",
+      "about": "宠物医院",
+      "aliases": [
+        "瑞鹏"
+      ]
+    },
+    "run-yuan-si-ji": {
+      "type": "restaurant",
+      "about": "椰子鸡火锅"
+    },
+    "runway": {
+      "type": "ai"
     },
     "safeway": {
       "type": "supermarket",
       "about": "美国连锁超市"
     },
+    "saily": {
+      "type": "telecom",
+      "about": "旅行 eSIM"
+    },
+    "saint-honore": {
+      "type": "bakery",
+      "about": "香港的饼店"
+    },
     "saizeriya": {
       "type": "restaurant",
       "about": "平价意式餐厅"
+    },
+    "saks": {
+      "type": "mall",
+      "about": "美国的高级百货"
     },
     "sams-club": {
       "type": "supermarket",
@@ -817,6 +3834,54 @@
       "aliases": [
         "山姆"
       ]
+    },
+    "samsung": {
+      "type": "electronics",
+      "about": "手机和家电"
+    },
+    "sasa": {
+      "type": "health-beauty",
+      "about": "香港的化妆品连锁",
+      "aliases": [
+        "莎莎国际"
+      ]
+    },
+    "sce": {
+      "type": "utility",
+      "about": "加州的电力",
+      "aliases": [
+        "SCE"
+      ]
+    },
+    "scoot": {
+      "type": "airline",
+      "about": "新加坡的廉价航空"
+    },
+    "seatgeek": {
+      "type": "ticketing",
+      "about": "美国的演出赛事票"
+    },
+    "seaworld": {
+      "type": "attraction",
+      "about": "美国的主题乐园"
+    },
+    "sees-candies": {
+      "type": "bakery",
+      "about": "美国的糖果"
+    },
+    "semir": {
+      "type": "clothing",
+      "about": "休闲服饰"
+    },
+    "sentry": {
+      "type": "software"
+    },
+    "sephora": {
+      "type": "health-beauty",
+      "about": "法国的化妆品连锁"
+    },
+    "setapp": {
+      "type": "software"
     },
     "seven-eleven": {
       "type": "convenience-store",
@@ -826,6 +3891,10 @@
         "SEVEN-ELEVEN"
       ]
     },
+    "sexy-tea": {
+      "type": "cafe",
+      "about": "长沙的茶饮"
+    },
     "sf-express": {
       "type": "courier",
       "about": "快递",
@@ -833,11 +3902,67 @@
         "顺丰"
       ]
     },
+    "shake-shack": {
+      "type": "fast-food",
+      "about": "美国的汉堡"
+    },
     "shanghai-commercial-bank": {
       "type": "bank"
     },
+    "shanghai-disney": {
+      "type": "attraction",
+      "about": "主题乐园",
+      "aliases": [
+        "上海迪士尼"
+      ]
+    },
+    "shanghai-metro": {
+      "type": "public-transport",
+      "about": "地铁",
+      "aliases": [
+        "Metro大都会"
+      ]
+    },
     "shanghai-pudong-development-bank": {
       "type": "bank"
+    },
+    "shanghai-transport-card": {
+      "type": "public-transport",
+      "about": "上海交通卡",
+      "aliases": [
+        "上海交通卡"
+      ]
+    },
+    "shangri-la": {
+      "type": "lodging",
+      "about": "酒店集团"
+    },
+    "shansong": {
+      "type": "courier",
+      "about": "同城急送"
+    },
+    "shaxian": {
+      "type": "fast-food",
+      "about": "福建小吃"
+    },
+    "sheetz": {
+      "type": "convenience-store",
+      "about": "美国东部的便利店和加油站"
+    },
+    "shein": {
+      "type": "online-shopping",
+      "about": "跨境快时尚"
+    },
+    "shell": {
+      "type": "charging",
+      "about": "加油和充电"
+    },
+    "shenzhen-airlines": {
+      "type": "airline",
+      "about": "深航",
+      "aliases": [
+        "深航"
+      ]
     },
     "shenzhen-gas": {
       "type": "utility",
@@ -846,28 +3971,271 @@
         "深圳市燃气集团"
       ]
     },
+    "shenzhen-metro": {
+      "type": "public-transport",
+      "about": "地铁"
+    },
     "shenzhen-tong": {
       "type": "public-transport",
       "about": "深圳交通卡"
+    },
+    "shenzhen-water": {
+      "type": "utility",
+      "about": "自来水"
+    },
+    "shilla-duty-free": {
+      "type": "duty-free",
+      "about": "韩国的免税店"
+    },
+    "shopee": {
+      "type": "online-shopping",
+      "about": "东南亚的综合电商"
+    },
+    "shopify": {
+      "type": "software",
+      "about": "开店工具"
+    },
+    "showstart": {
+      "type": "ticketing",
+      "about": "演出票务"
+    },
+    "shuyi": {
+      "type": "cafe",
+      "about": "烧仙草"
+    },
+    "sichuan-airlines": {
+      "type": "airline",
+      "about": "川航",
+      "aliases": [
+        "川航"
+      ]
+    },
+    "siliconflow": {
+      "type": "ai"
     },
     "sim": {
       "type": "credit",
       "about": "香港信用卡"
     },
+    "singapore-airlines": {
+      "type": "airline",
+      "about": "新航"
+    },
+    "sinopec": {
+      "type": "charging",
+      "about": "加油站",
+      "aliases": [
+        "中石化"
+      ]
+    },
+    "siriusxm": {
+      "type": "streaming",
+      "about": "美国的卫星广播"
+    },
+    "sisyphe": {
+      "type": "books",
+      "about": "书店"
+    },
+    "six-flags": {
+      "type": "attraction",
+      "about": "美国的主题乐园"
+    },
+    "sixt": {
+      "type": "car-rental",
+      "about": "自驾租车"
+    },
+    "skechers": {
+      "type": "clothing",
+      "about": "鞋履"
+    },
+    "slack": {
+      "type": "software"
+    },
+    "smartone": {
+      "type": "telecom",
+      "about": "香港电讯商"
+    },
+    "socalgas": {
+      "type": "utility",
+      "about": "加州的燃气"
+    },
+    "sofi": {
+      "type": "bank"
+    },
+    "sogo-hk": {
+      "type": "mall",
+      "about": "香港的百货公司"
+    },
+    "sonic": {
+      "type": "fast-food",
+      "about": "美国的汉堡"
+    },
+    "sony": {
+      "type": "electronics",
+      "about": "相机、耳机和电视"
+    },
+    "sourcegraph": {
+      "type": "software"
+    },
+    "southwest": {
+      "type": "airline",
+      "about": "美国的廉价航空"
+    },
+    "spaceship": {
+      "type": "software",
+      "about": "域名"
+    },
+    "spark": {
+      "type": "software"
+    },
+    "spectrum": {
+      "type": "telecom",
+      "about": "美国的宽带和手机"
+    },
+    "speedway": {
+      "type": "charging",
+      "about": "美国的加油站和便利店"
+    },
+    "spothero": {
+      "type": "parking",
+      "about": "美国的停车预订"
+    },
+    "spotify": {
+      "type": "streaming"
+    },
+    "spring-airlines": {
+      "type": "airline",
+      "about": "廉价航空"
+    },
+    "sprouts": {
+      "type": "supermarket",
+      "about": "美国的健康食品超市"
+    },
+    "square": {
+      "type": "payment",
+      "about": "商家收款工具"
+    },
+    "squarespace": {
+      "type": "software",
+      "about": "建站"
+    },
+    "sspai": {
+      "type": "software",
+      "about": "数字生活媒体"
+    },
+    "stability": {
+      "type": "ai"
+    },
     "standard-chartered-hk": {
       "type": "bank"
+    },
+    "staples": {
+      "type": "books",
+      "about": "美国的办公用品"
     },
     "star-charge": {
       "type": "charging",
       "about": "充电网络"
     },
+    "star-ferry": {
+      "type": "public-transport",
+      "about": "香港的渡轮"
+    },
     "starbucks": {
       "type": "cafe",
       "about": "连锁咖啡"
     },
+    "starlink": {
+      "type": "telecom",
+      "about": "SpaceX 的卫星宽带"
+    },
+    "starlux": {
+      "type": "airline",
+      "about": "台湾的航空公司"
+    },
+    "state-farm": {
+      "type": "insurance",
+      "about": "美国的车险和房屋险"
+    },
+    "state-grid": {
+      "type": "utility",
+      "about": "中国大部分地区的电网",
+      "aliases": [
+        "网上国网"
+      ]
+    },
+    "state-grid-ev": {
+      "type": "charging",
+      "about": "国家电网的充电网络",
+      "aliases": [
+        "国网智慧车联网"
+      ]
+    },
+    "steam": {
+      "type": "gaming"
+    },
+    "stepfun": {
+      "type": "ai"
+    },
+    "sto": {
+      "type": "courier",
+      "about": "快递",
+      "aliases": [
+        "申通"
+      ]
+    },
+    "stockx": {
+      "type": "clothing",
+      "about": "美国的球鞋交易平台"
+    },
+    "strava": {
+      "type": "fitness",
+      "about": "跑步和骑行记录"
+    },
     "stripe": {
       "type": "software",
       "about": "收款和公司注册"
+    },
+    "stubhub": {
+      "type": "ticketing",
+      "about": "演出赛事票转让"
+    },
+    "substack": {
+      "type": "software",
+      "about": "付费邮件订阅"
+    },
+    "subway": {
+      "type": "fast-food",
+      "about": "三明治"
+    },
+    "sukiya": {
+      "type": "fast-food",
+      "about": "牛肉饭"
+    },
+    "suning": {
+      "type": "household",
+      "about": "家电和综合电商"
+    },
+    "suno": {
+      "type": "ai"
+    },
+    "supabase": {
+      "type": "software"
+    },
+    "supermaven": {
+      "type": "software"
+    },
+    "supermonkey": {
+      "type": "fitness",
+      "about": "按次付费的健身房"
+    },
+    "supreme": {
+      "type": "clothing",
+      "about": "美国的潮流服饰"
+    },
+    "surge": {
+      "type": "software",
+      "about": "网络调试和代理工具"
     },
     "sushiro": {
       "type": "restaurant",
@@ -876,24 +4244,203 @@
         "スシロー"
       ]
     },
+    "swatch": {
+      "type": "jewelry",
+      "about": "瑞士腕表"
+    },
+    "sweetgreen": {
+      "type": "restaurant",
+      "about": "美国的沙拉"
+    },
+    "synology": {
+      "type": "electronics"
+    },
+    "szdf": {
+      "type": "duty-free",
+      "about": "深圳的口岸免税店",
+      "aliases": [
+        "深免"
+      ]
+    },
+    "t-mobile": {
+      "type": "telecom",
+      "about": "美国的电讯商"
+    },
+    "t3-mobility": {
+      "type": "ride-hailing",
+      "about": "网约车"
+    },
+    "tabnine": {
+      "type": "software"
+    },
+    "taco-bell": {
+      "type": "fast-food",
+      "about": "美国的墨西哥快餐"
+    },
+    "tai-er": {
+      "type": "restaurant",
+      "about": "酸菜鱼",
+      "aliases": [
+        "太二"
+      ]
+    },
+    "tailscale": {
+      "type": "software"
+    },
+    "taiwan-railway": {
+      "type": "railway",
+      "about": "台铁",
+      "aliases": [
+        "台铁"
+      ]
+    },
+    "takashimaya": {
+      "type": "mall",
+      "about": "日本的百货公司"
+    },
+    "tam-jai": {
+      "type": "restaurant",
+      "about": "香港的米线"
+    },
+    "tam-jai-samgor": {
+      "type": "restaurant",
+      "about": "香港的米线"
+    },
+    "tanyu": {
+      "type": "restaurant",
+      "about": "烤鱼"
+    },
     "taobao": {
       "type": "online-shopping",
       "about": "综合电商"
     },
+    "taopiaopiao": {
+      "type": "ticketing",
+      "about": "电影票"
+    },
     "tap-and-go": {
       "type": "payment"
+    },
+    "taptap": {
+      "type": "gaming",
+      "about": "手机游戏平台"
     },
     "target": {
       "type": "supermarket",
       "about": "美国连锁百货超市"
     },
+    "taskrabbit": {
+      "type": "home-service",
+      "about": "家政和跑腿"
+    },
+    "tastien": {
+      "type": "fast-food",
+      "about": "中式汉堡"
+    },
     "teld": {
       "type": "charging",
       "about": "充电网络"
     },
+    "telegram": {
+      "type": "software",
+      "about": "即时通讯会员"
+    },
+    "tello": {
+      "type": "telecom",
+      "about": "美国的手机卡"
+    },
+    "temu": {
+      "type": "online-shopping",
+      "about": "拼多多的跨境电商"
+    },
+    "ten-ren": {
+      "type": "cafe",
+      "about": "台湾的茶叶和茶饮"
+    },
+    "tencent-cloud": {
+      "type": "software"
+    },
+    "tencent-video": {
+      "type": "streaming"
+    },
     "tesla": {
       "type": "automaker",
       "about": "电动车和充电网络"
+    },
+    "texas-roadhouse": {
+      "type": "restaurant",
+      "about": "美国的牛排馆"
+    },
+    "thai-airways": {
+      "type": "airline",
+      "about": "泰航"
+    },
+    "the-body-shop": {
+      "type": "health-beauty",
+      "about": "护肤和沐浴用品"
+    },
+    "the-container-store": {
+      "type": "household",
+      "about": "美国的收纳用品"
+    },
+    "the-north-face": {
+      "type": "clothing",
+      "about": "户外服饰"
+    },
+    "things": {
+      "type": "software"
+    },
+    "three-hk": {
+      "type": "telecom",
+      "about": "香港电讯商",
+      "aliases": [
+        "3HK"
+      ]
+    },
+    "three-squirrels": {
+      "type": "bakery",
+      "about": "坚果零食"
+    },
+    "thsr": {
+      "type": "railway",
+      "about": "台湾的高速铁路"
+    },
+    "thumbtack": {
+      "type": "home-service",
+      "about": "美国的上门服务"
+    },
+    "tianfu": {
+      "type": "convenience-store",
+      "about": "广东的连锁便利店"
+    },
+    "tiantian": {
+      "type": "education"
+    },
+    "ticketmaster": {
+      "type": "ticketing",
+      "about": "演出票务"
+    },
+    "tiffany": {
+      "type": "jewelry",
+      "about": "珠宝"
+    },
+    "tiktok": {
+      "type": "streaming"
+    },
+    "tims": {
+      "type": "cafe",
+      "about": "加拿大的咖啡和贝果",
+      "aliases": [
+        "Tims",
+        "Tims天好咖啡"
+      ]
+    },
+    "tj-maxx": {
+      "type": "mall",
+      "about": "美国的折扣百货",
+      "aliases": [
+        "TJ Maxx"
+      ]
     },
     "tmall": {
       "type": "online-shopping",
@@ -903,9 +4450,40 @@
         "天猫国际"
       ]
     },
+    "tmall-auto": {
+      "type": "car-care",
+      "about": "保养和洗车"
+    },
     "tmoney": {
       "type": "public-transport",
       "about": "韩国交通卡"
+    },
+    "toast": {
+      "type": "payment",
+      "about": "美国的餐厅收款系统"
+    },
+    "together": {
+      "type": "ai"
+    },
+    "tongcheng": {
+      "type": "travel",
+      "about": "旅行平台"
+    },
+    "top-toy": {
+      "type": "toys",
+      "about": "名创优品的潮流玩具"
+    },
+    "towngas": {
+      "type": "utility",
+      "about": "香港的煤气公司"
+    },
+    "toyota": {
+      "type": "automaker",
+      "about": "汽车"
+    },
+    "toys-r-us": {
+      "type": "toys",
+      "about": "玩具"
     },
     "trader-joes": {
       "type": "supermarket",
@@ -919,6 +4497,54 @@
         "携程旅行"
       ]
     },
+    "tsui-wah": {
+      "type": "restaurant",
+      "about": "港式茶餐厅",
+      "aliases": [
+        "翠华"
+      ]
+    },
+    "tuanyou": {
+      "type": "charging",
+      "about": "聚合加油"
+    },
+    "tuhu": {
+      "type": "car-care",
+      "about": "轮胎和保养"
+    },
+    "tujia": {
+      "type": "lodging",
+      "about": "民宿预订",
+      "aliases": [
+        "途家民宿"
+      ]
+    },
+    "tuniu": {
+      "type": "travel",
+      "about": "旅行平台",
+      "aliases": [
+        "途牛旅游"
+      ]
+    },
+    "turbojet": {
+      "type": "public-transport",
+      "about": "港澳船票"
+    },
+    "turo": {
+      "type": "car-rental",
+      "about": "私家车租赁"
+    },
+    "twilio": {
+      "type": "software",
+      "about": "短信和电话接口"
+    },
+    "twitch": {
+      "type": "streaming"
+    },
+    "u-haul": {
+      "type": "car-rental",
+      "about": "美国的搬家卡车"
+    },
     "uber": {
       "type": "ride-hailing",
       "about": "网约车"
@@ -927,6 +4553,29 @@
       "type": "food-delivery",
       "about": "Uber 的外卖平台"
     },
+    "ubisoft": {
+      "type": "gaming"
+    },
+    "ubras": {
+      "type": "clothing",
+      "about": "内衣"
+    },
+    "udemy": {
+      "type": "education",
+      "about": "在线课程"
+    },
+    "ugreen": {
+      "type": "electronics",
+      "about": "充电和连接配件"
+    },
+    "ulta-beauty": {
+      "type": "health-beauty",
+      "about": "美国的化妆品连锁"
+    },
+    "unicef": {
+      "type": "charity",
+      "about": "儿童援助"
+    },
     "unionpay": {
       "type": "payment",
       "about": "银行卡组织",
@@ -934,13 +4583,155 @@
         "云闪付"
       ]
     },
+    "uniqlo": {
+      "type": "clothing",
+      "about": "日系休闲服饰"
+    },
     "united-airlines": {
       "type": "airline",
       "about": "美国的航空公司"
     },
+    "universal-beijing": {
+      "type": "attraction",
+      "about": "主题乐园",
+      "aliases": [
+        "北京环球影城"
+      ]
+    },
+    "universal-hollywood": {
+      "type": "attraction",
+      "about": "洛杉矶的主题乐园"
+    },
+    "universal-orlando": {
+      "type": "attraction",
+      "about": "佛罗里达的主题乐园"
+    },
+    "ups": {
+      "type": "courier",
+      "about": "国际快递"
+    },
+    "upwork": {
+      "type": "software",
+      "about": "自由职业平台"
+    },
+    "upyun": {
+      "type": "software"
+    },
+    "urban-outfitters": {
+      "type": "clothing",
+      "about": "美国的潮流服饰"
+    },
+    "urbtix": {
+      "type": "ticketing",
+      "about": "香港的演出票务"
+    },
+    "us-bank": {
+      "type": "bank"
+    },
+    "us-mobile": {
+      "type": "telecom",
+      "about": "美国的手机卡"
+    },
+    "us-state-department": {
+      "type": "government",
+      "about": "美国的签证和护照"
+    },
+    "uscis": {
+      "type": "government",
+      "about": "美国的移民申请费"
+    },
+    "usps": {
+      "type": "courier",
+      "about": "美国的邮政"
+    },
+    "v0": {
+      "type": "software"
+    },
+    "vanguard": {
+      "type": "broker"
+    },
+    "venmo": {
+      "type": "payment",
+      "about": "美国的转账工具"
+    },
     "vercel": {
       "type": "software",
       "about": "网站托管"
+    },
+    "verizon": {
+      "type": "telecom",
+      "about": "美国的电讯商"
+    },
+    "vfs-global": {
+      "type": "government",
+      "about": "签证申请中心"
+    },
+    "victorias-secret": {
+      "type": "clothing",
+      "about": "美国的内衣",
+      "aliases": [
+        "维密"
+      ]
+    },
+    "vietjet": {
+      "type": "airline",
+      "about": "越南的廉价航空"
+    },
+    "vietnam-airlines": {
+      "type": "airline",
+      "about": "越南的航空公司"
+    },
+    "vipshop": {
+      "type": "online-shopping",
+      "about": "品牌特卖"
+    },
+    "visible": {
+      "type": "telecom",
+      "about": "美国的手机卡"
+    },
+    "visual-studio": {
+      "type": "software"
+    },
+    "viu": {
+      "type": "streaming"
+    },
+    "vivo": {
+      "type": "electronics",
+      "about": "手机"
+    },
+    "vmiss": {
+      "type": "software",
+      "about": "云服务器"
+    },
+    "volcengine": {
+      "type": "software"
+    },
+    "vons": {
+      "type": "supermarket",
+      "about": "美国南加州的超市"
+    },
+    "vrbo": {
+      "type": "travel",
+      "about": "度假屋预订"
+    },
+    "vultr": {
+      "type": "software",
+      "about": "云服务器"
+    },
+    "wagas": {
+      "type": "restaurant",
+      "about": "轻食"
+    },
+    "wakatime": {
+      "type": "software"
+    },
+    "walgreens": {
+      "type": "pharmacy",
+      "about": "美国的连锁药店"
+    },
+    "wallace": {
+      "type": "fast-food",
+      "about": "炸鸡汉堡"
     },
     "walmart": {
       "type": "supermarket",
@@ -948,6 +4739,41 @@
       "aliases": [
         "WAL-MART"
       ]
+    },
+    "walt-disney-world": {
+      "type": "attraction",
+      "about": "佛罗里达的主题乐园"
+    },
+    "wanda-cinemas": {
+      "type": "cinema",
+      "about": "影院",
+      "aliases": [
+        "万达电影"
+      ]
+    },
+    "wanda-plaza": {
+      "type": "mall",
+      "about": "商场"
+    },
+    "warby-parker": {
+      "type": "clothing",
+      "about": "美国的眼镜"
+    },
+    "watsons": {
+      "type": "health-beauty",
+      "about": "药妆和个人护理"
+    },
+    "wawa": {
+      "type": "convenience-store",
+      "about": "美国东部的便利店和加油站"
+    },
+    "wayfair": {
+      "type": "furniture",
+      "about": "美国的家居电商"
+    },
+    "waymo": {
+      "type": "ride-hailing",
+      "about": "美国的无人驾驶出租车"
     },
     "webank": {
       "type": "bank"
@@ -963,8 +4789,48 @@
       "type": "payment",
       "about": "微信支付的香港钱包"
     },
+    "weee": {
+      "type": "supermarket",
+      "about": "美国的亚洲生鲜电商"
+    },
+    "wegame": {
+      "type": "gaming"
+    },
+    "wegmans": {
+      "type": "supermarket",
+      "about": "美国东部的超市"
+    },
+    "weiyun": {
+      "type": "software"
+    },
     "welab-bank": {
       "type": "bank"
+    },
+    "wellcome": {
+      "type": "supermarket",
+      "about": "香港的超市"
+    },
+    "wells-fargo": {
+      "type": "bank"
+    },
+    "wendys": {
+      "type": "fast-food",
+      "about": "美国的汉堡"
+    },
+    "wenshushu": {
+      "type": "software"
+    },
+    "weread": {
+      "type": "books",
+      "about": "电子书会员"
+    },
+    "west-elm": {
+      "type": "furniture",
+      "about": "美国的家具"
+    },
+    "western-union": {
+      "type": "payment",
+      "about": "跨境汇款"
     },
     "whole-foods": {
       "type": "supermarket",
@@ -974,9 +4840,78 @@
         "Whole Foods"
       ]
     },
+    "wikimedia": {
+      "type": "charity",
+      "about": "维基百科的捐款",
+      "aliases": [
+        "Wikipedia",
+        "维基百科"
+      ]
+    },
+    "williams-sonoma": {
+      "type": "furniture",
+      "about": "美国的厨具"
+    },
+    "windsurf": {
+      "type": "software"
+    },
+    "wingstop": {
+      "type": "fast-food",
+      "about": "美国的炸鸡翅"
+    },
+    "wise": {
+      "type": "payment",
+      "about": "跨境汇款和外币账户",
+      "aliases": [
+        "TransferWise"
+      ]
+    },
+    "wps": {
+      "type": "software",
+      "about": "办公软件",
+      "aliases": [
+        "WPS",
+        "金山WPS"
+      ]
+    },
+    "wyndham": {
+      "type": "lodging",
+      "about": "酒店集团"
+    },
     "x": {
       "type": "software",
       "about": "社交平台会员"
+    },
+    "xai": {
+      "type": "ai"
+    },
+    "xbox": {
+      "type": "gaming"
+    },
+    "xfinity": {
+      "type": "telecom",
+      "about": "美国的宽带和手机",
+      "aliases": [
+        "Comcast"
+      ]
+    },
+    "xiabu": {
+      "type": "restaurant",
+      "about": "小火锅"
+    },
+    "xiamen-air": {
+      "type": "airline",
+      "about": "厦航",
+      "aliases": [
+        "厦航"
+      ]
+    },
+    "xiaodian": {
+      "type": "power-bank",
+      "about": "共享充电宝",
+      "aliases": [
+        "小电科技"
+      ]
     },
     "xiaohongshu": {
       "type": "online-shopping",
@@ -992,17 +4927,96 @@
     "xiaomi": {
       "type": "electronics"
     },
+    "xiaomi-ev": {
+      "type": "automaker"
+    },
+    "xiaomi-mimo": {
+      "type": "ai"
+    },
+    "xiaomi-youpin": {
+      "type": "online-shopping"
+    },
+    "xiaoyuzhou": {
+      "type": "streaming",
+      "about": "播客"
+    },
+    "xibei": {
+      "type": "restaurant",
+      "about": "西北菜",
+      "aliases": [
+        "西贝"
+      ]
+    },
+    "xigua": {
+      "type": "streaming"
+    },
+    "ximalaya": {
+      "type": "streaming",
+      "about": "播客和有声书"
+    },
     "xindiantu": {
       "type": "charging",
       "about": "聚合充电"
+    },
+    "xita-laotaitai": {
+      "type": "restaurant",
+      "about": "东北烤肉"
     },
     "xpeng": {
       "type": "automaker",
       "about": "电动车和充电网络"
     },
+    "xueersi": {
+      "type": "education",
+      "about": "课外辅导"
+    },
+    "xunlei": {
+      "type": "software"
+    },
     "xunlong-shipping": {
       "type": "public-transport",
       "about": "深圳往返香港和澳门的渡轮"
+    },
+    "yifeng": {
+      "type": "pharmacy",
+      "about": "连锁药店"
+    },
+    "yihetang": {
+      "type": "cafe",
+      "about": "平价茶饮"
+    },
+    "yinxiang": {
+      "type": "software",
+      "about": "笔记"
+    },
+    "yiqianbao": {
+      "type": "payment"
+    },
+    "yixintang": {
+      "type": "pharmacy",
+      "about": "连锁药店"
+    },
+    "yodobashi": {
+      "type": "electronics",
+      "about": "日本的电器连锁",
+      "aliases": [
+        "ヨドバシカメラ"
+      ]
+    },
+    "yonghe-king": {
+      "type": "fast-food",
+      "about": "中式快餐"
+    },
+    "yonghui": {
+      "type": "supermarket",
+      "about": "连锁超市"
+    },
+    "yoshinoya": {
+      "type": "fast-food",
+      "about": "牛肉饭"
+    },
+    "youdao": {
+      "type": "education"
     },
     "youku": {
       "type": "streaming",
@@ -1012,12 +5026,61 @@
       "type": "streaming",
       "about": "视频和流媒体会员"
     },
+    "youzan": {
+      "type": "online-shopping",
+      "about": "商家开店工具"
+    },
+    "yto": {
+      "type": "courier",
+      "about": "快递",
+      "aliases": [
+        "圆通"
+      ]
+    },
+    "yuanfudao": {
+      "type": "education"
+    },
     "yuetong-card": {
       "type": "parking",
       "about": "广东的 ETC 通行卡"
     },
+    "yunda": {
+      "type": "courier",
+      "about": "快递",
+      "aliases": [
+        "韵达"
+      ]
+    },
+    "yuque": {
+      "type": "software"
+    },
     "za-bank": {
       "type": "bank"
+    },
+    "zara": {
+      "type": "clothing",
+      "about": "西班牙的快时尚",
+      "aliases": [
+        "飒拉"
+      ]
+    },
+    "zed": {
+      "type": "software"
+    },
+    "zeekr": {
+      "type": "automaker",
+      "about": "电动车"
+    },
+    "zelle": {
+      "type": "payment",
+      "about": "美国的银行间转账"
+    },
+    "zhao-yiming": {
+      "type": "bakery",
+      "about": "量贩零食"
+    },
+    "zhipu": {
+      "type": "ai"
     },
     "zhongan": {
       "type": "insurance",
@@ -1026,15 +5089,51 @@
         "众安"
       ]
     },
+    "zhou-hei-ya": {
+      "type": "bakery",
+      "about": "卤味"
+    },
+    "zhuanzhuan": {
+      "type": "online-shopping",
+      "about": "二手交易平台"
+    },
+    "zhuomuniao": {
+      "type": "home-service",
+      "about": "家电维修"
+    },
+    "zillow": {
+      "type": "rental",
+      "about": "美国的租房和买房"
+    },
+    "zipcar": {
+      "type": "car-rental",
+      "about": "美国的分时租车"
+    },
     "ziroom": {
       "type": "rental",
       "about": "长租公寓"
+    },
+    "zkungfu": {
+      "type": "fast-food",
+      "about": "中式快餐"
+    },
+    "zocdoc": {
+      "type": "healthcare",
+      "about": "美国的医生预约"
+    },
+    "zoom": {
+      "type": "software",
+      "about": "视频会议"
     },
     "zto": {
       "type": "courier",
       "aliases": [
         "中通"
       ]
+    },
+    "zus-coffee": {
+      "type": "cafe",
+      "about": "马来西亚的咖啡连锁"
     }
   }
 }

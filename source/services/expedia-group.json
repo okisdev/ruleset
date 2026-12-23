@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "expedia-group",
+    "name": "Expedia Group",
+    "zh": "亿客行集团",
+    "zhHant": "智遊網集團"
+  },
+  "services": [
+    {
+      "id": "expedia",
+      "name": "Expedia",
+      "zh": "亿客行",
+      "zhHant": "智遊網",
+      "category": "lifestyle",
+      "names": [
+        "expedia.com",
+        "expedia.com.hk"
+      ]
+    },
+    {
+      "id": "hotels-com",
+      "name": "Hotels.com",
+      "zh": "好订",
+      "zhHant": "好訂",
+      "category": "lifestyle",
+      "names": [
+        "hotels.com"
+      ]
+    },
+    {
+      "id": "vrbo",
+      "name": "Vrbo",
+      "zh": "Vrbo",
+      "zhHant": "Vrbo",
+      "category": "lifestyle",
+      "names": [
+        "vrbo.com"
+      ]
+    }
+  ]
+}

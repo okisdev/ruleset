@@ -180,6 +180,56 @@
       "names": [
         "mb3admin.com"
       ]
+    },
+    {
+      "id": "crunchyroll",
+      "name": "Crunchyroll",
+      "zh": "Crunchyroll",
+      "zhHant": "Crunchyroll",
+      "category": "video",
+      "names": [
+        "crunchyroll.com"
+      ]
+    },
+    {
+      "id": "mytv-super",
+      "name": "myTV SUPER",
+      "zh": "myTV SUPER",
+      "zhHant": "myTV SUPER",
+      "category": "video",
+      "names": [
+        "mytvsuper.com"
+      ]
+    },
+    {
+      "id": "paramount-plus",
+      "name": "Paramount+",
+      "zh": "派拉蒙+",
+      "zhHant": "派拉蒙+",
+      "category": "video",
+      "names": [
+        "paramountplus.com"
+      ]
+    },
+    {
+      "id": "espn",
+      "name": "ESPN",
+      "zh": "ESPN",
+      "zhHant": "ESPN",
+      "category": "video",
+      "names": [
+        "espn.com"
+      ]
+    },
+    {
+      "id": "siriusxm",
+      "name": "SiriusXM",
+      "zh": "SiriusXM",
+      "zhHant": "SiriusXM",
+      "category": "video",
+      "names": [
+        "siriusxm.com"
+      ]
     }
   ]
 }

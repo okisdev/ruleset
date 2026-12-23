@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "urbn",
+    "name": "URBN",
+    "zh": "URBN",
+    "zhHant": "URBN"
+  },
+  "services": [
+    {
+      "id": "urban-outfitters",
+      "name": "Urban Outfitters",
+      "zh": "Urban Outfitters",
+      "zhHant": "Urban Outfitters",
+      "category": "shopping",
+      "names": [
+        "urbanoutfitters.com"
+      ]
+    },
+    {
+      "id": "anthropologie",
+      "name": "Anthropologie",
+      "zh": "Anthropologie",
+      "zhHant": "Anthropologie",
+      "category": "shopping",
+      "names": [
+        "anthropologie.com"
+      ]
+    }
+  ]
+}

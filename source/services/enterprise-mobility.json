@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "enterprise-mobility",
+    "name": "Enterprise Mobility",
+    "zh": "Enterprise Mobility",
+    "zhHant": "Enterprise Mobility"
+  },
+  "services": [
+    {
+      "id": "enterprise",
+      "name": "Enterprise Rent-A-Car",
+      "zh": "Enterprise Rent-A-Car",
+      "zhHant": "Enterprise Rent-A-Car",
+      "category": "lifestyle",
+      "names": [
+        "enterprise.com"
+      ]
+    },
+    {
+      "id": "national-car",
+      "name": "National Car Rental",
+      "zh": "National Car Rental",
+      "zhHant": "National Car Rental",
+      "category": "lifestyle",
+      "names": [
+        "nationalcar.com"
+      ]
+    },
+    {
+      "id": "alamo",
+      "name": "Alamo",
+      "zh": "Alamo",
+      "zhHant": "Alamo",
+      "category": "lifestyle",
+      "names": [
+        "alamo.com"
+      ]
+    }
+  ]
+}

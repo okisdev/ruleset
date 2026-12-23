@@ -197,6 +197,179 @@
           "DOMAIN-SUFFIX,camscanner.com"
         ]
       }
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe",
+      "zh": "Adobe",
+      "zhHant": "Adobe",
+      "category": "productivity",
+      "names": [
+        "adobe.com"
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "zh": "可画",
+      "zhHant": "可畫",
+      "category": "productivity",
+      "names": [
+        "canva.com",
+        "canva.cn"
+      ]
+    },
+    {
+      "id": "evernote",
+      "name": "Evernote",
+      "zh": "Evernote",
+      "zhHant": "Evernote",
+      "category": "productivity",
+      "names": [
+        "evernote.com"
+      ]
+    },
+    {
+      "id": "yinxiang",
+      "name": "Yinxiang Biji",
+      "zh": "印象笔记",
+      "zhHant": "印象筆記",
+      "category": "productivity",
+      "names": [
+        "yinxiang.com"
+      ]
+    },
+    {
+      "id": "wps",
+      "name": "WPS Office",
+      "zh": "金山办公",
+      "zhHant": "金山辦公",
+      "category": "productivity",
+      "names": [
+        "wps.cn",
+        "wps.com"
+      ]
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "zh": "Zoom",
+      "zhHant": "Zoom",
+      "category": "productivity",
+      "names": [
+        "zoom.us",
+        "zoom.com"
+      ]
+    },
+    {
+      "id": "proton",
+      "name": "Proton",
+      "zh": "Proton",
+      "zhHant": "Proton",
+      "category": "productivity",
+      "names": [
+        "proton.me"
+      ]
+    },
+    {
+      "id": "nordvpn",
+      "name": "NordVPN",
+      "zh": "NordVPN",
+      "zhHant": "NordVPN",
+      "category": "productivity",
+      "names": [
+        "nordvpn.com"
+      ]
+    },
+    {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "zh": "ExpressVPN",
+      "zhHant": "ExpressVPN",
+      "category": "productivity",
+      "names": [
+        "expressvpn.com"
+      ]
+    },
+    {
+      "id": "bjango",
+      "name": "Bjango",
+      "zh": "Bjango",
+      "zhHant": "Bjango",
+      "category": "productivity",
+      "names": [
+        "bjango.com"
+      ]
+    },
+    {
+      "id": "meitu",
+      "name": "Meitu",
+      "zh": "美图",
+      "zhHant": "美圖",
+      "category": "productivity",
+      "names": [
+        "meitu.com"
+      ]
+    },
+    {
+      "id": "lemon-squeezy",
+      "name": "Lemon Squeezy",
+      "zh": "Lemon Squeezy",
+      "zhHant": "Lemon Squeezy",
+      "category": "productivity",
+      "names": [
+        "lemonsqueezy.com"
+      ]
+    },
+    {
+      "id": "upwork",
+      "name": "Upwork",
+      "zh": "Upwork",
+      "zhHant": "Upwork",
+      "category": "productivity",
+      "names": [
+        "upwork.com"
+      ]
+    },
+    {
+      "id": "squarespace",
+      "name": "Squarespace",
+      "zh": "Squarespace",
+      "zhHant": "Squarespace",
+      "category": "productivity",
+      "names": [
+        "squarespace.com"
+      ]
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "zh": "Shopify",
+      "zhHant": "Shopify",
+      "category": "productivity",
+      "names": [
+        "shopify.com"
+      ]
+    },
+    {
+      "id": "patreon",
+      "name": "Patreon",
+      "zh": "Patreon",
+      "zhHant": "Patreon",
+      "category": "productivity",
+      "names": [
+        "patreon.com"
+      ]
+    },
+    {
+      "id": "afdian",
+      "name": "Afdian",
+      "zh": "爱发电",
+      "zhHant": "愛發電",
+      "category": "productivity",
+      "names": [
+        "afdian.com"
+      ]
     }
   ]
 }

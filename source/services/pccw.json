@@ -44,6 +44,48 @@
       "names": [
         "tapngo.com.hk"
       ]
+    },
+    {
+      "id": "hkt",
+      "name": "HKT",
+      "zh": "香港电讯",
+      "zhHant": "香港電訊",
+      "category": "lifestyle",
+      "names": [
+        "hkt.com",
+        "hkt-enterprise.com"
+      ]
+    },
+    {
+      "id": "csl",
+      "name": "csl",
+      "zh": "csl",
+      "zhHant": "csl",
+      "category": "lifestyle",
+      "names": [
+        "hkcsl.com"
+      ]
+    },
+    {
+      "id": "club-sim",
+      "name": "Club Sim",
+      "zh": "Club Sim",
+      "zhHant": "Club Sim",
+      "category": "lifestyle",
+      "names": [
+        "clubsim.com.hk"
+      ]
+    },
+    {
+      "id": "now-tv",
+      "name": "Now TV",
+      "zh": "Now TV",
+      "zhHant": "Now TV",
+      "category": "video",
+      "names": [
+        "now.com",
+        "nowtv.now.com"
+      ]
     }
   ]
 }

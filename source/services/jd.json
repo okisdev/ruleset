@@ -44,6 +44,34 @@
           "DOMAIN-SUFFIX,jdcloud-oss.com"
         ]
       }
+    },
+    {
+      "id": "jd-auto",
+      "name": "JD Auto Care",
+      "zh": "京东养车",
+      "zhHant": "京東養車",
+      "category": "lifestyle"
+    },
+    {
+      "id": "jd-logistics",
+      "name": "JD Logistics",
+      "zh": "京东物流",
+      "zhHant": "京東物流",
+      "category": "lifestyle",
+      "names": [
+        "jdl.com",
+        "jdl.cn"
+      ]
+    },
+    {
+      "id": "dada",
+      "name": "Dada",
+      "zh": "达达快送",
+      "zhHant": "達達快送",
+      "category": "lifestyle",
+      "names": [
+        "imdada.cn"
+      ]
     }
   ]
 }

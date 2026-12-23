@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "china-post",
+    "name": "China Post",
+    "zh": "中国邮政",
+    "zhHant": "中國郵政"
+  },
+  "services": [
+    {
+      "id": "china-post",
+      "name": "China Post",
+      "zh": "中国邮政",
+      "zhHant": "中國郵政",
+      "category": "lifestyle",
+      "names": [
+        "chinapost.com.cn"
+      ]
+    },
+    {
+      "id": "ems",
+      "name": "EMS",
+      "zh": "邮政速递",
+      "zhHant": "郵政速遞",
+      "category": "lifestyle",
+      "names": [
+        "ems.com.cn"
+      ]
+    }
+  ]
+}

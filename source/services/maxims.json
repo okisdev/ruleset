@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "maxims",
+    "name": "Maxim's",
+    "zh": "美心集团",
+    "zhHant": "美心集團"
+  },
+  "services": [
+    {
+      "id": "maxims-cakes",
+      "name": "Maxim's Cakes",
+      "zh": "美心西饼",
+      "zhHant": "美心西餅",
+      "category": "lifestyle",
+      "names": [
+        "maximscakes.com.hk"
+      ]
+    },
+    {
+      "id": "maxims-mx",
+      "name": "Maxim's MX",
+      "zh": "美心MX",
+      "zhHant": "美心MX",
+      "category": "lifestyle",
+      "names": [
+        "maximsmx.com.hk"
+      ]
+    }
+  ]
+}

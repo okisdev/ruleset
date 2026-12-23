@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "miniso",
+    "name": "MINISO",
+    "zh": "名创优品",
+    "zhHant": "名創優品"
+  },
+  "services": [
+    {
+      "id": "miniso",
+      "name": "MINISO",
+      "zh": "名创优品",
+      "zhHant": "名創優品",
+      "category": "shopping",
+      "names": [
+        "miniso.com",
+        "miniso.cn"
+      ]
+    },
+    {
+      "id": "top-toy",
+      "name": "TOP TOY",
+      "zh": "TOP TOY",
+      "zhHant": "TOP TOY",
+      "category": "shopping",
+      "names": [
+        "toptoy.com"
+      ]
+    }
+  ]
+}

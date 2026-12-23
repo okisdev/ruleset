@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "williams-sonoma",
+    "name": "Williams Sonoma",
+    "zh": "Williams Sonoma",
+    "zhHant": "Williams Sonoma"
+  },
+  "services": [
+    {
+      "id": "williams-sonoma",
+      "name": "Williams Sonoma",
+      "zh": "Williams Sonoma",
+      "zhHant": "Williams Sonoma",
+      "category": "shopping",
+      "names": [
+        "williams-sonoma.com"
+      ]
+    },
+    {
+      "id": "west-elm",
+      "name": "West Elm",
+      "zh": "West Elm",
+      "zhHant": "West Elm",
+      "category": "shopping",
+      "names": [
+        "westelm.com"
+      ]
+    }
+  ]
+}

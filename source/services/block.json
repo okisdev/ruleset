@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "block",
+    "name": "Block",
+    "zh": "Block",
+    "zhHant": "Block"
+  },
+  "services": [
+    {
+      "id": "square",
+      "name": "Square",
+      "zh": "Square",
+      "zhHant": "Square",
+      "category": "finance",
+      "names": [
+        "squareup.com",
+        "square.com"
+      ]
+    },
+    {
+      "id": "cash-app",
+      "name": "Cash App",
+      "zh": "Cash App",
+      "zhHant": "Cash App",
+      "category": "finance",
+      "names": [
+        "cash.app"
+      ]
+    },
+    {
+      "id": "afterpay",
+      "name": "Afterpay",
+      "zh": "Afterpay",
+      "zhHant": "Afterpay",
+      "category": "finance",
+      "names": [
+        "afterpay.com"
+      ]
+    }
+  ]
+}

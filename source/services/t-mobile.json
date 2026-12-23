@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "t-mobile",
+    "name": "T-Mobile",
+    "zh": "T-Mobile",
+    "zhHant": "T-Mobile"
+  },
+  "services": [
+    {
+      "id": "t-mobile",
+      "name": "T-Mobile",
+      "zh": "T-Mobile",
+      "zhHant": "T-Mobile",
+      "category": "lifestyle",
+      "names": [
+        "t-mobile.com"
+      ]
+    },
+    {
+      "id": "mint-mobile",
+      "name": "Mint Mobile",
+      "zh": "Mint Mobile",
+      "zhHant": "Mint Mobile",
+      "category": "lifestyle",
+      "names": [
+        "mintmobile.com"
+      ]
+    }
+  ]
+}

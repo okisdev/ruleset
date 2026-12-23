@@ -380,18 +380,6 @@
       ]
     },
     {
-      "id": "kfc",
-      "name": "KFC",
-      "zh": "肯德基",
-      "zhHant": "肯德基",
-      "category": "lifestyle",
-      "names": [
-        "kfc.com",
-        "kfc.com.cn",
-        "kfchk.com"
-      ]
-    },
-    {
       "id": "starbucks",
       "name": "Starbucks",
       "zh": "星巴克",
@@ -522,16 +510,6 @@
       "category": "lifestyle",
       "names": [
         "clp.com.hk"
-      ]
-    },
-    {
-      "id": "hopegoo",
-      "name": "HopeGoo",
-      "zh": "HopeGoo",
-      "zhHant": "HopeGoo",
-      "category": "lifestyle",
-      "names": [
-        "hopegoo.com"
       ]
     },
     {
@@ -722,6 +700,3500 @@
       "category": "lifestyle",
       "names": [
         "96533.com"
+      ]
+    },
+    {
+      "id": "baos-pastry",
+      "name": "Bao's Pastry",
+      "zh": "鲍师傅糕点",
+      "zhHant": "鮑師傅糕點",
+      "category": "lifestyle"
+    },
+    {
+      "id": "luxihe",
+      "name": "Luxihe",
+      "zh": "泸溪河",
+      "zhHant": "瀘溪河",
+      "category": "lifestyle"
+    },
+    {
+      "id": "holiland",
+      "name": "Holiland",
+      "zh": "好利来",
+      "zhHant": "好利來",
+      "category": "lifestyle",
+      "names": [
+        "holiland.com"
+      ]
+    },
+    {
+      "id": "paris-baguette",
+      "name": "Paris Baguette",
+      "zh": "巴黎贝甜",
+      "zhHant": "巴黎貝甜",
+      "category": "lifestyle",
+      "names": [
+        "parisbaguette.com"
+      ]
+    },
+    {
+      "id": "breadtalk",
+      "name": "BreadTalk",
+      "zh": "面包新语",
+      "zhHant": "麵包新語",
+      "category": "lifestyle",
+      "names": [
+        "breadtalk.com"
+      ]
+    },
+    {
+      "id": "saint-honore",
+      "name": "Saint Honore",
+      "zh": "圣安娜饼屋",
+      "zhHant": "聖安娜餅屋",
+      "category": "lifestyle",
+      "names": [
+        "sthonore.com"
+      ]
+    },
+    {
+      "id": "lord-stow",
+      "name": "Lord Stow's Bakery",
+      "zh": "安德鲁饼店",
+      "zhHant": "安德魯餅店",
+      "category": "lifestyle",
+      "names": [
+        "lordstow.com"
+      ]
+    },
+    {
+      "id": "honeymoon-dessert",
+      "name": "Honeymoon Dessert",
+      "zh": "满记甜品",
+      "zhHant": "滿記甜品",
+      "category": "lifestyle"
+    },
+    {
+      "id": "haagen-dazs",
+      "name": "Häagen-Dazs",
+      "zh": "哈根达斯",
+      "zhHant": "哈根達斯",
+      "category": "lifestyle",
+      "names": [
+        "haagendazs.com",
+        "haagendazs.com.cn",
+        "haagendazs.com.hk"
+      ]
+    },
+    {
+      "id": "busy-ming",
+      "name": "Busy Ming",
+      "zh": "零食很忙",
+      "zhHant": "零食很忙",
+      "category": "lifestyle"
+    },
+    {
+      "id": "zhao-yiming",
+      "name": "Zhao Yiming",
+      "zh": "赵一鸣零食",
+      "zhHant": "趙一鳴零食",
+      "category": "lifestyle"
+    },
+    {
+      "id": "three-squirrels",
+      "name": "Three Squirrels",
+      "zh": "三只松鼠",
+      "zhHant": "三隻松鼠",
+      "category": "lifestyle",
+      "names": [
+        "3songshu.com"
+      ]
+    },
+    {
+      "id": "bestore",
+      "name": "Bestore",
+      "zh": "良品铺子",
+      "zhHant": "良品鋪子",
+      "category": "lifestyle",
+      "names": [
+        "lppz.com"
+      ]
+    },
+    {
+      "id": "laiyifen",
+      "name": "Laiyifen",
+      "zh": "来伊份",
+      "zhHant": "來伊份",
+      "category": "lifestyle",
+      "names": [
+        "laiyifen.com"
+      ]
+    },
+    {
+      "id": "okashi-land",
+      "name": "Okashi Land",
+      "zh": "零食物语",
+      "zhHant": "零食物語",
+      "category": "lifestyle"
+    },
+    {
+      "id": "aji-ichiban",
+      "name": "Aji Ichiban",
+      "zh": "优之良品",
+      "zhHant": "優之良品",
+      "category": "lifestyle",
+      "names": [
+        "ajiichiban.com.hk"
+      ]
+    },
+    {
+      "id": "zhou-hei-ya",
+      "name": "Zhou Hei Ya",
+      "zh": "周黑鸭",
+      "zhHant": "周黑鴨",
+      "category": "lifestyle",
+      "names": [
+        "zhouheiya.cn"
+      ]
+    },
+    {
+      "id": "juewei",
+      "name": "Juewei Duck Neck",
+      "zh": "绝味鸭脖",
+      "zhHant": "絕味鴨脖",
+      "category": "lifestyle",
+      "names": [
+        "juewei.cn"
+      ]
+    },
+    {
+      "id": "burger-king",
+      "name": "Burger King",
+      "zh": "汉堡王",
+      "zhHant": "漢堡王",
+      "category": "lifestyle",
+      "names": [
+        "burgerking.com",
+        "bkchina.cn"
+      ]
+    },
+    {
+      "id": "dominos",
+      "name": "Domino's",
+      "zh": "达美乐",
+      "zhHant": "達美樂",
+      "category": "lifestyle",
+      "names": [
+        "dominos.com",
+        "dominos.com.cn"
+      ]
+    },
+    {
+      "id": "subway",
+      "name": "Subway",
+      "zh": "赛百味",
+      "zhHant": "賽百味",
+      "category": "lifestyle",
+      "names": [
+        "subway.com",
+        "subway.com.cn"
+      ]
+    },
+    {
+      "id": "popeyes",
+      "name": "Popeyes",
+      "zh": "派派思",
+      "zhHant": "派派思",
+      "category": "lifestyle",
+      "names": [
+        "popeyes.com"
+      ]
+    },
+    {
+      "id": "jollibee",
+      "name": "Jollibee",
+      "zh": "快乐蜂",
+      "zhHant": "快樂蜂",
+      "category": "lifestyle",
+      "names": [
+        "jollibee.com.ph",
+        "jollibeefoods.com"
+      ]
+    },
+    {
+      "id": "chipotle",
+      "name": "Chipotle",
+      "zh": "Chipotle",
+      "zhHant": "Chipotle",
+      "category": "lifestyle",
+      "names": [
+        "chipotle.com"
+      ]
+    },
+    {
+      "id": "shake-shack",
+      "name": "Shake Shack",
+      "zh": "昔客堡",
+      "zhHant": "昔客堡",
+      "category": "lifestyle",
+      "names": [
+        "shakeshack.com"
+      ]
+    },
+    {
+      "id": "five-guys",
+      "name": "Five Guys",
+      "zh": "Five Guys",
+      "zhHant": "Five Guys",
+      "category": "lifestyle",
+      "names": [
+        "fiveguys.com"
+      ]
+    },
+    {
+      "id": "habit-burger",
+      "name": "The Habit Burger Grill",
+      "zh": "The Habit Burger Grill",
+      "zhHant": "The Habit Burger Grill",
+      "category": "lifestyle",
+      "names": [
+        "habitburger.com"
+      ]
+    },
+    {
+      "id": "wallace",
+      "name": "Wallace",
+      "zh": "华莱士",
+      "zhHant": "華萊士",
+      "category": "lifestyle"
+    },
+    {
+      "id": "tastien",
+      "name": "Tastien",
+      "zh": "塔斯汀",
+      "zhHant": "塔斯汀",
+      "category": "lifestyle"
+    },
+    {
+      "id": "yoshinoya",
+      "name": "Yoshinoya",
+      "zh": "吉野家",
+      "zhHant": "吉野家",
+      "category": "lifestyle",
+      "names": [
+        "yoshinoya.com",
+        "yoshinoya.com.hk"
+      ]
+    },
+    {
+      "id": "sukiya",
+      "name": "Sukiya",
+      "zh": "食其家",
+      "zhHant": "食其家",
+      "category": "lifestyle",
+      "names": [
+        "sukiya.jp"
+      ]
+    },
+    {
+      "id": "matsuya",
+      "name": "Matsuya",
+      "zh": "松屋",
+      "zhHant": "松屋",
+      "category": "lifestyle",
+      "names": [
+        "matsuyafoods.co.jp"
+      ]
+    },
+    {
+      "id": "cafe-de-coral",
+      "name": "Café de Coral",
+      "zh": "大家乐",
+      "zhHant": "大家樂",
+      "category": "lifestyle",
+      "names": [
+        "cafedecoral.com"
+      ]
+    },
+    {
+      "id": "fairwood",
+      "name": "Fairwood",
+      "zh": "大快活",
+      "zhHant": "大快活",
+      "category": "lifestyle",
+      "names": [
+        "fairwood.com.hk"
+      ]
+    },
+    {
+      "id": "shaxian",
+      "name": "Shaxian Snacks",
+      "zh": "沙县小吃",
+      "zhHant": "沙縣小吃",
+      "category": "lifestyle"
+    },
+    {
+      "id": "da-mi-xian-sheng",
+      "name": "Mr. Rice",
+      "zh": "大米先生",
+      "zhHant": "大米先生",
+      "category": "lifestyle"
+    },
+    {
+      "id": "lao-xiang-ji",
+      "name": "Home Original Chicken",
+      "zh": "老乡鸡",
+      "zhHant": "老鄉雞",
+      "category": "lifestyle",
+      "names": [
+        "lxjchina.com.cn"
+      ]
+    },
+    {
+      "id": "zkungfu",
+      "name": "Zkungfu",
+      "zh": "真功夫",
+      "zhHant": "真功夫",
+      "category": "lifestyle",
+      "names": [
+        "zkungfu.com"
+      ]
+    },
+    {
+      "id": "yonghe-king",
+      "name": "Yonghe King",
+      "zh": "永和大王",
+      "zhHant": "永和大王",
+      "category": "lifestyle",
+      "names": [
+        "yonghe.com.cn"
+      ]
+    },
+    {
+      "id": "tai-er",
+      "name": "Tai Er",
+      "zh": "太二酸菜鱼",
+      "zhHant": "太二酸菜魚",
+      "category": "lifestyle"
+    },
+    {
+      "id": "xibei",
+      "name": "Xibei",
+      "zh": "西贝莜面村",
+      "zhHant": "西貝莜麵村",
+      "category": "lifestyle",
+      "names": [
+        "xibei.com.cn"
+      ]
+    },
+    {
+      "id": "green-tea",
+      "name": "Green Tea Restaurant",
+      "zh": "绿茶餐厅",
+      "zhHant": "綠茶餐廳",
+      "category": "lifestyle"
+    },
+    {
+      "id": "grandmas-home",
+      "name": "Grandma's Home",
+      "zh": "外婆家",
+      "zhHant": "外婆家",
+      "category": "lifestyle",
+      "names": [
+        "waipojia.com"
+      ]
+    },
+    {
+      "id": "tanyu",
+      "name": "Tanyu",
+      "zh": "探鱼",
+      "zhHant": "探魚",
+      "category": "lifestyle"
+    },
+    {
+      "id": "nong-geng-ji",
+      "name": "Nonggengji",
+      "zh": "农耕记",
+      "zhHant": "農耕記",
+      "category": "lifestyle"
+    },
+    {
+      "id": "xita-laotaitai",
+      "name": "Xita Laotaitai",
+      "zh": "西塔老太太",
+      "zhHant": "西塔老太太",
+      "category": "lifestyle"
+    },
+    {
+      "id": "run-yuan-si-ji",
+      "name": "Runyuan Four Seasons",
+      "zh": "润园四季",
+      "zhHant": "潤園四季",
+      "category": "lifestyle"
+    },
+    {
+      "id": "ba-nu",
+      "name": "Banu",
+      "zh": "巴奴毛肚火锅",
+      "zhHant": "巴奴毛肚火鍋",
+      "category": "lifestyle"
+    },
+    {
+      "id": "coucou",
+      "name": "Coucou",
+      "zh": "湊湊火锅",
+      "zhHant": "湊湊火鍋",
+      "category": "lifestyle"
+    },
+    {
+      "id": "xiabu",
+      "name": "Xiabu Xiabu",
+      "zh": "呷哺呷哺",
+      "zhHant": "呷哺呷哺",
+      "category": "lifestyle",
+      "names": [
+        "xiabu.com"
+      ]
+    },
+    {
+      "id": "din-tai-fung",
+      "name": "Din Tai Fung",
+      "zh": "鼎泰丰",
+      "zhHant": "鼎泰豐",
+      "category": "lifestyle",
+      "names": [
+        "dintaifung.com.tw",
+        "dintaifungusa.com"
+      ]
+    },
+    {
+      "id": "tsui-wah",
+      "name": "Tsui Wah",
+      "zh": "翠华餐厅",
+      "zhHant": "翠華餐廳",
+      "category": "lifestyle",
+      "names": [
+        "tsuiwah.com"
+      ]
+    },
+    {
+      "id": "genki-sushi",
+      "name": "Genki Sushi",
+      "zh": "元气寿司",
+      "zhHant": "元氣壽司",
+      "category": "lifestyle",
+      "names": [
+        "genkisushi.com.hk"
+      ]
+    },
+    {
+      "id": "gyu-kaku",
+      "name": "Gyu-Kaku",
+      "zh": "牛角",
+      "zhHant": "牛角",
+      "category": "lifestyle",
+      "names": [
+        "gyukaku.ne.jp"
+      ]
+    },
+    {
+      "id": "ichiran",
+      "name": "Ichiran",
+      "zh": "一兰拉面",
+      "zhHant": "一蘭拉麵",
+      "category": "lifestyle",
+      "names": [
+        "ichiran.com"
+      ]
+    },
+    {
+      "id": "ajisen",
+      "name": "Ajisen Ramen",
+      "zh": "味千拉面",
+      "zhHant": "味千拉麵",
+      "category": "lifestyle",
+      "names": [
+        "ajisen.com.cn",
+        "ajisen.com.hk"
+      ]
+    },
+    {
+      "id": "wagas",
+      "name": "Wagas",
+      "zh": "沃歌斯",
+      "zhHant": "沃歌斯",
+      "category": "lifestyle",
+      "names": [
+        "wagas.com.cn"
+      ]
+    },
+    {
+      "id": "helens",
+      "name": "Helen's",
+      "zh": "海伦司",
+      "zhHant": "海倫司",
+      "category": "lifestyle",
+      "names": [
+        "helensbar.com"
+      ]
+    },
+    {
+      "id": "commune",
+      "name": "COMMUNE",
+      "zh": "幻师",
+      "zhHant": "幻師",
+      "category": "lifestyle"
+    },
+    {
+      "id": "manner-coffee",
+      "name": "Manner Coffee",
+      "zh": "Manner Coffee",
+      "zhHant": "Manner Coffee",
+      "category": "lifestyle",
+      "names": [
+        "wearemanner.com"
+      ]
+    },
+    {
+      "id": "m-stand",
+      "name": "M Stand",
+      "zh": "M Stand",
+      "zhHant": "M Stand",
+      "category": "lifestyle"
+    },
+    {
+      "id": "tims",
+      "name": "Tim Hortons",
+      "zh": "天好咖啡",
+      "zhHant": "天好咖啡",
+      "category": "lifestyle",
+      "names": [
+        "timhortons.com",
+        "timschina.com"
+      ]
+    },
+    {
+      "id": "costa",
+      "name": "Costa Coffee",
+      "zh": "咖世家",
+      "zhHant": "咖世家",
+      "category": "lifestyle",
+      "names": [
+        "costa.co.uk",
+        "costacoffee.com",
+        "costa.net.cn"
+      ]
+    },
+    {
+      "id": "percent-arabica",
+      "name": "% Arabica",
+      "zh": "% Arabica",
+      "zhHant": "% Arabica",
+      "category": "lifestyle",
+      "names": [
+        "arabica.com"
+      ]
+    },
+    {
+      "id": "peets",
+      "name": "Peet's Coffee",
+      "zh": "皮爷咖啡",
+      "zhHant": "皮爺咖啡",
+      "category": "lifestyle",
+      "names": [
+        "peets.com",
+        "peets.cn"
+      ]
+    },
+    {
+      "id": "pacific-coffee",
+      "name": "Pacific Coffee",
+      "zh": "太平洋咖啡",
+      "zhHant": "太平洋咖啡",
+      "category": "lifestyle",
+      "names": [
+        "pacificcoffee.com"
+      ]
+    },
+    {
+      "id": "philz",
+      "name": "Philz Coffee",
+      "zh": "Philz Coffee",
+      "zhHant": "Philz Coffee",
+      "category": "lifestyle",
+      "names": [
+        "philzcoffee.com"
+      ]
+    },
+    {
+      "id": "zus-coffee",
+      "name": "ZUS Coffee",
+      "zh": "ZUS Coffee",
+      "zhHant": "ZUS Coffee",
+      "category": "lifestyle",
+      "names": [
+        "zuscoffee.com"
+      ]
+    },
+    {
+      "id": "katinat",
+      "name": "Katinat",
+      "zh": "Katinat",
+      "zhHant": "Katinat",
+      "category": "lifestyle",
+      "names": [
+        "katinat.vn"
+      ]
+    },
+    {
+      "id": "nayuki",
+      "name": "Nayuki",
+      "zh": "奈雪的茶",
+      "zhHant": "奈雪的茶",
+      "category": "lifestyle",
+      "names": [
+        "naixuecha.com"
+      ]
+    },
+    {
+      "id": "chagee",
+      "name": "CHAGEE",
+      "zh": "霸王茶姬",
+      "zhHant": "霸王茶姬",
+      "category": "lifestyle",
+      "names": [
+        "chagee.com",
+        "bwcj.com"
+      ]
+    },
+    {
+      "id": "coco",
+      "name": "CoCo",
+      "zh": "CoCo都可",
+      "zhHant": "CoCo都可",
+      "category": "lifestyle",
+      "names": [
+        "coco-tea.com"
+      ]
+    },
+    {
+      "id": "gongcha",
+      "name": "Gong cha",
+      "zh": "贡茶",
+      "zhHant": "貢茶",
+      "category": "lifestyle",
+      "names": [
+        "gong-cha.com"
+      ]
+    },
+    {
+      "id": "guming",
+      "name": "Good Me",
+      "zh": "古茗",
+      "zhHant": "古茗",
+      "category": "lifestyle",
+      "names": [
+        "gumingnc.com"
+      ]
+    },
+    {
+      "id": "chabaidao",
+      "name": "ChaPanda",
+      "zh": "茶百道",
+      "zhHant": "茶百道",
+      "category": "lifestyle",
+      "names": [
+        "chabaidao.com"
+      ]
+    },
+    {
+      "id": "shuyi",
+      "name": "Shuyi",
+      "zh": "书亦烧仙草",
+      "zhHant": "書亦燒仙草",
+      "category": "lifestyle",
+      "names": [
+        "shuyi.org.cn"
+      ]
+    },
+    {
+      "id": "auntea-jenny",
+      "name": "Auntea Jenny",
+      "zh": "沪上阿姨",
+      "zhHant": "滬上阿姨",
+      "category": "lifestyle",
+      "names": [
+        "hsay.com"
+      ]
+    },
+    {
+      "id": "yihetang",
+      "name": "Yihetang",
+      "zh": "益禾堂",
+      "zhHant": "益禾堂",
+      "category": "lifestyle",
+      "names": [
+        "yihetang.com"
+      ]
+    },
+    {
+      "id": "sexy-tea",
+      "name": "Sexy Tea",
+      "zh": "茶颜悦色",
+      "zhHant": "茶顏悅色",
+      "category": "lifestyle"
+    },
+    {
+      "id": "linlee",
+      "name": "LINLEE",
+      "zh": "林里",
+      "zhHant": "林里",
+      "category": "lifestyle"
+    },
+    {
+      "id": "molly-tea",
+      "name": "Molly Tea",
+      "zh": "茉莉奶白",
+      "zhHant": "茉莉奶白",
+      "category": "lifestyle"
+    },
+    {
+      "id": "ten-ren",
+      "name": "Ten Ren's Tea",
+      "zh": "天仁茗茶",
+      "zhHant": "天仁茗茶",
+      "category": "lifestyle",
+      "names": [
+        "tenren.com.tw"
+      ]
+    },
+    {
+      "id": "wanda-cinemas",
+      "name": "Wanda Cinemas",
+      "zh": "万达影城",
+      "zhHant": "萬達影城",
+      "category": "lifestyle",
+      "names": [
+        "wandacinemas.com"
+      ]
+    },
+    {
+      "id": "hengdian-cinema",
+      "name": "Hengdian Cinema",
+      "zh": "横店影视",
+      "zhHant": "橫店影視",
+      "category": "lifestyle"
+    },
+    {
+      "id": "emperor-cinemas",
+      "name": "Emperor Cinemas",
+      "zh": "英皇电影城",
+      "zhHant": "英皇戲院",
+      "category": "lifestyle",
+      "names": [
+        "emperorcinemas.com"
+      ]
+    },
+    {
+      "id": "broadway-circuit",
+      "name": "Broadway Circuit",
+      "zh": "百老汇院线",
+      "zhHant": "百老匯院線",
+      "category": "lifestyle",
+      "names": [
+        "cinema.com.hk"
+      ]
+    },
+    {
+      "id": "mcl-cinemas",
+      "name": "MCL Cinemas",
+      "zh": "MCL院线",
+      "zhHant": "MCL院線",
+      "category": "lifestyle",
+      "names": [
+        "mclcinema.com"
+      ]
+    },
+    {
+      "id": "cgv",
+      "name": "CGV",
+      "zh": "CGV影城",
+      "zhHant": "CGV影城",
+      "category": "lifestyle",
+      "names": [
+        "cgv.co.kr",
+        "cgv.com.cn"
+      ]
+    },
+    {
+      "id": "amc",
+      "name": "AMC Theatres",
+      "zh": "AMC Theatres",
+      "zhHant": "AMC Theatres",
+      "category": "lifestyle",
+      "names": [
+        "amctheatres.com"
+      ]
+    },
+    {
+      "id": "maoyan",
+      "name": "Maoyan",
+      "zh": "猫眼",
+      "zhHant": "貓眼",
+      "category": "lifestyle",
+      "names": [
+        "maoyan.com"
+      ]
+    },
+    {
+      "id": "showstart",
+      "name": "Showstart",
+      "zh": "秀动",
+      "zhHant": "秀動",
+      "category": "lifestyle",
+      "names": [
+        "showstart.com"
+      ]
+    },
+    {
+      "id": "piaoxingqiu",
+      "name": "Piaoxingqiu",
+      "zh": "票星球",
+      "zhHant": "票星球",
+      "category": "lifestyle",
+      "names": [
+        "piaoxingqiu.com"
+      ]
+    },
+    {
+      "id": "motianlun",
+      "name": "Motianlun",
+      "zh": "摩天轮票务",
+      "zhHant": "摩天輪票務",
+      "category": "lifestyle",
+      "names": [
+        "moretickets.com"
+      ]
+    },
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster",
+      "zh": "Ticketmaster",
+      "zhHant": "Ticketmaster",
+      "category": "lifestyle",
+      "names": [
+        "ticketmaster.com"
+      ]
+    },
+    {
+      "id": "cityline",
+      "name": "Cityline",
+      "zh": "购票通",
+      "zhHant": "購票通",
+      "category": "lifestyle",
+      "names": [
+        "cityline.com"
+      ]
+    },
+    {
+      "id": "urbtix",
+      "name": "URBTIX",
+      "zh": "城市售票网",
+      "zhHant": "城市售票網",
+      "category": "lifestyle",
+      "names": [
+        "urbtix.hk"
+      ]
+    },
+    {
+      "id": "hk-ticketing",
+      "name": "HK Ticketing",
+      "zh": "快达票",
+      "zhHant": "快達票",
+      "category": "lifestyle",
+      "names": [
+        "hkticketing.com"
+      ]
+    },
+    {
+      "id": "ocean-park",
+      "name": "Ocean Park",
+      "zh": "香港海洋公园",
+      "zhHant": "香港海洋公園",
+      "category": "lifestyle",
+      "names": [
+        "oceanpark.com.hk"
+      ]
+    },
+    {
+      "id": "universal-beijing",
+      "name": "Universal Beijing Resort",
+      "zh": "北京环球度假区",
+      "zhHant": "北京環球度假區",
+      "category": "lifestyle",
+      "names": [
+        "universalbeijingresort.com"
+      ]
+    },
+    {
+      "id": "chimelong",
+      "name": "Chimelong",
+      "zh": "长隆",
+      "zhHant": "長隆",
+      "category": "lifestyle",
+      "names": [
+        "chimelong.com"
+      ]
+    },
+    {
+      "id": "happy-valley",
+      "name": "Happy Valley",
+      "zh": "欢乐谷",
+      "zhHant": "歡樂谷",
+      "category": "lifestyle",
+      "names": [
+        "happyvalley.cn"
+      ]
+    },
+    {
+      "id": "fantawild",
+      "name": "Fantawild",
+      "zh": "方特",
+      "zhHant": "方特",
+      "category": "lifestyle",
+      "names": [
+        "fangte.com",
+        "fantawild.com"
+      ]
+    },
+    {
+      "id": "keep",
+      "name": "Keep",
+      "zh": "Keep",
+      "zhHant": "Keep",
+      "category": "lifestyle",
+      "names": [
+        "gotokeep.com"
+      ]
+    },
+    {
+      "id": "supermonkey",
+      "name": "Supermonkey",
+      "zh": "超级猩猩",
+      "zhHant": "超級猩猩",
+      "category": "lifestyle",
+      "names": [
+        "supermonkey.com.cn"
+      ]
+    },
+    {
+      "id": "lefit",
+      "name": "Lefit",
+      "zh": "乐刻运动",
+      "zhHant": "樂刻運動",
+      "category": "lifestyle",
+      "names": [
+        "leoao.com"
+      ]
+    },
+    {
+      "id": "pure-fitness",
+      "name": "Pure Fitness",
+      "zh": "Pure Fitness",
+      "zhHant": "Pure Fitness",
+      "category": "lifestyle",
+      "names": [
+        "pure-fitness.com"
+      ]
+    },
+    {
+      "id": "strava",
+      "name": "Strava",
+      "zh": "Strava",
+      "zhHant": "Strava",
+      "category": "lifestyle",
+      "names": [
+        "strava.com"
+      ]
+    },
+    {
+      "id": "qunar",
+      "name": "Qunar",
+      "zh": "去哪儿",
+      "zhHant": "去哪兒",
+      "category": "lifestyle",
+      "names": [
+        "qunar.com"
+      ]
+    },
+    {
+      "id": "klook",
+      "name": "Klook",
+      "zh": "客路",
+      "zhHant": "客路",
+      "category": "lifestyle",
+      "names": [
+        "klook.com"
+      ]
+    },
+    {
+      "id": "kkday",
+      "name": "KKday",
+      "zh": "KKday",
+      "zhHant": "KKday",
+      "category": "lifestyle",
+      "names": [
+        "kkday.com"
+      ]
+    },
+    {
+      "id": "booking",
+      "name": "Booking.com",
+      "zh": "缤客",
+      "zhHant": "繽客",
+      "category": "lifestyle",
+      "names": [
+        "booking.com"
+      ]
+    },
+    {
+      "id": "tuniu",
+      "name": "Tuniu",
+      "zh": "途牛",
+      "zhHant": "途牛",
+      "category": "lifestyle",
+      "names": [
+        "tuniu.com"
+      ]
+    },
+    {
+      "id": "mafengwo",
+      "name": "Mafengwo",
+      "zh": "马蜂窝",
+      "zhHant": "馬蜂窩",
+      "category": "lifestyle",
+      "names": [
+        "mafengwo.cn",
+        "mafengwo.com"
+      ]
+    },
+    {
+      "id": "priority-pass",
+      "name": "Priority Pass",
+      "zh": "Priority Pass",
+      "zhHant": "Priority Pass",
+      "category": "lifestyle",
+      "names": [
+        "prioritypass.com"
+      ]
+    },
+    {
+      "id": "amex-travel",
+      "name": "Amex Travel",
+      "zh": "美国运通旅行",
+      "zhHant": "美國運通旅遊",
+      "category": "lifestyle",
+      "names": [
+        "amextravel.com"
+      ]
+    },
+    {
+      "id": "marriott",
+      "name": "Marriott",
+      "zh": "万豪",
+      "zhHant": "萬豪",
+      "category": "lifestyle",
+      "names": [
+        "marriott.com",
+        "marriott.com.cn"
+      ]
+    },
+    {
+      "id": "hilton",
+      "name": "Hilton",
+      "zh": "希尔顿",
+      "zhHant": "希爾頓",
+      "category": "lifestyle",
+      "names": [
+        "hilton.com",
+        "hilton.com.cn"
+      ]
+    },
+    {
+      "id": "ihg",
+      "name": "IHG",
+      "zh": "洲际酒店集团",
+      "zhHant": "洲際酒店集團",
+      "category": "lifestyle",
+      "names": [
+        "ihg.com",
+        "ihg.com.cn"
+      ]
+    },
+    {
+      "id": "hyatt",
+      "name": "Hyatt",
+      "zh": "凯悦",
+      "zhHant": "凱悅",
+      "category": "lifestyle",
+      "names": [
+        "hyatt.com"
+      ]
+    },
+    {
+      "id": "accor",
+      "name": "Accor",
+      "zh": "雅高",
+      "zhHant": "雅高",
+      "category": "lifestyle",
+      "names": [
+        "accor.com",
+        "all.accor.com"
+      ]
+    },
+    {
+      "id": "shangri-la",
+      "name": "Shangri-La",
+      "zh": "香格里拉",
+      "zhHant": "香格里拉",
+      "category": "lifestyle",
+      "names": [
+        "shangri-la.com"
+      ]
+    },
+    {
+      "id": "huazhu",
+      "name": "H World",
+      "zh": "华住会",
+      "zhHant": "華住會",
+      "category": "lifestyle",
+      "names": [
+        "huazhu.com",
+        "hworld.com"
+      ]
+    },
+    {
+      "id": "jinjiang",
+      "name": "Jin Jiang",
+      "zh": "锦江酒店",
+      "zhHant": "錦江酒店",
+      "category": "lifestyle",
+      "names": [
+        "jinjianghotels.com.cn"
+      ]
+    },
+    {
+      "id": "homeinns",
+      "name": "BTG Homeinns",
+      "zh": "首旅如家",
+      "zhHant": "首旅如家",
+      "category": "lifestyle",
+      "names": [
+        "bthhotels.com"
+      ]
+    },
+    {
+      "id": "atour",
+      "name": "Atour",
+      "zh": "亚朵",
+      "zhHant": "亞朵",
+      "category": "lifestyle",
+      "names": [
+        "yaduo.com"
+      ]
+    },
+    {
+      "id": "ascott",
+      "name": "Ascott",
+      "zh": "雅诗阁",
+      "zhHant": "雅詩閣",
+      "category": "lifestyle",
+      "names": [
+        "discoverasr.com",
+        "the-ascott.com"
+      ]
+    },
+    {
+      "id": "tujia",
+      "name": "Tujia",
+      "zh": "途家",
+      "zhHant": "途家",
+      "category": "lifestyle",
+      "names": [
+        "tujia.com"
+      ]
+    },
+    {
+      "id": "air-china",
+      "name": "Air China",
+      "zh": "中国国际航空",
+      "zhHant": "中國國際航空",
+      "category": "lifestyle",
+      "names": [
+        "airchina.com.cn",
+        "airchina.com"
+      ]
+    },
+    {
+      "id": "china-eastern",
+      "name": "China Eastern",
+      "zh": "中国东方航空",
+      "zhHant": "中國東方航空",
+      "category": "lifestyle",
+      "names": [
+        "ceair.com"
+      ]
+    },
+    {
+      "id": "china-southern",
+      "name": "China Southern",
+      "zh": "中国南方航空",
+      "zhHant": "中國南方航空",
+      "category": "lifestyle",
+      "names": [
+        "csair.com"
+      ]
+    },
+    {
+      "id": "hainan-airlines",
+      "name": "Hainan Airlines",
+      "zh": "海南航空",
+      "zhHant": "海南航空",
+      "category": "lifestyle",
+      "names": [
+        "hnair.com",
+        "hainanairlines.com"
+      ]
+    },
+    {
+      "id": "sichuan-airlines",
+      "name": "Sichuan Airlines",
+      "zh": "四川航空",
+      "zhHant": "四川航空",
+      "category": "lifestyle",
+      "names": [
+        "sichuanair.com"
+      ]
+    },
+    {
+      "id": "xiamen-air",
+      "name": "XiamenAir",
+      "zh": "厦门航空",
+      "zhHant": "廈門航空",
+      "category": "lifestyle",
+      "names": [
+        "xiamenair.com"
+      ]
+    },
+    {
+      "id": "shenzhen-airlines",
+      "name": "Shenzhen Airlines",
+      "zh": "深圳航空",
+      "zhHant": "深圳航空",
+      "category": "lifestyle",
+      "names": [
+        "shenzhenair.com"
+      ]
+    },
+    {
+      "id": "spring-airlines",
+      "name": "Spring Airlines",
+      "zh": "春秋航空",
+      "zhHant": "春秋航空",
+      "category": "lifestyle",
+      "names": [
+        "ch.com"
+      ]
+    },
+    {
+      "id": "juneyao",
+      "name": "Juneyao Air",
+      "zh": "吉祥航空",
+      "zhHant": "吉祥航空",
+      "category": "lifestyle",
+      "names": [
+        "juneyaoair.com"
+      ]
+    },
+    {
+      "id": "greater-bay-airlines",
+      "name": "Greater Bay Airlines",
+      "zh": "大湾区航空",
+      "zhHant": "大灣區航空",
+      "category": "lifestyle",
+      "names": [
+        "greaterbay-airlines.com"
+      ]
+    },
+    {
+      "id": "china-airlines",
+      "name": "China Airlines",
+      "zh": "中华航空",
+      "zhHant": "中華航空",
+      "category": "lifestyle",
+      "names": [
+        "china-airlines.com"
+      ]
+    },
+    {
+      "id": "eva-air",
+      "name": "EVA Air",
+      "zh": "长荣航空",
+      "zhHant": "長榮航空",
+      "category": "lifestyle",
+      "names": [
+        "evaair.com"
+      ]
+    },
+    {
+      "id": "starlux",
+      "name": "STARLUX",
+      "zh": "星宇航空",
+      "zhHant": "星宇航空",
+      "category": "lifestyle",
+      "names": [
+        "starlux-airlines.com"
+      ]
+    },
+    {
+      "id": "singapore-airlines",
+      "name": "Singapore Airlines",
+      "zh": "新加坡航空",
+      "zhHant": "新加坡航空",
+      "category": "lifestyle",
+      "names": [
+        "singaporeair.com"
+      ]
+    },
+    {
+      "id": "scoot",
+      "name": "Scoot",
+      "zh": "酷航",
+      "zhHant": "酷航",
+      "category": "lifestyle",
+      "names": [
+        "flyscoot.com"
+      ]
+    },
+    {
+      "id": "airasia",
+      "name": "AirAsia",
+      "zh": "亚洲航空",
+      "zhHant": "亞洲航空",
+      "category": "lifestyle",
+      "names": [
+        "airasia.com"
+      ]
+    },
+    {
+      "id": "vietjet",
+      "name": "Vietjet Air",
+      "zh": "越捷航空",
+      "zhHant": "越捷航空",
+      "category": "lifestyle",
+      "names": [
+        "vietjetair.com"
+      ]
+    },
+    {
+      "id": "vietnam-airlines",
+      "name": "Vietnam Airlines",
+      "zh": "越南航空",
+      "zhHant": "越南航空",
+      "category": "lifestyle",
+      "names": [
+        "vietnamairlines.com"
+      ]
+    },
+    {
+      "id": "thai-airways",
+      "name": "Thai Airways",
+      "zh": "泰国航空",
+      "zhHant": "泰國航空",
+      "category": "lifestyle",
+      "names": [
+        "thaiairways.com"
+      ]
+    },
+    {
+      "id": "jal",
+      "name": "Japan Airlines",
+      "zh": "日本航空",
+      "zhHant": "日本航空",
+      "category": "lifestyle",
+      "names": [
+        "jal.co.jp",
+        "jal.com"
+      ]
+    },
+    {
+      "id": "ana",
+      "name": "ANA",
+      "zh": "全日空",
+      "zhHant": "全日空",
+      "category": "lifestyle",
+      "names": [
+        "ana.co.jp"
+      ]
+    },
+    {
+      "id": "peach",
+      "name": "Peach Aviation",
+      "zh": "乐桃航空",
+      "zhHant": "樂桃航空",
+      "category": "lifestyle",
+      "names": [
+        "flypeach.com"
+      ]
+    },
+    {
+      "id": "korean-air",
+      "name": "Korean Air",
+      "zh": "大韩航空",
+      "zhHant": "大韓航空",
+      "category": "lifestyle",
+      "names": [
+        "koreanair.com"
+      ]
+    },
+    {
+      "id": "asiana",
+      "name": "Asiana Airlines",
+      "zh": "韩亚航空",
+      "zhHant": "韓亞航空",
+      "category": "lifestyle",
+      "names": [
+        "flyasiana.com"
+      ]
+    },
+    {
+      "id": "american-airlines",
+      "name": "American Airlines",
+      "zh": "美国航空",
+      "zhHant": "美國航空",
+      "category": "lifestyle",
+      "names": [
+        "aa.com"
+      ]
+    },
+    {
+      "id": "delta",
+      "name": "Delta Air Lines",
+      "zh": "达美航空",
+      "zhHant": "達美航空",
+      "category": "lifestyle",
+      "names": [
+        "delta.com"
+      ]
+    },
+    {
+      "id": "southwest",
+      "name": "Southwest Airlines",
+      "zh": "西南航空",
+      "zhHant": "西南航空",
+      "category": "lifestyle",
+      "names": [
+        "southwest.com"
+      ]
+    },
+    {
+      "id": "british-airways",
+      "name": "British Airways",
+      "zh": "英国航空",
+      "zhHant": "英國航空",
+      "category": "lifestyle",
+      "names": [
+        "britishairways.com"
+      ]
+    },
+    {
+      "id": "emirates",
+      "name": "Emirates",
+      "zh": "阿联酋航空",
+      "zhHant": "阿聯酋航空",
+      "category": "lifestyle",
+      "names": [
+        "emirates.com"
+      ]
+    },
+    {
+      "id": "qatar-airways",
+      "name": "Qatar Airways",
+      "zh": "卡塔尔航空",
+      "zhHant": "卡塔爾航空",
+      "category": "lifestyle",
+      "names": [
+        "qatarairways.com"
+      ]
+    },
+    {
+      "id": "thsr",
+      "name": "Taiwan High Speed Rail",
+      "zh": "台湾高铁",
+      "zhHant": "台灣高鐵",
+      "category": "lifestyle",
+      "names": [
+        "thsrc.com.tw"
+      ]
+    },
+    {
+      "id": "taiwan-railway",
+      "name": "Taiwan Railway",
+      "zh": "台湾铁路",
+      "zhHant": "臺灣鐵路",
+      "category": "lifestyle",
+      "names": [
+        "railway.gov.tw"
+      ]
+    },
+    {
+      "id": "jr-east",
+      "name": "JR East",
+      "zh": "JR东日本",
+      "zhHant": "JR東日本",
+      "category": "lifestyle",
+      "names": [
+        "jreast.co.jp"
+      ]
+    },
+    {
+      "id": "amtrak",
+      "name": "Amtrak",
+      "zh": "Amtrak",
+      "zhHant": "Amtrak",
+      "category": "lifestyle",
+      "names": [
+        "amtrak.com"
+      ]
+    },
+    {
+      "id": "citybus",
+      "name": "Citybus",
+      "zh": "城巴",
+      "zhHant": "城巴",
+      "category": "lifestyle",
+      "names": [
+        "citybus.com.hk"
+      ]
+    },
+    {
+      "id": "macau-pass",
+      "name": "Macau Pass",
+      "zh": "澳门通",
+      "zhHant": "澳門通",
+      "category": "lifestyle",
+      "names": [
+        "macaupass.com"
+      ]
+    },
+    {
+      "id": "shanghai-transport-card",
+      "name": "Shanghai Public Transportation Card",
+      "zh": "上海公共交通卡",
+      "zhHant": "上海公共交通卡",
+      "category": "lifestyle",
+      "names": [
+        "sptcc.com"
+      ]
+    },
+    {
+      "id": "shenzhen-metro",
+      "name": "Shenzhen Metro",
+      "zh": "深圳地铁",
+      "zhHant": "深圳地鐵",
+      "category": "lifestyle",
+      "names": [
+        "szmc.net"
+      ]
+    },
+    {
+      "id": "guangzhou-metro",
+      "name": "Guangzhou Metro",
+      "zh": "广州地铁",
+      "zhHant": "廣州地鐵",
+      "category": "lifestyle",
+      "names": [
+        "gzmtr.com"
+      ]
+    },
+    {
+      "id": "beijing-subway",
+      "name": "Beijing Subway",
+      "zh": "北京地铁",
+      "zhHant": "北京地鐵",
+      "category": "lifestyle",
+      "names": [
+        "bjsubway.com"
+      ]
+    },
+    {
+      "id": "shanghai-metro",
+      "name": "Shanghai Metro",
+      "zh": "上海地铁",
+      "zhHant": "上海地鐵",
+      "category": "lifestyle",
+      "names": [
+        "shmetro.com"
+      ]
+    },
+    {
+      "id": "lingnan-pass",
+      "name": "Lingnan Pass",
+      "zh": "岭南通",
+      "zhHant": "嶺南通",
+      "category": "lifestyle",
+      "names": [
+        "lingnanpass.com"
+      ]
+    },
+    {
+      "id": "clipper",
+      "name": "Clipper",
+      "zh": "Clipper",
+      "zhHant": "Clipper",
+      "category": "lifestyle",
+      "names": [
+        "clippercard.com"
+      ]
+    },
+    {
+      "id": "star-ferry",
+      "name": "Star Ferry",
+      "zh": "天星小轮",
+      "zhHant": "天星小輪",
+      "category": "lifestyle",
+      "names": [
+        "starferry.com.hk"
+      ]
+    },
+    {
+      "id": "turbojet",
+      "name": "TurboJET",
+      "zh": "喷射飞航",
+      "zhHant": "噴射飛航",
+      "category": "lifestyle",
+      "names": [
+        "turbojet.com.hk"
+      ]
+    },
+    {
+      "id": "cotai-water-jet",
+      "name": "Cotai Water Jet",
+      "zh": "金光飞航",
+      "zhHant": "金光飛航",
+      "category": "lifestyle",
+      "names": [
+        "cotaiwaterjet.com"
+      ]
+    },
+    {
+      "id": "caocao",
+      "name": "Caocao",
+      "zh": "曹操出行",
+      "zhHant": "曹操出行",
+      "category": "lifestyle",
+      "names": [
+        "caocaokeji.cn"
+      ]
+    },
+    {
+      "id": "t3-mobility",
+      "name": "T3 Mobility",
+      "zh": "T3出行",
+      "zhHant": "T3出行",
+      "category": "lifestyle",
+      "names": [
+        "t3go.cn"
+      ]
+    },
+    {
+      "id": "hua-xiaozhu",
+      "name": "Hua Xiaozhu",
+      "zh": "花小猪打车",
+      "zhHant": "花小豬打車",
+      "category": "lifestyle",
+      "names": [
+        "hongyibo.com.cn"
+      ]
+    },
+    {
+      "id": "dida",
+      "name": "Dida",
+      "zh": "嘀嗒出行",
+      "zhHant": "嘀嗒出行",
+      "category": "lifestyle",
+      "names": [
+        "didachuxing.com"
+      ]
+    },
+    {
+      "id": "hktaxi",
+      "name": "HKTaxi",
+      "zh": "HKTaxi",
+      "zhHant": "HKTaxi",
+      "category": "lifestyle"
+    },
+    {
+      "id": "gojek",
+      "name": "Gojek",
+      "zh": "Gojek",
+      "zhHant": "Gojek",
+      "category": "lifestyle",
+      "names": [
+        "gojek.com"
+      ]
+    },
+    {
+      "id": "waymo",
+      "name": "Waymo",
+      "zh": "Waymo",
+      "zhHant": "Waymo",
+      "category": "lifestyle",
+      "names": [
+        "waymo.com"
+      ]
+    },
+    {
+      "id": "bird",
+      "name": "Bird",
+      "zh": "Bird",
+      "zhHant": "Bird",
+      "category": "lifestyle",
+      "names": [
+        "bird.co"
+      ]
+    },
+    {
+      "id": "car-inc",
+      "name": "CAR Inc.",
+      "zh": "神州租车",
+      "zhHant": "神州租車",
+      "category": "lifestyle",
+      "names": [
+        "zuche.com"
+      ]
+    },
+    {
+      "id": "ehi",
+      "name": "eHi",
+      "zh": "一嗨租车",
+      "zhHant": "一嗨租車",
+      "category": "lifestyle",
+      "names": [
+        "1hai.cn"
+      ]
+    },
+    {
+      "id": "hertz",
+      "name": "Hertz",
+      "zh": "赫兹",
+      "zhHant": "赫茲",
+      "category": "lifestyle",
+      "names": [
+        "hertz.com"
+      ]
+    },
+    {
+      "id": "turo",
+      "name": "Turo",
+      "zh": "Turo",
+      "zhHant": "Turo",
+      "category": "lifestyle",
+      "names": [
+        "turo.com"
+      ]
+    },
+    {
+      "id": "tuhu",
+      "name": "Tuhu",
+      "zh": "途虎养车",
+      "zhHant": "途虎養車",
+      "category": "lifestyle",
+      "names": [
+        "tuhu.cn"
+      ]
+    },
+    {
+      "id": "sinopec",
+      "name": "Sinopec",
+      "zh": "中国石化",
+      "zhHant": "中國石化",
+      "category": "lifestyle",
+      "names": [
+        "sinopec.com",
+        "sinopecgroup.com"
+      ]
+    },
+    {
+      "id": "petrochina",
+      "name": "PetroChina",
+      "zh": "中国石油",
+      "zhHant": "中國石油",
+      "category": "lifestyle",
+      "names": [
+        "petrochina.com.cn",
+        "cnpc.com.cn"
+      ]
+    },
+    {
+      "id": "cnooc",
+      "name": "CNOOC",
+      "zh": "中国海油",
+      "zhHant": "中國海油",
+      "category": "lifestyle",
+      "names": [
+        "cnooc.com.cn"
+      ]
+    },
+    {
+      "id": "shell",
+      "name": "Shell",
+      "zh": "壳牌",
+      "zhHant": "殼牌",
+      "category": "lifestyle",
+      "names": [
+        "shell.com",
+        "shell.com.cn",
+        "shell.com.hk"
+      ]
+    },
+    {
+      "id": "esso",
+      "name": "Esso",
+      "zh": "埃索",
+      "zhHant": "埃索",
+      "category": "lifestyle",
+      "names": [
+        "esso.com.hk"
+      ]
+    },
+    {
+      "id": "caltex",
+      "name": "Caltex",
+      "zh": "加德士",
+      "zhHant": "加德士",
+      "category": "lifestyle",
+      "names": [
+        "caltex.com"
+      ]
+    },
+    {
+      "id": "chevron",
+      "name": "Chevron",
+      "zh": "雪佛龙",
+      "zhHant": "雪佛龍",
+      "category": "lifestyle",
+      "names": [
+        "chevron.com",
+        "chevronwithtechron.com"
+      ]
+    },
+    {
+      "id": "nio",
+      "name": "NIO",
+      "zh": "蔚来",
+      "zhHant": "蔚來",
+      "category": "lifestyle",
+      "names": [
+        "nio.com",
+        "nio.cn"
+      ]
+    },
+    {
+      "id": "tuanyou",
+      "name": "Tuanyou",
+      "zh": "团油",
+      "zhHant": "團油",
+      "category": "lifestyle"
+    },
+    {
+      "id": "csg-ev",
+      "name": "CSG EV",
+      "zh": "南网电动",
+      "zhHant": "南網電動",
+      "category": "lifestyle"
+    },
+    {
+      "id": "byd",
+      "name": "BYD",
+      "zh": "比亚迪",
+      "zhHant": "比亞迪",
+      "category": "lifestyle",
+      "names": [
+        "byd.com",
+        "bydauto.com.cn"
+      ]
+    },
+    {
+      "id": "li-auto",
+      "name": "Li Auto",
+      "zh": "理想汽车",
+      "zhHant": "理想汽車",
+      "category": "lifestyle",
+      "names": [
+        "lixiang.com"
+      ]
+    },
+    {
+      "id": "zeekr",
+      "name": "Zeekr",
+      "zh": "极氪",
+      "zhHant": "極氪",
+      "category": "lifestyle",
+      "names": [
+        "zeekrlife.com"
+      ]
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "zh": "宝马",
+      "zhHant": "寶馬",
+      "category": "lifestyle",
+      "names": [
+        "bmw.com",
+        "bmw.com.cn"
+      ]
+    },
+    {
+      "id": "mercedes-benz",
+      "name": "Mercedes-Benz",
+      "zh": "奔驰",
+      "zhHant": "平治",
+      "category": "lifestyle",
+      "names": [
+        "mercedes-benz.com",
+        "mercedes-benz.com.cn"
+      ]
+    },
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "zh": "丰田",
+      "zhHant": "豐田",
+      "category": "lifestyle",
+      "names": [
+        "toyota.com",
+        "toyota.com.cn"
+      ]
+    },
+    {
+      "id": "energy-monster",
+      "name": "Energy Monster",
+      "zh": "怪兽充电",
+      "zhHant": "怪獸充電",
+      "category": "lifestyle",
+      "names": [
+        "enmonster.com"
+      ]
+    },
+    {
+      "id": "jiedian",
+      "name": "Jiedian",
+      "zh": "街电",
+      "zhHant": "街電",
+      "category": "lifestyle",
+      "names": [
+        "jiediankeji.com"
+      ]
+    },
+    {
+      "id": "xiaodian",
+      "name": "Xiaodian",
+      "zh": "小电",
+      "zhHant": "小電",
+      "category": "lifestyle",
+      "names": [
+        "dian.so"
+      ]
+    },
+    {
+      "id": "chargespot",
+      "name": "ChargeSPOT",
+      "zh": "ChargeSPOT",
+      "zhHant": "ChargeSPOT",
+      "category": "lifestyle",
+      "names": [
+        "chargespot.jp"
+      ]
+    },
+    {
+      "id": "keytop",
+      "name": "Keytop",
+      "zh": "科拓停车",
+      "zhHant": "科拓停車",
+      "category": "lifestyle",
+      "names": [
+        "keytop.com.cn"
+      ]
+    },
+    {
+      "id": "pp-parking",
+      "name": "PP Parking",
+      "zh": "PP停车",
+      "zhHant": "PP停車",
+      "category": "lifestyle"
+    },
+    {
+      "id": "p-cloud-parking",
+      "name": "P Cloud",
+      "zh": "P云停车",
+      "zhHant": "P雲停車",
+      "category": "lifestyle"
+    },
+    {
+      "id": "fastrak",
+      "name": "FasTrak",
+      "zh": "FasTrak",
+      "zhHant": "FasTrak",
+      "category": "lifestyle",
+      "names": [
+        "bayareafastrak.org",
+        "thetollroads.com"
+      ]
+    },
+    {
+      "id": "hongkong-post",
+      "name": "Hongkong Post",
+      "zh": "香港邮政",
+      "zhHant": "香港郵政",
+      "category": "lifestyle",
+      "names": [
+        "hongkongpost.hk"
+      ]
+    },
+    {
+      "id": "yto",
+      "name": "YTO Express",
+      "zh": "圆通速递",
+      "zhHant": "圓通速遞",
+      "category": "lifestyle",
+      "names": [
+        "yto.net.cn",
+        "ytoexpress.com"
+      ]
+    },
+    {
+      "id": "sto",
+      "name": "STO Express",
+      "zh": "申通快递",
+      "zhHant": "申通快遞",
+      "category": "lifestyle",
+      "names": [
+        "sto.cn"
+      ]
+    },
+    {
+      "id": "yunda",
+      "name": "Yunda Express",
+      "zh": "韵达快递",
+      "zhHant": "韻達快遞",
+      "category": "lifestyle",
+      "names": [
+        "yundaex.com"
+      ]
+    },
+    {
+      "id": "jt-express",
+      "name": "J&T Express",
+      "zh": "极兔速递",
+      "zhHant": "極兔速遞",
+      "category": "lifestyle",
+      "names": [
+        "jtexpress.com",
+        "jtexpress.com.cn"
+      ]
+    },
+    {
+      "id": "deppon",
+      "name": "Deppon",
+      "zh": "德邦快递",
+      "zhHant": "德邦快遞",
+      "category": "lifestyle",
+      "names": [
+        "deppon.com"
+      ]
+    },
+    {
+      "id": "fedex",
+      "name": "FedEx",
+      "zh": "联邦快递",
+      "zhHant": "聯邦快遞",
+      "category": "lifestyle",
+      "names": [
+        "fedex.com"
+      ]
+    },
+    {
+      "id": "ups",
+      "name": "UPS",
+      "zh": "联合包裹",
+      "zhHant": "聯合包裹",
+      "category": "lifestyle",
+      "names": [
+        "ups.com"
+      ]
+    },
+    {
+      "id": "dhl",
+      "name": "DHL",
+      "zh": "敦豪",
+      "zhHant": "敦豪",
+      "category": "lifestyle",
+      "names": [
+        "dhl.com"
+      ]
+    },
+    {
+      "id": "usps",
+      "name": "USPS",
+      "zh": "美国邮政",
+      "zhHant": "美國郵政",
+      "category": "lifestyle",
+      "names": [
+        "usps.com"
+      ]
+    },
+    {
+      "id": "shansong",
+      "name": "FlashEx",
+      "zh": "闪送",
+      "zhHant": "閃送",
+      "category": "lifestyle",
+      "names": [
+        "ishansong.com"
+      ]
+    },
+    {
+      "id": "three-hk",
+      "name": "3 Hong Kong",
+      "zh": "3香港",
+      "zhHant": "3香港",
+      "category": "lifestyle",
+      "names": [
+        "three.com.hk"
+      ]
+    },
+    {
+      "id": "smartone",
+      "name": "SmarTone",
+      "zh": "数码通",
+      "zhHant": "數碼通",
+      "category": "lifestyle",
+      "names": [
+        "smartone.com"
+      ]
+    },
+    {
+      "id": "hkbn",
+      "name": "HKBN",
+      "zh": "香港宽频",
+      "zhHant": "香港寬頻",
+      "category": "lifestyle",
+      "names": [
+        "hkbn.net"
+      ]
+    },
+    {
+      "id": "airalo",
+      "name": "Airalo",
+      "zh": "Airalo",
+      "zhHant": "Airalo",
+      "category": "lifestyle",
+      "names": [
+        "airalo.com"
+      ]
+    },
+    {
+      "id": "saily",
+      "name": "Saily",
+      "zh": "Saily",
+      "zhHant": "Saily",
+      "category": "lifestyle",
+      "names": [
+        "saily.com"
+      ]
+    },
+    {
+      "id": "holafly",
+      "name": "Holafly",
+      "zh": "Holafly",
+      "zhHant": "Holafly",
+      "category": "lifestyle",
+      "names": [
+        "holafly.com"
+      ]
+    },
+    {
+      "id": "tello",
+      "name": "Tello",
+      "zh": "Tello",
+      "zhHant": "Tello",
+      "category": "lifestyle",
+      "names": [
+        "tello.com"
+      ]
+    },
+    {
+      "id": "china-broadnet",
+      "name": "China Broadnet",
+      "zh": "中国广电",
+      "zhHant": "中國廣電",
+      "category": "lifestyle",
+      "names": [
+        "10099.com.cn"
+      ]
+    },
+    {
+      "id": "hk-electric",
+      "name": "HK Electric",
+      "zh": "港灯",
+      "zhHant": "港燈",
+      "category": "lifestyle",
+      "names": [
+        "hkelectric.com"
+      ]
+    },
+    {
+      "id": "towngas",
+      "name": "Towngas",
+      "zh": "中华煤气",
+      "zhHant": "中華煤氣",
+      "category": "lifestyle",
+      "names": [
+        "towngas.com"
+      ]
+    },
+    {
+      "id": "hk-water",
+      "name": "Water Supplies Department",
+      "zh": "香港水务署",
+      "zhHant": "香港水務署",
+      "category": "lifestyle",
+      "names": [
+        "wsd.gov.hk"
+      ]
+    },
+    {
+      "id": "shenzhen-water",
+      "name": "Shenzhen Water",
+      "zh": "深圳水务",
+      "zhHant": "深圳水務",
+      "category": "lifestyle",
+      "names": [
+        "sz-water.com.cn"
+      ]
+    },
+    {
+      "id": "onewo",
+      "name": "Onewo",
+      "zh": "万物云",
+      "zhHant": "萬物雲",
+      "category": "lifestyle",
+      "names": [
+        "onewo.com"
+      ]
+    },
+    {
+      "id": "country-garden-services",
+      "name": "Country Garden Services",
+      "zh": "碧桂园服务",
+      "zhHant": "碧桂園服務",
+      "category": "lifestyle",
+      "names": [
+        "bgyfw.com"
+      ]
+    },
+    {
+      "id": "poly-property",
+      "name": "Poly Property Services",
+      "zh": "保利物业",
+      "zhHant": "保利物業",
+      "category": "lifestyle",
+      "names": [
+        "polywuye.com"
+      ]
+    },
+    {
+      "id": "cm-property",
+      "name": "China Merchants Property",
+      "zh": "招商积余",
+      "zhHant": "招商積餘",
+      "category": "lifestyle",
+      "names": [
+        "cmpo1914.com"
+      ]
+    },
+    {
+      "id": "china-welfare-lottery",
+      "name": "China Welfare Lottery",
+      "zh": "中国福利彩票",
+      "zhHant": "中國福利彩票",
+      "category": "lifestyle",
+      "names": [
+        "cwl.gov.cn"
+      ]
+    },
+    {
+      "id": "hkjc",
+      "name": "Hong Kong Jockey Club",
+      "zh": "香港赛马会",
+      "zhHant": "香港賽馬會",
+      "category": "lifestyle",
+      "names": [
+        "hkjc.com"
+      ]
+    },
+    {
+      "id": "haodf",
+      "name": "Haodf",
+      "zh": "好大夫在线",
+      "zhHant": "好大夫在線",
+      "category": "lifestyle",
+      "names": [
+        "haodf.com"
+      ]
+    },
+    {
+      "id": "ikang",
+      "name": "iKang",
+      "zh": "爱康国宾",
+      "zhHant": "愛康國賓",
+      "category": "lifestyle",
+      "names": [
+        "ikang.com"
+      ]
+    },
+    {
+      "id": "meinian",
+      "name": "Meinian Health",
+      "zh": "美年大健康",
+      "zhHant": "美年大健康",
+      "category": "lifestyle",
+      "names": [
+        "health-100.cn"
+      ]
+    },
+    {
+      "id": "aier-eye",
+      "name": "Aier Eye Hospital",
+      "zh": "爱尔眼科",
+      "zhHant": "愛爾眼科",
+      "category": "lifestyle",
+      "names": [
+        "aierchina.com"
+      ]
+    },
+    {
+      "id": "huaxia-eye",
+      "name": "Huaxia Eye Hospital",
+      "zh": "华厦眼科",
+      "zhHant": "華廈眼科",
+      "category": "lifestyle"
+    },
+    {
+      "id": "hospital-authority",
+      "name": "Hospital Authority",
+      "zh": "医院管理局",
+      "zhHant": "醫院管理局",
+      "category": "lifestyle",
+      "names": [
+        "ha.org.hk"
+      ]
+    },
+    {
+      "id": "new-oriental",
+      "name": "New Oriental",
+      "zh": "新东方",
+      "zhHant": "新東方",
+      "category": "lifestyle",
+      "names": [
+        "xdf.cn",
+        "neworiental.org"
+      ]
+    },
+    {
+      "id": "xueersi",
+      "name": "Xueersi",
+      "zh": "学而思",
+      "zhHant": "學而思",
+      "category": "lifestyle",
+      "names": [
+        "xueersi.com",
+        "speiyou.com"
+      ]
+    },
+    {
+      "id": "duolingo",
+      "name": "Duolingo",
+      "zh": "多邻国",
+      "zhHant": "多鄰國",
+      "category": "lifestyle",
+      "names": [
+        "duolingo.com",
+        "duolingo.cn"
+      ]
+    },
+    {
+      "id": "coursera",
+      "name": "Coursera",
+      "zh": "Coursera",
+      "zhHant": "Coursera",
+      "category": "lifestyle",
+      "names": [
+        "coursera.org"
+      ]
+    },
+    {
+      "id": "udemy",
+      "name": "Udemy",
+      "zh": "Udemy",
+      "zhHant": "Udemy",
+      "category": "lifestyle",
+      "names": [
+        "udemy.com"
+      ]
+    },
+    {
+      "id": "ielts",
+      "name": "IELTS",
+      "zh": "雅思",
+      "zhHant": "雅思",
+      "category": "lifestyle",
+      "names": [
+        "ielts.org"
+      ]
+    },
+    {
+      "id": "ets",
+      "name": "ETS",
+      "zh": "ETS",
+      "zhHant": "ETS",
+      "category": "lifestyle",
+      "names": [
+        "ets.org"
+      ]
+    },
+    {
+      "id": "daojia",
+      "name": "Tian'e Daojia",
+      "zh": "天鹅到家",
+      "zhHant": "天鵝到家",
+      "category": "lifestyle",
+      "names": [
+        "daojia.com"
+      ]
+    },
+    {
+      "id": "zhuomuniao",
+      "name": "Zhuomuniao",
+      "zh": "啄木鸟维修",
+      "zhHant": "啄木鳥維修",
+      "category": "lifestyle",
+      "names": [
+        "zmn.cn"
+      ]
+    },
+    {
+      "id": "58-tongcheng",
+      "name": "58.com",
+      "zh": "58同城",
+      "zhHant": "58同城",
+      "category": "lifestyle",
+      "names": [
+        "58.com"
+      ]
+    },
+    {
+      "id": "hk-government",
+      "name": "Government of the Hong Kong SAR",
+      "zh": "香港特别行政区政府",
+      "zhHant": "香港特別行政區政府",
+      "category": "lifestyle",
+      "names": [
+        "gov.hk"
+      ]
+    },
+    {
+      "id": "china-tax",
+      "name": "State Taxation Administration",
+      "zh": "国家税务总局",
+      "zhHant": "國家稅務總局",
+      "category": "lifestyle",
+      "names": [
+        "chinatax.gov.cn"
+      ]
+    },
+    {
+      "id": "china-immigration",
+      "name": "National Immigration Administration",
+      "zh": "国家移民管理局",
+      "zhHant": "國家移民管理局",
+      "category": "lifestyle",
+      "names": [
+        "nia.gov.cn"
+      ]
+    },
+    {
+      "id": "vfs-global",
+      "name": "VFS Global",
+      "zh": "威孚仕",
+      "zhHant": "威孚仕",
+      "category": "lifestyle",
+      "names": [
+        "vfsglobal.com",
+        "vfsglobal.cn"
+      ]
+    },
+    {
+      "id": "unicef",
+      "name": "UNICEF",
+      "zh": "联合国儿童基金会",
+      "zhHant": "聯合國兒童基金會",
+      "category": "lifestyle",
+      "names": [
+        "unicef.org",
+        "unicef.cn",
+        "unicef.org.hk"
+      ]
+    },
+    {
+      "id": "msf",
+      "name": "Médecins Sans Frontières",
+      "zh": "无国界医生",
+      "zhHant": "無國界醫生",
+      "category": "lifestyle",
+      "names": [
+        "msf.org",
+        "msf.org.cn",
+        "msf.hk"
+      ]
+    },
+    {
+      "id": "wikimedia",
+      "name": "Wikimedia Foundation",
+      "zh": "维基媒体基金会",
+      "zhHant": "維基媒體基金會",
+      "category": "lifestyle",
+      "names": [
+        "wikimedia.org",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "id": "wendys",
+      "name": "Wendy's",
+      "zh": "温蒂汉堡",
+      "zhHant": "溫蒂漢堡",
+      "category": "lifestyle",
+      "names": [
+        "wendys.com"
+      ]
+    },
+    {
+      "id": "chick-fil-a",
+      "name": "Chick-fil-A",
+      "zh": "福来鸡",
+      "zhHant": "福來雞",
+      "category": "lifestyle",
+      "names": [
+        "chick-fil-a.com"
+      ]
+    },
+    {
+      "id": "panda-express",
+      "name": "Panda Express",
+      "zh": "熊猫快餐",
+      "zhHant": "熊貓快餐",
+      "category": "lifestyle",
+      "names": [
+        "pandaexpress.com"
+      ]
+    },
+    {
+      "id": "raising-canes",
+      "name": "Raising Cane's",
+      "zh": "Raising Cane's",
+      "zhHant": "Raising Cane's",
+      "category": "lifestyle",
+      "names": [
+        "raisingcanes.com"
+      ]
+    },
+    {
+      "id": "jack-in-the-box",
+      "name": "Jack in the Box",
+      "zh": "Jack in the Box",
+      "zhHant": "Jack in the Box",
+      "category": "lifestyle",
+      "names": [
+        "jackinthebox.com"
+      ]
+    },
+    {
+      "id": "dairy-queen",
+      "name": "Dairy Queen",
+      "zh": "冰雪皇后",
+      "zhHant": "冰雪皇后",
+      "category": "lifestyle",
+      "names": [
+        "dairyqueen.com"
+      ]
+    },
+    {
+      "id": "wingstop",
+      "name": "Wingstop",
+      "zh": "Wingstop",
+      "zhHant": "Wingstop",
+      "category": "lifestyle",
+      "names": [
+        "wingstop.com"
+      ]
+    },
+    {
+      "id": "papa-johns",
+      "name": "Papa Johns",
+      "zh": "棒约翰",
+      "zhHant": "棒約翰",
+      "category": "lifestyle",
+      "names": [
+        "papajohns.com"
+      ]
+    },
+    {
+      "id": "little-caesars",
+      "name": "Little Caesars",
+      "zh": "小凯撒",
+      "zhHant": "小凱撒",
+      "category": "lifestyle",
+      "names": [
+        "littlecaesars.com"
+      ]
+    },
+    {
+      "id": "jersey-mikes",
+      "name": "Jersey Mike's",
+      "zh": "Jersey Mike's",
+      "zhHant": "Jersey Mike's",
+      "category": "lifestyle",
+      "names": [
+        "jerseymikes.com"
+      ]
+    },
+    {
+      "id": "panera",
+      "name": "Panera Bread",
+      "zh": "Panera Bread",
+      "zhHant": "Panera Bread",
+      "category": "lifestyle",
+      "names": [
+        "panerabread.com"
+      ]
+    },
+    {
+      "id": "sweetgreen",
+      "name": "Sweetgreen",
+      "zh": "Sweetgreen",
+      "zhHant": "Sweetgreen",
+      "category": "lifestyle",
+      "names": [
+        "sweetgreen.com"
+      ]
+    },
+    {
+      "id": "cava",
+      "name": "CAVA",
+      "zh": "CAVA",
+      "zhHant": "CAVA",
+      "category": "lifestyle",
+      "names": [
+        "cava.com"
+      ]
+    },
+    {
+      "id": "cheesecake-factory",
+      "name": "The Cheesecake Factory",
+      "zh": "芝乐坊餐厅",
+      "zhHant": "芝樂坊餐廳",
+      "category": "lifestyle",
+      "names": [
+        "thecheesecakefactory.com"
+      ]
+    },
+    {
+      "id": "olive-garden",
+      "name": "Olive Garden",
+      "zh": "Olive Garden",
+      "zhHant": "Olive Garden",
+      "category": "lifestyle",
+      "names": [
+        "olivegarden.com"
+      ]
+    },
+    {
+      "id": "texas-roadhouse",
+      "name": "Texas Roadhouse",
+      "zh": "Texas Roadhouse",
+      "zhHant": "Texas Roadhouse",
+      "category": "lifestyle",
+      "names": [
+        "texasroadhouse.com"
+      ]
+    },
+    {
+      "id": "dennys",
+      "name": "Denny's",
+      "zh": "Denny's",
+      "zhHant": "Denny's",
+      "category": "lifestyle",
+      "names": [
+        "dennys.com"
+      ]
+    },
+    {
+      "id": "ihop",
+      "name": "IHOP",
+      "zh": "IHOP",
+      "zhHant": "IHOP",
+      "category": "lifestyle",
+      "names": [
+        "ihop.com"
+      ]
+    },
+    {
+      "id": "dutch-bros",
+      "name": "Dutch Bros",
+      "zh": "Dutch Bros",
+      "zhHant": "Dutch Bros",
+      "category": "lifestyle",
+      "names": [
+        "dutchbros.com"
+      ]
+    },
+    {
+      "id": "krispy-kreme",
+      "name": "Krispy Kreme",
+      "zh": "Krispy Kreme",
+      "zhHant": "Krispy Kreme",
+      "category": "lifestyle",
+      "names": [
+        "krispykreme.com"
+      ]
+    },
+    {
+      "id": "crumbl",
+      "name": "Crumbl",
+      "zh": "Crumbl",
+      "zhHant": "Crumbl",
+      "category": "lifestyle",
+      "names": [
+        "crumblcookies.com"
+      ]
+    },
+    {
+      "id": "sees-candies",
+      "name": "See's Candies",
+      "zh": "时思糖果",
+      "zhHant": "時思糖果",
+      "category": "lifestyle",
+      "names": [
+        "sees.com"
+      ]
+    },
+    {
+      "id": "grubhub",
+      "name": "Grubhub",
+      "zh": "Grubhub",
+      "zhHant": "Grubhub",
+      "category": "lifestyle",
+      "names": [
+        "grubhub.com"
+      ]
+    },
+    {
+      "id": "gopuff",
+      "name": "Gopuff",
+      "zh": "Gopuff",
+      "zhHant": "Gopuff",
+      "category": "lifestyle",
+      "names": [
+        "gopuff.com"
+      ]
+    },
+    {
+      "id": "exxonmobil",
+      "name": "ExxonMobil",
+      "zh": "埃克森美孚",
+      "zhHant": "埃克森美孚",
+      "category": "lifestyle",
+      "names": [
+        "exxon.com",
+        "exxonmobil.com"
+      ]
+    },
+    {
+      "id": "arco",
+      "name": "ARCO",
+      "zh": "ARCO",
+      "zhHant": "ARCO",
+      "category": "lifestyle",
+      "names": [
+        "arco.com"
+      ]
+    },
+    {
+      "id": "76",
+      "name": "76",
+      "zh": "76",
+      "zhHant": "76",
+      "category": "lifestyle",
+      "names": [
+        "76.com"
+      ]
+    },
+    {
+      "id": "speedway",
+      "name": "Speedway",
+      "zh": "Speedway",
+      "zhHant": "Speedway",
+      "category": "lifestyle",
+      "names": [
+        "speedway.com"
+      ]
+    },
+    {
+      "id": "electrify-america",
+      "name": "Electrify America",
+      "zh": "Electrify America",
+      "zhHant": "Electrify America",
+      "category": "lifestyle",
+      "names": [
+        "electrifyamerica.com"
+      ]
+    },
+    {
+      "id": "chargepoint",
+      "name": "ChargePoint",
+      "zh": "ChargePoint",
+      "zhHant": "ChargePoint",
+      "category": "lifestyle",
+      "names": [
+        "chargepoint.com"
+      ]
+    },
+    {
+      "id": "evgo",
+      "name": "EVgo",
+      "zh": "EVgo",
+      "zhHant": "EVgo",
+      "category": "lifestyle",
+      "names": [
+        "evgo.com"
+      ]
+    },
+    {
+      "id": "pge",
+      "name": "PG&E",
+      "zh": "太平洋煤电公司",
+      "zhHant": "太平洋煤電公司",
+      "category": "lifestyle",
+      "names": [
+        "pge.com"
+      ]
+    },
+    {
+      "id": "sce",
+      "name": "Southern California Edison",
+      "zh": "南加州爱迪生公司",
+      "zhHant": "南加州愛迪生公司",
+      "category": "lifestyle",
+      "names": [
+        "sce.com"
+      ]
+    },
+    {
+      "id": "socalgas",
+      "name": "SoCalGas",
+      "zh": "南加州煤气公司",
+      "zhHant": "南加州煤氣公司",
+      "category": "lifestyle",
+      "names": [
+        "socalgas.com"
+      ]
+    },
+    {
+      "id": "con-edison",
+      "name": "Con Edison",
+      "zh": "Con Edison",
+      "zhHant": "Con Edison",
+      "category": "lifestyle",
+      "names": [
+        "coned.com"
+      ]
+    },
+    {
+      "id": "ladwp",
+      "name": "LADWP",
+      "zh": "洛杉矶水电局",
+      "zhHant": "洛杉磯水電局",
+      "category": "lifestyle",
+      "names": [
+        "ladwp.com"
+      ]
+    },
+    {
+      "id": "spectrum",
+      "name": "Spectrum",
+      "zh": "Spectrum",
+      "zhHant": "Spectrum",
+      "category": "lifestyle",
+      "names": [
+        "spectrum.com",
+        "spectrum.net"
+      ]
+    },
+    {
+      "id": "us-mobile",
+      "name": "US Mobile",
+      "zh": "US Mobile",
+      "zhHant": "US Mobile",
+      "category": "lifestyle",
+      "names": [
+        "usmobile.com"
+      ]
+    },
+    {
+      "id": "starlink",
+      "name": "Starlink",
+      "zh": "星链",
+      "zhHant": "星鏈",
+      "category": "lifestyle",
+      "names": [
+        "starlink.com"
+      ]
+    },
+    {
+      "id": "jetblue",
+      "name": "JetBlue",
+      "zh": "捷蓝航空",
+      "zhHant": "捷藍航空",
+      "category": "lifestyle",
+      "names": [
+        "jetblue.com"
+      ]
+    },
+    {
+      "id": "frontier",
+      "name": "Frontier Airlines",
+      "zh": "边疆航空",
+      "zhHant": "邊疆航空",
+      "category": "lifestyle",
+      "names": [
+        "flyfrontier.com"
+      ]
+    },
+    {
+      "id": "kayak",
+      "name": "Kayak",
+      "zh": "Kayak",
+      "zhHant": "Kayak",
+      "category": "lifestyle",
+      "names": [
+        "kayak.com"
+      ]
+    },
+    {
+      "id": "recreation-gov",
+      "name": "Recreation.gov",
+      "zh": "Recreation.gov",
+      "zhHant": "Recreation.gov",
+      "category": "lifestyle",
+      "names": [
+        "recreation.gov"
+      ]
+    },
+    {
+      "id": "wyndham",
+      "name": "Wyndham",
+      "zh": "温德姆",
+      "zhHant": "溫德姆",
+      "category": "lifestyle",
+      "names": [
+        "wyndhamhotels.com"
+      ]
+    },
+    {
+      "id": "choice-hotels",
+      "name": "Choice Hotels",
+      "zh": "精选国际酒店",
+      "zhHant": "精選國際酒店",
+      "category": "lifestyle",
+      "names": [
+        "choicehotels.com"
+      ]
+    },
+    {
+      "id": "best-western",
+      "name": "Best Western",
+      "zh": "最佳西方",
+      "zhHant": "最佳西方",
+      "category": "lifestyle",
+      "names": [
+        "bestwestern.com"
+      ]
+    },
+    {
+      "id": "motel-6",
+      "name": "Motel 6",
+      "zh": "Motel 6",
+      "zhHant": "Motel 6",
+      "category": "lifestyle",
+      "names": [
+        "motel6.com"
+      ]
+    },
+    {
+      "id": "sixt",
+      "name": "SIXT",
+      "zh": "SIXT",
+      "zhHant": "SIXT",
+      "category": "lifestyle",
+      "names": [
+        "sixt.com"
+      ]
+    },
+    {
+      "id": "zipcar",
+      "name": "Zipcar",
+      "zh": "Zipcar",
+      "zhHant": "Zipcar",
+      "category": "lifestyle",
+      "names": [
+        "zipcar.com"
+      ]
+    },
+    {
+      "id": "u-haul",
+      "name": "U-Haul",
+      "zh": "U-Haul",
+      "zhHant": "U-Haul",
+      "category": "lifestyle",
+      "names": [
+        "uhaul.com"
+      ]
+    },
+    {
+      "id": "mta",
+      "name": "MTA",
+      "zh": "大都会运输署",
+      "zhHant": "大都會運輸署",
+      "category": "lifestyle",
+      "names": [
+        "mta.info",
+        "omny.info"
+      ]
+    },
+    {
+      "id": "bart",
+      "name": "BART",
+      "zh": "湾区捷运",
+      "zhHant": "灣區捷運",
+      "category": "lifestyle",
+      "names": [
+        "bart.gov"
+      ]
+    },
+    {
+      "id": "la-metro",
+      "name": "LA Metro",
+      "zh": "洛杉矶地铁",
+      "zhHant": "洛杉磯地鐵",
+      "category": "lifestyle",
+      "names": [
+        "metro.net",
+        "taptogo.net"
+      ]
+    },
+    {
+      "id": "greyhound",
+      "name": "Greyhound",
+      "zh": "灰狗巴士",
+      "zhHant": "灰狗巴士",
+      "category": "lifestyle",
+      "names": [
+        "greyhound.com"
+      ]
+    },
+    {
+      "id": "e-zpass",
+      "name": "E-ZPass",
+      "zh": "E-ZPass",
+      "zhHant": "E-ZPass",
+      "category": "lifestyle",
+      "names": [
+        "e-zpassny.com"
+      ]
+    },
+    {
+      "id": "spothero",
+      "name": "SpotHero",
+      "zh": "SpotHero",
+      "zhHant": "SpotHero",
+      "category": "lifestyle",
+      "names": [
+        "spothero.com"
+      ]
+    },
+    {
+      "id": "parkmobile",
+      "name": "ParkMobile",
+      "zh": "ParkMobile",
+      "zhHant": "ParkMobile",
+      "category": "lifestyle",
+      "names": [
+        "parkmobile.io"
+      ]
+    },
+    {
+      "id": "paybyphone",
+      "name": "PayByPhone",
+      "zh": "PayByPhone",
+      "zhHant": "PayByPhone",
+      "category": "lifestyle",
+      "names": [
+        "paybyphone.com"
+      ]
+    },
+    {
+      "id": "autozone",
+      "name": "AutoZone",
+      "zh": "AutoZone",
+      "zhHant": "AutoZone",
+      "category": "lifestyle",
+      "names": [
+        "autozone.com"
+      ]
+    },
+    {
+      "id": "jiffy-lube",
+      "name": "Jiffy Lube",
+      "zh": "Jiffy Lube",
+      "zhHant": "Jiffy Lube",
+      "category": "lifestyle",
+      "names": [
+        "jiffylube.com"
+      ]
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "zh": "福特",
+      "zhHant": "福特",
+      "category": "lifestyle",
+      "names": [
+        "ford.com",
+        "ford.com.cn"
+      ]
+    },
+    {
+      "id": "rivian",
+      "name": "Rivian",
+      "zh": "Rivian",
+      "zhHant": "Rivian",
+      "category": "lifestyle",
+      "names": [
+        "rivian.com"
+      ]
+    },
+    {
+      "id": "lucid",
+      "name": "Lucid",
+      "zh": "Lucid",
+      "zhHant": "Lucid",
+      "category": "lifestyle",
+      "names": [
+        "lucidmotors.com"
+      ]
+    },
+    {
+      "id": "stubhub",
+      "name": "StubHub",
+      "zh": "StubHub",
+      "zhHant": "StubHub",
+      "category": "lifestyle",
+      "names": [
+        "stubhub.com"
+      ]
+    },
+    {
+      "id": "seatgeek",
+      "name": "SeatGeek",
+      "zh": "SeatGeek",
+      "zhHant": "SeatGeek",
+      "category": "lifestyle",
+      "names": [
+        "seatgeek.com"
+      ]
+    },
+    {
+      "id": "axs",
+      "name": "AXS",
+      "zh": "AXS",
+      "zhHant": "AXS",
+      "category": "lifestyle",
+      "names": [
+        "axs.com"
+      ]
+    },
+    {
+      "id": "eventbrite",
+      "name": "Eventbrite",
+      "zh": "Eventbrite",
+      "zhHant": "Eventbrite",
+      "category": "lifestyle",
+      "names": [
+        "eventbrite.com"
+      ]
+    },
+    {
+      "id": "fandango",
+      "name": "Fandango",
+      "zh": "Fandango",
+      "zhHant": "Fandango",
+      "category": "lifestyle",
+      "names": [
+        "fandango.com"
+      ]
+    },
+    {
+      "id": "regal",
+      "name": "Regal Cinemas",
+      "zh": "Regal Cinemas",
+      "zhHant": "Regal Cinemas",
+      "category": "lifestyle",
+      "names": [
+        "regmovies.com"
+      ]
+    },
+    {
+      "id": "cinemark",
+      "name": "Cinemark",
+      "zh": "Cinemark",
+      "zhHant": "Cinemark",
+      "category": "lifestyle",
+      "names": [
+        "cinemark.com"
+      ]
+    },
+    {
+      "id": "six-flags",
+      "name": "Six Flags",
+      "zh": "六旗",
+      "zhHant": "六旗",
+      "category": "lifestyle",
+      "names": [
+        "sixflags.com"
+      ]
+    },
+    {
+      "id": "seaworld",
+      "name": "SeaWorld",
+      "zh": "海洋世界",
+      "zhHant": "海洋世界",
+      "category": "lifestyle",
+      "names": [
+        "seaworld.com"
+      ]
+    },
+    {
+      "id": "planet-fitness",
+      "name": "Planet Fitness",
+      "zh": "Planet Fitness",
+      "zhHant": "Planet Fitness",
+      "category": "lifestyle",
+      "names": [
+        "planetfitness.com"
+      ]
+    },
+    {
+      "id": "equinox",
+      "name": "Equinox",
+      "zh": "Equinox",
+      "zhHant": "Equinox",
+      "category": "lifestyle",
+      "names": [
+        "equinox.com"
+      ]
+    },
+    {
+      "id": "24-hour-fitness",
+      "name": "24 Hour Fitness",
+      "zh": "24 Hour Fitness",
+      "zhHant": "24 Hour Fitness",
+      "category": "lifestyle",
+      "names": [
+        "24hourfitness.com"
+      ]
+    },
+    {
+      "id": "peloton",
+      "name": "Peloton",
+      "zh": "Peloton",
+      "zhHant": "Peloton",
+      "category": "lifestyle",
+      "names": [
+        "onepeloton.com"
+      ]
+    },
+    {
+      "id": "classpass",
+      "name": "ClassPass",
+      "zh": "ClassPass",
+      "zhHant": "ClassPass",
+      "category": "lifestyle",
+      "names": [
+        "classpass.com"
+      ]
+    },
+    {
+      "id": "kaiser-permanente",
+      "name": "Kaiser Permanente",
+      "zh": "凯萨医疗",
+      "zhHant": "凱薩醫療",
+      "category": "lifestyle",
+      "names": [
+        "kaiserpermanente.org",
+        "kp.org"
+      ]
+    },
+    {
+      "id": "quest-diagnostics",
+      "name": "Quest Diagnostics",
+      "zh": "Quest Diagnostics",
+      "zhHant": "Quest Diagnostics",
+      "category": "lifestyle",
+      "names": [
+        "questdiagnostics.com"
+      ]
+    },
+    {
+      "id": "labcorp",
+      "name": "Labcorp",
+      "zh": "Labcorp",
+      "zhHant": "Labcorp",
+      "category": "lifestyle",
+      "names": [
+        "labcorp.com"
+      ]
+    },
+    {
+      "id": "zocdoc",
+      "name": "Zocdoc",
+      "zh": "Zocdoc",
+      "zhHant": "Zocdoc",
+      "category": "lifestyle",
+      "names": [
+        "zocdoc.com"
+      ]
+    },
+    {
+      "id": "taskrabbit",
+      "name": "Taskrabbit",
+      "zh": "Taskrabbit",
+      "zhHant": "Taskrabbit",
+      "category": "lifestyle",
+      "names": [
+        "taskrabbit.com"
+      ]
+    },
+    {
+      "id": "thumbtack",
+      "name": "Thumbtack",
+      "zh": "Thumbtack",
+      "zhHant": "Thumbtack",
+      "category": "lifestyle",
+      "names": [
+        "thumbtack.com"
+      ]
+    },
+    {
+      "id": "public-storage",
+      "name": "Public Storage",
+      "zh": "Public Storage",
+      "zhHant": "Public Storage",
+      "category": "lifestyle",
+      "names": [
+        "publicstorage.com"
+      ]
+    },
+    {
+      "id": "zillow",
+      "name": "Zillow",
+      "zh": "Zillow",
+      "zhHant": "Zillow",
+      "category": "lifestyle",
+      "names": [
+        "zillow.com"
+      ]
+    },
+    {
+      "id": "apartments-com",
+      "name": "Apartments.com",
+      "zh": "Apartments.com",
+      "zhHant": "Apartments.com",
+      "category": "lifestyle",
+      "names": [
+        "apartments.com"
+      ]
+    },
+    {
+      "id": "college-board",
+      "name": "College Board",
+      "zh": "美国大学理事会",
+      "zhHant": "美國大學理事會",
+      "category": "lifestyle",
+      "names": [
+        "collegeboard.org"
+      ]
+    },
+    {
+      "id": "irs",
+      "name": "Internal Revenue Service",
+      "zh": "美国国税局",
+      "zhHant": "美國國稅局",
+      "category": "lifestyle",
+      "names": [
+        "irs.gov"
+      ]
+    },
+    {
+      "id": "uscis",
+      "name": "USCIS",
+      "zh": "美国公民及移民服务局",
+      "zhHant": "美國公民及移民服務局",
+      "category": "lifestyle",
+      "names": [
+        "uscis.gov"
+      ]
+    },
+    {
+      "id": "us-state-department",
+      "name": "U.S. Department of State",
+      "zh": "美国国务院",
+      "zhHant": "美國國務院",
+      "category": "lifestyle",
+      "names": [
+        "state.gov"
+      ]
+    },
+    {
+      "id": "california-dmv",
+      "name": "California DMV",
+      "zh": "加州车辆管理局",
+      "zhHant": "加州車輛管理局",
+      "category": "lifestyle",
+      "names": [
+        "dmv.ca.gov"
       ]
     }
   ]

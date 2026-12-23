@@ -83,16 +83,6 @@
       ]
     },
     {
-      "id": "safeway",
-      "name": "Safeway",
-      "zh": "西夫韦",
-      "zhHant": "西夫韋",
-      "category": "shopping",
-      "names": [
-        "safeway.com"
-      ]
-    },
-    {
       "id": "trader-joes",
       "name": "Trader Joe's",
       "zh": "Trader Joe's",
@@ -165,13 +155,6 @@
       ]
     },
     {
-      "id": "ole",
-      "name": "Ole'",
-      "zh": "Ole'",
-      "zhHant": "Ole'",
-      "category": "shopping"
-    },
-    {
       "id": "don-don-donki",
       "name": "Don Don Donki",
       "zh": "Don Don Donki",
@@ -199,6 +182,2141 @@
       "category": "shopping",
       "names": [
         "rainbow.cn"
+      ]
+    },
+    {
+      "id": "sasa",
+      "name": "Sa Sa",
+      "zh": "莎莎",
+      "zhHant": "莎莎",
+      "category": "shopping",
+      "names": [
+        "sasa.com",
+        "sasa.com.hk"
+      ]
+    },
+    {
+      "id": "bonjour",
+      "name": "Bonjour",
+      "zh": "卓悦",
+      "zhHant": "卓悅",
+      "category": "shopping",
+      "names": [
+        "bonjourhk.com"
+      ]
+    },
+    {
+      "id": "sephora",
+      "name": "Sephora",
+      "zh": "丝芙兰",
+      "zhHant": "絲芙蘭",
+      "category": "shopping",
+      "names": [
+        "sephora.com",
+        "sephora.cn",
+        "sephora.hk"
+      ]
+    },
+    {
+      "id": "olive-young",
+      "name": "Olive Young",
+      "zh": "Olive Young",
+      "zhHant": "Olive Young",
+      "category": "shopping",
+      "names": [
+        "oliveyoung.co.kr",
+        "oliveyoung.com"
+      ]
+    },
+    {
+      "id": "matsumoto-kiyoshi",
+      "name": "Matsumoto Kiyoshi",
+      "zh": "松本清",
+      "zhHant": "松本清",
+      "category": "shopping",
+      "names": [
+        "matsukiyo.co.jp"
+      ]
+    },
+    {
+      "id": "ulta-beauty",
+      "name": "Ulta Beauty",
+      "zh": "Ulta Beauty",
+      "zhHant": "Ulta Beauty",
+      "category": "shopping",
+      "names": [
+        "ulta.com"
+      ]
+    },
+    {
+      "id": "the-body-shop",
+      "name": "The Body Shop",
+      "zh": "美体小铺",
+      "zhHant": "美體小舖",
+      "category": "shopping",
+      "names": [
+        "thebodyshop.com"
+      ]
+    },
+    {
+      "id": "boots",
+      "name": "Boots",
+      "zh": "Boots",
+      "zhHant": "Boots",
+      "category": "shopping",
+      "names": [
+        "boots.com",
+        "boots.co.th"
+      ]
+    },
+    {
+      "id": "harmay",
+      "name": "HARMAY",
+      "zh": "话梅",
+      "zhHant": "話梅",
+      "category": "shopping",
+      "names": [
+        "harmay.com"
+      ]
+    },
+    {
+      "id": "lush",
+      "name": "Lush",
+      "zh": "岚舒",
+      "zhHant": "嵐舒",
+      "category": "shopping",
+      "names": [
+        "lush.com"
+      ]
+    },
+    {
+      "id": "aesop",
+      "name": "Aesop",
+      "zh": "伊索",
+      "zhHant": "伊索",
+      "category": "shopping",
+      "names": [
+        "aesop.com"
+      ]
+    },
+    {
+      "id": "dashenlin",
+      "name": "Dashenlin",
+      "zh": "大参林",
+      "zhHant": "大參林",
+      "category": "shopping",
+      "names": [
+        "dslyy.com"
+      ]
+    },
+    {
+      "id": "laobaixing",
+      "name": "LBX Pharmacy",
+      "zh": "老百姓大药房",
+      "zhHant": "老百姓大藥房",
+      "category": "shopping",
+      "names": [
+        "lbxdrugs.com"
+      ]
+    },
+    {
+      "id": "yifeng",
+      "name": "Yifeng Pharmacy",
+      "zh": "益丰大药房",
+      "zhHant": "益豐大藥房",
+      "category": "shopping",
+      "names": [
+        "yfdyf.cn"
+      ]
+    },
+    {
+      "id": "yixintang",
+      "name": "Yixintang",
+      "zh": "一心堂",
+      "zhHant": "一心堂",
+      "category": "shopping"
+    },
+    {
+      "id": "nepstar",
+      "name": "Nepstar",
+      "zh": "海王星辰",
+      "zhHant": "海王星辰",
+      "category": "shopping",
+      "names": [
+        "nepstar.cn"
+      ]
+    },
+    {
+      "id": "cvs",
+      "name": "CVS Pharmacy",
+      "zh": "CVS Pharmacy",
+      "zhHant": "CVS Pharmacy",
+      "category": "shopping",
+      "names": [
+        "cvs.com"
+      ]
+    },
+    {
+      "id": "walgreens",
+      "name": "Walgreens",
+      "zh": "Walgreens",
+      "zhHant": "Walgreens",
+      "category": "shopping",
+      "names": [
+        "walgreens.com"
+      ]
+    },
+    {
+      "id": "dingdang",
+      "name": "Dingdang Health",
+      "zh": "叮当快药",
+      "zhHant": "叮噹快藥",
+      "category": "shopping",
+      "names": [
+        "ddky.com"
+      ]
+    },
+    {
+      "id": "zara",
+      "name": "Zara",
+      "zh": "Zara",
+      "zhHant": "Zara",
+      "category": "shopping",
+      "names": [
+        "zara.com",
+        "zara.cn"
+      ]
+    },
+    {
+      "id": "hm",
+      "name": "H&M",
+      "zh": "H&M",
+      "zhHant": "H&M",
+      "category": "shopping",
+      "names": [
+        "hm.com",
+        "hm.com.cn"
+      ]
+    },
+    {
+      "id": "lululemon",
+      "name": "lululemon",
+      "zh": "lululemon",
+      "zhHant": "lululemon",
+      "category": "shopping",
+      "names": [
+        "lululemon.com",
+        "lululemon.cn",
+        "lululemon.com.hk"
+      ]
+    },
+    {
+      "id": "nike",
+      "name": "Nike",
+      "zh": "耐克",
+      "zhHant": "耐克",
+      "category": "shopping",
+      "names": [
+        "nike.com",
+        "nike.com.cn"
+      ]
+    },
+    {
+      "id": "adidas",
+      "name": "adidas",
+      "zh": "阿迪达斯",
+      "zhHant": "阿迪達斯",
+      "category": "shopping",
+      "names": [
+        "adidas.com",
+        "adidas.com.cn",
+        "adidas.com.hk"
+      ]
+    },
+    {
+      "id": "new-balance",
+      "name": "New Balance",
+      "zh": "新百伦",
+      "zhHant": "新百倫",
+      "category": "shopping",
+      "names": [
+        "newbalance.com",
+        "newbalance.com.cn"
+      ]
+    },
+    {
+      "id": "puma",
+      "name": "Puma",
+      "zh": "彪马",
+      "zhHant": "彪馬",
+      "category": "shopping",
+      "names": [
+        "puma.com"
+      ]
+    },
+    {
+      "id": "li-ning",
+      "name": "Li-Ning",
+      "zh": "李宁",
+      "zhHant": "李寧",
+      "category": "shopping",
+      "names": [
+        "lining.com"
+      ]
+    },
+    {
+      "id": "anta",
+      "name": "Anta",
+      "zh": "安踏",
+      "zhHant": "安踏",
+      "category": "shopping",
+      "names": [
+        "anta.com",
+        "anta.cn"
+      ]
+    },
+    {
+      "id": "the-north-face",
+      "name": "The North Face",
+      "zh": "北面",
+      "zhHant": "北面",
+      "category": "shopping",
+      "names": [
+        "thenorthface.com",
+        "thenorthface.com.cn",
+        "thenorthface.com.hk"
+      ]
+    },
+    {
+      "id": "arcteryx",
+      "name": "Arc'teryx",
+      "zh": "始祖鸟",
+      "zhHant": "始祖鳥",
+      "category": "shopping",
+      "names": [
+        "arcteryx.com",
+        "arcteryx.com.cn"
+      ]
+    },
+    {
+      "id": "patagonia",
+      "name": "Patagonia",
+      "zh": "巴塔哥尼亚",
+      "zhHant": "巴塔哥尼亞",
+      "category": "shopping",
+      "names": [
+        "patagonia.com"
+      ]
+    },
+    {
+      "id": "levis",
+      "name": "Levi's",
+      "zh": "李维斯",
+      "zhHant": "李維斯",
+      "category": "shopping",
+      "names": [
+        "levi.com",
+        "levi.com.cn"
+      ]
+    },
+    {
+      "id": "supreme",
+      "name": "Supreme",
+      "zh": "Supreme",
+      "zhHant": "Supreme",
+      "category": "shopping",
+      "names": [
+        "supreme.com",
+        "supremenewyork.com"
+      ]
+    },
+    {
+      "id": "i-t",
+      "name": "I.T",
+      "zh": "I.T",
+      "zhHant": "I.T",
+      "category": "shopping",
+      "names": [
+        "ithk.com"
+      ]
+    },
+    {
+      "id": "hbx",
+      "name": "HBX",
+      "zh": "HBX",
+      "zhHant": "HBX",
+      "category": "shopping",
+      "names": [
+        "hbx.com"
+      ]
+    },
+    {
+      "id": "bananain",
+      "name": "Bananain",
+      "zh": "蕉内",
+      "zhHant": "蕉內",
+      "category": "shopping",
+      "names": [
+        "bananain.com"
+      ]
+    },
+    {
+      "id": "ubras",
+      "name": "Ubras",
+      "zh": "Ubras",
+      "zhHant": "Ubras",
+      "category": "shopping"
+    },
+    {
+      "id": "neiwai",
+      "name": "NEIWAI",
+      "zh": "内外",
+      "zhHant": "內外",
+      "category": "shopping",
+      "names": [
+        "neiwai.com"
+      ]
+    },
+    {
+      "id": "crocs",
+      "name": "Crocs",
+      "zh": "卡骆驰",
+      "zhHant": "卡駱馳",
+      "category": "shopping",
+      "names": [
+        "crocs.com",
+        "crocs.com.cn"
+      ]
+    },
+    {
+      "id": "skechers",
+      "name": "Skechers",
+      "zh": "斯凯奇",
+      "zhHant": "斯凱奇",
+      "category": "shopping",
+      "names": [
+        "skechers.com",
+        "skechers.cn"
+      ]
+    },
+    {
+      "id": "semir",
+      "name": "Semir",
+      "zh": "森马",
+      "zhHant": "森馬",
+      "category": "shopping",
+      "names": [
+        "semir.com"
+      ]
+    },
+    {
+      "id": "hla",
+      "name": "HLA",
+      "zh": "海澜之家",
+      "zhHant": "海瀾之家",
+      "category": "shopping",
+      "names": [
+        "hla.com"
+      ]
+    },
+    {
+      "id": "giordano",
+      "name": "Giordano",
+      "zh": "佐丹奴",
+      "zhHant": "佐丹奴",
+      "category": "shopping",
+      "names": [
+        "giordano.com"
+      ]
+    },
+    {
+      "id": "bosideng",
+      "name": "Bosideng",
+      "zh": "波司登",
+      "zhHant": "波司登",
+      "category": "shopping",
+      "names": [
+        "bosideng.com"
+      ]
+    },
+    {
+      "id": "brandy-melville",
+      "name": "Brandy Melville",
+      "zh": "Brandy Melville",
+      "zhHant": "Brandy Melville",
+      "category": "shopping",
+      "names": [
+        "brandymelville.com"
+      ]
+    },
+    {
+      "id": "ralph-lauren",
+      "name": "Ralph Lauren",
+      "zh": "拉夫劳伦",
+      "zhHant": "拉夫勞倫",
+      "category": "shopping",
+      "names": [
+        "ralphlauren.com",
+        "ralphlauren.cn"
+      ]
+    },
+    {
+      "id": "louis-vuitton",
+      "name": "Louis Vuitton",
+      "zh": "路易威登",
+      "zhHant": "路易威登",
+      "category": "shopping",
+      "names": [
+        "louisvuitton.com",
+        "louisvuitton.cn"
+      ]
+    },
+    {
+      "id": "gucci",
+      "name": "Gucci",
+      "zh": "古驰",
+      "zhHant": "古馳",
+      "category": "shopping",
+      "names": [
+        "gucci.com",
+        "gucci.cn"
+      ]
+    },
+    {
+      "id": "hermes",
+      "name": "Hermès",
+      "zh": "爱马仕",
+      "zhHant": "愛馬仕",
+      "category": "shopping",
+      "names": [
+        "hermes.com",
+        "hermes.cn"
+      ]
+    },
+    {
+      "id": "chanel",
+      "name": "Chanel",
+      "zh": "香奈儿",
+      "zhHant": "香奈兒",
+      "category": "shopping",
+      "names": [
+        "chanel.com",
+        "chanel.cn"
+      ]
+    },
+    {
+      "id": "coach",
+      "name": "Coach",
+      "zh": "蔻驰",
+      "zhHant": "蔻馳",
+      "category": "shopping",
+      "names": [
+        "coach.com"
+      ]
+    },
+    {
+      "id": "mujosh",
+      "name": "MUJOSH",
+      "zh": "木九十",
+      "zhHant": "木九十",
+      "category": "shopping",
+      "names": [
+        "mujosh.com"
+      ]
+    },
+    {
+      "id": "jins",
+      "name": "JINS",
+      "zh": "睛姿",
+      "zhHant": "睛姿",
+      "category": "shopping",
+      "names": [
+        "jins.com",
+        "jins.com.cn"
+      ]
+    },
+    {
+      "id": "2nd-street",
+      "name": "2nd STREET",
+      "zh": "2nd STREET",
+      "zhHant": "2nd STREET",
+      "category": "shopping",
+      "names": [
+        "2ndstreet.jp"
+      ]
+    },
+    {
+      "id": "abc-mart",
+      "name": "ABC-MART",
+      "zh": "ABC-MART",
+      "zhHant": "ABC-MART",
+      "category": "shopping",
+      "names": [
+        "abc-mart.net"
+      ]
+    },
+    {
+      "id": "chow-tai-fook",
+      "name": "Chow Tai Fook",
+      "zh": "周大福",
+      "zhHant": "周大福",
+      "category": "shopping",
+      "names": [
+        "ctf.com.cn",
+        "chowtaifook.com"
+      ]
+    },
+    {
+      "id": "chow-sang-sang",
+      "name": "Chow Sang Sang",
+      "zh": "周生生",
+      "zhHant": "周生生",
+      "category": "shopping",
+      "names": [
+        "chowsangsang.com"
+      ]
+    },
+    {
+      "id": "luk-fook",
+      "name": "Luk Fook",
+      "zh": "六福珠宝",
+      "zhHant": "六福珠寶",
+      "category": "shopping",
+      "names": [
+        "lukfook.com"
+      ]
+    },
+    {
+      "id": "lao-feng-xiang",
+      "name": "Lao Feng Xiang",
+      "zh": "老凤祥",
+      "zhHant": "老鳳祥",
+      "category": "shopping",
+      "names": [
+        "laofengxiang.com"
+      ]
+    },
+    {
+      "id": "pandora",
+      "name": "Pandora",
+      "zh": "潘多拉",
+      "zhHant": "潘多拉",
+      "category": "shopping",
+      "names": [
+        "pandora.net"
+      ]
+    },
+    {
+      "id": "tiffany",
+      "name": "Tiffany & Co.",
+      "zh": "蒂芙尼",
+      "zhHant": "蒂芙尼",
+      "category": "shopping",
+      "names": [
+        "tiffany.com",
+        "tiffany.cn"
+      ]
+    },
+    {
+      "id": "cartier",
+      "name": "Cartier",
+      "zh": "卡地亚",
+      "zhHant": "卡地亞",
+      "category": "shopping",
+      "names": [
+        "cartier.com",
+        "cartier.cn"
+      ]
+    },
+    {
+      "id": "swatch",
+      "name": "Swatch",
+      "zh": "斯沃琪",
+      "zhHant": "斯沃琪",
+      "category": "shopping",
+      "names": [
+        "swatch.com",
+        "swatch.cn"
+      ]
+    },
+    {
+      "id": "decathlon",
+      "name": "Decathlon",
+      "zh": "迪卡侬",
+      "zhHant": "迪卡儂",
+      "category": "shopping",
+      "names": [
+        "decathlon.com",
+        "decathlon.com.cn",
+        "decathlon.com.hk"
+      ]
+    },
+    {
+      "id": "rei",
+      "name": "REI",
+      "zh": "REI",
+      "zhHant": "REI",
+      "category": "shopping",
+      "names": [
+        "rei.com"
+      ]
+    },
+    {
+      "id": "naturehike",
+      "name": "Naturehike",
+      "zh": "挪客",
+      "zhHant": "挪客",
+      "category": "shopping",
+      "names": [
+        "naturehike.com"
+      ]
+    },
+    {
+      "id": "qiandama",
+      "name": "Qiandama",
+      "zh": "钱大妈",
+      "zhHant": "錢大媽",
+      "category": "shopping",
+      "names": [
+        "qdama.cn"
+      ]
+    },
+    {
+      "id": "pagoda",
+      "name": "Pagoda",
+      "zh": "百果园",
+      "zhHant": "百果園",
+      "category": "shopping",
+      "names": [
+        "pagoda.com.cn"
+      ]
+    },
+    {
+      "id": "dingdong-maicai",
+      "name": "Dingdong",
+      "zh": "叮咚买菜",
+      "zhHant": "叮咚買菜",
+      "category": "shopping",
+      "names": [
+        "100.me"
+      ]
+    },
+    {
+      "id": "citysuper",
+      "name": "city'super",
+      "zh": "city'super",
+      "zhHant": "city'super",
+      "category": "shopping",
+      "names": [
+        "citysuper.com.hk"
+      ]
+    },
+    {
+      "id": "aeon",
+      "name": "AEON",
+      "zh": "永旺",
+      "zhHant": "永旺",
+      "category": "shopping",
+      "names": [
+        "aeonstores.com.hk",
+        "aeon.info",
+        "aeonchina.com.cn"
+      ]
+    },
+    {
+      "id": "yonghui",
+      "name": "Yonghui",
+      "zh": "永辉超市",
+      "zhHant": "永輝超市",
+      "category": "shopping",
+      "names": [
+        "yonghui.com.cn"
+      ]
+    },
+    {
+      "id": "rt-mart",
+      "name": "RT-Mart",
+      "zh": "大润发",
+      "zhHant": "大潤發",
+      "category": "shopping",
+      "names": [
+        "rt-mart.com.cn"
+      ]
+    },
+    {
+      "id": "bhg",
+      "name": "BHG Marketplace",
+      "zh": "华联超市",
+      "zhHant": "華聯超市",
+      "category": "shopping"
+    },
+    {
+      "id": "costco",
+      "name": "Costco",
+      "zh": "开市客",
+      "zhHant": "好市多",
+      "category": "shopping",
+      "names": [
+        "costco.com",
+        "costco.com.cn",
+        "costco.com.tw"
+      ]
+    },
+    {
+      "id": "aldi",
+      "name": "ALDI",
+      "zh": "奥乐齐",
+      "zhHant": "奧樂齊",
+      "category": "shopping",
+      "names": [
+        "aldi.com",
+        "aldi.us",
+        "aldi.cn"
+      ]
+    },
+    {
+      "id": "pangdonglai",
+      "name": "Pangdonglai",
+      "zh": "胖东来",
+      "zhHant": "胖東來",
+      "category": "shopping",
+      "names": [
+        "azpdl.com"
+      ]
+    },
+    {
+      "id": "hotmaxx",
+      "name": "HotMaxx",
+      "zh": "好特卖",
+      "zhHant": "好特賣",
+      "category": "shopping",
+      "names": [
+        "hotmaxx.cn"
+      ]
+    },
+    {
+      "id": "99-ranch",
+      "name": "99 Ranch Market",
+      "zh": "大华超级市场",
+      "zhHant": "大華超級市場",
+      "category": "shopping",
+      "names": [
+        "99ranch.com"
+      ]
+    },
+    {
+      "id": "erewhon",
+      "name": "Erewhon",
+      "zh": "Erewhon",
+      "zhHant": "Erewhon",
+      "category": "shopping",
+      "names": [
+        "erewhon.com"
+      ]
+    },
+    {
+      "id": "hmart",
+      "name": "H Mart",
+      "zh": "H Mart",
+      "zhHant": "H Mart",
+      "category": "shopping",
+      "names": [
+        "hmart.com"
+      ]
+    },
+    {
+      "id": "big-c",
+      "name": "Big C",
+      "zh": "Big C",
+      "zhHant": "Big C",
+      "category": "shopping",
+      "names": [
+        "bigc.co.th"
+      ]
+    },
+    {
+      "id": "cold-storage",
+      "name": "Cold Storage",
+      "zh": "Cold Storage",
+      "zhHant": "Cold Storage",
+      "category": "shopping",
+      "names": [
+        "coldstorage.com.sg"
+      ]
+    },
+    {
+      "id": "fairprice",
+      "name": "NTUC FairPrice",
+      "zh": "职总平价合作社",
+      "zhHant": "職總平價合作社",
+      "category": "shopping",
+      "names": [
+        "fairprice.com.sg"
+      ]
+    },
+    {
+      "id": "emart",
+      "name": "Emart",
+      "zh": "易买得",
+      "zhHant": "易買得",
+      "category": "shopping",
+      "names": [
+        "emart.com"
+      ]
+    },
+    {
+      "id": "hktvmall",
+      "name": "HKTVmall",
+      "zh": "HKTVmall",
+      "zhHant": "HKTVmall",
+      "category": "shopping",
+      "names": [
+        "hktvmall.com"
+      ]
+    },
+    {
+      "id": "759-store",
+      "name": "759 STORE",
+      "zh": "759阿信屋",
+      "zhHant": "759阿信屋",
+      "category": "shopping",
+      "names": [
+        "759store.com"
+      ]
+    },
+    {
+      "id": "ministop",
+      "name": "Ministop",
+      "zh": "迷你岛",
+      "zhHant": "迷你島",
+      "category": "shopping",
+      "names": [
+        "ministop.co.jp"
+      ]
+    },
+    {
+      "id": "tianfu",
+      "name": "Tianfu",
+      "zh": "天福便利店",
+      "zhHant": "天福便利店",
+      "category": "shopping"
+    },
+    {
+      "id": "easy-joy",
+      "name": "Easy Joy",
+      "zh": "易捷",
+      "zhHant": "易捷",
+      "category": "shopping"
+    },
+    {
+      "id": "bianlifeng",
+      "name": "Bianlifeng",
+      "zh": "便利蜂",
+      "zhHant": "便利蜂",
+      "category": "shopping",
+      "names": [
+        "bianlifeng.com"
+      ]
+    },
+    {
+      "id": "cdf",
+      "name": "China Duty Free",
+      "zh": "中国中免",
+      "zhHant": "中國中免",
+      "category": "shopping",
+      "names": [
+        "cdfgsanya.com",
+        "ctg.cn"
+      ]
+    },
+    {
+      "id": "dfs",
+      "name": "DFS",
+      "zh": "DFS",
+      "zhHant": "DFS",
+      "category": "shopping",
+      "names": [
+        "dfs.com"
+      ]
+    },
+    {
+      "id": "hyundai-duty-free",
+      "name": "Hyundai Duty Free",
+      "zh": "现代百货免税店",
+      "zhHant": "現代百貨免稅店",
+      "category": "shopping",
+      "names": [
+        "hddfs.com"
+      ]
+    },
+    {
+      "id": "shilla-duty-free",
+      "name": "Shilla Duty Free",
+      "zh": "新罗免税店",
+      "zhHant": "新羅免稅店",
+      "category": "shopping",
+      "names": [
+        "shilladfs.com"
+      ]
+    },
+    {
+      "id": "szdf",
+      "name": "Shenzhen Duty Free",
+      "zh": "深圳免税",
+      "zhHant": "深圳免稅",
+      "category": "shopping"
+    },
+    {
+      "id": "king-power",
+      "name": "King Power",
+      "zh": "王权免税",
+      "zhHant": "王權免稅",
+      "category": "shopping",
+      "names": [
+        "kingpower.com"
+      ]
+    },
+    {
+      "id": "kkv",
+      "name": "KKV",
+      "zh": "KKV",
+      "zhHant": "KKV",
+      "category": "shopping",
+      "names": [
+        "kkgroup.cn"
+      ]
+    },
+    {
+      "id": "oce",
+      "name": "OCE",
+      "zh": "OCE",
+      "zhHant": "OCE",
+      "category": "shopping"
+    },
+    {
+      "id": "daiso",
+      "name": "Daiso",
+      "zh": "大创",
+      "zhHant": "大創",
+      "category": "shopping",
+      "names": [
+        "daisoglobal.com",
+        "daiso-sangyo.co.jp"
+      ]
+    },
+    {
+      "id": "nitori",
+      "name": "Nitori",
+      "zh": "宜得利",
+      "zhHant": "宜得利",
+      "category": "shopping",
+      "names": [
+        "nitori.co.jp",
+        "nitori-net.jp",
+        "nitori.com.hk"
+      ]
+    },
+    {
+      "id": "japan-home",
+      "name": "Japan Home Centre",
+      "zh": "日本城",
+      "zhHant": "日本城",
+      "category": "shopping",
+      "names": [
+        "japanhome.com.hk"
+      ]
+    },
+    {
+      "id": "dyson",
+      "name": "Dyson",
+      "zh": "戴森",
+      "zhHant": "戴森",
+      "category": "shopping",
+      "names": [
+        "dyson.com",
+        "dyson.cn",
+        "dyson.hk"
+      ]
+    },
+    {
+      "id": "midea",
+      "name": "Midea",
+      "zh": "美的",
+      "zhHant": "美的",
+      "category": "shopping",
+      "names": [
+        "midea.com",
+        "midea.cn"
+      ]
+    },
+    {
+      "id": "haier",
+      "name": "Haier",
+      "zh": "海尔",
+      "zhHant": "海爾",
+      "category": "shopping",
+      "names": [
+        "haier.com"
+      ]
+    },
+    {
+      "id": "gree",
+      "name": "Gree",
+      "zh": "格力",
+      "zhHant": "格力",
+      "category": "shopping",
+      "names": [
+        "gree.com"
+      ]
+    },
+    {
+      "id": "suning",
+      "name": "Suning",
+      "zh": "苏宁易购",
+      "zhHant": "蘇寧易購",
+      "category": "shopping",
+      "names": [
+        "suning.com"
+      ]
+    },
+    {
+      "id": "broadway-hk",
+      "name": "Broadway",
+      "zh": "百老汇",
+      "zhHant": "百老滙",
+      "category": "shopping",
+      "names": [
+        "ibroadway.com.hk",
+        "broadwaylifestyle.com"
+      ]
+    },
+    {
+      "id": "loctek",
+      "name": "Loctek",
+      "zh": "乐歌",
+      "zhHant": "樂歌",
+      "category": "shopping",
+      "names": [
+        "loctek.com"
+      ]
+    },
+    {
+      "id": "samsung",
+      "name": "Samsung",
+      "zh": "三星",
+      "zhHant": "三星",
+      "category": "shopping",
+      "names": [
+        "samsung.com",
+        "samsung.com.cn"
+      ]
+    },
+    {
+      "id": "oppo",
+      "name": "OPPO",
+      "zh": "OPPO",
+      "zhHant": "OPPO",
+      "category": "shopping",
+      "names": [
+        "oppo.com"
+      ]
+    },
+    {
+      "id": "vivo",
+      "name": "vivo",
+      "zh": "vivo",
+      "zhHant": "vivo",
+      "category": "shopping",
+      "names": [
+        "vivo.com",
+        "vivo.com.cn"
+      ]
+    },
+    {
+      "id": "oneplus",
+      "name": "OnePlus",
+      "zh": "一加",
+      "zhHant": "一加",
+      "category": "shopping",
+      "names": [
+        "oneplus.com"
+      ]
+    },
+    {
+      "id": "dji",
+      "name": "DJI",
+      "zh": "大疆",
+      "zhHant": "大疆",
+      "category": "shopping",
+      "names": [
+        "dji.com"
+      ]
+    },
+    {
+      "id": "insta360",
+      "name": "Insta360",
+      "zh": "影石",
+      "zhHant": "影石",
+      "category": "shopping",
+      "names": [
+        "insta360.com"
+      ]
+    },
+    {
+      "id": "anker",
+      "name": "Anker",
+      "zh": "安克",
+      "zhHant": "安克",
+      "category": "shopping",
+      "names": [
+        "anker.com",
+        "anker.com.cn"
+      ]
+    },
+    {
+      "id": "ugreen",
+      "name": "UGREEN",
+      "zh": "绿联",
+      "zhHant": "綠聯",
+      "category": "shopping",
+      "names": [
+        "ugreen.com",
+        "lulian.cn"
+      ]
+    },
+    {
+      "id": "cuktech",
+      "name": "CUKTECH",
+      "zh": "酷态科",
+      "zhHant": "酷態科",
+      "category": "shopping",
+      "names": [
+        "cuktech.com"
+      ]
+    },
+    {
+      "id": "belkin",
+      "name": "Belkin",
+      "zh": "贝尔金",
+      "zhHant": "貝爾金",
+      "category": "shopping",
+      "names": [
+        "belkin.com"
+      ]
+    },
+    {
+      "id": "momax",
+      "name": "Momax",
+      "zh": "摩米士",
+      "zhHant": "摩米士",
+      "category": "shopping",
+      "names": [
+        "momax.net"
+      ]
+    },
+    {
+      "id": "logitech",
+      "name": "Logitech",
+      "zh": "罗技",
+      "zhHant": "羅技",
+      "category": "shopping",
+      "names": [
+        "logitech.com",
+        "logitech.com.cn"
+      ]
+    },
+    {
+      "id": "sony",
+      "name": "Sony",
+      "zh": "索尼",
+      "zhHant": "索尼",
+      "category": "shopping",
+      "names": [
+        "sony.com",
+        "sony.com.cn",
+        "sony.com.hk"
+      ]
+    },
+    {
+      "id": "lenovo",
+      "name": "Lenovo",
+      "zh": "联想",
+      "zhHant": "聯想",
+      "category": "shopping",
+      "names": [
+        "lenovo.com",
+        "lenovo.com.cn"
+      ]
+    },
+    {
+      "id": "dell",
+      "name": "Dell",
+      "zh": "戴尔",
+      "zhHant": "戴爾",
+      "category": "shopping",
+      "names": [
+        "dell.com"
+      ]
+    },
+    {
+      "id": "bose",
+      "name": "Bose",
+      "zh": "博士",
+      "zhHant": "博士",
+      "category": "shopping",
+      "names": [
+        "bose.com",
+        "bose.cn"
+      ]
+    },
+    {
+      "id": "garmin",
+      "name": "Garmin",
+      "zh": "佳明",
+      "zhHant": "佳明",
+      "category": "shopping",
+      "names": [
+        "garmin.com",
+        "garmin.com.cn"
+      ]
+    },
+    {
+      "id": "best-buy",
+      "name": "Best Buy",
+      "zh": "百思买",
+      "zhHant": "百思買",
+      "category": "shopping",
+      "names": [
+        "bestbuy.com"
+      ]
+    },
+    {
+      "id": "yodobashi",
+      "name": "Yodobashi Camera",
+      "zh": "友都八喜",
+      "zhHant": "友都八喜",
+      "category": "shopping",
+      "names": [
+        "yodobashi.com"
+      ]
+    },
+    {
+      "id": "bic-camera",
+      "name": "Bic Camera",
+      "zh": "必酷",
+      "zhHant": "必酷",
+      "category": "shopping",
+      "names": [
+        "biccamera.com"
+      ]
+    },
+    {
+      "id": "pop-mart",
+      "name": "POP MART",
+      "zh": "泡泡玛特",
+      "zhHant": "泡泡瑪特",
+      "category": "shopping",
+      "names": [
+        "popmart.com",
+        "popmart.com.cn"
+      ]
+    },
+    {
+      "id": "lego",
+      "name": "LEGO",
+      "zh": "乐高",
+      "zhHant": "樂高",
+      "category": "shopping",
+      "names": [
+        "lego.com",
+        "lego.cn"
+      ]
+    },
+    {
+      "id": "toys-r-us",
+      "name": "Toys\"R\"Us",
+      "zh": "玩具反斗城",
+      "zhHant": "玩具「反」斗城",
+      "category": "shopping",
+      "names": [
+        "toysrus.com",
+        "toysrus.com.hk",
+        "toysrus.com.cn"
+      ]
+    },
+    {
+      "id": "eslite",
+      "name": "Eslite",
+      "zh": "诚品",
+      "zhHant": "誠品",
+      "category": "shopping",
+      "names": [
+        "eslite.com",
+        "esliteliving.com"
+      ]
+    },
+    {
+      "id": "sisyphe",
+      "name": "Sisyphe",
+      "zh": "西西弗书店",
+      "zhHant": "西西弗書店",
+      "category": "shopping",
+      "names": [
+        "sisyphe.com.cn"
+      ]
+    },
+    {
+      "id": "dangdang",
+      "name": "Dangdang",
+      "zh": "当当",
+      "zhHant": "當當",
+      "category": "shopping",
+      "names": [
+        "dangdang.com"
+      ]
+    },
+    {
+      "id": "mg-stationery",
+      "name": "M&G",
+      "zh": "晨光文具",
+      "zhHant": "晨光文具",
+      "category": "shopping",
+      "names": [
+        "mg-pen.com"
+      ]
+    },
+    {
+      "id": "commercial-press-hk",
+      "name": "The Commercial Press",
+      "zh": "商务印书馆（香港）",
+      "zhHant": "商務印書館（香港）",
+      "category": "shopping",
+      "names": [
+        "commercialpress.com.hk"
+      ]
+    },
+    {
+      "id": "wanda-plaza",
+      "name": "Wanda Plaza",
+      "zh": "万达广场",
+      "zhHant": "萬達廣場",
+      "category": "shopping",
+      "names": [
+        "wandaplazas.com"
+      ]
+    },
+    {
+      "id": "k11",
+      "name": "K11",
+      "zh": "K11",
+      "zhHant": "K11",
+      "category": "shopping",
+      "names": [
+        "k11.com",
+        "k11musea.com"
+      ]
+    },
+    {
+      "id": "joy-city",
+      "name": "Joy City",
+      "zh": "大悦城",
+      "zhHant": "大悅城",
+      "category": "shopping",
+      "names": [
+        "joy-city.cn"
+      ]
+    },
+    {
+      "id": "sogo-hk",
+      "name": "Sogo",
+      "zh": "崇光百货",
+      "zhHant": "崇光百貨",
+      "category": "shopping",
+      "names": [
+        "sogo.com.hk"
+      ]
+    },
+    {
+      "id": "harbour-city",
+      "name": "Harbour City",
+      "zh": "海港城",
+      "zhHant": "海港城",
+      "category": "shopping",
+      "names": [
+        "harbourcity.com.hk"
+      ]
+    },
+    {
+      "id": "lane-crawford",
+      "name": "Lane Crawford",
+      "zh": "连卡佛",
+      "zhHant": "連卡佛",
+      "category": "shopping",
+      "names": [
+        "lanecrawford.com",
+        "lanecrawford.com.hk"
+      ]
+    },
+    {
+      "id": "isetan",
+      "name": "Isetan",
+      "zh": "伊势丹",
+      "zhHant": "伊勢丹",
+      "category": "shopping",
+      "names": [
+        "isetan.co.jp",
+        "mistore.jp"
+      ]
+    },
+    {
+      "id": "takashimaya",
+      "name": "Takashimaya",
+      "zh": "高岛屋",
+      "zhHant": "高島屋",
+      "category": "shopping",
+      "names": [
+        "takashimaya.co.jp",
+        "takashimaya.com.sg"
+      ]
+    },
+    {
+      "id": "nordstrom",
+      "name": "Nordstrom",
+      "zh": "Nordstrom",
+      "zhHant": "Nordstrom",
+      "category": "shopping",
+      "names": [
+        "nordstrom.com"
+      ]
+    },
+    {
+      "id": "ebay",
+      "name": "eBay",
+      "zh": "易贝",
+      "zhHant": "易貝",
+      "category": "shopping",
+      "names": [
+        "ebay.com"
+      ]
+    },
+    {
+      "id": "shein",
+      "name": "SHEIN",
+      "zh": "希音",
+      "zhHant": "希音",
+      "category": "shopping",
+      "names": [
+        "shein.com"
+      ]
+    },
+    {
+      "id": "temu",
+      "name": "Temu",
+      "zh": "Temu",
+      "zhHant": "Temu",
+      "category": "shopping",
+      "names": [
+        "temu.com"
+      ]
+    },
+    {
+      "id": "shopee",
+      "name": "Shopee",
+      "zh": "虾皮",
+      "zhHant": "蝦皮",
+      "category": "shopping",
+      "names": [
+        "shopee.com",
+        "shopee.tw",
+        "shopee.sg"
+      ]
+    },
+    {
+      "id": "lazada",
+      "name": "Lazada",
+      "zh": "来赞达",
+      "zhHant": "來贊達",
+      "category": "shopping",
+      "names": [
+        "lazada.com",
+        "lazada.sg"
+      ]
+    },
+    {
+      "id": "rakuten",
+      "name": "Rakuten",
+      "zh": "乐天市场",
+      "zhHant": "樂天市場",
+      "category": "shopping",
+      "names": [
+        "rakuten.co.jp",
+        "rakuten.com"
+      ]
+    },
+    {
+      "id": "vipshop",
+      "name": "Vipshop",
+      "zh": "唯品会",
+      "zhHant": "唯品會",
+      "category": "shopping",
+      "names": [
+        "vip.com"
+      ]
+    },
+    {
+      "id": "95fen",
+      "name": "95fen",
+      "zh": "95分",
+      "zhHant": "95分",
+      "category": "shopping"
+    },
+    {
+      "id": "zhuanzhuan",
+      "name": "Zhuanzhuan",
+      "zh": "转转",
+      "zhHant": "轉轉",
+      "category": "shopping",
+      "names": [
+        "zhuanzhuan.com"
+      ]
+    },
+    {
+      "id": "carousell",
+      "name": "Carousell",
+      "zh": "旋转拍卖",
+      "zhHant": "旋轉拍賣",
+      "category": "shopping",
+      "names": [
+        "carousell.com",
+        "carousell.com.hk"
+      ]
+    },
+    {
+      "id": "etsy",
+      "name": "Etsy",
+      "zh": "Etsy",
+      "zhHant": "Etsy",
+      "category": "shopping",
+      "names": [
+        "etsy.com"
+      ]
+    },
+    {
+      "id": "youzan",
+      "name": "Youzan",
+      "zh": "有赞",
+      "zhHant": "有贊",
+      "category": "shopping",
+      "names": [
+        "youzan.com"
+      ]
+    },
+    {
+      "id": "buyandship",
+      "name": "Buyandship",
+      "zh": "Buyandship",
+      "zhHant": "Buyandship",
+      "category": "shopping",
+      "names": [
+        "buyandship.com"
+      ]
+    },
+    {
+      "id": "ruipeng",
+      "name": "Ruipeng Pet Hospital",
+      "zh": "瑞鹏宠物医院",
+      "zhHant": "瑞鵬寵物醫院",
+      "category": "shopping"
+    },
+    {
+      "id": "boqii",
+      "name": "Boqii",
+      "zh": "波奇宠物",
+      "zhHant": "波奇寵物",
+      "category": "shopping",
+      "names": [
+        "boqii.com"
+      ]
+    },
+    {
+      "id": "petco",
+      "name": "Petco",
+      "zh": "Petco",
+      "zhHant": "Petco",
+      "category": "shopping",
+      "names": [
+        "petco.com"
+      ]
+    },
+    {
+      "id": "petsmart",
+      "name": "PetSmart",
+      "zh": "PetSmart",
+      "zhHant": "PetSmart",
+      "category": "shopping",
+      "names": [
+        "petsmart.com"
+      ]
+    },
+    {
+      "id": "royal-canin",
+      "name": "Royal Canin",
+      "zh": "皇家宠物食品",
+      "zhHant": "法國皇家",
+      "category": "shopping",
+      "names": [
+        "royalcanin.com",
+        "royal-canin.cn"
+      ]
+    },
+    {
+      "id": "instinct",
+      "name": "Instinct",
+      "zh": "百利",
+      "zhHant": "百利",
+      "category": "shopping",
+      "names": [
+        "instinctpetfood.com"
+      ]
+    },
+    {
+      "id": "publix",
+      "name": "Publix",
+      "zh": "Publix",
+      "zhHant": "Publix",
+      "category": "shopping",
+      "names": [
+        "publix.com"
+      ]
+    },
+    {
+      "id": "wegmans",
+      "name": "Wegmans",
+      "zh": "Wegmans",
+      "zhHant": "Wegmans",
+      "category": "shopping",
+      "names": [
+        "wegmans.com"
+      ]
+    },
+    {
+      "id": "h-e-b",
+      "name": "H-E-B",
+      "zh": "H-E-B",
+      "zhHant": "H-E-B",
+      "category": "shopping",
+      "names": [
+        "heb.com"
+      ]
+    },
+    {
+      "id": "sprouts",
+      "name": "Sprouts Farmers Market",
+      "zh": "Sprouts Farmers Market",
+      "zhHant": "Sprouts Farmers Market",
+      "category": "shopping",
+      "names": [
+        "sprouts.com"
+      ]
+    },
+    {
+      "id": "meijer",
+      "name": "Meijer",
+      "zh": "Meijer",
+      "zhHant": "Meijer",
+      "category": "shopping",
+      "names": [
+        "meijer.com"
+      ]
+    },
+    {
+      "id": "weee",
+      "name": "Weee!",
+      "zh": "Weee!",
+      "zhHant": "Weee!",
+      "category": "shopping",
+      "names": [
+        "sayweee.com"
+      ]
+    },
+    {
+      "id": "instacart",
+      "name": "Instacart",
+      "zh": "Instacart",
+      "zhHant": "Instacart",
+      "category": "shopping",
+      "names": [
+        "instacart.com"
+      ]
+    },
+    {
+      "id": "bjs-wholesale",
+      "name": "BJ's Wholesale Club",
+      "zh": "BJ's Wholesale Club",
+      "zhHant": "BJ's Wholesale Club",
+      "category": "shopping",
+      "names": [
+        "bjs.com"
+      ]
+    },
+    {
+      "id": "dollar-tree",
+      "name": "Dollar Tree",
+      "zh": "Dollar Tree",
+      "zhHant": "Dollar Tree",
+      "category": "shopping",
+      "names": [
+        "dollartree.com"
+      ]
+    },
+    {
+      "id": "dollar-general",
+      "name": "Dollar General",
+      "zh": "Dollar General",
+      "zhHant": "Dollar General",
+      "category": "shopping",
+      "names": [
+        "dollargeneral.com"
+      ]
+    },
+    {
+      "id": "five-below",
+      "name": "Five Below",
+      "zh": "Five Below",
+      "zhHant": "Five Below",
+      "category": "shopping",
+      "names": [
+        "fivebelow.com"
+      ]
+    },
+    {
+      "id": "the-container-store",
+      "name": "The Container Store",
+      "zh": "The Container Store",
+      "zhHant": "The Container Store",
+      "category": "shopping",
+      "names": [
+        "containerstore.com"
+      ]
+    },
+    {
+      "id": "home-depot",
+      "name": "The Home Depot",
+      "zh": "家得宝",
+      "zhHant": "家得寶",
+      "category": "shopping",
+      "names": [
+        "homedepot.com"
+      ]
+    },
+    {
+      "id": "lowes",
+      "name": "Lowe's",
+      "zh": "劳氏",
+      "zhHant": "勞氏",
+      "category": "shopping",
+      "names": [
+        "lowes.com"
+      ]
+    },
+    {
+      "id": "wayfair",
+      "name": "Wayfair",
+      "zh": "Wayfair",
+      "zhHant": "Wayfair",
+      "category": "shopping",
+      "names": [
+        "wayfair.com"
+      ]
+    },
+    {
+      "id": "crate-and-barrel",
+      "name": "Crate & Barrel",
+      "zh": "Crate & Barrel",
+      "zhHant": "Crate & Barrel",
+      "category": "shopping",
+      "names": [
+        "crateandbarrel.com"
+      ]
+    },
+    {
+      "id": "ross",
+      "name": "Ross Dress for Less",
+      "zh": "Ross Dress for Less",
+      "zhHant": "Ross Dress for Less",
+      "category": "shopping",
+      "names": [
+        "rossstores.com"
+      ]
+    },
+    {
+      "id": "kohls",
+      "name": "Kohl's",
+      "zh": "Kohl's",
+      "zhHant": "Kohl's",
+      "category": "shopping",
+      "names": [
+        "kohls.com"
+      ]
+    },
+    {
+      "id": "saks",
+      "name": "Saks Fifth Avenue",
+      "zh": "Saks Fifth Avenue",
+      "zhHant": "Saks Fifth Avenue",
+      "category": "shopping",
+      "names": [
+        "saksfifthavenue.com"
+      ]
+    },
+    {
+      "id": "neiman-marcus",
+      "name": "Neiman Marcus",
+      "zh": "Neiman Marcus",
+      "zhHant": "Neiman Marcus",
+      "category": "shopping",
+      "names": [
+        "neimanmarcus.com"
+      ]
+    },
+    {
+      "id": "bath-body-works",
+      "name": "Bath & Body Works",
+      "zh": "Bath & Body Works",
+      "zhHant": "Bath & Body Works",
+      "category": "shopping",
+      "names": [
+        "bathandbodyworks.com"
+      ]
+    },
+    {
+      "id": "glossier",
+      "name": "Glossier",
+      "zh": "Glossier",
+      "zhHant": "Glossier",
+      "category": "shopping",
+      "names": [
+        "glossier.com"
+      ]
+    },
+    {
+      "id": "american-eagle",
+      "name": "American Eagle",
+      "zh": "American Eagle",
+      "zhHant": "American Eagle",
+      "category": "shopping",
+      "names": [
+        "ae.com"
+      ]
+    },
+    {
+      "id": "j-crew",
+      "name": "J.Crew",
+      "zh": "J.Crew",
+      "zhHant": "J.Crew",
+      "category": "shopping",
+      "names": [
+        "jcrew.com"
+      ]
+    },
+    {
+      "id": "victorias-secret",
+      "name": "Victoria's Secret",
+      "zh": "维多利亚的秘密",
+      "zhHant": "維多利亞的秘密",
+      "category": "shopping",
+      "names": [
+        "victoriassecret.com"
+      ]
+    },
+    {
+      "id": "foot-locker",
+      "name": "Foot Locker",
+      "zh": "Foot Locker",
+      "zhHant": "Foot Locker",
+      "category": "shopping",
+      "names": [
+        "footlocker.com"
+      ]
+    },
+    {
+      "id": "stockx",
+      "name": "StockX",
+      "zh": "StockX",
+      "zhHant": "StockX",
+      "category": "shopping",
+      "names": [
+        "stockx.com"
+      ]
+    },
+    {
+      "id": "goat",
+      "name": "GOAT",
+      "zh": "GOAT",
+      "zhHant": "GOAT",
+      "category": "shopping",
+      "names": [
+        "goat.com"
+      ]
+    },
+    {
+      "id": "warby-parker",
+      "name": "Warby Parker",
+      "zh": "Warby Parker",
+      "zhHant": "Warby Parker",
+      "category": "shopping",
+      "names": [
+        "warbyparker.com"
+      ]
+    },
+    {
+      "id": "allbirds",
+      "name": "Allbirds",
+      "zh": "Allbirds",
+      "zhHant": "Allbirds",
+      "category": "shopping",
+      "names": [
+        "allbirds.com"
+      ]
+    },
+    {
+      "id": "dicks",
+      "name": "Dick's Sporting Goods",
+      "zh": "Dick's Sporting Goods",
+      "zhHant": "Dick's Sporting Goods",
+      "category": "shopping",
+      "names": [
+        "dickssportinggoods.com"
+      ]
+    },
+    {
+      "id": "micro-center",
+      "name": "Micro Center",
+      "zh": "Micro Center",
+      "zhHant": "Micro Center",
+      "category": "shopping",
+      "names": [
+        "microcenter.com"
+      ]
+    },
+    {
+      "id": "bh-photo",
+      "name": "B&H Photo Video",
+      "zh": "B&H Photo Video",
+      "zhHant": "B&H Photo Video",
+      "category": "shopping",
+      "names": [
+        "bhphotovideo.com"
+      ]
+    },
+    {
+      "id": "newegg",
+      "name": "Newegg",
+      "zh": "新蛋",
+      "zhHant": "新蛋",
+      "category": "shopping",
+      "names": [
+        "newegg.com"
+      ]
+    },
+    {
+      "id": "gamestop",
+      "name": "GameStop",
+      "zh": "GameStop",
+      "zhHant": "GameStop",
+      "category": "shopping",
+      "names": [
+        "gamestop.com"
+      ]
+    },
+    {
+      "id": "barnes-noble",
+      "name": "Barnes & Noble",
+      "zh": "巴诺书店",
+      "zhHant": "巴諾書店",
+      "category": "shopping",
+      "names": [
+        "barnesandnoble.com"
+      ]
+    },
+    {
+      "id": "staples",
+      "name": "Staples",
+      "zh": "史泰博",
+      "zhHant": "史泰博",
+      "category": "shopping",
+      "names": [
+        "staples.com"
+      ]
+    },
+    {
+      "id": "office-depot",
+      "name": "Office Depot",
+      "zh": "欧迪办公",
+      "zhHant": "歐迪辦公",
+      "category": "shopping",
+      "names": [
+        "officedepot.com"
+      ]
+    },
+    {
+      "id": "michaels",
+      "name": "Michaels",
+      "zh": "Michaels",
+      "zhHant": "Michaels",
+      "category": "shopping",
+      "names": [
+        "michaels.com"
+      ]
+    },
+    {
+      "id": "chewy",
+      "name": "Chewy",
+      "zh": "Chewy",
+      "zhHant": "Chewy",
+      "category": "shopping",
+      "names": [
+        "chewy.com"
+      ]
+    },
+    {
+      "id": "wawa",
+      "name": "Wawa",
+      "zh": "Wawa",
+      "zhHant": "Wawa",
+      "category": "shopping",
+      "names": [
+        "wawa.com"
+      ]
+    },
+    {
+      "id": "sheetz",
+      "name": "Sheetz",
+      "zh": "Sheetz",
+      "zhHant": "Sheetz",
+      "category": "shopping",
+      "names": [
+        "sheetz.com"
+      ]
+    },
+    {
+      "id": "goodrx",
+      "name": "GoodRx",
+      "zh": "GoodRx",
+      "zhHant": "GoodRx",
+      "category": "shopping",
+      "names": [
+        "goodrx.com"
+      ]
+    },
+    {
+      "id": "iherb",
+      "name": "iHerb",
+      "zh": "iHerb",
+      "zhHant": "iHerb",
+      "category": "shopping",
+      "names": [
+        "iherb.com"
       ]
     }
   ]

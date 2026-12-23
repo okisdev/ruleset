@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "att",
+    "name": "AT&T",
+    "zh": "AT&T",
+    "zhHant": "AT&T"
+  },
+  "services": [
+    {
+      "id": "att",
+      "name": "AT&T",
+      "zh": "AT&T",
+      "zhHant": "AT&T",
+      "category": "lifestyle",
+      "names": [
+        "att.com"
+      ]
+    },
+    {
+      "id": "cricket",
+      "name": "Cricket Wireless",
+      "zh": "Cricket Wireless",
+      "zhHant": "Cricket Wireless",
+      "category": "lifestyle",
+      "names": [
+        "cricketwireless.com"
+      ]
+    }
+  ]
+}

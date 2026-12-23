@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "macys",
+    "name": "Macy's",
+    "zh": "梅西百货",
+    "zhHant": "梅西百貨"
+  },
+  "services": [
+    {
+      "id": "macys",
+      "name": "Macy's",
+      "zh": "梅西百货",
+      "zhHant": "梅西百貨",
+      "category": "shopping",
+      "names": [
+        "macys.com"
+      ]
+    },
+    {
+      "id": "bloomingdales",
+      "name": "Bloomingdale's",
+      "zh": "Bloomingdale's",
+      "zhHant": "Bloomingdale's",
+      "category": "shopping",
+      "names": [
+        "bloomingdales.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "owner": {
+    "id": "yum",
+    "name": "Yum! Brands",
+    "zh": "百胜餐饮",
+    "zhHant": "百勝餐飲"
+  },
+  "services": [
+    {
+      "id": "kfc",
+      "name": "KFC",
+      "zh": "肯德基",
+      "zhHant": "肯德基",
+      "category": "lifestyle",
+      "names": [
+        "kfc.com",
+        "kfc.com.cn",
+        "kfchk.com"
+      ]
+    },
+    {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "zh": "必胜客",
+      "zhHant": "必勝客",
+      "category": "lifestyle",
+      "names": [
+        "pizzahut.com",
+        "pizzahut.com.cn",
+        "pizzahut.com.hk"
+      ]
+    },
+    {
+      "id": "taco-bell",
+      "name": "Taco Bell",
+      "zh": "塔可贝尔",
+      "zhHant": "塔可鐘",
+      "category": "lifestyle",
+      "names": [
+        "tacobell.com"
+      ]
+    }
+  ]
+}

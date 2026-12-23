@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "inspire-brands",
+    "name": "Inspire Brands",
+    "zh": "Inspire Brands",
+    "zhHant": "Inspire Brands"
+  },
+  "services": [
+    {
+      "id": "sonic",
+      "name": "Sonic Drive-In",
+      "zh": "Sonic Drive-In",
+      "zhHant": "Sonic Drive-In",
+      "category": "lifestyle",
+      "names": [
+        "sonicdrivein.com"
+      ]
+    },
+    {
+      "id": "arbys",
+      "name": "Arby's",
+      "zh": "Arby's",
+      "zhHant": "Arby's",
+      "category": "lifestyle",
+      "names": [
+        "arbys.com"
+      ]
+    },
+    {
+      "id": "dunkin",
+      "name": "Dunkin'",
+      "zh": "唐恩都乐",
+      "zhHant": "唐恩都樂",
+      "category": "lifestyle",
+      "names": [
+        "dunkindonuts.com"
+      ]
+    }
+  ]
+}

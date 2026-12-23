@@ -381,6 +381,137 @@
       "names": [
         "cloudflaremirrors.com"
       ]
+    },
+    {
+      "id": "godaddy",
+      "name": "GoDaddy",
+      "zh": "GoDaddy",
+      "zhHant": "GoDaddy",
+      "category": "cloud",
+      "names": [
+        "godaddy.com"
+      ]
+    },
+    {
+      "id": "namecheap",
+      "name": "Namecheap",
+      "zh": "Namecheap",
+      "zhHant": "Namecheap",
+      "category": "cloud",
+      "names": [
+        "namecheap.com"
+      ]
+    },
+    {
+      "id": "spaceship",
+      "name": "Spaceship",
+      "zh": "Spaceship",
+      "zhHant": "Spaceship",
+      "category": "cloud",
+      "names": [
+        "spaceship.com"
+      ]
+    },
+    {
+      "id": "porkbun",
+      "name": "Porkbun",
+      "zh": "Porkbun",
+      "zhHant": "Porkbun",
+      "category": "cloud",
+      "names": [
+        "porkbun.com"
+      ]
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "zh": "DigitalOcean",
+      "zhHant": "DigitalOcean",
+      "category": "cloud",
+      "names": [
+        "digitalocean.com"
+      ]
+    },
+    {
+      "id": "vultr",
+      "name": "Vultr",
+      "zh": "Vultr",
+      "zhHant": "Vultr",
+      "category": "cloud",
+      "names": [
+        "vultr.com"
+      ]
+    },
+    {
+      "id": "hetzner",
+      "name": "Hetzner",
+      "zh": "Hetzner",
+      "zhHant": "Hetzner",
+      "category": "cloud",
+      "names": [
+        "hetzner.com"
+      ]
+    },
+    {
+      "id": "dmit",
+      "name": "DMIT",
+      "zh": "DMIT",
+      "zhHant": "DMIT",
+      "category": "cloud",
+      "names": [
+        "dmit.io"
+      ]
+    },
+    {
+      "id": "vmiss",
+      "name": "VMISS",
+      "zh": "VMISS",
+      "zhHant": "VMISS",
+      "category": "cloud",
+      "names": [
+        "vmiss.com"
+      ]
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "zh": "Netlify",
+      "zhHant": "Netlify",
+      "category": "cloud",
+      "names": [
+        "netlify.com"
+      ]
+    },
+    {
+      "id": "railway-app",
+      "name": "Railway",
+      "zh": "Railway",
+      "zhHant": "Railway",
+      "category": "cloud",
+      "names": [
+        "railway.com",
+        "railway.app"
+      ]
+    },
+    {
+      "id": "fly-io",
+      "name": "Fly.io",
+      "zh": "Fly.io",
+      "zhHant": "Fly.io",
+      "category": "cloud",
+      "names": [
+        "fly.io"
+      ]
+    },
+    {
+      "id": "render",
+      "name": "Render",
+      "zh": "Render",
+      "zhHant": "Render",
+      "category": "cloud",
+      "names": [
+        "render.com"
+      ]
     }
   ]
 }

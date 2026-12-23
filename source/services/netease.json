@@ -79,6 +79,16 @@
           "DOMAIN-SUFFIX,lofter.com"
         ]
       }
+    },
+    {
+      "id": "netease-yanxuan",
+      "name": "NetEase Yanxuan",
+      "zh": "网易严选",
+      "zhHant": "網易嚴選",
+      "category": "shopping",
+      "names": [
+        "you.163.com"
+      ]
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "owner": {
+    "id": "gap",
+    "name": "Gap Inc.",
+    "zh": "盖璞集团",
+    "zhHant": "蓋璞集團"
+  },
+  "services": [
+    {
+      "id": "gap",
+      "name": "Gap",
+      "zh": "盖璞",
+      "zhHant": "蓋璞",
+      "category": "shopping",
+      "names": [
+        "gap.com",
+        "gap.cn"
+      ]
+    },
+    {
+      "id": "old-navy",
+      "name": "Old Navy",
+      "zh": "Old Navy",
+      "zhHant": "Old Navy",
+      "category": "shopping",
+      "names": [
+        "oldnavy.com",
+        "oldnavy.gap.com"
+      ]
+    },
+    {
+      "id": "banana-republic",
+      "name": "Banana Republic",
+      "zh": "Banana Republic",
+      "zhHant": "Banana Republic",
+      "category": "shopping",
+      "names": [
+        "bananarepublic.com"
+      ]
+    }
+  ]
+}

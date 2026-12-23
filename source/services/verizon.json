@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "verizon",
+    "name": "Verizon",
+    "zh": "威瑞森",
+    "zhHant": "威瑞森"
+  },
+  "services": [
+    {
+      "id": "verizon",
+      "name": "Verizon",
+      "zh": "威瑞森",
+      "zhHant": "威瑞森",
+      "category": "lifestyle",
+      "names": [
+        "verizon.com",
+        "verizonwireless.com"
+      ]
+    },
+    {
+      "id": "visible",
+      "name": "Visible",
+      "zh": "Visible",
+      "zhHant": "Visible",
+      "category": "lifestyle",
+      "names": [
+        "visible.com"
+      ]
+    }
+  ]
+}

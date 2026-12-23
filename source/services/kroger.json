@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "kroger",
+    "name": "Kroger",
+    "zh": "Kroger",
+    "zhHant": "Kroger"
+  },
+  "services": [
+    {
+      "id": "kroger",
+      "name": "Kroger",
+      "zh": "Kroger",
+      "zhHant": "Kroger",
+      "category": "shopping",
+      "names": [
+        "kroger.com"
+      ]
+    },
+    {
+      "id": "ralphs",
+      "name": "Ralphs",
+      "zh": "Ralphs",
+      "zhHant": "Ralphs",
+      "category": "shopping",
+      "names": [
+        "ralphs.com"
+      ]
+    }
+  ]
+}

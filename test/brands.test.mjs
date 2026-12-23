@@ -73,7 +73,7 @@ test('every brand, owner and type has a name in each language', () => {
 
 test('a brand never borrows the icon of its owner', () => {
   const { brands } = JSON.parse(files.get('catalog/brands.json'));
-  assert.equal(brands.find(({ id }) => id === 'hang-seng').icon, undefined);
+  assert.equal(brands.find(({ id }) => id === 'icloud').icon, undefined);
 });
 
 test('a png icon is published byte for byte', () => {
@@ -94,6 +94,12 @@ test('a statement line leads to one brand', () => {
   assert.deepEqual(read('APPLE.COM/BILL'), ['app-store']);
   assert.deepEqual(read('美团App麦当劳麦乐送'), ['meituan']);
   assert.deepEqual(read('Kangaroo Cafe'), []);
+  assert.deepEqual(read("WATSON'S HONG KONG"), ['watsons']);
+  assert.deepEqual(read('屈臣氏(中国)'), ['watsons']);
+  assert.deepEqual(read('屈臣氏蒸馏水'), []);
+  assert.deepEqual(read('THE DAIRY FARM MANNINGS'), ['mannings']);
+  assert.deepEqual(read('万宁市人民医院'), []);
+  assert.deepEqual(read('京东养车'), ['jd-auto']);
 });
 
 test('mainland numbers are dialled both ways and Hong Kong numbers only in full', () => {

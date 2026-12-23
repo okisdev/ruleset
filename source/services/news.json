@@ -27,6 +27,36 @@
           "DOMAIN-SUFFIX,myminapp.com"
         ]
       }
+    },
+    {
+      "id": "substack",
+      "name": "Substack",
+      "zh": "Substack",
+      "zhHant": "Substack",
+      "category": "news",
+      "names": [
+        "substack.com"
+      ]
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "zh": "Medium",
+      "zhHant": "Medium",
+      "category": "news",
+      "names": [
+        "medium.com"
+      ]
+    },
+    {
+      "id": "sspai",
+      "name": "SSPAI",
+      "zh": "少数派",
+      "zhHant": "少數派",
+      "category": "news",
+      "names": [
+        "sspai.com"
+      ]
     }
   ]
 }

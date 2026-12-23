@@ -1,0 +1,38 @@
+{
+  "owner": {
+    "id": "dfi-retail",
+    "name": "DFI Retail Group",
+    "zh": "DFI零售集团",
+    "zhHant": "DFI零售集團"
+  },
+  "services": [
+    {
+      "id": "mannings",
+      "name": "Mannings",
+      "zh": "万宁",
+      "zhHant": "萬寧",
+      "category": "shopping",
+      "names": [
+        "mannings.com.hk",
+        "mannings.com.cn"
+      ]
+    },
+    {
+      "id": "wellcome",
+      "name": "Wellcome",
+      "zh": "惠康",
+      "zhHant": "惠康",
+      "category": "shopping",
+      "names": [
+        "wellcome.com.hk"
+      ]
+    },
+    {
+      "id": "market-place",
+      "name": "Market Place",
+      "zh": "Market Place",
+      "zhHant": "Market Place",
+      "category": "shopping"
+    }
+  ]
+}

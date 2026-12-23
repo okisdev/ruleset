@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "albertsons",
+    "name": "Albertsons",
+    "zh": "Albertsons",
+    "zhHant": "Albertsons"
+  },
+  "services": [
+    {
+      "id": "safeway",
+      "name": "Safeway",
+      "zh": "西夫韦",
+      "zhHant": "西夫韋",
+      "category": "shopping",
+      "names": [
+        "safeway.com"
+      ]
+    },
+    {
+      "id": "albertsons",
+      "name": "Albertsons",
+      "zh": "Albertsons",
+      "zhHant": "Albertsons",
+      "category": "shopping",
+      "names": [
+        "albertsons.com"
+      ]
+    },
+    {
+      "id": "vons",
+      "name": "Vons",
+      "zh": "Vons",
+      "zhHant": "Vons",
+      "category": "shopping",
+      "names": [
+        "vons.com"
+      ]
+    }
+  ]
+}

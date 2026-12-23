@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "lalatech",
+    "name": "Lalatech",
+    "zh": "拉拉科技",
+    "zhHant": "拉拉科技"
+  },
+  "services": [
+    {
+      "id": "lalamove",
+      "name": "Lalamove",
+      "zh": "啦啦快送",
+      "zhHant": "啦啦快送",
+      "category": "lifestyle",
+      "names": [
+        "lalamove.com"
+      ]
+    },
+    {
+      "id": "huolala",
+      "name": "Huolala",
+      "zh": "货拉拉",
+      "zhHant": "貨拉拉",
+      "category": "lifestyle",
+      "names": [
+        "huolala.cn"
+      ]
+    }
+  ]
+}

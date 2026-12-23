@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "alaska-air",
+    "name": "Alaska Air Group",
+    "zh": "阿拉斯加航空集团",
+    "zhHant": "阿拉斯加航空集團"
+  },
+  "services": [
+    {
+      "id": "alaska-airlines",
+      "name": "Alaska Airlines",
+      "zh": "阿拉斯加航空",
+      "zhHant": "阿拉斯加航空",
+      "category": "lifestyle",
+      "names": [
+        "alaskaair.com"
+      ]
+    },
+    {
+      "id": "hawaiian-airlines",
+      "name": "Hawaiian Airlines",
+      "zh": "夏威夷航空",
+      "zhHant": "夏威夷航空",
+      "category": "lifestyle",
+      "names": [
+        "hawaiianairlines.com"
+      ]
+    }
+  ]
+}

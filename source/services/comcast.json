@@ -1,0 +1,51 @@
+{
+  "owner": {
+    "id": "comcast",
+    "name": "Comcast",
+    "zh": "康卡斯特",
+    "zhHant": "康卡斯特"
+  },
+  "services": [
+    {
+      "id": "xfinity",
+      "name": "Xfinity",
+      "zh": "Xfinity",
+      "zhHant": "Xfinity",
+      "category": "lifestyle",
+      "names": [
+        "xfinity.com",
+        "comcast.com"
+      ]
+    },
+    {
+      "id": "universal-orlando",
+      "name": "Universal Orlando Resort",
+      "zh": "奥兰多环球影城",
+      "zhHant": "奧蘭多環球影城",
+      "category": "lifestyle",
+      "names": [
+        "universalorlando.com"
+      ]
+    },
+    {
+      "id": "universal-hollywood",
+      "name": "Universal Studios Hollywood",
+      "zh": "好莱坞环球影城",
+      "zhHant": "好萊塢環球影城",
+      "category": "lifestyle",
+      "names": [
+        "universalstudioshollywood.com"
+      ]
+    },
+    {
+      "id": "peacock",
+      "name": "Peacock",
+      "zh": "孔雀",
+      "zhHant": "孔雀",
+      "category": "video",
+      "names": [
+        "peacocktv.com"
+      ]
+    }
+  ]
+}

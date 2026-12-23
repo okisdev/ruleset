@@ -42,6 +42,46 @@
           "DOMAIN-SUFFIX,hulustream.com"
         ]
       }
+    },
+    {
+      "id": "shanghai-disney",
+      "name": "Shanghai Disney Resort",
+      "zh": "上海迪士尼度假区",
+      "zhHant": "上海迪士尼度假區",
+      "category": "lifestyle",
+      "names": [
+        "shanghaidisneyresort.com"
+      ]
+    },
+    {
+      "id": "hk-disney",
+      "name": "Hong Kong Disneyland",
+      "zh": "香港迪士尼乐园",
+      "zhHant": "香港迪士尼樂園",
+      "category": "lifestyle",
+      "names": [
+        "hongkongdisneyland.com"
+      ]
+    },
+    {
+      "id": "disneyland",
+      "name": "Disneyland Resort",
+      "zh": "加州迪士尼乐园度假区",
+      "zhHant": "加州迪士尼樂園度假區",
+      "category": "lifestyle",
+      "names": [
+        "disneyland.com"
+      ]
+    },
+    {
+      "id": "walt-disney-world",
+      "name": "Walt Disney World",
+      "zh": "华特迪士尼世界",
+      "zhHant": "華特迪士尼世界",
+      "category": "lifestyle",
+      "names": [
+        "disneyworld.com"
+      ]
     }
   ]
 }
