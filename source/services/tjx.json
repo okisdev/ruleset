@@ -26,6 +26,16 @@
       "names": [
         "marshalls.com"
       ]
+    },
+    {
+      "id": "homegoods",
+      "name": "HomeGoods",
+      "zh": "HomeGoods",
+      "zhHant": "HomeGoods",
+      "category": "shopping",
+      "names": [
+        "homegoods.com"
+      ]
     }
   ]
 }

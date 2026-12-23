@@ -1,0 +1,42 @@
+{
+  "owner": {
+    "id": "reckitt",
+    "name": "Reckitt",
+    "zh": "利洁时",
+    "zhHant": "利潔時"
+  },
+  "services": [
+    {
+      "id": "durex",
+      "name": "Durex",
+      "zh": "杜蕾斯",
+      "zhHant": "杜蕾斯",
+      "category": "shopping",
+      "names": [
+        "durex.com",
+        "durex.com.cn"
+      ]
+    },
+    {
+      "id": "reckitt",
+      "name": "Reckitt",
+      "zh": "利洁时",
+      "zhHant": "利潔時",
+      "category": "shopping",
+      "names": [
+        "reckitt.com"
+      ]
+    },
+    {
+      "id": "dettol",
+      "name": "Dettol",
+      "zh": "滴露",
+      "zhHant": "滴露",
+      "category": "shopping",
+      "names": [
+        "dettol.com",
+        "dettol.com.cn"
+      ]
+    }
+  ]
+}

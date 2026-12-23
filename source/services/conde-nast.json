@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "conde-nast",
+    "name": "Condé Nast",
+    "zh": "康泰纳仕",
+    "zhHant": "康泰納仕"
+  },
+  "services": [
+    {
+      "id": "new-yorker",
+      "name": "The New Yorker",
+      "zh": "纽约客",
+      "zhHant": "紐約客",
+      "category": "news",
+      "names": [
+        "newyorker.com"
+      ]
+    },
+    {
+      "id": "wired",
+      "name": "WIRED",
+      "zh": "连线",
+      "zhHant": "連線",
+      "category": "news",
+      "names": [
+        "wired.com"
+      ]
+    },
+    {
+      "id": "vogue",
+      "name": "Vogue",
+      "zh": "Vogue",
+      "zhHant": "Vogue",
+      "category": "news",
+      "names": [
+        "vogue.com",
+        "vogue.com.cn"
+      ]
+    }
+  ]
+}

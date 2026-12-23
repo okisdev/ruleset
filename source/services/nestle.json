@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "nestle",
+    "name": "Nestlé",
+    "zh": "雀巢",
+    "zhHant": "雀巢"
+  },
+  "services": [
+    {
+      "id": "nestle",
+      "name": "Nestlé",
+      "zh": "雀巢",
+      "zhHant": "雀巢",
+      "category": "shopping",
+      "names": [
+        "nestle.com",
+        "nestle.com.cn"
+      ]
+    },
+    {
+      "id": "nespresso",
+      "name": "Nespresso",
+      "zh": "奈斯派索",
+      "zhHant": "奈斯派索",
+      "category": "shopping",
+      "names": [
+        "nespresso.com"
+      ]
+    },
+    {
+      "id": "purina",
+      "name": "Purina",
+      "zh": "普瑞纳",
+      "zhHant": "普瑞納",
+      "category": "shopping",
+      "names": [
+        "purina.com"
+      ]
+    }
+  ]
+}

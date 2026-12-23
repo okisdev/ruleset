@@ -1,0 +1,28 @@
+{
+  "owner": {
+    "id": "michelin",
+    "name": "Michelin",
+    "zh": "米其林",
+    "zhHant": "米其林"
+  },
+  "services": [
+    {
+      "id": "michelin",
+      "name": "Michelin",
+      "zh": "米其林",
+      "zhHant": "米芝蓮",
+      "category": "lifestyle",
+      "names": [
+        "michelin.com",
+        "michelin.com.cn"
+      ]
+    },
+    {
+      "id": "tyreplus",
+      "name": "Tyreplus",
+      "zh": "驰加",
+      "zhHant": "馳加",
+      "category": "lifestyle"
+    }
+  ]
+}

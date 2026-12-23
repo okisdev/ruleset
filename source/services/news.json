@@ -57,6 +57,597 @@
       "names": [
         "sspai.com"
       ]
+    },
+    {
+      "id": "new-york-times",
+      "name": "The New York Times",
+      "zh": "纽约时报",
+      "zhHant": "紐約時報",
+      "category": "news",
+      "names": [
+        "nytimes.com",
+        "nyt.com"
+      ]
+    },
+    {
+      "id": "wsj",
+      "name": "The Wall Street Journal",
+      "zh": "华尔街日报",
+      "zhHant": "華爾街日報",
+      "category": "news",
+      "names": [
+        "wsj.com",
+        "dowjones.com"
+      ]
+    },
+    {
+      "id": "washington-post",
+      "name": "The Washington Post",
+      "zh": "华盛顿邮报",
+      "zhHant": "華盛頓郵報",
+      "category": "news",
+      "names": [
+        "washingtonpost.com"
+      ]
+    },
+    {
+      "id": "financial-times",
+      "name": "Financial Times",
+      "zh": "金融时报",
+      "zhHant": "金融時報",
+      "category": "news",
+      "names": [
+        "ft.com",
+        "ftchinese.com"
+      ]
+    },
+    {
+      "id": "economist",
+      "name": "The Economist",
+      "zh": "经济学人",
+      "zhHant": "經濟學人",
+      "category": "news",
+      "names": [
+        "economist.com"
+      ]
+    },
+    {
+      "id": "atlantic",
+      "name": "The Atlantic",
+      "zh": "大西洋月刊",
+      "zhHant": "大西洋月刊",
+      "category": "news",
+      "names": [
+        "theatlantic.com"
+      ]
+    },
+    {
+      "id": "time-magazine",
+      "name": "TIME",
+      "zh": "时代周刊",
+      "zhHant": "時代週刊",
+      "category": "news",
+      "names": [
+        "time.com"
+      ]
+    },
+    {
+      "id": "national-geographic",
+      "name": "National Geographic",
+      "zh": "国家地理",
+      "zhHant": "國家地理",
+      "category": "news",
+      "names": [
+        "nationalgeographic.com"
+      ]
+    },
+    {
+      "id": "the-guardian",
+      "name": "The Guardian",
+      "zh": "卫报",
+      "zhHant": "衞報",
+      "category": "news",
+      "names": [
+        "theguardian.com",
+        "guardian.co.uk"
+      ]
+    },
+    {
+      "id": "bbc",
+      "name": "BBC",
+      "zh": "英国广播公司",
+      "zhHant": "英國廣播公司",
+      "category": "news",
+      "names": [
+        "bbc.com",
+        "bbc.co.uk"
+      ]
+    },
+    {
+      "id": "cnn",
+      "name": "CNN",
+      "zh": "有线电视新闻网",
+      "zhHant": "有線電視新聞網",
+      "category": "news",
+      "names": [
+        "cnn.com"
+      ]
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "zh": "美国国家公共电台",
+      "zhHant": "美國國家公共電台",
+      "category": "news",
+      "names": [
+        "npr.org"
+      ]
+    },
+    {
+      "id": "reuters",
+      "name": "Reuters",
+      "zh": "路透社",
+      "zhHant": "路透社",
+      "category": "news",
+      "names": [
+        "reuters.com"
+      ]
+    },
+    {
+      "id": "associated-press",
+      "name": "Associated Press",
+      "zh": "美联社",
+      "zhHant": "美聯社",
+      "category": "news",
+      "names": [
+        "apnews.com",
+        "ap.org"
+      ]
+    },
+    {
+      "id": "business-insider",
+      "name": "Business Insider",
+      "zh": "商业内幕",
+      "zhHant": "商業內幕",
+      "category": "news",
+      "names": [
+        "businessinsider.com"
+      ]
+    },
+    {
+      "id": "forbes",
+      "name": "Forbes",
+      "zh": "福布斯",
+      "zhHant": "福布斯",
+      "category": "news",
+      "names": [
+        "forbes.com"
+      ]
+    },
+    {
+      "id": "fortune",
+      "name": "Fortune",
+      "zh": "财富",
+      "zhHant": "財富",
+      "category": "news",
+      "names": [
+        "fortune.com"
+      ]
+    },
+    {
+      "id": "la-times",
+      "name": "Los Angeles Times",
+      "zh": "洛杉矶时报",
+      "zhHant": "洛杉磯時報",
+      "category": "news",
+      "names": [
+        "latimes.com"
+      ]
+    },
+    {
+      "id": "sf-chronicle",
+      "name": "San Francisco Chronicle",
+      "zh": "旧金山纪事报",
+      "zhHant": "三藩市紀事報",
+      "category": "news",
+      "names": [
+        "sfchronicle.com"
+      ]
+    },
+    {
+      "id": "the-information",
+      "name": "The Information",
+      "zh": "The Information",
+      "zhHant": "The Information",
+      "category": "news",
+      "names": [
+        "theinformation.com"
+      ]
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "zh": "TechCrunch",
+      "zhHant": "TechCrunch",
+      "category": "news",
+      "names": [
+        "techcrunch.com"
+      ]
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "zh": "The Verge",
+      "zhHant": "The Verge",
+      "category": "news",
+      "names": [
+        "theverge.com"
+      ]
+    },
+    {
+      "id": "nikkei",
+      "name": "Nikkei",
+      "zh": "日本经济新闻",
+      "zhHant": "日本經濟新聞",
+      "category": "news",
+      "names": [
+        "nikkei.com"
+      ]
+    },
+    {
+      "id": "nhk",
+      "name": "NHK",
+      "zh": "日本广播协会",
+      "zhHant": "日本廣播協會",
+      "category": "news",
+      "names": [
+        "nhk.or.jp"
+      ]
+    },
+    {
+      "id": "scmp",
+      "name": "South China Morning Post",
+      "zh": "南华早报",
+      "zhHant": "南華早報",
+      "category": "news",
+      "names": [
+        "scmp.com"
+      ]
+    },
+    {
+      "id": "ming-pao",
+      "name": "Ming Pao",
+      "zh": "明报",
+      "zhHant": "明報",
+      "category": "news",
+      "names": [
+        "mingpao.com"
+      ]
+    },
+    {
+      "id": "hket",
+      "name": "HKET",
+      "zh": "香港经济日报",
+      "zhHant": "香港經濟日報",
+      "category": "news",
+      "names": [
+        "hket.com"
+      ]
+    },
+    {
+      "id": "hkej",
+      "name": "HKEJ",
+      "zh": "信报",
+      "zhHant": "信報",
+      "category": "news",
+      "names": [
+        "hkej.com"
+      ]
+    },
+    {
+      "id": "on-cc",
+      "name": "Oriental Daily",
+      "zh": "东方日报",
+      "zhHant": "東方日報",
+      "category": "news",
+      "names": [
+        "on.cc"
+      ]
+    },
+    {
+      "id": "hk01",
+      "name": "HK01",
+      "zh": "香港 01",
+      "zhHant": "香港 01",
+      "category": "news",
+      "names": [
+        "hk01.com"
+      ]
+    },
+    {
+      "id": "the-initium",
+      "name": "Initium Media",
+      "zh": "端传媒",
+      "zhHant": "端傳媒",
+      "category": "news",
+      "names": [
+        "theinitium.com"
+      ]
+    },
+    {
+      "id": "rthk",
+      "name": "RTHK",
+      "zh": "香港电台",
+      "zhHant": "香港電台",
+      "category": "news",
+      "names": [
+        "rthk.hk"
+      ]
+    },
+    {
+      "id": "zaobao",
+      "name": "Lianhe Zaobao",
+      "zh": "联合早报",
+      "zhHant": "聯合早報",
+      "category": "news",
+      "names": [
+        "zaobao.com",
+        "zaobao.com.sg"
+      ]
+    },
+    {
+      "id": "straits-times",
+      "name": "The Straits Times",
+      "zh": "海峡时报",
+      "zhHant": "海峽時報",
+      "category": "news",
+      "names": [
+        "straitstimes.com"
+      ]
+    },
+    {
+      "id": "caixin",
+      "name": "Caixin",
+      "zh": "财新",
+      "zhHant": "財新",
+      "category": "news",
+      "names": [
+        "caixin.com"
+      ]
+    },
+    {
+      "id": "yicai",
+      "name": "Yicai",
+      "zh": "第一财经",
+      "zhHant": "第一財經",
+      "category": "news",
+      "names": [
+        "yicai.com"
+      ]
+    },
+    {
+      "id": "21jingji",
+      "name": "21st Century Business Herald",
+      "zh": "21 世纪经济报道",
+      "zhHant": "21 世紀經濟報道",
+      "category": "news",
+      "names": [
+        "21jingji.com"
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "The Paper",
+      "zh": "澎湃新闻",
+      "zhHant": "澎湃新聞",
+      "category": "news",
+      "names": [
+        "thepaper.cn"
+      ]
+    },
+    {
+      "id": "jiemian",
+      "name": "Jiemian",
+      "zh": "界面新闻",
+      "zhHant": "界面新聞",
+      "category": "news",
+      "names": [
+        "jiemian.com"
+      ]
+    },
+    {
+      "id": "people-daily",
+      "name": "People's Daily",
+      "zh": "人民日报",
+      "zhHant": "人民日報",
+      "category": "news",
+      "names": [
+        "people.com.cn",
+        "people.cn"
+      ]
+    },
+    {
+      "id": "xinhua",
+      "name": "Xinhua",
+      "zh": "新华社",
+      "zhHant": "新華社",
+      "category": "news",
+      "names": [
+        "xinhuanet.com",
+        "news.cn"
+      ]
+    },
+    {
+      "id": "ifeng",
+      "name": "Phoenix",
+      "zh": "凤凰网",
+      "zhHant": "鳳凰網",
+      "category": "news",
+      "names": [
+        "ifeng.com"
+      ]
+    },
+    {
+      "id": "sina",
+      "name": "Sina",
+      "zh": "新浪",
+      "zhHant": "新浪",
+      "category": "news",
+      "names": [
+        "sina.com.cn",
+        "sina.cn"
+      ]
+    },
+    {
+      "id": "36kr",
+      "name": "36Kr",
+      "zh": "36 氪",
+      "zhHant": "36 氪",
+      "category": "news",
+      "names": [
+        "36kr.com"
+      ]
+    },
+    {
+      "id": "huxiu",
+      "name": "Huxiu",
+      "zh": "虎嗅",
+      "zhHant": "虎嗅",
+      "category": "news",
+      "names": [
+        "huxiu.com"
+      ]
+    },
+    {
+      "id": "wallstreetcn",
+      "name": "Wallstreetcn",
+      "zh": "华尔街见闻",
+      "zhHant": "華爾街見聞",
+      "category": "news",
+      "names": [
+        "wallstreetcn.com"
+      ]
+    },
+    {
+      "id": "geekpark",
+      "name": "GeekPark",
+      "zh": "极客公园",
+      "zhHant": "極客公園",
+      "category": "news",
+      "names": [
+        "geekpark.net"
+      ]
+    },
+    {
+      "id": "ithome",
+      "name": "IT Home",
+      "zh": "IT 之家",
+      "zhHant": "IT 之家",
+      "category": "news",
+      "names": [
+        "ithome.com"
+      ]
+    },
+    {
+      "id": "latepost",
+      "name": "LatePost",
+      "zh": "晚点 LatePost",
+      "zhHant": "晚點 LatePost",
+      "category": "news",
+      "names": [
+        "latepost.com"
+      ]
+    },
+    {
+      "id": "sanlian",
+      "name": "Sanlian Lifeweek",
+      "zh": "三联生活周刊",
+      "zhHant": "三聯生活週刊",
+      "category": "news",
+      "names": [
+        "lifeweek.com.cn"
+      ]
+    },
+    {
+      "id": "yahoo",
+      "name": "Yahoo",
+      "zh": "雅虎",
+      "zhHant": "雅虎",
+      "category": "news",
+      "names": [
+        "yahoo.com",
+        "yahoo.co.jp"
+      ]
+    },
+    {
+      "id": "flipboard",
+      "name": "Flipboard",
+      "zh": "红板报",
+      "zhHant": "紅板報",
+      "category": "news",
+      "names": [
+        "flipboard.com"
+      ]
+    },
+    {
+      "id": "feedly",
+      "name": "Feedly",
+      "zh": "Feedly",
+      "zhHant": "Feedly",
+      "category": "news",
+      "names": [
+        "feedly.com"
+      ]
+    },
+    {
+      "id": "instapaper",
+      "name": "Instapaper",
+      "zh": "Instapaper",
+      "zhHant": "Instapaper",
+      "category": "news",
+      "names": [
+        "instapaper.com"
+      ]
+    },
+    {
+      "id": "inoreader",
+      "name": "Inoreader",
+      "zh": "Inoreader",
+      "zhHant": "Inoreader",
+      "category": "news",
+      "names": [
+        "inoreader.com"
+      ]
+    },
+    {
+      "id": "readwise",
+      "name": "Readwise",
+      "zh": "Readwise",
+      "zhHant": "Readwise",
+      "category": "news",
+      "names": [
+        "readwise.io"
+      ]
+    },
+    {
+      "id": "beehiiv",
+      "name": "beehiiv",
+      "zh": "beehiiv",
+      "zhHant": "beehiiv",
+      "category": "news",
+      "names": [
+        "beehiiv.com"
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "zh": "Ghost",
+      "zhHant": "Ghost",
+      "category": "news",
+      "names": [
+        "ghost.org"
+      ]
     }
   ]
 }

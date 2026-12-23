@@ -25,6 +25,16 @@
       "names": [
         "bloomingdales.com"
       ]
+    },
+    {
+      "id": "bluemercury",
+      "name": "Bluemercury",
+      "zh": "Bluemercury",
+      "zhHant": "Bluemercury",
+      "category": "shopping",
+      "names": [
+        "bluemercury.com"
+      ]
     }
   ]
 }

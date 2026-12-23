@@ -1,0 +1,71 @@
+{
+  "owner": {
+    "id": "inditex",
+    "name": "Inditex",
+    "zh": "印地纺集团",
+    "zhHant": "印地紡集團"
+  },
+  "services": [
+    {
+      "id": "zara",
+      "name": "Zara",
+      "zh": "Zara",
+      "zhHant": "Zara",
+      "category": "shopping",
+      "names": [
+        "zara.com",
+        "zara.cn"
+      ]
+    },
+    {
+      "id": "massimo-dutti",
+      "name": "Massimo Dutti",
+      "zh": "麦丝玛拉迪",
+      "zhHant": "麥絲瑪拉迪",
+      "category": "shopping",
+      "names": [
+        "massimodutti.com"
+      ]
+    },
+    {
+      "id": "bershka",
+      "name": "Bershka",
+      "zh": "巴适卡",
+      "zhHant": "巴適卡",
+      "category": "shopping",
+      "names": [
+        "bershka.com"
+      ]
+    },
+    {
+      "id": "pull-and-bear",
+      "name": "Pull&Bear",
+      "zh": "普安倍尔",
+      "zhHant": "普安倍爾",
+      "category": "shopping",
+      "names": [
+        "pullandbear.com"
+      ]
+    },
+    {
+      "id": "stradivarius",
+      "name": "Stradivarius",
+      "zh": "斯特拉迪瓦里斯",
+      "zhHant": "斯特拉迪瓦里斯",
+      "category": "shopping",
+      "names": [
+        "stradivarius.com"
+      ]
+    },
+    {
+      "id": "oysho",
+      "name": "Oysho",
+      "zh": "奥依修",
+      "zhHant": "奧依修",
+      "category": "shopping",
+      "names": [
+        "oysho.com"
+      ]
+    }
+  ]
+}

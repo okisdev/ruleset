@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "johnson-johnson",
+    "name": "Johnson & Johnson",
+    "zh": "强生",
+    "zhHant": "強生"
+  },
+  "services": [
+    {
+      "id": "acuvue",
+      "name": "Acuvue",
+      "zh": "安视优",
+      "zhHant": "安視優",
+      "category": "shopping",
+      "names": [
+        "acuvue.com",
+        "acuvue.com.cn"
+      ]
+    },
+    {
+      "id": "johnson-johnson",
+      "name": "Johnson & Johnson",
+      "zh": "强生",
+      "zhHant": "強生",
+      "category": "shopping",
+      "names": [
+        "jnj.com"
+      ]
+    }
+  ]
+}

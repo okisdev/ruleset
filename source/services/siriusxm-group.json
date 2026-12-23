@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "siriusxm-group",
+    "name": "SiriusXM",
+    "zh": "SiriusXM",
+    "zhHant": "SiriusXM"
+  },
+  "services": [
+    {
+      "id": "siriusxm",
+      "name": "SiriusXM",
+      "zh": "SiriusXM",
+      "zhHant": "SiriusXM",
+      "category": "video",
+      "names": [
+        "siriusxm.com"
+      ]
+    },
+    {
+      "id": "pandora-music",
+      "name": "Pandora Music",
+      "zh": "Pandora Music",
+      "zhHant": "Pandora Music",
+      "category": "music",
+      "names": [
+        "pandora.com"
+      ]
+    }
+  ]
+}

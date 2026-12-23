@@ -1,0 +1,111 @@
+{
+  "owner": {
+    "id": "ihg",
+    "name": "IHG",
+    "zh": "洲际酒店集团",
+    "zhHant": "洲際酒店集團"
+  },
+  "services": [
+    {
+      "id": "ihg",
+      "name": "IHG",
+      "zh": "洲际酒店集团",
+      "zhHant": "洲際酒店集團",
+      "category": "lifestyle",
+      "names": [
+        "ihg.com",
+        "ihg.com.cn"
+      ]
+    },
+    {
+      "id": "regent",
+      "name": "Regent Hotels",
+      "zh": "丽晶酒店",
+      "zhHant": "麗晶酒店",
+      "category": "lifestyle",
+      "names": [
+        "regenthotels.com"
+      ]
+    },
+    {
+      "id": "intercontinental",
+      "name": "InterContinental",
+      "zh": "洲际酒店",
+      "zhHant": "洲際酒店",
+      "category": "lifestyle",
+      "names": [
+        "intercontinental.com"
+      ]
+    },
+    {
+      "id": "crowne-plaza",
+      "name": "Crowne Plaza",
+      "zh": "皇冠假日酒店",
+      "zhHant": "皇冠假日酒店",
+      "category": "lifestyle",
+      "names": [
+        "crowneplaza.com"
+      ]
+    },
+    {
+      "id": "holiday-inn",
+      "name": "Holiday Inn",
+      "zh": "假日酒店",
+      "zhHant": "假日酒店",
+      "category": "lifestyle",
+      "names": [
+        "holidayinn.com"
+      ]
+    },
+    {
+      "id": "kimpton",
+      "name": "Kimpton",
+      "zh": "金普顿酒店",
+      "zhHant": "金普頓酒店",
+      "category": "lifestyle",
+      "names": [
+        "kimptonhotels.com"
+      ]
+    },
+    {
+      "id": "six-senses",
+      "name": "Six Senses",
+      "zh": "六善酒店",
+      "zhHant": "六善酒店",
+      "category": "lifestyle",
+      "names": [
+        "sixsenses.com"
+      ]
+    },
+    {
+      "id": "hotel-indigo",
+      "name": "Hotel Indigo",
+      "zh": "英迪格酒店",
+      "zhHant": "英迪格酒店",
+      "category": "lifestyle",
+      "names": [
+        "hotelindigo.com"
+      ]
+    },
+    {
+      "id": "staybridge-suites",
+      "name": "Staybridge Suites",
+      "zh": "驻桥套房酒店",
+      "zhHant": "駐橋套房酒店",
+      "category": "lifestyle",
+      "names": [
+        "staybridge.com"
+      ]
+    },
+    {
+      "id": "candlewood-suites",
+      "name": "Candlewood Suites",
+      "zh": "Candlewood Suites",
+      "zhHant": "Candlewood Suites",
+      "category": "lifestyle",
+      "names": [
+        "candlewoodsuites.com"
+      ]
+    }
+  ]
+}

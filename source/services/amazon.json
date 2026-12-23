@@ -102,6 +102,96 @@
       "names": [
         "audible.com"
       ]
+    },
+    {
+      "id": "eero",
+      "name": "eero",
+      "zh": "eero",
+      "zhHant": "eero",
+      "category": "shopping",
+      "names": [
+        "eero.com"
+      ]
+    },
+    {
+      "id": "ring",
+      "name": "Ring",
+      "zh": "Ring",
+      "zhHant": "Ring",
+      "category": "shopping",
+      "names": [
+        "ring.com"
+      ]
+    },
+    {
+      "id": "zappos",
+      "name": "Zappos",
+      "zh": "Zappos",
+      "zhHant": "Zappos",
+      "category": "shopping",
+      "names": [
+        "zappos.com"
+      ]
+    },
+    {
+      "id": "amazon-pharmacy",
+      "name": "Amazon Pharmacy",
+      "zh": "Amazon Pharmacy",
+      "zhHant": "Amazon Pharmacy",
+      "category": "shopping",
+      "names": [
+        "pharmacy.amazon.com"
+      ]
+    },
+    {
+      "id": "abebooks",
+      "name": "AbeBooks",
+      "zh": "AbeBooks",
+      "zhHant": "AbeBooks",
+      "category": "shopping",
+      "names": [
+        "abebooks.com"
+      ]
+    },
+    {
+      "id": "kindle",
+      "name": "Kindle",
+      "zh": "Kindle",
+      "zhHant": "Kindle",
+      "category": "shopping",
+      "names": [
+        "kindle.com"
+      ]
+    },
+    {
+      "id": "goodreads",
+      "name": "Goodreads",
+      "zh": "Goodreads",
+      "zhHant": "Goodreads",
+      "category": "shopping",
+      "names": [
+        "goodreads.com"
+      ]
+    },
+    {
+      "id": "woot",
+      "name": "Woot",
+      "zh": "Woot",
+      "zhHant": "Woot",
+      "category": "shopping",
+      "names": [
+        "woot.com"
+      ]
+    },
+    {
+      "id": "zoox",
+      "name": "Zoox",
+      "zh": "Zoox",
+      "zhHant": "Zoox",
+      "category": "lifestyle",
+      "names": [
+        "zoox.com"
+      ]
     }
   ]
 }

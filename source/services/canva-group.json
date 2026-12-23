@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "canva-group",
+    "name": "Canva",
+    "zh": "Canva",
+    "zhHant": "Canva"
+  },
+  "services": [
+    {
+      "id": "canva",
+      "name": "Canva",
+      "zh": "可画",
+      "zhHant": "可畫",
+      "category": "productivity",
+      "names": [
+        "canva.com",
+        "canva.cn"
+      ]
+    },
+    {
+      "id": "affinity",
+      "name": "Affinity",
+      "zh": "Affinity",
+      "zhHant": "Affinity",
+      "category": "productivity",
+      "names": [
+        "affinity.serif.com"
+      ]
+    },
+    {
+      "id": "leonardo-ai",
+      "name": "Leonardo.Ai",
+      "zh": "Leonardo.Ai",
+      "zhHant": "Leonardo.Ai",
+      "category": "ai",
+      "names": [
+        "leonardo.ai"
+      ]
+    }
+  ]
+}

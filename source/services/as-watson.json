@@ -39,6 +39,56 @@
       "names": [
         "fortress.com.hk"
       ]
+    },
+    {
+      "id": "watsons-water",
+      "name": "Watsons Water",
+      "zh": "屈臣氏蒸馏水",
+      "zhHant": "屈臣氏蒸餾水",
+      "category": "shopping",
+      "names": [
+        "watsons-water.com"
+      ]
+    },
+    {
+      "id": "watsons-wine",
+      "name": "Watson's Wine",
+      "zh": "屈臣氏酒窖",
+      "zhHant": "屈臣氏酒窖",
+      "category": "shopping",
+      "names": [
+        "watsonswine.com"
+      ]
+    },
+    {
+      "id": "marionnaud",
+      "name": "Marionnaud",
+      "zh": "Marionnaud",
+      "zhHant": "Marionnaud",
+      "category": "shopping",
+      "names": [
+        "marionnaud.com"
+      ]
+    },
+    {
+      "id": "superdrug",
+      "name": "Superdrug",
+      "zh": "Superdrug",
+      "zhHant": "Superdrug",
+      "category": "shopping",
+      "names": [
+        "superdrug.com"
+      ]
+    },
+    {
+      "id": "great-food-hall",
+      "name": "Great Food Hall",
+      "zh": "Great Food Hall",
+      "zhHant": "Great Food Hall",
+      "category": "shopping",
+      "names": [
+        "greatfoodhall.com"
+      ]
     }
   ]
 }

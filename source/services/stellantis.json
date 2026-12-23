@@ -1,0 +1,61 @@
+{
+  "owner": {
+    "id": "stellantis",
+    "name": "Stellantis",
+    "zh": "斯特兰蒂斯",
+    "zhHant": "斯特蘭蒂斯"
+  },
+  "services": [
+    {
+      "id": "jeep",
+      "name": "Jeep",
+      "zh": "吉普",
+      "zhHant": "吉普",
+      "category": "lifestyle",
+      "names": [
+        "jeep.com"
+      ]
+    },
+    {
+      "id": "dodge",
+      "name": "Dodge",
+      "zh": "道奇",
+      "zhHant": "道奇",
+      "category": "lifestyle",
+      "names": [
+        "dodge.com"
+      ]
+    },
+    {
+      "id": "ram-trucks",
+      "name": "Ram",
+      "zh": "Ram",
+      "zhHant": "Ram",
+      "category": "lifestyle",
+      "names": [
+        "ramtrucks.com"
+      ]
+    },
+    {
+      "id": "peugeot",
+      "name": "Peugeot",
+      "zh": "标致",
+      "zhHant": "標緻",
+      "category": "lifestyle",
+      "names": [
+        "peugeot.com",
+        "peugeot.fr"
+      ]
+    },
+    {
+      "id": "fiat",
+      "name": "Fiat",
+      "zh": "菲亚特",
+      "zhHant": "菲亞特",
+      "category": "lifestyle",
+      "names": [
+        "fiat.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "owner": {
+    "id": "choice-hotels",
+    "name": "Choice Hotels",
+    "zh": "精选国际酒店",
+    "zhHant": "精選國際酒店"
+  },
+  "services": [
+    {
+      "id": "choice-hotels",
+      "name": "Choice Hotels",
+      "zh": "精选国际酒店",
+      "zhHant": "精選國際酒店",
+      "category": "lifestyle",
+      "names": [
+        "choicehotels.com"
+      ]
+    },
+    {
+      "id": "comfort-inn",
+      "name": "Comfort Inn",
+      "zh": "舒适酒店",
+      "zhHant": "舒適酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "quality-inn",
+      "name": "Quality Inn",
+      "zh": "品质酒店",
+      "zhHant": "品質酒店",
+      "category": "lifestyle"
+    }
+  ]
+}

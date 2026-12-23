@@ -209,17 +209,6 @@
       ]
     },
     {
-      "id": "canva",
-      "name": "Canva",
-      "zh": "可画",
-      "zhHant": "可畫",
-      "category": "productivity",
-      "names": [
-        "canva.com",
-        "canva.cn"
-      ]
-    },
-    {
       "id": "evernote",
       "name": "Evernote",
       "zh": "Evernote",
@@ -369,6 +358,1078 @@
       "category": "productivity",
       "names": [
         "afdian.com"
+      ]
+    },
+    {
+      "id": "asana",
+      "name": "Asana",
+      "zh": "Asana",
+      "zhHant": "Asana",
+      "category": "productivity",
+      "names": [
+        "asana.com"
+      ]
+    },
+    {
+      "id": "monday",
+      "name": "monday.com",
+      "zh": "monday.com",
+      "zhHant": "monday.com",
+      "category": "productivity",
+      "names": [
+        "monday.com"
+      ]
+    },
+    {
+      "id": "clickup",
+      "name": "ClickUp",
+      "zh": "ClickUp",
+      "zhHant": "ClickUp",
+      "category": "productivity",
+      "names": [
+        "clickup.com"
+      ]
+    },
+    {
+      "id": "basecamp",
+      "name": "Basecamp",
+      "zh": "Basecamp",
+      "zhHant": "Basecamp",
+      "category": "productivity",
+      "names": [
+        "basecamp.com",
+        "hey.com"
+      ]
+    },
+    {
+      "id": "airtable",
+      "name": "Airtable",
+      "zh": "Airtable",
+      "zhHant": "Airtable",
+      "category": "productivity",
+      "names": [
+        "airtable.com"
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda",
+      "zh": "Coda",
+      "zhHant": "Coda",
+      "category": "productivity",
+      "names": [
+        "coda.io"
+      ]
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "zh": "Miro",
+      "zhHant": "Miro",
+      "category": "productivity",
+      "names": [
+        "miro.com"
+      ]
+    },
+    {
+      "id": "todoist",
+      "name": "Todoist",
+      "zh": "Todoist",
+      "zhHant": "Todoist",
+      "category": "productivity",
+      "names": [
+        "todoist.com",
+        "doist.com"
+      ]
+    },
+    {
+      "id": "ticktick",
+      "name": "TickTick",
+      "zh": "滴答清单",
+      "zhHant": "滴答清單",
+      "category": "productivity",
+      "names": [
+        "ticktick.com",
+        "dida365.com"
+      ]
+    },
+    {
+      "id": "omni-group",
+      "name": "Omni Group",
+      "zh": "Omni Group",
+      "zhHant": "Omni Group",
+      "category": "productivity",
+      "names": [
+        "omnigroup.com"
+      ]
+    },
+    {
+      "id": "fantastical",
+      "name": "Fantastical",
+      "zh": "Fantastical",
+      "zhHant": "Fantastical",
+      "category": "productivity",
+      "names": [
+        "flexibits.com"
+      ]
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "zh": "Obsidian",
+      "zhHant": "Obsidian",
+      "category": "productivity",
+      "names": [
+        "obsidian.md"
+      ]
+    },
+    {
+      "id": "bear",
+      "name": "Bear",
+      "zh": "Bear",
+      "zhHant": "Bear",
+      "category": "productivity",
+      "names": [
+        "bear.app"
+      ]
+    },
+    {
+      "id": "craft",
+      "name": "Craft",
+      "zh": "Craft",
+      "zhHant": "Craft",
+      "category": "productivity",
+      "names": [
+        "craft.do"
+      ]
+    },
+    {
+      "id": "goodnotes",
+      "name": "Goodnotes",
+      "zh": "Goodnotes",
+      "zhHant": "Goodnotes",
+      "category": "productivity",
+      "names": [
+        "goodnotes.com"
+      ]
+    },
+    {
+      "id": "notability",
+      "name": "Notability",
+      "zh": "Notability",
+      "zhHant": "Notability",
+      "category": "productivity",
+      "names": [
+        "notability.com"
+      ]
+    },
+    {
+      "id": "mubu",
+      "name": "Mubu",
+      "zh": "幕布",
+      "zhHant": "幕布",
+      "category": "productivity",
+      "names": [
+        "mubu.com"
+      ]
+    },
+    {
+      "id": "flomo",
+      "name": "flomo",
+      "zh": "浮墨",
+      "zhHant": "浮墨",
+      "category": "productivity",
+      "names": [
+        "flomoapp.com"
+      ]
+    },
+    {
+      "id": "shimo",
+      "name": "Shimo",
+      "zh": "石墨文档",
+      "zhHant": "石墨文檔",
+      "category": "productivity",
+      "names": [
+        "shimo.im"
+      ]
+    },
+    {
+      "id": "wolai",
+      "name": "wolai",
+      "zh": "我来",
+      "zhHant": "我來",
+      "category": "productivity",
+      "names": [
+        "wolai.com"
+      ]
+    },
+    {
+      "id": "xmind",
+      "name": "Xmind",
+      "zh": "Xmind",
+      "zhHant": "Xmind",
+      "category": "productivity",
+      "names": [
+        "xmind.com",
+        "xmind.cn",
+        "xmind.app"
+      ]
+    },
+    {
+      "id": "processon",
+      "name": "ProcessOn",
+      "zh": "ProcessOn",
+      "zhHant": "ProcessOn",
+      "category": "productivity",
+      "names": [
+        "processon.com"
+      ]
+    },
+    {
+      "id": "calendly",
+      "name": "Calendly",
+      "zh": "Calendly",
+      "zhHant": "Calendly",
+      "category": "productivity",
+      "names": [
+        "calendly.com"
+      ]
+    },
+    {
+      "id": "cal-com",
+      "name": "Cal.com",
+      "zh": "Cal.com",
+      "zhHant": "Cal.com",
+      "category": "productivity",
+      "names": [
+        "cal.com"
+      ]
+    },
+    {
+      "id": "typeform",
+      "name": "Typeform",
+      "zh": "Typeform",
+      "zhHant": "Typeform",
+      "category": "productivity",
+      "names": [
+        "typeform.com"
+      ]
+    },
+    {
+      "id": "surveymonkey",
+      "name": "SurveyMonkey",
+      "zh": "SurveyMonkey",
+      "zhHant": "SurveyMonkey",
+      "category": "productivity",
+      "names": [
+        "surveymonkey.com"
+      ]
+    },
+    {
+      "id": "wjx",
+      "name": "Wenjuanxing",
+      "zh": "问卷星",
+      "zhHant": "問卷星",
+      "category": "productivity",
+      "names": [
+        "wjx.cn",
+        "wjx.com"
+      ]
+    },
+    {
+      "id": "tally",
+      "name": "Tally",
+      "zh": "Tally",
+      "zhHant": "Tally",
+      "category": "productivity",
+      "names": [
+        "tally.so"
+      ]
+    },
+    {
+      "id": "hubspot",
+      "name": "HubSpot",
+      "zh": "HubSpot",
+      "zhHant": "HubSpot",
+      "category": "productivity",
+      "names": [
+        "hubspot.com"
+      ]
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce",
+      "zh": "赛富时",
+      "zhHant": "賽富時",
+      "category": "productivity",
+      "names": [
+        "salesforce.com",
+        "force.com"
+      ]
+    },
+    {
+      "id": "zendesk",
+      "name": "Zendesk",
+      "zh": "Zendesk",
+      "zhHant": "Zendesk",
+      "category": "productivity",
+      "names": [
+        "zendesk.com"
+      ]
+    },
+    {
+      "id": "freshworks",
+      "name": "Freshworks",
+      "zh": "Freshworks",
+      "zhHant": "Freshworks",
+      "category": "productivity",
+      "names": [
+        "freshworks.com",
+        "freshdesk.com"
+      ]
+    },
+    {
+      "id": "zoho",
+      "name": "Zoho",
+      "zh": "Zoho",
+      "zhHant": "Zoho",
+      "category": "productivity",
+      "names": [
+        "zoho.com"
+      ]
+    },
+    {
+      "id": "sap",
+      "name": "SAP",
+      "zh": "思爱普",
+      "zhHant": "思愛普",
+      "category": "productivity",
+      "names": [
+        "sap.com"
+      ]
+    },
+    {
+      "id": "servicenow",
+      "name": "ServiceNow",
+      "zh": "ServiceNow",
+      "zhHant": "ServiceNow",
+      "category": "productivity",
+      "names": [
+        "servicenow.com"
+      ]
+    },
+    {
+      "id": "workday",
+      "name": "Workday",
+      "zh": "Workday",
+      "zhHant": "Workday",
+      "category": "productivity",
+      "names": [
+        "workday.com",
+        "myworkday.com"
+      ]
+    },
+    {
+      "id": "kingdee",
+      "name": "Kingdee",
+      "zh": "金蝶",
+      "zhHant": "金蝶",
+      "category": "productivity",
+      "names": [
+        "kingdee.com"
+      ]
+    },
+    {
+      "id": "yonyou",
+      "name": "Yonyou",
+      "zh": "用友",
+      "zhHant": "用友",
+      "category": "productivity",
+      "names": [
+        "yonyou.com"
+      ]
+    },
+    {
+      "id": "klaviyo",
+      "name": "Klaviyo",
+      "zh": "Klaviyo",
+      "zhHant": "Klaviyo",
+      "category": "productivity",
+      "names": [
+        "klaviyo.com"
+      ]
+    },
+    {
+      "id": "kit",
+      "name": "Kit",
+      "zh": "Kit",
+      "zhHant": "Kit",
+      "category": "productivity",
+      "names": [
+        "kit.com",
+        "convertkit.com"
+      ]
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "zh": "Zapier",
+      "zhHant": "Zapier",
+      "category": "productivity",
+      "names": [
+        "zapier.com"
+      ]
+    },
+    {
+      "id": "make-com",
+      "name": "Make",
+      "zh": "Make",
+      "zhHant": "Make",
+      "category": "productivity",
+      "names": [
+        "make.com"
+      ]
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "zh": "n8n",
+      "zhHant": "n8n",
+      "category": "productivity",
+      "names": [
+        "n8n.io",
+        "n8n.cloud"
+      ]
+    },
+    {
+      "id": "ifttt",
+      "name": "IFTTT",
+      "zh": "IFTTT",
+      "zhHant": "IFTTT",
+      "category": "productivity",
+      "names": [
+        "ifttt.com"
+      ]
+    },
+    {
+      "id": "loom",
+      "name": "Loom",
+      "zh": "Loom",
+      "zhHant": "Loom",
+      "category": "productivity",
+      "names": [
+        "loom.com"
+      ]
+    },
+    {
+      "id": "descript",
+      "name": "Descript",
+      "zh": "Descript",
+      "zhHant": "Descript",
+      "category": "productivity",
+      "names": [
+        "descript.com"
+      ]
+    },
+    {
+      "id": "otter-ai",
+      "name": "Otter.ai",
+      "zh": "Otter.ai",
+      "zhHant": "Otter.ai",
+      "category": "productivity",
+      "names": [
+        "otter.ai"
+      ]
+    },
+    {
+      "id": "granola",
+      "name": "Granola",
+      "zh": "Granola",
+      "zhHant": "Granola",
+      "category": "productivity",
+      "names": [
+        "granola.ai"
+      ]
+    },
+    {
+      "id": "fireflies",
+      "name": "Fireflies.ai",
+      "zh": "Fireflies.ai",
+      "zhHant": "Fireflies.ai",
+      "category": "productivity",
+      "names": [
+        "fireflies.ai"
+      ]
+    },
+    {
+      "id": "superhuman",
+      "name": "Superhuman",
+      "zh": "Superhuman",
+      "zhHant": "Superhuman",
+      "category": "productivity",
+      "names": [
+        "superhuman.com"
+      ]
+    },
+    {
+      "id": "fastmail",
+      "name": "Fastmail",
+      "zh": "Fastmail",
+      "zhHant": "Fastmail",
+      "category": "productivity",
+      "names": [
+        "fastmail.com"
+      ]
+    },
+    {
+      "id": "tuta",
+      "name": "Tuta",
+      "zh": "Tuta",
+      "zhHant": "Tuta",
+      "category": "productivity",
+      "names": [
+        "tuta.com",
+        "tutanota.com"
+      ]
+    },
+    {
+      "id": "sketch",
+      "name": "Sketch",
+      "zh": "Sketch",
+      "zhHant": "Sketch",
+      "category": "productivity",
+      "names": [
+        "sketch.com"
+      ]
+    },
+    {
+      "id": "framer",
+      "name": "Framer",
+      "zh": "Framer",
+      "zhHant": "Framer",
+      "category": "productivity",
+      "names": [
+        "framer.com"
+      ]
+    },
+    {
+      "id": "webflow",
+      "name": "Webflow",
+      "zh": "Webflow",
+      "zhHant": "Webflow",
+      "category": "productivity",
+      "names": [
+        "webflow.com"
+      ]
+    },
+    {
+      "id": "wix",
+      "name": "Wix",
+      "zh": "Wix",
+      "zhHant": "Wix",
+      "category": "productivity",
+      "names": [
+        "wix.com"
+      ]
+    },
+    {
+      "id": "procreate",
+      "name": "Procreate",
+      "zh": "Procreate",
+      "zhHant": "Procreate",
+      "category": "productivity",
+      "names": [
+        "procreate.com"
+      ]
+    },
+    {
+      "id": "clip-studio",
+      "name": "Clip Studio Paint",
+      "zh": "优动漫",
+      "zhHant": "優動漫",
+      "category": "productivity",
+      "names": [
+        "clipstudio.net",
+        "clip-studio.com"
+      ]
+    },
+    {
+      "id": "autodesk",
+      "name": "Autodesk",
+      "zh": "欧特克",
+      "zhHant": "歐特克",
+      "category": "productivity",
+      "names": [
+        "autodesk.com",
+        "autodesk.com.cn"
+      ]
+    },
+    {
+      "id": "sketchup",
+      "name": "SketchUp",
+      "zh": "草图大师",
+      "zhHant": "草圖大師",
+      "category": "productivity",
+      "names": [
+        "sketchup.com"
+      ]
+    },
+    {
+      "id": "solidworks",
+      "name": "SOLIDWORKS",
+      "zh": "SOLIDWORKS",
+      "zhHant": "SOLIDWORKS",
+      "category": "productivity",
+      "names": [
+        "solidworks.com",
+        "3ds.com"
+      ]
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "zh": "Blender",
+      "zhHant": "Blender",
+      "category": "productivity",
+      "names": [
+        "blender.org"
+      ]
+    },
+    {
+      "id": "blackmagic-design",
+      "name": "Blackmagic Design",
+      "zh": "Blackmagic Design",
+      "zhHant": "Blackmagic Design",
+      "category": "productivity",
+      "names": [
+        "blackmagicdesign.com"
+      ]
+    },
+    {
+      "id": "vsco",
+      "name": "VSCO",
+      "zh": "VSCO",
+      "zhHant": "VSCO",
+      "category": "productivity",
+      "names": [
+        "vsco.co"
+      ]
+    },
+    {
+      "id": "picsart",
+      "name": "Picsart",
+      "zh": "美易",
+      "zhHant": "美易",
+      "category": "productivity",
+      "names": [
+        "picsart.com"
+      ]
+    },
+    {
+      "id": "lightricks",
+      "name": "Lightricks",
+      "zh": "Lightricks",
+      "zhHant": "Lightricks",
+      "category": "productivity",
+      "names": [
+        "lightricks.com"
+      ]
+    },
+    {
+      "id": "bending-spoons",
+      "name": "Bending Spoons",
+      "zh": "Bending Spoons",
+      "zhHant": "Bending Spoons",
+      "category": "productivity",
+      "names": [
+        "bendingspoons.com"
+      ]
+    },
+    {
+      "id": "gaoding",
+      "name": "Gaoding",
+      "zh": "稿定设计",
+      "zhHant": "稿定設計",
+      "category": "productivity",
+      "names": [
+        "gaoding.com"
+      ]
+    },
+    {
+      "id": "chuangkit",
+      "name": "Chuangkit",
+      "zh": "创客贴",
+      "zhHant": "創客貼",
+      "category": "productivity",
+      "names": [
+        "chuangkit.com"
+      ]
+    },
+    {
+      "id": "mastergo",
+      "name": "MasterGo",
+      "zh": "MasterGo",
+      "zhHant": "MasterGo",
+      "category": "productivity",
+      "names": [
+        "mastergo.com"
+      ]
+    },
+    {
+      "id": "jsdesign",
+      "name": "JsDesign",
+      "zh": "即时设计",
+      "zhHant": "即時設計",
+      "category": "productivity",
+      "names": [
+        "js.design"
+      ]
+    },
+    {
+      "id": "modao",
+      "name": "Modao",
+      "zh": "墨刀",
+      "zhHant": "墨刀",
+      "category": "productivity",
+      "names": [
+        "modao.cc"
+      ]
+    },
+    {
+      "id": "lanhu",
+      "name": "Lanhu",
+      "zh": "蓝湖",
+      "zhHant": "藍湖",
+      "category": "productivity",
+      "names": [
+        "lanhuapp.com"
+      ]
+    },
+    {
+      "id": "bitwarden",
+      "name": "Bitwarden",
+      "zh": "Bitwarden",
+      "zhHant": "Bitwarden",
+      "category": "productivity",
+      "names": [
+        "bitwarden.com"
+      ]
+    },
+    {
+      "id": "lastpass",
+      "name": "LastPass",
+      "zh": "LastPass",
+      "zhHant": "LastPass",
+      "category": "productivity",
+      "names": [
+        "lastpass.com"
+      ]
+    },
+    {
+      "id": "dashlane",
+      "name": "Dashlane",
+      "zh": "Dashlane",
+      "zhHant": "Dashlane",
+      "category": "productivity",
+      "names": [
+        "dashlane.com"
+      ]
+    },
+    {
+      "id": "keeper",
+      "name": "Keeper",
+      "zh": "Keeper",
+      "zhHant": "Keeper",
+      "category": "productivity",
+      "names": [
+        "keepersecurity.com"
+      ]
+    },
+    {
+      "id": "yubico",
+      "name": "Yubico",
+      "zh": "Yubico",
+      "zhHant": "Yubico",
+      "category": "productivity",
+      "names": [
+        "yubico.com"
+      ]
+    },
+    {
+      "id": "okta",
+      "name": "Okta",
+      "zh": "Okta",
+      "zhHant": "Okta",
+      "category": "productivity",
+      "names": [
+        "okta.com",
+        "auth0.com"
+      ]
+    },
+    {
+      "id": "norton",
+      "name": "Norton",
+      "zh": "诺顿",
+      "zhHant": "諾頓",
+      "category": "productivity",
+      "names": [
+        "norton.com"
+      ]
+    },
+    {
+      "id": "mcafee",
+      "name": "McAfee",
+      "zh": "迈克菲",
+      "zhHant": "邁克菲",
+      "category": "productivity",
+      "names": [
+        "mcafee.com"
+      ]
+    },
+    {
+      "id": "kaspersky",
+      "name": "Kaspersky",
+      "zh": "卡巴斯基",
+      "zhHant": "卡巴斯基",
+      "category": "productivity",
+      "names": [
+        "kaspersky.com",
+        "kaspersky.com.cn"
+      ]
+    },
+    {
+      "id": "bitdefender",
+      "name": "Bitdefender",
+      "zh": "Bitdefender",
+      "zhHant": "Bitdefender",
+      "category": "productivity",
+      "names": [
+        "bitdefender.com"
+      ]
+    },
+    {
+      "id": "malwarebytes",
+      "name": "Malwarebytes",
+      "zh": "Malwarebytes",
+      "zhHant": "Malwarebytes",
+      "category": "productivity",
+      "names": [
+        "malwarebytes.com"
+      ]
+    },
+    {
+      "id": "huorong",
+      "name": "Huorong",
+      "zh": "火绒安全",
+      "zhHant": "火絨安全",
+      "category": "productivity",
+      "names": [
+        "huorong.cn"
+      ]
+    },
+    {
+      "id": "crowdstrike",
+      "name": "CrowdStrike",
+      "zh": "CrowdStrike",
+      "zhHant": "CrowdStrike",
+      "category": "productivity",
+      "names": [
+        "crowdstrike.com"
+      ]
+    },
+    {
+      "id": "surfshark",
+      "name": "Surfshark",
+      "zh": "Surfshark",
+      "zhHant": "Surfshark",
+      "category": "productivity",
+      "names": [
+        "surfshark.com"
+      ]
+    },
+    {
+      "id": "mullvad",
+      "name": "Mullvad",
+      "zh": "Mullvad",
+      "zhHant": "Mullvad",
+      "category": "productivity",
+      "names": [
+        "mullvad.net"
+      ]
+    },
+    {
+      "id": "private-internet-access",
+      "name": "Private Internet Access",
+      "zh": "Private Internet Access",
+      "zhHant": "Private Internet Access",
+      "category": "productivity",
+      "names": [
+        "privateinternetaccess.com"
+      ]
+    },
+    {
+      "id": "cyberghost",
+      "name": "CyberGhost",
+      "zh": "CyberGhost",
+      "zhHant": "CyberGhost",
+      "category": "productivity",
+      "names": [
+        "cyberghostvpn.com"
+      ]
+    },
+    {
+      "id": "windscribe",
+      "name": "Windscribe",
+      "zh": "Windscribe",
+      "zhHant": "Windscribe",
+      "category": "productivity",
+      "names": [
+        "windscribe.com"
+      ]
+    },
+    {
+      "id": "nextdns",
+      "name": "NextDNS",
+      "zh": "NextDNS",
+      "zhHant": "NextDNS",
+      "category": "productivity",
+      "names": [
+        "nextdns.io"
+      ]
+    },
+    {
+      "id": "adguard",
+      "name": "AdGuard",
+      "zh": "AdGuard",
+      "zhHant": "AdGuard",
+      "category": "productivity",
+      "names": [
+        "adguard.com",
+        "adguard-dns.io"
+      ]
+    },
+    {
+      "id": "teamviewer",
+      "name": "TeamViewer",
+      "zh": "TeamViewer",
+      "zhHant": "TeamViewer",
+      "category": "productivity",
+      "names": [
+        "teamviewer.com",
+        "teamviewer.cn"
+      ]
+    },
+    {
+      "id": "anydesk",
+      "name": "AnyDesk",
+      "zh": "AnyDesk",
+      "zhHant": "AnyDesk",
+      "category": "productivity",
+      "names": [
+        "anydesk.com"
+      ]
+    },
+    {
+      "id": "sunlogin",
+      "name": "Sunlogin",
+      "zh": "向日葵远程控制",
+      "zhHant": "向日葵遠程控制",
+      "category": "productivity",
+      "names": [
+        "sunlogin.oray.com",
+        "oray.com"
+      ]
+    },
+    {
+      "id": "todesk",
+      "name": "ToDesk",
+      "zh": "ToDesk",
+      "zhHant": "ToDesk",
+      "category": "productivity",
+      "names": [
+        "todesk.com"
+      ]
+    },
+    {
+      "id": "parallels",
+      "name": "Parallels",
+      "zh": "Parallels",
+      "zhHant": "Parallels",
+      "category": "productivity",
+      "names": [
+        "parallels.com",
+        "parallels.cn"
+      ]
+    },
+    {
+      "id": "vmware",
+      "name": "VMware",
+      "zh": "威睿",
+      "zhHant": "威睿",
+      "category": "productivity",
+      "names": [
+        "vmware.com"
+      ]
+    },
+    {
+      "id": "codeweavers",
+      "name": "CodeWeavers",
+      "zh": "CodeWeavers",
+      "zhHant": "CodeWeavers",
+      "category": "productivity",
+      "names": [
+        "codeweavers.com"
+      ]
+    },
+    {
+      "id": "macpaw",
+      "name": "MacPaw",
+      "zh": "MacPaw",
+      "zhHant": "MacPaw",
+      "category": "productivity",
+      "names": [
+        "macpaw.com",
+        "cleanmymac.com"
+      ]
+    },
+    {
+      "id": "alfred",
+      "name": "Alfred",
+      "zh": "Alfred",
+      "zhHant": "Alfred",
+      "category": "productivity",
+      "names": [
+        "alfredapp.com"
+      ]
+    },
+    {
+      "id": "rogue-amoeba",
+      "name": "Rogue Amoeba",
+      "zh": "Rogue Amoeba",
+      "zhHant": "Rogue Amoeba",
+      "category": "productivity",
+      "names": [
+        "rogueamoeba.com"
+      ]
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "zh": "Warp",
+      "zhHant": "Warp",
+      "category": "productivity",
+      "names": [
+        "warp.dev"
+      ]
+    },
+    {
+      "id": "fastspring",
+      "name": "FastSpring",
+      "zh": "FastSpring",
+      "zhHant": "FastSpring",
+      "category": "productivity",
+      "names": [
+        "fastspring.com"
       ]
     }
   ]

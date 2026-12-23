@@ -1,0 +1,64 @@
+{
+  "owner": {
+    "id": "jinjiang",
+    "name": "Jin Jiang",
+    "zh": "锦江",
+    "zhHant": "錦江"
+  },
+  "services": [
+    {
+      "id": "jinjiang",
+      "name": "Jin Jiang",
+      "zh": "锦江酒店",
+      "zhHant": "錦江酒店",
+      "category": "lifestyle",
+      "names": [
+        "jinjianghotels.com.cn"
+      ]
+    },
+    {
+      "id": "vienna-hotels",
+      "name": "Vienna Hotels",
+      "zh": "维也纳酒店",
+      "zhHant": "維也納酒店",
+      "category": "lifestyle",
+      "names": [
+        "wyn88.com"
+      ]
+    },
+    {
+      "id": "7-days-inn",
+      "name": "7 Days Inn",
+      "zh": "7 天酒店",
+      "zhHant": "7 天酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "lavande",
+      "name": "Lavande Hotels",
+      "zh": "丽枫酒店",
+      "zhHant": "麗楓酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "campanile",
+      "name": "Campanile",
+      "zh": "康铂酒店",
+      "zhHant": "康鉑酒店",
+      "category": "lifestyle",
+      "names": [
+        "campanile.com"
+      ]
+    },
+    {
+      "id": "radisson",
+      "name": "Radisson Hotels",
+      "zh": "丽笙酒店",
+      "zhHant": "麗笙酒店",
+      "category": "lifestyle",
+      "names": [
+        "radissonhotels.com"
+      ]
+    }
+  ]
+}

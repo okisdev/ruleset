@@ -1,0 +1,37 @@
+{
+  "owner": {
+    "id": "hk-government-group",
+    "name": "Hong Kong Government",
+    "zh": "香港特区政府",
+    "zhHant": "香港特區政府"
+  },
+  "services": [
+    {
+      "id": "hk-government",
+      "name": "Government of the Hong Kong SAR",
+      "zh": "香港特别行政区政府",
+      "zhHant": "香港特別行政區政府",
+      "category": "lifestyle",
+      "names": [
+        "gov.hk"
+      ]
+    },
+    {
+      "id": "hketoll",
+      "name": "HKeToll",
+      "zh": "易通行",
+      "zhHant": "易通行",
+      "category": "lifestyle",
+      "names": [
+        "hketoll.gov.hk"
+      ]
+    },
+    {
+      "id": "hkemeter",
+      "name": "HKeMeter",
+      "zh": "入表易",
+      "zhHant": "入表易",
+      "category": "lifestyle"
+    }
+  ]
+}

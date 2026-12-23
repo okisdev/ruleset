@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "oct",
+    "name": "OCT",
+    "zh": "华侨城",
+    "zhHant": "華僑城"
+  },
+  "services": [
+    {
+      "id": "happy-valley",
+      "name": "Happy Valley",
+      "zh": "欢乐谷",
+      "zhHant": "歡樂谷",
+      "category": "lifestyle",
+      "names": [
+        "happyvalley.cn"
+      ]
+    },
+    {
+      "id": "window-of-the-world",
+      "name": "Window of the World",
+      "zh": "世界之窗",
+      "zhHant": "世界之窗",
+      "category": "lifestyle",
+      "names": [
+        "szwwco.com"
+      ]
+    },
+    {
+      "id": "splendid-china",
+      "name": "Splendid China Folk Village",
+      "zh": "锦绣中华民俗村",
+      "zhHant": "錦繡中華民俗村",
+      "category": "lifestyle",
+      "names": [
+        "cn5000.com.cn"
+      ]
+    }
+  ]
+}

@@ -180,6 +180,391 @@
       "names": [
         "gog.com"
       ]
+    },
+    {
+      "id": "square-enix",
+      "name": "Square Enix",
+      "zh": "史克威尔艾尼克斯",
+      "zhHant": "史克威爾艾尼克斯",
+      "category": "gaming",
+      "names": [
+        "square-enix.com",
+        "square-enix-games.com"
+      ]
+    },
+    {
+      "id": "capcom",
+      "name": "Capcom",
+      "zh": "卡普空",
+      "zhHant": "卡普空",
+      "category": "gaming",
+      "names": [
+        "capcom.com",
+        "capcom.co.jp"
+      ]
+    },
+    {
+      "id": "konami",
+      "name": "Konami",
+      "zh": "科乐美",
+      "zhHant": "科樂美",
+      "category": "gaming",
+      "names": [
+        "konami.com"
+      ]
+    },
+    {
+      "id": "sega",
+      "name": "SEGA",
+      "zh": "世嘉",
+      "zhHant": "世嘉",
+      "category": "gaming",
+      "names": [
+        "sega.com",
+        "sega.jp"
+      ]
+    },
+    {
+      "id": "bandai-namco",
+      "name": "Bandai Namco Entertainment",
+      "zh": "万代南梦宫娱乐",
+      "zhHant": "萬代南夢宮娛樂",
+      "category": "gaming",
+      "names": [
+        "bandainamcoent.com"
+      ]
+    },
+    {
+      "id": "koei-tecmo",
+      "name": "Koei Tecmo",
+      "zh": "光荣特库摩",
+      "zhHant": "光榮特庫摩",
+      "category": "gaming",
+      "names": [
+        "koeitecmoamerica.com",
+        "koeitecmo.co.jp"
+      ]
+    },
+    {
+      "id": "fromsoftware",
+      "name": "FromSoftware",
+      "zh": "FromSoftware",
+      "zhHant": "FromSoftware",
+      "category": "gaming",
+      "names": [
+        "fromsoftware.jp"
+      ]
+    },
+    {
+      "id": "cd-projekt",
+      "name": "CD Projekt",
+      "zh": "CD Projekt",
+      "zhHant": "CD Projekt",
+      "category": "gaming",
+      "names": [
+        "cdprojekt.com",
+        "cdprojektred.com"
+      ]
+    },
+    {
+      "id": "krafton",
+      "name": "KRAFTON",
+      "zh": "KRAFTON",
+      "zhHant": "KRAFTON",
+      "category": "gaming",
+      "names": [
+        "krafton.com",
+        "pubg.com"
+      ]
+    },
+    {
+      "id": "nexon",
+      "name": "Nexon",
+      "zh": "纳克森",
+      "zhHant": "納克森",
+      "category": "gaming",
+      "names": [
+        "nexon.com"
+      ]
+    },
+    {
+      "id": "ncsoft",
+      "name": "NCSOFT",
+      "zh": "NCSOFT",
+      "zhHant": "NCSOFT",
+      "category": "gaming",
+      "names": [
+        "ncsoft.com",
+        "plaync.com"
+      ]
+    },
+    {
+      "id": "netmarble",
+      "name": "Netmarble",
+      "zh": "网石",
+      "zhHant": "網石",
+      "category": "gaming",
+      "names": [
+        "netmarble.com"
+      ]
+    },
+    {
+      "id": "supercell",
+      "name": "Supercell",
+      "zh": "超级细胞",
+      "zhHant": "超級細胞",
+      "category": "gaming",
+      "names": [
+        "supercell.com"
+      ]
+    },
+    {
+      "id": "niantic",
+      "name": "Niantic",
+      "zh": "Niantic",
+      "zhHant": "Niantic",
+      "category": "gaming",
+      "names": [
+        "nianticlabs.com",
+        "nianticspatial.com"
+      ]
+    },
+    {
+      "id": "garena",
+      "name": "Garena",
+      "zh": "Garena",
+      "zhHant": "Garena",
+      "category": "gaming",
+      "names": [
+        "garena.com",
+        "garena.sg"
+      ]
+    },
+    {
+      "id": "hypergryph",
+      "name": "Hypergryph",
+      "zh": "鹰角网络",
+      "zhHant": "鷹角網絡",
+      "category": "gaming",
+      "names": [
+        "hypergryph.com",
+        "gryphline.com"
+      ]
+    },
+    {
+      "id": "kuro-games",
+      "name": "Kuro Games",
+      "zh": "库洛游戏",
+      "zhHant": "庫洛遊戲",
+      "category": "gaming",
+      "names": [
+        "kurogames.com"
+      ]
+    },
+    {
+      "id": "yostar",
+      "name": "Yostar",
+      "zh": "悠星网络",
+      "zhHant": "悠星網絡",
+      "category": "gaming",
+      "names": [
+        "yo-star.com"
+      ]
+    },
+    {
+      "id": "perfect-world",
+      "name": "Perfect World",
+      "zh": "完美世界",
+      "zhHant": "完美世界",
+      "category": "gaming",
+      "names": [
+        "wanmei.com",
+        "perfectworld.com"
+      ]
+    },
+    {
+      "id": "37-interactive",
+      "name": "37 Interactive",
+      "zh": "三七互娱",
+      "zhHant": "三七互娛",
+      "category": "gaming",
+      "names": [
+        "37.com",
+        "37wan.net"
+      ]
+    },
+    {
+      "id": "lilith",
+      "name": "Lilith Games",
+      "zh": "莉莉丝",
+      "zhHant": "莉莉絲",
+      "category": "gaming",
+      "names": [
+        "lilith.com",
+        "lilithgames.com"
+      ]
+    },
+    {
+      "id": "seasun",
+      "name": "Seasun",
+      "zh": "西山居",
+      "zhHant": "西山居",
+      "category": "gaming",
+      "names": [
+        "xoyo.com"
+      ]
+    },
+    {
+      "id": "4399",
+      "name": "4399",
+      "zh": "4399 小游戏",
+      "zhHant": "4399 小遊戲",
+      "category": "gaming",
+      "names": [
+        "4399.com"
+      ]
+    },
+    {
+      "id": "game-science",
+      "name": "Game Science",
+      "zh": "游戏科学",
+      "zhHant": "遊戲科學",
+      "category": "gaming",
+      "names": [
+        "gamesci.com.cn",
+        "heishenhua.com"
+      ]
+    },
+    {
+      "id": "humble",
+      "name": "Humble Bundle",
+      "zh": "Humble Bundle",
+      "zhHant": "Humble Bundle",
+      "category": "gaming",
+      "names": [
+        "humblebundle.com"
+      ]
+    },
+    {
+      "id": "green-man-gaming",
+      "name": "Green Man Gaming",
+      "zh": "Green Man Gaming",
+      "zhHant": "Green Man Gaming",
+      "category": "gaming",
+      "names": [
+        "greenmangaming.com"
+      ]
+    },
+    {
+      "id": "itch-io",
+      "name": "itch.io",
+      "zh": "itch.io",
+      "zhHant": "itch.io",
+      "category": "gaming",
+      "names": [
+        "itch.io"
+      ]
+    },
+    {
+      "id": "g2a",
+      "name": "G2A",
+      "zh": "G2A",
+      "zhHant": "G2A",
+      "category": "gaming",
+      "names": [
+        "g2a.com"
+      ]
+    },
+    {
+      "id": "kinguin",
+      "name": "Kinguin",
+      "zh": "Kinguin",
+      "zhHant": "Kinguin",
+      "category": "gaming",
+      "names": [
+        "kinguin.net"
+      ]
+    },
+    {
+      "id": "codashop",
+      "name": "Codashop",
+      "zh": "Codashop",
+      "zhHant": "Codashop",
+      "category": "gaming",
+      "names": [
+        "codashop.com"
+      ]
+    },
+    {
+      "id": "boosteroid",
+      "name": "Boosteroid",
+      "zh": "Boosteroid",
+      "zhHant": "Boosteroid",
+      "category": "gaming",
+      "names": [
+        "boosteroid.com"
+      ]
+    },
+    {
+      "id": "unity",
+      "name": "Unity",
+      "zh": "Unity",
+      "zhHant": "Unity",
+      "category": "gaming",
+      "names": [
+        "unity.com",
+        "unity3d.com"
+      ]
+    },
+    {
+      "id": "chess-com",
+      "name": "Chess.com",
+      "zh": "Chess.com",
+      "zhHant": "Chess.com",
+      "category": "gaming",
+      "names": [
+        "chess.com"
+      ]
+    },
+    {
+      "id": "jackbox",
+      "name": "Jackbox Games",
+      "zh": "Jackbox Games",
+      "zhHant": "Jackbox Games",
+      "category": "gaming",
+      "names": [
+        "jackboxgames.com"
+      ]
+    },
+    {
+      "id": "heybox",
+      "name": "Heybox",
+      "zh": "小黑盒",
+      "zhHant": "小黑盒",
+      "category": "gaming",
+      "names": [
+        "xiaoheihe.cn"
+      ]
+    },
+    {
+      "id": "leigod",
+      "name": "Leigod",
+      "zh": "雷神加速器",
+      "zhHant": "雷神加速器",
+      "category": "gaming",
+      "names": [
+        "leigod.com"
+      ]
+    },
+    {
+      "id": "xunyou",
+      "name": "Xunyou",
+      "zh": "迅游加速器",
+      "zhHant": "迅遊加速器",
+      "category": "gaming",
+      "names": [
+        "xunyou.com"
+      ]
     }
   ]
 }

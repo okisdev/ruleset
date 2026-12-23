@@ -1,0 +1,52 @@
+{
+  "owner": {
+    "id": "huazhu",
+    "name": "H World",
+    "zh": "华住集团",
+    "zhHant": "華住集團"
+  },
+  "services": [
+    {
+      "id": "huazhu",
+      "name": "H World",
+      "zh": "华住会",
+      "zhHant": "華住會",
+      "category": "lifestyle",
+      "names": [
+        "huazhu.com",
+        "hworld.com"
+      ]
+    },
+    {
+      "id": "hanting",
+      "name": "HanTing Hotel",
+      "zh": "汉庭酒店",
+      "zhHant": "漢庭酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "ji-hotel",
+      "name": "JI Hotel",
+      "zh": "全季酒店",
+      "zhHant": "全季酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "orange-hotel",
+      "name": "Orange Hotel",
+      "zh": "桔子酒店",
+      "zhHant": "桔子酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "steigenberger",
+      "name": "Steigenberger",
+      "zh": "施柏阁酒店",
+      "zhHant": "施柏閣酒店",
+      "category": "lifestyle",
+      "names": [
+        "steigenberger.com"
+      ]
+    }
+  ]
+}

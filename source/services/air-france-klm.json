@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "air-france-klm",
+    "name": "Air France-KLM",
+    "zh": "法荷航集团",
+    "zhHant": "法荷航集團"
+  },
+  "services": [
+    {
+      "id": "air-france",
+      "name": "Air France",
+      "zh": "法国航空",
+      "zhHant": "法國航空",
+      "category": "lifestyle",
+      "names": [
+        "airfrance.com",
+        "airfrance.fr"
+      ]
+    },
+    {
+      "id": "klm",
+      "name": "KLM",
+      "zh": "荷兰皇家航空",
+      "zhHant": "荷蘭皇家航空",
+      "category": "lifestyle",
+      "names": [
+        "klm.com"
+      ]
+    }
+  ]
+}

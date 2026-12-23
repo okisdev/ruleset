@@ -512,6 +512,261 @@
       "names": [
         "render.com"
       ]
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "zh": "甲骨文",
+      "zhHant": "甲骨文",
+      "category": "cloud",
+      "names": [
+        "oracle.com",
+        "oraclecloud.com"
+      ]
+    },
+    {
+      "id": "heroku",
+      "name": "Heroku",
+      "zh": "Heroku",
+      "zhHant": "Heroku",
+      "category": "cloud",
+      "names": [
+        "heroku.com"
+      ]
+    },
+    {
+      "id": "linode",
+      "name": "Linode",
+      "zh": "Linode",
+      "zhHant": "Linode",
+      "category": "cloud",
+      "names": [
+        "linode.com"
+      ]
+    },
+    {
+      "id": "ovhcloud",
+      "name": "OVHcloud",
+      "zh": "OVHcloud",
+      "zhHant": "OVHcloud",
+      "category": "cloud",
+      "names": [
+        "ovhcloud.com",
+        "ovh.com"
+      ]
+    },
+    {
+      "id": "scaleway",
+      "name": "Scaleway",
+      "zh": "Scaleway",
+      "zhHant": "Scaleway",
+      "category": "cloud",
+      "names": [
+        "scaleway.com"
+      ]
+    },
+    {
+      "id": "contabo",
+      "name": "Contabo",
+      "zh": "Contabo",
+      "zhHant": "Contabo",
+      "category": "cloud",
+      "names": [
+        "contabo.com"
+      ]
+    },
+    {
+      "id": "hostinger",
+      "name": "Hostinger",
+      "zh": "Hostinger",
+      "zhHant": "Hostinger",
+      "category": "cloud",
+      "names": [
+        "hostinger.com"
+      ]
+    },
+    {
+      "id": "bluehost",
+      "name": "Bluehost",
+      "zh": "Bluehost",
+      "zhHant": "Bluehost",
+      "category": "cloud",
+      "names": [
+        "bluehost.com"
+      ]
+    },
+    {
+      "id": "siteground",
+      "name": "SiteGround",
+      "zh": "SiteGround",
+      "zhHant": "SiteGround",
+      "category": "cloud",
+      "names": [
+        "siteground.com"
+      ]
+    },
+    {
+      "id": "wp-engine",
+      "name": "WP Engine",
+      "zh": "WP Engine",
+      "zhHant": "WP Engine",
+      "category": "cloud",
+      "names": [
+        "wpengine.com"
+      ]
+    },
+    {
+      "id": "bandwagonhost",
+      "name": "BandwagonHost",
+      "zh": "搬瓦工",
+      "zhHant": "搬瓦工",
+      "category": "cloud",
+      "names": [
+        "bandwagonhost.com",
+        "bwh81.net"
+      ]
+    },
+    {
+      "id": "racknerd",
+      "name": "RackNerd",
+      "zh": "RackNerd",
+      "zhHant": "RackNerd",
+      "category": "cloud",
+      "names": [
+        "racknerd.com"
+      ]
+    },
+    {
+      "id": "gandi",
+      "name": "Gandi",
+      "zh": "Gandi",
+      "zhHant": "Gandi",
+      "category": "cloud",
+      "names": [
+        "gandi.net"
+      ]
+    },
+    {
+      "id": "name-com",
+      "name": "Name.com",
+      "zh": "Name.com",
+      "zhHant": "Name.com",
+      "category": "cloud",
+      "names": [
+        "name.com"
+      ]
+    },
+    {
+      "id": "dynadot",
+      "name": "Dynadot",
+      "zh": "Dynadot",
+      "zhHant": "Dynadot",
+      "category": "cloud",
+      "names": [
+        "dynadot.com"
+      ]
+    },
+    {
+      "id": "west-cn",
+      "name": "West.cn",
+      "zh": "西部数码",
+      "zhHant": "西部數碼",
+      "category": "cloud",
+      "names": [
+        "west.cn"
+      ]
+    },
+    {
+      "id": "bunny",
+      "name": "bunny.net",
+      "zh": "bunny.net",
+      "zhHant": "bunny.net",
+      "category": "cloud",
+      "names": [
+        "bunny.net"
+      ]
+    },
+    {
+      "id": "cloudinary",
+      "name": "Cloudinary",
+      "zh": "Cloudinary",
+      "zhHant": "Cloudinary",
+      "category": "cloud",
+      "names": [
+        "cloudinary.com"
+      ]
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "zh": "Modal",
+      "zhHant": "Modal",
+      "category": "cloud",
+      "names": [
+        "modal.com"
+      ]
+    },
+    {
+      "id": "runpod",
+      "name": "Runpod",
+      "zh": "Runpod",
+      "zhHant": "Runpod",
+      "category": "cloud",
+      "names": [
+        "runpod.io"
+      ]
+    },
+    {
+      "id": "lambda",
+      "name": "Lambda",
+      "zh": "Lambda",
+      "zhHant": "Lambda",
+      "category": "cloud",
+      "names": [
+        "lambda.ai",
+        "lambdalabs.com"
+      ]
+    },
+    {
+      "id": "vast-ai",
+      "name": "Vast.ai",
+      "zh": "Vast.ai",
+      "zhHant": "Vast.ai",
+      "category": "cloud",
+      "names": [
+        "vast.ai"
+      ]
+    },
+    {
+      "id": "coreweave",
+      "name": "CoreWeave",
+      "zh": "CoreWeave",
+      "zhHant": "CoreWeave",
+      "category": "cloud",
+      "names": [
+        "coreweave.com"
+      ]
+    },
+    {
+      "id": "autodl",
+      "name": "AutoDL",
+      "zh": "AutoDL",
+      "zhHant": "AutoDL",
+      "category": "cloud",
+      "names": [
+        "autodl.com"
+      ]
+    },
+    {
+      "id": "ucloud",
+      "name": "UCloud",
+      "zh": "优刻得",
+      "zhHant": "優刻得",
+      "category": "cloud",
+      "names": [
+        "ucloud.cn",
+        "ucloud-global.com"
+      ]
     }
   ]
 }

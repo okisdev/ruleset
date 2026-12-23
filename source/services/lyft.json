@@ -1,0 +1,57 @@
+{
+  "owner": {
+    "id": "lyft",
+    "name": "Lyft",
+    "zh": "Lyft",
+    "zhHant": "Lyft"
+  },
+  "services": [
+    {
+      "id": "lyft",
+      "name": "Lyft",
+      "zh": "Lyft",
+      "zhHant": "Lyft",
+      "category": "lifestyle",
+      "names": [
+        "lyft.com"
+      ]
+    },
+    {
+      "id": "free-now",
+      "name": "FREENOW",
+      "zh": "FREENOW",
+      "zhHant": "FREENOW",
+      "category": "lifestyle",
+      "names": [
+        "free-now.com"
+      ]
+    },
+    {
+      "id": "citi-bike",
+      "name": "Citi Bike",
+      "zh": "Citi Bike",
+      "zhHant": "Citi Bike",
+      "category": "lifestyle",
+      "names": [
+        "citibikenyc.com"
+      ]
+    },
+    {
+      "id": "bay-wheels",
+      "name": "Bay Wheels",
+      "zh": "Bay Wheels",
+      "zhHant": "Bay Wheels",
+      "category": "lifestyle"
+    },
+    {
+      "id": "divvy",
+      "name": "Divvy",
+      "zh": "Divvy",
+      "zhHant": "Divvy",
+      "category": "lifestyle",
+      "names": [
+        "divvybikes.com"
+      ]
+    }
+  ]
+}

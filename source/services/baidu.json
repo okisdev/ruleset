@@ -75,6 +75,46 @@
           "DOMAIN-SUFFIX,gitv.tv"
         ]
       }
+    },
+    {
+      "id": "aiqicha",
+      "name": "Aiqicha",
+      "zh": "爱企查",
+      "zhHant": "愛企查",
+      "category": "finance",
+      "names": [
+        "aiqicha.baidu.com"
+      ]
+    },
+    {
+      "id": "tieba",
+      "name": "Baidu Tieba",
+      "zh": "百度贴吧",
+      "zhHant": "百度貼吧",
+      "category": "social",
+      "names": [
+        "tieba.baidu.com"
+      ]
+    },
+    {
+      "id": "apollo-go",
+      "name": "Apollo Go",
+      "zh": "萝卜快跑",
+      "zhHant": "蘿蔔快跑",
+      "category": "lifestyle",
+      "names": [
+        "apollo.auto"
+      ]
+    },
+    {
+      "id": "ernie",
+      "name": "ERNIE Bot",
+      "zh": "文心一言",
+      "zhHant": "文心一言",
+      "category": "ai",
+      "names": [
+        "yiyan.baidu.com"
+      ]
     }
   ]
 }

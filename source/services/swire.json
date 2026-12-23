@@ -1,0 +1,27 @@
+{
+  "owner": {
+    "id": "swire",
+    "name": "Swire",
+    "zh": "太古",
+    "zhHant": "太古"
+  },
+  "services": [
+    {
+      "id": "taikoo-li",
+      "name": "Taikoo Li",
+      "zh": "太古里",
+      "zhHant": "太古里",
+      "category": "shopping"
+    },
+    {
+      "id": "taikoo-hui",
+      "name": "Taikoo Hui",
+      "zh": "太古汇",
+      "zhHant": "太古匯",
+      "category": "shopping",
+      "names": [
+        "taikoohui.com"
+      ]
+    }
+  ]
+}

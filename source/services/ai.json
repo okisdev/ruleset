@@ -702,6 +702,301 @@
           "DOMAIN-SUFFIX,reka.ai"
         ]
       }
+    },
+    {
+      "id": "black-forest-labs",
+      "name": "Black Forest Labs",
+      "zh": "Black Forest Labs",
+      "zhHant": "Black Forest Labs",
+      "category": "ai",
+      "names": [
+        "bfl.ai",
+        "blackforestlabs.ai"
+      ]
+    },
+    {
+      "id": "ideogram",
+      "name": "Ideogram",
+      "zh": "Ideogram",
+      "zhHant": "Ideogram",
+      "category": "ai",
+      "names": [
+        "ideogram.ai"
+      ]
+    },
+    {
+      "id": "krea",
+      "name": "Krea",
+      "zh": "Krea",
+      "zhHant": "Krea",
+      "category": "ai",
+      "names": [
+        "krea.ai"
+      ]
+    },
+    {
+      "id": "pika",
+      "name": "Pika",
+      "zh": "Pika",
+      "zhHant": "Pika",
+      "category": "ai",
+      "names": [
+        "pika.art"
+      ]
+    },
+    {
+      "id": "heygen",
+      "name": "HeyGen",
+      "zh": "HeyGen",
+      "zhHant": "HeyGen",
+      "category": "ai",
+      "names": [
+        "heygen.com"
+      ]
+    },
+    {
+      "id": "synthesia",
+      "name": "Synthesia",
+      "zh": "Synthesia",
+      "zhHant": "Synthesia",
+      "category": "ai",
+      "names": [
+        "synthesia.io"
+      ]
+    },
+    {
+      "id": "kling",
+      "name": "Kling AI",
+      "zh": "可灵",
+      "zhHant": "可靈",
+      "category": "ai",
+      "names": [
+        "klingai.com",
+        "kling.ai"
+      ]
+    },
+    {
+      "id": "vidu",
+      "name": "Vidu",
+      "zh": "Vidu",
+      "zhHant": "Vidu",
+      "category": "ai",
+      "names": [
+        "vidu.com",
+        "vidu.cn"
+      ]
+    },
+    {
+      "id": "udio",
+      "name": "Udio",
+      "zh": "Udio",
+      "zhHant": "Udio",
+      "category": "ai",
+      "names": [
+        "udio.com"
+      ]
+    },
+    {
+      "id": "cartesia",
+      "name": "Cartesia",
+      "zh": "Cartesia",
+      "zhHant": "Cartesia",
+      "category": "ai",
+      "names": [
+        "cartesia.ai"
+      ]
+    },
+    {
+      "id": "assemblyai",
+      "name": "AssemblyAI",
+      "zh": "AssemblyAI",
+      "zhHant": "AssemblyAI",
+      "category": "ai",
+      "names": [
+        "assemblyai.com"
+      ]
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper",
+      "zh": "Jasper",
+      "zhHant": "Jasper",
+      "category": "ai",
+      "names": [
+        "jasper.ai"
+      ]
+    },
+    {
+      "id": "copy-ai",
+      "name": "Copy.ai",
+      "zh": "Copy.ai",
+      "zhHant": "Copy.ai",
+      "category": "ai",
+      "names": [
+        "copy.ai"
+      ]
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma",
+      "zh": "Gamma",
+      "zhHant": "Gamma",
+      "category": "ai",
+      "names": [
+        "gamma.app"
+      ]
+    },
+    {
+      "id": "you-com",
+      "name": "You.com",
+      "zh": "You.com",
+      "zhHant": "You.com",
+      "category": "ai",
+      "names": [
+        "you.com"
+      ]
+    },
+    {
+      "id": "exa",
+      "name": "Exa",
+      "zh": "Exa",
+      "zhHant": "Exa",
+      "category": "ai",
+      "names": [
+        "exa.ai"
+      ]
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily",
+      "zh": "Tavily",
+      "zhHant": "Tavily",
+      "category": "ai",
+      "names": [
+        "tavily.com"
+      ]
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "zh": "Firecrawl",
+      "zhHant": "Firecrawl",
+      "category": "ai",
+      "names": [
+        "firecrawl.dev"
+      ]
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "zh": "LangChain",
+      "zhHant": "LangChain",
+      "category": "ai",
+      "names": [
+        "langchain.com"
+      ]
+    },
+    {
+      "id": "pinecone",
+      "name": "Pinecone",
+      "zh": "Pinecone",
+      "zhHant": "Pinecone",
+      "category": "ai",
+      "names": [
+        "pinecone.io"
+      ]
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten",
+      "zh": "Baseten",
+      "zhHant": "Baseten",
+      "category": "ai",
+      "names": [
+        "baseten.co"
+      ]
+    },
+    {
+      "id": "sambanova",
+      "name": "SambaNova",
+      "zh": "SambaNova",
+      "zhHant": "SambaNova",
+      "category": "ai",
+      "names": [
+        "sambanova.ai"
+      ]
+    },
+    {
+      "id": "novita",
+      "name": "Novita AI",
+      "zh": "Novita AI",
+      "zhHant": "Novita AI",
+      "category": "ai",
+      "names": [
+        "novita.ai"
+      ]
+    },
+    {
+      "id": "baichuan",
+      "name": "Baichuan",
+      "zh": "百川智能",
+      "zhHant": "百川智能",
+      "category": "ai",
+      "names": [
+        "baichuan-ai.com"
+      ]
+    },
+    {
+      "id": "01-ai",
+      "name": "01.AI",
+      "zh": "零一万物",
+      "zhHant": "零一萬物",
+      "category": "ai",
+      "names": [
+        "01.ai",
+        "lingyiwanwu.com"
+      ]
+    },
+    {
+      "id": "sensetime",
+      "name": "SenseTime",
+      "zh": "商汤",
+      "zhHant": "商湯",
+      "category": "ai",
+      "names": [
+        "sensetime.com",
+        "sensenova.cn"
+      ]
+    },
+    {
+      "id": "metaso",
+      "name": "Metaso",
+      "zh": "秘塔",
+      "zhHant": "秘塔",
+      "category": "ai",
+      "names": [
+        "metaso.cn"
+      ]
+    },
+    {
+      "id": "dify",
+      "name": "Dify",
+      "zh": "Dify",
+      "zhHant": "Dify",
+      "category": "ai",
+      "names": [
+        "dify.ai"
+      ]
+    },
+    {
+      "id": "replika",
+      "name": "Replika",
+      "zh": "Replika",
+      "zhHant": "Replika",
+      "category": "ai",
+      "names": [
+        "replika.com"
+      ]
     }
   ]
 }

@@ -16,20 +16,6 @@
       }
     },
     {
-      "id": "paypal",
-      "name": "PayPal",
-      "zh": "贝宝",
-      "zhHant": "貝寶",
-      "category": "finance",
-      "lists": {
-        "Library/Finance/PayPal.list": [
-          "DOMAIN-SUFFIX,braintreegateway.com",
-          "DOMAIN-SUFFIX,paypal.com",
-          "DOMAIN-SUFFIX,paypalobjects.com"
-        ]
-      }
-    },
-    {
       "id": "binance",
       "name": "Binance",
       "zh": "币安",
@@ -633,6 +619,16 @@
       ]
     },
     {
+      "id": "fps",
+      "name": "Faster Payment System",
+      "zh": "转数快",
+      "zhHant": "轉數快",
+      "category": "finance",
+      "names": [
+        "fps.hkicl.com.hk"
+      ]
+    },
+    {
       "id": "octopus",
       "name": "Octopus",
       "zh": "八达通",
@@ -841,18 +837,6 @@
       "names": [
         "revolut.com"
       ]
-    },
-    {
-      "id": "venmo",
-      "name": "Venmo",
-      "zh": "Venmo",
-      "zhHant": "Venmo",
-      "category": "finance",
-      "lists": {
-        "Library/Finance/PayPal.list": [
-          "DOMAIN-SUFFIX,venmo.com"
-        ]
-      }
     },
     {
       "id": "paddle",
@@ -1138,6 +1122,3148 @@
       "category": "finance",
       "names": [
         "lemonade.com"
+      ]
+    },
+    {
+      "id": "bank-of-beijing",
+      "name": "Bank of Beijing",
+      "zh": "北京银行",
+      "zhHant": "北京銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,bankofbeijing.com.cn"
+      ]
+    },
+    {
+      "id": "bank-of-shanghai",
+      "name": "Bank of Shanghai",
+      "zh": "上海银行",
+      "zhHant": "上海銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,bosc.cn"
+      ]
+    },
+    {
+      "id": "bank-of-jiangsu",
+      "name": "Bank of Jiangsu",
+      "zh": "江苏银行",
+      "zhHant": "江蘇銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,jsbchina.cn"
+      ]
+    },
+    {
+      "id": "bank-of-ningbo",
+      "name": "Bank of Ningbo",
+      "zh": "宁波银行",
+      "zhHant": "寧波銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,nbcb.com.cn"
+      ]
+    },
+    {
+      "id": "bank-of-nanjing",
+      "name": "Bank of Nanjing",
+      "zh": "南京银行",
+      "zhHant": "南京銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,njcb.com.cn"
+      ]
+    },
+    {
+      "id": "bank-of-hangzhou",
+      "name": "Bank of Hangzhou",
+      "zh": "杭州银行",
+      "zhHant": "杭州銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,hzbank.com.cn"
+      ]
+    },
+    {
+      "id": "bank-of-chengdu",
+      "name": "Bank of Chengdu",
+      "zh": "成都银行",
+      "zhHant": "成都銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,bocd.com.cn"
+      ]
+    },
+    {
+      "id": "bank-of-changsha",
+      "name": "Bank of Changsha",
+      "zh": "长沙银行",
+      "zhHant": "長沙銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,bankofchangsha.com"
+      ]
+    },
+    {
+      "id": "bank-of-chongqing",
+      "name": "Bank of Chongqing",
+      "zh": "重庆银行",
+      "zhHant": "重慶銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,cqcbank.com"
+      ]
+    },
+    {
+      "id": "bank-of-tianjin",
+      "name": "Bank of Tianjin",
+      "zh": "天津银行",
+      "zhHant": "天津銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,bankoftianjin.com"
+      ]
+    },
+    {
+      "id": "bank-of-xian",
+      "name": "Bank of Xi'an",
+      "zh": "西安银行",
+      "zhHant": "西安銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,xacbank.com"
+      ]
+    },
+    {
+      "id": "bank-of-suzhou",
+      "name": "Bank of Suzhou",
+      "zh": "苏州银行",
+      "zhHant": "蘇州銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,suzhoubank.com"
+      ]
+    },
+    {
+      "id": "bank-of-qingdao",
+      "name": "Bank of Qingdao",
+      "zh": "青岛银行",
+      "zhHant": "青島銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,qdccb.com"
+      ]
+    },
+    {
+      "id": "bank-of-zhengzhou",
+      "name": "Bank of Zhengzhou",
+      "zh": "郑州银行",
+      "zhHant": "鄭州銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,zzbank.cn"
+      ]
+    },
+    {
+      "id": "bank-of-guangzhou",
+      "name": "Bank of Guangzhou",
+      "zh": "广州银行",
+      "zhHant": "廣州銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,gzcb.com.cn"
+      ]
+    },
+    {
+      "id": "huishang-bank",
+      "name": "Huishang Bank",
+      "zh": "徽商银行",
+      "zhHant": "徽商銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,hsbank.com.cn"
+      ]
+    },
+    {
+      "id": "harbin-bank",
+      "name": "Harbin Bank",
+      "zh": "哈尔滨银行",
+      "zhHant": "哈爾濱銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,hrbb.com.cn"
+      ]
+    },
+    {
+      "id": "shengjing-bank",
+      "name": "Shengjing Bank",
+      "zh": "盛京银行",
+      "zhHant": "盛京銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,shengjingbank.com.cn"
+      ]
+    },
+    {
+      "id": "zhongyuan-bank",
+      "name": "Zhongyuan Bank",
+      "zh": "中原银行",
+      "zhHant": "中原銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,zybank.com.cn"
+      ]
+    },
+    {
+      "id": "beijing-rural-commercial-bank",
+      "name": "Beijing Rural Commercial Bank",
+      "zh": "北京农商银行",
+      "zhHant": "北京農商銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,bjrcb.com"
+      ]
+    },
+    {
+      "id": "shanghai-rural-commercial-bank",
+      "name": "Shanghai Rural Commercial Bank",
+      "zh": "上海农商银行",
+      "zhHant": "上海農商銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,shrcb.com"
+      ]
+    },
+    {
+      "id": "guangzhou-rural-commercial-bank",
+      "name": "Guangzhou Rural Commercial Bank",
+      "zh": "广州农商银行",
+      "zhHant": "廣州農商銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,grcbank.com"
+      ]
+    },
+    {
+      "id": "shenzhen-rural-commercial-bank",
+      "name": "Shenzhen Rural Commercial Bank",
+      "zh": "深圳农商银行",
+      "zhHant": "深圳農商銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,4001961200.com"
+      ]
+    },
+    {
+      "id": "dongguan-rural-commercial-bank",
+      "name": "Dongguan Rural Commercial Bank",
+      "zh": "东莞农商银行",
+      "zhHant": "東莞農商銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,drcbank.com"
+      ]
+    },
+    {
+      "id": "chongqing-rural-commercial-bank",
+      "name": "Chongqing Rural Commercial Bank",
+      "zh": "重庆农商银行",
+      "zhHant": "重慶農商銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,cqrcb.com"
+      ]
+    },
+    {
+      "id": "xw-bank",
+      "name": "XW Bank",
+      "zh": "新网银行",
+      "zhHant": "新網銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,xwbank.com"
+      ]
+    },
+    {
+      "id": "aibank",
+      "name": "AiBank",
+      "zh": "百信银行",
+      "zhHant": "百信銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,aibank.com"
+      ]
+    },
+    {
+      "id": "zhongguancun-bank",
+      "name": "Z-Bank",
+      "zh": "中关村银行",
+      "zhHant": "中關村銀行",
+      "category": "finance",
+      "subcategory": "bank",
+      "region": "cn",
+      "routes": [
+        "DOMAIN-SUFFIX,zgcbank.com"
+      ]
+    },
+    {
+      "id": "dbs",
+      "name": "DBS Bank",
+      "zh": "星展银行",
+      "zhHant": "星展銀行",
+      "category": "finance",
+      "names": [
+        "dbs.com.sg"
+      ]
+    },
+    {
+      "id": "ocbc",
+      "name": "OCBC",
+      "zh": "华侨银行",
+      "zhHant": "華僑銀行",
+      "category": "finance",
+      "names": [
+        "ocbc.com"
+      ]
+    },
+    {
+      "id": "uob",
+      "name": "UOB",
+      "zh": "大华银行",
+      "zhHant": "大華銀行",
+      "category": "finance",
+      "names": [
+        "uobgroup.com",
+        "uob.com.sg"
+      ]
+    },
+    {
+      "id": "maybank",
+      "name": "Maybank",
+      "zh": "马来亚银行",
+      "zhHant": "馬來亞銀行",
+      "category": "finance",
+      "names": [
+        "maybank.com",
+        "maybank2u.com.my"
+      ]
+    },
+    {
+      "id": "cimb",
+      "name": "CIMB",
+      "zh": "联昌国际银行",
+      "zhHant": "聯昌國際銀行",
+      "category": "finance",
+      "names": [
+        "cimb.com",
+        "cimb.com.my"
+      ]
+    },
+    {
+      "id": "gxs-bank",
+      "name": "GXS Bank",
+      "zh": "GXS Bank",
+      "zhHant": "GXS Bank",
+      "category": "finance",
+      "names": [
+        "gxs.com.sg"
+      ]
+    },
+    {
+      "id": "trust-bank",
+      "name": "Trust Bank",
+      "zh": "Trust Bank",
+      "zhHant": "Trust Bank",
+      "category": "finance",
+      "names": [
+        "trustbank.sg"
+      ]
+    },
+    {
+      "id": "mufg",
+      "name": "MUFG Bank",
+      "zh": "三菱日联银行",
+      "zhHant": "三菱日聯銀行",
+      "category": "finance",
+      "names": [
+        "mufg.jp",
+        "bk.mufg.jp"
+      ]
+    },
+    {
+      "id": "smbc",
+      "name": "SMBC",
+      "zh": "三井住友银行",
+      "zhHant": "三井住友銀行",
+      "category": "finance",
+      "names": [
+        "smbc.co.jp",
+        "smbcgroup.com"
+      ]
+    },
+    {
+      "id": "mizuho",
+      "name": "Mizuho Bank",
+      "zh": "瑞穗银行",
+      "zhHant": "瑞穗銀行",
+      "category": "finance",
+      "names": [
+        "mizuhobank.co.jp",
+        "mizuhobank.com"
+      ]
+    },
+    {
+      "id": "japan-post-bank",
+      "name": "Japan Post Bank",
+      "zh": "日本邮储银行",
+      "zhHant": "日本郵儲銀行",
+      "category": "finance",
+      "names": [
+        "jp-bank.japanpost.jp"
+      ]
+    },
+    {
+      "id": "sony-bank",
+      "name": "Sony Bank",
+      "zh": "索尼银行",
+      "zhHant": "索尼銀行",
+      "category": "finance",
+      "names": [
+        "sonybank.jp"
+      ]
+    },
+    {
+      "id": "kookmin-bank",
+      "name": "KB Kookmin Bank",
+      "zh": "国民银行",
+      "zhHant": "國民銀行",
+      "category": "finance",
+      "names": [
+        "kbstar.com"
+      ]
+    },
+    {
+      "id": "shinhan-bank",
+      "name": "Shinhan Bank",
+      "zh": "新韩银行",
+      "zhHant": "新韓銀行",
+      "category": "finance",
+      "names": [
+        "shinhan.com"
+      ]
+    },
+    {
+      "id": "hana-bank",
+      "name": "Hana Bank",
+      "zh": "韩亚银行",
+      "zhHant": "韓亞銀行",
+      "category": "finance",
+      "names": [
+        "kebhana.com"
+      ]
+    },
+    {
+      "id": "woori-bank",
+      "name": "Woori Bank",
+      "zh": "友利银行",
+      "zhHant": "友利銀行",
+      "category": "finance",
+      "names": [
+        "wooribank.com"
+      ]
+    },
+    {
+      "id": "kakaobank",
+      "name": "KakaoBank",
+      "zh": "KakaoBank",
+      "zhHant": "KakaoBank",
+      "category": "finance",
+      "names": [
+        "kakaobank.com"
+      ]
+    },
+    {
+      "id": "ctbc",
+      "name": "CTBC Bank",
+      "zh": "中国信托银行",
+      "zhHant": "中國信託銀行",
+      "category": "finance",
+      "names": [
+        "ctbcbank.com"
+      ]
+    },
+    {
+      "id": "cathay-united-bank",
+      "name": "Cathay United Bank",
+      "zh": "国泰世华银行",
+      "zhHant": "國泰世華銀行",
+      "category": "finance",
+      "names": [
+        "cathaybk.com.tw"
+      ]
+    },
+    {
+      "id": "esun-bank",
+      "name": "E.SUN Bank",
+      "zh": "玉山银行",
+      "zhHant": "玉山銀行",
+      "category": "finance",
+      "names": [
+        "esunbank.com",
+        "esunbank.com.tw"
+      ]
+    },
+    {
+      "id": "taishin-bank",
+      "name": "Taishin Bank",
+      "zh": "台新银行",
+      "zhHant": "台新銀行",
+      "category": "finance",
+      "names": [
+        "taishinbank.com.tw"
+      ]
+    },
+    {
+      "id": "nab",
+      "name": "NAB",
+      "zh": "澳大利亚国民银行",
+      "zhHant": "澳洲國民銀行",
+      "category": "finance",
+      "names": [
+        "nab.com.au"
+      ]
+    },
+    {
+      "id": "commbank",
+      "name": "CommBank",
+      "zh": "澳大利亚联邦银行",
+      "zhHant": "澳洲聯邦銀行",
+      "category": "finance",
+      "names": [
+        "commbank.com.au"
+      ]
+    },
+    {
+      "id": "westpac",
+      "name": "Westpac",
+      "zh": "西太平洋银行",
+      "zhHant": "西太平洋銀行",
+      "category": "finance",
+      "names": [
+        "westpac.com.au"
+      ]
+    },
+    {
+      "id": "anz",
+      "name": "ANZ",
+      "zh": "澳新银行",
+      "zhHant": "澳新銀行",
+      "category": "finance",
+      "names": [
+        "anz.com",
+        "anz.com.au"
+      ]
+    },
+    {
+      "id": "rbc",
+      "name": "RBC Royal Bank",
+      "zh": "加拿大皇家银行",
+      "zhHant": "加拿大皇家銀行",
+      "category": "finance",
+      "names": [
+        "rbcroyalbank.com",
+        "rbc.com"
+      ]
+    },
+    {
+      "id": "td-bank",
+      "name": "TD Bank",
+      "zh": "道明银行",
+      "zhHant": "道明銀行",
+      "category": "finance",
+      "names": [
+        "td.com",
+        "tdbank.com"
+      ]
+    },
+    {
+      "id": "scotiabank",
+      "name": "Scotiabank",
+      "zh": "丰业银行",
+      "zhHant": "豐業銀行",
+      "category": "finance",
+      "names": [
+        "scotiabank.com"
+      ]
+    },
+    {
+      "id": "bmo",
+      "name": "BMO",
+      "zh": "满地可银行",
+      "zhHant": "滿地可銀行",
+      "category": "finance",
+      "names": [
+        "bmo.com"
+      ]
+    },
+    {
+      "id": "cibc",
+      "name": "CIBC",
+      "zh": "加拿大帝国商业银行",
+      "zhHant": "加拿大帝國商業銀行",
+      "category": "finance",
+      "names": [
+        "cibc.com"
+      ]
+    },
+    {
+      "id": "lloyds",
+      "name": "Lloyds Bank",
+      "zh": "劳埃德银行",
+      "zhHant": "勞埃德銀行",
+      "category": "finance",
+      "names": [
+        "lloydsbank.com"
+      ]
+    },
+    {
+      "id": "natwest",
+      "name": "NatWest",
+      "zh": "国民西敏寺银行",
+      "zhHant": "國民西敏寺銀行",
+      "category": "finance",
+      "names": [
+        "natwest.com"
+      ]
+    },
+    {
+      "id": "santander",
+      "name": "Santander",
+      "zh": "桑坦德银行",
+      "zhHant": "桑坦德銀行",
+      "category": "finance",
+      "names": [
+        "santander.com",
+        "santander.co.uk",
+        "santanderbank.com"
+      ]
+    },
+    {
+      "id": "monzo",
+      "name": "Monzo",
+      "zh": "Monzo",
+      "zhHant": "Monzo",
+      "category": "finance",
+      "names": [
+        "monzo.com"
+      ]
+    },
+    {
+      "id": "starling-bank",
+      "name": "Starling Bank",
+      "zh": "Starling Bank",
+      "zhHant": "Starling Bank",
+      "category": "finance",
+      "names": [
+        "starlingbank.com"
+      ]
+    },
+    {
+      "id": "n26",
+      "name": "N26",
+      "zh": "N26",
+      "zhHant": "N26",
+      "category": "finance",
+      "names": [
+        "n26.com"
+      ]
+    },
+    {
+      "id": "bunq",
+      "name": "bunq",
+      "zh": "bunq",
+      "zhHant": "bunq",
+      "category": "finance",
+      "names": [
+        "bunq.com"
+      ]
+    },
+    {
+      "id": "ing",
+      "name": "ING",
+      "zh": "荷兰国际集团",
+      "zhHant": "荷蘭國際集團",
+      "category": "finance",
+      "names": [
+        "ing.com",
+        "ing.nl"
+      ]
+    },
+    {
+      "id": "bnp-paribas",
+      "name": "BNP Paribas",
+      "zh": "法国巴黎银行",
+      "zhHant": "法國巴黎銀行",
+      "category": "finance",
+      "names": [
+        "bnpparibas.com",
+        "bnpparibas"
+      ]
+    },
+    {
+      "id": "deutsche-bank",
+      "name": "Deutsche Bank",
+      "zh": "德意志银行",
+      "zhHant": "德意志銀行",
+      "category": "finance",
+      "names": [
+        "deutsche-bank.de",
+        "db.com"
+      ]
+    },
+    {
+      "id": "ubs",
+      "name": "UBS",
+      "zh": "瑞银",
+      "zhHant": "瑞銀",
+      "category": "finance",
+      "names": [
+        "ubs.com"
+      ]
+    },
+    {
+      "id": "truist",
+      "name": "Truist",
+      "zh": "Truist",
+      "zhHant": "Truist",
+      "category": "finance",
+      "names": [
+        "truist.com"
+      ]
+    },
+    {
+      "id": "fifth-third",
+      "name": "Fifth Third Bank",
+      "zh": "Fifth Third Bank",
+      "zhHant": "Fifth Third Bank",
+      "category": "finance",
+      "names": [
+        "53.com"
+      ]
+    },
+    {
+      "id": "citizens-bank",
+      "name": "Citizens Bank",
+      "zh": "Citizens Bank",
+      "zhHant": "Citizens Bank",
+      "category": "finance",
+      "names": [
+        "citizensbank.com"
+      ]
+    },
+    {
+      "id": "regions-bank",
+      "name": "Regions Bank",
+      "zh": "Regions Bank",
+      "zhHant": "Regions Bank",
+      "category": "finance",
+      "names": [
+        "regions.com"
+      ]
+    },
+    {
+      "id": "keybank",
+      "name": "KeyBank",
+      "zh": "KeyBank",
+      "zhHant": "KeyBank",
+      "category": "finance",
+      "names": [
+        "key.com"
+      ]
+    },
+    {
+      "id": "huntington",
+      "name": "Huntington Bank",
+      "zh": "亨廷顿银行",
+      "zhHant": "亨廷頓銀行",
+      "category": "finance",
+      "names": [
+        "huntington.com"
+      ]
+    },
+    {
+      "id": "mt-bank",
+      "name": "M&T Bank",
+      "zh": "M&T Bank",
+      "zhHant": "M&T Bank",
+      "category": "finance",
+      "names": [
+        "mtb.com"
+      ]
+    },
+    {
+      "id": "navy-federal",
+      "name": "Navy Federal Credit Union",
+      "zh": "Navy Federal Credit Union",
+      "zhHant": "Navy Federal Credit Union",
+      "category": "finance",
+      "names": [
+        "navyfederal.org"
+      ]
+    },
+    {
+      "id": "alliant",
+      "name": "Alliant Credit Union",
+      "zh": "Alliant Credit Union",
+      "zhHant": "Alliant Credit Union",
+      "category": "finance",
+      "names": [
+        "alliantcreditunion.org"
+      ]
+    },
+    {
+      "id": "usaa",
+      "name": "USAA",
+      "zh": "USAA",
+      "zhHant": "USAA",
+      "category": "finance",
+      "names": [
+        "usaa.com"
+      ]
+    },
+    {
+      "id": "east-west-bank",
+      "name": "East West Bank",
+      "zh": "华美银行",
+      "zhHant": "華美銀行",
+      "category": "finance",
+      "names": [
+        "eastwestbank.com"
+      ]
+    },
+    {
+      "id": "cathay-bank",
+      "name": "Cathay Bank",
+      "zh": "国泰银行",
+      "zhHant": "國泰銀行",
+      "category": "finance",
+      "names": [
+        "cathaybank.com"
+      ]
+    },
+    {
+      "id": "varo",
+      "name": "Varo Bank",
+      "zh": "Varo Bank",
+      "zhHant": "Varo Bank",
+      "category": "finance",
+      "names": [
+        "varomoney.com"
+      ]
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus by Goldman Sachs",
+      "zh": "Marcus by Goldman Sachs",
+      "zhHant": "Marcus by Goldman Sachs",
+      "category": "finance",
+      "names": [
+        "marcus.com"
+      ]
+    },
+    {
+      "id": "goldman-sachs",
+      "name": "Goldman Sachs",
+      "zh": "高盛",
+      "zhHant": "高盛",
+      "category": "finance",
+      "names": [
+        "goldmansachs.com"
+      ]
+    },
+    {
+      "id": "morgan-stanley",
+      "name": "Morgan Stanley",
+      "zh": "摩根士丹利",
+      "zhHant": "摩根士丹利",
+      "category": "finance",
+      "names": [
+        "morganstanley.com"
+      ]
+    },
+    {
+      "id": "jpmorgan",
+      "name": "J.P. Morgan",
+      "zh": "摩根大通",
+      "zhHant": "摩根大通",
+      "category": "finance",
+      "names": [
+        "jpmorgan.com"
+      ]
+    },
+    {
+      "id": "synchrony",
+      "name": "Synchrony",
+      "zh": "Synchrony",
+      "zhHant": "Synchrony",
+      "category": "finance",
+      "names": [
+        "synchrony.com",
+        "synchronybank.com"
+      ]
+    },
+    {
+      "id": "brex",
+      "name": "Brex",
+      "zh": "Brex",
+      "zhHant": "Brex",
+      "category": "finance",
+      "names": [
+        "brex.com"
+      ]
+    },
+    {
+      "id": "ramp",
+      "name": "Ramp",
+      "zh": "Ramp",
+      "zhHant": "Ramp",
+      "category": "finance",
+      "names": [
+        "ramp.com"
+      ]
+    },
+    {
+      "id": "nubank",
+      "name": "Nubank",
+      "zh": "Nubank",
+      "zhHant": "Nubank",
+      "category": "finance",
+      "names": [
+        "nubank.com.br"
+      ]
+    },
+    {
+      "id": "bank-of-singapore",
+      "name": "Bank of Singapore",
+      "zh": "新加坡银行",
+      "zhHant": "新加坡銀行",
+      "category": "finance",
+      "names": [
+        "bankofsingapore.com"
+      ]
+    },
+    {
+      "id": "banco-nacional-ultramarino",
+      "name": "Banco Nacional Ultramarino",
+      "zh": "大西洋银行",
+      "zhHant": "大西洋銀行",
+      "category": "finance",
+      "names": [
+        "bnu.com.mo"
+      ]
+    },
+    {
+      "id": "tai-fung-bank",
+      "name": "Tai Fung Bank",
+      "zh": "大丰银行",
+      "zhHant": "大豐銀行",
+      "category": "finance",
+      "names": [
+        "taifungbank.com"
+      ]
+    },
+    {
+      "id": "luso-bank",
+      "name": "Luso International Bank",
+      "zh": "澳门国际银行",
+      "zhHant": "澳門國際銀行",
+      "category": "finance",
+      "names": [
+        "lusobank.com.mo"
+      ]
+    },
+    {
+      "id": "new-china-life",
+      "name": "New China Life",
+      "zh": "新华保险",
+      "zhHant": "新華保險",
+      "category": "finance",
+      "names": [
+        "newchinalife.com"
+      ]
+    },
+    {
+      "id": "taikang",
+      "name": "Taikang",
+      "zh": "泰康保险",
+      "zhHant": "泰康保險",
+      "category": "finance",
+      "names": [
+        "taikang.com"
+      ]
+    },
+    {
+      "id": "taiping",
+      "name": "China Taiping",
+      "zh": "中国太平",
+      "zhHant": "中國太平",
+      "category": "finance",
+      "names": [
+        "cntaiping.com"
+      ]
+    },
+    {
+      "id": "sunshine-insurance",
+      "name": "Sunshine Insurance",
+      "zh": "阳光保险",
+      "zhHant": "陽光保險",
+      "category": "finance",
+      "names": [
+        "sinosig.com"
+      ]
+    },
+    {
+      "id": "china-continent-insurance",
+      "name": "China Continent Insurance",
+      "zh": "大地保险",
+      "zhHant": "大地保險",
+      "category": "finance",
+      "names": [
+        "ccic-net.com.cn"
+      ]
+    },
+    {
+      "id": "sinosafe",
+      "name": "Sinosafe",
+      "zh": "华安保险",
+      "zhHant": "華安保險",
+      "category": "finance",
+      "names": [
+        "sinosafe.com.cn"
+      ]
+    },
+    {
+      "id": "sino-life",
+      "name": "Funde Sino Life",
+      "zh": "富德生命人寿",
+      "zhHant": "富德生命人壽",
+      "category": "finance",
+      "names": [
+        "sino-life.com"
+      ]
+    },
+    {
+      "id": "dajia",
+      "name": "Dajia Insurance",
+      "zh": "大家保险",
+      "zhHant": "大家保險",
+      "category": "finance",
+      "names": [
+        "djbx.com"
+      ]
+    },
+    {
+      "id": "waterdrop",
+      "name": "Waterdrop",
+      "zh": "水滴保",
+      "zhHant": "水滴保",
+      "category": "finance",
+      "names": [
+        "waterdrop-inc.com",
+        "shuidihuzhu.com"
+      ]
+    },
+    {
+      "id": "huize",
+      "name": "Huize",
+      "zh": "慧择保险",
+      "zhHant": "慧擇保險",
+      "category": "finance",
+      "names": [
+        "huize.com"
+      ]
+    },
+    {
+      "id": "fwd",
+      "name": "FWD Insurance",
+      "zh": "富卫保险",
+      "zhHant": "富衞保險",
+      "category": "finance",
+      "names": [
+        "fwd.com",
+        "fwd.com.hk"
+      ]
+    },
+    {
+      "id": "sun-life",
+      "name": "Sun Life",
+      "zh": "永明金融",
+      "zhHant": "永明金融",
+      "category": "finance",
+      "names": [
+        "sunlife.com",
+        "sunlife.com.hk"
+      ]
+    },
+    {
+      "id": "yf-life",
+      "name": "YF Life",
+      "zh": "万通保险",
+      "zhHant": "萬通保險",
+      "category": "finance",
+      "names": [
+        "yflife.com"
+      ]
+    },
+    {
+      "id": "chubb",
+      "name": "Chubb",
+      "zh": "安达保险",
+      "zhHant": "安達保險",
+      "category": "finance",
+      "names": [
+        "chubb.com"
+      ]
+    },
+    {
+      "id": "zurich",
+      "name": "Zurich Insurance",
+      "zh": "苏黎世保险",
+      "zhHant": "蘇黎世保險",
+      "category": "finance",
+      "names": [
+        "zurich.com",
+        "zurich.com.hk"
+      ]
+    },
+    {
+      "id": "allianz",
+      "name": "Allianz",
+      "zh": "安联",
+      "zhHant": "安聯",
+      "category": "finance",
+      "names": [
+        "allianz.com",
+        "allianz-partners.com"
+      ]
+    },
+    {
+      "id": "generali",
+      "name": "Generali",
+      "zh": "忠意保险",
+      "zhHant": "忠意保險",
+      "category": "finance",
+      "names": [
+        "generali.com"
+      ]
+    },
+    {
+      "id": "msig",
+      "name": "MSIG",
+      "zh": "三井住友保险",
+      "zhHant": "三井住友保險",
+      "category": "finance",
+      "names": [
+        "msig.com",
+        "msig.com.hk"
+      ]
+    },
+    {
+      "id": "blue-cross-hk",
+      "name": "Blue Cross Hong Kong",
+      "zh": "蓝十字保险",
+      "zhHant": "藍十字保險",
+      "category": "finance",
+      "names": [
+        "bluecross.com.hk"
+      ]
+    },
+    {
+      "id": "tokio-marine",
+      "name": "Tokio Marine",
+      "zh": "东京海上",
+      "zhHant": "東京海上",
+      "category": "finance",
+      "names": [
+        "tokiomarine.com",
+        "tokiomarinehd.com"
+      ]
+    },
+    {
+      "id": "onedegree",
+      "name": "OneDegree",
+      "zh": "OneDegree",
+      "zhHant": "OneDegree",
+      "category": "finance",
+      "names": [
+        "onedegree.hk"
+      ]
+    },
+    {
+      "id": "cigna",
+      "name": "Cigna",
+      "zh": "信诺",
+      "zhHant": "信諾",
+      "category": "finance",
+      "names": [
+        "cigna.com"
+      ]
+    },
+    {
+      "id": "unitedhealthcare",
+      "name": "UnitedHealthcare",
+      "zh": "联合健康",
+      "zhHant": "聯合健康",
+      "category": "finance",
+      "names": [
+        "uhc.com",
+        "unitedhealthgroup.com"
+      ]
+    },
+    {
+      "id": "anthem",
+      "name": "Anthem Blue Cross",
+      "zh": "Anthem Blue Cross",
+      "zhHant": "Anthem Blue Cross",
+      "category": "finance",
+      "names": [
+        "anthem.com"
+      ]
+    },
+    {
+      "id": "blue-shield-ca",
+      "name": "Blue Shield of California",
+      "zh": "Blue Shield of California",
+      "zhHant": "Blue Shield of California",
+      "category": "finance",
+      "names": [
+        "blueshieldca.com"
+      ]
+    },
+    {
+      "id": "humana",
+      "name": "Humana",
+      "zh": "Humana",
+      "zhHant": "Humana",
+      "category": "finance",
+      "names": [
+        "humana.com"
+      ]
+    },
+    {
+      "id": "oscar-health",
+      "name": "Oscar Health",
+      "zh": "Oscar Health",
+      "zhHant": "Oscar Health",
+      "category": "finance",
+      "names": [
+        "hioscar.com"
+      ]
+    },
+    {
+      "id": "delta-dental",
+      "name": "Delta Dental",
+      "zh": "Delta Dental",
+      "zhHant": "Delta Dental",
+      "category": "finance",
+      "names": [
+        "deltadental.com"
+      ]
+    },
+    {
+      "id": "vsp",
+      "name": "VSP Vision Care",
+      "zh": "VSP Vision Care",
+      "zhHant": "VSP Vision Care",
+      "category": "finance",
+      "names": [
+        "vsp.com"
+      ]
+    },
+    {
+      "id": "liberty-mutual",
+      "name": "Liberty Mutual",
+      "zh": "利宝互助保险",
+      "zhHant": "利寶互助保險",
+      "category": "finance",
+      "names": [
+        "libertymutual.com"
+      ]
+    },
+    {
+      "id": "farmers-insurance",
+      "name": "Farmers Insurance",
+      "zh": "Farmers Insurance",
+      "zhHant": "Farmers Insurance",
+      "category": "finance",
+      "names": [
+        "farmers.com"
+      ]
+    },
+    {
+      "id": "nationwide",
+      "name": "Nationwide",
+      "zh": "Nationwide",
+      "zhHant": "Nationwide",
+      "category": "finance",
+      "names": [
+        "nationwide.com"
+      ]
+    },
+    {
+      "id": "travelers",
+      "name": "Travelers",
+      "zh": "旅行者保险",
+      "zhHant": "旅行者保險",
+      "category": "finance",
+      "names": [
+        "travelers.com"
+      ]
+    },
+    {
+      "id": "metlife",
+      "name": "MetLife",
+      "zh": "大都会人寿",
+      "zhHant": "大都會人壽",
+      "category": "finance",
+      "names": [
+        "metlife.com",
+        "metlife.com.cn"
+      ]
+    },
+    {
+      "id": "new-york-life",
+      "name": "New York Life",
+      "zh": "纽约人寿",
+      "zhHant": "紐約人壽",
+      "category": "finance",
+      "names": [
+        "newyorklife.com"
+      ]
+    },
+    {
+      "id": "root-insurance",
+      "name": "Root Insurance",
+      "zh": "Root Insurance",
+      "zhHant": "Root Insurance",
+      "category": "finance",
+      "names": [
+        "joinroot.com"
+      ]
+    },
+    {
+      "id": "safetywing",
+      "name": "SafetyWing",
+      "zh": "SafetyWing",
+      "zhHant": "SafetyWing",
+      "category": "finance",
+      "names": [
+        "safetywing.com"
+      ]
+    },
+    {
+      "id": "world-nomads",
+      "name": "World Nomads",
+      "zh": "World Nomads",
+      "zhHant": "World Nomads",
+      "category": "finance",
+      "names": [
+        "worldnomads.com"
+      ]
+    },
+    {
+      "id": "asurion",
+      "name": "Asurion",
+      "zh": "Asurion",
+      "zhHant": "Asurion",
+      "category": "finance",
+      "names": [
+        "asurion.com"
+      ]
+    },
+    {
+      "id": "visa",
+      "name": "Visa",
+      "zh": "Visa",
+      "zhHant": "Visa",
+      "category": "finance",
+      "names": [
+        "visa.com",
+        "visa.com.cn"
+      ]
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard",
+      "zh": "万事达卡",
+      "zhHant": "萬事達卡",
+      "category": "finance",
+      "names": [
+        "mastercard.com",
+        "mastercard.us"
+      ]
+    },
+    {
+      "id": "jcb",
+      "name": "JCB",
+      "zh": "JCB",
+      "zhHant": "JCB",
+      "category": "finance",
+      "names": [
+        "jcb.co.jp",
+        "global.jcb"
+      ]
+    },
+    {
+      "id": "adyen",
+      "name": "Adyen",
+      "zh": "Adyen",
+      "zhHant": "Adyen",
+      "category": "finance",
+      "names": [
+        "adyen.com"
+      ]
+    },
+    {
+      "id": "worldpay",
+      "name": "Worldpay",
+      "zh": "Worldpay",
+      "zhHant": "Worldpay",
+      "category": "finance",
+      "names": [
+        "worldpay.com"
+      ]
+    },
+    {
+      "id": "checkout-com",
+      "name": "Checkout.com",
+      "zh": "Checkout.com",
+      "zhHant": "Checkout.com",
+      "category": "finance",
+      "names": [
+        "checkout.com"
+      ]
+    },
+    {
+      "id": "airwallex",
+      "name": "Airwallex",
+      "zh": "空中云汇",
+      "zhHant": "空中雲匯",
+      "category": "finance",
+      "names": [
+        "airwallex.com",
+        "airwallex.com.cn"
+      ]
+    },
+    {
+      "id": "payoneer",
+      "name": "Payoneer",
+      "zh": "派安盈",
+      "zhHant": "派安盈",
+      "category": "finance",
+      "names": [
+        "payoneer.com",
+        "payoneer.com.cn"
+      ]
+    },
+    {
+      "id": "remitly",
+      "name": "Remitly",
+      "zh": "Remitly",
+      "zhHant": "Remitly",
+      "category": "finance",
+      "names": [
+        "remitly.com"
+      ]
+    },
+    {
+      "id": "moneygram",
+      "name": "MoneyGram",
+      "zh": "速汇金",
+      "zhHant": "速匯金",
+      "category": "finance",
+      "names": [
+        "moneygram.com"
+      ]
+    },
+    {
+      "id": "clover",
+      "name": "Clover",
+      "zh": "Clover",
+      "zhHant": "Clover",
+      "category": "finance",
+      "names": [
+        "clover.com"
+      ]
+    },
+    {
+      "id": "shop-pay",
+      "name": "Shop Pay",
+      "zh": "Shop Pay",
+      "zhHant": "Shop Pay",
+      "category": "finance",
+      "names": [
+        "shop.app"
+      ]
+    },
+    {
+      "id": "sezzle",
+      "name": "Sezzle",
+      "zh": "Sezzle",
+      "zhHant": "Sezzle",
+      "category": "finance",
+      "names": [
+        "sezzle.com"
+      ]
+    },
+    {
+      "id": "zip",
+      "name": "Zip",
+      "zh": "Zip",
+      "zhHant": "Zip",
+      "category": "finance",
+      "names": [
+        "zip.co"
+      ]
+    },
+    {
+      "id": "atome",
+      "name": "Atome",
+      "zh": "Atome",
+      "zhHant": "Atome",
+      "category": "finance",
+      "names": [
+        "atome.sg",
+        "atome.hk"
+      ]
+    },
+    {
+      "id": "paypay",
+      "name": "PayPay",
+      "zh": "PayPay",
+      "zhHant": "PayPay",
+      "category": "finance",
+      "names": [
+        "paypay.ne.jp"
+      ]
+    },
+    {
+      "id": "line-pay",
+      "name": "LINE Pay",
+      "zh": "LINE Pay",
+      "zhHant": "LINE Pay",
+      "category": "finance",
+      "names": [
+        "pay.line.me"
+      ]
+    },
+    {
+      "id": "pasmo",
+      "name": "PASMO",
+      "zh": "PASMO",
+      "zhHant": "PASMO",
+      "category": "finance",
+      "names": [
+        "pasmo.co.jp"
+      ]
+    },
+    {
+      "id": "icoca",
+      "name": "ICOCA",
+      "zh": "ICOCA",
+      "zhHant": "ICOCA",
+      "category": "finance",
+      "names": [
+        "jr-odekake.net"
+      ]
+    },
+    {
+      "id": "toss",
+      "name": "Toss",
+      "zh": "Toss",
+      "zhHant": "Toss",
+      "category": "finance",
+      "names": [
+        "toss.im"
+      ]
+    },
+    {
+      "id": "touch-n-go",
+      "name": "Touch 'n Go",
+      "zh": "一触即通",
+      "zhHant": "一觸即通",
+      "category": "finance",
+      "names": [
+        "touchngo.com.my"
+      ]
+    },
+    {
+      "id": "gcash",
+      "name": "GCash",
+      "zh": "GCash",
+      "zhHant": "GCash",
+      "category": "finance",
+      "names": [
+        "gcash.com"
+      ]
+    },
+    {
+      "id": "truemoney",
+      "name": "TrueMoney",
+      "zh": "TrueMoney",
+      "zhHant": "TrueMoney",
+      "category": "finance",
+      "names": [
+        "truemoney.com"
+      ]
+    },
+    {
+      "id": "nets",
+      "name": "NETS",
+      "zh": "NETS",
+      "zhHant": "NETS",
+      "category": "finance",
+      "names": [
+        "nets.com.sg"
+      ]
+    },
+    {
+      "id": "ideal",
+      "name": "iDEAL",
+      "zh": "iDEAL",
+      "zhHant": "iDEAL",
+      "category": "finance",
+      "names": [
+        "ideal.nl"
+      ]
+    },
+    {
+      "id": "lakala",
+      "name": "Lakala",
+      "zh": "拉卡拉",
+      "zhHant": "拉卡拉",
+      "category": "finance",
+      "names": [
+        "lakala.com"
+      ]
+    },
+    {
+      "id": "allinpay",
+      "name": "Allinpay",
+      "zh": "通联支付",
+      "zhHant": "通聯支付",
+      "category": "finance",
+      "names": [
+        "allinpay.com"
+      ]
+    },
+    {
+      "id": "99bill",
+      "name": "99Bill",
+      "zh": "快钱",
+      "zhHant": "快錢",
+      "category": "finance",
+      "names": [
+        "99bill.com"
+      ]
+    },
+    {
+      "id": "yeepay",
+      "name": "YeePay",
+      "zh": "易宝支付",
+      "zhHant": "易寶支付",
+      "category": "finance",
+      "names": [
+        "yeepay.com"
+      ]
+    },
+    {
+      "id": "shouqianba",
+      "name": "Shouqianba",
+      "zh": "收钱吧",
+      "zhHant": "收錢吧",
+      "category": "finance",
+      "names": [
+        "shouqianba.com"
+      ]
+    },
+    {
+      "id": "fubei",
+      "name": "Fubei",
+      "zh": "付呗",
+      "zhHant": "付唄",
+      "category": "finance"
+    },
+    {
+      "id": "huifu",
+      "name": "Huifu",
+      "zh": "汇付天下",
+      "zhHant": "匯付天下",
+      "category": "finance",
+      "names": [
+        "huifu.com"
+      ]
+    },
+    {
+      "id": "pingpong",
+      "name": "PingPong",
+      "zh": "PingPong 支付",
+      "zhHant": "PingPong 支付",
+      "category": "finance",
+      "names": [
+        "pingpongx.com"
+      ]
+    },
+    {
+      "id": "lianlian",
+      "name": "LianLian Pay",
+      "zh": "连连支付",
+      "zhHant": "連連支付",
+      "category": "finance",
+      "names": [
+        "lianlianpay.com",
+        "lianlian.com"
+      ]
+    },
+    {
+      "id": "sumup",
+      "name": "SumUp",
+      "zh": "SumUp",
+      "zhHant": "SumUp",
+      "category": "finance",
+      "names": [
+        "sumup.com"
+      ]
+    },
+    {
+      "id": "bitpay",
+      "name": "BitPay",
+      "zh": "BitPay",
+      "zhHant": "BitPay",
+      "category": "finance",
+      "names": [
+        "bitpay.com"
+      ]
+    },
+    {
+      "id": "plaid",
+      "name": "Plaid",
+      "zh": "Plaid",
+      "zhHant": "Plaid",
+      "category": "finance",
+      "names": [
+        "plaid.com"
+      ]
+    },
+    {
+      "id": "huatai",
+      "name": "Huatai Securities",
+      "zh": "华泰证券",
+      "zhHant": "華泰證券",
+      "category": "finance",
+      "names": [
+        "htsc.com.cn"
+      ]
+    },
+    {
+      "id": "guotai-haitong",
+      "name": "Guotai Haitong",
+      "zh": "国泰海通证券",
+      "zhHant": "國泰海通證券",
+      "category": "finance",
+      "names": [
+        "gtja.com",
+        "gtht.com"
+      ]
+    },
+    {
+      "id": "gf-securities",
+      "name": "GF Securities",
+      "zh": "广发证券",
+      "zhHant": "廣發證券",
+      "category": "finance",
+      "names": [
+        "gf.com.cn"
+      ]
+    },
+    {
+      "id": "china-merchants-securities",
+      "name": "China Merchants Securities",
+      "zh": "招商证券",
+      "zhHant": "招商證券",
+      "category": "finance",
+      "names": [
+        "cmschina.com",
+        "newone.com.cn"
+      ]
+    },
+    {
+      "id": "cicc",
+      "name": "CICC",
+      "zh": "中金公司",
+      "zhHant": "中金公司",
+      "category": "finance",
+      "names": [
+        "cicc.com",
+        "cicc.com.cn"
+      ]
+    },
+    {
+      "id": "galaxy-securities",
+      "name": "China Galaxy Securities",
+      "zh": "中国银河证券",
+      "zhHant": "中國銀河證券",
+      "category": "finance",
+      "names": [
+        "chinastock.com.cn"
+      ]
+    },
+    {
+      "id": "csc",
+      "name": "CSC Financial",
+      "zh": "中信建投证券",
+      "zhHant": "中信建投證券",
+      "category": "finance",
+      "names": [
+        "csc108.com"
+      ]
+    },
+    {
+      "id": "shenwan-hongyuan",
+      "name": "Shenwan Hongyuan",
+      "zh": "申万宏源证券",
+      "zhHant": "申萬宏源證券",
+      "category": "finance",
+      "names": [
+        "swhysc.com"
+      ]
+    },
+    {
+      "id": "guosen",
+      "name": "Guosen Securities",
+      "zh": "国信证券",
+      "zhHant": "國信證券",
+      "category": "finance",
+      "names": [
+        "guosen.com.cn"
+      ]
+    },
+    {
+      "id": "eastmoney",
+      "name": "East Money",
+      "zh": "东方财富",
+      "zhHant": "東方財富",
+      "category": "finance",
+      "names": [
+        "eastmoney.com",
+        "1234567.com.cn"
+      ]
+    },
+    {
+      "id": "tonghuashun",
+      "name": "Hithink RoyalFlush",
+      "zh": "同花顺",
+      "zhHant": "同花順",
+      "category": "finance",
+      "names": [
+        "10jqka.com.cn"
+      ]
+    },
+    {
+      "id": "xueqiu",
+      "name": "Xueqiu",
+      "zh": "雪球",
+      "zhHant": "雪球",
+      "category": "finance",
+      "names": [
+        "xueqiu.com",
+        "danjuanfunds.com"
+      ]
+    },
+    {
+      "id": "tiger-brokers",
+      "name": "Tiger Brokers",
+      "zh": "老虎证券",
+      "zhHant": "老虎證券",
+      "category": "finance",
+      "names": [
+        "itiger.com",
+        "tigerbrokers.com.sg",
+        "itigerup.com"
+      ]
+    },
+    {
+      "id": "bright-smart",
+      "name": "Bright Smart Securities",
+      "zh": "耀才证券",
+      "zhHant": "耀才證券",
+      "category": "finance",
+      "names": [
+        "bsgroup.com.hk"
+      ]
+    },
+    {
+      "id": "moomoo",
+      "name": "moomoo",
+      "zh": "moomoo",
+      "zhHant": "moomoo",
+      "category": "finance",
+      "names": [
+        "moomoo.com"
+      ]
+    },
+    {
+      "id": "etrade",
+      "name": "E*TRADE",
+      "zh": "亿创理财",
+      "zhHant": "億創理財",
+      "category": "finance",
+      "names": [
+        "etrade.com"
+      ]
+    },
+    {
+      "id": "merrill",
+      "name": "Merrill",
+      "zh": "美林",
+      "zhHant": "美林",
+      "category": "finance",
+      "names": [
+        "ml.com"
+      ]
+    },
+    {
+      "id": "tastytrade",
+      "name": "tastytrade",
+      "zh": "tastytrade",
+      "zhHant": "tastytrade",
+      "category": "finance",
+      "names": [
+        "tastytrade.com"
+      ]
+    },
+    {
+      "id": "public-com",
+      "name": "Public",
+      "zh": "Public",
+      "zhHant": "Public",
+      "category": "finance",
+      "names": [
+        "public.com"
+      ]
+    },
+    {
+      "id": "etoro",
+      "name": "eToro",
+      "zh": "eToro",
+      "zhHant": "eToro",
+      "category": "finance",
+      "names": [
+        "etoro.com"
+      ]
+    },
+    {
+      "id": "trade-republic",
+      "name": "Trade Republic",
+      "zh": "Trade Republic",
+      "zhHant": "Trade Republic",
+      "category": "finance",
+      "names": [
+        "traderepublic.com"
+      ]
+    },
+    {
+      "id": "trading-212",
+      "name": "Trading 212",
+      "zh": "Trading 212",
+      "zhHant": "Trading 212",
+      "category": "finance",
+      "names": [
+        "trading212.com"
+      ]
+    },
+    {
+      "id": "wealthsimple",
+      "name": "Wealthsimple",
+      "zh": "Wealthsimple",
+      "zhHant": "Wealthsimple",
+      "category": "finance",
+      "names": [
+        "wealthsimple.com"
+      ]
+    },
+    {
+      "id": "saxo",
+      "name": "Saxo Bank",
+      "zh": "盛宝银行",
+      "zhHant": "盛寶銀行",
+      "category": "finance",
+      "names": [
+        "home.saxo"
+      ]
+    },
+    {
+      "id": "sbi-securities",
+      "name": "SBI Securities",
+      "zh": "SBI 证券",
+      "zhHant": "SBI 證券",
+      "category": "finance",
+      "names": [
+        "sbisec.co.jp"
+      ]
+    },
+    {
+      "id": "tradingview",
+      "name": "TradingView",
+      "zh": "TradingView",
+      "zhHant": "TradingView",
+      "category": "finance",
+      "names": [
+        "tradingview.com"
+      ]
+    },
+    {
+      "id": "bloomberg",
+      "name": "Bloomberg",
+      "zh": "彭博",
+      "zhHant": "彭博",
+      "category": "finance",
+      "names": [
+        "bloomberg.com",
+        "bloomberg.net"
+      ]
+    },
+    {
+      "id": "morningstar",
+      "name": "Morningstar",
+      "zh": "晨星",
+      "zhHant": "晨星",
+      "category": "finance",
+      "names": [
+        "morningstar.com",
+        "morningstar.cn"
+      ]
+    },
+    {
+      "id": "wind",
+      "name": "Wind",
+      "zh": "万得",
+      "zhHant": "萬得",
+      "category": "finance",
+      "names": [
+        "wind.com.cn"
+      ]
+    },
+    {
+      "id": "seeking-alpha",
+      "name": "Seeking Alpha",
+      "zh": "Seeking Alpha",
+      "zhHant": "Seeking Alpha",
+      "category": "finance",
+      "names": [
+        "seekingalpha.com"
+      ]
+    },
+    {
+      "id": "blackrock",
+      "name": "BlackRock",
+      "zh": "贝莱德",
+      "zhHant": "貝萊德",
+      "category": "finance",
+      "names": [
+        "blackrock.com",
+        "ishares.com"
+      ]
+    },
+    {
+      "id": "pimco",
+      "name": "PIMCO",
+      "zh": "品浩",
+      "zhHant": "品浩",
+      "category": "finance",
+      "names": [
+        "pimco.com"
+      ]
+    },
+    {
+      "id": "franklin-templeton",
+      "name": "Franklin Templeton",
+      "zh": "富兰克林邓普顿",
+      "zhHant": "富蘭克林鄧普頓",
+      "category": "finance",
+      "names": [
+        "franklintempleton.com"
+      ]
+    },
+    {
+      "id": "invesco",
+      "name": "Invesco",
+      "zh": "景顺",
+      "zhHant": "景順",
+      "category": "finance",
+      "names": [
+        "invesco.com"
+      ]
+    },
+    {
+      "id": "state-street",
+      "name": "State Street",
+      "zh": "道富",
+      "zhHant": "道富",
+      "category": "finance",
+      "names": [
+        "statestreet.com",
+        "ssga.com"
+      ]
+    },
+    {
+      "id": "t-rowe-price",
+      "name": "T. Rowe Price",
+      "zh": "普信",
+      "zhHant": "普信",
+      "category": "finance",
+      "names": [
+        "troweprice.com"
+      ]
+    },
+    {
+      "id": "betterment",
+      "name": "Betterment",
+      "zh": "Betterment",
+      "zhHant": "Betterment",
+      "category": "finance",
+      "names": [
+        "betterment.com"
+      ]
+    },
+    {
+      "id": "wealthfront",
+      "name": "Wealthfront",
+      "zh": "Wealthfront",
+      "zhHant": "Wealthfront",
+      "category": "finance",
+      "names": [
+        "wealthfront.com"
+      ]
+    },
+    {
+      "id": "acorns",
+      "name": "Acorns",
+      "zh": "Acorns",
+      "zhHant": "Acorns",
+      "category": "finance",
+      "names": [
+        "acorns.com"
+      ]
+    },
+    {
+      "id": "stashaway",
+      "name": "StashAway",
+      "zh": "StashAway",
+      "zhHant": "StashAway",
+      "category": "finance",
+      "names": [
+        "stashaway.com",
+        "stashaway.sg",
+        "stashaway.hk"
+      ]
+    },
+    {
+      "id": "syfe",
+      "name": "Syfe",
+      "zh": "Syfe",
+      "zhHant": "Syfe",
+      "category": "finance",
+      "names": [
+        "syfe.com"
+      ]
+    },
+    {
+      "id": "endowus",
+      "name": "Endowus",
+      "zh": "智安投",
+      "zhHant": "智安投",
+      "category": "finance",
+      "names": [
+        "endowus.com"
+      ]
+    },
+    {
+      "id": "empower",
+      "name": "Empower",
+      "zh": "Empower",
+      "zhHant": "Empower",
+      "category": "finance",
+      "names": [
+        "empower.com"
+      ]
+    },
+    {
+      "id": "guideline",
+      "name": "Guideline",
+      "zh": "Guideline",
+      "zhHant": "Guideline",
+      "category": "finance",
+      "names": [
+        "guideline.com"
+      ]
+    },
+    {
+      "id": "tiaa",
+      "name": "TIAA",
+      "zh": "TIAA",
+      "zhHant": "TIAA",
+      "category": "finance",
+      "names": [
+        "tiaa.org"
+      ]
+    },
+    {
+      "id": "empf",
+      "name": "eMPF",
+      "zh": "积金易",
+      "zhHant": "積金易",
+      "category": "finance",
+      "names": [
+        "empf.org.hk"
+      ]
+    },
+    {
+      "id": "mpfa",
+      "name": "MPFA",
+      "zh": "积金局",
+      "zhHant": "積金局",
+      "category": "finance",
+      "names": [
+        "mpfa.org.hk"
+      ]
+    },
+    {
+      "id": "china-amc",
+      "name": "ChinaAMC",
+      "zh": "华夏基金",
+      "zhHant": "華夏基金",
+      "category": "finance",
+      "names": [
+        "chinaamc.com"
+      ]
+    },
+    {
+      "id": "e-fund",
+      "name": "E Fund",
+      "zh": "易方达基金",
+      "zhHant": "易方達基金",
+      "category": "finance",
+      "names": [
+        "efunds.com.cn"
+      ]
+    },
+    {
+      "id": "southern-fund",
+      "name": "China Southern Fund",
+      "zh": "南方基金",
+      "zhHant": "南方基金",
+      "category": "finance",
+      "names": [
+        "nffund.com"
+      ]
+    },
+    {
+      "id": "gf-fund",
+      "name": "GF Fund",
+      "zh": "广发基金",
+      "zhHant": "廣發基金",
+      "category": "finance",
+      "names": [
+        "gffunds.com.cn"
+      ]
+    },
+    {
+      "id": "harvest-fund",
+      "name": "Harvest Fund",
+      "zh": "嘉实基金",
+      "zhHant": "嘉實基金",
+      "category": "finance",
+      "names": [
+        "jsfund.cn"
+      ]
+    },
+    {
+      "id": "fullgoal",
+      "name": "Fullgoal Fund",
+      "zh": "富国基金",
+      "zhHant": "富國基金",
+      "category": "finance",
+      "names": [
+        "fullgoal.com.cn"
+      ]
+    },
+    {
+      "id": "tianhong",
+      "name": "Tianhong Fund",
+      "zh": "天弘基金",
+      "zhHant": "天弘基金",
+      "category": "finance",
+      "names": [
+        "thfund.com.cn"
+      ]
+    },
+    {
+      "id": "qieman",
+      "name": "Qieman",
+      "zh": "且慢",
+      "zhHant": "且慢",
+      "category": "finance",
+      "names": [
+        "qieman.com"
+      ]
+    },
+    {
+      "id": "howbuy",
+      "name": "Howbuy",
+      "zh": "好买基金",
+      "zhHant": "好買基金",
+      "category": "finance",
+      "names": [
+        "howbuy.com"
+      ]
+    },
+    {
+      "id": "carta",
+      "name": "Carta",
+      "zh": "Carta",
+      "zhHant": "Carta",
+      "category": "finance",
+      "names": [
+        "carta.com"
+      ]
+    },
+    {
+      "id": "angellist",
+      "name": "AngelList",
+      "zh": "AngelList",
+      "zhHant": "AngelList",
+      "category": "finance",
+      "names": [
+        "angellist.com",
+        "wellfound.com"
+      ]
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "zh": "Gemini",
+      "zhHant": "Gemini",
+      "category": "finance",
+      "names": [
+        "gemini.com"
+      ]
+    },
+    {
+      "id": "bitstamp",
+      "name": "Bitstamp",
+      "zh": "Bitstamp",
+      "zhHant": "Bitstamp",
+      "category": "finance",
+      "names": [
+        "bitstamp.net"
+      ]
+    },
+    {
+      "id": "crypto-com",
+      "name": "Crypto.com",
+      "zh": "Crypto.com",
+      "zhHant": "Crypto.com",
+      "category": "finance",
+      "names": [
+        "crypto.com"
+      ]
+    },
+    {
+      "id": "hashkey",
+      "name": "HashKey",
+      "zh": "HashKey",
+      "zhHant": "HashKey",
+      "category": "finance",
+      "names": [
+        "hashkey.com"
+      ]
+    },
+    {
+      "id": "osl",
+      "name": "OSL",
+      "zh": "OSL",
+      "zhHant": "OSL",
+      "category": "finance",
+      "names": [
+        "osl.com"
+      ]
+    },
+    {
+      "id": "upbit",
+      "name": "Upbit",
+      "zh": "Upbit",
+      "zhHant": "Upbit",
+      "category": "finance",
+      "names": [
+        "upbit.com"
+      ]
+    },
+    {
+      "id": "mexc",
+      "name": "MEXC",
+      "zh": "抹茶",
+      "zhHant": "抹茶",
+      "category": "finance",
+      "names": [
+        "mexc.com"
+      ]
+    },
+    {
+      "id": "htx",
+      "name": "HTX",
+      "zh": "火币",
+      "zhHant": "火幣",
+      "category": "finance",
+      "names": [
+        "htx.com"
+      ]
+    },
+    {
+      "id": "ledger",
+      "name": "Ledger",
+      "zh": "Ledger",
+      "zhHant": "Ledger",
+      "category": "finance",
+      "names": [
+        "ledger.com"
+      ]
+    },
+    {
+      "id": "trezor",
+      "name": "Trezor",
+      "zh": "Trezor",
+      "zhHant": "Trezor",
+      "category": "finance",
+      "names": [
+        "trezor.io"
+      ]
+    },
+    {
+      "id": "metamask",
+      "name": "MetaMask",
+      "zh": "小狐狸钱包",
+      "zhHant": "小狐狸錢包",
+      "category": "finance",
+      "names": [
+        "metamask.io"
+      ]
+    },
+    {
+      "id": "phantom",
+      "name": "Phantom",
+      "zh": "Phantom",
+      "zhHant": "Phantom",
+      "category": "finance",
+      "names": [
+        "phantom.com",
+        "phantom.app"
+      ]
+    },
+    {
+      "id": "trust-wallet",
+      "name": "Trust Wallet",
+      "zh": "Trust Wallet",
+      "zhHant": "Trust Wallet",
+      "category": "finance",
+      "names": [
+        "trustwallet.com"
+      ]
+    },
+    {
+      "id": "imtoken",
+      "name": "imToken",
+      "zh": "imToken",
+      "zhHant": "imToken",
+      "category": "finance",
+      "names": [
+        "token.im"
+      ]
+    },
+    {
+      "id": "uniswap",
+      "name": "Uniswap",
+      "zh": "Uniswap",
+      "zhHant": "Uniswap",
+      "category": "finance",
+      "names": [
+        "uniswap.org"
+      ]
+    },
+    {
+      "id": "circle",
+      "name": "Circle",
+      "zh": "Circle",
+      "zhHant": "Circle",
+      "category": "finance",
+      "names": [
+        "circle.com"
+      ]
+    },
+    {
+      "id": "tether",
+      "name": "Tether",
+      "zh": "泰达币",
+      "zhHant": "泰達幣",
+      "category": "finance",
+      "names": [
+        "tether.to"
+      ]
+    },
+    {
+      "id": "moonpay",
+      "name": "MoonPay",
+      "zh": "MoonPay",
+      "zhHant": "MoonPay",
+      "category": "finance",
+      "names": [
+        "moonpay.com"
+      ]
+    },
+    {
+      "id": "opensea",
+      "name": "OpenSea",
+      "zh": "OpenSea",
+      "zhHant": "OpenSea",
+      "category": "finance",
+      "names": [
+        "opensea.io"
+      ]
+    },
+    {
+      "id": "polymarket",
+      "name": "Polymarket",
+      "zh": "Polymarket",
+      "zhHant": "Polymarket",
+      "category": "finance",
+      "names": [
+        "polymarket.com"
+      ]
+    },
+    {
+      "id": "kalshi",
+      "name": "Kalshi",
+      "zh": "Kalshi",
+      "zhHant": "Kalshi",
+      "category": "finance",
+      "names": [
+        "kalshi.com"
+      ]
+    },
+    {
+      "id": "coinmarketcap",
+      "name": "CoinMarketCap",
+      "zh": "CoinMarketCap",
+      "zhHant": "CoinMarketCap",
+      "category": "finance",
+      "names": [
+        "coinmarketcap.com"
+      ]
+    },
+    {
+      "id": "coingecko",
+      "name": "CoinGecko",
+      "zh": "CoinGecko",
+      "zhHant": "CoinGecko",
+      "category": "finance",
+      "names": [
+        "coingecko.com"
+      ]
+    },
+    {
+      "id": "experian",
+      "name": "Experian",
+      "zh": "益博睿",
+      "zhHant": "益博睿",
+      "category": "finance",
+      "names": [
+        "experian.com"
+      ]
+    },
+    {
+      "id": "equifax",
+      "name": "Equifax",
+      "zh": "艾可菲",
+      "zhHant": "艾可菲",
+      "category": "finance",
+      "names": [
+        "equifax.com"
+      ]
+    },
+    {
+      "id": "transunion",
+      "name": "TransUnion",
+      "zh": "环联",
+      "zhHant": "環聯",
+      "category": "finance",
+      "names": [
+        "transunion.com",
+        "transunion.hk"
+      ]
+    },
+    {
+      "id": "nerdwallet",
+      "name": "NerdWallet",
+      "zh": "NerdWallet",
+      "zhHant": "NerdWallet",
+      "category": "finance",
+      "names": [
+        "nerdwallet.com"
+      ]
+    },
+    {
+      "id": "moneyhero",
+      "name": "MoneyHero",
+      "zh": "MoneyHero",
+      "zhHant": "MoneyHero",
+      "category": "finance",
+      "names": [
+        "moneyhero.com.hk"
+      ]
+    },
+    {
+      "id": "weilidai",
+      "name": "Weilidai",
+      "zh": "微粒贷",
+      "zhHant": "微粒貸",
+      "category": "finance"
+    },
+    {
+      "id": "du-xiaoman",
+      "name": "Du Xiaoman",
+      "zh": "度小满",
+      "zhHant": "度小滿",
+      "category": "finance",
+      "names": [
+        "duxiaoman.com"
+      ]
+    },
+    {
+      "id": "mashang",
+      "name": "Mashang Consumer Finance",
+      "zh": "马上消费金融",
+      "zhHant": "馬上消費金融",
+      "category": "finance",
+      "names": [
+        "msxf.com"
+      ]
+    },
+    {
+      "id": "home-credit",
+      "name": "Home Credit",
+      "zh": "捷信",
+      "zhHant": "捷信",
+      "category": "finance",
+      "names": [
+        "homecredit.com",
+        "homecredit.cn"
+      ]
+    },
+    {
+      "id": "lexinfintech",
+      "name": "Lexin",
+      "zh": "分期乐",
+      "zhHant": "分期樂",
+      "category": "finance",
+      "names": [
+        "fenqile.com"
+      ]
+    },
+    {
+      "id": "qifu",
+      "name": "Qifu",
+      "zh": "奇富借条",
+      "zhHant": "奇富借條",
+      "category": "finance",
+      "names": [
+        "qifu.com"
+      ]
+    },
+    {
+      "id": "lendingclub",
+      "name": "LendingClub",
+      "zh": "LendingClub",
+      "zhHant": "LendingClub",
+      "category": "finance",
+      "names": [
+        "lendingclub.com"
+      ]
+    },
+    {
+      "id": "upstart",
+      "name": "Upstart",
+      "zh": "Upstart",
+      "zhHant": "Upstart",
+      "category": "finance",
+      "names": [
+        "upstart.com"
+      ]
+    },
+    {
+      "id": "rocket-mortgage",
+      "name": "Rocket Mortgage",
+      "zh": "Rocket Mortgage",
+      "zhHant": "Rocket Mortgage",
+      "category": "finance",
+      "names": [
+        "rocketmortgage.com"
+      ]
+    },
+    {
+      "id": "navient",
+      "name": "Navient",
+      "zh": "Navient",
+      "zhHant": "Navient",
+      "category": "finance",
+      "names": [
+        "navient.com"
+      ]
+    },
+    {
+      "id": "nelnet",
+      "name": "Nelnet",
+      "zh": "Nelnet",
+      "zhHant": "Nelnet",
+      "category": "finance",
+      "names": [
+        "nelnet.com"
+      ]
+    },
+    {
+      "id": "mohela",
+      "name": "MOHELA",
+      "zh": "MOHELA",
+      "zhHant": "MOHELA",
+      "category": "finance",
+      "names": [
+        "mohela.com"
+      ]
+    },
+    {
+      "id": "promise-hk",
+      "name": "Promise Hong Kong",
+      "zh": "邦民日本财务",
+      "zhHant": "邦民日本財務",
+      "category": "finance",
+      "names": [
+        "promise.com.hk"
+      ]
+    },
+    {
+      "id": "ua-finance",
+      "name": "UA Finance",
+      "zh": "亚洲联合财务",
+      "zhHant": "亞洲聯合財務",
+      "category": "finance",
+      "names": [
+        "uaf.com.hk"
+      ]
+    },
+    {
+      "id": "hkmc",
+      "name": "HKMC",
+      "zh": "按揭证券公司",
+      "zhHant": "按揭證券公司",
+      "category": "finance",
+      "names": [
+        "hkmc.com.hk"
+      ]
+    },
+    {
+      "id": "hr-block",
+      "name": "H&R Block",
+      "zh": "H&R Block",
+      "zhHant": "H&R Block",
+      "category": "finance",
+      "names": [
+        "hrblock.com"
+      ]
+    },
+    {
+      "id": "freetaxusa",
+      "name": "FreeTaxUSA",
+      "zh": "FreeTaxUSA",
+      "zhHant": "FreeTaxUSA",
+      "category": "finance",
+      "names": [
+        "freetaxusa.com"
+      ]
+    },
+    {
+      "id": "jackson-hewitt",
+      "name": "Jackson Hewitt",
+      "zh": "Jackson Hewitt",
+      "zhHant": "Jackson Hewitt",
+      "category": "finance",
+      "names": [
+        "jacksonhewitt.com"
+      ]
+    },
+    {
+      "id": "sprintax",
+      "name": "Sprintax",
+      "zh": "Sprintax",
+      "zhHant": "Sprintax",
+      "category": "finance",
+      "names": [
+        "sprintax.com"
+      ]
+    },
+    {
+      "id": "xero",
+      "name": "Xero",
+      "zh": "Xero",
+      "zhHant": "Xero",
+      "category": "finance",
+      "names": [
+        "xero.com"
+      ]
+    },
+    {
+      "id": "freshbooks",
+      "name": "FreshBooks",
+      "zh": "FreshBooks",
+      "zhHant": "FreshBooks",
+      "category": "finance",
+      "names": [
+        "freshbooks.com"
+      ]
+    },
+    {
+      "id": "gusto",
+      "name": "Gusto",
+      "zh": "Gusto",
+      "zhHant": "Gusto",
+      "category": "finance",
+      "names": [
+        "gusto.com"
+      ]
+    },
+    {
+      "id": "adp",
+      "name": "ADP",
+      "zh": "安德普翰",
+      "zhHant": "安德普翰",
+      "category": "finance",
+      "names": [
+        "adp.com"
+      ]
+    },
+    {
+      "id": "paychex",
+      "name": "Paychex",
+      "zh": "Paychex",
+      "zhHant": "Paychex",
+      "category": "finance",
+      "names": [
+        "paychex.com"
+      ]
+    },
+    {
+      "id": "rippling",
+      "name": "Rippling",
+      "zh": "Rippling",
+      "zhHant": "Rippling",
+      "category": "finance",
+      "names": [
+        "rippling.com"
+      ]
+    },
+    {
+      "id": "deel",
+      "name": "Deel",
+      "zh": "Deel",
+      "zhHant": "Deel",
+      "category": "finance",
+      "names": [
+        "deel.com"
+      ]
+    },
+    {
+      "id": "legalzoom",
+      "name": "LegalZoom",
+      "zh": "LegalZoom",
+      "zhHant": "LegalZoom",
+      "category": "finance",
+      "names": [
+        "legalzoom.com"
+      ]
+    },
+    {
+      "id": "clerky",
+      "name": "Clerky",
+      "zh": "Clerky",
+      "zhHant": "Clerky",
+      "category": "finance",
+      "names": [
+        "clerky.com"
+      ]
+    },
+    {
+      "id": "firstbase",
+      "name": "Firstbase",
+      "zh": "Firstbase",
+      "zhHant": "Firstbase",
+      "category": "finance",
+      "names": [
+        "firstbase.io"
+      ]
+    },
+    {
+      "id": "doola",
+      "name": "doola",
+      "zh": "doola",
+      "zhHant": "doola",
+      "category": "finance",
+      "names": [
+        "doola.com"
+      ]
+    },
+    {
+      "id": "docusign",
+      "name": "DocuSign",
+      "zh": "DocuSign",
+      "zhHant": "DocuSign",
+      "category": "finance",
+      "names": [
+        "docusign.com",
+        "docusign.net"
+      ]
+    },
+    {
+      "id": "fadada",
+      "name": "Fadada",
+      "zh": "法大大",
+      "zhHant": "法大大",
+      "category": "finance",
+      "names": [
+        "fadada.com"
+      ]
+    },
+    {
+      "id": "esign",
+      "name": "eSign",
+      "zh": "e 签宝",
+      "zhHant": "e 籤寶",
+      "category": "finance",
+      "names": [
+        "esign.cn"
+      ]
+    },
+    {
+      "id": "proof",
+      "name": "Proof",
+      "zh": "Proof",
+      "zhHant": "Proof",
+      "category": "finance",
+      "names": [
+        "proof.com"
+      ]
+    },
+    {
+      "id": "deloitte",
+      "name": "Deloitte",
+      "zh": "德勤",
+      "zhHant": "德勤",
+      "category": "finance",
+      "names": [
+        "deloitte.com"
+      ]
+    },
+    {
+      "id": "pwc",
+      "name": "PwC",
+      "zh": "普华永道",
+      "zhHant": "羅兵咸永道",
+      "category": "finance",
+      "names": [
+        "pwc.com",
+        "pwccn.com"
+      ]
+    },
+    {
+      "id": "ey",
+      "name": "EY",
+      "zh": "安永",
+      "zhHant": "安永",
+      "category": "finance",
+      "names": [
+        "ey.com"
+      ]
+    },
+    {
+      "id": "kpmg",
+      "name": "KPMG",
+      "zh": "毕马威",
+      "zhHant": "畢馬威",
+      "category": "finance",
+      "names": [
+        "kpmg.com"
+      ]
+    },
+    {
+      "id": "mckinsey",
+      "name": "McKinsey",
+      "zh": "麦肯锡",
+      "zhHant": "麥肯錫",
+      "category": "finance",
+      "names": [
+        "mckinsey.com"
+      ]
+    },
+    {
+      "id": "bcg",
+      "name": "BCG",
+      "zh": "波士顿咨询",
+      "zhHant": "波士頓諮詢",
+      "category": "finance",
+      "names": [
+        "bcg.com"
+      ]
+    },
+    {
+      "id": "bain",
+      "name": "Bain & Company",
+      "zh": "贝恩",
+      "zhHant": "貝恩",
+      "category": "finance",
+      "names": [
+        "bain.com"
+      ]
+    },
+    {
+      "id": "accenture",
+      "name": "Accenture",
+      "zh": "埃森哲",
+      "zhHant": "埃森哲",
+      "category": "finance",
+      "names": [
+        "accenture.com",
+        "accenture.cn"
+      ]
+    },
+    {
+      "id": "tianyancha",
+      "name": "Tianyancha",
+      "zh": "天眼查",
+      "zhHant": "天眼查",
+      "category": "finance",
+      "names": [
+        "tianyancha.com"
+      ]
+    },
+    {
+      "id": "qichacha",
+      "name": "Qichacha",
+      "zh": "企查查",
+      "zhHant": "企查查",
+      "category": "finance",
+      "names": [
+        "qcc.com"
+      ]
+    },
+    {
+      "id": "gartner",
+      "name": "Gartner",
+      "zh": "高德纳",
+      "zhHant": "高德納",
+      "category": "finance",
+      "names": [
+        "gartner.com"
+      ]
+    },
+    {
+      "id": "sleek",
+      "name": "Sleek",
+      "zh": "Sleek",
+      "zhHant": "Sleek",
+      "category": "finance",
+      "names": [
+        "sleek.com"
+      ]
+    },
+    {
+      "id": "osome",
+      "name": "Osome",
+      "zh": "Osome",
+      "zhHant": "Osome",
+      "category": "finance",
+      "names": [
+        "osome.com"
+      ]
+    },
+    {
+      "id": "statrys",
+      "name": "Statrys",
+      "zh": "Statrys",
+      "zhHant": "Statrys",
+      "category": "finance",
+      "names": [
+        "statrys.com"
       ]
     }
   ]

@@ -1,0 +1,60 @@
+{
+  "owner": {
+    "id": "intuit",
+    "name": "Intuit",
+    "zh": "财捷",
+    "zhHant": "財捷"
+  },
+  "services": [
+    {
+      "id": "credit-karma",
+      "name": "Credit Karma",
+      "zh": "Credit Karma",
+      "zhHant": "Credit Karma",
+      "category": "finance",
+      "names": [
+        "creditkarma.com"
+      ]
+    },
+    {
+      "id": "intuit",
+      "name": "Intuit",
+      "zh": "财捷",
+      "zhHant": "財捷",
+      "category": "finance",
+      "names": [
+        "intuit.com"
+      ]
+    },
+    {
+      "id": "turbotax",
+      "name": "TurboTax",
+      "zh": "TurboTax",
+      "zhHant": "TurboTax",
+      "category": "finance",
+      "names": [
+        "turbotax.intuit.com"
+      ]
+    },
+    {
+      "id": "quickbooks",
+      "name": "QuickBooks",
+      "zh": "QuickBooks",
+      "zhHant": "QuickBooks",
+      "category": "finance",
+      "names": [
+        "quickbooks.intuit.com"
+      ]
+    },
+    {
+      "id": "mailchimp",
+      "name": "Mailchimp",
+      "zh": "Mailchimp",
+      "zhHant": "Mailchimp",
+      "category": "productivity",
+      "names": [
+        "mailchimp.com"
+      ]
+    }
+  ]
+}

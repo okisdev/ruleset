@@ -1,0 +1,60 @@
+{
+  "owner": {
+    "id": "shiseido",
+    "name": "Shiseido",
+    "zh": "资生堂",
+    "zhHant": "資生堂"
+  },
+  "services": [
+    {
+      "id": "shiseido",
+      "name": "Shiseido",
+      "zh": "资生堂",
+      "zhHant": "資生堂",
+      "category": "shopping",
+      "names": [
+        "shiseido.com",
+        "shiseido.co.jp",
+        "shiseido.com.cn"
+      ]
+    },
+    {
+      "id": "cle-de-peau",
+      "name": "Clé de Peau Beauté",
+      "zh": "肌肤之钥",
+      "zhHant": "肌膚之鑰",
+      "category": "shopping",
+      "names": [
+        "cledepeaubeaute.com",
+        "cledepeau-beaute.com"
+      ]
+    },
+    {
+      "id": "nars",
+      "name": "NARS",
+      "zh": "娜斯",
+      "zhHant": "娜斯",
+      "category": "shopping",
+      "names": [
+        "narscosmetics.com"
+      ]
+    },
+    {
+      "id": "anessa",
+      "name": "Anessa",
+      "zh": "安热沙",
+      "zhHant": "安熱沙",
+      "category": "shopping"
+    },
+    {
+      "id": "drunk-elephant",
+      "name": "Drunk Elephant",
+      "zh": "醉象",
+      "zhHant": "醉象",
+      "category": "shopping",
+      "names": [
+        "drunkelephant.com"
+      ]
+    }
+  ]
+}

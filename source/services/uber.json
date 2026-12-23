@@ -25,6 +25,16 @@
       "names": [
         "ubereats.com"
       ]
+    },
+    {
+      "id": "postmates",
+      "name": "Postmates",
+      "zh": "Postmates",
+      "zhHant": "Postmates",
+      "category": "lifestyle",
+      "names": [
+        "postmates.com"
+      ]
     }
   ]
 }

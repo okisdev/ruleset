@@ -313,6 +313,37 @@
           "DOMAIN-SUFFIX,blizzard.com"
         ]
       }
+    },
+    {
+      "id": "activision",
+      "name": "Activision",
+      "zh": "动视",
+      "zhHant": "動視",
+      "category": "gaming",
+      "names": [
+        "activision.com",
+        "callofduty.com"
+      ]
+    },
+    {
+      "id": "bethesda",
+      "name": "Bethesda",
+      "zh": "Bethesda",
+      "zhHant": "Bethesda",
+      "category": "gaming",
+      "names": [
+        "bethesda.net"
+      ]
+    },
+    {
+      "id": "king-games",
+      "name": "King",
+      "zh": "King",
+      "zhHant": "King",
+      "category": "gaming",
+      "names": [
+        "king.com"
+      ]
     }
   ]
 }

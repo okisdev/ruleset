@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "unilever",
+    "name": "Unilever",
+    "zh": "联合利华",
+    "zhHant": "聯合利華"
+  },
+  "services": [
+    {
+      "id": "unilever",
+      "name": "Unilever",
+      "zh": "联合利华",
+      "zhHant": "聯合利華",
+      "category": "shopping",
+      "names": [
+        "unilever.com",
+        "unilever.com.cn"
+      ]
+    },
+    {
+      "id": "dove",
+      "name": "Dove",
+      "zh": "多芬",
+      "zhHant": "多芬",
+      "category": "shopping",
+      "names": [
+        "dove.com"
+      ]
+    }
+  ]
+}

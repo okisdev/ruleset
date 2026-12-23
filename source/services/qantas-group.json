@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "qantas-group",
+    "name": "Qantas Group",
+    "zh": "澳洲航空集团",
+    "zhHant": "澳洲航空集團"
+  },
+  "services": [
+    {
+      "id": "qantas",
+      "name": "Qantas",
+      "zh": "澳洲航空",
+      "zhHant": "澳洲航空",
+      "category": "lifestyle",
+      "names": [
+        "qantas.com"
+      ]
+    },
+    {
+      "id": "jetstar",
+      "name": "Jetstar",
+      "zh": "捷星航空",
+      "zhHant": "捷星航空",
+      "category": "lifestyle",
+      "names": [
+        "jetstar.com"
+      ]
+    }
+  ]
+}

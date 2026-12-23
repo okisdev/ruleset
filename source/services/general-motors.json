@@ -1,0 +1,64 @@
+{
+  "owner": {
+    "id": "general-motors",
+    "name": "General Motors",
+    "zh": "通用汽车",
+    "zhHant": "通用汽車"
+  },
+  "services": [
+    {
+      "id": "chevrolet",
+      "name": "Chevrolet",
+      "zh": "雪佛兰",
+      "zhHant": "雪佛蘭",
+      "category": "lifestyle",
+      "names": [
+        "chevrolet.com",
+        "chevrolet.com.cn"
+      ]
+    },
+    {
+      "id": "cadillac",
+      "name": "Cadillac",
+      "zh": "凯迪拉克",
+      "zhHant": "凱迪拉克",
+      "category": "lifestyle",
+      "names": [
+        "cadillac.com",
+        "cadillac.com.cn"
+      ]
+    },
+    {
+      "id": "buick",
+      "name": "Buick",
+      "zh": "别克",
+      "zhHant": "別克",
+      "category": "lifestyle",
+      "names": [
+        "buick.com",
+        "buick.com.cn"
+      ]
+    },
+    {
+      "id": "gmc",
+      "name": "GMC",
+      "zh": "GMC",
+      "zhHant": "GMC",
+      "category": "lifestyle",
+      "names": [
+        "gmc.com"
+      ]
+    },
+    {
+      "id": "onstar",
+      "name": "OnStar",
+      "zh": "安吉星",
+      "zhHant": "安吉星",
+      "category": "lifestyle",
+      "names": [
+        "onstar.com",
+        "onstar.com.cn"
+      ]
+    }
+  ]
+}

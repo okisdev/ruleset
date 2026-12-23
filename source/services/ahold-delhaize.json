@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "ahold-delhaize",
+    "name": "Ahold Delhaize",
+    "zh": "阿霍德德尔海兹",
+    "zhHant": "阿霍德德爾海茲"
+  },
+  "services": [
+    {
+      "id": "food-lion",
+      "name": "Food Lion",
+      "zh": "Food Lion",
+      "zhHant": "Food Lion",
+      "category": "shopping",
+      "names": [
+        "foodlion.com"
+      ]
+    },
+    {
+      "id": "stop-and-shop",
+      "name": "Stop & Shop",
+      "zh": "Stop & Shop",
+      "zhHant": "Stop & Shop",
+      "category": "shopping",
+      "names": [
+        "stopandshop.com"
+      ]
+    }
+  ]
+}

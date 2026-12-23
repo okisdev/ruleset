@@ -311,6 +311,27 @@
       "zh": "天猫养车",
       "zhHant": "天貓養車",
       "category": "lifestyle"
+    },
+    {
+      "id": "ali-health",
+      "name": "Alibaba Health",
+      "zh": "阿里健康",
+      "zhHant": "阿里健康",
+      "category": "lifestyle",
+      "names": [
+        "alihealth.cn",
+        "alihealth.com.cn"
+      ]
+    },
+    {
+      "id": "kaola",
+      "name": "Kaola",
+      "zh": "考拉海购",
+      "zhHant": "考拉海購",
+      "category": "shopping",
+      "names": [
+        "kaola.com"
+      ]
     }
   ]
 }

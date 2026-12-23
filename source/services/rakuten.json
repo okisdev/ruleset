@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "rakuten",
+    "name": "Rakuten",
+    "zh": "乐天",
+    "zhHant": "樂天"
+  },
+  "services": [
+    {
+      "id": "rakuten",
+      "name": "Rakuten",
+      "zh": "乐天市场",
+      "zhHant": "樂天市場",
+      "category": "shopping",
+      "names": [
+        "rakuten.co.jp",
+        "rakuten.com"
+      ]
+    },
+    {
+      "id": "viki",
+      "name": "Viki",
+      "zh": "Viki",
+      "zhHant": "Viki",
+      "category": "video",
+      "names": [
+        "viki.com"
+      ]
+    }
+  ]
+}

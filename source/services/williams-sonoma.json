@@ -25,6 +25,16 @@
       "names": [
         "westelm.com"
       ]
+    },
+    {
+      "id": "pottery-barn",
+      "name": "Pottery Barn",
+      "zh": "Pottery Barn",
+      "zhHant": "Pottery Barn",
+      "category": "shopping",
+      "names": [
+        "potterybarn.com"
+      ]
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "naver",
+    "name": "Naver",
+    "zh": "Naver",
+    "zhHant": "Naver"
+  },
+  "services": [
+    {
+      "id": "naver-pay",
+      "name": "Naver Pay",
+      "zh": "Naver Pay",
+      "zhHant": "Naver Pay",
+      "category": "finance",
+      "names": [
+        "pay.naver.com"
+      ]
+    },
+    {
+      "id": "naver",
+      "name": "Naver",
+      "zh": "Naver",
+      "zhHant": "Naver",
+      "category": "social",
+      "names": [
+        "naver.com"
+      ]
+    }
+  ]
+}

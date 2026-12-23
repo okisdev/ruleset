@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "kimberly-clark",
+    "name": "Kimberly-Clark",
+    "zh": "金佰利",
+    "zhHant": "金佰利"
+  },
+  "services": [
+    {
+      "id": "huggies",
+      "name": "Huggies",
+      "zh": "好奇",
+      "zhHant": "好奇",
+      "category": "shopping",
+      "names": [
+        "huggies.com"
+      ]
+    },
+    {
+      "id": "kimberly-clark",
+      "name": "Kimberly-Clark",
+      "zh": "金佰利",
+      "zhHant": "金佰利",
+      "category": "shopping",
+      "names": [
+        "kimberly-clark.com"
+      ]
+    },
+    {
+      "id": "kleenex",
+      "name": "Kleenex",
+      "zh": "舒洁",
+      "zhHant": "舒潔",
+      "category": "shopping",
+      "names": [
+        "kleenex.com"
+      ]
+    }
+  ]
+}

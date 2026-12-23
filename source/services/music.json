@@ -45,6 +45,126 @@
       "names": [
         "kkbox.com"
       ]
+    },
+    {
+      "id": "tidal",
+      "name": "TIDAL",
+      "zh": "TIDAL",
+      "zhHant": "TIDAL",
+      "category": "music",
+      "names": [
+        "tidal.com"
+      ]
+    },
+    {
+      "id": "deezer",
+      "name": "Deezer",
+      "zh": "Deezer",
+      "zhHant": "Deezer",
+      "category": "music",
+      "names": [
+        "deezer.com"
+      ]
+    },
+    {
+      "id": "qobuz",
+      "name": "Qobuz",
+      "zh": "Qobuz",
+      "zhHant": "Qobuz",
+      "category": "music",
+      "names": [
+        "qobuz.com"
+      ]
+    },
+    {
+      "id": "soundcloud",
+      "name": "SoundCloud",
+      "zh": "SoundCloud",
+      "zhHant": "SoundCloud",
+      "category": "music",
+      "names": [
+        "soundcloud.com"
+      ]
+    },
+    {
+      "id": "bandcamp",
+      "name": "Bandcamp",
+      "zh": "Bandcamp",
+      "zhHant": "Bandcamp",
+      "category": "music",
+      "names": [
+        "bandcamp.com"
+      ]
+    },
+    {
+      "id": "genius",
+      "name": "Genius",
+      "zh": "Genius",
+      "zhHant": "Genius",
+      "category": "music",
+      "names": [
+        "genius.com"
+      ]
+    },
+    {
+      "id": "musixmatch",
+      "name": "Musixmatch",
+      "zh": "Musixmatch",
+      "zhHant": "Musixmatch",
+      "category": "music",
+      "names": [
+        "musixmatch.com"
+      ]
+    },
+    {
+      "id": "last-fm",
+      "name": "Last.fm",
+      "zh": "Last.fm",
+      "zhHant": "Last.fm",
+      "category": "music",
+      "names": [
+        "last.fm"
+      ]
+    },
+    {
+      "id": "overcast",
+      "name": "Overcast",
+      "zh": "Overcast",
+      "zhHant": "Overcast",
+      "category": "music",
+      "names": [
+        "overcast.fm"
+      ]
+    },
+    {
+      "id": "pocket-casts",
+      "name": "Pocket Casts",
+      "zh": "Pocket Casts",
+      "zhHant": "Pocket Casts",
+      "category": "music",
+      "names": [
+        "pocketcasts.com"
+      ]
+    },
+    {
+      "id": "qingting",
+      "name": "Qingting FM",
+      "zh": "蜻蜓 FM",
+      "zhHant": "蜻蜓 FM",
+      "category": "music",
+      "names": [
+        "qingting.fm"
+      ]
+    },
+    {
+      "id": "lizhi",
+      "name": "Lizhi",
+      "zh": "荔枝",
+      "zhHant": "荔枝",
+      "category": "music",
+      "names": [
+        "lizhi.fm"
+      ]
     }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "owner": {
+    "id": "wyndham",
+    "name": "Wyndham",
+    "zh": "温德姆",
+    "zhHant": "温德姆"
+  },
+  "services": [
+    {
+      "id": "wyndham",
+      "name": "Wyndham",
+      "zh": "温德姆",
+      "zhHant": "溫德姆",
+      "category": "lifestyle",
+      "names": [
+        "wyndhamhotels.com"
+      ]
+    },
+    {
+      "id": "ramada",
+      "name": "Ramada",
+      "zh": "华美达酒店",
+      "zhHant": "華美達酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "days-inn",
+      "name": "Days Inn",
+      "zh": "戴斯酒店",
+      "zhHant": "戴斯酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "super-8",
+      "name": "Super 8",
+      "zh": "速 8 酒店",
+      "zhHant": "速 8 酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "la-quinta",
+      "name": "La Quinta",
+      "zh": "拉昆塔酒店",
+      "zhHant": "拉昆塔酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "howard-johnson",
+      "name": "Howard Johnson",
+      "zh": "豪生酒店",
+      "zhHant": "豪生酒店",
+      "category": "lifestyle"
+    }
+  ]
+}

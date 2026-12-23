@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "hasbro",
+    "name": "Hasbro",
+    "zh": "孩之宝",
+    "zhHant": "孩之寶"
+  },
+  "services": [
+    {
+      "id": "hasbro",
+      "name": "Hasbro",
+      "zh": "孩之宝",
+      "zhHant": "孩之寶",
+      "category": "shopping",
+      "names": [
+        "hasbro.com"
+      ]
+    },
+    {
+      "id": "wizards",
+      "name": "Wizards of the Coast",
+      "zh": "威世智",
+      "zhHant": "威世智",
+      "category": "gaming",
+      "names": [
+        "wizards.com",
+        "dndbeyond.com"
+      ]
+    }
+  ]
+}

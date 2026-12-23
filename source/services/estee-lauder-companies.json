@@ -1,0 +1,118 @@
+{
+  "owner": {
+    "id": "estee-lauder-companies",
+    "name": "Estée Lauder Companies",
+    "zh": "雅诗兰黛集团",
+    "zhHant": "雅詩蘭黛集團"
+  },
+  "services": [
+    {
+      "id": "jo-malone",
+      "name": "Jo Malone",
+      "zh": "祖玛珑",
+      "zhHant": "祖瑪瓏",
+      "category": "shopping",
+      "names": [
+        "jomalone.com",
+        "jomalone.com.cn"
+      ]
+    },
+    {
+      "id": "le-labo",
+      "name": "Le Labo",
+      "zh": "勒莱柏",
+      "zhHant": "勒萊柏",
+      "category": "shopping",
+      "names": [
+        "lelabofragrances.com"
+      ]
+    },
+    {
+      "id": "estee-lauder",
+      "name": "Estée Lauder",
+      "zh": "雅诗兰黛",
+      "zhHant": "雅詩蘭黛",
+      "category": "shopping",
+      "names": [
+        "esteelauder.com",
+        "esteelauder.com.cn"
+      ]
+    },
+    {
+      "id": "clinique",
+      "name": "Clinique",
+      "zh": "倩碧",
+      "zhHant": "倩碧",
+      "category": "shopping",
+      "names": [
+        "clinique.com",
+        "clinique.com.cn"
+      ]
+    },
+    {
+      "id": "la-mer",
+      "name": "La Mer",
+      "zh": "海蓝之谜",
+      "zhHant": "海藍之謎",
+      "category": "shopping",
+      "names": [
+        "lamer.com",
+        "lamer.com.cn",
+        "cremedelamer.com"
+      ]
+    },
+    {
+      "id": "mac-cosmetics",
+      "name": "MAC Cosmetics",
+      "zh": "魅可",
+      "zhHant": "魅可",
+      "category": "shopping",
+      "names": [
+        "maccosmetics.com",
+        "maccosmetics.com.cn"
+      ]
+    },
+    {
+      "id": "bobbi-brown",
+      "name": "Bobbi Brown",
+      "zh": "芭比波朗",
+      "zhHant": "芭比波朗",
+      "category": "shopping",
+      "names": [
+        "bobbibrowncosmetics.com"
+      ]
+    },
+    {
+      "id": "origins",
+      "name": "Origins",
+      "zh": "悦木之源",
+      "zhHant": "悦木之源",
+      "category": "shopping",
+      "names": [
+        "origins.com"
+      ]
+    },
+    {
+      "id": "tom-ford",
+      "name": "Tom Ford",
+      "zh": "汤姆福特",
+      "zhHant": "湯姆福特",
+      "category": "shopping",
+      "names": [
+        "tomford.com",
+        "tomfordbeauty.com"
+      ]
+    },
+    {
+      "id": "the-ordinary",
+      "name": "The Ordinary",
+      "zh": "The Ordinary",
+      "zhHant": "The Ordinary",
+      "category": "shopping",
+      "names": [
+        "theordinary.com",
+        "deciem.com"
+      ]
+    }
+  ]
+}

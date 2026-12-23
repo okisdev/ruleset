@@ -1,0 +1,36 @@
+{
+  "owner": {
+    "id": "sf-holding",
+    "name": "SF Holding",
+    "zh": "顺丰控股",
+    "zhHant": "順豐控股"
+  },
+  "services": [
+    {
+      "id": "sf-express",
+      "name": "SF Express",
+      "zh": "顺丰速运",
+      "zhHant": "順豐速運",
+      "category": "lifestyle",
+      "lists": {
+        "Library/Platforms/China.list": [
+          "DOMAIN-SUFFIX,sf-express.com"
+        ]
+      }
+    },
+    {
+      "id": "fengyi",
+      "name": "Fengyi Zushi",
+      "zh": "丰 e 足食",
+      "zhHant": "豐 e 足食",
+      "category": "shopping"
+    },
+    {
+      "id": "sfbest",
+      "name": "SF Best",
+      "zh": "顺丰优选",
+      "zhHant": "順豐優選",
+      "category": "shopping"
+    }
+  ]
+}

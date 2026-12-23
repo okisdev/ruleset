@@ -26,6 +26,16 @@
       "names": [
         "visible.com"
       ]
+    },
+    {
+      "id": "straight-talk",
+      "name": "Straight Talk",
+      "zh": "Straight Talk",
+      "zhHant": "Straight Talk",
+      "category": "lifestyle",
+      "names": [
+        "straighttalk.com"
+      ]
     }
   ]
 }

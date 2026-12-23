@@ -82,6 +82,36 @@
       "names": [
         "disneyworld.com"
       ]
+    },
+    {
+      "id": "disney-cruise",
+      "name": "Disney Cruise Line",
+      "zh": "迪士尼邮轮",
+      "zhHant": "迪士尼郵輪",
+      "category": "lifestyle",
+      "names": [
+        "disneycruise.disney.go.com"
+      ]
+    },
+    {
+      "id": "marvel",
+      "name": "Marvel",
+      "zh": "漫威",
+      "zhHant": "漫威",
+      "category": "shopping",
+      "names": [
+        "marvel.com"
+      ]
+    },
+    {
+      "id": "disneyland-paris",
+      "name": "Disneyland Paris",
+      "zh": "巴黎迪士尼",
+      "zhHant": "巴黎迪士尼",
+      "category": "lifestyle",
+      "names": [
+        "disneylandparis.com"
+      ]
     }
   ]
 }

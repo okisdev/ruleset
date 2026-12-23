@@ -202,16 +202,6 @@
       ]
     },
     {
-      "id": "paramount-plus",
-      "name": "Paramount+",
-      "zh": "派拉蒙+",
-      "zhHant": "派拉蒙+",
-      "category": "video",
-      "names": [
-        "paramountplus.com"
-      ]
-    },
-    {
       "id": "espn",
       "name": "ESPN",
       "zh": "ESPN",
@@ -222,13 +212,365 @@
       ]
     },
     {
-      "id": "siriusxm",
-      "name": "SiriusXM",
-      "zh": "SiriusXM",
-      "zhHant": "SiriusXM",
+      "id": "dazn",
+      "name": "DAZN",
+      "zh": "DAZN",
+      "zhHant": "DAZN",
       "category": "video",
       "names": [
-        "siriusxm.com"
+        "dazn.com"
+      ]
+    },
+    {
+      "id": "fubo",
+      "name": "Fubo",
+      "zh": "Fubo",
+      "zhHant": "Fubo",
+      "category": "video",
+      "names": [
+        "fubo.tv"
+      ]
+    },
+    {
+      "id": "sling",
+      "name": "Sling TV",
+      "zh": "Sling TV",
+      "zhHant": "Sling TV",
+      "category": "video",
+      "names": [
+        "sling.com"
+      ]
+    },
+    {
+      "id": "philo",
+      "name": "Philo",
+      "zh": "Philo",
+      "zhHant": "Philo",
+      "category": "video",
+      "names": [
+        "philo.com"
+      ]
+    },
+    {
+      "id": "directv",
+      "name": "DIRECTV",
+      "zh": "DIRECTV",
+      "zhHant": "DIRECTV",
+      "category": "video",
+      "names": [
+        "directv.com"
+      ]
+    },
+    {
+      "id": "dish",
+      "name": "DISH",
+      "zh": "DISH",
+      "zhHant": "DISH",
+      "category": "video",
+      "names": [
+        "dish.com"
+      ]
+    },
+    {
+      "id": "roku",
+      "name": "Roku",
+      "zh": "Roku",
+      "zhHant": "Roku",
+      "category": "video",
+      "names": [
+        "roku.com"
+      ]
+    },
+    {
+      "id": "starz",
+      "name": "STARZ",
+      "zh": "STARZ",
+      "zhHant": "STARZ",
+      "category": "video",
+      "names": [
+        "starz.com"
+      ]
+    },
+    {
+      "id": "amc-plus",
+      "name": "AMC+",
+      "zh": "AMC+",
+      "zhHant": "AMC+",
+      "category": "video",
+      "names": [
+        "amcplus.com"
+      ]
+    },
+    {
+      "id": "britbox",
+      "name": "BritBox",
+      "zh": "BritBox",
+      "zhHant": "BritBox",
+      "category": "video",
+      "names": [
+        "britbox.com"
+      ]
+    },
+    {
+      "id": "mubi",
+      "name": "MUBI",
+      "zh": "MUBI",
+      "zhHant": "MUBI",
+      "category": "video",
+      "names": [
+        "mubi.com"
+      ]
+    },
+    {
+      "id": "criterion",
+      "name": "Criterion Channel",
+      "zh": "标准收藏",
+      "zhHant": "標準收藏",
+      "category": "video",
+      "names": [
+        "criterionchannel.com",
+        "criterion.com"
+      ]
+    },
+    {
+      "id": "shudder",
+      "name": "Shudder",
+      "zh": "Shudder",
+      "zhHant": "Shudder",
+      "category": "video",
+      "names": [
+        "shudder.com"
+      ]
+    },
+    {
+      "id": "discovery-plus",
+      "name": "discovery+",
+      "zh": "探索频道",
+      "zhHant": "探索頻道",
+      "category": "video",
+      "names": [
+        "discoveryplus.com",
+        "discovery.com"
+      ]
+    },
+    {
+      "id": "curiosity-stream",
+      "name": "CuriosityStream",
+      "zh": "CuriosityStream",
+      "zhHant": "CuriosityStream",
+      "category": "video",
+      "names": [
+        "curiositystream.com"
+      ]
+    },
+    {
+      "id": "nebula",
+      "name": "Nebula",
+      "zh": "Nebula",
+      "zhHant": "Nebula",
+      "category": "video",
+      "names": [
+        "nebula.tv"
+      ]
+    },
+    {
+      "id": "tubi",
+      "name": "Tubi",
+      "zh": "Tubi",
+      "zhHant": "Tubi",
+      "category": "video",
+      "names": [
+        "tubitv.com"
+      ]
+    },
+    {
+      "id": "u-next",
+      "name": "U-NEXT",
+      "zh": "U-NEXT",
+      "zhHant": "U-NEXT",
+      "category": "video",
+      "names": [
+        "unext.jp"
+      ]
+    },
+    {
+      "id": "abema",
+      "name": "ABEMA",
+      "zh": "ABEMA",
+      "zhHant": "ABEMA",
+      "category": "video",
+      "names": [
+        "abema.tv"
+      ]
+    },
+    {
+      "id": "niconico",
+      "name": "Niconico",
+      "zh": "N 站",
+      "zhHant": "N 站",
+      "category": "video",
+      "names": [
+        "nicovideo.jp"
+      ]
+    },
+    {
+      "id": "dmm",
+      "name": "DMM",
+      "zh": "DMM",
+      "zhHant": "DMM",
+      "category": "video",
+      "names": [
+        "dmm.com"
+      ]
+    },
+    {
+      "id": "wavve",
+      "name": "Wavve",
+      "zh": "Wavve",
+      "zhHant": "Wavve",
+      "category": "video",
+      "names": [
+        "wavve.com"
+      ]
+    },
+    {
+      "id": "tving",
+      "name": "TVING",
+      "zh": "TVING",
+      "zhHant": "TVING",
+      "category": "video",
+      "names": [
+        "tving.com"
+      ]
+    },
+    {
+      "id": "kktv",
+      "name": "KKTV",
+      "zh": "KKTV",
+      "zhHant": "KKTV",
+      "category": "video",
+      "names": [
+        "kktv.me"
+      ]
+    },
+    {
+      "id": "vimeo",
+      "name": "Vimeo",
+      "zh": "Vimeo",
+      "zhHant": "Vimeo",
+      "category": "video",
+      "names": [
+        "vimeo.com"
+      ]
+    },
+    {
+      "id": "dailymotion",
+      "name": "Dailymotion",
+      "zh": "Dailymotion",
+      "zhHant": "Dailymotion",
+      "category": "video",
+      "names": [
+        "dailymotion.com"
+      ]
+    },
+    {
+      "id": "rumble",
+      "name": "Rumble",
+      "zh": "Rumble",
+      "zhHant": "Rumble",
+      "category": "video",
+      "names": [
+        "rumble.com"
+      ]
+    },
+    {
+      "id": "kick",
+      "name": "Kick",
+      "zh": "Kick",
+      "zhHant": "Kick",
+      "category": "video",
+      "names": [
+        "kick.com"
+      ]
+    },
+    {
+      "id": "blinkist",
+      "name": "Blinkist",
+      "zh": "Blinkist",
+      "zhHant": "Blinkist",
+      "category": "video",
+      "names": [
+        "blinkist.com"
+      ]
+    },
+    {
+      "id": "reelshort",
+      "name": "ReelShort",
+      "zh": "ReelShort",
+      "zhHant": "ReelShort",
+      "category": "video",
+      "names": [
+        "reelshort.com"
+      ]
+    },
+    {
+      "id": "dramabox",
+      "name": "DramaBox",
+      "zh": "DramaBox",
+      "zhHant": "DramaBox",
+      "category": "video",
+      "names": [
+        "dramabox.com"
+      ]
+    },
+    {
+      "id": "migu",
+      "name": "Migu",
+      "zh": "咪咕",
+      "zhHant": "咪咕",
+      "category": "video",
+      "names": [
+        "miguvideo.com"
+      ]
+    },
+    {
+      "id": "yangshipin",
+      "name": "Yangshipin",
+      "zh": "央视频",
+      "zhHant": "央視頻",
+      "category": "video",
+      "names": [
+        "yangshipin.cn"
+      ]
+    },
+    {
+      "id": "infuse",
+      "name": "Infuse",
+      "zh": "Infuse",
+      "zhHant": "Infuse",
+      "category": "video",
+      "names": [
+        "firecore.com"
+      ]
+    },
+    {
+      "id": "plex",
+      "name": "Plex",
+      "zh": "Plex",
+      "zhHant": "Plex",
+      "category": "video",
+      "names": [
+        "plex.tv"
+      ]
+    },
+    {
+      "id": "trakt",
+      "name": "Trakt",
+      "zh": "Trakt",
+      "zhHant": "Trakt",
+      "category": "video",
+      "names": [
+        "trakt.tv"
       ]
     }
   ]

@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "amorepacific",
+    "name": "Amorepacific",
+    "zh": "爱茉莉太平洋",
+    "zhHant": "愛茉莉太平洋"
+  },
+  "services": [
+    {
+      "id": "laneige",
+      "name": "Laneige",
+      "zh": "兰芝",
+      "zhHant": "蘭芝",
+      "category": "shopping",
+      "names": [
+        "laneige.com"
+      ]
+    },
+    {
+      "id": "sulwhasoo",
+      "name": "Sulwhasoo",
+      "zh": "雪花秀",
+      "zhHant": "雪花秀",
+      "category": "shopping",
+      "names": [
+        "sulwhasoo.com"
+      ]
+    },
+    {
+      "id": "innisfree",
+      "name": "Innisfree",
+      "zh": "悦诗风吟",
+      "zhHant": "悦詩風吟",
+      "category": "shopping",
+      "names": [
+        "innisfree.com"
+      ]
+    }
+  ]
+}

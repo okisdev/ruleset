@@ -159,6 +159,26 @@
           }
         ]
       }
+    },
+    {
+      "id": "fitbit",
+      "name": "Fitbit",
+      "zh": "Fitbit",
+      "zhHant": "Fitbit",
+      "category": "shopping",
+      "names": [
+        "fitbit.com"
+      ]
+    },
+    {
+      "id": "google-fi",
+      "name": "Google Fi",
+      "zh": "Google Fi",
+      "zhHant": "Google Fi",
+      "category": "lifestyle",
+      "names": [
+        "fi.google.com"
+      ]
     }
   ]
 }

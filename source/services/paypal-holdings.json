@@ -1,0 +1,56 @@
+{
+  "owner": {
+    "id": "paypal-holdings",
+    "name": "PayPal",
+    "zh": "贝宝",
+    "zhHant": "貝寶"
+  },
+  "services": [
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "zh": "贝宝",
+      "zhHant": "貝寶",
+      "category": "finance",
+      "lists": {
+        "Library/Finance/PayPal.list": [
+          "DOMAIN-SUFFIX,braintreegateway.com",
+          "DOMAIN-SUFFIX,paypal.com",
+          "DOMAIN-SUFFIX,paypalobjects.com"
+        ]
+      }
+    },
+    {
+      "id": "venmo",
+      "name": "Venmo",
+      "zh": "Venmo",
+      "zhHant": "Venmo",
+      "category": "finance",
+      "lists": {
+        "Library/Finance/PayPal.list": [
+          "DOMAIN-SUFFIX,venmo.com"
+        ]
+      }
+    },
+    {
+      "id": "xoom",
+      "name": "Xoom",
+      "zh": "Xoom",
+      "zhHant": "Xoom",
+      "category": "finance",
+      "names": [
+        "xoom.com"
+      ]
+    },
+    {
+      "id": "zettle",
+      "name": "Zettle",
+      "zh": "Zettle",
+      "zhHant": "Zettle",
+      "category": "finance",
+      "names": [
+        "zettle.com"
+      ]
+    }
+  ]
+}

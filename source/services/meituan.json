@@ -43,6 +43,27 @@
         "keeta-global.com",
         "mykeeta.com"
       ]
+    },
+    {
+      "id": "xiaoxiang-supermarket",
+      "name": "Xiaoxiang Supermarket",
+      "zh": "小象超市",
+      "zhHant": "小象超市",
+      "category": "shopping"
+    },
+    {
+      "id": "meituan-bike",
+      "name": "Meituan Bike",
+      "zh": "美团单车",
+      "zhHant": "美團單車",
+      "category": "lifestyle"
+    },
+    {
+      "id": "meituan-power-bank",
+      "name": "Meituan Power Bank",
+      "zh": "美团充电宝",
+      "zhHant": "美團充電寶",
+      "category": "lifestyle"
     }
   ]
 }

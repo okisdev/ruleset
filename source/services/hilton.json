@@ -1,0 +1,101 @@
+{
+  "owner": {
+    "id": "hilton",
+    "name": "Hilton",
+    "zh": "希尔顿",
+    "zhHant": "希爾頓"
+  },
+  "services": [
+    {
+      "id": "hilton",
+      "name": "Hilton",
+      "zh": "希尔顿",
+      "zhHant": "希爾頓",
+      "category": "lifestyle",
+      "names": [
+        "hilton.com",
+        "hilton.com.cn"
+      ]
+    },
+    {
+      "id": "conrad",
+      "name": "Conrad Hotels",
+      "zh": "康莱德酒店",
+      "zhHant": "港麗酒店",
+      "category": "lifestyle",
+      "names": [
+        "conradhotels.com"
+      ]
+    },
+    {
+      "id": "waldorf-astoria",
+      "name": "Waldorf Astoria",
+      "zh": "华尔道夫酒店",
+      "zhHant": "華爾道夫酒店",
+      "category": "lifestyle",
+      "names": [
+        "waldorfastoria.com"
+      ]
+    },
+    {
+      "id": "doubletree",
+      "name": "DoubleTree by Hilton",
+      "zh": "希尔顿逸林酒店",
+      "zhHant": "希爾頓逸林酒店",
+      "category": "lifestyle",
+      "names": [
+        "doubletree.com"
+      ]
+    },
+    {
+      "id": "hampton",
+      "name": "Hampton by Hilton",
+      "zh": "希尔顿欢朋酒店",
+      "zhHant": "希爾頓歡朋酒店",
+      "category": "lifestyle",
+      "names": [
+        "hampton.com"
+      ]
+    },
+    {
+      "id": "embassy-suites",
+      "name": "Embassy Suites",
+      "zh": "希尔顿尊盛酒店",
+      "zhHant": "希爾頓尊盛酒店",
+      "category": "lifestyle",
+      "names": [
+        "embassysuites.com"
+      ]
+    },
+    {
+      "id": "hilton-garden-inn",
+      "name": "Hilton Garden Inn",
+      "zh": "希尔顿花园酒店",
+      "zhHant": "希爾頓花園酒店",
+      "category": "lifestyle",
+      "names": [
+        "hiltongardeninn.com"
+      ]
+    },
+    {
+      "id": "homewood-suites",
+      "name": "Homewood Suites",
+      "zh": "欣庭酒店",
+      "zhHant": "欣庭酒店",
+      "category": "lifestyle",
+      "names": [
+        "homewoodsuites.com"
+      ]
+    },
+    {
+      "id": "hilton-grand-vacations",
+      "name": "Hilton Grand Vacations",
+      "zh": "希尔顿分时度假",
+      "zhHant": "希爾頓分時度假",
+      "category": "lifestyle",
+      "names": [
+        "hiltongrandvacations.com"
+      ]
+    }
+  ]
+}

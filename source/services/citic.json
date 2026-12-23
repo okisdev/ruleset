@@ -33,6 +33,16 @@
         "DOMAIN-SUFFIX,tech.citic",
         "DOMAIN-SUFFIX,cfhc.citic"
       ]
+    },
+    {
+      "id": "citic-securities",
+      "name": "CITIC Securities",
+      "zh": "中信证券",
+      "zhHant": "中信證券",
+      "category": "finance",
+      "names": [
+        "citics.com"
+      ]
     }
   ]
 }

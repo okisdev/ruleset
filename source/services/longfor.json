@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "longfor",
+    "name": "Longfor",
+    "zh": "龙湖",
+    "zhHant": "龍湖"
+  },
+  "services": [
+    {
+      "id": "longfor",
+      "name": "Longfor",
+      "zh": "龙湖",
+      "zhHant": "龍湖",
+      "category": "lifestyle",
+      "names": [
+        "longfor.com"
+      ]
+    },
+    {
+      "id": "goyoo",
+      "name": "Longfor Goyoo",
+      "zh": "冠寓",
+      "zhHant": "冠寓",
+      "category": "lifestyle"
+    },
+    {
+      "id": "longfor-property",
+      "name": "Longfor Services",
+      "zh": "龙湖智创生活",
+      "zhHant": "龍湖智創生活",
+      "category": "lifestyle"
+    },
+    {
+      "id": "paradise-walk",
+      "name": "Paradise Walk",
+      "zh": "龙湖天街",
+      "zhHant": "龍湖天街",
+      "category": "shopping"
+    }
+  ]
+}

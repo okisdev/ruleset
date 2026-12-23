@@ -89,6 +89,36 @@
       "names": [
         "you.163.com"
       ]
+    },
+    {
+      "id": "icourse163",
+      "name": "China University MOOC",
+      "zh": "中国大学 MOOC",
+      "zhHant": "中國大學 MOOC",
+      "category": "lifestyle",
+      "names": [
+        "icourse163.org"
+      ]
+    },
+    {
+      "id": "yinxiangpai",
+      "name": "Yinxiang Pai",
+      "zh": "网易印像派",
+      "zhHant": "網易印像派",
+      "category": "lifestyle",
+      "names": [
+        "yxp.163.com"
+      ]
+    },
+    {
+      "id": "uu-booster",
+      "name": "UU Booster",
+      "zh": "网易 UU 加速器",
+      "zhHant": "網易 UU 加速器",
+      "category": "gaming",
+      "names": [
+        "uu.163.com"
+      ]
     }
   ]
 }

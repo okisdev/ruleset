@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "cvs-health",
+    "name": "CVS Health",
+    "zh": "CVS Health",
+    "zhHant": "CVS Health"
+  },
+  "services": [
+    {
+      "id": "cvs",
+      "name": "CVS Pharmacy",
+      "zh": "CVS Pharmacy",
+      "zhHant": "CVS Pharmacy",
+      "category": "shopping",
+      "names": [
+        "cvs.com"
+      ]
+    },
+    {
+      "id": "aetna",
+      "name": "Aetna",
+      "zh": "安泰",
+      "zhHant": "安泰",
+      "category": "finance",
+      "names": [
+        "aetna.com"
+      ]
+    }
+  ]
+}
