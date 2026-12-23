@@ -114,6 +114,8 @@ test('a statement line leads to one brand', () => {
   assert.deepEqual(read('京东大药房'), ['jd-health']);
   assert.deepEqual(read('清华大学出版社'), []);
   assert.deepEqual(read('HENNESSY ROAD CAFE'), []);
+  assert.deepEqual(read('上海半岛酒店'), ['peninsula']);
+  for (const line of ['阳光假日酒店', '丽笙美容美发', '奔驰加盟店', '茅台镇酒业']) assert.deepEqual(read(line), [], line);
 });
 
 test('mainland numbers are dialled both ways and Hong Kong numbers only in full', () => {
