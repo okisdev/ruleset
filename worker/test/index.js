@@ -102,4 +102,5 @@ test('serves icons as images that cannot run anything', async () => {
   assert.equal(response.headers.get('X-Content-Type-Options'), 'nosniff');
   const png = await worker.fetch(new Request(origin + '/latest/icons/keeta.png'), { ASSETS: assets({ '/latest/icons/keeta.png': 'png' }) });
   assert.equal(png.headers.get('Content-Type'), 'image/png');
+  assert.equal(png.headers.get('Cache-Control'), 'public, max-age=86400');
 });

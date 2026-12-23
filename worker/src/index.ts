@@ -51,7 +51,7 @@ export default {
     if (!asset.ok && asset.status !== 304) return errorResponse(method, 404);
     const response = new Response(asset.body, asset);
     response.headers.set('Access-Control-Allow-Origin', '*');
-    response.headers.set('Cache-Control', 'public, max-age=300');
+    response.headers.set('Cache-Control', path.startsWith('icons/') ? 'public, max-age=86400' : 'public, max-age=300');
     response.headers.set('Content-Type', contentType(path));
     if (path.endsWith('.svg')) {
       response.headers.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'");
