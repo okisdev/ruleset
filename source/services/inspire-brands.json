@@ -35,6 +35,36 @@
       "names": [
         "dunkindonuts.com"
       ]
+    },
+    {
+      "id": "jimmy-johns",
+      "name": "Jimmy John's",
+      "zh": "Jimmy John's",
+      "zhHant": "Jimmy John's",
+      "category": "lifestyle",
+      "names": [
+        "jimmyjohns.com"
+      ]
+    },
+    {
+      "id": "buffalo-wild-wings",
+      "name": "Buffalo Wild Wings",
+      "zh": "Buffalo Wild Wings",
+      "zhHant": "Buffalo Wild Wings",
+      "category": "lifestyle",
+      "names": [
+        "buffalowildwings.com"
+      ]
+    },
+    {
+      "id": "baskin-robbins",
+      "name": "Baskin-Robbins",
+      "zh": "芭斯罗缤",
+      "zhHant": "芭斯羅繽",
+      "category": "lifestyle",
+      "names": [
+        "baskinrobbins.com"
+      ]
     }
   ]
 }

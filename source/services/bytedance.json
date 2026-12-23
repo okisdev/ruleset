@@ -275,6 +275,65 @@
           "DOMAIN-SUFFIX,dcarvod.com"
         ]
       }
+    },
+    {
+      "id": "tokopedia",
+      "name": "Tokopedia",
+      "zh": "Tokopedia",
+      "zhHant": "Tokopedia",
+      "category": "shopping",
+      "names": [
+        "tokopedia.com"
+      ]
+    },
+    {
+      "id": "hongguo",
+      "name": "Hongguo",
+      "zh": "红果短剧",
+      "zhHant": "紅果短劇",
+      "category": "video"
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "zh": "CapCut",
+      "zhHant": "CapCut",
+      "category": "productivity",
+      "names": [
+        "capcut.com"
+      ]
+    },
+    {
+      "id": "juejin",
+      "name": "Juejin",
+      "zh": "稀土掘金",
+      "zhHant": "稀土掘金",
+      "category": "developer",
+      "names": [
+        "juejin.cn"
+      ]
+    },
+    {
+      "id": "coze",
+      "name": "Coze",
+      "zh": "扣子",
+      "zhHant": "釦子",
+      "category": "ai",
+      "names": [
+        "coze.com",
+        "coze.cn"
+      ]
+    },
+    {
+      "id": "trae",
+      "name": "Trae",
+      "zh": "Trae",
+      "zhHant": "Trae",
+      "category": "ai",
+      "names": [
+        "trae.ai",
+        "trae.cn"
+      ]
     }
   ]
 }

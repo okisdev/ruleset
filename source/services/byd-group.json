@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "byd-group",
+    "name": "BYD",
+    "zh": "比亚迪",
+    "zhHant": "比亞迪"
+  },
+  "services": [
+    {
+      "id": "byd",
+      "name": "BYD",
+      "zh": "比亚迪",
+      "zhHant": "比亞迪",
+      "category": "lifestyle",
+      "names": [
+        "byd.com",
+        "bydauto.com.cn"
+      ]
+    },
+    {
+      "id": "denza",
+      "name": "Denza",
+      "zh": "腾势",
+      "zhHant": "騰勢",
+      "category": "lifestyle",
+      "names": [
+        "denza.com"
+      ]
+    },
+    {
+      "id": "yangwang",
+      "name": "Yangwang",
+      "zh": "仰望",
+      "zhHant": "仰望",
+      "category": "lifestyle",
+      "names": [
+        "yangwangauto.com"
+      ]
+    }
+  ]
+}

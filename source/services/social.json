@@ -140,6 +140,383 @@
           "DOMAIN-SUFFIX,coolapk.com"
         ]
       }
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "zh": "缤趣",
+      "zhHant": "繽趣",
+      "category": "social",
+      "names": [
+        "pinterest.com",
+        "pinimg.com"
+      ]
+    },
+    {
+      "id": "tumblr",
+      "name": "Tumblr",
+      "zh": "汤博乐",
+      "zhHant": "湯博樂",
+      "category": "social",
+      "names": [
+        "tumblr.com"
+      ]
+    },
+    {
+      "id": "mastodon",
+      "name": "Mastodon",
+      "zh": "Mastodon",
+      "zhHant": "Mastodon",
+      "category": "social",
+      "names": [
+        "joinmastodon.org",
+        "mastodon.social"
+      ]
+    },
+    {
+      "id": "quora",
+      "name": "Quora",
+      "zh": "Quora",
+      "zhHant": "Quora",
+      "category": "social",
+      "names": [
+        "quora.com"
+      ]
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "zh": "Signal",
+      "zhHant": "Signal",
+      "category": "social",
+      "names": [
+        "signal.org"
+      ]
+    },
+    {
+      "id": "viber",
+      "name": "Viber",
+      "zh": "Viber",
+      "zhHant": "Viber",
+      "category": "social",
+      "names": [
+        "viber.com"
+      ]
+    },
+    {
+      "id": "clubhouse",
+      "name": "Clubhouse",
+      "zh": "Clubhouse",
+      "zhHant": "Clubhouse",
+      "category": "social",
+      "names": [
+        "clubhouse.com"
+      ]
+    },
+    {
+      "id": "bereal",
+      "name": "BeReal",
+      "zh": "BeReal",
+      "zhHant": "BeReal",
+      "category": "social",
+      "names": [
+        "bereal.com"
+      ]
+    },
+    {
+      "id": "nextdoor",
+      "name": "Nextdoor",
+      "zh": "Nextdoor",
+      "zhHant": "Nextdoor",
+      "category": "social",
+      "names": [
+        "nextdoor.com"
+      ]
+    },
+    {
+      "id": "meetup",
+      "name": "Meetup",
+      "zh": "Meetup",
+      "zhHant": "Meetup",
+      "category": "social",
+      "names": [
+        "meetup.com"
+      ]
+    },
+    {
+      "id": "douban",
+      "name": "Douban",
+      "zh": "豆瓣",
+      "zhHant": "豆瓣",
+      "category": "social",
+      "names": [
+        "douban.com",
+        "doubanio.com"
+      ]
+    },
+    {
+      "id": "hupu",
+      "name": "Hupu",
+      "zh": "虎扑",
+      "zhHant": "虎撲",
+      "category": "social",
+      "names": [
+        "hupu.com"
+      ]
+    },
+    {
+      "id": "jike",
+      "name": "Jike",
+      "zh": "即刻",
+      "zhHant": "即刻",
+      "category": "social",
+      "names": [
+        "okjike.com"
+      ]
+    },
+    {
+      "id": "v2ex",
+      "name": "V2EX",
+      "zh": "V2EX",
+      "zhHant": "V2EX",
+      "category": "social",
+      "names": [
+        "v2ex.com"
+      ]
+    },
+    {
+      "id": "nga",
+      "name": "NGA",
+      "zh": "NGA 玩家社区",
+      "zhHant": "NGA 玩家社區",
+      "category": "social",
+      "names": [
+        "ngabbs.com",
+        "nga.cn"
+      ]
+    },
+    {
+      "id": "lihkg",
+      "name": "LIHKG",
+      "zh": "连登",
+      "zhHant": "連登",
+      "category": "social",
+      "names": [
+        "lihkg.com"
+      ]
+    },
+    {
+      "id": "yy",
+      "name": "YY",
+      "zh": "YY 语音",
+      "zhHant": "YY 語音",
+      "category": "social",
+      "names": [
+        "yy.com"
+      ]
+    },
+    {
+      "id": "huya",
+      "name": "Huya",
+      "zh": "虎牙直播",
+      "zhHant": "虎牙直播",
+      "category": "social",
+      "names": [
+        "huya.com"
+      ]
+    },
+    {
+      "id": "douyu",
+      "name": "Douyu",
+      "zh": "斗鱼",
+      "zhHant": "鬥魚",
+      "category": "social",
+      "names": [
+        "douyu.com"
+      ]
+    },
+    {
+      "id": "ko-fi",
+      "name": "Ko-fi",
+      "zh": "Ko-fi",
+      "zhHant": "Ko-fi",
+      "category": "social",
+      "names": [
+        "ko-fi.com"
+      ]
+    },
+    {
+      "id": "buy-me-a-coffee",
+      "name": "Buy Me a Coffee",
+      "zh": "Buy Me a Coffee",
+      "zhHant": "Buy Me a Coffee",
+      "category": "social",
+      "names": [
+        "buymeacoffee.com"
+      ]
+    },
+    {
+      "id": "onlyfans",
+      "name": "OnlyFans",
+      "zh": "OnlyFans",
+      "zhHant": "OnlyFans",
+      "category": "social",
+      "names": [
+        "onlyfans.com"
+      ]
+    },
+    {
+      "id": "gumroad",
+      "name": "Gumroad",
+      "zh": "Gumroad",
+      "zhHant": "Gumroad",
+      "category": "social",
+      "names": [
+        "gumroad.com"
+      ]
+    },
+    {
+      "id": "linktree",
+      "name": "Linktree",
+      "zh": "Linktree",
+      "zhHant": "Linktree",
+      "category": "social",
+      "names": [
+        "linktr.ee",
+        "linktree.com"
+      ]
+    },
+    {
+      "id": "partiful",
+      "name": "Partiful",
+      "zh": "Partiful",
+      "zhHant": "Partiful",
+      "category": "social",
+      "names": [
+        "partiful.com"
+      ]
+    },
+    {
+      "id": "pixiv",
+      "name": "pixiv",
+      "zh": "pixiv",
+      "zhHant": "pixiv",
+      "category": "social",
+      "names": [
+        "pixiv.net",
+        "fanbox.cc"
+      ]
+    },
+    {
+      "id": "coffee-meets-bagel",
+      "name": "Coffee Meets Bagel",
+      "zh": "Coffee Meets Bagel",
+      "zhHant": "Coffee Meets Bagel",
+      "category": "social",
+      "names": [
+        "coffeemeetsbagel.com"
+      ]
+    },
+    {
+      "id": "bumble",
+      "name": "Bumble",
+      "zh": "Bumble",
+      "zhHant": "Bumble",
+      "category": "social",
+      "names": [
+        "bumble.com"
+      ]
+    },
+    {
+      "id": "grindr",
+      "name": "Grindr",
+      "zh": "Grindr",
+      "zhHant": "Grindr",
+      "category": "social",
+      "names": [
+        "grindr.com"
+      ]
+    },
+    {
+      "id": "blued",
+      "name": "Blued",
+      "zh": "Blued",
+      "zhHant": "Blued",
+      "category": "social",
+      "names": [
+        "blued.cn",
+        "blued.com"
+      ]
+    },
+    {
+      "id": "tantan",
+      "name": "Tantan",
+      "zh": "探探",
+      "zhHant": "探探",
+      "category": "social",
+      "names": [
+        "tantanapp.com"
+      ]
+    },
+    {
+      "id": "momo",
+      "name": "Momo",
+      "zh": "陌陌",
+      "zhHant": "陌陌",
+      "category": "social",
+      "names": [
+        "immomo.com"
+      ]
+    },
+    {
+      "id": "soul",
+      "name": "Soul",
+      "zh": "Soul",
+      "zhHant": "Soul",
+      "category": "social",
+      "names": [
+        "soulapp.cn"
+      ]
+    },
+    {
+      "id": "jiayuan",
+      "name": "Jiayuan",
+      "zh": "世纪佳缘",
+      "zhHant": "世紀佳緣",
+      "category": "social",
+      "names": [
+        "jiayuan.com"
+      ]
+    },
+    {
+      "id": "zhenai",
+      "name": "Zhenai",
+      "zh": "珍爱网",
+      "zhHant": "珍愛網",
+      "category": "social",
+      "names": [
+        "zhenai.com"
+      ]
+    },
+    {
+      "id": "baihe",
+      "name": "Baihe",
+      "zh": "百合网",
+      "zhHant": "百合網",
+      "category": "social",
+      "names": [
+        "baihe.com"
+      ]
+    },
+    {
+      "id": "pairs",
+      "name": "Pairs",
+      "zh": "Pairs",
+      "zhHant": "Pairs",
+      "category": "social",
+      "names": [
+        "pairs.lv"
+      ]
     }
   ]
 }

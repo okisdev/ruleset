@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "jd-sports",
+    "name": "JD Sports",
+    "zh": "JD Sports",
+    "zhHant": "JD Sports"
+  },
+  "services": [
+    {
+      "id": "finish-line",
+      "name": "Finish Line",
+      "zh": "Finish Line",
+      "zhHant": "Finish Line",
+      "category": "shopping",
+      "names": [
+        "finishline.com"
+      ]
+    },
+    {
+      "id": "jd-sports",
+      "name": "JD Sports",
+      "zh": "JD Sports",
+      "zhHant": "JD Sports",
+      "category": "shopping",
+      "names": [
+        "jdsports.com",
+        "jdsports.co.uk"
+      ]
+    }
+  ]
+}

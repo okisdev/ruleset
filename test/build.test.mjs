@@ -222,13 +222,13 @@ test('catalog separates Viu and ViuTV under PCCW and leaves multi-market service
   const { owners, services } = json(join(dist, 'catalog/services.json'));
   assert.deepEqual(owners.find(({ id }) => id === 'pccw'), { id: 'pccw', name: 'PCCW', zh: '电讯盈科' });
   assert.deepEqual(services.find(({ id }) => id === 'viu'), {
-    id: 'viu', name: 'Viu', owner: 'pccw', category: 'video', domains: ['viu.com'],
+    id: 'viu', name: 'Viu', icon: 'icons/viu.png', owner: 'pccw', category: 'video', domains: ['viu.com'],
   });
   assert.deepEqual(services.find(({ id }) => id === 'viutv'), {
     id: 'viutv', name: 'ViuTV', owner: 'pccw', category: 'video', subcategory: 'streaming', region: 'hk', domains: ['viu.tv'],
   });
   assert.deepEqual(services.find(({ id }) => id === 'hbo-max'), {
-    id: 'hbo-max', name: 'HBO Max', category: 'video',
+    id: 'hbo-max', name: 'HBO Max', icon: 'icons/hbo-max.png', category: 'video',
     domains: ['hbo.com', 'hbogo.com', 'hbomax.com', 'hbonow.com', 'max.com', 'warnermediacdn.com'],
   });
   for (const [id, subcategory, region] of [

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "fedex",
+    "name": "FedEx",
+    "zh": "联邦快递",
+    "zhHant": "聯邦快遞"
+  },
+  "services": [
+    {
+      "id": "fedex",
+      "name": "FedEx",
+      "zh": "联邦快递",
+      "zhHant": "聯邦快遞",
+      "category": "lifestyle",
+      "names": [
+        "fedex.com"
+      ]
+    },
+    {
+      "id": "tnt",
+      "name": "TNT",
+      "zh": "TNT",
+      "zhHant": "TNT",
+      "category": "lifestyle",
+      "names": [
+        "tnt.com"
+      ]
+    }
+  ]
+}

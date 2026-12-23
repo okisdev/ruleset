@@ -1,0 +1,107 @@
+{
+  "owner": {
+    "id": "loreal",
+    "name": "L'Oréal",
+    "zh": "欧莱雅",
+    "zhHant": "歐萊雅"
+  },
+  "services": [
+    {
+      "id": "loreal",
+      "name": "L'Oréal",
+      "zh": "欧莱雅",
+      "zhHant": "歐萊雅",
+      "category": "shopping",
+      "names": [
+        "loreal.com",
+        "lorealparis.com.cn",
+        "lorealparisusa.com"
+      ]
+    },
+    {
+      "id": "lancome",
+      "name": "Lancôme",
+      "zh": "兰蔻",
+      "zhHant": "蘭蔻",
+      "category": "shopping",
+      "names": [
+        "lancome.com",
+        "lancome.com.cn",
+        "lancome-usa.com"
+      ]
+    },
+    {
+      "id": "kiehls",
+      "name": "Kiehl's",
+      "zh": "科颜氏",
+      "zhHant": "科顏氏",
+      "category": "shopping",
+      "names": [
+        "kiehls.com",
+        "kiehls.com.cn"
+      ]
+    },
+    {
+      "id": "la-roche-posay",
+      "name": "La Roche-Posay",
+      "zh": "理肤泉",
+      "zhHant": "理膚泉",
+      "category": "shopping",
+      "names": [
+        "laroche-posay.com",
+        "laroche-posay.us"
+      ]
+    },
+    {
+      "id": "cerave",
+      "name": "CeraVe",
+      "zh": "适乐肤",
+      "zhHant": "適樂膚",
+      "category": "shopping",
+      "names": [
+        "cerave.com"
+      ]
+    },
+    {
+      "id": "maybelline",
+      "name": "Maybelline",
+      "zh": "美宝莲",
+      "zhHant": "美寶蓮",
+      "category": "shopping",
+      "names": [
+        "maybelline.com"
+      ]
+    },
+    {
+      "id": "garnier",
+      "name": "Garnier",
+      "zh": "卡尼尔",
+      "zhHant": "卡尼爾",
+      "category": "shopping",
+      "names": [
+        "garnier.com"
+      ]
+    },
+    {
+      "id": "kerastase",
+      "name": "Kérastase",
+      "zh": "卡诗",
+      "zhHant": "卡詩",
+      "category": "shopping",
+      "names": [
+        "kerastase.com",
+        "kerastase-usa.com"
+      ]
+    },
+    {
+      "id": "nyx",
+      "name": "NYX",
+      "zh": "NYX",
+      "zhHant": "NYX",
+      "category": "shopping",
+      "names": [
+        "nyxcosmetics.com"
+      ]
+    }
+  ]
+}

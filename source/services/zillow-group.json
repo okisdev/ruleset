@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "zillow-group",
+    "name": "Zillow Group",
+    "zh": "Zillow 集团",
+    "zhHant": "Zillow 集團"
+  },
+  "services": [
+    {
+      "id": "zillow",
+      "name": "Zillow",
+      "zh": "Zillow",
+      "zhHant": "Zillow",
+      "category": "lifestyle",
+      "names": [
+        "zillow.com"
+      ]
+    },
+    {
+      "id": "trulia",
+      "name": "Trulia",
+      "zh": "Trulia",
+      "zhHant": "Trulia",
+      "category": "lifestyle",
+      "names": [
+        "trulia.com"
+      ]
+    },
+    {
+      "id": "streeteasy",
+      "name": "StreetEasy",
+      "zh": "StreetEasy",
+      "zhHant": "StreetEasy",
+      "category": "lifestyle",
+      "names": [
+        "streeteasy.com"
+      ]
+    }
+  ]
+}

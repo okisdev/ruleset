@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "j-crew",
+    "name": "J.Crew",
+    "zh": "J.Crew",
+    "zhHant": "J.Crew"
+  },
+  "services": [
+    {
+      "id": "j-crew",
+      "name": "J.Crew",
+      "zh": "J.Crew",
+      "zhHant": "J.Crew",
+      "category": "shopping",
+      "names": [
+        "jcrew.com"
+      ]
+    },
+    {
+      "id": "madewell",
+      "name": "Madewell",
+      "zh": "Madewell",
+      "zhHant": "Madewell",
+      "category": "shopping",
+      "names": [
+        "madewell.com"
+      ]
+    }
+  ]
+}

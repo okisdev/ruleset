@@ -1,0 +1,93 @@
+{
+  "owner": {
+    "id": "procter-gamble",
+    "name": "Procter & Gamble",
+    "zh": "宝洁",
+    "zhHant": "寶潔"
+  },
+  "services": [
+    {
+      "id": "pampers",
+      "name": "Pampers",
+      "zh": "帮宝适",
+      "zhHant": "幫寶適",
+      "category": "shopping",
+      "names": [
+        "pampers.com"
+      ]
+    },
+    {
+      "id": "procter-gamble",
+      "name": "Procter & Gamble",
+      "zh": "宝洁",
+      "zhHant": "寶潔",
+      "category": "shopping",
+      "names": [
+        "pg.com",
+        "pg.com.cn"
+      ]
+    },
+    {
+      "id": "tide",
+      "name": "Tide",
+      "zh": "汰渍",
+      "zhHant": "汰漬",
+      "category": "shopping",
+      "names": [
+        "tide.com"
+      ]
+    },
+    {
+      "id": "gillette",
+      "name": "Gillette",
+      "zh": "吉列",
+      "zhHant": "吉列",
+      "category": "shopping",
+      "names": [
+        "gillette.com"
+      ]
+    },
+    {
+      "id": "oral-b",
+      "name": "Oral-B",
+      "zh": "欧乐 B",
+      "zhHant": "歐樂 B",
+      "category": "shopping",
+      "names": [
+        "oralb.com"
+      ]
+    },
+    {
+      "id": "head-shoulders",
+      "name": "Head & Shoulders",
+      "zh": "海飞丝",
+      "zhHant": "海飛絲",
+      "category": "shopping",
+      "names": [
+        "headandshoulders.com"
+      ]
+    },
+    {
+      "id": "sk-ii",
+      "name": "SK-II",
+      "zh": "SK-II",
+      "zhHant": "SK-II",
+      "category": "shopping",
+      "names": [
+        "sk-ii.com",
+        "sk-ii.com.cn"
+      ]
+    },
+    {
+      "id": "olay",
+      "name": "Olay",
+      "zh": "玉兰油",
+      "zhHant": "玉蘭油",
+      "category": "shopping",
+      "names": [
+        "olay.com",
+        "olay.com.cn"
+      ]
+    }
+  ]
+}

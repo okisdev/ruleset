@@ -6,7 +6,9 @@ const targets = { surge, mihomo };
 const json = (value) => JSON.stringify(value, null, 2) + '\n';
 
 /** The catalog states a Chinese name only where it differs from the English one. */
-const catalogEntry = ({ zh, zhHant, id, name, ...rest }) => ({ id, name, ...(zh !== name ? { zh } : {}), ...rest });
+const catalogEntry = ({ icons }) => ({ zh, zhHant, id, name, ...rest }) => ({
+  id, name, ...(zh !== name ? { zh } : {}), ...(icons.has(id) ? { icon: icons.get(id).path } : {}), ...rest,
+});
 
 export function buildArtifacts(source) {
   const files = new Map();
@@ -25,10 +27,11 @@ export function buildArtifacts(source) {
     if (list.kind !== 'legacy') lists.push(entry);
   }
   const { owners, subcategories, services } = source.catalog;
+  const describe = catalogEntry(source.brands);
   files.set('catalog/services.json', json({
-    owners: owners.map(catalogEntry),
+    owners: owners.map(describe),
     subcategories,
-    services: services.filter(({ domains }) => domains.length).map(catalogEntry),
+    services: services.filter(({ domains }) => domains.length).map(describe),
   }));
   files.set('catalog/brands.json', json(source.brands.directory));
   for (const { path, content } of source.brands.icons.values()) files.set(path, content);

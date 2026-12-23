@@ -37,13 +37,16 @@ function pngOf(side) {
 const phone = (number, rest = {}) => ({ number, use: ['support'], source: 'https://example.com/', checked: '2026-12-22', ...rest });
 
 test('the service catalog keeps its shape and lists only services with a domain', () => {
-  const { services } = JSON.parse(files.get('catalog/services.json'));
-  const keys = new Set(['id', 'name', 'zh', 'owner', 'category', 'subcategory', 'region', 'domains']);
+  const { owners, services } = JSON.parse(files.get('catalog/services.json'));
+  const keys = new Set(['id', 'name', 'zh', 'icon', 'owner', 'category', 'subcategory', 'region', 'domains']);
   for (const service of services) {
     assert.ok(service.domains.length, service.id);
     for (const name of Object.keys(service)) assert.ok(keys.has(name), `${service.id} ${name}`);
   }
   assert.ok(!services.some(({ id }) => id === 'wechat-pay-hk'));
+  for (const { id, icon } of [...owners, ...services]) if (icon !== undefined) assert.ok(files.has(icon), id);
+  assert.equal(services.find(({ id }) => id === 'icbc-asia').icon, 'icons/icbc.svg');
+  assert.equal(services.find(({ id }) => id === 'gmail').icon, undefined);
 });
 
 test('the brand directory joins every facet by id', () => {
@@ -73,7 +76,7 @@ test('every brand, owner and type has a name in each language', () => {
 
 test('a brand never borrows the icon of its owner', () => {
   const { brands } = JSON.parse(files.get('catalog/brands.json'));
-  assert.equal(brands.find(({ id }) => id === 'icloud').icon, undefined);
+  assert.equal(brands.find(({ id }) => id === 'apple-notarization').icon, undefined);
 });
 
 test('a png icon is published byte for byte', () => {
@@ -96,10 +99,23 @@ test('a statement line leads to one brand', () => {
   assert.deepEqual(read('Kangaroo Cafe'), []);
   assert.deepEqual(read("WATSON'S HONG KONG"), ['watsons']);
   assert.deepEqual(read('屈臣氏(中国)'), ['watsons']);
-  assert.deepEqual(read('屈臣氏蒸馏水'), []);
+  assert.deepEqual(read('屈臣氏蒸馏水'), ['watsons-water']);
   assert.deepEqual(read('THE DAIRY FARM MANNINGS'), ['mannings']);
   assert.deepEqual(read('万宁市人民医院'), []);
   assert.deepEqual(read('京东养车'), ['jd-auto']);
+  assert.deepEqual(read('深圳湾万象城'), ['mixc']);
+  assert.deepEqual(read('深圳湾万象城停车场'), []);
+  assert.deepEqual(read('大悦城停车场'), []);
+  assert.deepEqual(read('HONEYWELL INTERNATIONAL'), ['honeywell']);
+  assert.deepEqual(read('上海丽晶酒店'), ['regent']);
+  assert.deepEqual(read('JW MARRIOTT HOTEL'), ['jw-marriott']);
+  assert.deepEqual(read('北京喜来登大酒店停车场'), []);
+  assert.deepEqual(read('美团App喜来登'), ['meituan']);
+  assert.deepEqual(read('京东大药房'), ['jd-health']);
+  assert.deepEqual(read('清华大学出版社'), []);
+  assert.deepEqual(read('HENNESSY ROAD CAFE'), []);
+  assert.deepEqual(read('上海半岛酒店'), ['peninsula']);
+  for (const line of ['阳光假日酒店', '丽笙美容美发', '奔驰加盟店', '茅台镇酒业']) assert.deepEqual(read(line), [], line);
 });
 
 test('mainland numbers are dialled both ways and Hong Kong numbers only in full', () => {
@@ -141,7 +157,7 @@ for (const [name, path, change, message] of [
   ['a broken pattern', 'statements.json', (value) => { value.ikea = ['^IKEA(']; }, /not a regular expression/],
   ['a pattern that matches anything', 'statements.json', (value) => { value.ikea = ['IKEA|']; }, /matches anything/],
   ['a pattern that takes the name of another brand', 'statements.json', (value) => { value.uber = ['^UBER']; }, /a name of uber-eats/],
-  ['a service nothing identifies', 'services/lifestyle.json', (value) => { value.services.push({ id: 'ghost', name: 'Ghost', zh: 'Ghost', zhHant: 'Ghost', category: 'lifestyle' }); }, /ghost: needs a domain/],
+  ['a service nothing identifies', 'services/lifestyle.json', (value) => { value.services.push({ id: 'nobody', name: 'Nobody', zh: 'Nobody', zhHant: 'Nobody', category: 'lifestyle' }); }, /nobody: needs a domain/],
 ]) {
   test(`rejects ${name}`, () => assert.throws(broken(path, change), message));
 }

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "paramount",
+    "name": "Paramount",
+    "zh": "派拉蒙",
+    "zhHant": "派拉蒙"
+  },
+  "services": [
+    {
+      "id": "paramount-plus",
+      "name": "Paramount+",
+      "zh": "派拉蒙+",
+      "zhHant": "派拉蒙+",
+      "category": "video",
+      "names": [
+        "paramountplus.com"
+      ]
+    },
+    {
+      "id": "pluto-tv",
+      "name": "Pluto TV",
+      "zh": "Pluto TV",
+      "zhHant": "Pluto TV",
+      "category": "video",
+      "names": [
+        "pluto.tv"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "tapestry",
+    "name": "Tapestry",
+    "zh": "泰佩思琦",
+    "zhHant": "泰佩思琦"
+  },
+  "services": [
+    {
+      "id": "coach",
+      "name": "Coach",
+      "zh": "蔻驰",
+      "zhHant": "蔻馳",
+      "category": "shopping",
+      "names": [
+        "coach.com"
+      ]
+    },
+    {
+      "id": "kate-spade",
+      "name": "Kate Spade",
+      "zh": "凯特·丝蓓",
+      "zhHant": "凱特·絲蓓",
+      "category": "shopping",
+      "names": [
+        "katespade.com"
+      ]
+    }
+  ]
+}

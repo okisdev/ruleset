@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "alterra",
+    "name": "Alterra Mountain",
+    "zh": "Alterra",
+    "zhHant": "Alterra"
+  },
+  "services": [
+    {
+      "id": "ikon-pass",
+      "name": "Ikon Pass",
+      "zh": "Ikon Pass",
+      "zhHant": "Ikon Pass",
+      "category": "lifestyle",
+      "names": [
+        "ikonpass.com"
+      ]
+    },
+    {
+      "id": "palisades-tahoe",
+      "name": "Palisades Tahoe",
+      "zh": "Palisades Tahoe",
+      "zhHant": "Palisades Tahoe",
+      "category": "lifestyle",
+      "names": [
+        "palisadestahoe.com"
+      ]
+    }
+  ]
+}

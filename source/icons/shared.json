@@ -8,6 +8,9 @@
   "hsbc-china": "hsbc",
   "hsbc-hk": "hsbc",
   "icbc-asia": "icbc",
+  "jd-baitiao": "jd",
+  "meituan-bike": "meituan",
+  "meituan-power-bank": "meituan",
   "standard-chartered-hk": "standard-chartered",
   "wechat-pay-hk": "wechat"
 }

@@ -1,0 +1,31 @@
+{
+  "owner": {
+    "id": "easypark",
+    "name": "EasyPark Group",
+    "zh": "EasyPark 集团",
+    "zhHant": "EasyPark 集團"
+  },
+  "services": [
+    {
+      "id": "ringgo",
+      "name": "RingGo",
+      "zh": "RingGo",
+      "zhHant": "RingGo",
+      "category": "lifestyle",
+      "names": [
+        "ringgo.co.uk"
+      ]
+    },
+    {
+      "id": "easypark",
+      "name": "EasyPark",
+      "zh": "EasyPark",
+      "zhHant": "EasyPark",
+      "category": "lifestyle",
+      "names": [
+        "easypark.com",
+        "easyparkgroup.com"
+      ]
+    }
+  ]
+}

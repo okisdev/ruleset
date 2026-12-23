@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "booking-holdings",
+    "name": "Booking Holdings",
+    "zh": "缤客控股",
+    "zhHant": "繽客控股"
+  },
+  "services": [
+    {
+      "id": "booking",
+      "name": "Booking.com",
+      "zh": "缤客",
+      "zhHant": "繽客",
+      "category": "lifestyle",
+      "names": [
+        "booking.com"
+      ]
+    },
+    {
+      "id": "agoda",
+      "name": "Agoda",
+      "zh": "安可达",
+      "zhHant": "安可達",
+      "category": "lifestyle",
+      "names": [
+        "agoda.com"
+      ]
+    },
+    {
+      "id": "kayak",
+      "name": "Kayak",
+      "zh": "Kayak",
+      "zhHant": "Kayak",
+      "category": "lifestyle",
+      "names": [
+        "kayak.com"
+      ]
+    },
+    {
+      "id": "priceline",
+      "name": "Priceline",
+      "zh": "Priceline",
+      "zhHant": "Priceline",
+      "category": "lifestyle",
+      "names": [
+        "priceline.com"
+      ]
+    }
+  ]
+}

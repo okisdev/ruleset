@@ -1,0 +1,91 @@
+{
+  "owner": {
+    "id": "kering",
+    "name": "Kering",
+    "zh": "开云集团",
+    "zhHant": "開雲集團"
+  },
+  "services": [
+    {
+      "id": "gucci",
+      "name": "Gucci",
+      "zh": "古驰",
+      "zhHant": "古馳",
+      "category": "shopping",
+      "names": [
+        "gucci.com",
+        "gucci.cn"
+      ]
+    },
+    {
+      "id": "saint-laurent",
+      "name": "Saint Laurent",
+      "zh": "圣罗兰",
+      "zhHant": "聖羅蘭",
+      "category": "shopping",
+      "names": [
+        "ysl.com"
+      ]
+    },
+    {
+      "id": "balenciaga",
+      "name": "Balenciaga",
+      "zh": "巴黎世家",
+      "zhHant": "巴黎世家",
+      "category": "shopping",
+      "names": [
+        "balenciaga.com"
+      ]
+    },
+    {
+      "id": "bottega-veneta",
+      "name": "Bottega Veneta",
+      "zh": "葆蝶家",
+      "zhHant": "葆蝶家",
+      "category": "shopping",
+      "names": [
+        "bottegaveneta.com"
+      ]
+    },
+    {
+      "id": "alexander-mcqueen",
+      "name": "Alexander McQueen",
+      "zh": "亚历山大·麦昆",
+      "zhHant": "亞歷山大·麥昆",
+      "category": "shopping",
+      "names": [
+        "alexandermcqueen.com"
+      ]
+    },
+    {
+      "id": "brioni",
+      "name": "Brioni",
+      "zh": "布里奥尼",
+      "zhHant": "布里奧尼",
+      "category": "shopping",
+      "names": [
+        "brioni.com"
+      ]
+    },
+    {
+      "id": "boucheron",
+      "name": "Boucheron",
+      "zh": "宝诗龙",
+      "zhHant": "寶詩龍",
+      "category": "shopping",
+      "names": [
+        "boucheron.com"
+      ]
+    },
+    {
+      "id": "qeelin",
+      "name": "Qeelin",
+      "zh": "麒麟珠宝",
+      "zhHant": "麒麟珠寶",
+      "category": "shopping",
+      "names": [
+        "qeelin.com"
+      ]
+    }
+  ]
+}

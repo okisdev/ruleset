@@ -85,6 +85,68 @@
       "names": [
         "dropbox.com"
       ]
+    },
+    {
+      "id": "mega",
+      "name": "MEGA",
+      "zh": "MEGA",
+      "zhHant": "MEGA",
+      "category": "storage",
+      "names": [
+        "mega.nz",
+        "mega.io"
+      ]
+    },
+    {
+      "id": "box",
+      "name": "Box",
+      "zh": "Box",
+      "zhHant": "Box",
+      "category": "storage",
+      "names": [
+        "box.com"
+      ]
+    },
+    {
+      "id": "wetransfer",
+      "name": "WeTransfer",
+      "zh": "WeTransfer",
+      "zhHant": "WeTransfer",
+      "category": "storage",
+      "names": [
+        "wetransfer.com"
+      ]
+    },
+    {
+      "id": "115",
+      "name": "115",
+      "zh": "115 网盘",
+      "zhHant": "115 網盤",
+      "category": "storage",
+      "names": [
+        "115.com"
+      ]
+    },
+    {
+      "id": "jianguoyun",
+      "name": "Nutstore",
+      "zh": "坚果云",
+      "zhHant": "堅果雲",
+      "category": "storage",
+      "names": [
+        "jianguoyun.com"
+      ]
+    },
+    {
+      "id": "wasabi",
+      "name": "Wasabi",
+      "zh": "Wasabi",
+      "zhHant": "Wasabi",
+      "category": "storage",
+      "names": [
+        "wasabisys.com",
+        "wasabi.com"
+      ]
     }
   ]
 }

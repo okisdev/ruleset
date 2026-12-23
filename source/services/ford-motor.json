@@ -1,0 +1,32 @@
+{
+  "owner": {
+    "id": "ford-motor",
+    "name": "Ford Motor",
+    "zh": "福特汽车",
+    "zhHant": "福特汽車"
+  },
+  "services": [
+    {
+      "id": "ford",
+      "name": "Ford",
+      "zh": "福特",
+      "zhHant": "福特",
+      "category": "lifestyle",
+      "names": [
+        "ford.com",
+        "ford.com.cn"
+      ]
+    },
+    {
+      "id": "lincoln",
+      "name": "Lincoln",
+      "zh": "林肯",
+      "zhHant": "林肯",
+      "category": "lifestyle",
+      "names": [
+        "lincoln.com",
+        "lincoln.com.cn"
+      ]
+    }
+  ]
+}

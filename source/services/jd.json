@@ -72,6 +72,30 @@
       "names": [
         "imdada.cn"
       ]
+    },
+    {
+      "id": "jd-baitiao",
+      "name": "JD Baitiao",
+      "zh": "京东白条",
+      "zhHant": "京東白條",
+      "category": "finance"
+    },
+    {
+      "id": "jd-health",
+      "name": "JD Health",
+      "zh": "京东健康",
+      "zhHant": "京東健康",
+      "category": "lifestyle",
+      "names": [
+        "jdhealth.com"
+      ]
+    },
+    {
+      "id": "jingxi",
+      "name": "JD Jingxi",
+      "zh": "京喜",
+      "zhHant": "京喜",
+      "category": "shopping"
     }
   ]
 }

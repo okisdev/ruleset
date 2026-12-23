@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "diageo",
+    "name": "Diageo",
+    "zh": "帝亚吉欧",
+    "zhHant": "帝亞吉歐"
+  },
+  "services": [
+    {
+      "id": "diageo",
+      "name": "Diageo",
+      "zh": "帝亚吉欧",
+      "zhHant": "帝亞吉歐",
+      "category": "shopping",
+      "names": [
+        "diageo.com"
+      ]
+    },
+    {
+      "id": "johnnie-walker",
+      "name": "Johnnie Walker",
+      "zh": "尊尼获加",
+      "zhHant": "尊尼獲加",
+      "category": "shopping",
+      "names": [
+        "johnniewalker.com"
+      ]
+    }
+  ]
+}

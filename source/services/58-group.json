@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "58-group",
+    "name": "58.com",
+    "zh": "58 同城",
+    "zhHant": "58 同城"
+  },
+  "services": [
+    {
+      "id": "58-tongcheng",
+      "name": "58.com",
+      "zh": "58同城",
+      "zhHant": "58同城",
+      "category": "lifestyle",
+      "names": [
+        "58.com"
+      ]
+    },
+    {
+      "id": "anjuke",
+      "name": "Anjuke",
+      "zh": "安居客",
+      "zhHant": "安居客",
+      "category": "lifestyle",
+      "names": [
+        "anjuke.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "owner": {
+    "id": "hyatt",
+    "name": "Hyatt",
+    "zh": "凯悦",
+    "zhHant": "凱悦"
+  },
+  "services": [
+    {
+      "id": "hyatt",
+      "name": "Hyatt",
+      "zh": "凯悦",
+      "zhHant": "凱悅",
+      "category": "lifestyle",
+      "names": [
+        "hyatt.com"
+      ]
+    },
+    {
+      "id": "park-hyatt",
+      "name": "Park Hyatt",
+      "zh": "柏悦酒店",
+      "zhHant": "柏悦酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "grand-hyatt",
+      "name": "Grand Hyatt",
+      "zh": "君悦酒店",
+      "zhHant": "君悦酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "andaz",
+      "name": "Andaz",
+      "zh": "安达仕酒店",
+      "zhHant": "安達仕酒店",
+      "category": "lifestyle",
+      "names": [
+        "andaz.com"
+      ]
+    },
+    {
+      "id": "hyatt-regency",
+      "name": "Hyatt Regency",
+      "zh": "凯悦酒店",
+      "zhHant": "凱悦酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "hyatt-place",
+      "name": "Hyatt Place",
+      "zh": "凯悦嘉轩酒店",
+      "zhHant": "凱悦嘉軒酒店",
+      "category": "lifestyle"
+    }
+  ]
+}

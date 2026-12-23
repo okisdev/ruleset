@@ -1,0 +1,44 @@
+{
+  "owner": {
+    "id": "jr-east",
+    "name": "JR East",
+    "zh": "JR 东日本",
+    "zhHant": "JR 東日本"
+  },
+  "services": [
+    {
+      "id": "jr-east",
+      "name": "JR East",
+      "zh": "JR东日本",
+      "zhHant": "JR東日本",
+      "category": "lifestyle",
+      "names": [
+        "jreast.co.jp"
+      ]
+    },
+    {
+      "id": "suica",
+      "name": "Suica",
+      "zh": "西瓜卡",
+      "zhHant": "西瓜卡",
+      "category": "finance"
+    },
+    {
+      "id": "newdays",
+      "name": "NewDays",
+      "zh": "NewDays",
+      "zhHant": "NewDays",
+      "category": "shopping"
+    },
+    {
+      "id": "lumine",
+      "name": "LUMINE",
+      "zh": "LUMINE",
+      "zhHant": "LUMINE",
+      "category": "shopping",
+      "names": [
+        "lumine.ne.jp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "kakao",
+    "name": "Kakao",
+    "zh": "Kakao",
+    "zhHant": "Kakao"
+  },
+  "services": [
+    {
+      "id": "kakao-pay",
+      "name": "KakaoPay",
+      "zh": "KakaoPay",
+      "zhHant": "KakaoPay",
+      "category": "finance",
+      "names": [
+        "kakaopay.com"
+      ]
+    },
+    {
+      "id": "kakao",
+      "name": "KakaoTalk",
+      "zh": "KakaoTalk",
+      "zhHant": "KakaoTalk",
+      "category": "social",
+      "names": [
+        "kakao.com",
+        "kakaocorp.com"
+      ]
+    },
+    {
+      "id": "kakao-t",
+      "name": "Kakao T",
+      "zh": "Kakao T",
+      "zhHant": "Kakao T",
+      "category": "lifestyle",
+      "names": [
+        "kakaomobility.com"
+      ]
+    }
+  ]
+}

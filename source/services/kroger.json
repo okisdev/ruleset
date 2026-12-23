@@ -25,6 +25,26 @@
       "names": [
         "ralphs.com"
       ]
+    },
+    {
+      "id": "harris-teeter",
+      "name": "Harris Teeter",
+      "zh": "Harris Teeter",
+      "zhHant": "Harris Teeter",
+      "category": "shopping",
+      "names": [
+        "harristeeter.com"
+      ]
+    },
+    {
+      "id": "fred-meyer",
+      "name": "Fred Meyer",
+      "zh": "Fred Meyer",
+      "zhHant": "Fred Meyer",
+      "category": "shopping",
+      "names": [
+        "fredmeyer.com"
+      ]
     }
   ]
 }

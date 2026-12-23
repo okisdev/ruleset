@@ -650,6 +650,361 @@
       "names": [
         "twilio.com"
       ]
+    },
+    {
+      "id": "circleci",
+      "name": "CircleCI",
+      "zh": "CircleCI",
+      "zhHant": "CircleCI",
+      "category": "developer",
+      "names": [
+        "circleci.com"
+      ]
+    },
+    {
+      "id": "new-relic",
+      "name": "New Relic",
+      "zh": "New Relic",
+      "zhHant": "New Relic",
+      "category": "developer",
+      "names": [
+        "newrelic.com"
+      ]
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana",
+      "zh": "Grafana",
+      "zhHant": "Grafana",
+      "category": "developer",
+      "names": [
+        "grafana.com",
+        "grafana.net"
+      ]
+    },
+    {
+      "id": "posthog",
+      "name": "PostHog",
+      "zh": "PostHog",
+      "zhHant": "PostHog",
+      "category": "developer",
+      "names": [
+        "posthog.com"
+      ]
+    },
+    {
+      "id": "mixpanel",
+      "name": "Mixpanel",
+      "zh": "Mixpanel",
+      "zhHant": "Mixpanel",
+      "category": "developer",
+      "names": [
+        "mixpanel.com"
+      ]
+    },
+    {
+      "id": "amplitude",
+      "name": "Amplitude",
+      "zh": "Amplitude",
+      "zhHant": "Amplitude",
+      "category": "developer",
+      "names": [
+        "amplitude.com"
+      ]
+    },
+    {
+      "id": "plausible",
+      "name": "Plausible",
+      "zh": "Plausible",
+      "zhHant": "Plausible",
+      "category": "developer",
+      "names": [
+        "plausible.io"
+      ]
+    },
+    {
+      "id": "algolia",
+      "name": "Algolia",
+      "zh": "Algolia",
+      "zhHant": "Algolia",
+      "category": "developer",
+      "names": [
+        "algolia.com"
+      ]
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "zh": "MongoDB",
+      "zhHant": "MongoDB",
+      "category": "developer",
+      "names": [
+        "mongodb.com"
+      ]
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "zh": "Redis",
+      "zhHant": "Redis",
+      "category": "developer",
+      "names": [
+        "redis.io",
+        "redis.com"
+      ]
+    },
+    {
+      "id": "elastic",
+      "name": "Elastic",
+      "zh": "Elastic",
+      "zhHant": "Elastic",
+      "category": "developer",
+      "names": [
+        "elastic.co"
+      ]
+    },
+    {
+      "id": "turso",
+      "name": "Turso",
+      "zh": "Turso",
+      "zhHant": "Turso",
+      "category": "developer",
+      "names": [
+        "turso.tech"
+      ]
+    },
+    {
+      "id": "convex",
+      "name": "Convex",
+      "zh": "Convex",
+      "zhHant": "Convex",
+      "category": "developer",
+      "names": [
+        "convex.dev"
+      ]
+    },
+    {
+      "id": "prisma",
+      "name": "Prisma",
+      "zh": "Prisma",
+      "zhHant": "Prisma",
+      "category": "developer",
+      "names": [
+        "prisma.io"
+      ]
+    },
+    {
+      "id": "clerk",
+      "name": "Clerk",
+      "zh": "Clerk",
+      "zhHant": "Clerk",
+      "category": "developer",
+      "names": [
+        "clerk.com"
+      ]
+    },
+    {
+      "id": "workos",
+      "name": "WorkOS",
+      "zh": "WorkOS",
+      "zhHant": "WorkOS",
+      "category": "developer",
+      "names": [
+        "workos.com"
+      ]
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "zh": "Postman",
+      "zhHant": "Postman",
+      "category": "developer",
+      "names": [
+        "postman.com",
+        "getpostman.com"
+      ]
+    },
+    {
+      "id": "ngrok",
+      "name": "ngrok",
+      "zh": "ngrok",
+      "zhHant": "ngrok",
+      "category": "developer",
+      "names": [
+        "ngrok.com"
+      ]
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "zh": "Replit",
+      "zhHant": "Replit",
+      "category": "developer",
+      "names": [
+        "replit.com"
+      ]
+    },
+    {
+      "id": "codesandbox",
+      "name": "CodeSandbox",
+      "zh": "CodeSandbox",
+      "zhHant": "CodeSandbox",
+      "category": "developer",
+      "names": [
+        "codesandbox.io"
+      ]
+    },
+    {
+      "id": "gitee",
+      "name": "Gitee",
+      "zh": "码云",
+      "zhHant": "碼雲",
+      "category": "developer",
+      "names": [
+        "gitee.com"
+      ]
+    },
+    {
+      "id": "apifox",
+      "name": "Apifox",
+      "zh": "Apifox",
+      "zhHant": "Apifox",
+      "category": "developer",
+      "names": [
+        "apifox.com"
+      ]
+    },
+    {
+      "id": "stack-overflow",
+      "name": "Stack Overflow",
+      "zh": "Stack Overflow",
+      "zhHant": "Stack Overflow",
+      "category": "developer",
+      "names": [
+        "stackoverflow.com",
+        "stackexchange.com"
+      ]
+    },
+    {
+      "id": "csdn",
+      "name": "CSDN",
+      "zh": "CSDN",
+      "zhHant": "CSDN",
+      "category": "developer",
+      "names": [
+        "csdn.net"
+      ]
+    },
+    {
+      "id": "revenuecat",
+      "name": "RevenueCat",
+      "zh": "RevenueCat",
+      "zhHant": "RevenueCat",
+      "category": "developer",
+      "names": [
+        "revenuecat.com"
+      ]
+    },
+    {
+      "id": "crisp",
+      "name": "Crisp",
+      "zh": "Crisp",
+      "zhHant": "Crisp",
+      "category": "developer",
+      "names": [
+        "crisp.chat"
+      ]
+    },
+    {
+      "id": "statsig",
+      "name": "Statsig",
+      "zh": "Statsig",
+      "zhHant": "Statsig",
+      "category": "developer",
+      "names": [
+        "statsig.com"
+      ]
+    },
+    {
+      "id": "browserstack",
+      "name": "BrowserStack",
+      "zh": "BrowserStack",
+      "zhHant": "BrowserStack",
+      "category": "developer",
+      "names": [
+        "browserstack.com"
+      ]
+    },
+    {
+      "id": "chromatic",
+      "name": "Chromatic",
+      "zh": "Chromatic",
+      "zhHant": "Chromatic",
+      "category": "developer",
+      "names": [
+        "chromatic.com"
+      ]
+    },
+    {
+      "id": "inngest",
+      "name": "Inngest",
+      "zh": "Inngest",
+      "zhHant": "Inngest",
+      "category": "developer",
+      "names": [
+        "inngest.com"
+      ]
+    },
+    {
+      "id": "snowflake",
+      "name": "Snowflake",
+      "zh": "Snowflake",
+      "zhHant": "Snowflake",
+      "category": "developer",
+      "names": [
+        "snowflake.com"
+      ]
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks",
+      "zh": "Databricks",
+      "zhHant": "Databricks",
+      "category": "developer",
+      "names": [
+        "databricks.com"
+      ]
+    },
+    {
+      "id": "wandb",
+      "name": "Weights & Biases",
+      "zh": "Weights & Biases",
+      "zhHant": "Weights & Biases",
+      "category": "developer",
+      "names": [
+        "wandb.ai",
+        "wandb.com"
+      ]
+    },
+    {
+      "id": "arduino",
+      "name": "Arduino",
+      "zh": "Arduino",
+      "zhHant": "Arduino",
+      "category": "developer",
+      "names": [
+        "arduino.cc"
+      ]
+    },
+    {
+      "id": "adafruit",
+      "name": "Adafruit",
+      "zh": "Adafruit",
+      "zhHant": "Adafruit",
+      "category": "developer",
+      "names": [
+        "adafruit.com"
+      ]
     }
   ]
 }

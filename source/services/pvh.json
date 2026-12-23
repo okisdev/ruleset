@@ -1,0 +1,32 @@
+{
+  "owner": {
+    "id": "pvh",
+    "name": "PVH",
+    "zh": "PVH 集团",
+    "zhHant": "PVH 集團"
+  },
+  "services": [
+    {
+      "id": "calvin-klein",
+      "name": "Calvin Klein",
+      "zh": "卡尔文·克莱恩",
+      "zhHant": "卡爾文·克萊恩",
+      "category": "shopping",
+      "names": [
+        "calvinklein.com",
+        "calvinklein.us",
+        "calvinklein.cn"
+      ]
+    },
+    {
+      "id": "tommy-hilfiger",
+      "name": "Tommy Hilfiger",
+      "zh": "汤米·希尔费格",
+      "zhHant": "湯米·希爾費格",
+      "category": "shopping",
+      "names": [
+        "tommy.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "lufthansa-group",
+    "name": "Lufthansa Group",
+    "zh": "汉莎航空集团",
+    "zhHant": "漢莎航空集團"
+  },
+  "services": [
+    {
+      "id": "lufthansa",
+      "name": "Lufthansa",
+      "zh": "汉莎航空",
+      "zhHant": "漢莎航空",
+      "category": "lifestyle",
+      "names": [
+        "lufthansa.com"
+      ]
+    },
+    {
+      "id": "swiss",
+      "name": "SWISS",
+      "zh": "瑞士国际航空",
+      "zhHant": "瑞士國際航空",
+      "category": "lifestyle",
+      "names": [
+        "swiss.com"
+      ]
+    },
+    {
+      "id": "austrian",
+      "name": "Austrian Airlines",
+      "zh": "奥地利航空",
+      "zhHant": "奧地利航空",
+      "category": "lifestyle",
+      "names": [
+        "austrian.com"
+      ]
+    }
+  ]
+}

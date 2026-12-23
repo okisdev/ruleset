@@ -36,6 +36,16 @@
       "names": [
         "afterpay.com"
       ]
+    },
+    {
+      "id": "weebly",
+      "name": "Weebly",
+      "zh": "Weebly",
+      "zhHant": "Weebly",
+      "category": "productivity",
+      "names": [
+        "weebly.com"
+      ]
     }
   ]
 }

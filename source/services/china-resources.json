@@ -39,6 +39,43 @@
       "names": [
         "mixcapp.com"
       ]
+    },
+    {
+      "id": "cestbon",
+      "name": "C'estbon",
+      "zh": "怡宝",
+      "zhHant": "怡寶",
+      "category": "shopping",
+      "names": [
+        "c-estbon.com"
+      ]
+    },
+    {
+      "id": "china-resources-gas",
+      "name": "China Resources Gas",
+      "zh": "华润燃气",
+      "zhHant": "華潤燃氣",
+      "category": "lifestyle",
+      "names": [
+        "crcgas.com"
+      ]
+    },
+    {
+      "id": "vango",
+      "name": "VanGO",
+      "zh": "VanGO",
+      "zhHant": "VanGO",
+      "category": "shopping"
+    },
+    {
+      "id": "crcare",
+      "name": "CRCare",
+      "zh": "华润堂",
+      "zhHant": "華潤堂",
+      "category": "shopping",
+      "names": [
+        "crcare.com.hk"
+      ]
     }
   ]
 }

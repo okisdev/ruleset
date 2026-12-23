@@ -1,0 +1,42 @@
+{
+  "owner": {
+    "id": "toyota",
+    "name": "Toyota",
+    "zh": "丰田",
+    "zhHant": "豐田"
+  },
+  "services": [
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "zh": "丰田",
+      "zhHant": "豐田",
+      "category": "lifestyle",
+      "names": [
+        "toyota.com",
+        "toyota.com.cn"
+      ]
+    },
+    {
+      "id": "toyota-rentacar",
+      "name": "Toyota Rent a Car",
+      "zh": "丰田租车",
+      "zhHant": "豐田租車",
+      "category": "lifestyle",
+      "names": [
+        "rent.toyota.co.jp"
+      ]
+    },
+    {
+      "id": "lexus",
+      "name": "Lexus",
+      "zh": "雷克萨斯",
+      "zhHant": "凌志",
+      "category": "lifestyle",
+      "names": [
+        "lexus.com",
+        "lexus.com.cn"
+      ]
+    }
+  ]
+}

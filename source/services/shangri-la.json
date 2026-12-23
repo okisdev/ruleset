@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "shangri-la",
+    "name": "Shangri-La",
+    "zh": "香格里拉",
+    "zhHant": "香格里拉"
+  },
+  "services": [
+    {
+      "id": "shangri-la",
+      "name": "Shangri-La",
+      "zh": "香格里拉",
+      "zhHant": "香格里拉",
+      "category": "lifestyle",
+      "names": [
+        "shangri-la.com"
+      ]
+    },
+    {
+      "id": "kerry-hotels",
+      "name": "Kerry Hotels",
+      "zh": "嘉里大酒店",
+      "zhHant": "嘉里大酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "jen",
+      "name": "JEN by Shangri-La",
+      "zh": "今旅酒店",
+      "zhHant": "今旅酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "traders-hotels",
+      "name": "Traders Hotels",
+      "zh": "盛贸饭店",
+      "zhHant": "盛貿飯店",
+      "category": "lifestyle"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "haleon",
+    "name": "Haleon",
+    "zh": "赫力昂",
+    "zhHant": "赫力昂"
+  },
+  "services": [
+    {
+      "id": "haleon",
+      "name": "Haleon",
+      "zh": "赫力昂",
+      "zhHant": "赫力昂",
+      "category": "shopping",
+      "names": [
+        "haleon.com"
+      ]
+    },
+    {
+      "id": "centrum",
+      "name": "Centrum",
+      "zh": "善存",
+      "zhHant": "善存",
+      "category": "shopping",
+      "names": [
+        "centrum.com"
+      ]
+    }
+  ]
+}

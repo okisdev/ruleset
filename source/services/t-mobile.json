@@ -25,6 +25,26 @@
       "names": [
         "mintmobile.com"
       ]
+    },
+    {
+      "id": "metro-by-t-mobile",
+      "name": "Metro by T-Mobile",
+      "zh": "Metro by T-Mobile",
+      "zhHant": "Metro by T-Mobile",
+      "category": "lifestyle",
+      "names": [
+        "metrobyt-mobile.com"
+      ]
+    },
+    {
+      "id": "ultra-mobile",
+      "name": "Ultra Mobile",
+      "zh": "Ultra Mobile",
+      "zhHant": "Ultra Mobile",
+      "category": "lifestyle",
+      "names": [
+        "ultramobile.com"
+      ]
     }
   ]
 }

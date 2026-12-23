@@ -1,0 +1,43 @@
+{
+  "owner": {
+    "id": "bmw-group",
+    "name": "BMW Group",
+    "zh": "宝马集团",
+    "zhHant": "寶馬集團"
+  },
+  "services": [
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "zh": "宝马",
+      "zhHant": "寶馬",
+      "category": "lifestyle",
+      "names": [
+        "bmw.com",
+        "bmw.com.cn"
+      ]
+    },
+    {
+      "id": "mini",
+      "name": "MINI",
+      "zh": "迷你",
+      "zhHant": "迷你",
+      "category": "lifestyle",
+      "names": [
+        "mini.com",
+        "mini.com.cn",
+        "miniusa.com"
+      ]
+    },
+    {
+      "id": "rolls-royce-motor",
+      "name": "Rolls-Royce Motor Cars",
+      "zh": "劳斯莱斯",
+      "zhHant": "勞斯萊斯",
+      "category": "lifestyle",
+      "names": [
+        "rolls-roycemotorcars.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "owner": {
+    "id": "swatch-group",
+    "name": "Swatch Group",
+    "zh": "斯沃琪集团",
+    "zhHant": "斯沃琪集團"
+  },
+  "services": [
+    {
+      "id": "swatch",
+      "name": "Swatch",
+      "zh": "斯沃琪",
+      "zhHant": "斯沃琪",
+      "category": "shopping",
+      "names": [
+        "swatch.com",
+        "swatch.cn"
+      ]
+    },
+    {
+      "id": "omega",
+      "name": "Omega",
+      "zh": "欧米茄",
+      "zhHant": "歐米茄",
+      "category": "shopping",
+      "names": [
+        "omegawatches.com",
+        "omegawatches.cn"
+      ]
+    },
+    {
+      "id": "longines",
+      "name": "Longines",
+      "zh": "浪琴",
+      "zhHant": "浪琴",
+      "category": "shopping",
+      "names": [
+        "longines.com",
+        "longines.cn"
+      ]
+    },
+    {
+      "id": "tissot",
+      "name": "Tissot",
+      "zh": "天梭",
+      "zhHant": "天梭",
+      "category": "shopping",
+      "names": [
+        "tissotwatches.com",
+        "tissotwatches.cn"
+      ]
+    },
+    {
+      "id": "breguet",
+      "name": "Breguet",
+      "zh": "宝玑",
+      "zhHant": "寶璣",
+      "category": "shopping",
+      "names": [
+        "breguet.com"
+      ]
+    },
+    {
+      "id": "blancpain",
+      "name": "Blancpain",
+      "zh": "宝珀",
+      "zhHant": "寶珀",
+      "category": "shopping",
+      "names": [
+        "blancpain.com"
+      ]
+    },
+    {
+      "id": "hamilton",
+      "name": "Hamilton",
+      "zh": "汉米尔顿",
+      "zhHant": "漢米爾頓",
+      "category": "shopping",
+      "names": [
+        "hamiltonwatch.com"
+      ]
+    },
+    {
+      "id": "harry-winston",
+      "name": "Harry Winston",
+      "zh": "海瑞温斯顿",
+      "zhHant": "海瑞温斯頓",
+      "category": "shopping",
+      "names": [
+        "harrywinston.com"
+      ]
+    }
+  ]
+}

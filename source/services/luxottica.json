@@ -1,0 +1,61 @@
+{
+  "owner": {
+    "id": "luxottica",
+    "name": "EssilorLuxottica",
+    "zh": "依视路陆逊梯卡",
+    "zhHant": "依視路陸遜梯卡"
+  },
+  "services": [
+    {
+      "id": "luxottica",
+      "name": "EssilorLuxottica",
+      "zh": "依视路陆逊梯卡",
+      "zhHant": "依視路陸遜梯卡",
+      "category": "shopping",
+      "names": [
+        "essilorluxottica.com"
+      ]
+    },
+    {
+      "id": "ray-ban",
+      "name": "Ray-Ban",
+      "zh": "雷朋",
+      "zhHant": "雷朋",
+      "category": "shopping",
+      "names": [
+        "ray-ban.com"
+      ]
+    },
+    {
+      "id": "oakley",
+      "name": "Oakley",
+      "zh": "欧克利",
+      "zhHant": "歐克利",
+      "category": "shopping",
+      "names": [
+        "oakley.com"
+      ]
+    },
+    {
+      "id": "lenscrafters",
+      "name": "LensCrafters",
+      "zh": "亮视点",
+      "zhHant": "亮視點",
+      "category": "shopping",
+      "names": [
+        "lenscrafters.com",
+        "lenscrafters.com.cn"
+      ]
+    },
+    {
+      "id": "sunglass-hut",
+      "name": "Sunglass Hut",
+      "zh": "Sunglass Hut",
+      "zhHant": "Sunglass Hut",
+      "category": "shopping",
+      "names": [
+        "sunglasshut.com"
+      ]
+    }
+  ]
+}

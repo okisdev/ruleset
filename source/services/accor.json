@@ -1,0 +1,111 @@
+{
+  "owner": {
+    "id": "accor",
+    "name": "Accor",
+    "zh": "雅高",
+    "zhHant": "雅高"
+  },
+  "services": [
+    {
+      "id": "accor",
+      "name": "Accor",
+      "zh": "雅高",
+      "zhHant": "雅高",
+      "category": "lifestyle",
+      "names": [
+        "accor.com",
+        "all.accor.com"
+      ]
+    },
+    {
+      "id": "sofitel",
+      "name": "Sofitel",
+      "zh": "索菲特酒店",
+      "zhHant": "索菲特酒店",
+      "category": "lifestyle",
+      "names": [
+        "sofitel.com"
+      ]
+    },
+    {
+      "id": "novotel",
+      "name": "Novotel",
+      "zh": "诺富特酒店",
+      "zhHant": "諾富特酒店",
+      "category": "lifestyle",
+      "names": [
+        "novotel.com"
+      ]
+    },
+    {
+      "id": "ibis",
+      "name": "ibis",
+      "zh": "宜必思酒店",
+      "zhHant": "宜必思酒店",
+      "category": "lifestyle",
+      "names": [
+        "ibis.com"
+      ]
+    },
+    {
+      "id": "mercure",
+      "name": "Mercure",
+      "zh": "美居酒店",
+      "zhHant": "美居酒店",
+      "category": "lifestyle",
+      "names": [
+        "mercure.com"
+      ]
+    },
+    {
+      "id": "fairmont",
+      "name": "Fairmont",
+      "zh": "费尔蒙酒店",
+      "zhHant": "費爾蒙酒店",
+      "category": "lifestyle",
+      "names": [
+        "fairmont.com"
+      ]
+    },
+    {
+      "id": "raffles-hotels",
+      "name": "Raffles Hotels",
+      "zh": "莱佛士酒店",
+      "zhHant": "萊佛士酒店",
+      "category": "lifestyle",
+      "names": [
+        "raffles.com"
+      ]
+    },
+    {
+      "id": "pullman",
+      "name": "Pullman",
+      "zh": "铂尔曼酒店",
+      "zhHant": "鉑爾曼酒店",
+      "category": "lifestyle",
+      "names": [
+        "pullmanhotels.com"
+      ]
+    },
+    {
+      "id": "swissotel",
+      "name": "Swissôtel",
+      "zh": "瑞士酒店",
+      "zhHant": "瑞士酒店",
+      "category": "lifestyle",
+      "names": [
+        "swissotel.com"
+      ]
+    },
+    {
+      "id": "movenpick",
+      "name": "Mövenpick",
+      "zh": "瑞享酒店",
+      "zhHant": "瑞享酒店",
+      "category": "lifestyle",
+      "names": [
+        "movenpick.com"
+      ]
+    }
+  ]
+}

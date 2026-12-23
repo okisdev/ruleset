@@ -1,0 +1,91 @@
+{
+  "owner": {
+    "id": "richemont",
+    "name": "Richemont",
+    "zh": "历峰集团",
+    "zhHant": "歷峯集團"
+  },
+  "services": [
+    {
+      "id": "cartier",
+      "name": "Cartier",
+      "zh": "卡地亚",
+      "zhHant": "卡地亞",
+      "category": "shopping",
+      "names": [
+        "cartier.com",
+        "cartier.cn"
+      ]
+    },
+    {
+      "id": "van-cleef-arpels",
+      "name": "Van Cleef & Arpels",
+      "zh": "梵克雅宝",
+      "zhHant": "梵克雅寶",
+      "category": "shopping",
+      "names": [
+        "vancleefarpels.com"
+      ]
+    },
+    {
+      "id": "iwc",
+      "name": "IWC",
+      "zh": "万国表",
+      "zhHant": "萬國表",
+      "category": "shopping",
+      "names": [
+        "iwc.com"
+      ]
+    },
+    {
+      "id": "jaeger-lecoultre",
+      "name": "Jaeger-LeCoultre",
+      "zh": "积家",
+      "zhHant": "積家",
+      "category": "shopping",
+      "names": [
+        "jaeger-lecoultre.com"
+      ]
+    },
+    {
+      "id": "panerai",
+      "name": "Panerai",
+      "zh": "沛纳海",
+      "zhHant": "沛納海",
+      "category": "shopping",
+      "names": [
+        "panerai.com"
+      ]
+    },
+    {
+      "id": "montblanc",
+      "name": "Montblanc",
+      "zh": "万宝龙",
+      "zhHant": "萬寶龍",
+      "category": "shopping",
+      "names": [
+        "montblanc.com"
+      ]
+    },
+    {
+      "id": "piaget",
+      "name": "Piaget",
+      "zh": "伯爵",
+      "zhHant": "伯爵",
+      "category": "shopping",
+      "names": [
+        "piaget.com"
+      ]
+    },
+    {
+      "id": "vacheron-constantin",
+      "name": "Vacheron Constantin",
+      "zh": "江诗丹顿",
+      "zhHant": "江詩丹頓",
+      "category": "shopping",
+      "names": [
+        "vacheron-constantin.com"
+      ]
+    }
+  ]
+}

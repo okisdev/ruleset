@@ -1,0 +1,51 @@
+{
+  "owner": {
+    "id": "match-group",
+    "name": "Match Group",
+    "zh": "Match 集团",
+    "zhHant": "Match 集團"
+  },
+  "services": [
+    {
+      "id": "tinder",
+      "name": "Tinder",
+      "zh": "Tinder",
+      "zhHant": "Tinder",
+      "category": "social",
+      "names": [
+        "tinder.com",
+        "gotinder.com"
+      ]
+    },
+    {
+      "id": "hinge",
+      "name": "Hinge",
+      "zh": "Hinge",
+      "zhHant": "Hinge",
+      "category": "social",
+      "names": [
+        "hinge.co"
+      ]
+    },
+    {
+      "id": "okcupid",
+      "name": "OkCupid",
+      "zh": "OkCupid",
+      "zhHant": "OkCupid",
+      "category": "social",
+      "names": [
+        "okcupid.com"
+      ]
+    },
+    {
+      "id": "match",
+      "name": "Match.com",
+      "zh": "Match.com",
+      "zhHant": "Match.com",
+      "category": "social",
+      "names": [
+        "match.com"
+      ]
+    }
+  ]
+}

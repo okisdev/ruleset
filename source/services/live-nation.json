@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "live-nation",
+    "name": "Live Nation",
+    "zh": "理想国演艺",
+    "zhHant": "理想國演藝"
+  },
+  "services": [
+    {
+      "id": "ticketmaster",
+      "name": "Ticketmaster",
+      "zh": "Ticketmaster",
+      "zhHant": "Ticketmaster",
+      "category": "lifestyle",
+      "names": [
+        "ticketmaster.com"
+      ]
+    },
+    {
+      "id": "livenation",
+      "name": "Live Nation",
+      "zh": "Live Nation",
+      "zhHant": "Live Nation",
+      "category": "lifestyle",
+      "names": [
+        "livenation.com"
+      ]
+    }
+  ]
+}

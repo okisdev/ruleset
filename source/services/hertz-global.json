@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "hertz-global",
+    "name": "Hertz",
+    "zh": "赫兹",
+    "zhHant": "赫茲"
+  },
+  "services": [
+    {
+      "id": "hertz",
+      "name": "Hertz",
+      "zh": "赫兹",
+      "zhHant": "赫茲",
+      "category": "lifestyle",
+      "names": [
+        "hertz.com"
+      ]
+    },
+    {
+      "id": "thrifty",
+      "name": "Thrifty",
+      "zh": "Thrifty",
+      "zhHant": "Thrifty",
+      "category": "lifestyle",
+      "names": [
+        "thrifty.com"
+      ]
+    },
+    {
+      "id": "dollar-rental",
+      "name": "Dollar Car Rental",
+      "zh": "Dollar Car Rental",
+      "zhHant": "Dollar Car Rental",
+      "category": "lifestyle",
+      "names": [
+        "dollar.com"
+      ]
+    }
+  ]
+}

@@ -86,6 +86,16 @@
         "now.com",
         "nowtv.now.com"
       ]
+    },
+    {
+      "id": "moov",
+      "name": "MOOV",
+      "zh": "MOOV",
+      "zhHant": "MOOV",
+      "category": "music",
+      "names": [
+        "moov.hk"
+      ]
     }
   ]
 }

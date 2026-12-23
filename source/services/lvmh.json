@@ -1,0 +1,286 @@
+{
+  "owner": {
+    "id": "lvmh",
+    "name": "LVMH",
+    "zh": "路威酩轩",
+    "zhHant": "路威酩軒"
+  },
+  "services": [
+    {
+      "id": "louis-vuitton",
+      "name": "Louis Vuitton",
+      "zh": "路易威登",
+      "zhHant": "路易威登",
+      "category": "shopping",
+      "names": [
+        "louisvuitton.com",
+        "louisvuitton.cn"
+      ]
+    },
+    {
+      "id": "sephora",
+      "name": "Sephora",
+      "zh": "丝芙兰",
+      "zhHant": "絲芙蘭",
+      "category": "shopping",
+      "names": [
+        "sephora.com",
+        "sephora.cn",
+        "sephora.hk"
+      ]
+    },
+    {
+      "id": "tiffany",
+      "name": "Tiffany & Co.",
+      "zh": "蒂芙尼",
+      "zhHant": "蒂芙尼",
+      "category": "shopping",
+      "names": [
+        "tiffany.com",
+        "tiffany.cn"
+      ]
+    },
+    {
+      "id": "dfs",
+      "name": "DFS",
+      "zh": "DFS",
+      "zhHant": "DFS",
+      "category": "shopping",
+      "names": [
+        "dfs.com"
+      ]
+    },
+    {
+      "id": "hennessy",
+      "name": "Hennessy",
+      "zh": "轩尼诗",
+      "zhHant": "軒尼詩",
+      "category": "shopping",
+      "names": [
+        "hennessy.com"
+      ]
+    },
+    {
+      "id": "moet-chandon",
+      "name": "Moët & Chandon",
+      "zh": "酩悦香槟",
+      "zhHant": "酩悦香檳",
+      "category": "shopping",
+      "names": [
+        "moet.com"
+      ]
+    },
+    {
+      "id": "guerlain",
+      "name": "Guerlain",
+      "zh": "娇兰",
+      "zhHant": "嬌蘭",
+      "category": "shopping",
+      "names": [
+        "guerlain.com"
+      ]
+    },
+    {
+      "id": "benefit",
+      "name": "Benefit Cosmetics",
+      "zh": "贝玲妃",
+      "zhHant": "貝玲妃",
+      "category": "shopping",
+      "names": [
+        "benefitcosmetics.com"
+      ]
+    },
+    {
+      "id": "fenty-beauty",
+      "name": "Fenty Beauty",
+      "zh": "Fenty Beauty",
+      "zhHant": "Fenty Beauty",
+      "category": "shopping",
+      "names": [
+        "fentybeauty.com"
+      ]
+    },
+    {
+      "id": "make-up-for-ever",
+      "name": "Make Up For Ever",
+      "zh": "玫珂菲",
+      "zhHant": "玫珂菲",
+      "category": "shopping",
+      "names": [
+        "makeupforever.com"
+      ]
+    },
+    {
+      "id": "dior",
+      "name": "Dior",
+      "zh": "迪奥",
+      "zhHant": "迪奧",
+      "category": "shopping",
+      "names": [
+        "dior.com"
+      ]
+    },
+    {
+      "id": "fendi",
+      "name": "Fendi",
+      "zh": "芬迪",
+      "zhHant": "芬迪",
+      "category": "shopping",
+      "names": [
+        "fendi.com"
+      ]
+    },
+    {
+      "id": "celine",
+      "name": "Celine",
+      "zh": "思琳",
+      "zhHant": "思琳",
+      "category": "shopping",
+      "names": [
+        "celine.com"
+      ]
+    },
+    {
+      "id": "givenchy",
+      "name": "Givenchy",
+      "zh": "纪梵希",
+      "zhHant": "紀梵希",
+      "category": "shopping",
+      "names": [
+        "givenchy.com",
+        "givenchybeauty.com"
+      ]
+    },
+    {
+      "id": "loewe",
+      "name": "Loewe",
+      "zh": "罗意威",
+      "zhHant": "羅意威",
+      "category": "shopping",
+      "names": [
+        "loewe.com"
+      ]
+    },
+    {
+      "id": "kenzo",
+      "name": "Kenzo",
+      "zh": "凯卓",
+      "zhHant": "凱卓",
+      "category": "shopping",
+      "names": [
+        "kenzo.com"
+      ]
+    },
+    {
+      "id": "marc-jacobs",
+      "name": "Marc Jacobs",
+      "zh": "莫杰",
+      "zhHant": "莫傑",
+      "category": "shopping",
+      "names": [
+        "marcjacobs.com"
+      ]
+    },
+    {
+      "id": "loro-piana",
+      "name": "Loro Piana",
+      "zh": "诺悠翩雅",
+      "zhHant": "諾悠翩雅",
+      "category": "shopping",
+      "names": [
+        "loropiana.com"
+      ]
+    },
+    {
+      "id": "rimowa",
+      "name": "Rimowa",
+      "zh": "日默瓦",
+      "zhHant": "日默瓦",
+      "category": "shopping",
+      "names": [
+        "rimowa.com"
+      ]
+    },
+    {
+      "id": "berluti",
+      "name": "Berluti",
+      "zh": "伯尔鲁帝",
+      "zhHant": "伯爾魯帝",
+      "category": "shopping",
+      "names": [
+        "berluti.com"
+      ]
+    },
+    {
+      "id": "le-bon-marche",
+      "name": "Le Bon Marché",
+      "zh": "乐蓬马歇",
+      "zhHant": "樂蓬馬歇",
+      "category": "shopping",
+      "names": [
+        "lebonmarche.com",
+        "24s.com"
+      ]
+    },
+    {
+      "id": "hublot",
+      "name": "Hublot",
+      "zh": "宇舶",
+      "zhHant": "宇舶",
+      "category": "shopping",
+      "names": [
+        "hublot.com"
+      ]
+    },
+    {
+      "id": "tag-heuer",
+      "name": "TAG Heuer",
+      "zh": "泰格豪雅",
+      "zhHant": "泰格豪雅",
+      "category": "shopping",
+      "names": [
+        "tagheuer.com"
+      ]
+    },
+    {
+      "id": "zenith",
+      "name": "Zenith",
+      "zh": "真力时",
+      "zhHant": "真力時",
+      "category": "shopping",
+      "names": [
+        "zenith-watches.com"
+      ]
+    },
+    {
+      "id": "bulgari",
+      "name": "Bulgari",
+      "zh": "宝格丽",
+      "zhHant": "寶格麗",
+      "category": "shopping",
+      "names": [
+        "bulgari.com"
+      ]
+    },
+    {
+      "id": "chaumet",
+      "name": "Chaumet",
+      "zh": "尚美巴黎",
+      "zhHant": "尚美巴黎",
+      "category": "shopping",
+      "names": [
+        "chaumet.com"
+      ]
+    },
+    {
+      "id": "fred",
+      "name": "FRED",
+      "zh": "斐登",
+      "zhHant": "斐登",
+      "category": "shopping",
+      "names": [
+        "fred.com"
+      ]
+    }
+  ]
+}

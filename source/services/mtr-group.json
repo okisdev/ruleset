@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "mtr-group",
+    "name": "MTR",
+    "zh": "港铁",
+    "zhHant": "港鐵"
+  },
+  "services": [
+    {
+      "id": "mtr",
+      "name": "MTR",
+      "zh": "港铁",
+      "zhHant": "港鐵",
+      "category": "lifestyle",
+      "names": [
+        "mtr.com.hk"
+      ]
+    },
+    {
+      "id": "ngong-ping-360",
+      "name": "Ngong Ping 360",
+      "zh": "昂坪 360",
+      "zhHant": "昂坪 360",
+      "category": "lifestyle",
+      "names": [
+        "np360.com.hk"
+      ]
+    }
+  ]
+}

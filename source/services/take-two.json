@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "take-two",
+    "name": "Take-Two Interactive",
+    "zh": "Take-Two 互动",
+    "zhHant": "Take-Two 互動"
+  },
+  "services": [
+    {
+      "id": "rockstar-games",
+      "name": "Rockstar Games",
+      "zh": "Rockstar Games",
+      "zhHant": "Rockstar Games",
+      "category": "gaming",
+      "names": [
+        "rockstargames.com"
+      ]
+    },
+    {
+      "id": "2k",
+      "name": "2K",
+      "zh": "2K",
+      "zhHant": "2K",
+      "category": "gaming",
+      "names": [
+        "2k.com"
+      ]
+    },
+    {
+      "id": "zynga",
+      "name": "Zynga",
+      "zh": "Zynga",
+      "zhHant": "Zynga",
+      "category": "gaming",
+      "names": [
+        "zynga.com"
+      ]
+    }
+  ]
+}

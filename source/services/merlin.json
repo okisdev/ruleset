@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "merlin",
+    "name": "Merlin Entertainments",
+    "zh": "默林娱乐",
+    "zhHant": "默林娛樂"
+  },
+  "services": [
+    {
+      "id": "legoland",
+      "name": "LEGOLAND",
+      "zh": "乐高乐园",
+      "zhHant": "樂高樂園",
+      "category": "lifestyle",
+      "names": [
+        "legoland.com"
+      ]
+    },
+    {
+      "id": "madame-tussauds",
+      "name": "Madame Tussauds",
+      "zh": "杜莎夫人蜡像馆",
+      "zhHant": "杜莎夫人蠟像館",
+      "category": "lifestyle",
+      "names": [
+        "madametussauds.com"
+      ]
+    },
+    {
+      "id": "sea-life",
+      "name": "SEA LIFE",
+      "zh": "海洋探索中心",
+      "zhHant": "海洋探索中心",
+      "category": "lifestyle",
+      "names": [
+        "visitsealife.com"
+      ]
+    },
+    {
+      "id": "london-eye",
+      "name": "London Eye",
+      "zh": "伦敦眼",
+      "zhHant": "倫敦眼",
+      "category": "lifestyle",
+      "names": [
+        "londoneye.com"
+      ]
+    }
+  ]
+}

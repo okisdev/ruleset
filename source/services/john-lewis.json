@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "john-lewis",
+    "name": "John Lewis Partnership",
+    "zh": "约翰路易斯合伙公司",
+    "zhHant": "約翰路易斯合夥公司"
+  },
+  "services": [
+    {
+      "id": "waitrose",
+      "name": "Waitrose",
+      "zh": "Waitrose",
+      "zhHant": "Waitrose",
+      "category": "shopping",
+      "names": [
+        "waitrose.com"
+      ]
+    },
+    {
+      "id": "john-lewis",
+      "name": "John Lewis",
+      "zh": "John Lewis",
+      "zhHant": "John Lewis",
+      "category": "shopping",
+      "names": [
+        "johnlewis.com"
+      ]
+    }
+  ]
+}

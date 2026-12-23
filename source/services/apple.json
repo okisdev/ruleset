@@ -213,6 +213,16 @@
       "names": [
         "notary-submissions-prod.s3-accelerate.amazonaws.com"
       ]
+    },
+    {
+      "id": "beats",
+      "name": "Beats",
+      "zh": "Beats",
+      "zhHant": "Beats",
+      "category": "shopping",
+      "names": [
+        "beatsbydre.com"
+      ]
     }
   ]
 }

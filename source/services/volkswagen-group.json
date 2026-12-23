@@ -1,0 +1,75 @@
+{
+  "owner": {
+    "id": "volkswagen-group",
+    "name": "Volkswagen Group",
+    "zh": "大众集团",
+    "zhHant": "大眾集團"
+  },
+  "services": [
+    {
+      "id": "volkswagen",
+      "name": "Volkswagen",
+      "zh": "大众汽车",
+      "zhHant": "福士汽車",
+      "category": "lifestyle",
+      "names": [
+        "volkswagen.com",
+        "vw.com",
+        "vw.com.cn"
+      ]
+    },
+    {
+      "id": "audi",
+      "name": "Audi",
+      "zh": "奥迪",
+      "zhHant": "奧迪",
+      "category": "lifestyle",
+      "names": [
+        "audi.com",
+        "audi.cn",
+        "audiusa.com"
+      ]
+    },
+    {
+      "id": "porsche",
+      "name": "Porsche",
+      "zh": "保时捷",
+      "zhHant": "保時捷",
+      "category": "lifestyle",
+      "names": [
+        "porsche.com",
+        "porsche.cn"
+      ]
+    },
+    {
+      "id": "lamborghini",
+      "name": "Lamborghini",
+      "zh": "兰博基尼",
+      "zhHant": "林寶堅尼",
+      "category": "lifestyle",
+      "names": [
+        "lamborghini.com"
+      ]
+    },
+    {
+      "id": "bentley",
+      "name": "Bentley",
+      "zh": "宾利",
+      "zhHant": "賓利",
+      "category": "lifestyle",
+      "names": [
+        "bentleymotors.com"
+      ]
+    },
+    {
+      "id": "skoda",
+      "name": "Škoda",
+      "zh": "斯柯达",
+      "zhHant": "斯柯達",
+      "category": "lifestyle",
+      "names": [
+        "skoda-auto.com"
+      ]
+    }
+  ]
+}

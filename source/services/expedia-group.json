@@ -36,6 +36,46 @@
       "names": [
         "vrbo.com"
       ]
+    },
+    {
+      "id": "hotwire",
+      "name": "Hotwire",
+      "zh": "Hotwire",
+      "zhHant": "Hotwire",
+      "category": "lifestyle",
+      "names": [
+        "hotwire.com"
+      ]
+    },
+    {
+      "id": "orbitz",
+      "name": "Orbitz",
+      "zh": "Orbitz",
+      "zhHant": "Orbitz",
+      "category": "lifestyle",
+      "names": [
+        "orbitz.com"
+      ]
+    },
+    {
+      "id": "travelocity",
+      "name": "Travelocity",
+      "zh": "Travelocity",
+      "zhHant": "Travelocity",
+      "category": "lifestyle",
+      "names": [
+        "travelocity.com"
+      ]
+    },
+    {
+      "id": "trivago",
+      "name": "trivago",
+      "zh": "优栈网",
+      "zhHant": "優棧網",
+      "category": "lifestyle",
+      "names": [
+        "trivago.com"
+      ]
     }
   ]
 }

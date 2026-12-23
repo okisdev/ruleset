@@ -29,6 +29,20 @@
       "routes": [
         "DOMAIN-SUFFIX,alipay.hk"
       ]
+    },
+    {
+      "id": "huabei",
+      "name": "Huabei",
+      "zh": "花呗",
+      "zhHant": "花唄",
+      "category": "finance"
+    },
+    {
+      "id": "jiebei",
+      "name": "Jiebei",
+      "zh": "借呗",
+      "zhHant": "借唄",
+      "category": "finance"
     }
   ]
 }

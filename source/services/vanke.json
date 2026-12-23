@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "vanke",
+    "name": "Vanke",
+    "zh": "万科",
+    "zhHant": "萬科"
+  },
+  "services": [
+    {
+      "id": "vanke",
+      "name": "Vanke",
+      "zh": "万科",
+      "zhHant": "萬科",
+      "category": "lifestyle",
+      "names": [
+        "vanke.com"
+      ]
+    },
+    {
+      "id": "port-apartment",
+      "name": "Port Apartment",
+      "zh": "泊寓",
+      "zhHant": "泊寓",
+      "category": "lifestyle",
+      "names": [
+        "inboyu.com"
+      ]
+    }
+  ]
+}

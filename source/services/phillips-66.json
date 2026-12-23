@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "phillips-66",
+    "name": "Phillips 66",
+    "zh": "Phillips 66",
+    "zhHant": "Phillips 66"
+  },
+  "services": [
+    {
+      "id": "conoco",
+      "name": "Conoco",
+      "zh": "Conoco",
+      "zhHant": "Conoco",
+      "category": "lifestyle",
+      "names": [
+        "conoco.com"
+      ]
+    },
+    {
+      "id": "phillips-66",
+      "name": "Phillips 66",
+      "zh": "Phillips 66",
+      "zhHant": "Phillips 66",
+      "category": "lifestyle",
+      "names": [
+        "phillips66.com"
+      ]
+    }
+  ]
+}

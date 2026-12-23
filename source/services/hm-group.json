@@ -1,0 +1,51 @@
+{
+  "owner": {
+    "id": "hm-group",
+    "name": "H&M Group",
+    "zh": "H&M 集团",
+    "zhHant": "H&M 集團"
+  },
+  "services": [
+    {
+      "id": "hm",
+      "name": "H&M",
+      "zh": "H&M",
+      "zhHant": "H&M",
+      "category": "shopping",
+      "names": [
+        "hm.com",
+        "hm.com.cn"
+      ]
+    },
+    {
+      "id": "cos",
+      "name": "COS",
+      "zh": "COS",
+      "zhHant": "COS",
+      "category": "shopping",
+      "names": [
+        "cos.com"
+      ]
+    },
+    {
+      "id": "arket",
+      "name": "ARKET",
+      "zh": "ARKET",
+      "zhHant": "ARKET",
+      "category": "shopping",
+      "names": [
+        "arket.com"
+      ]
+    },
+    {
+      "id": "and-other-stories",
+      "name": "& Other Stories",
+      "zh": "& Other Stories",
+      "zhHant": "& Other Stories",
+      "category": "shopping",
+      "names": [
+        "stories.com"
+      ]
+    }
+  ]
+}

@@ -244,6 +244,100 @@
       "names": [
         "weread.qq.com"
       ]
+    },
+    {
+      "id": "tencent-charity",
+      "name": "Tencent Charity",
+      "zh": "腾讯公益",
+      "zhHant": "騰訊公益",
+      "category": "lifestyle",
+      "names": [
+        "gongyi.qq.com"
+      ]
+    },
+    {
+      "id": "qidian",
+      "name": "China Literature",
+      "zh": "阅文集团",
+      "zhHant": "閲文集團",
+      "category": "shopping",
+      "names": [
+        "qidian.com",
+        "yuewen.com"
+      ]
+    },
+    {
+      "id": "joox",
+      "name": "JOOX",
+      "zh": "JOOX",
+      "zhHant": "JOOX",
+      "category": "music",
+      "names": [
+        "joox.com"
+      ]
+    },
+    {
+      "id": "tencent-docs",
+      "name": "Tencent Docs",
+      "zh": "腾讯文档",
+      "zhHant": "騰訊文檔",
+      "category": "productivity",
+      "names": [
+        "docs.qq.com"
+      ]
+    },
+    {
+      "id": "tencent-meeting",
+      "name": "Tencent Meeting",
+      "zh": "腾讯会议",
+      "zhHant": "騰訊會議",
+      "category": "productivity",
+      "names": [
+        "meeting.tencent.com",
+        "voovmeeting.com"
+      ]
+    },
+    {
+      "id": "wecom",
+      "name": "WeCom",
+      "zh": "企业微信",
+      "zhHant": "企業微信",
+      "category": "productivity",
+      "names": [
+        "work.weixin.qq.com",
+        "wecom.work"
+      ]
+    },
+    {
+      "id": "coding-net",
+      "name": "CODING",
+      "zh": "CODING",
+      "zhHant": "CODING",
+      "category": "developer",
+      "names": [
+        "coding.net"
+      ]
+    },
+    {
+      "id": "dnspod",
+      "name": "DNSPod",
+      "zh": "DNSPod",
+      "zhHant": "DNSPod",
+      "category": "cloud",
+      "names": [
+        "dnspod.cn",
+        "dnspod.com"
+      ]
+    },
+    {
+      "id": "yuanbao",
+      "name": "Yuanbao",
+      "zh": "腾讯元宝",
+      "zhHant": "騰訊元寶",
+      "category": "ai",
+      "names": [
+        "yuanbao.tencent.com"
+      ]
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "owner": {
+    "id": "geely",
+    "name": "Geely",
+    "zh": "吉利",
+    "zhHant": "吉利"
+  },
+  "services": [
+    {
+      "id": "volvo-cars",
+      "name": "Volvo Cars",
+      "zh": "沃尔沃汽车",
+      "zhHant": "富豪汽車",
+      "category": "lifestyle",
+      "names": [
+        "volvocars.com",
+        "volvocars.com.cn"
+      ]
+    },
+    {
+      "id": "polestar",
+      "name": "Polestar",
+      "zh": "极星",
+      "zhHant": "極星",
+      "category": "lifestyle",
+      "names": [
+        "polestar.com",
+        "polestar.cn"
+      ]
+    },
+    {
+      "id": "geely",
+      "name": "Geely",
+      "zh": "吉利汽车",
+      "zhHant": "吉利汽車",
+      "category": "lifestyle",
+      "names": [
+        "geely.com"
+      ]
+    },
+    {
+      "id": "lynk-co",
+      "name": "Lynk & Co",
+      "zh": "领克",
+      "zhHant": "領克",
+      "category": "lifestyle",
+      "names": [
+        "lynkco.com",
+        "lynkco.com.cn"
+      ]
+    }
+  ]
+}

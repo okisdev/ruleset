@@ -1,0 +1,156 @@
+{
+  "owner": {
+    "id": "marriott",
+    "name": "Marriott",
+    "zh": "万豪",
+    "zhHant": "萬豪"
+  },
+  "services": [
+    {
+      "id": "marriott",
+      "name": "Marriott",
+      "zh": "万豪",
+      "zhHant": "萬豪",
+      "category": "lifestyle",
+      "names": [
+        "marriott.com",
+        "marriott.com.cn"
+      ]
+    },
+    {
+      "id": "ritz-carlton",
+      "name": "The Ritz-Carlton",
+      "zh": "丽思卡尔顿酒店",
+      "zhHant": "麗思卡爾頓酒店",
+      "category": "lifestyle",
+      "names": [
+        "ritzcarlton.com"
+      ]
+    },
+    {
+      "id": "st-regis",
+      "name": "St. Regis",
+      "zh": "瑞吉酒店",
+      "zhHant": "瑞吉酒店",
+      "category": "lifestyle",
+      "names": [
+        "stregis.com"
+      ]
+    },
+    {
+      "id": "edition-hotels",
+      "name": "EDITION Hotels",
+      "zh": "艾迪逊酒店",
+      "zhHant": "艾迪遜酒店",
+      "category": "lifestyle",
+      "names": [
+        "editionhotels.com"
+      ]
+    },
+    {
+      "id": "w-hotels",
+      "name": "W Hotels",
+      "zh": "W 酒店",
+      "zhHant": "W 酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "jw-marriott",
+      "name": "JW Marriott",
+      "zh": "JW 万豪酒店",
+      "zhHant": "JW 萬豪酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "sheraton",
+      "name": "Sheraton",
+      "zh": "喜来登酒店",
+      "zhHant": "喜來登酒店",
+      "category": "lifestyle",
+      "names": [
+        "sheraton.com"
+      ]
+    },
+    {
+      "id": "westin",
+      "name": "Westin",
+      "zh": "威斯汀酒店",
+      "zhHant": "威斯汀酒店",
+      "category": "lifestyle",
+      "names": [
+        "westin.com"
+      ]
+    },
+    {
+      "id": "le-meridien",
+      "name": "Le Méridien",
+      "zh": "艾美酒店",
+      "zhHant": "艾美酒店",
+      "category": "lifestyle",
+      "names": [
+        "lemeridien.com"
+      ]
+    },
+    {
+      "id": "renaissance-hotels",
+      "name": "Renaissance Hotels",
+      "zh": "万丽酒店",
+      "zhHant": "萬麗酒店",
+      "category": "lifestyle",
+      "names": [
+        "renaissancehotels.com"
+      ]
+    },
+    {
+      "id": "courtyard",
+      "name": "Courtyard by Marriott",
+      "zh": "万怡酒店",
+      "zhHant": "萬怡酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "fairfield",
+      "name": "Fairfield by Marriott",
+      "zh": "万枫酒店",
+      "zhHant": "萬楓酒店",
+      "category": "lifestyle"
+    },
+    {
+      "id": "aloft",
+      "name": "Aloft Hotels",
+      "zh": "雅乐轩酒店",
+      "zhHant": "雅樂軒酒店",
+      "category": "lifestyle",
+      "names": [
+        "alofthotels.com"
+      ]
+    },
+    {
+      "id": "moxy",
+      "name": "Moxy Hotels",
+      "zh": "Moxy 酒店",
+      "zhHant": "Moxy 酒店",
+      "category": "lifestyle",
+      "names": [
+        "moxyhotels.com"
+      ]
+    },
+    {
+      "id": "residence-inn",
+      "name": "Residence Inn",
+      "zh": "Residence Inn",
+      "zhHant": "Residence Inn",
+      "category": "lifestyle"
+    },
+    {
+      "id": "bulgari-hotels",
+      "name": "Bulgari Hotels",
+      "zh": "宝格丽酒店",
+      "zhHant": "寶格麗酒店",
+      "category": "lifestyle",
+      "names": [
+        "bulgarihotels.com"
+      ]
+    }
+  ]
+}
