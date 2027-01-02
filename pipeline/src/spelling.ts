@@ -20,12 +20,23 @@ const syllables = /[\p{Script=Hira}\p{Script=Kana}\p{Script=Hang}]/u;
 export const simplified = Converter({ from: 't', to: 'cn' });
 const traditional = Converter({ from: 'cn', to: 't' });
 const japanese = Converter({ from: 't', to: 'jp' });
+/** The characters of Shift JIS, which Japanese is written with. */
+const kanji = new Set(
+  Array.from({ length: 0xfc - 0x80 }, (_, at) => 0x81 + at).flatMap((lead) =>
+    Array.from(
+      new TextDecoder('shift_jis').decode(
+        Uint8Array.from({ length: 2 * (0xfc - 0x3f) }, (_, at) => (at % 2 ? 0x40 + (at >> 1) : lead)),
+      ),
+    ),
+  ),
+);
+const han = /\p{Script=Han}/gu;
 /** Han characters are in the language of the place, unless they have a form that it does not write. */
 function hanOf(text: string, own: string) {
   if (own.startsWith('zh')) return own;
+  if (own === 'ja' && text.match(han)!.every((letter) => kanji.has(letter))) return own;
   const whole = traditional(text);
   const isJapanese = japanese(whole) === text;
-  if (own === 'ja' && isJapanese) return own;
   if (simplified(text) === text) return 'zh-Hans';
   return isJapanese && whole !== text ? 'ja' : 'zh-Hant';
 }

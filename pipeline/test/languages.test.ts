@@ -133,7 +133,12 @@ test('the columns of a source become names, without a Chinese one that is not Ch
     ja: 'パーク',
   });
   assert.deepEqual(namesOf({ name: '東京' }, 'jp'), { ja: '東京' });
+  for (const name of ['岩出店', '大庄店', '株式会社岩手銀行', '野村證券株式会社'])
+    assert.deepEqual(namesOf({ name }, 'jp'), { ja: name });
   assert.deepEqual(namesOf({ name: '东京' }, 'jp'), { 'zh-Hans': '东京' });
+  assert.deepEqual(namesOf({ name: '合作金庫商業銀行股份有限公司' }, 'jp'), {
+    'zh-Hant': '合作金庫商業銀行股份有限公司',
+  });
   assert.deepEqual(namesOf({}), {});
 });
 

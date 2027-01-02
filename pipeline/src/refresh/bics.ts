@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { download, downloadTo } from '../download.ts';
 import type { Institution } from '../formats.ts';
-import { type Columns, namesOf } from '../spelling.ts';
+import { languageOf, type Columns, namesOf } from '../spelling.ts';
 import { data } from '../paths.ts';
 import { noticeOf } from '../subjects/bics.ts';
 import type { Institutions } from '../subjects/subject.ts';
@@ -84,9 +84,12 @@ export function tableOf(rows: { lei: string; bic: string }[], entities: Map<stri
     const { lei, name, local } = candidates[0];
     const region = code.slice(4, 6).toLowerCase();
     if (!territories.has(region)) territories.set(region, new Map());
-    territories
-      .get(region)!
-      .set(code, { names: { ...namesOf({ name }, region), ...namesOf({ name: local }, region) }, lei });
+    /* A Greek name with more Latin letters than Greek ones is still the one of the place. */
+    const own = local && languageOf(local, region) === 'en' ? { local } : {};
+    territories.get(region)!.set(code, {
+      names: { ...namesOf({ name, ...own }, region), ...(own.local ? {} : namesOf({ name: local }, region)) },
+      lei,
+    });
   }
   return territories;
 }

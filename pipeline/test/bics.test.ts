@@ -48,3 +48,9 @@ test('branches join their institution, and the main holder of a shared code name
     '{\n  "BANKHKHH": {"names":{"en":"Example Bank","zh-Hant":"例行"},"lei":"A"}\n}\n',
   );
 });
+
+test('a local name with more Latin letters than its own keeps the English one beside it', () => {
+  const [name, local] = ['Optima bank S.A.', 'ΤΡΑΠΕΖΑ OPTIMA BANK A.E.'];
+  const territories = tableOf([{ lei: 'A', bic: 'IBOGGRAAXXX' }], new Map([['A', { name, local }]]));
+  assert.deepEqual(territories.get('gr')!.get('IBOGGRAA')!.names, { en: name, el: local });
+});

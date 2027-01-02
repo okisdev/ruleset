@@ -20,7 +20,7 @@ An `icon` is a path relative to the base URL. A path ending in `.mono.svg` is a 
 {"names": {"en": "Ochanomizu Station", "zh-Hans": "御茶之水站", "zh-Hant": "御茶之水站", "ja": "御茶ノ水駅"}, "local": ["ja"]}
 ```
 
-`local` lists the languages of the signs there, the main one first. It is absent where they are in English alone. Show the name in the language of the reader first, then the English one, then the first one of `local`. Show the name in `local` beside it, because that is what the signs say.
+`local` lists the languages of the signs there, the main one first. It is absent where they are in English alone. Show the name in the language of the reader first. Without one, show a reader of Chinese the name in the other script, and a reader of Chinese or Japanese a name of `local` that is all in Han characters. Then comes the English one, then the first one of `local`. Show the name in `local` beside it, because that is what the signs say.
 
 `statements` holds regular expressions for how bank and card statements write the brand. Match each with the `i` and `u` flags against the merchant on the statement. When none matches, compare the merchant with the names and aliases.
 

@@ -108,7 +108,7 @@ for shape in shapes('stations','f6d745bfd3f23af5656f58cbc1cd264e8185f61ec38ac786
 # OSM stop nodes 3020042903, 3020042901 and 3020042896 postdate the station layer.
 locations.update(DT36=(103.9649822,1.3290839),DT37=(103.957239,1.3204088),TE30=(103.9493693,1.3167837))
 existing=json.loads((root/'data/generated/stations/sg.json').read_bytes())
-directory={label(s['name']):'sg-'+key for key,s in existing.items() if s.get('name')}
+directory={label(s['names']['en']):'sg-'+key for key,s in existing.items()}
 ids={}
 for combined in trains['stations']:
     codes=combined.split('-')
