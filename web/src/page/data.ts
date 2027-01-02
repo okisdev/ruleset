@@ -11,24 +11,24 @@ const lists = import.meta.glob<PageNames>('../../../dist/page/names/*.json', { i
 const store = directoryStore(readDirectory, (tag) => lists[`../../../dist/page/names/${tag}.json`]);
 
 export const addLanguage = store.add;
+export const hasLanguage = store.has;
 export const useDirectory = () => useSyncExternalStore(store.subscribe, store.now);
 
-const letters: [script: RegExp, tags: string[]][] = [
-  [/\p{Script=Han}/u, ['zh-Hans', 'zh-Hant', 'ja']],
-  [/[\p{Script=Hiragana}\p{Script=Katakana}]/u, ['ja', 'ja-Hira']],
-  [/\p{Script=Hangul}/u, ['ko']],
-];
-/**
- * Loads the names in the letters of a text that the page does not have yet. One language of a script that finds something
- * is enough, so a reader of Chinese loads no Japanese names for a search in Chinese.
- */
+/** The languages of the names in the letters of a text. Chinese names in one script lack what the other one writes. */
+const chinese = ['zh-Hans', 'zh-Hant'];
+function languagesOf(text: string, found: boolean) {
+  const has = (script: string) => new RegExp(`\\p{Script=${script}}`, 'u').test(text);
+  return [
+    ...(has('Han') && !(found && store.has('ja')) ? chinese : []),
+    ...(has('Han') && !found ? ['ja'] : []),
+    ...(has('Hira') || has('Kana') ? ['ja', 'ja-Hira'] : []),
+    ...(has('Hang') ? ['ko'] : []),
+  ];
+}
+/** Loads the names in the letters of a text that the page does not have yet. Chinese and Japanese stand in for each other once something is found. */
 export function useNamesIn(text: string, found: boolean) {
   useDirectory();
-  const lacking = letters
-    .filter(([script, tags]) => script.test(text) && !(found && tags.some(store.has)))
-    .flatMap(([, tags]) => tags)
-    .filter(store.lacks)
-    .join(' ');
+  const lacking = [...new Set(languagesOf(text, found))].filter(store.lacks).join(' ');
   const [failed, setFailed] = useState<string>();
   /* A text that is typed again asks again. */
   useEffect(() => setFailed(undefined), [text]);

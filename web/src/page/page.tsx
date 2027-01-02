@@ -1,4 +1,4 @@
-import { titleOf } from 'atlas-pipeline/languages';
+import { languageFor, titleOf } from 'atlas-pipeline/languages';
 import type { Viewport } from 'atlas-pipeline/formats';
 import { IconButton } from '@mokiea/react/button';
 import { DatabaseIcon, LanguagesIcon, NetworkIcon, SearchIcon, XIcon } from '@mokiea/react/icon';
@@ -9,7 +9,7 @@ import { readAddress } from '../lookup/address.ts';
 import type { Hit } from '../search/hit.ts';
 import { isQuery } from '../search/text.ts';
 import { Address, locate, readHolder, useAsked } from './address.tsx';
-import { useDirectory } from './data.ts';
+import { hasLanguage, useDirectory } from './data.ts';
 import { networksAt, operators, territoryOf } from './directory.ts';
 import { Contacts, Files } from './files.tsx';
 import { useFound } from './find.ts';
@@ -489,6 +489,7 @@ export function Page() {
         onRegion={setRegion}
         onArea={({ region, id }) => visit({ place: region, area: id })}
         cities={directory?.cities}
+        named={hasLanguage(languageFor(words.tag))}
         onCity={({ region, id }) => visit({ place: region, city: id })}
         points={transport.active ? transport.pins : drawn}
         onViewport={(next) =>

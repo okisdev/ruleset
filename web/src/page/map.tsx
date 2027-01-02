@@ -94,6 +94,8 @@ interface WorldMapProps {
   onArea: (area: Area) => void;
   onRegion: (region?: string) => void;
   cities?: PageCity[];
+  /** The names in the language of the reader are there, which can come after the places. */
+  named?: boolean;
   onCity: (city: PageCity) => void;
   points: MapPoint[];
   onPoint: (point: MapPoint) => void;
@@ -167,6 +169,7 @@ export default function WorldMap({
   onArea,
   onRegion,
   cities = noCities,
+  named,
   onCity,
   points,
   onPoint,
@@ -523,10 +526,10 @@ export default function WorldMap({
 
   useEffect(() => {
     if (ready) void map?.getSource<GeoJSONSource>('airports')?.setData(airportsOf(airports, words));
-  }, [map, ready, airports, words]);
+  }, [map, ready, airports, named, words]);
   useEffect(() => {
     if (ready) void map?.getSource<GeoJSONSource>('cities')?.setData(citiesOf(cities, words));
-  }, [map, ready, cities, words]);
+  }, [map, ready, cities, named, words]);
   useEffect(() => {
     if (ready) void map!.getSource<GeoJSONSource>('places')?.setData(pointsOf(totals, counted, words));
   }, [map, ready, totals, counted, words]);
