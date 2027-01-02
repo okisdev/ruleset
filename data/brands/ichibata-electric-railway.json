@@ -1,0 +1,14 @@
+{
+  "name": "Ichibata Electric Railway",
+  "zh": "一畑电车",
+  "zhHant": "一畑電車",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "ichibata.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

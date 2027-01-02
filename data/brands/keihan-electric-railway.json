@@ -1,0 +1,14 @@
+{
+  "name": "Keihan Electric Railway",
+  "zh": "京阪电气铁道",
+  "zhHant": "京阪電氣鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "keihan.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

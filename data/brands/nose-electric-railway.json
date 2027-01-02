@@ -1,0 +1,14 @@
+{
+  "name": "Nose Electric Railway",
+  "zh": "能势电铁",
+  "zhHant": "能勢電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "noseden.hankyu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

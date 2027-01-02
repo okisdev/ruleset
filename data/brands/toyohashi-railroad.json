@@ -1,0 +1,14 @@
+{
+  "name": "Toyohashi Railroad",
+  "zh": "丰桥铁道",
+  "zhHant": "豐橋鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "toyotetsu.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

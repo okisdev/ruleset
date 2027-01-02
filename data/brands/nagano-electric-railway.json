@@ -1,0 +1,14 @@
+{
+  "name": "Nagano Electric Railway",
+  "zh": "长野电铁",
+  "zhHant": "長野電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "nagaden-net.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

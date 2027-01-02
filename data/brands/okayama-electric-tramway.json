@@ -1,0 +1,14 @@
+{
+  "name": "Okayama Electric Tramway",
+  "zh": "冈山电气轨道",
+  "zhHant": "岡山電氣軌道",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的电车",
+  "domains": [
+    "okayama-kido.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

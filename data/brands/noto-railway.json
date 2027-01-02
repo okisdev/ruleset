@@ -1,0 +1,14 @@
+{
+  "name": "Noto Railway",
+  "zh": "能登铁道",
+  "zhHant": "能登鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "nototetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Kanto Railway",
+  "zh": "关东铁道",
+  "zhHant": "關東鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "kantetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

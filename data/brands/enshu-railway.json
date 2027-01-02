@@ -1,0 +1,14 @@
+{
+  "name": "Enshu Railway",
+  "zh": "远州铁道",
+  "zhHant": "遠州鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "entetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

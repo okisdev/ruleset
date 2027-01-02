@@ -1,0 +1,14 @@
+{
+  "name": "Ryutetsu",
+  "zh": "流铁",
+  "zhHant": "流鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "ryutetsu.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

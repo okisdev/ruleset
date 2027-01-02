@@ -1,0 +1,14 @@
+{
+  "name": "Alpico Kotsu",
+  "zh": "ALPICO交通",
+  "zhHant": "ALPICO交通",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "alpico.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

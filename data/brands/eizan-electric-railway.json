@@ -1,0 +1,14 @@
+{
+  "name": "Eizan Electric Railway",
+  "zh": "叡山电铁",
+  "zhHant": "叡山電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "eizandensha.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Rinkai Line",
+  "zh": "临海线",
+  "zhHant": "臨海線",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "twr.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

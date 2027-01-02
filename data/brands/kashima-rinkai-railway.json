@@ -1,0 +1,14 @@
+{
+  "name": "Kashima Rinkai Railway",
+  "zh": "鹿岛临海铁道",
+  "zhHant": "鹿島臨海鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "rintetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

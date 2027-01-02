@@ -1,0 +1,14 @@
+{
+  "name": "Seibu Railway",
+  "zh": "西武铁道",
+  "zhHant": "西武鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "seiburailway.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Kitakyushu Monorail",
+  "zh": "北九州单轨电车",
+  "zhHant": "北九州單軌電車",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的新交通",
+  "domains": [
+    "kitakyushu-monorail.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

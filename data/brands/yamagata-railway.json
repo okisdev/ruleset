@@ -1,0 +1,14 @@
+{
+  "name": "Yamagata Railway",
+  "zh": "山形铁道",
+  "zhHant": "山形鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "flower-liner.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

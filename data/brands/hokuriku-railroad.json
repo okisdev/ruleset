@@ -1,0 +1,14 @@
+{
+  "name": "Hokuriku Railroad",
+  "zh": "北陆铁道",
+  "zhHant": "北陸鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "hokutetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Fukushima Transportation",
+  "zh": "福岛交通",
+  "zhHant": "福島交通",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "fukushima-koutu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Sanyo Electric Railway",
+  "zh": "山阳电气铁道",
+  "zhHant": "山陽電氣鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "sanyo-railway.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

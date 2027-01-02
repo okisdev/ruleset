@@ -1,0 +1,14 @@
+{
+  "name": "Sotetsu",
+  "zh": "相模铁道",
+  "zhHant": "相模鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "sotetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

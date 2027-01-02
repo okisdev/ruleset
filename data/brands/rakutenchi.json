@@ -1,0 +1,14 @@
+{
+  "name": "Rakutenchi",
+  "zh": "乐天地",
+  "zhHant": "樂天地",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "日本的缆车",
+  "domains": [
+    "rakutenchi.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

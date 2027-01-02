@@ -1,0 +1,14 @@
+{
+  "name": "Tarumi Railway",
+  "zh": "樽见铁道",
+  "zhHant": "樽見鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "tarumi-railway.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

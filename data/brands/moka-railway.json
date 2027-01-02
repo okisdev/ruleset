@@ -1,0 +1,14 @@
+{
+  "name": "Moka Railway",
+  "zh": "真冈铁道",
+  "zhHant": "真岡鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "moka-railway.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

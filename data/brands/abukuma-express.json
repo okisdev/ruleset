@@ -1,0 +1,14 @@
+{
+  "name": "Abukuma Express",
+  "zh": "阿武隈急行",
+  "zhHant": "阿武隈急行",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "abukyu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

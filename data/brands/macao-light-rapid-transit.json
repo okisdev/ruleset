@@ -1,0 +1,14 @@
+{
+  "name": "Macao Light Rapid Transit",
+  "zh": "澳门轻轨",
+  "zhHant": "澳門輕軌",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "澳门的轻轨",
+  "domains": [
+    "mlm.com.mo"
+  ],
+  "regions": [
+    "mo"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Yokohama Seaside Line",
+  "zh": "横滨海岸线",
+  "zhHant": "橫濱海岸線",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的新交通",
+  "domains": [
+    "seasideline.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

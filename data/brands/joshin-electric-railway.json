@@ -1,0 +1,14 @@
+{
+  "name": "Joshin Electric Railway",
+  "zh": "上信电铁",
+  "zhHant": "上信電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "joshin-dentetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

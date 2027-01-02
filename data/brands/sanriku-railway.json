@@ -1,0 +1,14 @@
+{
+  "name": "Sanriku Railway",
+  "zh": "三陆铁道",
+  "zhHant": "三陸鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "sanrikutetsudou.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

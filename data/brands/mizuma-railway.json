@@ -1,0 +1,14 @@
+{
+  "name": "Mizuma Railway",
+  "zh": "水间铁道",
+  "zhHant": "水間鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "suitetsu.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

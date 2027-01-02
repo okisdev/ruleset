@@ -1,0 +1,14 @@
+{
+  "name": "Keio",
+  "zh": "京王电铁",
+  "zhHant": "京王電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "keio.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

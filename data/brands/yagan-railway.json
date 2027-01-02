@@ -1,0 +1,14 @@
+{
+  "name": "Yagan Railway",
+  "zh": "野岩铁道",
+  "zhHant": "野岩鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "yagan.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

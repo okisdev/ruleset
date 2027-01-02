@@ -1,0 +1,14 @@
+{
+  "name": "Hokuetsu Express",
+  "zh": "北越急行",
+  "zhHant": "北越急行",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "hokuhoku.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Akechi Railway",
+  "zh": "明知铁道",
+  "zhHant": "明知鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "aketetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

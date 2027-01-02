@@ -1,0 +1,14 @@
+{
+  "name": "Aoimori Railway",
+  "zh": "青森铁道",
+  "zhHant": "青森鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "aoimorirailway.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

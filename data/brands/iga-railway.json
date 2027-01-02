@@ -1,0 +1,14 @@
+{
+  "name": "Iga Railway",
+  "zh": "伊贺铁道",
+  "zhHant": "伊賀鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "igatetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

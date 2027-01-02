@@ -1,0 +1,14 @@
+{
+  "name": "Echizen Railway",
+  "zh": "越前铁道",
+  "zhHant": "越前鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "echizen-tetudo.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

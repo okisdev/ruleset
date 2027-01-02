@@ -1,0 +1,14 @@
+{
+  "name": "Sangi Railway",
+  "zh": "三岐铁道",
+  "zhHant": "三岐鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "sangirail.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

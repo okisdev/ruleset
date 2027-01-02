@@ -1,0 +1,14 @@
+{
+  "name": "Shanghai Maglev",
+  "zh": "上海磁浮",
+  "zhHant": "上海磁浮",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "磁浮列车",
+  "domains": [
+    "smtdc.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

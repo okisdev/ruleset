@@ -1,0 +1,14 @@
+{
+  "name": "AREX",
+  "zh": "韩国机场铁路",
+  "zhHant": "韓國機場鐵路",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "机场铁路",
+  "domains": [
+    "arex.or.kr"
+  ],
+  "regions": [
+    "kr"
+  ]
+}

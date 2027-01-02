@@ -1,0 +1,14 @@
+{
+  "name": "Tower Transit",
+  "zh": "Tower Transit",
+  "zhHant": "Tower Transit",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "新加坡的巴士",
+  "domains": [
+    "towertransit.sg"
+  ],
+  "regions": [
+    "sg"
+  ]
+}

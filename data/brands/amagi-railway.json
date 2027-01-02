@@ -1,0 +1,14 @@
+{
+  "name": "Amagi Railway",
+  "zh": "甘木铁道",
+  "zhHant": "甘木鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "amatetsu.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Wakasa Railway",
+  "zh": "若樱铁道",
+  "zhHant": "若櫻鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "wakatetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Isumi Railway",
+  "zh": "夷隅铁道",
+  "zhHant": "夷隅鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "isumirail.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

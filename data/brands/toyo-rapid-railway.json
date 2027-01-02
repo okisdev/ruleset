@@ -1,0 +1,14 @@
+{
+  "name": "Toyo Rapid Railway",
+  "zh": "东叶高速铁道",
+  "zhHant": "東葉高速鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "toyokosoku.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

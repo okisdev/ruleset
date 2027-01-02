@@ -1,0 +1,14 @@
+{
+  "name": "Ise Railway",
+  "zh": "伊势铁道",
+  "zhHant": "伊勢鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "isetetu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

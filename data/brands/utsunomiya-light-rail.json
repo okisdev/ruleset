@@ -1,0 +1,14 @@
+{
+  "name": "Utsunomiya Light Rail",
+  "zh": "宇都宫轻轨",
+  "zhHant": "宇都宮輕軌",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的电车",
+  "domains": [
+    "miyarail.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}
