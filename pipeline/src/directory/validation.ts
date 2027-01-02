@@ -23,7 +23,7 @@ const isLanguage = (tag: string) => /^[a-z]{2,3}(-[A-Z][a-z]{3})?$/.test(tag);
 export function namesError(names: Names | undefined) {
   if (typeof names !== 'object' || names === null || !Object.values(names).length) return 'needs names';
   const wrong = Object.keys(names).find((tag) => !isLanguage(tag) || !isText(names[tag]));
-  if (wrong !== undefined) return `names: ${wrong} is a language with one line of text`;
+  if (wrong !== undefined) return `the name under ${wrong} needs a tag of a language and one line of text`;
   return undefined;
 }
 /** Chinese has a name in both scripts or none, and one that only repeats the English name is left out. */

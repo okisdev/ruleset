@@ -433,13 +433,13 @@ test('catalog separates Viu and ViuTV under PCCW and leaves multi-market service
   const { owners, services } = json(join(dist, 'catalog/services.json'));
   assert.deepEqual(
     owners.find(({ id }) => id === 'pccw'),
-    { id: 'pccw', name: 'PCCW', zh: '电讯盈科' },
+    { id: 'pccw', names: { en: 'PCCW', 'zh-Hans': '电讯盈科', 'zh-Hant': '電訊盈科' } },
   );
   assert.deepEqual(
     services.find(({ id }) => id === 'viu'),
     {
       id: 'viu',
-      name: 'Viu',
+      names: { en: 'Viu' },
       icon: 'icons/viu.png',
       owner: 'pccw',
       category: 'video',
@@ -450,7 +450,7 @@ test('catalog separates Viu and ViuTV under PCCW and leaves multi-market service
     services.find(({ id }) => id === 'viutv'),
     {
       id: 'viutv',
-      name: 'ViuTV',
+      names: { en: 'ViuTV' },
       icon: 'icons/viutv.png',
       owner: 'pccw',
       category: 'video',
@@ -463,7 +463,7 @@ test('catalog separates Viu and ViuTV under PCCW and leaves multi-market service
     services.find(({ id }) => id === 'hbo-max'),
     {
       id: 'hbo-max',
-      name: 'HBO Max',
+      names: { en: 'HBO Max' },
       icon: 'icons/hbo-max.png',
       category: 'video',
       domains: ['hbo.com', 'hbogo.com', 'hbomax.com', 'hbonow.com', 'max.com', 'warnermediacdn.com'],
@@ -559,17 +559,17 @@ function regionFixture() {
   ];
   function build() {
     const files = { ...empty(), 'routing/lists.json': lists };
-    for (const { id, name, category, names = [], ...service } of services) {
+    for (const { id, name, category, hosts = [], ...service } of services) {
       const rules = [service.routes ?? [], ...Object.values(service.lists ?? {})]
         .flat()
         .flatMap((block) => block.rules ?? block);
       const domains = [
         ...new Set([
-          ...names,
+          ...hosts,
           ...rules.filter((rule) => /^DOMAIN(-SUFFIX)?,/.test(rule)).map((rule) => rule.split(',')[1]),
         ]),
       ];
-      files[`brands/${id}.json`] = { name, zh: name, zhHant: name, category, ...(domains.length ? { domains } : {}) };
+      files[`brands/${id}.json`] = { names: { en: name }, category, ...(domains.length ? { domains } : {}) };
       files[`routing/services/${id}.json`] = service;
     }
     return buildArtifacts(load(files)) as Map<string, any>;
@@ -636,20 +636,27 @@ test('regional routes expand in place for both clients and publish service ident
     ]);
   }
   const catalog = JSON.parse(files.get('catalog/services.json'));
-  assert.deepEqual(catalog.subcategories, [{ id: 'bank', name: 'Banks', zh: '银行' }]);
+  assert.deepEqual(catalog.subcategories, [{ id: 'bank', names: { en: 'Banks', 'zh-Hans': '银行' } }]);
   assert.deepEqual(catalog.services, [
     {
       id: 'branch',
-      name: 'Branch',
+      names: { en: 'Branch' },
       category: 'finance',
       subcategory: 'bank',
       region: 'hk',
       domains: ['login.bank.example'],
     },
-    { id: 'local', name: 'Local', category: 'finance', subcategory: 'bank', region: 'hk', domains: ['local.example'] },
+    {
+      id: 'local',
+      names: { en: 'Local' },
+      category: 'finance',
+      subcategory: 'bank',
+      region: 'hk',
+      domains: ['local.example'],
+    },
     {
       id: 'parent',
-      name: 'Parent',
+      names: { en: 'Parent' },
       category: 'finance',
       subcategory: 'bank',
       region: 'cn',
@@ -673,14 +680,14 @@ test('independent regions use code order and a second subcategory expands from d
   assert.equal(manifest.at(-1).title, 'Payments in FI');
   assert.deepEqual(JSON.parse(files.get('catalog/services.json')).subcategories.at(-1), {
     id: 'card-payment',
-    name: 'Payments',
+    names: { en: 'Payments' },
   });
 });
 
 test('a service with a subcategory must supply routes', () => {
   const { services, build } = regionFixture();
   delete services[1].routes;
-  services[1].names = ['branch.example'];
+  services[1].hosts = ['branch.example'];
   assert.throws(build, /service branch: subcategory requires routes/);
 });
 
@@ -730,7 +737,7 @@ for (const [broader, narrower] of [
   test(`${narrower} precedes ${broader}`, () => {
     const { services, build } = regionFixture();
     services[0].routes = [broader];
-    Object.assign(services[1], { routes: [narrower], names: ['branch.example'] });
+    Object.assign(services[1], { routes: [narrower], hosts: ['branch.example'] });
     const { lists } = JSON.parse(build().get('manifest.json'));
     assert.deepEqual(
       lists.slice(1, 4).map(({ path }) => path),
@@ -805,7 +812,7 @@ for (const [field, value] of [
 ] as [string, unknown][]) {
   test(`a service cannot supply ${field} without a subcategory`, () => {
     const { services, build } = regionFixture();
-    services[1] = { id: 'branch', name: 'Branch', category: 'finance', names: ['branch.example'], [field]: value };
+    services[1] = { id: 'branch', name: 'Branch', category: 'finance', hosts: ['branch.example'], [field]: value };
     const requirement = field === 'routes' ? 'require' : 'requires';
     assert.throws(build, new RegExp(`service branch: ${field} ${requirement} a subcategory`));
   });

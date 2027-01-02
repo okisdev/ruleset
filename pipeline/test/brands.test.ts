@@ -16,7 +16,7 @@ before(() => {
 
 test('the service catalog keeps its shape and lists only services with a domain', () => {
   const { owners, services } = JSON.parse(files.get('catalog/services.json'));
-  const keys = new Set(['id', 'name', 'zh', 'icon', 'owner', 'category', 'subcategory', 'region', 'domains']);
+  const keys = new Set(['id', 'names', 'icon', 'owner', 'category', 'subcategory', 'region', 'domains']);
   for (const service of services) {
     assert.ok(service.domains.length, service.id);
     for (const name of Object.keys(service)) assert.ok(keys.has(name), `${service.id} ${name}`);
@@ -60,14 +60,18 @@ test('card networks keep their brands, evidence and home markets', () => {
   for (const id of ['alipay', 'icbc', 'china-unionpay-merchant-services']) assert.ok(!networks.has(id), id);
 });
 
-test('every brand, owner and type has a name in each language', () => {
+test('every brand, owner and type has an English name, and a Chinese one of its own in both scripts or in none', () => {
   const { brands, owners, types } = JSON.parse(files.get('catalog/brands.json'));
-  for (const { id, name, zh, zhHant } of [...brands, ...owners, ...types]) {
-    assert.ok(name && zh && zhHant, id);
-    assert.doesNotMatch(name, /\p{Script=Han}/u, id);
+  for (const { id, names } of [...brands, ...owners, ...types]) {
+    const { en, 'zh-Hans': simplified, 'zh-Hant': traditional } = names;
+    assert.ok(en, id);
+    assert.doesNotMatch(en, /\p{Script=Han}/u, id);
+    assert.equal(Boolean(simplified), Boolean(traditional), id);
+    assert.ok(simplified !== en || traditional !== en, id);
   }
-  const { name, zh, zhHant } = brands.find(({ id }) => id === 'hsbc-hk');
-  assert.deepEqual([name, zh, zhHant], ['HSBC Hong Kong', '汇丰香港', '滙豐香港']);
+  const namesOf = (brand: string) => brands.find(({ id }) => id === brand).names;
+  assert.deepEqual(namesOf('hsbc-hk'), { en: 'HSBC Hong Kong', 'zh-Hans': '汇丰香港', 'zh-Hant': '滙豐香港' });
+  assert.deepEqual(namesOf('viu'), { en: 'Viu' });
 });
 
 test('a brand borrows an icon only when the shared list says so', () => {
@@ -239,7 +243,7 @@ test('an airport code leads to one airport with a position', () => {
   const { brands } = JSON.parse(files.get('catalog/brands.json'));
   const hongKong = airports.find(({ iata }) => iata === 'HKG');
   assert.deepEqual(
-    [hongKong.icao, hongKong.region, hongKong.zh, hongKong.zhHant, hongKong.brand],
+    [hongKong.icao, hongKong.region, hongKong.names['zh-Hans'], hongKong.names['zh-Hant'], hongKong.brand],
     ['VHHH', 'hk', '香港国际机场', '香港國際機場', 'hkia'],
   );
   assert.equal(hongKong.id, 'hk-hong-kong-international-airport');
@@ -261,7 +265,8 @@ test('a SWIFT code leads to one institution and keeps the notice of its table', 
   assert.match(notice, /^SWIFT © and database rights [A-Z][a-z]+ 20\d\d\. All rights reserved\./);
   assert.equal(new Set(bics.map(({ bic }) => bic)).size, bics.length);
   const hangSeng = bics.find(({ bic }) => bic === 'HASEHKHH');
-  assert.deepEqual([hangSeng.name, hangSeng.local], ['HANG SENG BANK LIMITED', '恒生銀行有限公司']);
+  assert.deepEqual(hangSeng.names, { en: 'HANG SENG BANK LIMITED', 'zh-Hant': '恒生銀行有限公司' });
+  assert.deepEqual(hangSeng.local, ['zh-Hant', 'en']);
 });
 
 test('a bank has its SWIFT codes by territory', () => {

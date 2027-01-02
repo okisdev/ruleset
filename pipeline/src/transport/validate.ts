@@ -33,9 +33,9 @@ const unreadable = /(?![\p{Script=Latin}\p{Script=Han}])\p{L}/u;
 export const titlesError = ({ names }: Partial<Named>) => nameError({ names }) ?? scriptError(names!);
 function scriptError(names: Names) {
   const { en = '', 'zh-Hans': simplified = '', 'zh-Hant': traditional = '' } = names;
-  if (foreign.test(en)) return `has an English name in another script: ${en}`;
+  if (foreign.test(en)) return `the English name is in another script: ${en}`;
   if (unreadable.test(simplified) || unreadable.test(traditional))
-    return `has a Chinese name in another script: ${simplified}`;
+    return `the Chinese name is in another script: ${simplified}`;
 }
 const isColor = (value: unknown) => typeof value === 'string' && /^#[0-9a-f]{6}$/i.test(value);
 const isCode = ({ scheme, value, from, to }: Code) =>
@@ -139,7 +139,7 @@ export function validate(network: Stored, known: Known): string[] {
     places.set(id, place);
     if (!known.identities.has(id) && !known.places.has(id)) fail(`${id} is not in the identity table`);
     const error = titlesError(place);
-    if (error) fail(`${id} ${error}`);
+    if (error) fail(`${id}: ${error}`);
     if (!placeKinds.includes(place.kind)) fail(`${id} has no kind`);
     if (place.status && !statuses.includes(place.status)) fail(`${id} has an unknown status`);
     if (place.position && !inside(manifest.frame, place.position)) fail(`${id} is outside the network`);
@@ -172,7 +172,7 @@ export function validate(network: Stored, known: Known): string[] {
 
   for (const spot of network.spots ?? []) {
     const error = titlesError(spot);
-    if (error) fail(`${spot.id} ${error}`);
+    if (error) fail(`${spot.id}: ${error}`);
   }
 
   const operators = new Set(network.operators.map(({ id }) => id));
@@ -209,7 +209,7 @@ export function validate(network: Stored, known: Known): string[] {
     const { id } = line;
     if (!known.identities.has(id)) fail(`${id} is not in the identity table`);
     const error = titlesError(line);
-    if (error) fail(`${id} ${error}`);
+    if (error) fail(`${id}: ${error}`);
     if (!modes.includes(line.mode)) fail(`${id} has no mode`);
     if (!roles.includes(line.role)) fail(`${id} has no role`);
     if (line.color && !isColor(line.color)) fail(`${id} has no valid color`);
@@ -243,7 +243,7 @@ export function validate(network: Stored, known: Known): string[] {
       seen.add(pattern.id);
       if (pattern.lines.some((line) => lines.get(line)?.role !== 'service')) fail(`${id} is no service`);
       const error = pattern.names && (pairError(pattern.names) ?? scriptError(pattern.names));
-      if (error) fail(`${id} ${error}`);
+      if (error) fail(`${id}: ${error}`);
       if (pattern.trains && !areTrains(pattern.trains)) fail(`${id} has trains that are not valid`);
       if (pattern.calls.length < 2) fail(`${id} has fewer than two calls`);
       for (const [i, call] of pattern.calls.entries()) {
@@ -341,7 +341,7 @@ function manifestErrors(network: Stored, fail: (what: string) => void) {
   const schemes = new Set(network.places.flatMap(({ codes = [] }) => codes.map(({ scheme }) => scheme)));
   for (const { address, schemes: asked, ...names } of manifest.guides ?? []) {
     const wrong = titlesError(names);
-    if (wrong) fail(`has a guide that ${wrong}`);
+    if (wrong) fail(`has a guide without valid names: ${wrong}`);
     if (!asked.length || !asked.every((scheme) => schemes.has(scheme)))
       fail(`has a guide for codes that no place has: ${asked.join(', ')}`);
     for (const url of Object.values(address))
@@ -368,11 +368,11 @@ function timetableErrors(
   for (const [i, calendar] of calendars.entries()) {
     if (!isCalendar(calendar)) fail(`${id} has no valid calendar ${i}`);
     const error = calendar.names && titlesError(calendar);
-    if (error) fail(`the calendar ${i} of ${id} ${error}`);
+    if (error) fail(`the calendar ${i} of ${id}: ${error}`);
   }
   for (const kind of new Set(trips.flatMap(([, , , , , , kind]) => (kind ? [kind] : [])))) {
     const error = timetable.kinds ? titlesError({ names: timetable.kinds[kind] }) : undefined;
-    if (error) fail(`the kind ${kind} of ${id} ${error}`);
+    if (error) fail(`the kind ${kind} of ${id}: ${error}`);
   }
   for (const [i, profile] of profiles.entries())
     if (profile.length % 2 || profile.some((time, at) => !Number.isFinite(time) || (at > 0 && time < profile[at - 1])))

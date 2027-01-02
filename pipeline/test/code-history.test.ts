@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { permits } from '../src/subjects/code-history.ts';
 import { load, sample } from './sample.ts';
+import { called } from './transport-sample.ts';
 
 const id = 'hk-hong-kong-airport';
 const old = {
@@ -56,7 +57,7 @@ test('invalid code periods, holders, sources and overlapping airport dates are r
 test('a former airport is an entry of its own, and its code belongs to the one that has it now', () => {
   const files = sample();
   const { iata: _, icao: __, brand: ___, ...rest } = files['airports/hk.json']['hong-kong-airport'];
-  files['airports/hk.json']['kai-tak-airport'] = { ...rest, status: 'closed', name: 'Kai Tak Airport' };
+  files['airports/hk.json']['kai-tak-airport'] = { ...rest, status: 'closed', ...called('Kai Tak Airport') };
   const before = { ...old, id: 'hk-kai-tak-airport', name: undefined };
   const { assignments, subjects } = load({
     ...files,

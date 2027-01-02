@@ -6,6 +6,7 @@ import test from 'node:test';
 import { observations, saveSchedule, timetable, withWeekdays } from '../src/refresh/flights.ts';
 import { snapshotName, snapshotOf } from '../src/subjects/flights.ts';
 import { load, sample, airline, pngOf } from './sample.ts';
+import { called } from './transport-sample.ts';
 
 const airport = sample()['airports/hk.json']['hong-kong-airport'];
 const subjects = load({
@@ -319,7 +320,7 @@ test('unknown aircraft, impossible offsets, malformed terminals or dates and edi
       /invalid date basis|missing snapshot metadata|missing flight source/,
     );
   }
-  const taipei = { ...airport, iata: undefined, icao: undefined, status: 'closed', name: 'Former Airport' };
+  const taipei = { ...airport, iata: undefined, icao: undefined, status: 'closed', ...called('Former Airport') };
   const holders = (start: string) => ({
     ...base,
     'airports/tw.json': { ...base['airports/tw.json'], 'former-airport': taipei },

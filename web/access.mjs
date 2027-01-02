@@ -96,7 +96,9 @@ function hkStation(point, exits) {
 }
 function entrances(region, rows) {
   const exits =
-    region === 'hk' ? JSON.parse(readFileSync(join(root, 'dist/latest/catalog/transport/hk-transit/exits.json'), 'utf8')) : [];
+    region === 'hk'
+      ? JSON.parse(readFileSync(join(root, 'dist/latest/catalog/transport/hk-transit/exits.json'), 'utf8'))
+      : [];
   const { stations } = JSON.parse(readFileSync(join(root, 'dist/latest/catalog/stations', region + '.json'), 'utf8'));
   const byQid = Map.groupBy(
     stations.filter((s) => s.wikidata),

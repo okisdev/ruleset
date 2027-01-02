@@ -72,7 +72,7 @@ export function loadNumbers(directory: string, carriers: Carrier[], checks: Chec
     const { places, carriers: names, prefixes }: RawNumbers = JSON.parse(readFileSync(join(folder, file), 'utf8'));
     for (const written of [...places, ...names]) {
       const error = pairError(written.names);
-      if (error) fail(`numbers ${code}: ${titleOf(written, 'en')} ${error}`);
+      if (error) fail(`numbers ${code}: ${titleOf(written, 'en')}: ${error}`);
     }
     const listed = Object.entries(prefixes).map(([digits, [place, carrier]]): NumberStart => {
       if (!digits.startsWith(code) || !/^\d+$/.test(digits))

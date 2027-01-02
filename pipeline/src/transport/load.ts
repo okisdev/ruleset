@@ -1,8 +1,8 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { isDeepStrictEqual } from 'node:util';
 import { kilometers } from '../distance.ts';
 import type { Names, Station } from '../formats.ts';
-import { textsOf } from '../languages.ts';
 import { loadIdentities } from './identity.ts';
 import type { Place } from './model.ts';
 import { kept, networkIds, readJson, readNetwork, type Stored } from './store.ts';
@@ -39,7 +39,7 @@ export function sharedErrors(networks: Pick<Stored, 'manifest' | 'places'>[]) {
       const where = `${place.id} in ${other.network} and ${manifest.id}`;
       const [a, b] = [other.place.position, place.position];
       return [
-        ...(textsOf(other.place).join() !== textsOf(place).join() ? [`${where} has two names`] : []),
+        ...(!isDeepStrictEqual(other.place.names, place.names) ? [`${where} has two names`] : []),
         ...(a && b && kilometers(a, b) > 1 ? [`${where} is in two positions`] : []),
       ];
     }),

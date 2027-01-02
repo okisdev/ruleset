@@ -5,13 +5,13 @@ import { beforeEach, test } from 'node:test';
 import type { Draft } from '../src/transport/import.ts';
 import type { Identity } from '../src/transport/identity.ts';
 import type { Stored } from '../src/transport/store.ts';
-import { at, city, fill, knownTo, sandbox, temporary } from './transport-sample.ts';
+import { at, called, city, fill, knownTo, sandbox, temporary } from './transport-sample.ts';
 
 const root = await sandbox();
 const { refreshTransport } = await import('../src/refresh/transport.ts');
 const { lta } = await import('../src/transport/adapters/lta.ts');
 const { Identities } = await import('../src/transport/identity.ts');
-const { accept, rename, resolveDraft, titleOf } = await import('../src/transport/import.ts');
+const { accept, rename, resolveDraft, sourceName } = await import('../src/transport/import.ts');
 const { kept, readNetwork, readRelease } = await import('../src/transport/store.ts');
 const { validate } = await import('../src/transport/validate.ts');
 
@@ -58,13 +58,14 @@ test('a place carries the codes it had before with their last day', () => {
 });
 
 test('an identity keeps the name on the signs, in the language of the network', () => {
-  const titles = { name: 'Park', zh: '公园', zhHant: '公園', local: '公園駅' };
-  assert.equal(titleOf('en', titles), 'Park');
-  assert.equal(titleOf(undefined, titles), 'Park');
-  assert.equal(titleOf('zh-Hans', titles), '公园');
-  assert.equal(titleOf('zh-Hant', titles), '公園');
-  assert.equal(titleOf('ja', titles), '公園駅');
-  assert.equal(titleOf('ja', { ...titles, local: undefined }), 'Park');
+  const { names } = called('Park', '公园', '公園');
+  const park = { names: { ...names, ja: '公園駅' }, local: ['ja'] };
+  assert.equal(sourceName('en', park), 'Park');
+  assert.equal(sourceName(undefined, park), 'Park');
+  assert.equal(sourceName('zh-Hans', park), '公园');
+  assert.equal(sourceName('zh-Hant', park), '公園');
+  assert.equal(sourceName('ja', park), '公園駅');
+  assert.equal(sourceName('ja', { names }), 'Park');
 });
 
 test('only the codes that the manifest trusts tell two entities apart', () => {
@@ -177,7 +178,7 @@ const hand = (): Record<string, any> => ({
     'rail-co': { codes: [{ scheme: 'lta-operator', value: 'RAIL' }] },
     'bus-co': { codes: [{ scheme: 'lta-operator', value: 'BUS' }] },
   },
-  'names.json': { NS: { zh: '南北线', zhHant: '南北線' } },
+  'names.json': { NS: { 'zh-Hans': '南北线', 'zh-Hant': '南北線' } },
   'fares.json': [],
 });
 
@@ -255,7 +256,7 @@ test('a new name of a known stop is reported and needs nobody', async () => {
   const { changes, created } = await refresh(named);
   assert.deepEqual([changes, created], [['sg-stop-10011: name is now  Opp Beta'], 0]);
   const { places } = await readNetwork('sg-mini');
-  assert.equal(places.find(({ id }) => id === 'sg-stop-10011')!.name, 'Opp Beta');
+  assert.deepEqual(places.find(({ id }) => id === 'sg-stop-10011')!.names, { en: 'Opp Beta' });
 });
 
 test('a release that lost a part is refused until a person lets it shrink', async () => {
@@ -272,7 +273,7 @@ test('a network with an error is not stored, accepted or not', async () => {
   const before = contentOf(root);
   const wrong = extract();
   wrong['network.json.gz'].points[10011].name = '公园';
-  await assert.rejects(refresh(wrong, { accept: true }), /sg-stop-10011 has an English name in another script/);
+  await assert.rejects(refresh(wrong, { accept: true }), /sg-stop-10011: zh-Hans and zh-Hant come together/);
   assert.deepEqual(contentOf(root), before);
 });
 
@@ -300,7 +301,7 @@ test('a network kept by hand needs no extract, names no release and downloads no
   const asked = t.mock.method(globalThis, 'fetch', async () => new Response(''));
   const own = join(kept, 'xx-hand');
   const { manifest } = city();
-  const line = { mode: 'ferry', name: 'Ferry', zh: '渡轮', zhHant: '渡輪', operator: 'bus-co', checked: '2027-01-01' };
+  const line = { mode: 'ferry', ...called('Ferry', '渡轮', '渡輪'), operator: 'bus-co', checked: '2027-01-01' };
   fill(own, {
     'network.json': {
       ...manifest,
@@ -315,7 +316,7 @@ test('a network kept by hand needs no extract, names no release and downloads no
     'operators.json': { 'bus-co': {} },
     'lines.json': [{ ...line, id: 'xx-ferry', calls: ['xx-a', 'xx-b'], sources: ['https://example.com/'] }],
     'places.json': Object.fromEntries(
-      ['xx-a', 'xx-b'].map((id, i) => [id, { kind: 'port', name: 'Port', zh: '港', zhHant: '港', position: at(i) }]),
+      ['xx-a', 'xx-b'].map((id, i) => [id, { kind: 'port', ...called('Port', '港'), position: at(i) }]),
     ),
     'links.json': [],
   });
@@ -333,20 +334,21 @@ test('the Singapore extract becomes seconds, calendars from Monday and links in 
   fill(from, extract());
   const { places, lines, patterns, timetables, paths, links, exits } = lta('sg-mini', from);
   const [alpha] = places.filter(({ id }) => id === 'sg-q1');
-  assert.deepEqual([alpha.kind, alpha.zh, alpha.codes!.map(({ value }) => value)], ['station', '甲', ['NS1', 'EW4']]);
+  assert.deepEqual([alpha.kind, alpha.codes!.map(({ value }) => value)], ['station', ['NS1', 'EW4']]);
+  assert.deepEqual([alpha.names, alpha.local], [called('Alpha', '甲').names, undefined]);
   assert.deepEqual(
-    places.filter(({ road }) => road).map(({ id, kind, zh }) => [id, kind, zh]),
+    places.filter(({ road }) => road).map(({ id, kind, names }) => [id, kind, names]),
     [
-      ['10009', 'stop', 'Opp Alpha'],
-      ['10011', 'stop', 'Bef Beta'],
-      ['10019', 'stop', 'Gamma Int'],
+      ['10009', 'stop', { en: 'Opp Alpha' }],
+      ['10011', 'stop', { en: 'Bef Beta' }],
+      ['10019', 'stop', { en: 'Gamma Int' }],
     ],
   );
   assert.deepEqual(
-    lines.map(({ name, zh, sign, color }) => [name, zh, sign, color]),
+    lines.map(({ names, sign, color }) => [names, sign, color]),
     [
-      ['North South Line', '南北线', 'NS', '#d42e12'],
-      ['Bus 10', '10路巴士', '10', undefined],
+      [called('North South Line', '南北线', '南北線').names, 'NS', '#d42e12'],
+      [called('Bus 10', '10路巴士').names, '10', undefined],
     ],
   );
   assert.deepEqual(

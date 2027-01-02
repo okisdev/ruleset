@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import type { Station } from 'atlas-pipeline/formats';
+import { pairError } from '../../pipeline/src/directory/validation.ts';
 import { accessBounds, readAccess, type AccessFile } from '../src/access.ts';
 
 const load = (file: string) => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf8'));
@@ -23,7 +24,8 @@ test('access points stay inside their coverage and link to real stations or airp
       assert.equal(p.source, 'https://www.openstreetmap.org/node/' + p.id.slice(4));
       const [x, y] = p.position;
       assert.ok(x >= west && x <= east && y >= south && y <= north, p.id);
-      for (const value of [p.name, p.zh, p.zhHant]) assert.ok(value.trim());
+      assert.ok(p.names.en);
+      assert.equal(pairError(p.names), undefined, p.id);
       if (p.kind === 'entrance') {
         assert.ok(!p.airport && !p.terminal);
         if (p.station) {

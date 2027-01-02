@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { loadSource } from '../src/load.ts';
 import { kilometers } from '../src/distance.ts';
+import { textsOf } from '../src/languages.ts';
 import { isCalledLike } from '../src/organizations.ts';
 import { data } from '../src/paths.ts';
 import { chineseOf, entryOf, itemOf, kinds, type Known, type Registered } from '../src/refresh/organizations.ts';
@@ -52,7 +53,7 @@ test('a local name is one of the territory, and a host below a domain adds nothi
     { value: 'EU', lang: null, types: ['acronym'] },
   ];
   const { entry } = read({ names, domains: ['example.edu', 'web.example.edu'] }, known())!;
-  assert.equal(entry.local, 'れいだいがく');
+  assert.deepEqual(entry.names, { en: 'Example University', ja: 'れいだいがく' });
   assert.deepEqual(entry.aliases, ['EU']);
   assert.deepEqual(entry.domains, ['example.edu']);
   assert.equal(entry.url, 'https://www.example.edu/');
@@ -60,9 +61,9 @@ test('a local name is one of the territory, and a host below a domain adds nothi
 
 test('each Chinese script comes from the other when only one is known', () => {
   const none = { names: [] };
-  assert.deepEqual(chineseOf(none, { zh: '香港大學' }, 'hk'), { zh: '香港大学', zhHant: '香港大學' });
-  assert.deepEqual(chineseOf(none, { 'zh-hans': '清华大学' }, 'cn'), { zh: '清华大学', zhHant: '清華大學' });
-  assert.equal(chineseOf(none, { zh: 'MIT' }, 'us'), undefined);
+  assert.deepEqual(chineseOf(none, { zh: '香港大學' }, 'hk'), { 'zh-Hans': '香港大学', 'zh-Hant': '香港大學' });
+  assert.deepEqual(chineseOf(none, { 'zh-hans': '清华大学' }, 'cn'), { 'zh-Hans': '清华大学', 'zh-Hant': '清華大學' });
+  assert.deepEqual(chineseOf(none, { zh: 'MIT' }, 'us'), {});
 });
 
 const { organizations, subjects } = loadSource(data);
@@ -73,7 +74,7 @@ test('every university and hospital is near a city of its territory', () => {
     ({ region, position }) => !(cities.get(region) ?? []).some((city) => kilometers(city.position, position) < 400),
   );
   assert.deepEqual(
-    far.map(({ id, name }) => `${id} ${name}`),
+    far.map(({ id, names }) => `${id} ${names.en}`),
     [],
   );
 });
@@ -83,7 +84,7 @@ test('the best known come first', () => {
     organizations.universities.places
       .get(region)!
       .slice(0, 12)
-      .map(({ name }) => name);
+      .map(({ names }) => names.en);
   assert.ok(first('hk').includes('University of Hong Kong'));
   assert.ok(first('gb').includes('University of Oxford'));
   assert.ok(first('cn').includes('Peking University'));
@@ -93,17 +94,17 @@ test('a hospital for animals is none', () => {
   const { hospitals } = organizations;
   assert.ok(hospitals.all.length > 9000);
   assert.deepEqual(
-    hospitals.all.filter(({ name }) => /veterinar/i.test(name)),
+    hospitals.all.filter((hospital) => textsOf(hospital).some((text) => /veterinar/i.test(text))),
     [],
   );
 });
 
 test('a domain of a group stands for none of its hospitals', () => {
-  assert.ok(isCalledLike({ name: 'Mount Sinai' }, ['Mount Sinai Hospital']));
-  assert.ok(!isCalledLike({ name: 'Mayo Clinic' }, ['Mayo Clinic in Florida']));
-  assert.ok(!isCalledLike({ name: 'Hospital Authority' }, ['Queen Elizabeth Hospital', 'QEH']));
+  assert.ok(isCalledLike({ names: { en: 'Mount Sinai' } }, ['Mount Sinai Hospital']));
+  assert.ok(!isCalledLike({ names: { en: 'Mayo Clinic' } }, ['Mayo Clinic in Florida']));
+  assert.ok(!isCalledLike({ names: { en: 'Hospital Authority' } }, ['Queen Elizabeth Hospital', 'QEH']));
   const { hospitals, universities } = organizations;
-  const named = hospitals.places.get('hk')!.find(({ name }) => name === 'Queen Elizabeth Hospital')!;
+  const named = hospitals.places.get('hk')!.find(({ names }) => names.en === 'Queen Elizabeth Hospital')!;
   assert.deepEqual([named.brand, named.domains], [undefined, undefined]);
-  assert.equal(universities.all.find(({ name }) => name === 'New York University')!.brand, 'nyu');
+  assert.equal(universities.all.find(({ names }) => names.en === 'New York University')!.brand, 'nyu');
 });

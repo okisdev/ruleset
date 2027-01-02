@@ -21,7 +21,7 @@ const airport = {
   iata: 'HKG',
   icao: 'VHHH',
   region: 'hk',
-  name: 'Example Airport',
+  names: { en: 'Example Airport' },
   position: [113.9, 22.3],
 } satisfies Partial<Airport>;
 

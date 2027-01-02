@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { titleOf } from '../src/languages.ts';
 import { loadSource } from '../src/load.ts';
 import { data } from '../src/paths.ts';
 import { fileText, groups, hotelsOf } from '../src/refresh/hotels.ts';
@@ -27,7 +28,7 @@ test('a crawled hotel goes to its brand with a short position', () => {
     {
       id: 'tpeaa',
       region: 'tw',
-      name: 'Example Taipei',
+      names: { en: 'Example Taipei' },
       city: 'Taipei',
       url: 'https://www.example.com/example/hotels/us/en/taipei/tpeaa/hoteldetail',
       position: [121.5242, 25.0541],
@@ -72,7 +73,7 @@ test('hotels of the same name are told apart by their city', () => {
     example,
   );
   assert.deepEqual(
-    hotels.get('example')!.map(({ name }) => name),
+    hotels.get('example')!.map(({ names }) => names.en),
     ['Example Inn Kaohsiung', 'Example Inn Taipei', 'Example Taipei'],
   );
 });
@@ -116,8 +117,8 @@ test('names in capitals are written as names, and a bar becomes a comma', () => 
   const group = { ...example, nameOf: ({ branch }: { branch?: string }) => branch, loud: true };
   const read = (branch: string, properties = {}) =>
     hotelsOf([hotel('example', 'tpeaa', { branch, ...properties })], group).hotels.get('example')![0];
-  assert.equal(read('CAMPANILE EPINAY SUR ORGE').name, 'Campanile Epinay sur Orge');
-  assert.equal(read('KPG Example - LA DÉFENSE').name, 'KPG Example - La Défense');
+  assert.equal(read('CAMPANILE EPINAY SUR ORGE').names.en, 'Campanile Epinay sur Orge');
+  assert.equal(read('KPG Example - LA DÉFENSE').names.en, 'KPG Example - La Défense');
   assert.equal(read('Example', { 'addr:city': 'SAINT-OUEN' }).city, 'Saint-Ouen');
   assert.equal(read('Example', { 'addr:street_address': 'Rua 86 | Praia' }).address, 'Rua 86, Praia');
 });
@@ -362,7 +363,7 @@ test('every hotel is near a city of its territory', () => {
           return Math.hypot(across, radians(north - latitude)) * 6371 > 330;
         }),
       )
-      .map(({ id, name, region }) => `${brand} ${id}: ${name} in ${region}`),
+      .map(({ id, names, region }) => `${brand} ${id}: ${titleOf({ names }, 'en')} in ${region}`),
   );
   assert.deepEqual(far, []);
 });

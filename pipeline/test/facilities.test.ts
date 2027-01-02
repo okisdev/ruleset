@@ -73,15 +73,12 @@ test('a transfer passenger can distinguish the transit hotel from the public cap
   }
 });
 
-test('a facility needs a distinct ID, three names, a known airport and a valid location', () => {
+test('a facility needs a distinct ID, valid names, a known airport and a valid location', () => {
   assert.throws(() => checkFacilities([], airports), /array/);
   assert.throws(() => checkFacilities([lounge, lounge], airports), /duplicate/);
   assert.throws(() => checkFacilities([lounge], new Set()), /airport/);
   for (const [field, value] of Object.entries({
     id: 'bad id',
-    name: '贵宾室',
-    zh: '',
-    zhHant: 'two\nlines',
     airport: 'HKG',
     terminal: ' ',
     level: 4,
@@ -92,6 +89,12 @@ test('a facility needs a distinct ID, three names, a known airport and a valid l
     other: 'unexpected',
   }))
     assert.throws(() => checkFacilities([{ ...lounge, [field]: value }], airports), new RegExp(field, 'i'));
+  for (const [tag, text, message] of [
+    ['en', '贵宾室', /under en is in English/],
+    ['zh-Hans', '', /under zh-Hans needs a tag of a language/],
+    ['zh-Hant', 'two\nlines', /under zh-Hant needs a tag of a language/],
+  ] as const)
+    assert.throws(() => checkFacilities([{ ...lounge, names: { ...lounge.names, [tag]: text } }], airports), message);
 });
 
 test('a lounge must cite its eligibility page, and a facility without entry conditions needs no such link', () => {

@@ -2,13 +2,14 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import type { MapCell, MapPoint, Station } from '../src/formats.ts';
 import { mapFiles } from '../src/publish/map.ts';
+import { called } from './transport-sample.ts';
 
 const source = {
   stations: { all: [] as Station[], places: new Map() },
   hotels: new Map([
     [
       'inn',
-      [{ id: 'h1', name: 'Bay Hotel', region: 'hk', city: 'Hong Kong', position: [114, 22] as [number, number] }],
+      [{ id: 'h1', ...called('Bay Hotel'), region: 'hk', city: 'Hong Kong', position: [114, 22] as [number, number] }],
     ],
   ]),
   organizations: {
@@ -18,7 +19,7 @@ const source = {
           id: 'clinic',
           region: 'hk',
           place: 'Hong Kong',
-          name: 'Clinic',
+          ...called('Clinic'),
           position: [114, 22] as [number, number],
           near: true as const,
         },
@@ -35,9 +36,7 @@ test('a dense city splits into bounded cells, retaining even coincident records 
     region: 'hk',
     position: [114, 22 + (i % 5) / 10],
     type: 'metro',
-    name: 'Metro',
-    zh: '地铁',
-    zhHant: '地鐵',
+    ...called('Metro', '地铁', '地鐵'),
   }));
   const files = mapFiles({ ...source, stations: { all, places: new Map() } }, new Map());
   const cells: MapCell[] = JSON.parse(files.get('catalog/map/index.json')!);

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import test from 'node:test';
 import type { Position } from 'geojson';
+import { nameError } from '../../pipeline/src/directory/validation.ts';
 import { areaRegions, type AreaFile, type AreaFeature } from '../src/areas.ts';
 
 const base = new URL('../public/areas/', import.meta.url);
@@ -35,13 +36,13 @@ test('each published area has a stable identifier, a label inside its boundary a
     assert.equal(file.type, 'FeatureCollection');
     assert.ok(file.features.length);
     for (const feature of file.features) {
-      const { id, level, frame, center, subdivision, name, zh, zhHant } = feature.properties;
+      const { id, level, frame, center, subdivision } = feature.properties;
       assert.equal(feature.type, 'Feature');
       assert.equal(feature.properties.region, region);
       assert.match(id, new RegExp('^' + region + '-[a-z0-9-]+$'));
       assert.ok(!ids.has(id), id);
       ids.add(id);
-      assert.ok(name && zh && zhHant, id);
+      assert.equal(nameError(feature.properties), undefined, id);
       if (level === 'region' && subdivision) assert.equal(id, region + '-' + subdivision.toLowerCase());
       const [west, south, east, north] = frame;
       assert.ok(west < center[0] && east > center[0] && south < center[1] && north > center[1], id);

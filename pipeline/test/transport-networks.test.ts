@@ -3,6 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { before, test } from 'node:test';
 import { digest } from '../src/archives.ts';
+import type { Names } from '../src/formats.ts';
 import { data } from '../src/paths.ts';
 import { groundFiles } from '../src/publish/ground.ts';
 import { streets } from '../src/tile-archive.ts';
@@ -12,7 +13,7 @@ import { type Net } from '../src/transport/net.ts';
 import { isRide, type Journey, plan, type Query } from '../src/transport/plan.ts';
 import { networkIds, type Stored } from '../src/transport/store.ts';
 import { Book, callsAt, hoursAt, intervalsOn } from '../src/transport/timetable.ts';
-import { city, netOf, place } from './transport-sample.ts';
+import { called, city, netOf, place } from './transport-sample.ts';
 
 /** What the directory lists, by the names of its files alone: its own tests read the rest. */
 const listed = (folder: string) =>
@@ -38,7 +39,7 @@ before(async () => {
         entry: { signs: manifest.signs },
         places,
         labels,
-        operators: operators.map((operator) => ({ ...operator, name: '', zh: '', zhHant: '' })),
+        operators: operators.map((operator) => ({ ...operator, names: {} })),
         lines,
         patterns,
       }),
@@ -64,8 +65,15 @@ test('every stored network loads and none has an error', () => {
 });
 
 test('a place of two networks has one name and one position', () => {
-  const shared = (name: string, x: number) => ({ ...city(), places: [place('west', x, 0, { name })] });
+  const shared = (name: string, x: number, names: Names = {}) => ({
+    ...city(),
+    places: [place('west', x, 0, { names: { ...names, ...called(name).names } })],
+  });
   assert.deepEqual(sharedErrors([shared('West', 0), shared('West', 0.5)]), []);
+  assert.match(
+    sharedErrors([shared('West', 0, { ja: '西' }), shared('West', 0, { ko: '西' })]).join(),
+    /has two names/,
+  );
   assert.match(
     sharedErrors([shared('West', 0), shared('Kowloon', 0)]).join(),
     /^west in xx-city and xx-city has two names$/,
@@ -82,7 +90,7 @@ test('West Kowloon is one place, where the Chinese network meets the one of Hong
   assert.ok(!china.places.has('cn-xja'));
   assert.ok(hongkong.places.get('hk-wek')!.border);
   assert.ok(hongkong.network.links.some(({ from, to }) => [from, to].includes('hk-wek')));
-  assert.equal(china.places.get('hk-wek')!.name, hongkong.places.get('hk-wek')!.name);
+  assert.deepEqual(china.places.get('hk-wek')!.names, hongkong.places.get('hk-wek')!.names);
 });
 
 test('no station of Japan stands for two operators, and a complex only holds others', () => {
@@ -101,7 +109,7 @@ test('a Chinese station has every code of its editions, and a position that nobo
   assert.deepEqual(net.withCode('EII'), [west]);
   assert.equal(net.withCode('UUH')[0].id, 'cn-uuh');
   assert.equal(places.get('cn-dyg')!.position, undefined);
-  assert.deepEqual([places.get('cn-aoh')!.zh, places.get('cn-aoh')!.city], ['上海虹桥站', 'cn-shanghai']);
+  assert.deepEqual([places.get('cn-aoh')!.names['zh-Hans'], places.get('cn-aoh')!.city], ['上海虹桥站', 'cn-shanghai']);
 });
 
 test('the Chinese editions follow each other without a gap, and no train runs outside its own', () => {
@@ -195,7 +203,8 @@ test('a station of Hong Kong keeps one identifier beside the numbers of its fare
   assert.deepEqual([code('hk-cen', 'mtr-fare-rail'), code('hk-001', 'mtr-fare-light')], ['1', '1']);
   assert.deepEqual(net.signs(places.get('hk-exh')!), ['EXH', 'EXC']);
   assert.ok(
-    places.get('hk-suw')!.name.startsWith('Sung Wong Toi') && places.get('hk-tkw')!.name.startsWith('To Kwa Wan'),
+    places.get('hk-suw')!.names.en!.startsWith('Sung Wong Toi') &&
+      places.get('hk-tkw')!.names.en!.startsWith('To Kwa Wan'),
   );
 });
 

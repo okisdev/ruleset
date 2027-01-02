@@ -17,7 +17,7 @@ import {
 } from '../src/transport/model.ts';
 import { Book, callsAt, hoursFrom } from '../src/transport/timetable.ts';
 import type { Stored } from '../src/transport/store.ts';
-import { at, city, daily, fill, line, place, sandbox, timetable } from './transport-sample.ts';
+import { at, called, city, daily, fill, line, place, sandbox, timetable } from './transport-sample.ts';
 
 await sandbox();
 const { groundFiles } = await import('../src/publish/ground.ts');
@@ -28,11 +28,11 @@ const { countsOf } = await import('../src/transport/validate.ts');
 
 fill(kept, {
   'subdivisions.json': {
-    'xx-01': { name: 'North', zh: '北', zhHant: '北' },
-    'xx-02': { name: 'South', zh: '南', zhHant: '南' },
+    'xx-01': called('North', '北').names,
+    'xx-02': called('South', '南').names,
   },
 });
-const brands = ['metro', 'bus'].map((id) => ({ id, name: `${id} Ltd`, zh: '公司', zhHant: '公司', domains: [] }));
+const brands = ['metro', 'bus'].map((id) => ({ id, ...called(`${id} Ltd`, '公司'), domains: [] }));
 
 /** Publishes networks and reads what came out of the one it is asked for. */
 function publish(networks: Stored[] = [city()], around: Partial<Parameters<typeof transportFiles>[2]> = {}) {
@@ -128,7 +128,7 @@ test('the index says what a network is, where it comes from and what it can do',
   ]);
   const ids = (file: string) => read<{ id: string }[]>(file).map(({ id }) => id);
   assert.deepEqual([ids('infrastructure'), ids('services')], [['track'], ['red', 'green', 'shore', 'coast']]);
-  assert.deepEqual(subdivisions, { 'xx-01': { name: 'North', zh: '北', zhHant: '北' } });
+  assert.deepEqual(subdivisions, { 'xx-01': { en: 'North', 'zh-Hans': '北', 'zh-Hant': '北' } });
 });
 
 test('other names of a network reach the index, and a network without them has none', () => {
@@ -173,7 +173,7 @@ test('a station of the directory says so, and an operator has the names of its b
     listed.map(({ id, listed: known }) => [id, known]),
     [['central', true]],
   );
-  assert.deepEqual(read('operators')[1], { id: 'bus', name: 'bus Ltd', zh: '公司', zhHant: '公司' });
+  assert.deepEqual(read('operators')[1], { id: 'bus', ...called('bus Ltd', '公司') });
 });
 
 test('what people wrote about a line by hand is published with it', () => {
@@ -312,7 +312,7 @@ function busy(own: boolean): Stored {
         calendars: [daily('2027-01-01', '2027-01-10'), daily('2027-01-01', '2027-01-10', { removed: ['2027-01-05'] })],
         profiles: patterns.map(({ calls }, i) => steps(calls.length, 200 + 100 * i)),
         trips,
-        kinds: { local: { name: 'Local', zh: '普通', zhHant: '普通' }, lost: { name: 'Lost', zh: '无', zhHant: '無' } },
+        kinds: { local: called('Local', '普通').names, lost: called('Lost', '无', '無').names },
         headways: { 'red.1': [[0, 0, 86_400, 600]] },
         windows: { 'red.1': [[0, patterns[0].calls.map(() => 100), patterns[0].calls.map(() => 90_000)]] },
       }),
@@ -527,12 +527,8 @@ const found = (rows: TransportName[], id: string) => rows.find((row) => row.id =
 
 test('a line and a place are found by any word of their names', () => {
   const network = city();
-  Object.assign(network.places[2], {
-    name: 'Ocean Park',
-    zh: '海洋公园',
-    zhHant: '海洋公園',
-    local: 'オーシャン公園駅',
-  });
+  const names = { ...called('Ocean Park', '海洋公园', '海洋公園').names, ja: 'オーシャン公園駅' };
+  network.places[2].names = names;
   const { files, by } = namesIn([network]);
   assert.deepEqual(
     [...files.keys()],
@@ -543,10 +539,8 @@ test('a line and a place are found by any word of their names', () => {
   assert.deepEqual(found(by('oc'), 'park'), {
     network: 'xx-city',
     id: 'park',
-    name: 'Ocean Park',
-    zh: '海洋公园',
-    zhHant: '海洋公園',
-    local: 'オーシャン公園駅',
+    names,
+    local: ['ja'],
     kind: 'station',
     weight: 1.6,
     code: 'R2',
@@ -569,7 +563,7 @@ test('a code of one letter, a second code and a reading lead to their place', ()
 
 test('what the directory finds by name is here for its codes alone', () => {
   const network = city();
-  network.places[3].name = network.places[0].name;
+  network.places[3].names = network.places[0].names;
   const { files, by, exact } = namesIn([network], ['museums', 'central', 'beach']);
   const all: TransportName[] = [...files.values()].flatMap((text) => JSON.parse(text));
   assert.ok(!all.some(({ id }) => id === 'beach' || id === 'museums'));
@@ -583,13 +577,13 @@ test('what the directory finds by name is here for its codes alone', () => {
 test('platforms and doors have no name of their own, and more lines weigh more', () => {
   const network = city();
   network.places.push(
-    place('platform-1', 1, 0, { kind: 'platform', name: 'Zulu' }),
-    place('door', 1, 0, { kind: 'entrance', name: 'Zulu' }),
+    place('platform-1', 1, 0, { kind: 'platform', ...called('Zulu') }),
+    place('door', 1, 0, { kind: 'entrance', ...called('Zulu') }),
   );
   network.patterns.push({ id: 'red.2', lines: ['red'], calls: ['central', 'park'] });
   const { files } = namesIn([network]);
   const all: TransportName[] = [...files.values()].flatMap((text) => JSON.parse(text));
-  assert.ok(!all.some(({ name }) => name === 'Zulu'));
+  assert.ok(!all.some(({ names }) => names.en === 'Zulu'));
   const weight = (id: string) => found(all, id)!.weight;
   assert.ok(weight('airport') > weight('beach') && weight('beach') > weight('museums'));
   assert.ok(weight('red') > weight('green'));

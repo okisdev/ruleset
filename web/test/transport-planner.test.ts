@@ -41,8 +41,8 @@ test('a journey through a city has clock times from the timetables of its hours'
 test('a journey over a network that is known in part has estimates and no clock times', async () => {
   serveNetworks();
   const japan = await openNetwork('jp-rail');
-  const station = (local: string) =>
-    japan.places.find((entry) => entry.local === local && entry.operators?.includes('jr-central'))!.id;
+  const station = (ja: string) =>
+    japan.places.find((entry) => entry.names.ja === ja && entry.operators?.includes('jr-central'))!.id;
   const journeys = await ask({
     network: 'jp-rail',
     from: station('東京駅'),

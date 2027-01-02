@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { fileOf, namesOf, newestFile, tableOf } from '../src/refresh/bics.ts';
+import { fileOf, legalNames, newestFile, tableOf } from '../src/refresh/bics.ts';
 
 test('the newest table of the page is read', () => {
   const link = (id, date) =>
@@ -18,9 +18,9 @@ test('a name in another script gets its best form in Latin letters', () => {
     otherNames: [{ type: 'TRADING_OR_OPERATING_NAME', name: 'HASE' }],
     transliteratedOtherNames: [{ type: 'PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME', name: 'HANG SENG BANK LIMITED' }],
   };
-  assert.deepEqual(namesOf(chinese), { name: 'HANG SENG BANK LIMITED', local: '恒生 銀行有限公司' });
-  assert.deepEqual(namesOf({ legalName: { name: '苏州银行' } }), { name: '苏州银行' });
-  assert.deepEqual(namesOf({ legalName: { name: 'Crédit Agricole S.A.' } }), { name: 'Crédit Agricole S.A.' });
+  assert.deepEqual(legalNames(chinese), { name: 'HANG SENG BANK LIMITED', local: '恒生 銀行有限公司' });
+  assert.deepEqual(legalNames({ legalName: { name: '苏州银行' } }), { name: '苏州银行' });
+  assert.deepEqual(legalNames({ legalName: { name: 'Crédit Agricole S.A.' } }), { name: 'Crédit Agricole S.A.' });
 });
 
 test('branches join their institution, and the main holder of a shared code names it', () => {
@@ -39,9 +39,12 @@ test('branches join their institution, and the main holder of a shared code name
     ]),
   );
   assert.deepEqual([...territories.keys()], ['hk', 'sg']);
-  assert.deepEqual([...territories.get('hk')!], [['BANKHKHH', { name: 'Example Bank', local: '例行', lei: 'A' }]]);
+  assert.deepEqual(
+    [...territories.get('hk')!],
+    [['BANKHKHH', { names: { en: 'Example Bank', 'zh-Hant': '例行' }, lei: 'A' }]],
+  );
   assert.equal(
     fileOf(territories.get('hk')!),
-    '{\n  "BANKHKHH": {"name":"Example Bank","local":"例行","lei":"A"}\n}\n',
+    '{\n  "BANKHKHH": {"names":{"en":"Example Bank","zh-Hant":"例行"},"lei":"A"}\n}\n',
   );
 });
