@@ -1,7 +1,9 @@
 {
-  "name": "Watami",
-  "zh": "和民",
-  "zhHant": "和民",
+  "names": {
+    "en": "Watami",
+    "zh-Hans": "和民",
+    "zh-Hant": "和民"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "居酒屋",

@@ -1,7 +1,9 @@
 {
-  "name": "eSender",
-  "zh": "易博通",
-  "zhHant": "易博通",
+  "names": {
+    "en": "eSender",
+    "zh-Hans": "易博通",
+    "zh-Hant": "易博通"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

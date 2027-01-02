@@ -1,13 +1,13 @@
 {
-  "ile-art-waala-airport": {"iata":"BMY","icao":"NWWC","type":"small","name":"Île Art - Waala Airport","zh":"阿尔岛-瓦拉机场","zhHant":"阿爾島-瓦拉機場","city":{"name":"Ile Art","zh":"Ile Art","zhHant":"Ile Art"},"timezone":"Pacific/Noumea","position":[163.6611,-19.7205]},
-  "ile-des-pins-airport": {"iata":"ILP","icao":"NWWE","type":"medium","name":"Île des Pins Airport","zh":"松树岛机场","zhHant":"松樹島機場","city":"nc-ile-des-pins","timezone":"Pacific/Noumea","position":[167.456,-22.5889]},
-  "kone-airport": {"iata":"KNQ","icao":"NWWD","type":"medium","name":"Koné Airport","zh":"科内机场","zhHant":"科內機場","city":"nc-kone","timezone":"Pacific/Noumea","position":[164.8388,-21.0536]},
-  "koumac-airport": {"iata":"KOC","icao":"NWWK","type":"small","name":"Koumac Airport","zh":"库马克机场","zhHant":"庫馬克機場","city":"nc-koumac","timezone":"Pacific/Noumea","position":[164.2556,-20.5463]},
-  "la-tontouta-international-airport": {"iata":"NOU","icao":"NWWW","type":"large","name":"La Tontouta International Airport","zh":"努美阿国际机场","zhHant":"努美阿國際機場","city":"nc-noumea","timezone":"Pacific/Noumea","position":[166.213,-22.0146]},
-  "lifou-airport": {"iata":"LIF","icao":"NWWL","type":"medium","name":"Lifou Airport","zh":"利富机场","zhHant":"利富機場","city":"nc-lifou","timezone":"Pacific/Noumea","position":[167.2393,-20.7746]},
-  "mare-airport": {"iata":"MEE","icao":"NWWR","type":"medium","name":"Maré Airport","zh":"马雷机场","zhHant":"馬雷機場","city":"nc-mare","timezone":"Pacific/Noumea","position":[168.0385,-21.4824]},
-  "noumea-magenta-airport": {"iata":"GEA","icao":"NWWM","type":"medium","name":"Nouméa Magenta Airport","zh":"努美阿洋红机场","zhHant":"努美阿洋紅機場","city":"nc-noumea","timezone":"Pacific/Noumea","position":[166.4728,-22.2577]},
-  "ouvea-airport": {"iata":"UVE","icao":"NWWV","type":"medium","name":"Ouvéa Airport","zh":"乌韦阿机场","zhHant":"烏韋阿機場","city":"nc-ouvea","timezone":"Pacific/Noumea","position":[166.573,-20.6409]},
-  "tiga-airport": {"iata":"TGJ","icao":"NWWA","type":"medium","name":"Tiga Airport","zh":"Tiga Airport","zhHant":"Tiga Airport","city":"nc-tiga","timezone":"Pacific/Noumea","position":[167.8038,-21.0964]},
-  "touho-airport": {"iata":"TOU","icao":"NWWU","type":"medium","name":"Touho Airport","zh":"图奥机场","zhHant":"圖奧機場","city":"nc-touho","timezone":"Pacific/Noumea","position":[165.2595,-20.7901]}
+  "ile-art-waala-airport": {"iata":"BMY","icao":"NWWC","type":"small","names":{"en":"Île Art - Waala Airport","zh-Hans":"阿尔岛-瓦拉机场","zh-Hant":"阿爾島-瓦拉機場"},"city":{"names":{"en":"Ile Art"}},"timezone":"Pacific/Noumea","position":[163.6611,-19.7205]},
+  "ile-des-pins-airport": {"iata":"ILP","icao":"NWWE","type":"medium","names":{"en":"Île des Pins Airport","zh-Hans":"松树岛机场","zh-Hant":"松樹島機場"},"city":"nc-ile-des-pins","timezone":"Pacific/Noumea","position":[167.456,-22.5889]},
+  "kone-airport": {"iata":"KNQ","icao":"NWWD","type":"medium","names":{"en":"Koné Airport","zh-Hans":"科内机场","zh-Hant":"科內機場"},"city":"nc-kone","timezone":"Pacific/Noumea","position":[164.8388,-21.0536]},
+  "koumac-airport": {"iata":"KOC","icao":"NWWK","type":"small","names":{"en":"Koumac Airport","zh-Hans":"库马克机场","zh-Hant":"庫馬克機場"},"city":"nc-koumac","timezone":"Pacific/Noumea","position":[164.2556,-20.5463]},
+  "la-tontouta-international-airport": {"iata":"NOU","icao":"NWWW","type":"large","names":{"en":"La Tontouta International Airport","zh-Hans":"努美阿国际机场","zh-Hant":"努美阿國際機場"},"city":"nc-noumea","timezone":"Pacific/Noumea","position":[166.213,-22.0146]},
+  "lifou-airport": {"iata":"LIF","icao":"NWWL","type":"medium","names":{"en":"Lifou Airport","zh-Hans":"利富机场","zh-Hant":"利富機場"},"city":"nc-lifou","timezone":"Pacific/Noumea","position":[167.2393,-20.7746]},
+  "mare-airport": {"iata":"MEE","icao":"NWWR","type":"medium","names":{"en":"Maré Airport","zh-Hans":"马雷机场","zh-Hant":"馬雷機場"},"city":"nc-mare","timezone":"Pacific/Noumea","position":[168.0385,-21.4824]},
+  "noumea-magenta-airport": {"iata":"GEA","icao":"NWWM","type":"medium","names":{"en":"Nouméa Magenta Airport","zh-Hans":"努美阿洋红机场","zh-Hant":"努美阿洋紅機場"},"city":"nc-noumea","timezone":"Pacific/Noumea","position":[166.4728,-22.2577]},
+  "ouvea-airport": {"iata":"UVE","icao":"NWWV","type":"medium","names":{"en":"Ouvéa Airport","zh-Hans":"乌韦阿机场","zh-Hant":"烏韋阿機場"},"city":"nc-ouvea","timezone":"Pacific/Noumea","position":[166.573,-20.6409]},
+  "tiga-airport": {"iata":"TGJ","icao":"NWWA","type":"medium","names":{"en":"Tiga Airport"},"city":"nc-tiga","timezone":"Pacific/Noumea","position":[167.8038,-21.0964]},
+  "touho-airport": {"iata":"TOU","icao":"NWWU","type":"medium","names":{"en":"Touho Airport","zh-Hans":"图奥机场","zh-Hant":"圖奧機場"},"city":"nc-touho","timezone":"Pacific/Noumea","position":[165.2595,-20.7901]}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "LAM Mozambique Airlines",
-  "zh": "莫桑比克航空",
-  "zhHant": "莫桑比克航空",
+  "names": {
+    "en": "LAM Mozambique Airlines",
+    "zh-Hans": "莫桑比克航空",
+    "zh-Hant": "莫桑比克航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "莫桑比克的航空公司",

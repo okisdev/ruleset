@@ -1,7 +1,9 @@
 {
-  "name": "Hongqi",
-  "zh": "红旗汽车",
-  "zhHant": "紅旗汽車",
+  "names": {
+    "en": "Hongqi",
+    "zh-Hans": "红旗汽车",
+    "zh-Hant": "紅旗汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

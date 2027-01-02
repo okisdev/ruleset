@@ -1,7 +1,7 @@
 {
-  "name": "ISOCEL",
-  "zh": "ISOCEL",
-  "zhHant": "ISOCEL",
+  "names": {
+    "en": "ISOCEL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "贝宁的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Equitel",
-  "zh": "Equitel",
-  "zhHant": "Equitel",
+  "names": {
+    "en": "Equitel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的虚拟运营商",

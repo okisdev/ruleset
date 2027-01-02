@@ -1,7 +1,9 @@
 {
-  "name": "Pinduoduo",
-  "zh": "拼多多",
-  "zhHant": "拼多多",
+  "names": {
+    "en": "Pinduoduo",
+    "zh-Hans": "拼多多",
+    "zh-Hant": "拼多多"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "综合电商",

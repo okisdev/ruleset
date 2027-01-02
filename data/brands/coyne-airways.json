@@ -1,7 +1,7 @@
 {
-  "name": "Coyne Airways",
-  "zh": "Coyne Airways",
-  "zhHant": "Coyne Airways",
+  "names": {
+    "en": "Coyne Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "英国的货运航空公司",

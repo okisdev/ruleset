@@ -1,7 +1,9 @@
 {
-  "name": "Royal Jordanian",
-  "zh": "皇家约旦航空",
-  "zhHant": "皇家約旦航空",
+  "names": {
+    "en": "Royal Jordanian",
+    "zh-Hans": "皇家约旦航空",
+    "zh-Hant": "皇家約旦航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "约旦的航空公司",

@@ -1,24 +1,24 @@
 {
   "places": [
-    {"name":"Guantánamo Province"},
-    {"name":"Santiago de Cuba Province"},
-    {"name":"Granma Province"},
-    {"name":"Holguín Province"},
-    {"name":"Las Tunas Province"},
-    {"name":"Camagüey Province"},
-    {"name":"Ciego de Ávila Province"},
-    {"name":"Sancti Spíritus Province"},
-    {"name":"Villa Clara Province"},
-    {"name":"Cienfuegos Province"},
-    {"name":"Matanzas Province"},
-    {"name":"Isle of Youth"},
-    {"name":"Mayabeque and Artemisa"},
-    {"name":"Pinar del Río Province"},
-    {"name":"Artemisa Province"},
-    {"name":"Havana City"}
+    {"names":{"en":"Guantánamo Province"}},
+    {"names":{"en":"Santiago de Cuba Province"}},
+    {"names":{"en":"Granma Province"}},
+    {"names":{"en":"Holguín Province"}},
+    {"names":{"en":"Las Tunas Province"}},
+    {"names":{"en":"Camagüey Province"}},
+    {"names":{"en":"Ciego de Ávila Province"}},
+    {"names":{"en":"Sancti Spíritus Province"}},
+    {"names":{"en":"Villa Clara Province"}},
+    {"names":{"en":"Cienfuegos Province"}},
+    {"names":{"en":"Matanzas Province"}},
+    {"names":{"en":"Isle of Youth"}},
+    {"names":{"en":"Mayabeque and Artemisa"}},
+    {"names":{"en":"Pinar del Río Province"}},
+    {"names":{"en":"Artemisa Province"}},
+    {"names":{"en":"Havana City"}}
   ],
   "carriers": [
-    {"name":"etecsa"}
+    {"names":{"en":"etecsa"}}
   ],
   "prefixes": {
     "5321": [0,null],

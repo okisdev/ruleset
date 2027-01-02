@@ -1,7 +1,9 @@
 {
-  "name": "Miele",
-  "zh": "美诺",
-  "zhHant": "美諾",
+  "names": {
+    "en": "Miele",
+    "zh-Hans": "美诺",
+    "zh-Hant": "美諾"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "德国的家电",

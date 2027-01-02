@@ -1,9 +1,9 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Claro"},
-    {"name":"CooTel"},
-    {"name":"Movistar"}
+    {"names":{"en":"Claro"}},
+    {"names":{"en":"CooTel"}},
+    {"names":{"en":"Movistar"}}
   ],
   "prefixes": {
     "5055": [null,0],

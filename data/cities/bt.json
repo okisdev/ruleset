@@ -1,8 +1,8 @@
 {
-  "jakar": {"name":"Jakar","zh":"贾卡尔","zhHant":"賈卡爾","subdivision":"33","position":[90.7333,27.5592],"timezone":"Asia/Thimphu","wikidata":"Q2468415"},
-  "paro": {"name":"Paro","zh":"帕罗","zhHant":"帕羅","subdivision":"11","position":[89.4168,27.4294],"timezone":"Asia/Thimphu","population":15000,"wikidata":"Q862041"},
-  "punakha": {"name":"Punakha","zh":"普那卡","zhHant":"普那卡","subdivision":"23","position":[89.8641,27.5842],"timezone":"Asia/Thimphu","population":5000,"wikidata":"Q826112"},
-  "thimphu": {"name":"Thimphu","zh":"廷布","zhHant":"辛布","subdivision":"15","position":[89.639,27.473],"timezone":"Asia/Thimphu","population":99000,"wikidata":"Q9270"},
-  "trashigang": {"name":"Trashigang","zh":"塔希冈","zhHant":"塔希岡","subdivision":"41","position":[91.5528,27.3333],"timezone":"Asia/Thimphu","wikidata":"Q1149819"},
-  "wangdue-prodrang": {"name":"Wangdue Prodrang","zh":"旺杜波德朗","zhHant":"旺杜波德朗","subdivision":"24","position":[89.9167,27.4333],"timezone":"Asia/Thimphu","population":5000,"wikidata":"Q1715095"}
+  "jakar": {"names":{"en":"Jakar","zh-Hans":"贾卡尔","zh-Hant":"賈卡爾"},"subdivision":"33","position":[90.7333,27.5592],"timezone":"Asia/Thimphu","wikidata":"Q2468415"},
+  "paro": {"names":{"en":"Paro","zh-Hans":"帕罗","zh-Hant":"帕羅"},"subdivision":"11","position":[89.4168,27.4294],"timezone":"Asia/Thimphu","population":15000,"wikidata":"Q862041"},
+  "punakha": {"names":{"en":"Punakha","zh-Hans":"普那卡","zh-Hant":"普那卡"},"subdivision":"23","position":[89.8641,27.5842],"timezone":"Asia/Thimphu","population":5000,"wikidata":"Q826112"},
+  "thimphu": {"names":{"en":"Thimphu","zh-Hans":"廷布","zh-Hant":"辛布"},"subdivision":"15","position":[89.639,27.473],"timezone":"Asia/Thimphu","population":99000,"wikidata":"Q9270"},
+  "trashigang": {"names":{"en":"Trashigang","zh-Hans":"塔希冈","zh-Hant":"塔希岡"},"subdivision":"41","position":[91.5528,27.3333],"timezone":"Asia/Thimphu","wikidata":"Q1149819"},
+  "wangdue-prodrang": {"names":{"en":"Wangdue Prodrang","zh-Hans":"旺杜波德朗","zh-Hant":"旺杜波德朗"},"subdivision":"24","position":[89.9167,27.4333],"timezone":"Asia/Thimphu","population":5000,"wikidata":"Q1715095"}
 }

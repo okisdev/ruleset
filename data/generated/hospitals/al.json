@@ -1,3 +1,3 @@
 {
-  "027x3m696": {"name":"Mother Teresa Hospital","local":"Qendra Spitalore Universitare Nene Tereza","aliases":["QSUT"],"place":"Tirana","position":[19.8346,41.3403],"domains":["qsut.gov.al"],"url":"https://www.qsut.gov.al/","links":6}
+  "027x3m696": {"names":{"en":"Mother Teresa Hospital","sq":"Qendra Spitalore Universitare Nene Tereza"},"aliases":["QSUT"],"place":"Tirana","position":[19.8346,41.3403],"domains":["qsut.gov.al"],"url":"https://www.qsut.gov.al/","links":6}
 }

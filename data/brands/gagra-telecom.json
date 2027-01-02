@@ -1,7 +1,7 @@
 {
-  "name": "Gagra Telecom",
-  "zh": "Gagra Telecom",
-  "zhHant": "Gagra Telecom",
+  "names": {
+    "en": "Gagra Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的宽带",

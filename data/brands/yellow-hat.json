@@ -1,7 +1,7 @@
 {
-  "name": "Yellow Hat",
-  "zh": "Yellow Hat",
-  "zhHant": "Yellow Hat",
+  "names": {
+    "en": "Yellow Hat"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "日本的汽配",

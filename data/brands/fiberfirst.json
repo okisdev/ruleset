@@ -1,7 +1,7 @@
 {
-  "name": "FiberFirst",
-  "zh": "FiberFirst",
-  "zhHant": "FiberFirst",
+  "names": {
+    "en": "FiberFirst"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

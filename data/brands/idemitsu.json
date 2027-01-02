@@ -1,7 +1,9 @@
 {
-  "name": "Idemitsu",
-  "zh": "出光",
-  "zhHant": "出光",
+  "names": {
+    "en": "Idemitsu",
+    "zh-Hans": "出光",
+    "zh-Hant": "出光"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "日本的加油站",

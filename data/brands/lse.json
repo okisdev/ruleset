@@ -1,7 +1,9 @@
 {
-  "name": "London School of Economics",
-  "zh": "伦敦政治经济学院",
-  "zhHant": "倫敦政治經濟學院",
+  "names": {
+    "en": "London School of Economics",
+    "zh-Hans": "伦敦政治经济学院",
+    "zh-Hant": "倫敦政治經濟學院"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

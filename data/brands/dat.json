@@ -1,7 +1,7 @@
 {
-  "name": "DAT",
-  "zh": "DAT",
-  "zhHant": "DAT",
+  "names": {
+    "en": "DAT"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "丹麦的航空公司",

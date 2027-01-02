@@ -1,7 +1,7 @@
 {
-  "name": "Olive Young",
-  "zh": "Olive Young",
-  "zhHant": "Olive Young",
+  "names": {
+    "en": "Olive Young"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "韩国的药妆连锁",

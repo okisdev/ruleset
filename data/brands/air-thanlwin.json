@@ -1,7 +1,7 @@
 {
-  "name": "Air Thanlwin",
-  "zh": "Air Thanlwin",
-  "zhHant": "Air Thanlwin",
+  "names": {
+    "en": "Air Thanlwin"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "缅甸的航空公司",

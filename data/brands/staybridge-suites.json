@@ -1,7 +1,9 @@
 {
-  "name": "Staybridge Suites",
-  "zh": "驻桥套房酒店",
-  "zhHant": "駐橋套房酒店",
+  "names": {
+    "en": "Staybridge Suites",
+    "zh-Hans": "驻桥套房酒店",
+    "zh-Hant": "駐橋套房酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

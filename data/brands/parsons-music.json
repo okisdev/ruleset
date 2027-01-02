@@ -1,7 +1,9 @@
 {
-  "name": "Parsons Music",
-  "zh": "柏斯琴行",
-  "zhHant": "柏斯琴行",
+  "names": {
+    "en": "Parsons Music",
+    "zh-Hans": "柏斯琴行",
+    "zh-Hant": "柏斯琴行"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "琴行",

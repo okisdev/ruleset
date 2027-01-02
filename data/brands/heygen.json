@@ -1,7 +1,7 @@
 {
-  "name": "HeyGen",
-  "zh": "HeyGen",
-  "zhHant": "HeyGen",
+  "names": {
+    "en": "HeyGen"
+  },
   "category": "ai",
   "type": "ai",
   "about": "数字人",

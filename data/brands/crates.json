@@ -1,7 +1,7 @@
 {
-  "name": "crates.io",
-  "zh": "crates.io",
-  "zhHant": "crates.io",
+  "names": {
+    "en": "crates.io"
+  },
   "category": "developer",
   "type": "software",
   "about": "软件源",

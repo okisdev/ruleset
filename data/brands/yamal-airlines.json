@@ -1,7 +1,9 @@
 {
-  "name": "Yamal Airlines",
-  "zh": "亚马尔航空",
-  "zhHant": "亞馬爾航空",
+  "names": {
+    "en": "Yamal Airlines",
+    "zh-Hans": "亚马尔航空",
+    "zh-Hant": "亞馬爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司"

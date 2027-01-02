@@ -1,7 +1,9 @@
 {
-  "name": "Quark",
-  "zh": "夸克",
-  "zhHant": "夸克",
+  "names": {
+    "en": "Quark",
+    "zh-Hans": "夸克",
+    "zh-Hant": "夸克"
+  },
   "owner": "alibaba",
   "category": "storage",
   "type": "software",

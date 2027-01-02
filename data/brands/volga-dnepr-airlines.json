@@ -1,7 +1,9 @@
 {
-  "name": "Volga-Dnepr Airlines",
-  "zh": "伏尔加第聂伯航空",
-  "zhHant": "伏爾加第聶伯航空",
+  "names": {
+    "en": "Volga-Dnepr Airlines",
+    "zh-Hans": "伏尔加第聂伯航空",
+    "zh-Hant": "伏爾加第聶伯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的货运航空公司",

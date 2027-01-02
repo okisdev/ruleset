@@ -1,7 +1,7 @@
 {
-  "name": "Candlewood Suites",
-  "zh": "Candlewood Suites",
-  "zhHant": "Candlewood Suites",
+  "names": {
+    "en": "Candlewood Suites"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

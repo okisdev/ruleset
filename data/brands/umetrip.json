@@ -1,7 +1,9 @@
 {
-  "name": "Umetrip",
-  "zh": "航旅纵横",
-  "zhHant": "航旅縱橫",
+  "names": {
+    "en": "Umetrip",
+    "zh-Hans": "航旅纵横",
+    "zh-Hant": "航旅縱橫"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "航班信息",

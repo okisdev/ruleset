@@ -1,7 +1,9 @@
 {
-  "name": "MoneyGram",
-  "zh": "速汇金",
-  "zhHant": "速匯金",
+  "names": {
+    "en": "MoneyGram",
+    "zh-Hans": "速汇金",
+    "zh-Hant": "速匯金"
+  },
   "category": "finance",
   "type": "payment",
   "about": "跨境汇款",

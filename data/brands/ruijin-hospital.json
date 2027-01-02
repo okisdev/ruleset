@@ -1,7 +1,9 @@
 {
-  "name": "Ruijin Hospital",
-  "zh": "上海瑞金医院",
-  "zhHant": "上海瑞金醫院",
+  "names": {
+    "en": "Ruijin Hospital",
+    "zh-Hans": "上海瑞金医院",
+    "zh-Hant": "上海瑞金醫院"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "公立医院",

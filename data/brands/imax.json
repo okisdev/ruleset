@@ -1,7 +1,7 @@
 {
-  "name": "IMAX",
-  "zh": "IMAX",
-  "zhHant": "IMAX",
+  "names": {
+    "en": "IMAX"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "巨幕",

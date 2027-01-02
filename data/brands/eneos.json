@@ -1,7 +1,9 @@
 {
-  "name": "ENEOS",
-  "zh": "引能仕",
-  "zhHant": "引能仕",
+  "names": {
+    "en": "ENEOS",
+    "zh-Hans": "引能仕",
+    "zh-Hant": "引能仕"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "日本的加油站",

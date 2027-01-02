@@ -1,7 +1,7 @@
 {
-  "name": "Dolce",
-  "zh": "Dolce",
-  "zhHant": "Dolce",
+  "names": {
+    "en": "Dolce"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

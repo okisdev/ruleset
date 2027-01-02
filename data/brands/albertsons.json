@@ -1,7 +1,7 @@
 {
-  "name": "Albertsons",
-  "zh": "Albertsons",
-  "zhHant": "Albertsons",
+  "names": {
+    "en": "Albertsons"
+  },
   "owner": "albertsons",
   "category": "shopping",
   "type": "supermarket",

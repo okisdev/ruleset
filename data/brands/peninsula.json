@@ -1,7 +1,9 @@
 {
-  "name": "The Peninsula",
-  "zh": "半岛酒店",
-  "zhHant": "半島酒店",
+  "names": {
+    "en": "The Peninsula",
+    "zh-Hans": "半岛酒店",
+    "zh-Hant": "半島酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "香港的奢华酒店",

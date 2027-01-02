@@ -1,7 +1,9 @@
 {
-  "name": "Haleon",
-  "zh": "赫力昂",
-  "zhHant": "赫力昂",
+  "names": {
+    "en": "Haleon",
+    "zh-Hans": "赫力昂",
+    "zh-Hant": "赫力昂"
+  },
   "owner": "haleon",
   "category": "shopping",
   "type": "medicine",

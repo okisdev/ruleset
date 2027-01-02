@@ -1,7 +1,9 @@
 {
-  "name": "MyRepublic Indonesia",
-  "zh": "MyRepublic 印度尼西亚",
-  "zhHant": "MyRepublic 印尼",
+  "names": {
+    "en": "MyRepublic Indonesia",
+    "zh-Hans": "MyRepublic 印度尼西亚",
+    "zh-Hant": "MyRepublic 印尼"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

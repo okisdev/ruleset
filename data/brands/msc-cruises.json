@@ -1,7 +1,9 @@
 {
-  "name": "MSC Cruises",
-  "zh": "地中海邮轮",
-  "zhHant": "地中海郵輪",
+  "names": {
+    "en": "MSC Cruises",
+    "zh-Hans": "地中海邮轮",
+    "zh-Hant": "地中海郵輪"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

@@ -1,7 +1,9 @@
 {
-  "name": "BMO",
-  "zh": "满地可银行",
-  "zhHant": "滿地可銀行",
+  "names": {
+    "en": "BMO",
+    "zh-Hans": "满地可银行",
+    "zh-Hant": "滿地可銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "加拿大的银行",

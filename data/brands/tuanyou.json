@@ -1,7 +1,9 @@
 {
-  "name": "Tuanyou",
-  "zh": "团油",
-  "zhHant": "團油",
+  "names": {
+    "en": "Tuanyou",
+    "zh-Hans": "团油",
+    "zh-Hant": "團油"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "聚合加油",

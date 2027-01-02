@@ -1,7 +1,9 @@
 {
-  "name": "UCSF Health",
-  "zh": "加州大学旧金山分校医疗中心",
-  "zhHant": "加州大學三藩市分校醫療中心",
+  "names": {
+    "en": "UCSF Health",
+    "zh-Hans": "加州大学旧金山分校医疗中心",
+    "zh-Hant": "加州大學三藩市分校醫療中心"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的医院",

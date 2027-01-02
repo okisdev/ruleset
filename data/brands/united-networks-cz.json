@@ -1,7 +1,9 @@
 {
-  "name": "United Networks Czech Republic",
-  "zh": "United Networks 捷克",
-  "zhHant": "United Networks 捷克",
+  "names": {
+    "en": "United Networks Czech Republic",
+    "zh-Hans": "United Networks 捷克",
+    "zh-Hant": "United Networks 捷克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "IFS",
-  "zh": "国金中心",
-  "zhHant": "國金中心",
+  "names": {
+    "en": "IFS",
+    "zh-Hans": "国金中心",
+    "zh-Hant": "國金中心"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "商场",

@@ -1,7 +1,7 @@
 {
-  "name": "MTX Connect",
-  "zh": "MTX Connect",
-  "zhHant": "MTX Connect",
+  "names": {
+    "en": "MTX Connect"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

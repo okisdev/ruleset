@@ -1,7 +1,9 @@
 {
-  "name": "Xtep",
-  "zh": "特步",
-  "zhHant": "特步",
+  "names": {
+    "en": "Xtep",
+    "zh-Hans": "特步",
+    "zh-Hant": "特步"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋",

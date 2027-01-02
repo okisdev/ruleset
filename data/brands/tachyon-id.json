@@ -1,7 +1,7 @@
 {
-  "name": "Tachyon",
-  "zh": "Tachyon",
-  "zhHant": "Tachyon",
+  "names": {
+    "en": "Tachyon"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

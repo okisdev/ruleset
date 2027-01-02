@@ -1,7 +1,7 @@
 {
-  "name": "Airblue",
-  "zh": "Airblue",
-  "zhHant": "Airblue",
+  "names": {
+    "en": "Airblue"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴基斯坦的航空公司",

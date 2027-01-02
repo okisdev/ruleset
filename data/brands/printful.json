@@ -1,7 +1,7 @@
 {
-  "name": "Printful",
-  "zh": "Printful",
-  "zhHant": "Printful",
+  "names": {
+    "en": "Printful"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "按需印刷",

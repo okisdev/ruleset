@@ -1,7 +1,9 @@
 {
-  "name": "Empire State Building",
-  "zh": "帝国大厦",
-  "zhHant": "帝國大廈",
+  "names": {
+    "en": "Empire State Building",
+    "zh-Hans": "帝国大厦",
+    "zh-Hant": "帝國大廈"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "纽约的观景台",

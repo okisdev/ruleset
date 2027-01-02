@@ -1,7 +1,9 @@
 {
-  "name": "Blue Cross Hong Kong",
-  "zh": "蓝十字保险",
-  "zhHant": "藍十字保險",
+  "names": {
+    "en": "Blue Cross Hong Kong",
+    "zh-Hans": "蓝十字保险",
+    "zh-Hant": "藍十字保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "香港的旅行险与医疗险",

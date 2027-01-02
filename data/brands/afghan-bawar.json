@@ -1,7 +1,7 @@
 {
-  "name": "Afghan Bawar",
-  "zh": "Afghan Bawar",
-  "zhHant": "Afghan Bawar",
+  "names": {
+    "en": "Afghan Bawar"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿富汗的宽带",

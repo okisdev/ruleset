@@ -1,7 +1,7 @@
 {
-  "name": "Con Edison",
-  "zh": "Con Edison",
-  "zhHant": "Con Edison",
+  "names": {
+    "en": "Con Edison"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "纽约的电力和燃气",

@@ -1,7 +1,7 @@
 {
-  "name": "Vietnamobile",
-  "zh": "Vietnamobile",
-  "zhHant": "Vietnamobile",
+  "names": {
+    "en": "Vietnamobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的运营商",

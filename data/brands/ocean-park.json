@@ -1,7 +1,9 @@
 {
-  "name": "Ocean Park",
-  "zh": "香港海洋公园",
-  "zhHant": "香港海洋公園",
+  "names": {
+    "en": "Ocean Park",
+    "zh-Hans": "香港海洋公园",
+    "zh-Hant": "香港海洋公園"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "主题乐园",

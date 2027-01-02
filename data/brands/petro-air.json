@@ -1,7 +1,7 @@
 {
-  "name": "Petro Air",
-  "zh": "Petro Air",
-  "zhHant": "Petro Air",
+  "names": {
+    "en": "Petro Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "利比亚的航空公司",

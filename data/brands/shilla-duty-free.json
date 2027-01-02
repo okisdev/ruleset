@@ -1,7 +1,9 @@
 {
-  "name": "Shilla Duty Free",
-  "zh": "新罗免税店",
-  "zhHant": "新羅免稅店",
+  "names": {
+    "en": "Shilla Duty Free",
+    "zh-Hans": "新罗免税店",
+    "zh-Hant": "新羅免稅店"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "韩国的免税店",

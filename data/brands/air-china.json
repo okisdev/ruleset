@@ -1,7 +1,9 @@
 {
-  "name": "Air China",
-  "zh": "中国国际航空",
-  "zhHant": "中國國際航空",
+  "names": {
+    "en": "Air China",
+    "zh-Hans": "中国国际航空",
+    "zh-Hant": "中國國際航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

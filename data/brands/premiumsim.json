@@ -1,7 +1,7 @@
 {
-  "name": "PremiumSIM",
-  "zh": "PremiumSIM",
-  "zhHant": "PremiumSIM",
+  "names": {
+    "en": "PremiumSIM"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

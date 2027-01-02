@@ -1,7 +1,7 @@
 {
-  "name": "ZYM Mobile",
-  "zh": "ZYM Mobile",
-  "zhHant": "ZYM Mobile",
+  "names": {
+    "en": "ZYM Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新加坡的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "PAUL",
-  "zh": "PAUL",
-  "zhHant": "PAUL",
+  "names": {
+    "en": "PAUL"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "法国的面包",

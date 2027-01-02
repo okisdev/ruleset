@@ -1,7 +1,9 @@
 {
-  "name": "Altibox Norway",
-  "zh": "Altibox 挪威",
-  "zhHant": "Altibox 挪威",
+  "names": {
+    "en": "Altibox Norway",
+    "zh-Hans": "Altibox 挪威",
+    "zh-Hant": "Altibox 挪威"
+  },
   "owner": "lyse",
   "category": "lifestyle",
   "type": "telecom",

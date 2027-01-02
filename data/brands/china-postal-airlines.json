@@ -1,7 +1,9 @@
 {
-  "name": "China Postal Airlines",
-  "zh": "中国邮政航空",
-  "zhHant": "中國郵政航空",
+  "names": {
+    "en": "China Postal Airlines",
+    "zh-Hans": "中国邮政航空",
+    "zh-Hant": "中國郵政航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的货运航空公司"

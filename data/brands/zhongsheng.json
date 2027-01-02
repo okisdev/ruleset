@@ -1,7 +1,9 @@
 {
-  "name": "Zhongsheng Group",
-  "zh": "中升集团",
-  "zhHant": "中升集團",
+  "names": {
+    "en": "Zhongsheng Group",
+    "zh-Hans": "中升集团",
+    "zh-Hant": "中升集團"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "汽车经销商",

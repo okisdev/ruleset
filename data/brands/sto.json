@@ -1,7 +1,9 @@
 {
-  "name": "STO Express",
-  "zh": "申通快递",
-  "zhHant": "申通快遞",
+  "names": {
+    "en": "STO Express",
+    "zh-Hans": "申通快递",
+    "zh-Hant": "申通快遞"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递",

@@ -1,7 +1,9 @@
 {
-  "name": "Baidu Tieba",
-  "zh": "百度贴吧",
-  "zhHant": "百度貼吧",
+  "names": {
+    "en": "Baidu Tieba",
+    "zh-Hans": "百度贴吧",
+    "zh-Hant": "百度貼吧"
+  },
   "owner": "baidu",
   "category": "social",
   "type": "social",

@@ -1,7 +1,9 @@
 {
-  "name": "Datagroup Ukraine",
-  "zh": "Datagroup 乌克兰",
-  "zhHant": "Datagroup 烏克蘭",
+  "names": {
+    "en": "Datagroup Ukraine",
+    "zh-Hans": "Datagroup 乌克兰",
+    "zh-Hant": "Datagroup 烏克蘭"
+  },
   "owner": "dvl-telecom",
   "category": "lifestyle",
   "type": "telecom",

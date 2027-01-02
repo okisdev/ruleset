@@ -1,7 +1,9 @@
 {
-  "name": "The Straits Times",
-  "zh": "海峡时报",
-  "zhHant": "海峽時報",
+  "names": {
+    "en": "The Straits Times",
+    "zh-Hans": "海峡时报",
+    "zh-Hant": "海峽時報"
+  },
   "category": "news",
   "type": "news",
   "about": "新加坡的报纸",

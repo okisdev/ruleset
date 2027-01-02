@@ -1,14 +1,14 @@
 {
-  "cap-skirring": {"name":"Cap Skirring","zh":"开普斯科灵","zhHant":"開普斯科靈","subdivision":"ZG","position":[-16.7388,12.3878],"timezone":"Africa/Dakar","wikidata":"Q727560"},
-  "dakar": {"name":"Dakar","zh":"达喀尔","zhHant":"達喀爾","subdivision":"DK","position":[-17.4751,14.7178],"timezone":"Africa/Dakar","population":2600000,"wikidata":"Q3718"},
-  "diourbel": {"name":"Diourbel","zh":"久尔贝勒","zhHant":"久爾貝勒","subdivision":"DB","position":[-16.24,14.6604],"timezone":"Africa/Dakar","population":150000,"wikidata":"Q910973"},
-  "fatick": {"name":"Fatick","zh":"法蒂克","zhHant":"法蒂克","subdivision":"FK","position":[-16.416,14.344],"timezone":"Africa/Dakar","population":24000,"wikidata":"Q430470"},
-  "kaedi": {"name":"Kaédi","zh":"卡埃迪","zhHant":"卡埃迪","subdivision":"MT","position":[-13.5,16.15],"timezone":"Africa/Dakar","population":22000,"wikidata":"Q524984"},
-  "kaolack": {"name":"Kaolack","zh":"考拉克","zhHant":"考拉克","subdivision":"KL","position":[-16.1,14.15],"timezone":"Africa/Dakar","population":280000,"wikidata":"Q847677"},
-  "kedougou": {"name":"Kédougou","zh":"凯杜古","zhHant":"凱杜古","subdivision":"KE","position":[-12.18,12.5604],"timezone":"Africa/Dakar","population":18000,"wikidata":"Q586498"},
-  "kolda": {"name":"Kolda","zh":"科尔达","zhHant":"科爾達","subdivision":"KD","position":[-14.95,12.9104],"timezone":"Africa/Dakar","population":69000,"wikidata":"Q1011890"},
-  "louga": {"name":"Louga","zh":"卢加","zhHant":"盧加","subdivision":"LG","position":[-16.25,15.6104],"timezone":"Africa/Dakar","population":85000,"wikidata":"Q280243"},
-  "tambacounda": {"name":"Tambacounda","zh":"坦巴昆达","zhHant":"坦巴昆達","subdivision":"TC","position":[-13.68,13.7804],"timezone":"Africa/Dakar","population":89000,"wikidata":"Q977305"},
-  "thies": {"name":"Thiès","zh":"捷斯","zhHant":"捷斯","subdivision":"TH","position":[-16.93,14.8104],"timezone":"Africa/Dakar","population":290000,"wikidata":"Q600693"},
-  "ziguinchor": {"name":"Ziguinchor","zh":"济金绍尔","zhHant":"濟金紹爾","subdivision":"ZG","position":[-16.29,12.59],"timezone":"Africa/Dakar","population":190000,"wikidata":"Q202776"}
+  "cap-skirring": {"names":{"en":"Cap Skirring","zh-Hans":"开普斯科灵","zh-Hant":"開普斯科靈"},"subdivision":"ZG","position":[-16.7388,12.3878],"timezone":"Africa/Dakar","wikidata":"Q727560"},
+  "dakar": {"names":{"en":"Dakar","zh-Hans":"达喀尔","zh-Hant":"達喀爾"},"subdivision":"DK","position":[-17.4751,14.7178],"timezone":"Africa/Dakar","population":2600000,"wikidata":"Q3718"},
+  "diourbel": {"names":{"en":"Diourbel","zh-Hans":"久尔贝勒","zh-Hant":"久爾貝勒"},"subdivision":"DB","position":[-16.24,14.6604],"timezone":"Africa/Dakar","population":150000,"wikidata":"Q910973"},
+  "fatick": {"names":{"en":"Fatick","zh-Hans":"法蒂克","zh-Hant":"法蒂克"},"subdivision":"FK","position":[-16.416,14.344],"timezone":"Africa/Dakar","population":24000,"wikidata":"Q430470"},
+  "kaedi": {"names":{"en":"Kaédi","zh-Hans":"卡埃迪","zh-Hant":"卡埃迪"},"subdivision":"MT","position":[-13.5,16.15],"timezone":"Africa/Dakar","population":22000,"wikidata":"Q524984"},
+  "kaolack": {"names":{"en":"Kaolack","zh-Hans":"考拉克","zh-Hant":"考拉克"},"subdivision":"KL","position":[-16.1,14.15],"timezone":"Africa/Dakar","population":280000,"wikidata":"Q847677"},
+  "kedougou": {"names":{"en":"Kédougou","zh-Hans":"凯杜古","zh-Hant":"凱杜古"},"subdivision":"KE","position":[-12.18,12.5604],"timezone":"Africa/Dakar","population":18000,"wikidata":"Q586498"},
+  "kolda": {"names":{"en":"Kolda","zh-Hans":"科尔达","zh-Hant":"科爾達"},"subdivision":"KD","position":[-14.95,12.9104],"timezone":"Africa/Dakar","population":69000,"wikidata":"Q1011890"},
+  "louga": {"names":{"en":"Louga","zh-Hans":"卢加","zh-Hant":"盧加"},"subdivision":"LG","position":[-16.25,15.6104],"timezone":"Africa/Dakar","population":85000,"wikidata":"Q280243"},
+  "tambacounda": {"names":{"en":"Tambacounda","zh-Hans":"坦巴昆达","zh-Hant":"坦巴昆達"},"subdivision":"TC","position":[-13.68,13.7804],"timezone":"Africa/Dakar","population":89000,"wikidata":"Q977305"},
+  "thies": {"names":{"en":"Thiès","zh-Hans":"捷斯","zh-Hant":"捷斯"},"subdivision":"TH","position":[-16.93,14.8104],"timezone":"Africa/Dakar","population":290000,"wikidata":"Q600693"},
+  "ziguinchor": {"names":{"en":"Ziguinchor","zh-Hans":"济金绍尔","zh-Hant":"濟金紹爾"},"subdivision":"ZG","position":[-16.29,12.59],"timezone":"Africa/Dakar","population":190000,"wikidata":"Q202776"}
 }

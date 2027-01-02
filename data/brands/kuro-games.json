@@ -1,7 +1,9 @@
 {
-  "name": "Kuro Games",
-  "zh": "库洛游戏",
-  "zhHant": "庫洛遊戲",
+  "names": {
+    "en": "Kuro Games",
+    "zh-Hans": "库洛游戏",
+    "zh-Hant": "庫洛遊戲"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "鸣潮",

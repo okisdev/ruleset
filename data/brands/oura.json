@@ -1,7 +1,7 @@
 {
-  "name": "Oura",
-  "zh": "Oura",
-  "zhHant": "Oura",
+  "names": {
+    "en": "Oura"
+  },
   "category": "lifestyle",
   "type": "electronics",
   "about": "智能戒指",

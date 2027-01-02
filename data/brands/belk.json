@@ -1,7 +1,7 @@
 {
-  "name": "Belk",
-  "zh": "Belk",
-  "zhHant": "Belk",
+  "names": {
+    "en": "Belk"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "美国的百货",

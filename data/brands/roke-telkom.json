@@ -1,7 +1,7 @@
 {
-  "name": "Roke Telkom",
-  "zh": "Roke Telkom",
-  "zhHant": "Roke Telkom",
+  "names": {
+    "en": "Roke Telkom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌干达的宽带",

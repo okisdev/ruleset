@@ -1,7 +1,9 @@
 {
-  "name": "Iraqi Airways",
-  "zh": "伊拉克航空",
-  "zhHant": "伊拉克航空",
+  "names": {
+    "en": "Iraqi Airways",
+    "zh-Hans": "伊拉克航空",
+    "zh-Hant": "伊拉克航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊拉克的航空公司",

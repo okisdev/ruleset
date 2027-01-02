@@ -1,7 +1,7 @@
 {
-  "name": "FitsAir",
-  "zh": "FitsAir",
-  "zhHant": "FitsAir",
+  "names": {
+    "en": "FitsAir"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "斯里兰卡的航空公司",

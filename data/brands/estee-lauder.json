@@ -1,7 +1,9 @@
 {
-  "name": "Estée Lauder",
-  "zh": "雅诗兰黛",
-  "zhHant": "雅詩蘭黛",
+  "names": {
+    "en": "Estée Lauder",
+    "zh-Hans": "雅诗兰黛",
+    "zh-Hant": "雅詩蘭黛"
+  },
   "owner": "estee-lauder-companies",
   "category": "shopping",
   "type": "health-beauty",

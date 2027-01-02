@@ -1,7 +1,9 @@
 {
-  "name": "GOL",
-  "zh": "高尔航空",
-  "zhHant": "高爾航空",
+  "names": {
+    "en": "GOL",
+    "zh-Hans": "高尔航空",
+    "zh-Hant": "高爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴西的航空公司",

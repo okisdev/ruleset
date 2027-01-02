@@ -1,7 +1,7 @@
 {
-  "name": "Bolt",
-  "zh": "Bolt",
-  "zhHant": "Bolt",
+  "names": {
+    "en": "Bolt"
+  },
   "category": "ai",
   "type": "software",
   "domains": [

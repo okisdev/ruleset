@@ -1,7 +1,7 @@
 {
-  "name": "Air Master",
-  "zh": "Air Master",
-  "zhHant": "Air Master",
+  "names": {
+    "en": "Air Master"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "埃及的货运航空公司"

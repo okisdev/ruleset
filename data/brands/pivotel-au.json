@@ -1,7 +1,9 @@
 {
-  "name": "Pivotel Australia",
-  "zh": "Pivotel 澳大利亚",
-  "zhHant": "Pivotel 澳洲",
+  "names": {
+    "en": "Pivotel Australia",
+    "zh-Hans": "Pivotel 澳大利亚",
+    "zh-Hant": "Pivotel 澳洲"
+  },
   "owner": "pivotel-group",
   "category": "lifestyle",
   "type": "telecom",

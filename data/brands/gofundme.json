@@ -1,7 +1,7 @@
 {
-  "name": "GoFundMe",
-  "zh": "GoFundMe",
-  "zhHant": "GoFundMe",
+  "names": {
+    "en": "GoFundMe"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "众筹捐款",

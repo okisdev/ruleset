@@ -1,7 +1,7 @@
 {
-  "name": "Prize by Radisson",
-  "zh": "Prize by Radisson",
-  "zhHant": "Prize by Radisson",
+  "names": {
+    "en": "Prize by Radisson"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

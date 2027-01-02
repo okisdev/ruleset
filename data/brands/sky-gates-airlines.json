@@ -1,7 +1,7 @@
 {
-  "name": "Sky Gates Airlines",
-  "zh": "Sky Gates Airlines",
-  "zhHant": "Sky Gates Airlines",
+  "names": {
+    "en": "Sky Gates Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的货运航空公司"

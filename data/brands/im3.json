@@ -1,7 +1,7 @@
 {
-  "name": "IM3",
-  "zh": "IM3",
-  "zhHant": "IM3",
+  "names": {
+    "en": "IM3"
+  },
   "owner": "indosat",
   "category": "lifestyle",
   "type": "telecom",

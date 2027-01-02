@@ -1,7 +1,9 @@
 {
-  "name": "Marco Polo Hotels",
-  "zh": "马哥孛罗酒店",
-  "zhHant": "馬哥孛羅酒店",
+  "names": {
+    "en": "Marco Polo Hotels",
+    "zh-Hans": "马哥孛罗酒店",
+    "zh-Hant": "馬哥孛羅酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "九龙仓旗下的酒店",

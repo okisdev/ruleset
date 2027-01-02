@@ -1,7 +1,9 @@
 {
-  "name": "Telecorp Russia",
-  "zh": "Telecorp 俄罗斯",
-  "zhHant": "Telecorp 俄羅斯",
+  "names": {
+    "en": "Telecorp Russia",
+    "zh-Hans": "Telecorp 俄罗斯",
+    "zh-Hant": "Telecorp 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

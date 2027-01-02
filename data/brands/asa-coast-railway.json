@@ -1,7 +1,9 @@
 {
-  "name": "Asa Coast Railway",
-  "zh": "阿佐海岸铁道",
-  "zhHant": "阿佐海岸鐵道",
+  "names": {
+    "en": "Asa Coast Railway",
+    "zh-Hans": "阿佐海岸铁道",
+    "zh-Hant": "阿佐海岸鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

@@ -1,7 +1,9 @@
 {
-  "name": "Myanmar Airways International",
-  "zh": "缅甸国际航空",
-  "zhHant": "緬甸國際航空",
+  "names": {
+    "en": "Myanmar Airways International",
+    "zh-Hans": "缅甸国际航空",
+    "zh-Hant": "緬甸國際航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "缅甸的航空公司",

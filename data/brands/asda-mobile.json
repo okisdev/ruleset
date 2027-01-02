@@ -1,7 +1,7 @@
 {
-  "name": "Asda Mobile",
-  "zh": "Asda Mobile",
-  "zhHant": "Asda Mobile",
+  "names": {
+    "en": "Asda Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的虚拟运营商",

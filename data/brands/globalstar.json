@@ -1,7 +1,9 @@
 {
-  "name": "Globalstar",
-  "zh": "全球星",
-  "zhHant": "全球星",
+  "names": {
+    "en": "Globalstar",
+    "zh-Hans": "全球星",
+    "zh-Hant": "全球星"
+  },
   "owner": "globalstar",
   "category": "lifestyle",
   "type": "telecom",

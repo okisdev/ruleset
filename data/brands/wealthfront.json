@@ -1,7 +1,7 @@
 {
-  "name": "Wealthfront",
-  "zh": "Wealthfront",
-  "zhHant": "Wealthfront",
+  "names": {
+    "en": "Wealthfront"
+  },
   "category": "finance",
   "type": "fund",
   "about": "智能投顾",

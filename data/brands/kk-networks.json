@@ -1,7 +1,7 @@
 {
-  "name": "KK Networks",
-  "zh": "KK Networks",
-  "zhHant": "KK Networks",
+  "names": {
+    "en": "KK Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

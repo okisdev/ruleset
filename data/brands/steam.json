@@ -1,7 +1,7 @@
 {
-  "name": "Steam",
-  "zh": "Steam",
-  "zhHant": "Steam",
+  "names": {
+    "en": "Steam"
+  },
   "category": "gaming",
   "type": "gaming",
   "domains": [

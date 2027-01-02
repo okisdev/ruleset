@@ -1,7 +1,9 @@
 {
-  "name": "Wyndham Garden",
-  "zh": "温德姆花园酒店",
-  "zhHant": "溫德姆花園酒店",
+  "names": {
+    "en": "Wyndham Garden",
+    "zh-Hans": "温德姆花园酒店",
+    "zh-Hant": "溫德姆花園酒店"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

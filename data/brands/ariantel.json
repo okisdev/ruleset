@@ -1,7 +1,7 @@
 {
-  "name": "ArianTel",
-  "zh": "ArianTel",
-  "zhHant": "ArianTel",
+  "names": {
+    "en": "ArianTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的虚拟运营商",

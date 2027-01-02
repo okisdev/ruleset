@@ -1,7 +1,9 @@
 {
-  "name": "Huorong",
-  "zh": "火绒安全",
-  "zhHant": "火絨安全",
+  "names": {
+    "en": "Huorong",
+    "zh-Hans": "火绒安全",
+    "zh-Hant": "火絨安全"
+  },
   "category": "productivity",
   "type": "software",
   "about": "杀毒",

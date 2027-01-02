@@ -1,7 +1,9 @@
 {
-  "name": "Ethio telecom",
-  "zh": "埃塞俄比亚电信",
-  "zhHant": "衣索比亞電信",
+  "names": {
+    "en": "Ethio telecom",
+    "zh-Hans": "埃塞俄比亚电信",
+    "zh-Hant": "衣索比亞電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "埃塞俄比亚的运营商",

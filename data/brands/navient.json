@@ -1,7 +1,7 @@
 {
-  "name": "Navient",
-  "zh": "Navient",
-  "zhHant": "Navient",
+  "names": {
+    "en": "Navient"
+  },
   "category": "finance",
   "type": "credit",
   "about": "美国的学生贷款",

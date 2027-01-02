@@ -1,7 +1,9 @@
 {
-  "name": "Only Mayotte",
-  "zh": "Only 马约特",
-  "zhHant": "Only 馬約特",
+  "names": {
+    "en": "Only Mayotte",
+    "zh-Hans": "Only 马约特",
+    "zh-Hant": "Only 馬約特"
+  },
   "owner": "iliad-group",
   "category": "lifestyle",
   "type": "telecom",

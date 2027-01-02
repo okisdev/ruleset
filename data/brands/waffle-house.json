@@ -1,7 +1,7 @@
 {
-  "name": "Waffle House",
-  "zh": "Waffle House",
-  "zhHant": "Waffle House",
+  "names": {
+    "en": "Waffle House"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的早餐",

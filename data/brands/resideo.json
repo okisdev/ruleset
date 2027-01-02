@@ -1,7 +1,7 @@
 {
-  "name": "Resideo",
-  "zh": "Resideo",
-  "zhHant": "Resideo",
+  "names": {
+    "en": "Resideo"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "家庭温控与安防",

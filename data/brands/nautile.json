@@ -1,7 +1,7 @@
 {
-  "name": "Nautile",
-  "zh": "Nautile",
-  "zhHant": "Nautile",
+  "names": {
+    "en": "Nautile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新喀里多尼亚的宽带",

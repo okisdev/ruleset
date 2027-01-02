@@ -1,7 +1,7 @@
 {
-  "name": "LuckySIM",
-  "zh": "LuckySIM",
-  "zhHant": "LuckySIM",
+  "names": {
+    "en": "LuckySIM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

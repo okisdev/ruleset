@@ -1,7 +1,7 @@
 {
-  "name": "Sputnik Telecommunications",
-  "zh": "Sputnik Telecommunications",
-  "zhHant": "Sputnik Telecommunications",
+  "names": {
+    "en": "Sputnik Telecommunications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

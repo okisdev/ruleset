@@ -1,7 +1,9 @@
 {
-  "name": "ASUS",
-  "zh": "华硕",
-  "zhHant": "華碩",
+  "names": {
+    "en": "ASUS",
+    "zh-Hans": "华硕",
+    "zh-Hant": "華碩"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "电脑",

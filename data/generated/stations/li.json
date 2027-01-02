@@ -1,5 +1,5 @@
 {
-  "q801403": {"type":"railway","name":"Schaan-Vaduz railway station","zh":"沙恩-瓦都兹车站","zhHant":"沙恩-瓦都茲車站","local":"Bahnhof Schaan-Vaduz","position":[9.5083,47.1686],"links":17},
-  "q978912": {"type":"railway","name":"Nendeln railway station","local":"Bahnhof Nendeln","position":[9.5418,47.2003],"links":11},
-  "q1865867": {"type":"railway","name":"Forst Hilti railway station","zh":"福斯特喜利得车站","zhHant":"福斯特喜利得車站","local":"Forst Hilti","position":[9.521,47.1813],"links":8}
+  "q801403": {"type":"railway","names":{"en":"Schaan-Vaduz railway station","zh-Hans":"沙恩-瓦都兹车站","zh-Hant":"沙恩-瓦都茲車站","de":"Bahnhof Schaan-Vaduz"},"position":[9.5083,47.1686],"links":17},
+  "q978912": {"type":"railway","names":{"en":"Nendeln railway station","de":"Bahnhof Nendeln"},"position":[9.5418,47.2003],"links":11},
+  "q1865867": {"type":"railway","names":{"en":"Forst Hilti railway station","zh-Hans":"福斯特喜利得车站","zh-Hant":"福斯特喜利得車站","de":"Forst Hilti"},"position":[9.521,47.1813],"links":8}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "QQ Mail",
-  "zh": "QQ 邮箱",
-  "zhHant": "QQ 郵箱",
+  "names": {
+    "en": "QQ Mail",
+    "zh-Hans": "QQ 邮箱",
+    "zh-Hant": "QQ 郵箱"
+  },
   "owner": "tencent",
   "category": "productivity",
   "type": "software",

@@ -1,7 +1,7 @@
 {
-  "name": "Nextlink Internet",
-  "zh": "Nextlink Internet",
-  "zhHant": "Nextlink Internet",
+  "names": {
+    "en": "Nextlink Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

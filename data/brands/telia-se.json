@@ -1,7 +1,9 @@
 {
-  "name": "Telia Sweden",
-  "zh": "Telia 瑞典",
-  "zhHant": "Telia 瑞典",
+  "names": {
+    "en": "Telia Sweden",
+    "zh-Hans": "Telia 瑞典",
+    "zh-Hant": "Telia 瑞典"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Tailscale",
-  "zh": "Tailscale",
-  "zhHant": "Tailscale",
+  "names": {
+    "en": "Tailscale"
+  },
   "category": "cloud",
   "type": "software",
   "domains": [

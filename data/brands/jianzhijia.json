@@ -1,7 +1,9 @@
 {
-  "name": "Jianzhijia",
-  "zh": "健之佳",
-  "zhHant": "健之佳",
+  "names": {
+    "en": "Jianzhijia",
+    "zh-Hans": "健之佳",
+    "zh-Hant": "健之佳"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "药店",

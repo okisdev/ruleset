@@ -1,7 +1,7 @@
 {
-  "name": "Bilt",
-  "zh": "Bilt",
-  "zhHant": "Bilt",
+  "names": {
+    "en": "Bilt"
+  },
   "category": "finance",
   "type": "payment",
   "about": "美国的房租积分",

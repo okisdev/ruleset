@@ -1,7 +1,7 @@
 {
-  "name": "Reverb",
-  "zh": "Reverb",
-  "zhHant": "Reverb",
+  "names": {
+    "en": "Reverb"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "二手乐器",

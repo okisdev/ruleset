@@ -1,7 +1,7 @@
 {
-  "name": "Oxygen.id",
-  "zh": "Oxygen.id",
-  "zhHant": "Oxygen.id",
+  "names": {
+    "en": "Oxygen.id"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

@@ -1,3 +1,3 @@
 {
-  "02jrgcx64": {"name":"University of New Caledonia","zh":"新喀里多尼亚大学","zhHant":"新喀里多尼亞大學","local":"Université de la Nouvelle-Calédonie","aliases":["UNC"],"place":"Noumea","position":[166.419,-22.2689],"domains":["unc.nc","univ-nc.nc"],"url":"https://www.univ-nc.nc/","established":1987,"links":11}
+  "02jrgcx64": {"names":{"en":"University of New Caledonia","zh-Hans":"新喀里多尼亚大学","zh-Hant":"新喀里多尼亞大學","fr":"Université de la Nouvelle-Calédonie"},"aliases":["UNC"],"place":"Noumea","position":[166.419,-22.2689],"domains":["unc.nc","univ-nc.nc"],"url":"https://www.univ-nc.nc/","established":1987,"links":11}
 }

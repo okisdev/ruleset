@@ -1,7 +1,9 @@
 {
-  "name": "Huntington Bank",
-  "zh": "亨廷顿银行",
-  "zhHant": "亨廷頓銀行",
+  "names": {
+    "en": "Huntington Bank",
+    "zh-Hans": "亨廷顿银行",
+    "zh-Hant": "亨廷頓銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的银行",

@@ -1,7 +1,9 @@
 {
-  "name": "Altel Malaysia",
-  "zh": "Altel 马来西亚",
-  "zhHant": "Altel 馬來西亞",
+  "names": {
+    "en": "Altel Malaysia",
+    "zh-Hans": "Altel 马来西亚",
+    "zh-Hant": "Altel 馬來西亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的运营商",

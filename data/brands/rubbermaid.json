@@ -1,7 +1,9 @@
 {
-  "name": "Rubbermaid",
-  "zh": "乐柏美",
-  "zhHant": "樂柏美",
+  "names": {
+    "en": "Rubbermaid",
+    "zh-Hans": "乐柏美",
+    "zh-Hant": "樂柏美"
+  },
   "category": "shopping",
   "type": "household",
   "about": "收纳",

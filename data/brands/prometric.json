@@ -1,7 +1,7 @@
 {
-  "name": "Prometric",
-  "zh": "Prometric",
-  "zhHant": "Prometric",
+  "names": {
+    "en": "Prometric"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "考场",

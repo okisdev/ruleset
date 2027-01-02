@@ -1,7 +1,9 @@
 {
-  "name": "Sanofi",
-  "zh": "赛诺菲",
-  "zhHant": "賽諾菲",
+  "names": {
+    "en": "Sanofi",
+    "zh-Hans": "赛诺菲",
+    "zh-Hant": "賽諾菲"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药",

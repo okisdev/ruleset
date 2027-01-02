@@ -1,7 +1,9 @@
 {
-  "name": "California DMV",
-  "zh": "加州车辆管理局",
-  "zhHant": "加州車輛管理局",
+  "names": {
+    "en": "California DMV",
+    "zh-Hans": "加州车辆管理局",
+    "zh-Hant": "加州車輛管理局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "驾照和车辆登记",

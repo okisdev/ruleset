@@ -1,7 +1,7 @@
 {
-  "name": "Kalshi",
-  "zh": "Kalshi",
-  "zhHant": "Kalshi",
+  "names": {
+    "en": "Kalshi"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "预测市场",

@@ -1,7 +1,9 @@
 {
-  "name": "MTN Benin",
-  "zh": "MTN 贝宁",
-  "zhHant": "MTN 貝寧",
+  "names": {
+    "en": "MTN Benin",
+    "zh-Hans": "MTN 贝宁",
+    "zh-Hant": "MTN 貝寧"
+  },
   "owner": "mtn-group",
   "category": "lifestyle",
   "type": "telecom",

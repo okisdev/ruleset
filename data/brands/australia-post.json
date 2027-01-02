@@ -1,7 +1,9 @@
 {
-  "name": "Australia Post",
-  "zh": "澳大利亚邮政",
-  "zhHant": "澳洲郵政",
+  "names": {
+    "en": "Australia Post",
+    "zh-Hans": "澳大利亚邮政",
+    "zh-Hant": "澳洲郵政"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "澳大利亚的邮政",

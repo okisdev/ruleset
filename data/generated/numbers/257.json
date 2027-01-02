@@ -1,17 +1,17 @@
 {
   "places": [
-    {"name":"Bujumbura"},
-    {"name":"West zone"},
-    {"name":"Rural areas"},
-    {"name":"North zone"},
-    {"name":"Central east zone"},
-    {"name":"South zone"}
+    {"names":{"en":"Bujumbura"}},
+    {"names":{"en":"West zone"}},
+    {"names":{"en":"Rural areas"}},
+    {"names":{"en":"North zone"}},
+    {"names":{"en":"Central east zone"}},
+    {"names":{"en":"South zone"}}
   ],
   "carriers": [
-    {"name":"Leo"},
-    {"name":"Lumitel"},
-    {"name":"Smart Mobile"},
-    {"name":"Onatel"}
+    {"names":{"en":"Leo"}},
+    {"names":{"en":"Lumitel"}},
+    {"names":{"en":"Smart Mobile"}},
+    {"names":{"en":"Onatel"}}
   ],
   "prefixes": {
     "2572220": [0,null],

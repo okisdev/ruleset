@@ -1,7 +1,7 @@
 {
-  "name": "Korek Telecom",
-  "zh": "Korek Telecom",
-  "zhHant": "Korek Telecom",
+  "names": {
+    "en": "Korek Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的运营商",

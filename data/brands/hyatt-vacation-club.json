@@ -1,7 +1,7 @@
 {
-  "name": "Hyatt Vacation Club",
-  "zh": "Hyatt Vacation Club",
-  "zhHant": "Hyatt Vacation Club",
+  "names": {
+    "en": "Hyatt Vacation Club"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

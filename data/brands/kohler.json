@@ -1,7 +1,9 @@
 {
-  "name": "Kohler",
-  "zh": "科勒",
-  "zhHant": "科勒",
+  "names": {
+    "en": "Kohler",
+    "zh-Hans": "科勒",
+    "zh-Hant": "科勒"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

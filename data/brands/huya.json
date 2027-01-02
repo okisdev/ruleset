@@ -1,7 +1,9 @@
 {
-  "name": "Huya",
-  "zh": "虎牙直播",
-  "zhHant": "虎牙直播",
+  "names": {
+    "en": "Huya",
+    "zh-Hans": "虎牙直播",
+    "zh-Hant": "虎牙直播"
+  },
   "category": "social",
   "type": "streaming",
   "about": "游戏直播",

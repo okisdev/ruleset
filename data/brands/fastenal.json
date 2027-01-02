@@ -1,7 +1,9 @@
 {
-  "name": "Fastenal",
-  "zh": "快扣",
-  "zhHant": "快扣",
+  "names": {
+    "en": "Fastenal",
+    "zh-Hans": "快扣",
+    "zh-Hant": "快扣"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "工业品",

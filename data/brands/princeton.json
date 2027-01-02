@@ -1,7 +1,9 @@
 {
-  "name": "Princeton University",
-  "zh": "普林斯顿大学",
-  "zhHant": "普林斯頓大學",
+  "names": {
+    "en": "Princeton University",
+    "zh-Hans": "普林斯顿大学",
+    "zh-Hant": "普林斯頓大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

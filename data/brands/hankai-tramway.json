@@ -1,7 +1,9 @@
 {
-  "name": "Hankai Tramway",
-  "zh": "阪堺电气轨道",
-  "zhHant": "阪堺電氣軌道",
+  "names": {
+    "en": "Hankai Tramway",
+    "zh-Hans": "阪堺电气轨道",
+    "zh-Hant": "阪堺電氣軌道"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的电车",

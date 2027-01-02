@@ -1,7 +1,9 @@
 {
-  "name": "Tanyu",
-  "zh": "探鱼",
-  "zhHant": "探魚",
+  "names": {
+    "en": "Tanyu",
+    "zh-Hans": "探鱼",
+    "zh-Hant": "探魚"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "烤鱼",

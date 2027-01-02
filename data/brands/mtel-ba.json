@@ -1,7 +1,7 @@
 {
-  "name": "m:tel Bosnia and Herzegovina",
-  "zh": "m:tel Bosnia and Herzegovina",
-  "zhHant": "m:tel Bosnia and Herzegovina",
+  "names": {
+    "en": "m:tel Bosnia and Herzegovina"
+  },
   "owner": "telekom-srbija",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Peacock",
-  "zh": "孔雀",
-  "zhHant": "孔雀",
+  "names": {
+    "en": "Peacock",
+    "zh-Hans": "孔雀",
+    "zh-Hant": "孔雀"
+  },
   "owner": "comcast",
   "category": "video",
   "type": "streaming",

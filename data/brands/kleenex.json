@@ -1,7 +1,9 @@
 {
-  "name": "Kleenex",
-  "zh": "舒洁",
-  "zhHant": "舒潔",
+  "names": {
+    "en": "Kleenex",
+    "zh-Hans": "舒洁",
+    "zh-Hant": "舒潔"
+  },
   "owner": "kimberly-clark",
   "category": "shopping",
   "type": "household",

@@ -1,7 +1,9 @@
 {
-  "name": "Bose",
-  "zh": "博士",
-  "zhHant": "博士",
+  "names": {
+    "en": "Bose",
+    "zh-Hans": "博士",
+    "zh-Hant": "博士"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "耳机和音响",

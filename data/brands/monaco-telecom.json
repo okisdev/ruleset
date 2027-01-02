@@ -1,7 +1,7 @@
 {
-  "name": "Monaco Telecom",
-  "zh": "Monaco Telecom",
-  "zhHant": "Monaco Telecom",
+  "names": {
+    "en": "Monaco Telecom"
+  },
   "owner": "monaco-telecom",
   "category": "lifestyle",
   "type": "telecom",

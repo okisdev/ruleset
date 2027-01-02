@@ -1,7 +1,7 @@
 {
-  "name": "Expo",
-  "zh": "Expo",
-  "zhHant": "Expo",
+  "names": {
+    "en": "Expo"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

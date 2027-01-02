@@ -1,7 +1,7 @@
 {
-  "name": "Source Mobile",
-  "zh": "Source Mobile",
-  "zhHant": "Source Mobile",
+  "names": {
+    "en": "Source Mobile"
+  },
   "owner": "bouygues",
   "category": "lifestyle",
   "type": "telecom",

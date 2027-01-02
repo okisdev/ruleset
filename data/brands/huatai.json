@@ -1,7 +1,9 @@
 {
-  "name": "Huatai Securities",
-  "zh": "华泰证券",
-  "zhHant": "華泰證券",
+  "names": {
+    "en": "Huatai Securities",
+    "zh-Hans": "华泰证券",
+    "zh-Hant": "華泰證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "券商",

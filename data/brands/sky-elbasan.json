@@ -1,7 +1,7 @@
 {
-  "name": "Sky Elbasan",
-  "zh": "Sky Elbasan",
-  "zhHant": "Sky Elbasan",
+  "names": {
+    "en": "Sky Elbasan"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿尔巴尼亚的宽带",

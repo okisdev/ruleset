@@ -1,7 +1,9 @@
 {
-  "name": "Guoquan",
-  "zh": "锅圈食汇",
-  "zhHant": "鍋圈食匯",
+  "names": {
+    "en": "Guoquan",
+    "zh-Hans": "锅圈食汇",
+    "zh-Hant": "鍋圈食匯"
+  },
   "category": "shopping",
   "type": "fresh-food",
   "about": "火锅食材",

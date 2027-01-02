@@ -1,7 +1,7 @@
 {
-  "name": "Naver",
-  "zh": "Naver",
-  "zhHant": "Naver",
+  "names": {
+    "en": "Naver"
+  },
   "owner": "naver",
   "category": "social",
   "type": "news",

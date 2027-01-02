@@ -1,7 +1,9 @@
 {
-  "name": "Orange Mali",
-  "zh": "Orange 马里",
-  "zhHant": "Orange 馬里",
+  "names": {
+    "en": "Orange Mali",
+    "zh-Hans": "Orange 马里",
+    "zh-Hant": "Orange 馬里"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "buybuy BABY",
-  "zh": "buybuy BABY",
-  "zhHant": "buybuy BABY",
+  "names": {
+    "en": "buybuy BABY"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "美国的母婴店",

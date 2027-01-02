@@ -1,7 +1,9 @@
 {
-  "name": "Tera Wellness",
-  "zh": "一兆韦德",
-  "zhHant": "一兆韋德",
+  "names": {
+    "en": "Tera Wellness",
+    "zh-Hans": "一兆韦德",
+    "zh-Hant": "一兆韋德"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "健身房",

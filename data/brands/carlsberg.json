@@ -1,7 +1,9 @@
 {
-  "name": "Carlsberg",
-  "zh": "嘉士伯",
-  "zhHant": "嘉士伯",
+  "names": {
+    "en": "Carlsberg",
+    "zh-Hans": "嘉士伯",
+    "zh-Hant": "嘉士伯"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "啤酒",

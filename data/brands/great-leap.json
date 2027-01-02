@@ -1,7 +1,9 @@
 {
-  "name": "Great Leap Brewing",
-  "zh": "大跃啤酒",
-  "zhHant": "大躍啤酒",
+  "names": {
+    "en": "Great Leap Brewing",
+    "zh-Hans": "大跃啤酒",
+    "zh-Hant": "大躍啤酒"
+  },
   "category": "lifestyle",
   "type": "bar",
   "about": "北京的精酿啤酒",

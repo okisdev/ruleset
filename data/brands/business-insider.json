@@ -1,7 +1,9 @@
 {
-  "name": "Business Insider",
-  "zh": "商业内幕",
-  "zhHant": "商業內幕",
+  "names": {
+    "en": "Business Insider",
+    "zh-Hans": "商业内幕",
+    "zh-Hant": "商業內幕"
+  },
   "category": "news",
   "type": "news",
   "about": "商业新闻",

@@ -1,7 +1,9 @@
 {
-  "name": "Hallmark",
-  "zh": "贺曼",
-  "zhHant": "賀曼",
+  "names": {
+    "en": "Hallmark",
+    "zh-Hans": "贺曼",
+    "zh-Hant": "賀曼"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "贺卡",

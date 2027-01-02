@@ -1,7 +1,9 @@
 {
-  "name": "DingTalk",
-  "zh": "钉钉",
-  "zhHant": "釘釘",
+  "names": {
+    "en": "DingTalk",
+    "zh-Hans": "钉钉",
+    "zh-Hant": "釘釘"
+  },
   "owner": "alibaba",
   "category": "productivity",
   "type": "software",

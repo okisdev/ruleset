@@ -1,7 +1,7 @@
 {
-  "name": "Comteco",
-  "zh": "Comteco",
-  "zhHant": "Comteco",
+  "names": {
+    "en": "Comteco"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "玻利维亚的宽带",

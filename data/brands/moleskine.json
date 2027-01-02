@@ -1,7 +1,9 @@
 {
-  "name": "Moleskine",
-  "zh": "魔力斯奇那",
-  "zhHant": "魔力斯奇那",
+  "names": {
+    "en": "Moleskine",
+    "zh-Hans": "魔力斯奇那",
+    "zh-Hant": "魔力斯奇那"
+  },
   "category": "shopping",
   "type": "books",
   "about": "笔记本",

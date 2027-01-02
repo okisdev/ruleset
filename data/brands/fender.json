@@ -1,7 +1,9 @@
 {
-  "name": "Fender",
-  "zh": "芬达",
-  "zhHant": "芬達",
+  "names": {
+    "en": "Fender",
+    "zh-Hans": "芬达",
+    "zh-Hant": "芬達"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "吉他",

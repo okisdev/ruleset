@@ -1,7 +1,7 @@
 {
-  "name": "Synchrony",
-  "zh": "Synchrony",
-  "zhHant": "Synchrony",
+  "names": {
+    "en": "Synchrony"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的联名卡",

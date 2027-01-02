@@ -1,7 +1,9 @@
 {
-  "name": "Fuqiao",
-  "zh": "重庆富侨",
-  "zhHant": "重慶富僑",
+  "names": {
+    "en": "Fuqiao",
+    "zh-Hans": "重庆富侨",
+    "zh-Hant": "重慶富僑"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "足疗",

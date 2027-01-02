@@ -1,7 +1,7 @@
 {
-  "name": "Sosh",
-  "zh": "Sosh",
-  "zhHant": "Sosh",
+  "names": {
+    "en": "Sosh"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

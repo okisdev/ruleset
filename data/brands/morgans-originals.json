@@ -1,7 +1,7 @@
 {
-  "name": "Morgans Originals",
-  "zh": "Morgans Originals",
-  "zhHant": "Morgans Originals",
+  "names": {
+    "en": "Morgans Originals"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "JB Hi-Fi Mobile",
-  "zh": "JB Hi-Fi Mobile",
-  "zhHant": "JB Hi-Fi Mobile",
+  "names": {
+    "en": "JB Hi-Fi Mobile"
+  },
   "owner": "jb-hi-fi",
   "category": "lifestyle",
   "type": "telecom",

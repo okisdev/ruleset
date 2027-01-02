@@ -1,7 +1,9 @@
 {
-  "name": "Cotti Coffee",
-  "zh": "库迪咖啡",
-  "zhHant": "庫迪咖啡",
+  "names": {
+    "en": "Cotti Coffee",
+    "zh-Hans": "库迪咖啡",
+    "zh-Hant": "庫迪咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "连锁咖啡",

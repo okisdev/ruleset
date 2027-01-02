@@ -1,7 +1,7 @@
 {
-  "name": "Hondutel",
-  "zh": "Hondutel",
-  "zhHant": "Hondutel",
+  "names": {
+    "en": "Hondutel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的运营商",

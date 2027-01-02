@@ -1,7 +1,9 @@
 {
-  "name": "Tre Sweden",
-  "zh": "Tre 瑞典",
-  "zhHant": "Tre 瑞典",
+  "names": {
+    "en": "Tre Sweden",
+    "zh-Hans": "Tre 瑞典",
+    "zh-Hant": "Tre 瑞典"
+  },
   "owner": "ck-hutchison",
   "category": "lifestyle",
   "type": "telecom",

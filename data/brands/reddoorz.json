@@ -1,7 +1,7 @@
 {
-  "name": "RedDoorz",
-  "zh": "RedDoorz",
-  "zhHant": "RedDoorz",
+  "names": {
+    "en": "RedDoorz"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "东南亚的经济酒店",

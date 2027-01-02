@@ -1,7 +1,9 @@
 {
-  "name": "Laiyifen",
-  "zh": "来伊份",
-  "zhHant": "來伊份",
+  "names": {
+    "en": "Laiyifen",
+    "zh-Hans": "来伊份",
+    "zh-Hant": "來伊份"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "零食",

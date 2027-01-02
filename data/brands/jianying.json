@@ -1,7 +1,9 @@
 {
-  "name": "Jianying",
-  "zh": "剪映",
-  "zhHant": "剪映",
+  "names": {
+    "en": "Jianying",
+    "zh-Hans": "剪映",
+    "zh-Hant": "剪映"
+  },
   "owner": "bytedance",
   "category": "video",
   "type": "software",

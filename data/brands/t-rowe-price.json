@@ -1,7 +1,9 @@
 {
-  "name": "T. Rowe Price",
-  "zh": "普信",
-  "zhHant": "普信",
+  "names": {
+    "en": "T. Rowe Price",
+    "zh-Hans": "普信",
+    "zh-Hant": "普信"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金公司",

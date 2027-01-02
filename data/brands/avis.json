@@ -1,7 +1,9 @@
 {
-  "name": "Avis",
-  "zh": "安飞士",
-  "zhHant": "安飛士",
+  "names": {
+    "en": "Avis",
+    "zh-Hans": "安飞士",
+    "zh-Hant": "安飛士"
+  },
   "owner": "avis-budget",
   "category": "lifestyle",
   "type": "car-rental",

@@ -1,7 +1,7 @@
 {
-  "name": "Brilliant",
-  "zh": "Brilliant",
-  "zhHant": "Brilliant",
+  "names": {
+    "en": "Brilliant"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "数理课程",

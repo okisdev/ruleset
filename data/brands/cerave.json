@@ -1,7 +1,9 @@
 {
-  "name": "CeraVe",
-  "zh": "适乐肤",
-  "zhHant": "適樂膚",
+  "names": {
+    "en": "CeraVe",
+    "zh-Hans": "适乐肤",
+    "zh-Hant": "適樂膚"
+  },
   "owner": "loreal",
   "category": "shopping",
   "type": "health-beauty",

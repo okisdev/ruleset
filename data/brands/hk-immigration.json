@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Immigration Department",
-  "zh": "香港入境事务处",
-  "zhHant": "香港入境事務處",
+  "names": {
+    "en": "Hong Kong Immigration Department",
+    "zh-Hans": "香港入境事务处",
+    "zh-Hant": "香港入境事務處"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "签证与身份证",

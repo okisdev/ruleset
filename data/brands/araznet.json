@@ -1,7 +1,7 @@
 {
-  "name": "ArazNET",
-  "zh": "ArazNET",
-  "zhHant": "ArazNET",
+  "names": {
+    "en": "ArazNET"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

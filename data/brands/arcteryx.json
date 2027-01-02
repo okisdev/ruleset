@@ -1,7 +1,9 @@
 {
-  "name": "Arc'teryx",
-  "zh": "始祖鸟",
-  "zhHant": "始祖鳥",
+  "names": {
+    "en": "Arc'teryx",
+    "zh-Hans": "始祖鸟",
+    "zh-Hant": "始祖鳥"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "户外服饰",

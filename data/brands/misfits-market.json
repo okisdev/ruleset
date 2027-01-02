@@ -1,7 +1,7 @@
 {
-  "name": "Misfits Market",
-  "zh": "Misfits Market",
-  "zhHant": "Misfits Market",
+  "names": {
+    "en": "Misfits Market"
+  },
   "category": "shopping",
   "type": "fresh-food",
   "about": "美国的生鲜电商",

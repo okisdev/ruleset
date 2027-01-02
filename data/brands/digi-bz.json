@@ -1,7 +1,9 @@
 {
-  "name": "Digi Belize",
-  "zh": "Digi 伯利兹",
-  "zhHant": "Digi 伯利茲",
+  "names": {
+    "en": "Digi Belize",
+    "zh-Hans": "Digi 伯利兹",
+    "zh-Hant": "Digi 伯利茲"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伯利兹的运营商",

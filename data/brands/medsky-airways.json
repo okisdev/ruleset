@@ -1,7 +1,7 @@
 {
-  "name": "Medsky Airways",
-  "zh": "Medsky Airways",
-  "zhHant": "Medsky Airways",
+  "names": {
+    "en": "Medsky Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "利比亚的航空公司",

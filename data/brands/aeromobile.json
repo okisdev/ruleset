@@ -1,7 +1,7 @@
 {
-  "name": "AeroMobile",
-  "zh": "AeroMobile",
-  "zhHant": "AeroMobile",
+  "names": {
+    "en": "AeroMobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的运营商",

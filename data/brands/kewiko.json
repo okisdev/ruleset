@@ -1,7 +1,7 @@
 {
-  "name": "Kewiko",
-  "zh": "Kewiko",
-  "zhHant": "Kewiko",
+  "names": {
+    "en": "Kewiko"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "蒙古的宽带",

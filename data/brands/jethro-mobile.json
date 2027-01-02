@@ -1,7 +1,7 @@
 {
-  "name": "Jethro Mobile",
-  "zh": "Jethro Mobile",
-  "zhHant": "Jethro Mobile",
+  "names": {
+    "en": "Jethro Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "TUI fly Nordic",
-  "zh": "TUI fly 北欧",
-  "zhHant": "TUI fly 北歐",
+  "names": {
+    "en": "TUI fly Nordic",
+    "zh-Hans": "TUI fly 北欧",
+    "zh-Hant": "TUI fly 北歐"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "瑞典的航空公司",

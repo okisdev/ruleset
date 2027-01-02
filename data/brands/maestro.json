@@ -1,7 +1,7 @@
 {
-  "name": "Maestro",
-  "zh": "Maestro",
-  "zhHant": "Maestro",
+  "names": {
+    "en": "Maestro"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

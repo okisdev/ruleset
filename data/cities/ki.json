@@ -1,6 +1,6 @@
 {
-  "aranuka": {"name":"Aranuka","zh":"阿拉努卡环礁","zhHant":"阿拉努卡環礁","position":[173.6338,0.1919],"timezone":"Pacific/Tarawa","wikidata":"Q626095"},
-  "butaritari": {"name":"Butaritari","zh":"布塔里塔里","zhHant":"布塔里塔里","position":[172.814,3.0878],"timezone":"Pacific/Tarawa","wikidata":"Q9182428"},
-  "kiritimati": {"name":"Kiritimati","zh":"圣诞岛","zhHant":"聖誕島","position":[-157.4,1.85],"timezone":"Pacific/Kiritimati","wikidata":"Q193331"},
-  "tarawa": {"name":"Tarawa","zh":"塔拉瓦","zhHant":"塔拉瓦","position":[173.0176,1.3382],"timezone":"Pacific/Tarawa","population":29000,"wikidata":"Q131233"}
+  "aranuka": {"names":{"en":"Aranuka","zh-Hans":"阿拉努卡环礁","zh-Hant":"阿拉努卡環礁"},"position":[173.6338,0.1919],"timezone":"Pacific/Tarawa","wikidata":"Q626095"},
+  "butaritari": {"names":{"en":"Butaritari","zh-Hans":"布塔里塔里","zh-Hant":"布塔里塔里"},"position":[172.814,3.0878],"timezone":"Pacific/Tarawa","wikidata":"Q9182428"},
+  "kiritimati": {"names":{"en":"Kiritimati","zh-Hans":"圣诞岛","zh-Hant":"聖誕島"},"position":[-157.4,1.85],"timezone":"Pacific/Kiritimati","wikidata":"Q193331"},
+  "tarawa": {"names":{"en":"Tarawa","zh-Hans":"塔拉瓦","zh-Hant":"塔拉瓦"},"position":[173.0176,1.3382],"timezone":"Pacific/Tarawa","population":29000,"wikidata":"Q131233"}
 }

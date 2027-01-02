@@ -1,7 +1,9 @@
 {
-  "name": "Marc Jacobs",
-  "zh": "莫杰",
-  "zhHant": "莫傑",
+  "names": {
+    "en": "Marc Jacobs",
+    "zh-Hans": "莫杰",
+    "zh-Hant": "莫傑"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

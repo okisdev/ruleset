@@ -1,7 +1,7 @@
 {
-  "name": "TruConnect",
-  "zh": "TruConnect",
-  "zhHant": "TruConnect",
+  "names": {
+    "en": "TruConnect"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

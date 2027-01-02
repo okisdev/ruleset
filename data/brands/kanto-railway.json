@@ -1,7 +1,9 @@
 {
-  "name": "Kanto Railway",
-  "zh": "关东铁道",
-  "zhHant": "關東鐵道",
+  "names": {
+    "en": "Kanto Railway",
+    "zh-Hans": "关东铁道",
+    "zh-Hant": "關東鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

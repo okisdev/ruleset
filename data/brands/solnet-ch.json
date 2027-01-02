@@ -1,7 +1,7 @@
 {
-  "name": "SolNet",
-  "zh": "SolNet",
-  "zhHant": "SolNet",
+  "names": {
+    "en": "SolNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的宽带",

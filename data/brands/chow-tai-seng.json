@@ -1,7 +1,9 @@
 {
-  "name": "Chow Tai Seng",
-  "zh": "周大生",
-  "zhHant": "周大生",
+  "names": {
+    "en": "Chow Tai Seng",
+    "zh-Hans": "周大生",
+    "zh-Hant": "周大生"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "珠宝",

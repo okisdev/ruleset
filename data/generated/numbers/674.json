@@ -1,8 +1,8 @@
 {
   "places": [],
   "carriers": [
-    {"name":"NEOTEL"},
-    {"name":"Digicel"}
+    {"names":{"en":"NEOTEL"}},
+    {"names":{"en":"Digicel"}}
   ],
   "prefixes": {
     "6742": [null,0],

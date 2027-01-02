@@ -1,7 +1,7 @@
 {
-  "name": "Starling Bank",
-  "zh": "Starling Bank",
-  "zhHant": "Starling Bank",
+  "names": {
+    "en": "Starling Bank"
+  },
   "category": "finance",
   "type": "bank",
   "about": "英国的数字银行",

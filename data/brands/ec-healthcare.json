@@ -1,7 +1,9 @@
 {
-  "name": "EC Healthcare",
-  "zh": "医思健康",
-  "zhHant": "醫思健康",
+  "names": {
+    "en": "EC Healthcare",
+    "zh-Hans": "医思健康",
+    "zh-Hant": "醫思健康"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "香港的医疗集团",

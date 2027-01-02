@@ -1,7 +1,9 @@
 {
-  "name": "Takao Tozan Electric Railway",
-  "zh": "高尾登山电铁",
-  "zhHant": "高尾登山電鐵",
+  "names": {
+    "en": "Takao Tozan Electric Railway",
+    "zh-Hans": "高尾登山电铁",
+    "zh-Hant": "高尾登山電鐵"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

@@ -1,7 +1,7 @@
 {
-  "name": "Afterpay",
-  "zh": "Afterpay",
-  "zhHant": "Afterpay",
+  "names": {
+    "en": "Afterpay"
+  },
   "owner": "block",
   "category": "finance",
   "type": "payment",

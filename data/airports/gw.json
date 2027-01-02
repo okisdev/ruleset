@@ -1,3 +1,3 @@
 {
-  "osvaldo-vieira-international-airport": {"iata":"OXB","icao":"GGOV","type":"large","name":"Osvaldo Vieira International Airport","zh":"奥斯瓦尔多·维埃拉国际机场","zhHant":"奧斯瓦爾多·維埃拉國際機場","city":"gw-bissau","timezone":"Africa/Bissau","position":[-15.6536,11.8943]}
+  "osvaldo-vieira-international-airport": {"iata":"OXB","icao":"GGOV","type":"large","names":{"en":"Osvaldo Vieira International Airport","zh-Hans":"奥斯瓦尔多·维埃拉国际机场","zh-Hant":"奧斯瓦爾多·維埃拉國際機場"},"city":"gw-bissau","timezone":"Africa/Bissau","position":[-15.6536,11.8943]}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Lamborghini",
-  "zh": "兰博基尼",
-  "zhHant": "林寶堅尼",
+  "names": {
+    "en": "Lamborghini",
+    "zh-Hans": "兰博基尼",
+    "zh-Hant": "林寶堅尼"
+  },
   "owner": "volkswagen-group",
   "category": "lifestyle",
   "type": "automaker",

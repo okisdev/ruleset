@@ -1,7 +1,7 @@
 {
-  "name": "Airtable",
-  "zh": "Airtable",
-  "zhHant": "Airtable",
+  "names": {
+    "en": "Airtable"
+  },
   "category": "productivity",
   "type": "software",
   "about": "表格数据库",

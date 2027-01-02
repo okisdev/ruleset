@@ -1,5 +1,5 @@
 {
-  "01qjrx392": {"name":"University of Liechtenstein","zh":"列支敦士登大学","zhHant":"列支敦士登大學","local":"Universität Liechtenstein","place":"Vaduz","position":[9.5162,47.1498],"domains":["uni.li"],"url":"https://www.uni.li","established":1961,"links":22},
-  "021m3j510": {"name":"International Academy of Philosophy","local":"Internationale Akademie für Philosophie","aliases":["IAP"],"place":"Gamprin","position":[9.5074,47.2112],"domains":["iap.li"],"url":"https://iap.li/","established":1986,"links":6},
-  "02pg2aq98": {"name":"Private University in the Principality of Liechtenstein","local":"Private Universität im Fürstentum Liechtenstein","aliases":["UFL"],"place":"Triesen","position":[9.5266,47.1082],"domains":["ufl.li"],"url":"https://www.ufl.li/","established":2000,"links":4}
+  "01qjrx392": {"names":{"en":"University of Liechtenstein","zh-Hans":"列支敦士登大学","zh-Hant":"列支敦士登大學","de":"Universität Liechtenstein"},"place":"Vaduz","position":[9.5162,47.1498],"domains":["uni.li"],"url":"https://www.uni.li","established":1961,"links":22},
+  "021m3j510": {"names":{"en":"International Academy of Philosophy","de":"Internationale Akademie für Philosophie"},"aliases":["IAP"],"place":"Gamprin","position":[9.5074,47.2112],"domains":["iap.li"],"url":"https://iap.li/","established":1986,"links":6},
+  "02pg2aq98": {"names":{"en":"Private University in the Principality of Liechtenstein","de":"Private Universität im Fürstentum Liechtenstein"},"aliases":["UFL"],"place":"Triesen","position":[9.5266,47.1082],"domains":["ufl.li"],"url":"https://www.ufl.li/","established":2000,"links":4}
 }

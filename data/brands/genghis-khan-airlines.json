@@ -1,7 +1,9 @@
 {
-  "name": "Genghis Khan Airlines",
-  "zh": "天骄航空",
-  "zhHant": "天驕航空",
+  "names": {
+    "en": "Genghis Khan Airlines",
+    "zh-Hans": "天骄航空",
+    "zh-Hant": "天驕航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

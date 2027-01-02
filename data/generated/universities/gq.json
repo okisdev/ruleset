@@ -1,4 +1,4 @@
 {
-  "045m93336": {"name":"National University of Equatorial Guinea","local":"Universidad Nacional de Guinea Ecuatorial","aliases":["UNGE"],"place":"Malabo","position":[8.7752,3.7468],"established":1995,"links":13},
-  "05y121968": {"name":"Afro-American University of Central Africa","aliases":["AAUCA","Universidad Afro-Americana de África Central"],"place":"Ciudad de la Paz","position":[10.8592,1.6072],"domains":["aaucauniversity.com"],"url":"https://aaucauniversity.com","established":2015,"links":2}
+  "045m93336": {"names":{"en":"National University of Equatorial Guinea","es":"Universidad Nacional de Guinea Ecuatorial"},"aliases":["UNGE"],"place":"Malabo","position":[8.7752,3.7468],"established":1995,"links":13},
+  "05y121968": {"names":{"en":"Afro-American University of Central Africa"},"aliases":["AAUCA","Universidad Afro-Americana de África Central"],"place":"Ciudad de la Paz","position":[10.8592,1.6072],"domains":["aaucauniversity.com"],"url":"https://aaucauniversity.com","established":2015,"links":2}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Dedao",
-  "zh": "得到",
-  "zhHant": "得到",
+  "names": {
+    "en": "Dedao",
+    "zh-Hans": "得到",
+    "zh-Hant": "得到"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "知识付费",

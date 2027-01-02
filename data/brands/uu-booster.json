@@ -1,7 +1,9 @@
 {
-  "name": "UU Booster",
-  "zh": "网易 UU 加速器",
-  "zhHant": "網易 UU 加速器",
+  "names": {
+    "en": "UU Booster",
+    "zh-Hans": "网易 UU 加速器",
+    "zh-Hant": "網易 UU 加速器"
+  },
   "owner": "netease",
   "category": "gaming",
   "type": "gaming",

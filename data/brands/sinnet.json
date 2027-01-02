@@ -1,7 +1,9 @@
 {
-  "name": "Sinnet",
-  "zh": "光环新网",
-  "zhHant": "光環新網",
+  "names": {
+    "en": "Sinnet",
+    "zh-Hans": "光环新网",
+    "zh-Hant": "光環新網"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的宽带",

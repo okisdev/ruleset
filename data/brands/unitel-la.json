@@ -1,7 +1,9 @@
 {
-  "name": "Unitel Laos",
-  "zh": "Unitel 老挝",
-  "zhHant": "Unitel 老撾",
+  "names": {
+    "en": "Unitel Laos",
+    "zh-Hans": "Unitel 老挝",
+    "zh-Hant": "Unitel 老撾"
+  },
   "owner": "viettel",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "HiSky",
-  "zh": "HiSky",
-  "zhHant": "HiSky",
+  "names": {
+    "en": "HiSky"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "摩尔多瓦的航空公司",

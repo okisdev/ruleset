@@ -1,7 +1,7 @@
 {
-  "name": "Wingo",
-  "zh": "Wingo",
-  "zhHant": "Wingo",
+  "names": {
+    "en": "Wingo"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "哥伦比亚的航空公司",

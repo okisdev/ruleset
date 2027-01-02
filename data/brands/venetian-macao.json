@@ -1,7 +1,9 @@
 {
-  "name": "The Venetian Macao",
-  "zh": "澳门威尼斯人",
-  "zhHant": "澳門威尼斯人",
+  "names": {
+    "en": "The Venetian Macao",
+    "zh-Hans": "澳门威尼斯人",
+    "zh-Hant": "澳門威尼斯人"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "澳门的度假村",

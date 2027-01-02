@@ -1,7 +1,7 @@
 {
-  "name": "Smart & Final",
-  "zh": "Smart & Final",
-  "zhHant": "Smart & Final",
+  "names": {
+    "en": "Smart & Final"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的超市",

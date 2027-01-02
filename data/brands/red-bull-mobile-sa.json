@@ -1,7 +1,9 @@
 {
-  "name": "Red Bull MOBILE Saudi Arabia",
-  "zh": "Red Bull MOBILE 沙特阿拉伯",
-  "zhHant": "Red Bull MOBILE 沙地阿拉伯",
+  "names": {
+    "en": "Red Bull MOBILE Saudi Arabia",
+    "zh-Hans": "Red Bull MOBILE 沙特阿拉伯",
+    "zh-Hant": "Red Bull MOBILE 沙地阿拉伯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "沙特阿拉伯的虚拟运营商",

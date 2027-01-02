@@ -1,7 +1,9 @@
 {
-  "name": "Phoenix Bicycles",
-  "zh": "凤凰自行车",
-  "zhHant": "鳳凰自行車",
+  "names": {
+    "en": "Phoenix Bicycles",
+    "zh-Hans": "凤凰自行车",
+    "zh-Hant": "鳳凰自行車"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "自行车",

@@ -1,7 +1,9 @@
 {
-  "name": "CNT Ecuador",
-  "zh": "CNT 厄瓜多尔",
-  "zhHant": "CNT 厄瓜多爾",
+  "names": {
+    "en": "CNT Ecuador",
+    "zh-Hans": "CNT 厄瓜多尔",
+    "zh-Hant": "CNT 厄瓜多爾"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "厄瓜多尔的运营商",

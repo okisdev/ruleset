@@ -1,7 +1,9 @@
 {
-  "name": "Cotai Water Jet",
-  "zh": "金光飞航",
-  "zhHant": "金光飛航",
+  "names": {
+    "en": "Cotai Water Jet",
+    "zh-Hans": "金光飞航",
+    "zh-Hant": "金光飛航"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "港澳船票",

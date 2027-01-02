@@ -1,7 +1,7 @@
 {
-  "name": "Lucky Strike Entertainment",
-  "zh": "Lucky Strike Entertainment",
-  "zhHant": "Lucky Strike Entertainment",
+  "names": {
+    "en": "Lucky Strike Entertainment"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "保龄球",

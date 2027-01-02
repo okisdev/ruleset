@@ -1,7 +1,9 @@
 {
-  "name": "Qihoo 360",
-  "zh": "360",
-  "zhHant": "360",
+  "names": {
+    "en": "Qihoo 360",
+    "zh-Hans": "360",
+    "zh-Hant": "360"
+  },
   "category": "platform",
   "type": "software",
   "domains": [

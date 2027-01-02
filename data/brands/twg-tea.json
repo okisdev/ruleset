@@ -1,7 +1,7 @@
 {
-  "name": "TWG Tea",
-  "zh": "TWG Tea",
-  "zhHant": "TWG Tea",
+  "names": {
+    "en": "TWG Tea"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "新加坡的茶",

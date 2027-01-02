@@ -1,7 +1,7 @@
 {
-  "name": "Enred",
-  "zh": "Enred",
-  "zhHant": "Enred",
+  "names": {
+    "en": "Enred"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

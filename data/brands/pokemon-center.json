@@ -1,7 +1,9 @@
 {
-  "name": "Pokémon Center",
-  "zh": "宝可梦中心",
-  "zhHant": "寶可夢中心",
+  "names": {
+    "en": "Pokémon Center",
+    "zh-Hans": "宝可梦中心",
+    "zh-Hant": "寶可夢中心"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "宝可梦",

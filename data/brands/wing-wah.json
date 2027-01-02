@@ -1,7 +1,9 @@
 {
-  "name": "Wing Wah",
-  "zh": "荣华饼家",
-  "zhHant": "榮華餅家",
+  "names": {
+    "en": "Wing Wah",
+    "zh-Hans": "荣华饼家",
+    "zh-Hant": "榮華餅家"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "香港的月饼",

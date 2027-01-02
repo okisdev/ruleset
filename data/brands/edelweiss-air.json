@@ -1,7 +1,9 @@
 {
-  "name": "Edelweiss Air",
-  "zh": "雪绒花航空",
-  "zhHant": "雪絨花航空",
+  "names": {
+    "en": "Edelweiss Air",
+    "zh-Hans": "雪绒花航空",
+    "zh-Hant": "雪絨花航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "瑞士的航空公司",

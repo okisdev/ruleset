@@ -1,9 +1,9 @@
 {
-  "beer-sheva": {"name":"Beer Sheva","zh":"贝尔谢巴","zhHant":"貝爾謝巴","subdivision":"D","position":[34.83,31.25],"timezone":"Asia/Jerusalem","population":210000,"wikidata":"Q41843"},
-  "eilat": {"name":"Eilat","zh":"埃拉特","zhHant":"埃拉特","subdivision":"D","position":[34.95,29.55],"timezone":"Asia/Jerusalem","wikidata":"Q134762"},
-  "haifa": {"name":"Haifa","zh":"海法","zhHant":"海法","subdivision":"HA","position":[34.9781,32.8224],"timezone":"Asia/Jerusalem","population":1000000,"wikidata":"Q41621"},
-  "jerusalem": {"name":"Jerusalem","zh":"耶路撒冷","zhHant":"耶路撒冷","subdivision":"JM","position":[35.2066,31.7784],"timezone":"Asia/Jerusalem","population":1000000,"wikidata":"Q1218"},
-  "nazareth": {"name":"Nazareth","zh":"拿撒勒","zhHant":"拿撒勒","subdivision":"Z","position":[35.2955,32.704],"timezone":"Asia/Jerusalem","population":150000,"wikidata":"Q430776"},
-  "ramla": {"name":"Ramla","zh":"拉姆拉","zhHant":"拉姆拉","subdivision":"M","position":[34.8667,31.9167],"timezone":"Asia/Jerusalem","population":64000,"wikidata":"Q221447"},
-  "tel-aviv": {"name":"Tel Aviv","zh":"特拉维夫","zhHant":"特拉維夫","subdivision":"TA","position":[34.7681,32.0819],"timezone":"Asia/Jerusalem","population":3100000,"wikidata":"Q33935"}
+  "beer-sheva": {"names":{"en":"Beer Sheva","zh-Hans":"贝尔谢巴","zh-Hant":"貝爾謝巴"},"subdivision":"D","position":[34.83,31.25],"timezone":"Asia/Jerusalem","population":210000,"wikidata":"Q41843"},
+  "eilat": {"names":{"en":"Eilat","zh-Hans":"埃拉特","zh-Hant":"埃拉特"},"subdivision":"D","position":[34.95,29.55],"timezone":"Asia/Jerusalem","wikidata":"Q134762"},
+  "haifa": {"names":{"en":"Haifa","zh-Hans":"海法","zh-Hant":"海法"},"subdivision":"HA","position":[34.9781,32.8224],"timezone":"Asia/Jerusalem","population":1000000,"wikidata":"Q41621"},
+  "jerusalem": {"names":{"en":"Jerusalem","zh-Hans":"耶路撒冷","zh-Hant":"耶路撒冷"},"subdivision":"JM","position":[35.2066,31.7784],"timezone":"Asia/Jerusalem","population":1000000,"wikidata":"Q1218"},
+  "nazareth": {"names":{"en":"Nazareth","zh-Hans":"拿撒勒","zh-Hant":"拿撒勒"},"subdivision":"Z","position":[35.2955,32.704],"timezone":"Asia/Jerusalem","population":150000,"wikidata":"Q430776"},
+  "ramla": {"names":{"en":"Ramla","zh-Hans":"拉姆拉","zh-Hant":"拉姆拉"},"subdivision":"M","position":[34.8667,31.9167],"timezone":"Asia/Jerusalem","population":64000,"wikidata":"Q221447"},
+  "tel-aviv": {"names":{"en":"Tel Aviv","zh-Hans":"特拉维夫","zh-Hant":"特拉維夫"},"subdivision":"TA","position":[34.7681,32.0819],"timezone":"Asia/Jerusalem","population":3100000,"wikidata":"Q33935"}
 }

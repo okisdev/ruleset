@@ -1,7 +1,9 @@
 {
-  "name": "iKang",
-  "zh": "爱康国宾",
-  "zhHant": "愛康國賓",
+  "names": {
+    "en": "iKang",
+    "zh-Hans": "爱康国宾",
+    "zh-Hant": "愛康國賓"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "体检",

@@ -1,7 +1,7 @@
 {
-  "name": "TIME Internet",
-  "zh": "TIME Internet",
-  "zhHant": "TIME Internet",
+  "names": {
+    "en": "TIME Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的宽带",

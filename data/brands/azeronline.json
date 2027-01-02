@@ -1,7 +1,7 @@
 {
-  "name": "Azeronline",
-  "zh": "Azeronline",
-  "zhHant": "Azeronline",
+  "names": {
+    "en": "Azeronline"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

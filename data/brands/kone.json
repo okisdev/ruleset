@@ -1,7 +1,9 @@
 {
-  "name": "KONE",
-  "zh": "通力电梯",
-  "zhHant": "通力電梯",
+  "names": {
+    "en": "KONE",
+    "zh-Hans": "通力电梯",
+    "zh-Hant": "通力電梯"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电梯",

@@ -1,7 +1,9 @@
 {
-  "name": "Lloyds Bank",
-  "zh": "劳埃德银行",
-  "zhHant": "勞埃德銀行",
+  "names": {
+    "en": "Lloyds Bank",
+    "zh-Hans": "劳埃德银行",
+    "zh-Hant": "勞埃德銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "英国的银行",

@@ -1,7 +1,9 @@
 {
-  "name": "Cinema City",
-  "zh": "戏院城市",
-  "zhHant": "戲院城市",
+  "names": {
+    "en": "Cinema City",
+    "zh-Hans": "戏院城市",
+    "zh-Hant": "戲院城市"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "香港的影院",

@@ -1,7 +1,7 @@
 {
-  "name": "Azure",
-  "zh": "Azure",
-  "zhHant": "Azure",
+  "names": {
+    "en": "Azure"
+  },
   "owner": "microsoft",
   "category": "cloud",
   "type": "software",

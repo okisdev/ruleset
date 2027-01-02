@@ -1,7 +1,7 @@
 {
-  "name": "hi-ho",
-  "zh": "hi-ho",
-  "zhHant": "hi-ho",
+  "names": {
+    "en": "hi-ho"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

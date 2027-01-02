@@ -1,7 +1,9 @@
 {
-  "name": "HelloTech Bangladesh",
-  "zh": "HelloTech 孟加拉国",
-  "zhHant": "HelloTech 孟加拉",
+  "names": {
+    "en": "HelloTech Bangladesh",
+    "zh-Hans": "HelloTech 孟加拉国",
+    "zh-Hant": "HelloTech 孟加拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

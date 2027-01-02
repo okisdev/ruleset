@@ -1,7 +1,9 @@
 {
-  "name": "Nagoya Guideway Bus",
-  "zh": "名古屋导轨巴士",
-  "zhHant": "名古屋導軌巴士",
+  "names": {
+    "en": "Nagoya Guideway Bus",
+    "zh-Hans": "名古屋导轨巴士",
+    "zh-Hant": "名古屋導軌巴士"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的新交通",

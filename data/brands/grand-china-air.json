@@ -1,7 +1,9 @@
 {
-  "name": "Grand China Air",
-  "zh": "大新华航空",
-  "zhHant": "大新華航空",
+  "names": {
+    "en": "Grand China Air",
+    "zh-Hans": "大新华航空",
+    "zh-Hant": "大新華航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

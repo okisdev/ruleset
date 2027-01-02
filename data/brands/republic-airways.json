@@ -1,7 +1,9 @@
 {
-  "name": "Republic Airways",
-  "zh": "共和航空",
-  "zhHant": "共和航空",
+  "names": {
+    "en": "Republic Airways",
+    "zh-Hans": "共和航空",
+    "zh-Hant": "共和航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

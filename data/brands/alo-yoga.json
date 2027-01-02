@@ -1,7 +1,7 @@
 {
-  "name": "Alo Yoga",
-  "zh": "Alo Yoga",
-  "zhHant": "Alo Yoga",
+  "names": {
+    "en": "Alo Yoga"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "瑜伽服",

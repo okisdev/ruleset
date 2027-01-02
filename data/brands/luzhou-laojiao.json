@@ -1,7 +1,9 @@
 {
-  "name": "Luzhou Laojiao",
-  "zh": "泸州老窖",
-  "zhHant": "瀘州老窖",
+  "names": {
+    "en": "Luzhou Laojiao",
+    "zh-Hans": "泸州老窖",
+    "zh-Hant": "瀘州老窖"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "白酒",

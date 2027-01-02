@@ -1,7 +1,9 @@
 {
-  "name": "El Corte Inglés",
-  "zh": "英格列斯",
-  "zhHant": "英格列斯",
+  "names": {
+    "en": "El Corte Inglés",
+    "zh-Hans": "英格列斯",
+    "zh-Hant": "英格列斯"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "西班牙的百货",

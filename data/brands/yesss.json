@@ -1,7 +1,7 @@
 {
-  "name": "yesss!",
-  "zh": "yesss!",
-  "zhHant": "yesss!",
+  "names": {
+    "en": "yesss!"
+  },
   "owner": "a1-group",
   "category": "lifestyle",
   "type": "telecom",

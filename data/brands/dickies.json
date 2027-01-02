@@ -1,7 +1,9 @@
 {
-  "name": "Dickies",
-  "zh": "迪凯斯",
-  "zhHant": "迪凱斯",
+  "names": {
+    "en": "Dickies",
+    "zh-Hans": "迪凯斯",
+    "zh-Hant": "迪凱斯"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "工装",

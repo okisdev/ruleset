@@ -1,7 +1,7 @@
 {
-  "name": "Syriatel",
-  "zh": "Syriatel",
-  "zhHant": "Syriatel",
+  "names": {
+    "en": "Syriatel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "叙利亚的运营商",

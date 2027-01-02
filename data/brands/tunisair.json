@@ -1,7 +1,9 @@
 {
-  "name": "Tunisair",
-  "zh": "突尼斯航空",
-  "zhHant": "突尼斯航空",
+  "names": {
+    "en": "Tunisair",
+    "zh-Hans": "突尼斯航空",
+    "zh-Hant": "突尼斯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "突尼斯的航空公司",

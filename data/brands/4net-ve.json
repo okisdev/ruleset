@@ -1,7 +1,9 @@
 {
-  "name": "4Net Venezuela",
-  "zh": "4Net 委内瑞拉",
-  "zhHant": "4Net 委內瑞拉",
+  "names": {
+    "en": "4Net Venezuela",
+    "zh-Hans": "4Net 委内瑞拉",
+    "zh-Hant": "4Net 委內瑞拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

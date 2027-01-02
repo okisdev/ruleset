@@ -1,7 +1,7 @@
 {
-  "name": "Hand & Stone",
-  "zh": "Hand & Stone",
-  "zhHant": "Hand & Stone",
+  "names": {
+    "en": "Hand & Stone"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美国的按摩",

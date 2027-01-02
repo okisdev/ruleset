@@ -1,7 +1,7 @@
 {
-  "name": "Hi Internet",
-  "zh": "Hi Internet",
-  "zhHant": "Hi Internet",
+  "names": {
+    "en": "Hi Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的宽带",

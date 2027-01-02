@@ -1,9 +1,9 @@
 {
-  "BOSLLCLC": {"name":"Bank of Saint Lucia Limited","lei":"2549000X7ZI1Z3Q0SJ56"},
-  "BSLULCLC": {"name":"Proven Bank (St. Lucia) Limited","lei":"254900R6OTLKYG4HE332"},
-  "EULULCL1": {"name":"EURO EXIM BANK LIMITED","lei":"894500LTESFZH553M544"},
-  "GVLCLCLC": {"name":"GOVERNMENT OF ST LUCIA","lei":"213800TD77W87BZYP661"},
-  "HMBTLCLC": {"name":"BERKELEY BANK & TRUST LIMITED","lei":"213800GL8IU2EJVXG214"},
-  "PTRVLCLC": {"name":"PETRUS PRIVATE BANK LIMITED","lei":"254900ROEPGQJSQAZN74"},
-  "STTTLCLC": {"name":"Alter Bank Ltd.","lei":"254900UGYQCNZ0PJB202"}
+  "BOSLLCLC": {"names":{"en":"Bank of Saint Lucia Limited"},"lei":"2549000X7ZI1Z3Q0SJ56"},
+  "BSLULCLC": {"names":{"en":"Proven Bank (St. Lucia) Limited"},"lei":"254900R6OTLKYG4HE332"},
+  "EULULCL1": {"names":{"en":"EURO EXIM BANK LIMITED"},"lei":"894500LTESFZH553M544"},
+  "GVLCLCLC": {"names":{"en":"GOVERNMENT OF ST LUCIA"},"lei":"213800TD77W87BZYP661"},
+  "HMBTLCLC": {"names":{"en":"BERKELEY BANK & TRUST LIMITED"},"lei":"213800GL8IU2EJVXG214"},
+  "PTRVLCLC": {"names":{"en":"PETRUS PRIVATE BANK LIMITED"},"lei":"254900ROEPGQJSQAZN74"},
+  "STTTLCLC": {"names":{"en":"Alter Bank Ltd."},"lei":"254900UGYQCNZ0PJB202"}
 }

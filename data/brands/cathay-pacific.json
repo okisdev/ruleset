@@ -1,7 +1,9 @@
 {
-  "name": "Cathay Pacific",
-  "zh": "国泰航空",
-  "zhHant": "國泰航空",
+  "names": {
+    "en": "Cathay Pacific",
+    "zh-Hans": "国泰航空",
+    "zh-Hant": "國泰航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "香港的航空公司",

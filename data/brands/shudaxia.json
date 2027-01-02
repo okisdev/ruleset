@@ -1,7 +1,9 @@
 {
-  "name": "Shu Da Xia",
-  "zh": "蜀大侠",
-  "zhHant": "蜀大俠",
+  "names": {
+    "en": "Shu Da Xia",
+    "zh-Hans": "蜀大侠",
+    "zh-Hant": "蜀大俠"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "火锅",

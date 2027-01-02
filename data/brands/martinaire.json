@@ -1,7 +1,7 @@
 {
-  "name": "Martinaire",
-  "zh": "Martinaire",
-  "zhHant": "Martinaire",
+  "names": {
+    "en": "Martinaire"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

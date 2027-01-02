@@ -1,7 +1,7 @@
 {
-  "name": "Air Excel",
-  "zh": "Air Excel",
-  "zhHant": "Air Excel",
+  "names": {
+    "en": "Air Excel"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "坦桑尼亚的航空公司",

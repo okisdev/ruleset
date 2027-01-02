@@ -1,7 +1,9 @@
 {
-  "name": "Radisson Hotels",
-  "zh": "丽笙酒店",
-  "zhHant": "麗笙酒店",
+  "names": {
+    "en": "Radisson Hotels",
+    "zh-Hans": "丽笙酒店",
+    "zh-Hant": "麗笙酒店"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

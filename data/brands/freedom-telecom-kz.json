@@ -1,7 +1,9 @@
 {
-  "name": "Freedom Telecom Kazakhstan",
-  "zh": "Freedom Telecom 哈萨克斯坦",
-  "zhHant": "Freedom Telecom 哈薩克",
+  "names": {
+    "en": "Freedom Telecom Kazakhstan",
+    "zh-Hans": "Freedom Telecom 哈萨克斯坦",
+    "zh-Hant": "Freedom Telecom 哈薩克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哈萨克斯坦的宽带",

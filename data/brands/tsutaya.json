@@ -1,7 +1,9 @@
 {
-  "name": "Tsutaya Books",
-  "zh": "茑屋书店",
-  "zhHant": "蔦屋書店",
+  "names": {
+    "en": "Tsutaya Books",
+    "zh-Hans": "茑屋书店",
+    "zh-Hant": "蔦屋書店"
+  },
   "category": "shopping",
   "type": "books",
   "about": "书店",

@@ -1,7 +1,7 @@
 {
-  "name": "WASH Laundry",
-  "zh": "WASH Laundry",
-  "zhHant": "WASH Laundry",
+  "names": {
+    "en": "WASH Laundry"
+  },
   "category": "shopping",
   "type": "vending",
   "about": "投币洗衣",

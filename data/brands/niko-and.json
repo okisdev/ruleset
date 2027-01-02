@@ -1,7 +1,7 @@
 {
-  "name": "niko and ...",
-  "zh": "niko and ...",
-  "zhHant": "niko and ...",
+  "names": {
+    "en": "niko and ..."
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "日本的服装",

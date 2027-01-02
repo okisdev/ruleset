@@ -1,7 +1,9 @@
 {
-  "name": "Telekabel North Macedonia",
-  "zh": "Telekabel 北马其顿",
-  "zhHant": "Telekabel 北馬其頓",
+  "names": {
+    "en": "Telekabel North Macedonia",
+    "zh-Hans": "Telekabel 北马其顿",
+    "zh-Hant": "Telekabel 北馬其頓"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "北马其顿的虚拟运营商",

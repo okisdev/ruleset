@@ -1,7 +1,9 @@
 {
-  "name": "CIBN",
-  "zh": "国广视听",
-  "zhHant": "國廣視聽",
+  "names": {
+    "en": "CIBN",
+    "zh-Hans": "国广视听",
+    "zh-Hant": "國廣視聽"
+  },
   "category": "video",
   "type": "streaming",
   "about": "网络电视",

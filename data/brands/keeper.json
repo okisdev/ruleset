@@ -1,7 +1,7 @@
 {
-  "name": "Keeper",
-  "zh": "Keeper",
-  "zhHant": "Keeper",
+  "names": {
+    "en": "Keeper"
+  },
   "category": "productivity",
   "type": "software",
   "about": "密码管理",

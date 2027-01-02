@@ -1,7 +1,7 @@
 {
-  "name": "Fly Erbil",
-  "zh": "Fly Erbil",
-  "zhHant": "Fly Erbil",
+  "names": {
+    "en": "Fly Erbil"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊拉克的航空公司",

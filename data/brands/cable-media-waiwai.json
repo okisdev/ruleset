@@ -1,7 +1,7 @@
 {
-  "name": "Cable Media Waiwai",
-  "zh": "Cable Media Waiwai",
-  "zhHant": "Cable Media Waiwai",
+  "names": {
+    "en": "Cable Media Waiwai"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Liquid Home DR Congo",
-  "zh": "Liquid Home 刚果（金）",
-  "zhHant": "Liquid Home 剛果（金）",
+  "names": {
+    "en": "Liquid Home DR Congo",
+    "zh-Hans": "Liquid Home 刚果（金）",
+    "zh-Hant": "Liquid Home 剛果（金）"
+  },
   "owner": "cassava-technologies",
   "category": "lifestyle",
   "type": "telecom",

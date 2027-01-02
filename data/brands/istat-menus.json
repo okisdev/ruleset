@@ -1,7 +1,7 @@
 {
-  "name": "iStat Menus",
-  "zh": "iStat Menus",
-  "zhHant": "iStat Menus",
+  "names": {
+    "en": "iStat Menus"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

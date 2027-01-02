@@ -1,7 +1,9 @@
 {
-  "name": "Local Vietnam",
-  "zh": "Local 越南",
-  "zhHant": "Local 越南",
+  "names": {
+    "en": "Local Vietnam",
+    "zh-Hans": "Local 越南",
+    "zh-Hant": "Local 越南"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Maxnet Ukraine",
-  "zh": "Maxnet 乌克兰",
-  "zhHant": "Maxnet 烏克蘭",
+  "names": {
+    "en": "Maxnet Ukraine",
+    "zh-Hans": "Maxnet 乌克兰",
+    "zh-Hant": "Maxnet 烏克蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

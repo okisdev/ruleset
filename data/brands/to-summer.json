@@ -1,7 +1,9 @@
 {
-  "name": "To Summer",
-  "zh": "观夏",
-  "zhHant": "觀夏",
+  "names": {
+    "en": "To Summer",
+    "zh-Hans": "观夏",
+    "zh-Hant": "觀夏"
+  },
   "category": "shopping",
   "type": "household",
   "about": "香氛"

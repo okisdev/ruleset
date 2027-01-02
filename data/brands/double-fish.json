@@ -1,7 +1,9 @@
 {
-  "name": "Double Fish",
-  "zh": "双鱼",
-  "zhHant": "雙魚",
+  "names": {
+    "en": "Double Fish",
+    "zh-Hans": "双鱼",
+    "zh-Hant": "雙魚"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "乒乓球",

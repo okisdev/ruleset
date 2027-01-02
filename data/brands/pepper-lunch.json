@@ -1,7 +1,9 @@
 {
-  "name": "Pepper Lunch",
-  "zh": "胡椒厨房",
-  "zhHant": "胡椒廚房",
+  "names": {
+    "en": "Pepper Lunch",
+    "zh-Hans": "胡椒厨房",
+    "zh-Hant": "胡椒廚房"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "铁板饭",

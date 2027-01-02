@@ -1,7 +1,7 @@
 {
-  "name": "FPT Telecom",
-  "zh": "FPT Telecom",
-  "zhHant": "FPT Telecom",
+  "names": {
+    "en": "FPT Telecom"
+  },
   "owner": "fpt",
   "category": "lifestyle",
   "type": "telecom",

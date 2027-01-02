@@ -1,7 +1,9 @@
 {
-  "name": "Digitel Venezuela",
-  "zh": "Digitel 委内瑞拉",
-  "zhHant": "Digitel 委內瑞拉",
+  "names": {
+    "en": "Digitel Venezuela",
+    "zh-Hans": "Digitel 委内瑞拉",
+    "zh-Hant": "Digitel 委內瑞拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Fornet",
-  "zh": "福奈特",
-  "zhHant": "福奈特",
+  "names": {
+    "en": "Fornet",
+    "zh-Hans": "福奈特",
+    "zh-Hant": "福奈特"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "洗衣",

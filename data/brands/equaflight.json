@@ -1,7 +1,7 @@
 {
-  "name": "Equaflight",
-  "zh": "Equaflight",
-  "zhHant": "Equaflight",
+  "names": {
+    "en": "Equaflight"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "刚果布的航空公司",

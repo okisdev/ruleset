@@ -1,7 +1,7 @@
 {
-  "name": "Quantcom",
-  "zh": "Quantcom",
-  "zhHant": "Quantcom",
+  "names": {
+    "en": "Quantcom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

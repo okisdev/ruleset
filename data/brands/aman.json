@@ -1,7 +1,9 @@
 {
-  "name": "Aman",
-  "zh": "安缦",
-  "zhHant": "安縵",
+  "names": {
+    "en": "Aman",
+    "zh-Hans": "安缦",
+    "zh-Hant": "安縵"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "奢华度假酒店",

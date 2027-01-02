@@ -1,7 +1,9 @@
 {
-  "name": "Bloks",
-  "zh": "布鲁可",
-  "zhHant": "布魯可",
+  "names": {
+    "en": "Bloks",
+    "zh-Hans": "布鲁可",
+    "zh-Hant": "布魯可"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "积木",

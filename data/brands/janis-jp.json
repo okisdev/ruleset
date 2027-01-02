@@ -1,7 +1,7 @@
 {
-  "name": "JANIS",
-  "zh": "JANIS",
-  "zhHant": "JANIS",
+  "names": {
+    "en": "JANIS"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的宽带",

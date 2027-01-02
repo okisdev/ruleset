@@ -1,7 +1,9 @@
 {
-  "name": "QQ Music",
-  "zh": "QQ 音乐",
-  "zhHant": "QQ 音樂",
+  "names": {
+    "en": "QQ Music",
+    "zh-Hans": "QQ 音乐",
+    "zh-Hant": "QQ 音樂"
+  },
   "owner": "tencent",
   "category": "music",
   "type": "streaming",

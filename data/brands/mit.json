@@ -1,7 +1,9 @@
 {
-  "name": "Massachusetts Institute of Technology",
-  "zh": "麻省理工学院",
-  "zhHant": "麻省理工學院",
+  "names": {
+    "en": "Massachusetts Institute of Technology",
+    "zh-Hans": "麻省理工学院",
+    "zh-Hant": "麻省理工學院"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

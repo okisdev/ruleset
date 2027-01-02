@@ -1,7 +1,9 @@
 {
-  "name": "Hilton",
-  "zh": "希尔顿",
-  "zhHant": "希爾頓",
+  "names": {
+    "en": "Hilton",
+    "zh-Hans": "希尔顿",
+    "zh-Hant": "希爾頓"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

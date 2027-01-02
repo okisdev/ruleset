@@ -1,7 +1,7 @@
 {
-  "name": "CEIBA Intercontinental",
-  "zh": "CEIBA Intercontinental",
-  "zhHant": "CEIBA Intercontinental",
+  "names": {
+    "en": "CEIBA Intercontinental"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "赤道几内亚的航空公司"

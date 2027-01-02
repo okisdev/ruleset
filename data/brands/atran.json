@@ -1,7 +1,7 @@
 {
-  "name": "ATRAN",
-  "zh": "ATRAN",
-  "zhHant": "ATRAN",
+  "names": {
+    "en": "ATRAN"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的货运航空公司",

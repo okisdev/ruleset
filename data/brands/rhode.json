@@ -1,7 +1,7 @@
 {
-  "name": "Rhode",
-  "zh": "Rhode",
-  "zhHant": "Rhode",
+  "names": {
+    "en": "Rhode"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

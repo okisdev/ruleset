@@ -1,7 +1,9 @@
 {
-  "name": "People's Daily",
-  "zh": "人民日报",
-  "zhHant": "人民日報",
+  "names": {
+    "en": "People's Daily",
+    "zh-Hans": "人民日报",
+    "zh-Hant": "人民日報"
+  },
   "category": "news",
   "type": "news",
   "about": "报纸",

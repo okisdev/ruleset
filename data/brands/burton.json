@@ -1,7 +1,9 @@
 {
-  "name": "Burton",
-  "zh": "伯顿",
-  "zhHant": "伯頓",
+  "names": {
+    "en": "Burton",
+    "zh-Hans": "伯顿",
+    "zh-Hant": "伯頓"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "滑雪板",

@@ -1,7 +1,7 @@
 {
-  "name": "Fenercell",
-  "zh": "Fenercell",
-  "zhHant": "Fenercell",
+  "names": {
+    "en": "Fenercell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Joshin Electric Railway",
-  "zh": "上信电铁",
-  "zhHant": "上信電鐵",
+  "names": {
+    "en": "Joshin Electric Railway",
+    "zh-Hans": "上信电铁",
+    "zh-Hant": "上信電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

@@ -1,7 +1,7 @@
 {
-  "name": "Devin",
-  "zh": "Devin",
-  "zhHant": "Devin",
+  "names": {
+    "en": "Devin"
+  },
   "owner": "cognition",
   "category": "ai",
   "type": "software",

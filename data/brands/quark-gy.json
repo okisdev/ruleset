@@ -1,7 +1,7 @@
 {
-  "name": "Quark Communications",
-  "zh": "Quark Communications",
-  "zhHant": "Quark Communications",
+  "names": {
+    "en": "Quark Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "圭亚那的宽带"

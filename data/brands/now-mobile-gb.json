@@ -1,7 +1,9 @@
 {
-  "name": "Now Mobile UK",
-  "zh": "Now Mobile 英国",
-  "zhHant": "Now Mobile 英國",
+  "names": {
+    "en": "Now Mobile UK",
+    "zh-Hans": "Now Mobile 英国",
+    "zh-Hant": "Now Mobile 英國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Pepephone",
-  "zh": "Pepephone",
-  "zhHant": "Pepephone",
+  "names": {
+    "en": "Pepephone"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

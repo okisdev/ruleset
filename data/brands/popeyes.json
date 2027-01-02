@@ -1,7 +1,9 @@
 {
-  "name": "Popeyes",
-  "zh": "派派思",
-  "zhHant": "派派思",
+  "names": {
+    "en": "Popeyes",
+    "zh-Hans": "派派思",
+    "zh-Hant": "派派思"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "炸鸡",

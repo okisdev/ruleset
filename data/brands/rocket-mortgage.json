@@ -1,7 +1,7 @@
 {
-  "name": "Rocket Mortgage",
-  "zh": "Rocket Mortgage",
-  "zhHant": "Rocket Mortgage",
+  "names": {
+    "en": "Rocket Mortgage"
+  },
   "category": "finance",
   "type": "credit",
   "about": "美国的房贷",

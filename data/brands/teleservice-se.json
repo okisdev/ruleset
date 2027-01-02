@@ -1,7 +1,7 @@
 {
-  "name": "Teleservice",
-  "zh": "Teleservice",
-  "zhHant": "Teleservice",
+  "names": {
+    "en": "Teleservice"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞典的宽带",

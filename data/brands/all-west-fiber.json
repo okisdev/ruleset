@@ -1,7 +1,7 @@
 {
-  "name": "All West Fiber",
-  "zh": "All West Fiber",
-  "zhHant": "All West Fiber",
+  "names": {
+    "en": "All West Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

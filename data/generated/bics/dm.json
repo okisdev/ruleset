@@ -1,11 +1,11 @@
 {
-  "ARTNDMD1": {"name":"Finext Eastern Bank Corporation","lei":"894500YRHNGCPZLXTF49"},
-  "BCBKDMD1": {"name":"BARNETT CAPITAL BANK CORPORATION","lei":"213800EQPT6S3LB2Z440"},
-  "CMBKDMDM": {"name":"Compass Bank and Trust Corporation","lei":"25490029OUUQVDHTBV14"},
-  "CMWBDMDM": {"name":"COMMONWEALTH BANK & TRUST LIMITED","lei":"213800YFILWI652F2I48"},
-  "GITRDMD2": {"name":"GUARDIAN INTERNATIONAL BANK AND TRUST CORPORATION","lei":"89450059E1235UCFBH02"},
-  "KICPDMD2": {"name":"The Kingdom Bank Corporation","lei":"894500N4DISL2NEIR756"},
-  "NCDMDMDM": {"name":"National Bank of Dominica Ltd.","lei":"254900B364RLEOL74F94"},
-  "PAXUDMDM": {"name":"PAXUM BANK LIMITED","lei":"894500HUOIAQLKV8MR88"},
-  "ZUMADMDM": {"name":"ZUMA BANK CORPORATION","lei":"213800F2325Q6YL2VA03"}
+  "ARTNDMD1": {"names":{"en":"Finext Eastern Bank Corporation"},"lei":"894500YRHNGCPZLXTF49"},
+  "BCBKDMD1": {"names":{"en":"BARNETT CAPITAL BANK CORPORATION"},"lei":"213800EQPT6S3LB2Z440"},
+  "CMBKDMDM": {"names":{"en":"Compass Bank and Trust Corporation"},"lei":"25490029OUUQVDHTBV14"},
+  "CMWBDMDM": {"names":{"en":"COMMONWEALTH BANK & TRUST LIMITED"},"lei":"213800YFILWI652F2I48"},
+  "GITRDMD2": {"names":{"en":"GUARDIAN INTERNATIONAL BANK AND TRUST CORPORATION"},"lei":"89450059E1235UCFBH02"},
+  "KICPDMD2": {"names":{"en":"The Kingdom Bank Corporation"},"lei":"894500N4DISL2NEIR756"},
+  "NCDMDMDM": {"names":{"en":"National Bank of Dominica Ltd."},"lei":"254900B364RLEOL74F94"},
+  "PAXUDMDM": {"names":{"en":"PAXUM BANK LIMITED"},"lei":"894500HUOIAQLKV8MR88"},
+  "ZUMADMDM": {"names":{"en":"ZUMA BANK CORPORATION"},"lei":"213800F2325Q6YL2VA03"}
 }

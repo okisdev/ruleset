@@ -1,7 +1,7 @@
 {
-  "name": "OWNDAYS",
-  "zh": "OWNDAYS",
-  "zhHant": "OWNDAYS",
+  "names": {
+    "en": "OWNDAYS"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "日本的眼镜",

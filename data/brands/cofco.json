@@ -1,7 +1,9 @@
 {
-  "name": "COFCO",
-  "zh": "中粮",
-  "zhHant": "中糧",
+  "names": {
+    "en": "COFCO",
+    "zh-Hans": "中粮",
+    "zh-Hant": "中糧"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "粮油",

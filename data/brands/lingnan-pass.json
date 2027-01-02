@@ -1,7 +1,9 @@
 {
-  "name": "Lingnan Pass",
-  "zh": "岭南通",
-  "zhHant": "嶺南通",
+  "names": {
+    "en": "Lingnan Pass",
+    "zh-Hans": "岭南通",
+    "zh-Hant": "嶺南通"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "广东交通卡",

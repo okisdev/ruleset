@@ -1,7 +1,7 @@
 {
-  "name": "Gold Data",
-  "zh": "Gold Data",
-  "zhHant": "Gold Data",
+  "names": {
+    "en": "Gold Data"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多国的宽带",

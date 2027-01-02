@@ -1,7 +1,7 @@
 {
-  "name": "Boat",
-  "zh": "Boat",
-  "zhHant": "Boat",
+  "names": {
+    "en": "Boat"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

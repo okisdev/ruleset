@@ -1,7 +1,9 @@
 {
-  "name": "Tesla",
-  "zh": "特斯拉",
-  "zhHant": "特斯拉",
+  "names": {
+    "en": "Tesla",
+    "zh-Hans": "特斯拉",
+    "zh-Hant": "特斯拉"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "电动车和充电网络",

@@ -1,7 +1,9 @@
 {
-  "name": "JNBY",
-  "zh": "江南布衣",
-  "zhHant": "江南布衣",
+  "names": {
+    "en": "JNBY",
+    "zh-Hans": "江南布衣",
+    "zh-Hant": "江南布衣"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

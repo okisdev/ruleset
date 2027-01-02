@@ -1,7 +1,7 @@
 {
-  "name": "Plaid",
-  "zh": "Plaid",
-  "zhHant": "Plaid",
+  "names": {
+    "en": "Plaid"
+  },
   "category": "finance",
   "type": "payment",
   "about": "账户连接",

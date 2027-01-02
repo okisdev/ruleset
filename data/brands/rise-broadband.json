@@ -1,7 +1,7 @@
 {
-  "name": "Rise Broadband",
-  "zh": "Rise Broadband",
-  "zhHant": "Rise Broadband",
+  "names": {
+    "en": "Rise Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

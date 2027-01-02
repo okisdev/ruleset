@@ -1,7 +1,7 @@
 {
-  "name": "SISTIC",
-  "zh": "SISTIC",
-  "zhHant": "SISTIC",
+  "names": {
+    "en": "SISTIC"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "新加坡的演出票",

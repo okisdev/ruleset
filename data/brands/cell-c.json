@@ -1,7 +1,7 @@
 {
-  "name": "Cell C",
-  "zh": "Cell C",
-  "zhHant": "Cell C",
+  "names": {
+    "en": "Cell C"
+  },
   "owner": "cell-c",
   "category": "lifestyle",
   "type": "telecom",

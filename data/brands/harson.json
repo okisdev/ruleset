@@ -1,7 +1,9 @@
 {
-  "name": "Harson",
-  "zh": "好快省",
-  "zhHant": "好快省",
+  "names": {
+    "en": "Harson",
+    "zh-Hans": "好快省",
+    "zh-Hant": "好快省"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "养车",

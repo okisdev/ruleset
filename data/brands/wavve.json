@@ -1,7 +1,7 @@
 {
-  "name": "Wavve",
-  "zh": "Wavve",
-  "zhHant": "Wavve",
+  "names": {
+    "en": "Wavve"
+  },
   "category": "video",
   "type": "streaming",
   "about": "韩国的影视会员",

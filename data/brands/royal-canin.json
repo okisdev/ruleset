@@ -1,7 +1,9 @@
 {
-  "name": "Royal Canin",
-  "zh": "皇家宠物食品",
-  "zhHant": "法國皇家",
+  "names": {
+    "en": "Royal Canin",
+    "zh-Hans": "皇家宠物食品",
+    "zh-Hant": "法國皇家"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "宠物粮",

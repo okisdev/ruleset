@@ -1,7 +1,7 @@
 {
-  "name": "BLACKSIM",
-  "zh": "BLACKSIM",
-  "zhHant": "BLACKSIM",
+  "names": {
+    "en": "BLACKSIM"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

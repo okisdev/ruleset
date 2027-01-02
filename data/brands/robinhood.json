@@ -1,7 +1,9 @@
 {
-  "name": "Robinhood",
-  "zh": "罗宾汉",
-  "zhHant": "羅賓漢",
+  "names": {
+    "en": "Robinhood",
+    "zh-Hans": "罗宾汉",
+    "zh-Hant": "羅賓漢"
+  },
   "category": "finance",
   "type": "broker",
   "domains": [

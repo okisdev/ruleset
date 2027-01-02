@@ -1,7 +1,7 @@
 {
-  "name": "Polar Air Cargo",
-  "zh": "Polar Air Cargo",
-  "zhHant": "Polar Air Cargo",
+  "names": {
+    "en": "Polar Air Cargo"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

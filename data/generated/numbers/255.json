@@ -1,19 +1,19 @@
 {
   "places": [
-    {"name":"Dar-Es-Salaam"},
-    {"name":"Coast/Morogoro/Lindi/Mtwara"},
-    {"name":"Zanzibar"},
-    {"name":"Mbeya/Songwe/Ruvuma/Katavi/Rukwa"},
-    {"name":"Dodoma/Iringa/Njombe/Singida/Tabora"},
-    {"name":"Arusha/Manyara/Kilimanjaro/Tanga"},
-    {"name":"Mwanza/Shinyanga/Mara/Geita/Simiyu/Kagera/Kigoma"}
+    {"names":{"en":"Dar-Es-Salaam"}},
+    {"names":{"en":"Coast/Morogoro/Lindi/Mtwara"}},
+    {"names":{"en":"Zanzibar"}},
+    {"names":{"en":"Mbeya/Songwe/Ruvuma/Katavi/Rukwa"}},
+    {"names":{"en":"Dodoma/Iringa/Njombe/Singida/Tabora"}},
+    {"names":{"en":"Arusha/Manyara/Kilimanjaro/Tanga"}},
+    {"names":{"en":"Mwanza/Shinyanga/Mara/Geita/Simiyu/Kagera/Kigoma"}}
   ],
   "carriers": [
-    {"name":"Airtel"},
-    {"name":"Viettel"},
-    {"name":"Yas"},
-    {"name":"Vodacom"},
-    {"name":"Tanzania Telecom"}
+    {"names":{"en":"Airtel"}},
+    {"names":{"en":"Viettel"}},
+    {"names":{"en":"Yas"}},
+    {"names":{"en":"Vodacom"}},
+    {"names":{"en":"Tanzania Telecom"}}
   ],
   "prefixes": {
     "25522": [0,null],

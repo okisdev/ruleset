@@ -1,7 +1,7 @@
 {
-  "name": "Etheric Networks",
-  "zh": "Etheric Networks",
-  "zhHant": "Etheric Networks",
+  "names": {
+    "en": "Etheric Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

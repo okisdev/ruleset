@@ -1,7 +1,7 @@
 {
-  "name": "Twilio",
-  "zh": "Twilio",
-  "zhHant": "Twilio",
+  "names": {
+    "en": "Twilio"
+  },
   "category": "developer",
   "type": "software",
   "about": "短信和电话接口",

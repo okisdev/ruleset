@@ -1,7 +1,9 @@
 {
-  "name": "Sotetsu",
-  "zh": "相模铁道",
-  "zhHant": "相模鐵道",
+  "names": {
+    "en": "Sotetsu",
+    "zh-Hans": "相模铁道",
+    "zh-Hant": "相模鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

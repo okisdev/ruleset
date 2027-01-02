@@ -1,7 +1,7 @@
 {
-  "name": "Kenn Borek Air",
-  "zh": "Kenn Borek Air",
-  "zhHant": "Kenn Borek Air",
+  "names": {
+    "en": "Kenn Borek Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Capital One",
-  "zh": "第一资本",
-  "zhHant": "第一資本",
+  "names": {
+    "en": "Capital One",
+    "zh-Hans": "第一资本",
+    "zh-Hant": "第一資本"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

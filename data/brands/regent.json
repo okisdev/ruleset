@@ -1,7 +1,9 @@
 {
-  "name": "Regent Hotels",
-  "zh": "丽晶酒店",
-  "zhHant": "麗晶酒店",
+  "names": {
+    "en": "Regent Hotels",
+    "zh-Hans": "丽晶酒店",
+    "zh-Hant": "麗晶酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

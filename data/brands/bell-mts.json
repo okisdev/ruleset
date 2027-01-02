@@ -1,7 +1,7 @@
 {
-  "name": "Bell MTS",
-  "zh": "Bell MTS",
-  "zhHant": "Bell MTS",
+  "names": {
+    "en": "Bell MTS"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "flomo",
-  "zh": "浮墨",
-  "zhHant": "浮墨",
+  "names": {
+    "en": "flomo",
+    "zh-Hans": "浮墨",
+    "zh-Hant": "浮墨"
+  },
   "category": "productivity",
   "type": "software",
   "about": "笔记",

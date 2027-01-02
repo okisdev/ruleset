@@ -1,7 +1,7 @@
 {
-  "name": "Faena",
-  "zh": "Faena",
-  "zhHant": "Faena",
+  "names": {
+    "en": "Faena"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

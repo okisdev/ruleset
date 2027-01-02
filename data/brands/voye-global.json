@@ -1,7 +1,7 @@
 {
-  "name": "Voye Global",
-  "zh": "Voye Global",
-  "zhHant": "Voye Global",
+  "names": {
+    "en": "Voye Global"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "以色列的虚拟运营商",

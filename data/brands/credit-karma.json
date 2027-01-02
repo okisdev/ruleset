@@ -1,7 +1,7 @@
 {
-  "name": "Credit Karma",
-  "zh": "Credit Karma",
-  "zhHant": "Credit Karma",
+  "names": {
+    "en": "Credit Karma"
+  },
   "owner": "intuit",
   "category": "finance",
   "type": "credit",

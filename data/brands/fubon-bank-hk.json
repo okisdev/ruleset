@@ -1,7 +1,9 @@
 {
-  "name": "Fubon Bank (Hong Kong)",
-  "zh": "富邦银行（香港）",
-  "zhHant": "富邦銀行（香港）",
+  "names": {
+    "en": "Fubon Bank (Hong Kong)",
+    "zh-Hans": "富邦银行（香港）",
+    "zh-Hant": "富邦銀行（香港）"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

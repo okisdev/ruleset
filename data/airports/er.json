@@ -1,3 +1,3 @@
 {
-  "asmara-international-airport": {"iata":"ASM","icao":"HHAS","type":"medium","name":"Asmara International Airport","zh":"阿斯马拉国际机场","zhHant":"阿斯馬拉國際機場","city":"er-asmara","timezone":"Africa/Asmara","position":[38.9107,15.2919]}
+  "asmara-international-airport": {"iata":"ASM","icao":"HHAS","type":"medium","names":{"en":"Asmara International Airport","zh-Hans":"阿斯马拉国际机场","zh-Hant":"阿斯馬拉國際機場"},"city":"er-asmara","timezone":"Africa/Asmara","position":[38.9107,15.2919]}
 }

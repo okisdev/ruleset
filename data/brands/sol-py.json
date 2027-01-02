@@ -1,7 +1,7 @@
 {
-  "name": "Sol Internet",
-  "zh": "Sol Internet",
-  "zhHant": "Sol Internet",
+  "names": {
+    "en": "Sol Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴拉圭的宽带",

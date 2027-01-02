@@ -1,7 +1,7 @@
 {
-  "name": "LIBMO",
-  "zh": "LIBMO",
-  "zhHant": "LIBMO",
+  "names": {
+    "en": "LIBMO"
+  },
   "owner": "tokai-communications",
   "category": "lifestyle",
   "type": "telecom",

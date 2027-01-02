@@ -1,7 +1,7 @@
 {
-  "name": "Alfred",
-  "zh": "Alfred",
-  "zhHant": "Alfred",
+  "names": {
+    "en": "Alfred"
+  },
   "category": "productivity",
   "type": "software",
   "about": "启动器",

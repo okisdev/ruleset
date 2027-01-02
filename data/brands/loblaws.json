@@ -1,7 +1,7 @@
 {
-  "name": "Loblaws",
-  "zh": "Loblaws",
-  "zhHant": "Loblaws",
+  "names": {
+    "en": "Loblaws"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "加拿大的超市",

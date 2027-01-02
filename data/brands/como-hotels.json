@@ -1,7 +1,9 @@
 {
-  "name": "COMO Hotels",
-  "zh": "COMO 酒店",
-  "zhHant": "COMO 酒店",
+  "names": {
+    "en": "COMO Hotels",
+    "zh-Hans": "COMO 酒店",
+    "zh-Hant": "COMO 酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "度假酒店",

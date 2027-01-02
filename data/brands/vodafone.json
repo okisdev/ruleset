@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone",
-  "zh": "沃达丰",
-  "zhHant": "沃達豐",
+  "names": {
+    "en": "Vodafone",
+    "zh-Hans": "沃达丰",
+    "zh-Hant": "沃達豐"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "运营商",

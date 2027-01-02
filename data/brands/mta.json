@@ -1,7 +1,9 @@
 {
-  "name": "MTA",
-  "zh": "大都会运输署",
-  "zhHant": "大都會運輸署",
+  "names": {
+    "en": "MTA",
+    "zh-Hans": "大都会运输署",
+    "zh-Hant": "大都會運輸署"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "纽约地铁和巴士",

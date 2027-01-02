@@ -1,7 +1,9 @@
 {
-  "name": "Shangpin Home",
-  "zh": "尚品宅配",
-  "zhHant": "尚品宅配",
+  "names": {
+    "en": "Shangpin Home",
+    "zh-Hans": "尚品宅配",
+    "zh-Hant": "尚品宅配"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "全屋定制",

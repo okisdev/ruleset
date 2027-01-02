@@ -1,7 +1,9 @@
 {
-  "name": "LATAM",
-  "zh": "南美航空",
-  "zhHant": "南美航空",
+  "names": {
+    "en": "LATAM",
+    "zh-Hans": "南美航空",
+    "zh-Hant": "南美航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

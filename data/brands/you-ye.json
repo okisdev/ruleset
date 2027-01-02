@@ -1,7 +1,9 @@
 {
-  "name": "YOU Yemen",
-  "zh": "YOU 也门",
-  "zhHant": "YOU 也門",
+  "names": {
+    "en": "YOU Yemen",
+    "zh-Hans": "YOU 也门",
+    "zh-Hant": "YOU 也門"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "也门的运营商",

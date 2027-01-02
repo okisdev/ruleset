@@ -1,7 +1,7 @@
 {
-  "name": "Norlys",
-  "zh": "Norlys",
-  "zhHant": "Norlys",
+  "names": {
+    "en": "Norlys"
+  },
   "owner": "norlys",
   "category": "lifestyle",
   "type": "telecom",

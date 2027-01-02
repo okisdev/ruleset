@@ -1,7 +1,9 @@
 {
-  "name": "Xiaomi EV",
-  "zh": "小米汽车",
-  "zhHant": "小米汽車",
+  "names": {
+    "en": "Xiaomi EV",
+    "zh-Hans": "小米汽车",
+    "zh-Hant": "小米汽車"
+  },
   "owner": "xiaomi",
   "category": "lifestyle",
   "type": "automaker",

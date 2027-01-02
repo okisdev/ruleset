@@ -1,7 +1,9 @@
 {
-  "name": "O'Reilly",
-  "zh": "奥莱利",
-  "zhHant": "奧萊利",
+  "names": {
+    "en": "O'Reilly",
+    "zh-Hans": "奥莱利",
+    "zh-Hant": "奧萊利"
+  },
   "category": "shopping",
   "type": "books",
   "about": "技术书",

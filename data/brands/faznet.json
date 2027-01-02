@@ -1,7 +1,7 @@
 {
-  "name": "Faznet",
-  "zh": "Faznet",
-  "zhHant": "Faznet",
+  "names": {
+    "en": "Faznet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

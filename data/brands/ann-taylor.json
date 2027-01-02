@@ -1,7 +1,7 @@
 {
-  "name": "Ann Taylor",
-  "zh": "Ann Taylor",
-  "zhHant": "Ann Taylor",
+  "names": {
+    "en": "Ann Taylor"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的服装",

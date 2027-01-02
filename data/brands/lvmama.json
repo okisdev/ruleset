@@ -1,7 +1,9 @@
 {
-  "name": "Lvmama",
-  "zh": "驴妈妈",
-  "zhHant": "驢媽媽",
+  "names": {
+    "en": "Lvmama",
+    "zh-Hans": "驴妈妈",
+    "zh-Hant": "驢媽媽"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "旅行平台",

@@ -1,7 +1,9 @@
 {
-  "name": "Japan Post Bank",
-  "zh": "日本邮储银行",
-  "zhHant": "日本郵儲銀行",
+  "names": {
+    "en": "Japan Post Bank",
+    "zh-Hans": "日本邮储银行",
+    "zh-Hant": "日本郵儲銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "日本的银行",

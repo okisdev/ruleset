@@ -1,7 +1,7 @@
 {
-  "name": "Sounds Air",
-  "zh": "Sounds Air",
-  "zhHant": "Sounds Air",
+  "names": {
+    "en": "Sounds Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "新西兰的航空公司",

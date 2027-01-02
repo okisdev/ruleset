@@ -1,7 +1,9 @@
 {
-  "name": "Netspeed Turkey",
-  "zh": "Netspeed 土耳其",
-  "zhHant": "Netspeed 土耳其",
+  "names": {
+    "en": "Netspeed Turkey",
+    "zh-Hans": "Netspeed 土耳其",
+    "zh-Hant": "Netspeed 土耳其"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的宽带",

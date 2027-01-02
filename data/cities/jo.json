@@ -1,11 +1,11 @@
 {
-  "al-karak": {"name":"Al Karak","zh":"卡拉克","zhHant":"卡拉克","subdivision":"KA","position":[35.7047,31.1851],"timezone":"Asia/Amman","population":80000,"wikidata":"Q31572"},
-  "al-mafraq": {"name":"Al Mafraq","zh":"马弗拉克","zhHant":"馬弗拉克","subdivision":"MA","position":[36.2333,32.2833],"timezone":"Asia/Amman","population":57000,"wikidata":"Q276747"},
-  "amman": {"name":"Amman","zh":"安曼","zhHant":"安曼","subdivision":"AM","position":[35.9314,31.952],"timezone":"Asia/Amman","population":1100000,"wikidata":"Q3805"},
-  "aqaba": {"name":"Aqaba","zh":"亚喀巴","zhHant":"亞喀巴","subdivision":"AQ","position":[35.0777,29.527],"timezone":"Asia/Amman","population":95000,"wikidata":"Q180522"},
-  "as-salt": {"name":"As Salt","zh":"萨尔特","zhHant":"薩爾特","subdivision":"BA","position":[35.7272,32.0392],"timezone":"Asia/Amman","population":140000,"wikidata":"Q867586"},
-  "at-tafilah": {"name":"At Tafilah","zh":"塔菲拉","zhHant":"塔菲拉","subdivision":"AT","position":[35.6,30.8333],"timezone":"Asia/Amman","population":25000,"wikidata":"Q2550996"},
-  "az-zarqa": {"name":"Az Zarqa","zh":"扎尔卡","zhHant":"扎爾卡","subdivision":"AZ","position":[36.1,32.07],"timezone":"Asia/Amman","population":890000,"wikidata":"Q148062"},
-  "irbid": {"name":"Irbid","zh":"伊尔比德","zhHant":"伊爾比德","subdivision":"IR","position":[35.85,32.55],"timezone":"Asia/Amman","population":650000,"wikidata":"Q194165"},
-  "maan": {"name":"Ma'an","zh":"马安","zhHant":"馬安","subdivision":"MN","position":[35.736,30.192],"timezone":"Asia/Amman","population":50000,"wikidata":"Q31616"}
+  "al-karak": {"names":{"en":"Al Karak","zh-Hans":"卡拉克","zh-Hant":"卡拉克"},"subdivision":"KA","position":[35.7047,31.1851],"timezone":"Asia/Amman","population":80000,"wikidata":"Q31572"},
+  "al-mafraq": {"names":{"en":"Al Mafraq","zh-Hans":"马弗拉克","zh-Hant":"馬弗拉克"},"subdivision":"MA","position":[36.2333,32.2833],"timezone":"Asia/Amman","population":57000,"wikidata":"Q276747"},
+  "amman": {"names":{"en":"Amman","zh-Hans":"安曼","zh-Hant":"安曼"},"subdivision":"AM","position":[35.9314,31.952],"timezone":"Asia/Amman","population":1100000,"wikidata":"Q3805"},
+  "aqaba": {"names":{"en":"Aqaba","zh-Hans":"亚喀巴","zh-Hant":"亞喀巴"},"subdivision":"AQ","position":[35.0777,29.527],"timezone":"Asia/Amman","population":95000,"wikidata":"Q180522"},
+  "as-salt": {"names":{"en":"As Salt","zh-Hans":"萨尔特","zh-Hant":"薩爾特"},"subdivision":"BA","position":[35.7272,32.0392],"timezone":"Asia/Amman","population":140000,"wikidata":"Q867586"},
+  "at-tafilah": {"names":{"en":"At Tafilah","zh-Hans":"塔菲拉","zh-Hant":"塔菲拉"},"subdivision":"AT","position":[35.6,30.8333],"timezone":"Asia/Amman","population":25000,"wikidata":"Q2550996"},
+  "az-zarqa": {"names":{"en":"Az Zarqa","zh-Hans":"扎尔卡","zh-Hant":"扎爾卡"},"subdivision":"AZ","position":[36.1,32.07],"timezone":"Asia/Amman","population":890000,"wikidata":"Q148062"},
+  "irbid": {"names":{"en":"Irbid","zh-Hans":"伊尔比德","zh-Hant":"伊爾比德"},"subdivision":"IR","position":[35.85,32.55],"timezone":"Asia/Amman","population":650000,"wikidata":"Q194165"},
+  "maan": {"names":{"en":"Ma'an","zh-Hans":"马安","zh-Hant":"馬安"},"subdivision":"MN","position":[35.736,30.192],"timezone":"Asia/Amman","population":50000,"wikidata":"Q31616"}
 }

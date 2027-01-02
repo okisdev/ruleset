@@ -1,7 +1,7 @@
 {
-  "name": "Japan Wireless",
-  "zh": "Japan Wireless",
-  "zhHant": "Japan Wireless",
+  "names": {
+    "en": "Japan Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

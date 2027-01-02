@@ -1,7 +1,9 @@
 {
-  "name": "Telin Malaysia",
-  "zh": "Telin 马来西亚",
-  "zhHant": "Telin 馬來西亞",
+  "names": {
+    "en": "Telin Malaysia",
+    "zh-Hans": "Telin 马来西亚",
+    "zh-Hant": "Telin 馬來西亞"
+  },
   "owner": "telkom-indonesia",
   "category": "lifestyle",
   "type": "telecom",

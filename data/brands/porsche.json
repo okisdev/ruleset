@@ -1,7 +1,9 @@
 {
-  "name": "Porsche",
-  "zh": "保时捷",
-  "zhHant": "保時捷",
+  "names": {
+    "en": "Porsche",
+    "zh-Hans": "保时捷",
+    "zh-Hant": "保時捷"
+  },
   "owner": "volkswagen-group",
   "category": "lifestyle",
   "type": "automaker",

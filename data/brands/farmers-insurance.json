@@ -1,7 +1,7 @@
 {
-  "name": "Farmers Insurance",
-  "zh": "Farmers Insurance",
-  "zhHant": "Farmers Insurance",
+  "names": {
+    "en": "Farmers Insurance"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的车险",

@@ -1,7 +1,7 @@
 {
-  "name": "Irancell",
-  "zh": "Irancell",
-  "zhHant": "Irancell",
+  "names": {
+    "en": "Irancell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的运营商",

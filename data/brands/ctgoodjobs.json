@@ -1,7 +1,7 @@
 {
-  "name": "CTgoodjobs",
-  "zh": "CTgoodjobs",
-  "zhHant": "CTgoodjobs",
+  "names": {
+    "en": "CTgoodjobs"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "香港的招聘",

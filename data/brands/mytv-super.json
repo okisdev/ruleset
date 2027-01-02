@@ -1,7 +1,7 @@
 {
-  "name": "myTV SUPER",
-  "zh": "myTV SUPER",
-  "zhHant": "myTV SUPER",
+  "names": {
+    "en": "myTV SUPER"
+  },
   "category": "video",
   "type": "streaming",
   "about": "无线电视的流媒体",

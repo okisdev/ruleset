@@ -1,7 +1,7 @@
 {
-  "name": "Llamaya",
-  "zh": "Llamaya",
-  "zhHant": "Llamaya",
+  "names": {
+    "en": "Llamaya"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

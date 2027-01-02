@@ -1,7 +1,7 @@
 {
-  "name": "RevenueCat",
-  "zh": "RevenueCat",
-  "zhHant": "RevenueCat",
+  "names": {
+    "en": "RevenueCat"
+  },
   "category": "developer",
   "type": "software",
   "about": "应用内订阅",

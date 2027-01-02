@@ -1,7 +1,9 @@
 {
-  "name": "Industrial and Commercial Bank of China",
-  "zh": "工商银行",
-  "zhHant": "工商銀行",
+  "names": {
+    "en": "Industrial and Commercial Bank of China",
+    "zh-Hans": "工商银行",
+    "zh-Hant": "工商銀行"
+  },
   "owner": "icbc",
   "category": "finance",
   "type": "bank",

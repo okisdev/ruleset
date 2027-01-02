@@ -1,7 +1,9 @@
 {
-  "name": "Comme des Garçons",
-  "zh": "川久保玲",
-  "zhHant": "川久保玲",
+  "names": {
+    "en": "Comme des Garçons",
+    "zh-Hans": "川久保玲",
+    "zh-Hant": "川久保玲"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

@@ -1,7 +1,7 @@
 {
-  "name": "Quadro Communications",
-  "zh": "Quadro Communications",
-  "zhHant": "Quadro Communications",
+  "names": {
+    "en": "Quadro Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

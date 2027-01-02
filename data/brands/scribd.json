@@ -1,7 +1,7 @@
 {
-  "name": "Scribd",
-  "zh": "Scribd",
-  "zhHant": "Scribd",
+  "names": {
+    "en": "Scribd"
+  },
   "category": "shopping",
   "type": "books",
   "about": "文档与电子书",

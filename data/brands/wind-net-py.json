@@ -1,7 +1,7 @@
 {
-  "name": "Wind Net",
-  "zh": "Wind Net",
-  "zhHant": "Wind Net",
+  "names": {
+    "en": "Wind Net"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴拉圭的宽带",

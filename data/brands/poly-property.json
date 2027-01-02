@@ -1,7 +1,9 @@
 {
-  "name": "Poly Property Services",
-  "zh": "保利物业",
-  "zhHant": "保利物業",
+  "names": {
+    "en": "Poly Property Services",
+    "zh-Hans": "保利物业",
+    "zh-Hant": "保利物業"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业",

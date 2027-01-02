@@ -1,7 +1,9 @@
 {
-  "name": "Vanke",
-  "zh": "万科",
-  "zhHant": "萬科",
+  "names": {
+    "en": "Vanke",
+    "zh-Hans": "万科",
+    "zh-Hant": "萬科"
+  },
   "owner": "vanke",
   "category": "lifestyle",
   "type": "real-estate",

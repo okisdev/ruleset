@@ -1,7 +1,7 @@
 {
-  "name": "Nordstrom",
-  "zh": "Nordstrom",
-  "zhHant": "Nordstrom",
+  "names": {
+    "en": "Nordstrom"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "美国的百货公司",

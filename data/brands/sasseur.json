@@ -1,7 +1,9 @@
 {
-  "name": "Sasseur",
-  "zh": "砂之船",
-  "zhHant": "砂之船",
+  "names": {
+    "en": "Sasseur",
+    "zh-Hans": "砂之船",
+    "zh-Hant": "砂之船"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "奥特莱斯",

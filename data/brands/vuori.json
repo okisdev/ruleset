@@ -1,7 +1,7 @@
 {
-  "name": "Vuori",
-  "zh": "Vuori",
-  "zhHant": "Vuori",
+  "names": {
+    "en": "Vuori"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动服",

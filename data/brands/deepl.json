@@ -1,7 +1,7 @@
 {
-  "name": "DeepL",
-  "zh": "DeepL",
-  "zhHant": "DeepL",
+  "names": {
+    "en": "DeepL"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "翻译",

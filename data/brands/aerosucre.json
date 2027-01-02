@@ -1,7 +1,7 @@
 {
-  "name": "Aerosucre",
-  "zh": "Aerosucre",
-  "zhHant": "Aerosucre",
+  "names": {
+    "en": "Aerosucre"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "哥伦比亚的货运航空公司",

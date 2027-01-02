@@ -1,7 +1,9 @@
 {
-  "name": "Redcom Russia",
-  "zh": "Redcom 俄罗斯",
-  "zhHant": "Redcom 俄羅斯",
+  "names": {
+    "en": "Redcom Russia",
+    "zh-Hans": "Redcom 俄罗斯",
+    "zh-Hant": "Redcom 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

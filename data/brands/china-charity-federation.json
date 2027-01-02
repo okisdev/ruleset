@@ -1,7 +1,9 @@
 {
-  "name": "China Charity Federation",
-  "zh": "中华慈善总会",
-  "zhHant": "中華慈善總會",
+  "names": {
+    "en": "China Charity Federation",
+    "zh-Hans": "中华慈善总会",
+    "zh-Hant": "中華慈善總會"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "慈善",

@@ -1,7 +1,7 @@
 {
-  "name": "Reynoso",
-  "zh": "Reynoso",
-  "zhHant": "Reynoso",
+  "names": {
+    "en": "Reynoso"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

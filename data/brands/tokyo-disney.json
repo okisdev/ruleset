@@ -1,7 +1,9 @@
 {
-  "name": "Tokyo Disney Resort",
-  "zh": "东京迪士尼",
-  "zhHant": "東京迪士尼",
+  "names": {
+    "en": "Tokyo Disney Resort",
+    "zh-Hans": "东京迪士尼",
+    "zh-Hant": "東京迪士尼"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "主题乐园",

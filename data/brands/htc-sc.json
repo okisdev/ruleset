@@ -1,7 +1,7 @@
 {
-  "name": "HTC",
-  "zh": "HTC",
-  "zhHant": "HTC",
+  "names": {
+    "en": "HTC"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

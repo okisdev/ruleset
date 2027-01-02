@@ -1,7 +1,7 @@
 {
-  "name": "Ukrainian Telecommunication Group",
-  "zh": "Ukrainian Telecommunication Group",
-  "zhHant": "Ukrainian Telecommunication Group",
+  "names": {
+    "en": "Ukrainian Telecommunication Group"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

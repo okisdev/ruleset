@@ -1,7 +1,9 @@
 {
-  "name": "Share Communication",
-  "zh": "分享通信",
-  "zhHant": "分享通信",
+  "names": {
+    "en": "Share Communication",
+    "zh-Hans": "分享通信",
+    "zh-Hant": "分享通信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的虚拟运营商",

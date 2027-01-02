@@ -1,7 +1,9 @@
 {
-  "name": "Chen Xianggui",
-  "zh": "陈香贵",
-  "zhHant": "陳香貴",
+  "names": {
+    "en": "Chen Xianggui",
+    "zh-Hans": "陈香贵",
+    "zh-Hant": "陳香貴"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "兰州拉面",

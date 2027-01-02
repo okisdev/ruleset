@@ -1,7 +1,9 @@
 {
-  "name": "Corsair",
-  "zh": "科西嘉国际航空",
-  "zhHant": "科西嘉國際航空",
+  "names": {
+    "en": "Corsair",
+    "zh-Hans": "科西嘉国际航空",
+    "zh-Hant": "科西嘉國際航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "法国的航空公司",

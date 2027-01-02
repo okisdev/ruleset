@@ -1,7 +1,9 @@
 {
-  "name": "Easyhome",
-  "zh": "居然之家",
-  "zhHant": "居然之家",
+  "names": {
+    "en": "Easyhome",
+    "zh-Hans": "居然之家",
+    "zh-Hant": "居然之家"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "家居卖场",

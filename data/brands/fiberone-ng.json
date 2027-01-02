@@ -1,7 +1,7 @@
 {
-  "name": "FiberOne Broadband",
-  "zh": "FiberOne Broadband",
-  "zhHant": "FiberOne Broadband",
+  "names": {
+    "en": "FiberOne Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼日利亚的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "LIBTELCO",
-  "zh": "LIBTELCO",
-  "zhHant": "LIBTELCO",
+  "names": {
+    "en": "LIBTELCO"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "利比里亚的运营商",

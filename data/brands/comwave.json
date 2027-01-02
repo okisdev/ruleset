@@ -1,7 +1,7 @@
 {
-  "name": "Comwave",
-  "zh": "Comwave",
-  "zhHant": "Comwave",
+  "names": {
+    "en": "Comwave"
+  },
   "owner": "rogers",
   "category": "lifestyle",
   "type": "telecom",

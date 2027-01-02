@@ -1,7 +1,9 @@
 {
-  "name": "Maybank",
-  "zh": "马来亚银行",
-  "zhHant": "馬來亞銀行",
+  "names": {
+    "en": "Maybank",
+    "zh-Hans": "马来亚银行",
+    "zh-Hant": "馬來亞銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "马来西亚的银行",

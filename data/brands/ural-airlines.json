@@ -1,7 +1,9 @@
 {
-  "name": "Ural Airlines",
-  "zh": "乌拉尔航空",
-  "zhHant": "烏拉爾航空",
+  "names": {
+    "en": "Ural Airlines",
+    "zh-Hans": "乌拉尔航空",
+    "zh-Hant": "烏拉爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司",

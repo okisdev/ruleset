@@ -1,7 +1,7 @@
 {
-  "name": "Melissa & Doug",
-  "zh": "Melissa & Doug",
-  "zhHant": "Melissa & Doug",
+  "names": {
+    "en": "Melissa & Doug"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "木制玩具",

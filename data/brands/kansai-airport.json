@@ -1,7 +1,9 @@
 {
-  "name": "Kansai Airport",
-  "zh": "关西机场",
-  "zhHant": "關西機場",
+  "names": {
+    "en": "Kansai Airport",
+    "zh-Hans": "关西机场",
+    "zh-Hant": "關西機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "日本的机场",

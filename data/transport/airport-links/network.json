@@ -1,8 +1,10 @@
 {
   "id": "airport-links",
-  "name": "Airport links",
-  "zh": "机场联络线",
-  "zhHant": "機場聯絡線",
+  "names": {
+    "en": "Airport links",
+    "zh-Hans": "机场联络线",
+    "zh-Hant": "機場聯絡線"
+  },
   "aliases": [
     "Airport rail links",
     "Airport ferries",

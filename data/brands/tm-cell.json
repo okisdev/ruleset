@@ -1,7 +1,7 @@
 {
-  "name": "TM CELL",
-  "zh": "TM CELL",
-  "zhHant": "TM CELL",
+  "names": {
+    "en": "TM CELL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土库曼斯坦的运营商",

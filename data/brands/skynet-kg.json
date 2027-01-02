@@ -1,7 +1,9 @@
 {
-  "name": "Skynet Telecom Kyrgyzstan",
-  "zh": "Skynet Telecom 吉尔吉斯斯坦",
-  "zhHant": "Skynet Telecom 吉爾吉斯",
+  "names": {
+    "en": "Skynet Telecom Kyrgyzstan",
+    "zh-Hans": "Skynet Telecom 吉尔吉斯斯坦",
+    "zh-Hant": "Skynet Telecom 吉爾吉斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "吉尔吉斯斯坦的宽带",

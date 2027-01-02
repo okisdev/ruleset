@@ -1,7 +1,7 @@
 {
-  "name": "OpenRouter",
-  "zh": "OpenRouter",
-  "zhHant": "OpenRouter",
+  "names": {
+    "en": "OpenRouter"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "Airtel Seychelles",
-  "zh": "Airtel 塞舌尔",
-  "zhHant": "Airtel 塞舌爾",
+  "names": {
+    "en": "Airtel Seychelles",
+    "zh-Hans": "Airtel 塞舌尔",
+    "zh-Hant": "Airtel 塞舌爾"
+  },
   "owner": "airtel-group",
   "category": "lifestyle",
   "type": "telecom",

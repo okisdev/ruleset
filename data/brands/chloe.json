@@ -1,7 +1,9 @@
 {
-  "name": "Chloé",
-  "zh": "蔻依",
-  "zhHant": "蔻依",
+  "names": {
+    "en": "Chloé",
+    "zh-Hans": "蔻依",
+    "zh-Hant": "蔻依"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

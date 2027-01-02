@@ -1,7 +1,7 @@
 {
-  "name": "Fanap Telecom",
-  "zh": "Fanap Telecom",
-  "zhHant": "Fanap Telecom",
+  "names": {
+    "en": "Fanap Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的宽带",

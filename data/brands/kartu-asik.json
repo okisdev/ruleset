@@ -1,7 +1,7 @@
 {
-  "name": "Kartu Asik",
-  "zh": "Kartu Asik",
-  "zhHant": "Kartu Asik",
+  "names": {
+    "en": "Kartu Asik"
+  },
   "owner": "telkom-indonesia",
   "category": "lifestyle",
   "type": "telecom",

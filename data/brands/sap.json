@@ -1,7 +1,9 @@
 {
-  "name": "SAP",
-  "zh": "思爱普",
-  "zhHant": "思愛普",
+  "names": {
+    "en": "SAP",
+    "zh-Hans": "思爱普",
+    "zh-Hant": "思愛普"
+  },
   "category": "productivity",
   "type": "software",
   "about": "企业软件",

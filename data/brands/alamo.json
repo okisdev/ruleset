@@ -1,7 +1,7 @@
 {
-  "name": "Alamo",
-  "zh": "Alamo",
-  "zhHant": "Alamo",
+  "names": {
+    "en": "Alamo"
+  },
   "owner": "enterprise-mobility",
   "category": "lifestyle",
   "type": "car-rental",

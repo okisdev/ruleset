@@ -1,4 +1,4 @@
 {
-  "a-n-r-robinson-international-airport": {"iata":"TAB","icao":"TTCP","type":"large","name":"A.N.R. Robinson International Airport","zh":"多巴哥机场","zhHant":"多巴哥島","city":"tt-scarborough","timezone":"America/Port_of_Spain","position":[-60.8313,11.1496]},
-  "piarco-international-airport": {"iata":"POS","icao":"TTPP","type":"large","name":"Piarco International Airport","zh":"西班牙港","zhHant":"西班牙港","city":"tt-port-of-spain","timezone":"America/Port_of_Spain","position":[-61.3376,10.5954]}
+  "a-n-r-robinson-international-airport": {"iata":"TAB","icao":"TTCP","type":"large","names":{"en":"A.N.R. Robinson International Airport","zh-Hans":"多巴哥机场","zh-Hant":"多巴哥島"},"city":"tt-scarborough","timezone":"America/Port_of_Spain","position":[-60.8313,11.1496]},
+  "piarco-international-airport": {"iata":"POS","icao":"TTPP","type":"large","names":{"en":"Piarco International Airport","zh-Hans":"西班牙港","zh-Hant":"西班牙港"},"city":"tt-port-of-spain","timezone":"America/Port_of_Spain","position":[-61.3376,10.5954]}
 }

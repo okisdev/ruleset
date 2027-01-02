@@ -1,7 +1,9 @@
 {
-  "name": "Lexar",
-  "zh": "雷克沙",
-  "zhHant": "雷克沙",
+  "names": {
+    "en": "Lexar",
+    "zh-Hans": "雷克沙",
+    "zh-Hant": "雷克沙"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "存储卡",

@@ -1,12 +1,12 @@
+import { languageFor } from 'atlas-pipeline/languages';
 import { useSyncExternalStore } from 'react';
 import type { Words } from './words/en.ts';
 import { LANGUAGES } from './words/index.ts';
 
 const KEY = 'language';
-const scriptOf = (tag: string) => {
+const read = (tag: string) => {
   try {
-    const { language, script } = new Intl.Locale(tag).maximize();
-    return `${language}-${script}`;
+    return languageFor(tag);
   } catch {
     return undefined;
   }
@@ -15,7 +15,7 @@ const scriptOf = (tag: string) => {
 /** Compares language and script, so that `zh-HK` and `zh-Hant-TW` read the same words. */
 export function match(tags: readonly string[]): Words {
   for (const tag of tags) {
-    const found = LANGUAGES.find(({ tag: own }) => scriptOf(own) === scriptOf(tag));
+    const found = LANGUAGES.find(({ tag: own }) => read(own) === read(tag));
     if (found) return found;
   }
   return LANGUAGES[0];

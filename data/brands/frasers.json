@@ -1,7 +1,9 @@
 {
-  "name": "Frasers Hospitality",
-  "zh": "辉盛国际",
-  "zhHant": "輝盛國際",
+  "names": {
+    "en": "Frasers Hospitality",
+    "zh-Hans": "辉盛国际",
+    "zh-Hant": "輝盛國際"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "服务公寓",

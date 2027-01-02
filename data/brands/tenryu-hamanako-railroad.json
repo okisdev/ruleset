@@ -1,7 +1,9 @@
 {
-  "name": "Tenryu Hamanako Railroad",
-  "zh": "天龙滨名湖铁道",
-  "zhHant": "天龍濱名湖鐵道",
+  "names": {
+    "en": "Tenryu Hamanako Railroad",
+    "zh-Hans": "天龙滨名湖铁道",
+    "zh-Hant": "天龍濱名湖鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

@@ -1,7 +1,9 @@
 {
-  "name": "Ryutetsu",
-  "zh": "流铁",
-  "zhHant": "流鐵",
+  "names": {
+    "en": "Ryutetsu",
+    "zh-Hans": "流铁",
+    "zh-Hant": "流鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

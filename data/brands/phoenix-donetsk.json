@@ -1,7 +1,7 @@
 {
-  "name": "Phoenix Donetsk",
-  "zh": "Phoenix Donetsk",
-  "zhHant": "Phoenix Donetsk",
+  "names": {
+    "en": "Phoenix Donetsk"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的运营商",

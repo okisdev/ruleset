@@ -1,7 +1,7 @@
 {
-  "name": "Electron",
-  "zh": "Electron",
-  "zhHant": "Electron",
+  "names": {
+    "en": "Electron"
+  },
   "category": "developer",
   "type": "software",
   "about": "开发工具",

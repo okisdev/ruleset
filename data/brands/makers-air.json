@@ -1,7 +1,7 @@
 {
-  "name": "Makers Air",
-  "zh": "Makers Air",
-  "zhHant": "Makers Air",
+  "names": {
+    "en": "Makers Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

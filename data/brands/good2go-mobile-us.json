@@ -1,7 +1,9 @@
 {
-  "name": "Good2Go Mobile US",
-  "zh": "Good2Go Mobile 美国",
-  "zhHant": "Good2Go Mobile 美國",
+  "names": {
+    "en": "Good2Go Mobile US",
+    "zh-Hans": "Good2Go Mobile 美国",
+    "zh-Hant": "Good2Go Mobile 美國"
+  },
   "owner": "ztar-mobile",
   "category": "lifestyle",
   "type": "telecom",

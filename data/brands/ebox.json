@@ -1,7 +1,7 @@
 {
-  "name": "EBOX",
-  "zh": "EBOX",
-  "zhHant": "EBOX",
+  "names": {
+    "en": "EBOX"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

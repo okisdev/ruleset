@@ -1,7 +1,7 @@
 {
-  "name": "One Network",
-  "zh": "One Network",
-  "zhHant": "One Network",
+  "names": {
+    "en": "One Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

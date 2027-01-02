@@ -1,7 +1,7 @@
 {
-  "name": "Ayit Aviation and Tourism",
-  "zh": "Ayit Aviation and Tourism",
-  "zhHant": "Ayit Aviation and Tourism",
+  "names": {
+    "en": "Ayit Aviation and Tourism"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "以色列的航空公司",

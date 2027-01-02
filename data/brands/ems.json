@@ -1,7 +1,9 @@
 {
-  "name": "EMS",
-  "zh": "邮政速递",
-  "zhHant": "郵政速遞",
+  "names": {
+    "en": "EMS",
+    "zh-Hans": "邮政速递",
+    "zh-Hant": "郵政速遞"
+  },
   "owner": "china-post",
   "category": "lifestyle",
   "type": "courier",

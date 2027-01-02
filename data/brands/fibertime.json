@@ -1,7 +1,7 @@
 {
-  "name": "fibertime",
-  "zh": "fibertime",
-  "zhHant": "fibertime",
+  "names": {
+    "en": "fibertime"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

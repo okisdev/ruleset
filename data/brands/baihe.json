@@ -1,7 +1,9 @@
 {
-  "name": "Baihe",
-  "zh": "百合网",
-  "zhHant": "百合網",
+  "names": {
+    "en": "Baihe",
+    "zh-Hans": "百合网",
+    "zh-Hant": "百合網"
+  },
   "category": "social",
   "type": "dating",
   "about": "交友",

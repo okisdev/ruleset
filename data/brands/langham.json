@@ -1,7 +1,9 @@
 {
-  "name": "The Langham",
-  "zh": "朗廷酒店",
-  "zhHant": "朗廷酒店",
+  "names": {
+    "en": "The Langham",
+    "zh-Hans": "朗廷酒店",
+    "zh-Hant": "朗廷酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "香港的酒店集团",

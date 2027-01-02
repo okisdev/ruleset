@@ -1,7 +1,7 @@
 {
-  "name": "Teleport Telecom",
-  "zh": "Teleport Telecom",
-  "zhHant": "Teleport Telecom",
+  "names": {
+    "en": "Teleport Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

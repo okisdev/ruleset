@@ -1,7 +1,9 @@
 {
-  "name": "Roche",
-  "zh": "罗氏",
-  "zhHant": "羅氏",
+  "names": {
+    "en": "Roche",
+    "zh-Hans": "罗氏",
+    "zh-Hant": "羅氏"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药",

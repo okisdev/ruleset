@@ -1,7 +1,7 @@
 {
-  "name": "Mama Shelter",
-  "zh": "Mama Shelter",
-  "zhHant": "Mama Shelter",
+  "names": {
+    "en": "Mama Shelter"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "Puget Sound Energy",
-  "zh": "Puget Sound Energy",
-  "zhHant": "Puget Sound Energy",
+  "names": {
+    "en": "Puget Sound Energy"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "西雅图的电力",

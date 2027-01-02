@@ -1,7 +1,7 @@
 {
-  "name": "PT&T",
-  "zh": "PT&T",
-  "zhHant": "PT&T",
+  "names": {
+    "en": "PT&T"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

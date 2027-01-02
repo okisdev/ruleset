@@ -1,7 +1,9 @@
 {
-  "name": "4399",
-  "zh": "4399 小游戏",
-  "zhHant": "4399 小遊戲",
+  "names": {
+    "en": "4399",
+    "zh-Hans": "4399 小游戏",
+    "zh-Hant": "4399 小遊戲"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "小游戏",

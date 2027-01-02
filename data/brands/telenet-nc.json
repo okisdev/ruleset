@@ -1,7 +1,9 @@
 {
-  "name": "Telenet New Caledonia",
-  "zh": "Telenet 新喀里多尼亚",
-  "zhHant": "Telenet 新喀里多尼亞",
+  "names": {
+    "en": "Telenet New Caledonia",
+    "zh-Hans": "Telenet 新喀里多尼亚",
+    "zh-Hant": "Telenet 新喀里多尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新喀里多尼亚的宽带",

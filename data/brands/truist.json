@@ -1,7 +1,7 @@
 {
-  "name": "Truist",
-  "zh": "Truist",
-  "zhHant": "Truist",
+  "names": {
+    "en": "Truist"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的银行",

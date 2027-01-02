@@ -1,7 +1,7 @@
 {
-  "name": "Hanoi Telecom",
-  "zh": "Hanoi Telecom",
-  "zhHant": "Hanoi Telecom",
+  "names": {
+    "en": "Hanoi Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的宽带",

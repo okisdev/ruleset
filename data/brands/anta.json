@@ -1,7 +1,9 @@
 {
-  "name": "Anta",
-  "zh": "安踏",
-  "zhHant": "安踏",
+  "names": {
+    "en": "Anta",
+    "zh-Hans": "安踏",
+    "zh-Hant": "安踏"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋服",

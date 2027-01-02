@@ -1,7 +1,7 @@
 {
-  "name": "Ezecom",
-  "zh": "Ezecom",
-  "zhHant": "Ezecom",
+  "names": {
+    "en": "Ezecom"
+  },
   "owner": "royal-group-kh",
   "category": "lifestyle",
   "type": "telecom",

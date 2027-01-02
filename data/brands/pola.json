@@ -1,7 +1,9 @@
 {
-  "name": "POLA",
-  "zh": "宝丽",
-  "zhHant": "寶麗",
+  "names": {
+    "en": "POLA",
+    "zh-Hans": "宝丽",
+    "zh-Hant": "寶麗"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

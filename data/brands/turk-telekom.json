@@ -1,7 +1,9 @@
 {
-  "name": "Türk Telekom",
-  "zh": "土耳其电信",
-  "zhHant": "土耳其電信",
+  "names": {
+    "en": "Türk Telekom",
+    "zh-Hans": "土耳其电信",
+    "zh-Hant": "土耳其電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的运营商",

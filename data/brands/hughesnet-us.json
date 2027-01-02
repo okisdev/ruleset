@@ -1,7 +1,9 @@
 {
-  "name": "Hughesnet US",
-  "zh": "Hughesnet 美国",
-  "zhHant": "Hughesnet 美國",
+  "names": {
+    "en": "Hughesnet US",
+    "zh-Hans": "Hughesnet 美国",
+    "zh-Hant": "Hughesnet 美國"
+  },
   "owner": "echostar",
   "category": "lifestyle",
   "type": "telecom",

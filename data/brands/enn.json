@@ -1,7 +1,9 @@
 {
-  "name": "ENN",
-  "zh": "新奥燃气",
-  "zhHant": "新奧燃氣",
+  "names": {
+    "en": "ENN",
+    "zh-Hans": "新奥燃气",
+    "zh-Hant": "新奧燃氣"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "燃气",

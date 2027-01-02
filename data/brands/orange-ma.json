@@ -1,7 +1,9 @@
 {
-  "name": "Orange Morocco",
-  "zh": "Orange 摩洛哥",
-  "zhHant": "Orange 摩洛哥",
+  "names": {
+    "en": "Orange Morocco",
+    "zh-Hans": "Orange 摩洛哥",
+    "zh-Hant": "Orange 摩洛哥"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

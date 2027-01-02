@@ -1,7 +1,7 @@
 {
-  "name": "Eltrona",
-  "zh": "Eltrona",
-  "zhHant": "Eltrona",
+  "names": {
+    "en": "Eltrona"
+  },
   "owner": "liberty-global",
   "category": "lifestyle",
   "type": "telecom",

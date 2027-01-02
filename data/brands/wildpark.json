@@ -1,7 +1,7 @@
 {
-  "name": "WildPark",
-  "zh": "WildPark",
-  "zhHant": "WildPark",
+  "names": {
+    "en": "WildPark"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

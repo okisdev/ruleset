@@ -1,7 +1,7 @@
 {
-  "name": "Afrihost",
-  "zh": "Afrihost",
-  "zhHant": "Afrihost",
+  "names": {
+    "en": "Afrihost"
+  },
   "owner": "afrihost",
   "category": "lifestyle",
   "type": "telecom",

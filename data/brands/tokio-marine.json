@@ -1,7 +1,9 @@
 {
-  "name": "Tokio Marine",
-  "zh": "东京海上",
-  "zhHant": "東京海上",
+  "names": {
+    "en": "Tokio Marine",
+    "zh-Hans": "东京海上",
+    "zh-Hant": "東京海上"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "财产保险",

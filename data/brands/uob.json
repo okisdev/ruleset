@@ -1,7 +1,9 @@
 {
-  "name": "UOB",
-  "zh": "大华银行",
-  "zhHant": "大華銀行",
+  "names": {
+    "en": "UOB",
+    "zh-Hans": "大华银行",
+    "zh-Hant": "大華銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "新加坡的银行",

@@ -1,7 +1,9 @@
 {
-  "name": "Grandma's Home",
-  "zh": "外婆家",
-  "zhHant": "外婆家",
+  "names": {
+    "en": "Grandma's Home",
+    "zh-Hans": "外婆家",
+    "zh-Hant": "外婆家"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "杭帮菜",

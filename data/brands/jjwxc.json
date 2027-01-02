@@ -1,7 +1,9 @@
 {
-  "name": "Jinjiang Literature",
-  "zh": "晋江文学城",
-  "zhHant": "晉江文學城",
+  "names": {
+    "en": "Jinjiang Literature",
+    "zh-Hans": "晋江文学城",
+    "zh-Hant": "晉江文學城"
+  },
   "category": "shopping",
   "type": "books",
   "about": "网络小说",

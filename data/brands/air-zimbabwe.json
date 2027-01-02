@@ -1,7 +1,9 @@
 {
-  "name": "Air Zimbabwe",
-  "zh": "津巴布韦航空",
-  "zhHant": "津巴布韋航空",
+  "names": {
+    "en": "Air Zimbabwe",
+    "zh-Hans": "津巴布韦航空",
+    "zh-Hant": "津巴布韋航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "津巴布韦的航空公司",

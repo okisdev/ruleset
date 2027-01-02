@@ -1,7 +1,7 @@
 {
-  "name": "Mawingu",
-  "zh": "Mawingu",
-  "zhHant": "Mawingu",
+  "names": {
+    "en": "Mawingu"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的宽带",

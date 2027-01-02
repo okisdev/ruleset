@@ -1,7 +1,7 @@
 {
-  "name": "Wyndham Alltra",
-  "zh": "Wyndham Alltra",
-  "zhHant": "Wyndham Alltra",
+  "names": {
+    "en": "Wyndham Alltra"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

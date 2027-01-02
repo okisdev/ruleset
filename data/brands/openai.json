@@ -1,7 +1,7 @@
 {
-  "name": "OpenAI",
-  "zh": "OpenAI",
-  "zhHant": "OpenAI",
+  "names": {
+    "en": "OpenAI"
+  },
   "category": "ai",
   "type": "ai",
   "about": "ChatGPT",

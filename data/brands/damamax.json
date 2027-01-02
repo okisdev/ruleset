@@ -1,7 +1,7 @@
 {
-  "name": "DAMAMAX",
-  "zh": "DAMAMAX",
-  "zhHant": "DAMAMAX",
+  "names": {
+    "en": "DAMAMAX"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "约旦的宽带",

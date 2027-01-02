@@ -1,8 +1,8 @@
 {
-  "graz-airport": {"iata":"GRZ","icao":"LOWG","type":"large","name":"Graz Airport","zh":"格拉茨机场","zhHant":"格拉茨機場","city":"at-graz","timezone":"Europe/Vienna","position":[15.4396,46.9911]},
-  "innsbruck-airport": {"iata":"INN","icao":"LOWI","type":"large","name":"Innsbruck Airport","zh":"因斯布鲁克机场","zhHant":"因斯布魯克機場","city":"at-innsbruck","timezone":"Europe/Vienna","position":[11.3439,47.2603]},
-  "klagenfurt-airport": {"iata":"KLU","icao":"LOWK","type":"large","name":"Klagenfurt Airport","zh":"克拉根福机场","zhHant":"克拉根福機場","city":"at-klagenfurt-am-worthersee","timezone":"Europe/Vienna","position":[14.3377,46.6425]},
-  "linz-horsching-airport": {"iata":"LNZ","icao":"LOWL","type":"large","name":"Linz-Hörsching Airport","zh":"林茨机场","zhHant":"林茨機場","city":"at-linz","timezone":"Europe/Vienna","position":[14.1881,48.2354]},
-  "salzburg-airport": {"iata":"SZG","icao":"LOWS","type":"large","name":"Salzburg Airport","zh":"萨尔茨堡沃尔夫冈·阿马多伊斯·莫扎特机场","zhHant":"薩爾茨堡沃爾夫岡·阿馬多伊斯·莫扎特機場","city":"at-salzburg","timezone":"Europe/Vienna","position":[13.0043,47.7933]},
-  "vienna-international-airport": {"iata":"VIE","icao":"LOWW","type":"hub","name":"Vienna International Airport","zh":"维也纳国际机场","zhHant":"維也納國際機場","city":"at-vienna","timezone":"Europe/Vienna","position":[16.5697,48.1103]}
+  "graz-airport": {"iata":"GRZ","icao":"LOWG","type":"large","names":{"en":"Graz Airport","zh-Hans":"格拉茨机场","zh-Hant":"格拉茨機場"},"city":"at-graz","timezone":"Europe/Vienna","position":[15.4396,46.9911]},
+  "innsbruck-airport": {"iata":"INN","icao":"LOWI","type":"large","names":{"en":"Innsbruck Airport","zh-Hans":"因斯布鲁克机场","zh-Hant":"因斯布魯克機場"},"city":"at-innsbruck","timezone":"Europe/Vienna","position":[11.3439,47.2603]},
+  "klagenfurt-airport": {"iata":"KLU","icao":"LOWK","type":"large","names":{"en":"Klagenfurt Airport","zh-Hans":"克拉根福机场","zh-Hant":"克拉根福機場"},"city":"at-klagenfurt-am-worthersee","timezone":"Europe/Vienna","position":[14.3377,46.6425]},
+  "linz-horsching-airport": {"iata":"LNZ","icao":"LOWL","type":"large","names":{"en":"Linz-Hörsching Airport","zh-Hans":"林茨机场","zh-Hant":"林茨機場"},"city":"at-linz","timezone":"Europe/Vienna","position":[14.1881,48.2354]},
+  "salzburg-airport": {"iata":"SZG","icao":"LOWS","type":"large","names":{"en":"Salzburg Airport","zh-Hans":"萨尔茨堡沃尔夫冈·阿马多伊斯·莫扎特机场","zh-Hant":"薩爾茨堡沃爾夫岡·阿馬多伊斯·莫扎特機場"},"city":"at-salzburg","timezone":"Europe/Vienna","position":[13.0043,47.7933]},
+  "vienna-international-airport": {"iata":"VIE","icao":"LOWW","type":"hub","names":{"en":"Vienna International Airport","zh-Hans":"维也纳国际机场","zh-Hant":"維也納國際機場"},"city":"at-vienna","timezone":"Europe/Vienna","position":[16.5697,48.1103]}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "The Vitamin Shoppe",
-  "zh": "The Vitamin Shoppe",
-  "zhHant": "The Vitamin Shoppe",
+  "names": {
+    "en": "The Vitamin Shoppe"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "美国的保健品店",

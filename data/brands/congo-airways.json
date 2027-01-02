@@ -1,7 +1,7 @@
 {
-  "name": "Congo Airways",
-  "zh": "Congo Airways",
-  "zhHant": "Congo Airways",
+  "names": {
+    "en": "Congo Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "刚果金的航空公司",

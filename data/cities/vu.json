@@ -1,12 +1,12 @@
 {
-  "futuna-island": {"name":"Futuna Island","zh":"富图纳岛","zhHant":"富圖納島","position":[170.2167,-19.5333],"timezone":"Pacific/Efate","wikidata":"Q543031"},
-  "lamap": {"name":"Lamap","zh":"Lamap","zhHant":"Lamap","position":[167.832,-16.4167],"timezone":"Pacific/Efate","wikidata":"Q15411978"},
-  "longana": {"name":"Longana","zh":"隆阿纳","zhHant":"隆阿納","subdivision":"PAM","position":[167.9672,-15.3056],"timezone":"Pacific/Efate","wikidata":"Q2636329"},
-  "luganville": {"name":"Luganville","zh":"卢甘维尔","zhHant":"盧甘維爾","subdivision":"SAM","position":[167.1766,-15.5126],"timezone":"Pacific/Efate","population":13000,"wikidata":"Q876557"},
-  "norsup": {"name":"Norsup","zh":"诺苏普","zhHant":"諾蘇普","subdivision":"MAP","position":[167.4004,-16.0654],"timezone":"Pacific/Efate","wikidata":"Q11792967"},
-  "paama-island": {"name":"Paama Island","zh":"帕马岛","zhHant":"帕馬島","subdivision":"MAP","position":[168.2167,-16.4667],"timezone":"Pacific/Efate","wikidata":"Q1812964"},
-  "port-vila": {"name":"Port Vila","zh":"维拉港","zhHant":"維拉港","subdivision":"SEE","position":[168.3166,-17.7334],"timezone":"Pacific/Efate","population":44000,"wikidata":"Q37806"},
-  "sola": {"name":"Sola","zh":"索拉","zhHant":"索拉","position":[167.55,-13.88],"timezone":"Pacific/Efate","wikidata":"Q1423143"},
-  "tanna-island": {"name":"Tanna Island","zh":"塔纳岛","zhHant":"塔納島","subdivision":"TAE","position":[169.3333,-19.5],"timezone":"Pacific/Efate","wikidata":"Q378281"},
-  "tongoa-island": {"name":"Tongoa Island","zh":"通戈瓦岛","zhHant":"通戈瓦島","subdivision":"SEE","position":[168.55,-16.9],"timezone":"Pacific/Efate","wikidata":"Q1847568"}
+  "futuna-island": {"names":{"en":"Futuna Island","zh-Hans":"富图纳岛","zh-Hant":"富圖納島"},"position":[170.2167,-19.5333],"timezone":"Pacific/Efate","wikidata":"Q543031"},
+  "lamap": {"names":{"en":"Lamap"},"position":[167.832,-16.4167],"timezone":"Pacific/Efate","wikidata":"Q15411978"},
+  "longana": {"names":{"en":"Longana","zh-Hans":"隆阿纳","zh-Hant":"隆阿納"},"subdivision":"PAM","position":[167.9672,-15.3056],"timezone":"Pacific/Efate","wikidata":"Q2636329"},
+  "luganville": {"names":{"en":"Luganville","zh-Hans":"卢甘维尔","zh-Hant":"盧甘維爾"},"subdivision":"SAM","position":[167.1766,-15.5126],"timezone":"Pacific/Efate","population":13000,"wikidata":"Q876557"},
+  "norsup": {"names":{"en":"Norsup","zh-Hans":"诺苏普","zh-Hant":"諾蘇普"},"subdivision":"MAP","position":[167.4004,-16.0654],"timezone":"Pacific/Efate","wikidata":"Q11792967"},
+  "paama-island": {"names":{"en":"Paama Island","zh-Hans":"帕马岛","zh-Hant":"帕馬島"},"subdivision":"MAP","position":[168.2167,-16.4667],"timezone":"Pacific/Efate","wikidata":"Q1812964"},
+  "port-vila": {"names":{"en":"Port Vila","zh-Hans":"维拉港","zh-Hant":"維拉港"},"subdivision":"SEE","position":[168.3166,-17.7334],"timezone":"Pacific/Efate","population":44000,"wikidata":"Q37806"},
+  "sola": {"names":{"en":"Sola","zh-Hans":"索拉","zh-Hant":"索拉"},"position":[167.55,-13.88],"timezone":"Pacific/Efate","wikidata":"Q1423143"},
+  "tanna-island": {"names":{"en":"Tanna Island","zh-Hans":"塔纳岛","zh-Hant":"塔納島"},"subdivision":"TAE","position":[169.3333,-19.5],"timezone":"Pacific/Efate","wikidata":"Q378281"},
+  "tongoa-island": {"names":{"en":"Tongoa Island","zh-Hans":"通戈瓦岛","zh-Hant":"通戈瓦島"},"subdivision":"SEE","position":[168.55,-16.9],"timezone":"Pacific/Efate","wikidata":"Q1847568"}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Ohmi Railway",
-  "zh": "近江铁道",
-  "zhHant": "近江鐵道",
+  "names": {
+    "en": "Ohmi Railway",
+    "zh-Hans": "近江铁道",
+    "zh-Hant": "近江鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

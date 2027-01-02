@@ -1,7 +1,7 @@
 {
-  "name": "FlyOne Armenia",
-  "zh": "FlyOne Armenia",
-  "zhHant": "FlyOne Armenia",
+  "names": {
+    "en": "FlyOne Armenia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "亚美尼亚的航空公司"

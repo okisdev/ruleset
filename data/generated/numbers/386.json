@@ -1,22 +1,22 @@
 {
   "places": [
-    {"name":"Ljubljana"},
-    {"name":"Maribor/Ravne na Koroškem/Murska Sobota"},
-    {"name":"Celje/Trbovlje"},
-    {"name":"Kranj"},
-    {"name":"Gorica/Koper/Postojna"},
-    {"name":"Novo Mesto/Krško"}
+    {"names":{"en":"Ljubljana"}},
+    {"names":{"en":"Maribor/Ravne na Koroškem/Murska Sobota"}},
+    {"names":{"en":"Celje/Trbovlje"}},
+    {"names":{"en":"Kranj"}},
+    {"names":{"en":"Gorica/Koper/Postojna"}},
+    {"names":{"en":"Novo Mesto/Krško"}}
   ],
   "carriers": [
-    {"name":"A1"},
-    {"name":"Telekom Slovenije"},
-    {"name":"T-2"},
-    {"name":"SŽ - Infrastruktura"},
-    {"name":"Sloexport"},
-    {"name":"SoftNet"},
-    {"name":"Novatel"},
-    {"name":"Compatel"},
-    {"name":"Telemach"}
+    {"names":{"en":"A1"}},
+    {"names":{"en":"Telekom Slovenije"}},
+    {"names":{"en":"T-2"}},
+    {"names":{"en":"SŽ - Infrastruktura"}},
+    {"names":{"en":"Sloexport"}},
+    {"names":{"en":"SoftNet"}},
+    {"names":{"en":"Novatel"}},
+    {"names":{"en":"Compatel"}},
+    {"names":{"en":"Telemach"}}
   ],
   "prefixes": {
     "3861": [0,null],

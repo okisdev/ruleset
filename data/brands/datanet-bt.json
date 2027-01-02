@@ -1,7 +1,7 @@
 {
-  "name": "DataNet WiFi",
-  "zh": "DataNet WiFi",
-  "zhHant": "DataNet WiFi",
+  "names": {
+    "en": "DataNet WiFi"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "不丹的宽带"

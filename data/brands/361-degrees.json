@@ -1,7 +1,9 @@
 {
-  "name": "361 Degrees",
-  "zh": "361 度",
-  "zhHant": "361 度",
+  "names": {
+    "en": "361 Degrees",
+    "zh-Hans": "361 度",
+    "zh-Hant": "361 度"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋",

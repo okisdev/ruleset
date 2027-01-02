@@ -1,7 +1,7 @@
 {
-  "name": "Leav Aviation",
-  "zh": "Leav Aviation",
-  "zhHant": "Leav Aviation",
+  "names": {
+    "en": "Leav Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "德国的航空公司",

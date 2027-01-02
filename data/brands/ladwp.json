@@ -1,7 +1,9 @@
 {
-  "name": "LADWP",
-  "zh": "洛杉矶水电局",
-  "zhHant": "洛杉磯水電局",
+  "names": {
+    "en": "LADWP",
+    "zh-Hans": "洛杉矶水电局",
+    "zh-Hant": "洛杉磯水電局"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "洛杉矶的水电",

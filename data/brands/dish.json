@@ -1,7 +1,7 @@
 {
-  "name": "DISH",
-  "zh": "DISH",
-  "zhHant": "DISH",
+  "names": {
+    "en": "DISH"
+  },
   "category": "video",
   "type": "streaming",
   "about": "卫星电视",

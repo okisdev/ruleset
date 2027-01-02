@@ -1,7 +1,9 @@
 {
-  "name": "Anjuke",
-  "zh": "安居客",
-  "zhHant": "安居客",
+  "names": {
+    "en": "Anjuke",
+    "zh-Hans": "安居客",
+    "zh-Hant": "安居客"
+  },
   "owner": "58-group",
   "category": "lifestyle",
   "type": "real-estate",

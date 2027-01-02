@@ -1,7 +1,9 @@
 {
-  "name": "China Overseas",
-  "zh": "中海地产",
-  "zhHant": "中海地產",
+  "names": {
+    "en": "China Overseas",
+    "zh-Hans": "中海地产",
+    "zh-Hant": "中海地產"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "开发商",

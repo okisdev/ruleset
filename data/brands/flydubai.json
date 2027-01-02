@@ -1,7 +1,9 @@
 {
-  "name": "flydubai",
-  "zh": "迪拜航空",
-  "zhHant": "迪拜航空",
+  "names": {
+    "en": "flydubai",
+    "zh-Hans": "迪拜航空",
+    "zh-Hant": "迪拜航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿联酋的航空公司",

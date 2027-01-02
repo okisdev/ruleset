@@ -1,9 +1,9 @@
 {
-  "agordat": {"name":"Agordat","zh":"阿科达特","zhHant":"阿科達特","subdivision":"GB","position":[37.8867,15.549],"timezone":"Africa/Asmara","population":29000,"wikidata":"Q395433"},
-  "asmara": {"name":"Asmara","zh":"阿斯马拉","zhHant":"阿斯馬拉","subdivision":"AN","position":[38.9333,15.3333],"timezone":"Africa/Asmara","population":620000,"wikidata":"Q3642"},
-  "assab": {"name":"Assab","zh":"阿萨布","zhHant":"阿薩布","subdivision":"DK","position":[42.73,13.01],"timezone":"Africa/Asmara","population":110000,"wikidata":"Q738496"},
-  "keren": {"name":"Keren","zh":"克伦","zhHant":"克倫","subdivision":"SK","position":[38.45,15.6804],"timezone":"Africa/Asmara","population":150000,"wikidata":"Q534409"},
-  "massawa": {"name":"Massawa","zh":"马萨瓦","zhHant":"馬薩瓦","subdivision":"DU","position":[39.45,15.6101],"timezone":"Africa/Asmara","population":140000,"wikidata":"Q275635"},
-  "mendefera": {"name":"Mendefera","zh":"门德费拉","zhHant":"門德費拉","subdivision":"MA","position":[38.8163,14.886],"timezone":"Africa/Asmara","population":260000,"wikidata":"Q1019356"},
-  "tessenei": {"name":"Tessenei","zh":"特瑟内","zhHant":"特瑟內","subdivision":"GB","position":[36.6575,15.1104],"timezone":"Africa/Asmara","population":15000,"wikidata":"Q1797764"}
+  "agordat": {"names":{"en":"Agordat","zh-Hans":"阿科达特","zh-Hant":"阿科達特"},"subdivision":"GB","position":[37.8867,15.549],"timezone":"Africa/Asmara","population":29000,"wikidata":"Q395433"},
+  "asmara": {"names":{"en":"Asmara","zh-Hans":"阿斯马拉","zh-Hant":"阿斯馬拉"},"subdivision":"AN","position":[38.9333,15.3333],"timezone":"Africa/Asmara","population":620000,"wikidata":"Q3642"},
+  "assab": {"names":{"en":"Assab","zh-Hans":"阿萨布","zh-Hant":"阿薩布"},"subdivision":"DK","position":[42.73,13.01],"timezone":"Africa/Asmara","population":110000,"wikidata":"Q738496"},
+  "keren": {"names":{"en":"Keren","zh-Hans":"克伦","zh-Hant":"克倫"},"subdivision":"SK","position":[38.45,15.6804],"timezone":"Africa/Asmara","population":150000,"wikidata":"Q534409"},
+  "massawa": {"names":{"en":"Massawa","zh-Hans":"马萨瓦","zh-Hant":"馬薩瓦"},"subdivision":"DU","position":[39.45,15.6101],"timezone":"Africa/Asmara","population":140000,"wikidata":"Q275635"},
+  "mendefera": {"names":{"en":"Mendefera","zh-Hans":"门德费拉","zh-Hant":"門德費拉"},"subdivision":"MA","position":[38.8163,14.886],"timezone":"Africa/Asmara","population":260000,"wikidata":"Q1019356"},
+  "tessenei": {"names":{"en":"Tessenei","zh-Hans":"特瑟内","zh-Hant":"特瑟內"},"subdivision":"GB","position":[36.6575,15.1104],"timezone":"Africa/Asmara","population":15000,"wikidata":"Q1797764"}
 }

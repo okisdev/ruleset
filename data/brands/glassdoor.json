@@ -1,7 +1,7 @@
 {
-  "name": "Glassdoor",
-  "zh": "Glassdoor",
-  "zhHant": "Glassdoor",
+  "names": {
+    "en": "Glassdoor"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "招聘",

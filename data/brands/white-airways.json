@@ -1,7 +1,7 @@
 {
-  "name": "White Airways",
-  "zh": "White Airways",
-  "zhHant": "White Airways",
+  "names": {
+    "en": "White Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "葡萄牙的航空公司"

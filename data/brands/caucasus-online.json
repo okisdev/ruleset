@@ -1,7 +1,7 @@
 {
-  "name": "Caucasus Online",
-  "zh": "Caucasus Online",
-  "zhHant": "Caucasus Online",
+  "names": {
+    "en": "Caucasus Online"
+  },
   "owner": "neqsol",
   "category": "lifestyle",
   "type": "telecom",

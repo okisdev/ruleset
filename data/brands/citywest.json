@@ -1,7 +1,7 @@
 {
-  "name": "CityWest",
-  "zh": "CityWest",
-  "zhHant": "CityWest",
+  "names": {
+    "en": "CityWest"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "IGR Iwate Galaxy Railway",
-  "zh": "IGR岩手银河铁道",
-  "zhHant": "IGR岩手銀河鐵道",
+  "names": {
+    "en": "IGR Iwate Galaxy Railway",
+    "zh-Hans": "IGR岩手银河铁道",
+    "zh-Hant": "IGR岩手銀河鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

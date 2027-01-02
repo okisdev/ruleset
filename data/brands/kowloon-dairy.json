@@ -1,7 +1,9 @@
 {
-  "name": "Kowloon Dairy",
-  "zh": "九龙维记",
-  "zhHant": "九龍維記",
+  "names": {
+    "en": "Kowloon Dairy",
+    "zh-Hans": "九龙维记",
+    "zh-Hant": "九龍維記"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "香港的乳品",

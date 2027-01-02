@@ -1,7 +1,9 @@
 {
-  "name": "Alexander McQueen",
-  "zh": "亚历山大·麦昆",
-  "zhHant": "亞歷山大·麥昆",
+  "names": {
+    "en": "Alexander McQueen",
+    "zh-Hans": "亚历山大·麦昆",
+    "zh-Hant": "亞歷山大·麥昆"
+  },
   "owner": "kering",
   "category": "shopping",
   "type": "clothing",

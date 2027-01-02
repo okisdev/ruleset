@@ -1,7 +1,9 @@
 {
-  "name": "Yeelight",
-  "zh": "易来",
-  "zhHant": "易來",
+  "names": {
+    "en": "Yeelight",
+    "zh-Hans": "易来",
+    "zh-Hant": "易來"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "智能灯",

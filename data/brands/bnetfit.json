@@ -1,7 +1,7 @@
 {
-  "name": "Bnetfit",
-  "zh": "Bnetfit",
-  "zhHant": "Bnetfit",
+  "names": {
+    "en": "Bnetfit"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

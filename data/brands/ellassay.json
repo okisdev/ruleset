@@ -1,7 +1,9 @@
 {
-  "name": "Ellassay",
-  "zh": "歌力思",
-  "zhHant": "歌力思",
+  "names": {
+    "en": "Ellassay",
+    "zh-Hans": "歌力思",
+    "zh-Hant": "歌力思"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "女装",

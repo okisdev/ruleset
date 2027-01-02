@@ -1,7 +1,9 @@
 {
-  "name": "Globaltel Serbia",
-  "zh": "Globaltel 塞尔维亚",
-  "zhHant": "Globaltel 塞爾維亞",
+  "names": {
+    "en": "Globaltel Serbia",
+    "zh-Hans": "Globaltel 塞尔维亚",
+    "zh-Hant": "Globaltel 塞爾維亞"
+  },
   "owner": "telekom-srbija",
   "category": "lifestyle",
   "type": "telecom",

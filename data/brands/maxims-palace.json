@@ -1,7 +1,9 @@
 {
-  "name": "Maxim's Palace",
-  "zh": "美心皇宫",
-  "zhHant": "美心皇宮",
+  "names": {
+    "en": "Maxim's Palace",
+    "zh-Hans": "美心皇宫",
+    "zh-Hant": "美心皇宮"
+  },
   "owner": "maxims",
   "category": "lifestyle",
   "type": "restaurant",

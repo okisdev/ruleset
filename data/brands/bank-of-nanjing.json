@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Nanjing",
-  "zh": "南京银行",
-  "zhHant": "南京銀行",
+  "names": {
+    "en": "Bank of Nanjing",
+    "zh-Hans": "南京银行",
+    "zh-Hant": "南京銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

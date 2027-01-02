@@ -1,7 +1,9 @@
 {
-  "name": "NOOR Egypt",
-  "zh": "NOOR 埃及",
-  "zhHant": "NOOR 埃及",
+  "names": {
+    "en": "NOOR Egypt",
+    "zh-Hans": "NOOR 埃及",
+    "zh-Hant": "NOOR 埃及"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "埃及的宽带",

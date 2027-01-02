@@ -1,7 +1,7 @@
 {
-  "name": "Fastwyre Broadband",
-  "zh": "Fastwyre Broadband",
-  "zhHant": "Fastwyre Broadband",
+  "names": {
+    "en": "Fastwyre Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

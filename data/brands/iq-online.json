@@ -1,7 +1,7 @@
 {
-  "name": "iQ Online",
-  "zh": "iQ Online",
-  "zhHant": "iQ Online",
+  "names": {
+    "en": "iQ Online"
+  },
   "owner": "iq-group",
   "category": "lifestyle",
   "type": "telecom",

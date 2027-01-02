@@ -1,7 +1,7 @@
 {
-  "01t6qw336": {"name":"William V. S. Tubman University","aliases":["College of Technology","Tubman University","William V. S. Tubman","William V. S. Tubman Teachers College"],"place":"Harper","position":[-7.6965,4.4002],"domains":["tubmanu.edu.lr"],"url":"https://www.tubmanu.edu.lr/","established":1978,"links":5},
-  "01zw9zg68": {"name":"African Methodist Episcopal University","aliases":["AMEU"],"place":"Monrovia","position":[-10.8012,6.3106],"domains":["ame.edu.lr"],"url":"https://www.ame.edu.lr/","established":1995,"links":2},
-  "03fgk0a27": {"name":"United Methodist University","aliases":["UMU"],"place":"Monrovia","position":[-10.8053,6.3176],"domains":["umu.edu.lr"],"url":"https://umu.edu.lr/","established":1998,"links":1},
-  "0440cy367": {"name":"University of Liberia","zh":"利比里亚大学","zhHant":"賴比瑞亞國立大學","aliases":["LU","Liberia College","UL"],"place":"Monrovia","position":[-10.7947,6.2992],"domains":["ul.edu.lr"],"url":"https://ul.edu.lr/new/","established":1862,"links":22},
-  "05589zr38": {"name":"Cuttington University","zh":"克丁顿大学","zhHant":"克丁頓大學","aliases":["Cuttington College"],"place":"Gbarnga","position":[-9.5542,7.04],"domains":["cu.edu.lr"],"url":"https://www.cu.edu.lr/","established":1889,"links":6}
+  "01t6qw336": {"names":{"en":"William V. S. Tubman University"},"aliases":["College of Technology","Tubman University","William V. S. Tubman","William V. S. Tubman Teachers College"],"place":"Harper","position":[-7.6965,4.4002],"domains":["tubmanu.edu.lr"],"url":"https://www.tubmanu.edu.lr/","established":1978,"links":5},
+  "01zw9zg68": {"names":{"en":"African Methodist Episcopal University"},"aliases":["AMEU"],"place":"Monrovia","position":[-10.8012,6.3106],"domains":["ame.edu.lr"],"url":"https://www.ame.edu.lr/","established":1995,"links":2},
+  "03fgk0a27": {"names":{"en":"United Methodist University"},"aliases":["UMU"],"place":"Monrovia","position":[-10.8053,6.3176],"domains":["umu.edu.lr"],"url":"https://umu.edu.lr/","established":1998,"links":1},
+  "0440cy367": {"names":{"en":"University of Liberia","zh-Hans":"利比里亚大学","zh-Hant":"賴比瑞亞國立大學"},"aliases":["LU","Liberia College","UL"],"place":"Monrovia","position":[-10.7947,6.2992],"domains":["ul.edu.lr"],"url":"https://ul.edu.lr/new/","established":1862,"links":22},
+  "05589zr38": {"names":{"en":"Cuttington University","zh-Hans":"克丁顿大学","zh-Hant":"克丁頓大學"},"aliases":["Cuttington College"],"place":"Gbarnga","position":[-9.5542,7.04],"domains":["cu.edu.lr"],"url":"https://www.cu.edu.lr/","established":1889,"links":6}
 }

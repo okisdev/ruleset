@@ -1,7 +1,9 @@
 {
-  "name": "Farfetch",
-  "zh": "发发奇",
-  "zhHant": "發發奇",
+  "names": {
+    "en": "Farfetch",
+    "zh-Hans": "发发奇",
+    "zh-Hant": "發發奇"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品电商",

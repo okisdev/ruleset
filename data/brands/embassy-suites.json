@@ -1,7 +1,9 @@
 {
-  "name": "Embassy Suites",
-  "zh": "希尔顿尊盛酒店",
-  "zhHant": "希爾頓尊盛酒店",
+  "names": {
+    "en": "Embassy Suites",
+    "zh-Hans": "希尔顿尊盛酒店",
+    "zh-Hant": "希爾頓尊盛酒店"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

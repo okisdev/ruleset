@@ -1,7 +1,9 @@
 {
-  "name": "CFMOTO",
-  "zh": "春风动力",
-  "zhHant": "春風動力",
+  "names": {
+    "en": "CFMOTO",
+    "zh-Hans": "春风动力",
+    "zh-Hant": "春風動力"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "摩托车",

@@ -1,7 +1,7 @@
 {
-  "name": "Valero",
-  "zh": "Valero",
-  "zhHant": "Valero",
+  "names": {
+    "en": "Valero"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

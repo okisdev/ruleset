@@ -1,7 +1,7 @@
 {
-  "name": "SuperShuttle",
-  "zh": "SuperShuttle",
-  "zhHant": "SuperShuttle",
+  "names": {
+    "en": "SuperShuttle"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "机场接送",

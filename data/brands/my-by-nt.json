@@ -1,7 +1,7 @@
 {
-  "name": "my by NT",
-  "zh": "my by NT",
-  "zhHant": "my by NT",
+  "names": {
+    "en": "my by NT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "泰国的运营商",

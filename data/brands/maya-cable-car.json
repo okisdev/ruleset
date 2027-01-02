@@ -1,7 +1,9 @@
 {
-  "name": "Maya Cable Car",
-  "zh": "摩耶缆车",
-  "zhHant": "摩耶纜車",
+  "names": {
+    "en": "Maya Cable Car",
+    "zh-Hans": "摩耶缆车",
+    "zh-Hant": "摩耶纜車"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

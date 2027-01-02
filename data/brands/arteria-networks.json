@@ -1,7 +1,7 @@
 {
-  "name": "ARTERIA Networks",
-  "zh": "ARTERIA Networks",
-  "zhHant": "ARTERIA Networks",
+  "names": {
+    "en": "ARTERIA Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的宽带",

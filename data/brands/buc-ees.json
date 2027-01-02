@@ -1,7 +1,7 @@
 {
-  "name": "Buc-ee's",
-  "zh": "Buc-ee's",
-  "zhHant": "Buc-ee's",
+  "names": {
+    "en": "Buc-ee's"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "美国的便利店",

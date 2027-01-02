@@ -1,7 +1,9 @@
 {
-  "name": "Ito-Yokado",
-  "zh": "伊藤洋华堂",
-  "zhHant": "伊藤洋華堂",
+  "names": {
+    "en": "Ito-Yokado",
+    "zh-Hans": "伊藤洋华堂",
+    "zh-Hant": "伊藤洋華堂"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "日本的大卖场",

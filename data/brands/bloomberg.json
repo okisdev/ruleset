@@ -1,7 +1,9 @@
 {
-  "name": "Bloomberg",
-  "zh": "彭博",
-  "zhHant": "彭博",
+  "names": {
+    "en": "Bloomberg",
+    "zh-Hans": "彭博",
+    "zh-Hant": "彭博"
+  },
   "category": "finance",
   "type": "broker",
   "about": "财经新闻与终端",

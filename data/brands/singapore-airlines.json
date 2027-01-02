@@ -1,7 +1,9 @@
 {
-  "name": "Singapore Airlines",
-  "zh": "新加坡航空",
-  "zhHant": "新加坡航空",
+  "names": {
+    "en": "Singapore Airlines",
+    "zh-Hans": "新加坡航空",
+    "zh-Hant": "新加坡航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "新加坡的航空公司",

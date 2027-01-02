@@ -1,7 +1,9 @@
 {
-  "name": "MSI",
-  "zh": "微星",
-  "zhHant": "微星",
+  "names": {
+    "en": "MSI",
+    "zh-Hans": "微星",
+    "zh-Hant": "微星"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "电脑与显卡",

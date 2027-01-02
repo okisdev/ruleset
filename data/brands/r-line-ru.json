@@ -1,7 +1,9 @@
 {
-  "name": "R-Line Russia",
-  "zh": "R-Line 俄罗斯",
-  "zhHant": "R-Line 俄羅斯",
+  "names": {
+    "en": "R-Line Russia",
+    "zh-Hans": "R-Line 俄罗斯",
+    "zh-Hant": "R-Line 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

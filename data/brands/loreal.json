@@ -1,7 +1,9 @@
 {
-  "name": "L'Oréal",
-  "zh": "欧莱雅",
-  "zhHant": "歐萊雅",
+  "names": {
+    "en": "L'Oréal",
+    "zh-Hans": "欧莱雅",
+    "zh-Hant": "歐萊雅"
+  },
   "owner": "loreal",
   "category": "shopping",
   "type": "health-beauty",

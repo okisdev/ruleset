@@ -1,7 +1,7 @@
 {
-  "name": "supra.net",
-  "zh": "supra.net",
-  "zhHant": "supra.net",
+  "names": {
+    "en": "supra.net"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "列支敦士登的虚拟运营商",

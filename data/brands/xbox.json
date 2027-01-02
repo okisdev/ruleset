@@ -1,7 +1,7 @@
 {
-  "name": "Xbox",
-  "zh": "Xbox",
-  "zhHant": "Xbox",
+  "names": {
+    "en": "Xbox"
+  },
   "owner": "microsoft",
   "category": "gaming",
   "type": "gaming",

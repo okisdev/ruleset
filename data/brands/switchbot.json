@@ -1,7 +1,7 @@
 {
-  "name": "SwitchBot",
-  "zh": "SwitchBot",
-  "zhHant": "SwitchBot",
+  "names": {
+    "en": "SwitchBot"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "智能家居",

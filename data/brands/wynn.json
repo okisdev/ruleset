@@ -1,7 +1,9 @@
 {
-  "name": "Wynn Resorts",
-  "zh": "永利度假村",
-  "zhHant": "永利度假村",
+  "names": {
+    "en": "Wynn Resorts",
+    "zh-Hans": "永利度假村",
+    "zh-Hant": "永利度假村"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "酒店度假村",

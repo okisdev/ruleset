@@ -1,7 +1,7 @@
 {
-  "name": "Telset",
-  "zh": "Telset",
-  "zhHant": "Telset",
+  "names": {
+    "en": "Telset"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱沙尼亚的宽带",

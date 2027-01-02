@@ -1,7 +1,7 @@
 {
-  "name": "Goodnotes",
-  "zh": "Goodnotes",
-  "zhHant": "Goodnotes",
+  "names": {
+    "en": "Goodnotes"
+  },
   "category": "productivity",
   "type": "software",
   "about": "手写笔记",

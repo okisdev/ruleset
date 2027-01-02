@@ -1,7 +1,9 @@
 {
-  "name": "Sanlian Lifeweek",
-  "zh": "三联生活周刊",
-  "zhHant": "三聯生活週刊",
+  "names": {
+    "en": "Sanlian Lifeweek",
+    "zh-Hans": "三联生活周刊",
+    "zh-Hant": "三聯生活週刊"
+  },
   "category": "news",
   "type": "news",
   "about": "周刊",

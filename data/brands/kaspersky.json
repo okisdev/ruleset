@@ -1,7 +1,9 @@
 {
-  "name": "Kaspersky",
-  "zh": "卡巴斯基",
-  "zhHant": "卡巴斯基",
+  "names": {
+    "en": "Kaspersky",
+    "zh-Hans": "卡巴斯基",
+    "zh-Hant": "卡巴斯基"
+  },
   "category": "productivity",
   "type": "software",
   "about": "杀毒",

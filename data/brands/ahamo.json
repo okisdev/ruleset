@@ -1,7 +1,7 @@
 {
-  "name": "ahamo",
-  "zh": "ahamo",
-  "zhHant": "ahamo",
+  "names": {
+    "en": "ahamo"
+  },
   "owner": "ntt-docomo",
   "category": "lifestyle",
   "type": "telecom",

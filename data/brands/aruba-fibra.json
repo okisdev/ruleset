@@ -1,7 +1,7 @@
 {
-  "name": "Fibra di Aruba",
-  "zh": "Fibra di Aruba",
-  "zhHant": "Fibra di Aruba",
+  "names": {
+    "en": "Fibra di Aruba"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的宽带",

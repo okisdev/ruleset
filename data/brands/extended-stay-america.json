@@ -1,7 +1,7 @@
 {
-  "name": "Extended Stay America",
-  "zh": "Extended Stay America",
-  "zhHant": "Extended Stay America",
+  "names": {
+    "en": "Extended Stay America"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "美国的长住酒店",

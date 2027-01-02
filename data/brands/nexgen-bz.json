@@ -1,7 +1,9 @@
 {
-  "name": "Nexgen Belize",
-  "zh": "Nexgen 伯利兹",
-  "zhHant": "Nexgen 伯利茲",
+  "names": {
+    "en": "Nexgen Belize",
+    "zh-Hans": "Nexgen 伯利兹",
+    "zh-Hant": "Nexgen 伯利茲"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伯利兹的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Megabus",
-  "zh": "Megabus",
-  "zhHant": "Megabus",
+  "names": {
+    "en": "Megabus"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "长途大巴",

@@ -1,7 +1,9 @@
 {
-  "name": "Metronet Honduras",
-  "zh": "Metronet 洪都拉斯",
-  "zhHant": "Metronet 洪都拉斯",
+  "names": {
+    "en": "Metronet Honduras",
+    "zh-Hans": "Metronet 洪都拉斯",
+    "zh-Hant": "Metronet 洪都拉斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

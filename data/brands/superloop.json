@@ -1,7 +1,7 @@
 {
-  "name": "Superloop",
-  "zh": "Superloop",
-  "zhHant": "Superloop",
+  "names": {
+    "en": "Superloop"
+  },
   "owner": "superloop",
   "category": "lifestyle",
   "type": "telecom",

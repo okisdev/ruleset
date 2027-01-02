@@ -1,7 +1,7 @@
 {
-  "name": "Natcom",
-  "zh": "Natcom",
-  "zhHant": "Natcom",
+  "names": {
+    "en": "Natcom"
+  },
   "owner": "viettel",
   "category": "lifestyle",
   "type": "telecom",

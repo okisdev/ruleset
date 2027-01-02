@@ -1,7 +1,7 @@
 {
-  "name": "L-mobi",
-  "zh": "L-mobi",
-  "zhHant": "L-mobi",
+  "names": {
+    "en": "L-mobi"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "荷兰的虚拟运营商",

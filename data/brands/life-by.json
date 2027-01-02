@@ -1,7 +1,9 @@
 {
-  "name": "Life Belarus",
-  "zh": "Life 白俄罗斯",
-  "zhHant": "Life 白俄羅斯",
+  "names": {
+    "en": "Life Belarus",
+    "zh-Hans": "Life 白俄罗斯",
+    "zh-Hant": "Life 白俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "白俄罗斯的运营商",

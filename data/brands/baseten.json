@@ -1,7 +1,7 @@
 {
-  "name": "Baseten",
-  "zh": "Baseten",
-  "zhHant": "Baseten",
+  "names": {
+    "en": "Baseten"
+  },
   "category": "ai",
   "type": "ai",
   "about": "模型部署",

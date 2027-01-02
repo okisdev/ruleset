@@ -1,7 +1,9 @@
 {
-  "name": "Sam's Club",
-  "zh": "山姆会员商店",
-  "zhHant": "山姆會員商店",
+  "names": {
+    "en": "Sam's Club",
+    "zh-Hans": "山姆会员商店",
+    "zh-Hant": "山姆會員商店"
+  },
   "owner": "walmart",
   "category": "shopping",
   "type": "supermarket",

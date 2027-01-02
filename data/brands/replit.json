@@ -1,7 +1,7 @@
 {
-  "name": "Replit",
-  "zh": "Replit",
-  "zhHant": "Replit",
+  "names": {
+    "en": "Replit"
+  },
   "category": "developer",
   "type": "software",
   "about": "在线编程",

@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import type { Brand, BrandType, Names, Owner } from '../formats.ts';
+import type { Brand, BrandType, Named, Owner } from '../formats.ts';
+import { textsOf } from '../languages.ts';
 import { tradeOf } from './descriptions.ts';
 import { loadIcons } from './icons.ts';
 import { loadPhones } from './phones.ts';
@@ -31,25 +32,13 @@ const categories = [
   'storage',
   'video',
 ];
-const fields = [
-  'name',
-  'zh',
-  'zhHant',
-  'owner',
-  'category',
-  'type',
-  'about',
-  'aliases',
-  'domains',
-  'regions',
-  'statements',
-];
+const fields = ['names', 'owner', 'category', 'type', 'about', 'aliases', 'domains', 'regions', 'statements'];
 
 function loadTypes(file: string, { fail, keys }: Checks) {
   const types: BrandType[] = JSON.parse(readFileSync(file, 'utf8'));
   const ids = new Set<string>();
   for (const type of types) {
-    if (!keys(type, ['id', 'name', 'zh', 'zhHant'], `type ${type?.id}`)) continue;
+    if (!keys(type, ['id', 'names'], `type ${type?.id}`)) continue;
     if (!isId(type.id)) fail(`type ${String(type.id)}: needs an id`);
     const error = nameError(type);
     if (error) fail(`type ${type.id}: ${error}`);
@@ -61,12 +50,12 @@ function loadTypes(file: string, { fail, keys }: Checks) {
 
 function loadOwners(file: string, { fail, keys }: Checks) {
   const owners: Owner[] = [];
-  for (const [id, names] of Object.entries<Names>(JSON.parse(readFileSync(file, 'utf8')))) {
-    if (!keys(names, ['name', 'zh', 'zhHant'], `owner ${id}`)) continue;
+  for (const [id, entry] of Object.entries<Named>(JSON.parse(readFileSync(file, 'utf8')))) {
+    if (!keys(entry, ['names'], `owner ${id}`)) continue;
     if (!isId(id)) fail(`owner ${String(id)}: needs an id`);
-    const error = nameError(names);
+    const error = nameError(entry);
     if (error) fail(`owner ${id}: ${error}`);
-    owners.push({ id, ...names });
+    owners.push({ id, ...entry });
   }
   return owners.sort((a, b) => (a.id < b.id ? -1 : 1));
 }
@@ -74,9 +63,9 @@ function loadOwners(file: string, { fail, keys }: Checks) {
 /** Every description needs its English, by what the brand does. */
 function checkTrades(brands: Listing[], trades: Record<string, string>, { fail }: Checks) {
   const used = new Set<string>();
-  for (const { id, about, name, zh, aliases = [] } of brands) {
+  for (const { id, about, names, aliases = [] } of brands) {
     if (about === undefined) continue;
-    if ([name, zh, ...aliases].includes(about)) fail(`brand ${id}: about says what it does, not its name`);
+    if ([...textsOf({ names }), ...aliases].includes(about)) fail(`brand ${id}: about says what it does, not its name`);
     const trade = tradeOf(about);
     used.add(trade);
     if (!isText(trades[trade])) fail(`brand ${id}: data/trades.json has no English for ${trade}`);
@@ -107,7 +96,7 @@ export function loadDirectory(directory: string, checks: Checks) {
     const where = `brand ${id}`;
     const entry: Omit<Listing, 'id'> = JSON.parse(readFileSync(join(directory, 'brands', file), 'utf8'));
     if (!keys(entry, fields, where)) continue;
-    const { name, zh, zhHant, owner, category, type, about, aliases, domains, regions, statements } = entry;
+    const { names, owner, category, type, about, aliases, domains, regions, statements } = entry;
     const error = nameError(entry);
     if (error) {
       fail(`${where}: ${error}`);
@@ -122,7 +111,7 @@ export function loadDirectory(directory: string, checks: Checks) {
     else
       for (const alias of aliases ?? []) {
         const key = alias.toLowerCase();
-        if ([name, zh, zhHant].some((value) => value.toLowerCase() === key))
+        if (textsOf({ names }).some((value) => value.toLowerCase() === key))
           fail(`${where}: ${alias} is already its name`);
         if (aliasOwner.has(key)) fail(`${where}: ${alias} already belongs to ${aliasOwner.get(key)}`);
         aliasOwner.set(key, id);
@@ -139,9 +128,7 @@ export function loadDirectory(directory: string, checks: Checks) {
     if (!domains && !phones.has(id) && type === undefined) fail(`${where}: needs a domain, a phone number or a type`);
     brands.push({
       id,
-      name,
-      zh,
-      zhHant,
+      names,
       ...(owner ? { owner } : {}),
       category,
       domains: (domains ?? []).toSorted(),

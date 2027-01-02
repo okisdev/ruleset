@@ -1,7 +1,9 @@
 {
-  "name": "Westin",
-  "zh": "威斯汀酒店",
-  "zhHant": "威斯汀酒店",
+  "names": {
+    "en": "Westin",
+    "zh-Hans": "威斯汀酒店",
+    "zh-Hant": "威斯汀酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "Changhong",
-  "zh": "长虹",
-  "zhHant": "長虹",
+  "names": {
+    "en": "Changhong",
+    "zh-Hans": "长虹",
+    "zh-Hant": "長虹"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "电视与家电",

@@ -1,7 +1,7 @@
 {
-  "name": "Bakehouse",
-  "zh": "Bakehouse",
-  "zhHant": "Bakehouse",
+  "names": {
+    "en": "Bakehouse"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "香港的面包",

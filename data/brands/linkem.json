@@ -1,7 +1,7 @@
 {
-  "name": "Linkem",
-  "zh": "Linkem",
-  "zhHant": "Linkem",
+  "names": {
+    "en": "Linkem"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的虚拟运营商",

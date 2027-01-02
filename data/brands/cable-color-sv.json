@@ -1,7 +1,9 @@
 {
-  "name": "Cable Color El Salvador",
-  "zh": "Cable Color 萨尔瓦多",
-  "zhHant": "Cable Color 薩爾瓦多",
+  "names": {
+    "en": "Cable Color El Salvador",
+    "zh-Hans": "Cable Color 萨尔瓦多",
+    "zh-Hant": "Cable Color 薩爾瓦多"
+  },
   "owner": "cable-color",
   "category": "lifestyle",
   "type": "telecom",

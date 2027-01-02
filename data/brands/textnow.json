@@ -1,7 +1,7 @@
 {
-  "name": "TextNow",
-  "zh": "TextNow",
-  "zhHant": "TextNow",
+  "names": {
+    "en": "TextNow"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "网络电话",

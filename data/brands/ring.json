@@ -1,7 +1,7 @@
 {
-  "name": "Ring",
-  "zh": "Ring",
-  "zhHant": "Ring",
+  "names": {
+    "en": "Ring"
+  },
   "owner": "amazon",
   "category": "shopping",
   "type": "electronics",

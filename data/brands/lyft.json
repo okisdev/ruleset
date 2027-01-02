@@ -1,7 +1,7 @@
 {
-  "name": "Lyft",
-  "zh": "Lyft",
-  "zhHant": "Lyft",
+  "names": {
+    "en": "Lyft"
+  },
   "owner": "lyft",
   "category": "lifestyle",
   "type": "ride-hailing",

@@ -1,7 +1,7 @@
 {
-  "name": "ZNET Telekom",
-  "zh": "ZNET Telekom",
-  "zhHant": "ZNET Telekom",
+  "names": {
+    "en": "ZNET Telekom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "匈牙利的宽带",

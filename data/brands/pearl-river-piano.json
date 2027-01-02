@@ -1,7 +1,9 @@
 {
-  "name": "Pearl River Piano",
-  "zh": "珠江钢琴",
-  "zhHant": "珠江鋼琴",
+  "names": {
+    "en": "Pearl River Piano",
+    "zh-Hans": "珠江钢琴",
+    "zh-Hant": "珠江鋼琴"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "钢琴",

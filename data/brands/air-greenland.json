@@ -1,7 +1,9 @@
 {
-  "name": "Air Greenland",
-  "zh": "格陵兰航空",
-  "zhHant": "格陵蘭航空",
+  "names": {
+    "en": "Air Greenland",
+    "zh-Hans": "格陵兰航空",
+    "zh-Hant": "格陵蘭航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "格陵兰的航空公司",

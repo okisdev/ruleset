@@ -1,7 +1,7 @@
 {
-  "name": "Vuma",
-  "zh": "Vuma",
-  "zhHant": "Vuma",
+  "names": {
+    "en": "Vuma"
+  },
   "owner": "maziv",
   "category": "lifestyle",
   "type": "telecom",

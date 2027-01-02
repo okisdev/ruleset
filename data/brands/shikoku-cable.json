@@ -1,7 +1,9 @@
 {
-  "name": "Shikoku Cable",
-  "zh": "四国缆车",
-  "zhHant": "四國纜車",
+  "names": {
+    "en": "Shikoku Cable",
+    "zh-Hans": "四国缆车",
+    "zh-Hant": "四國纜車"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

@@ -1,7 +1,9 @@
 {
-  "name": "Sigma",
-  "zh": "适马",
-  "zhHant": "適馬",
+  "names": {
+    "en": "Sigma",
+    "zh-Hans": "适马",
+    "zh-Hant": "適馬"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "镜头",

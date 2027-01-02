@@ -1,7 +1,7 @@
 {
-  "name": "UCAS",
-  "zh": "UCAS",
-  "zhHant": "UCAS",
+  "names": {
+    "en": "UCAS"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "英国大学申请",

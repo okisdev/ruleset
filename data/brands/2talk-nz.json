@@ -1,7 +1,9 @@
 {
-  "name": "2talk New Zealand",
-  "zh": "2talk 新西兰",
-  "zhHant": "2talk 紐西蘭",
+  "names": {
+    "en": "2talk New Zealand",
+    "zh-Hans": "2talk 新西兰",
+    "zh-Hant": "2talk 紐西蘭"
+  },
   "owner": "2degrees",
   "category": "lifestyle",
   "type": "telecom",

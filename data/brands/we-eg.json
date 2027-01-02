@@ -1,7 +1,9 @@
 {
-  "name": "WE Egypt",
-  "zh": "埃及电信",
-  "zhHant": "埃及電信",
+  "names": {
+    "en": "WE Egypt",
+    "zh-Hans": "埃及电信",
+    "zh-Hant": "埃及電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "埃及的运营商",

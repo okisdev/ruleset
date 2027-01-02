@@ -1,7 +1,7 @@
 {
-  "name": "Interconexión",
-  "zh": "Interconexión",
-  "zhHant": "Interconexión",
+  "names": {
+    "en": "Interconexión"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的宽带",

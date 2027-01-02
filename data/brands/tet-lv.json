@@ -1,7 +1,9 @@
 {
-  "name": "Tet Latvia",
-  "zh": "Tet 拉脱维亚",
-  "zhHant": "Tet 拉脫維亞",
+  "names": {
+    "en": "Tet Latvia",
+    "zh-Hans": "Tet 拉脱维亚",
+    "zh-Hant": "Tet 拉脫維亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "拉脱维亚的宽带",

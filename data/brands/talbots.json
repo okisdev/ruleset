@@ -1,7 +1,7 @@
 {
-  "name": "Talbots",
-  "zh": "Talbots",
-  "zhHant": "Talbots",
+  "names": {
+    "en": "Talbots"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的服装",

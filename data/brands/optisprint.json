@@ -1,7 +1,7 @@
 {
-  "name": "OptiSprint",
-  "zh": "OptiSprint",
-  "zhHant": "OptiSprint",
+  "names": {
+    "en": "OptiSprint"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "保加利亚的宽带",

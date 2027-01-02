@@ -1,7 +1,7 @@
 {
-  "name": "Mile High Networks",
-  "zh": "Mile High Networks",
-  "zhHant": "Mile High Networks",
+  "names": {
+    "en": "Mile High Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

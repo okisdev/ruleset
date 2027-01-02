@@ -1,7 +1,7 @@
 {
-  "name": "The Standard",
-  "zh": "The Standard",
-  "zhHant": "The Standard",
+  "names": {
+    "en": "The Standard"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

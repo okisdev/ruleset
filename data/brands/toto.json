@@ -1,7 +1,9 @@
 {
-  "name": "TOTO",
-  "zh": "东陶",
-  "zhHant": "東陶",
+  "names": {
+    "en": "TOTO",
+    "zh-Hans": "东陶",
+    "zh-Hant": "東陶"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

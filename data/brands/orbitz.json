@@ -1,7 +1,7 @@
 {
-  "name": "Orbitz",
-  "zh": "Orbitz",
-  "zhHant": "Orbitz",
+  "names": {
+    "en": "Orbitz"
+  },
   "owner": "expedia-group",
   "category": "lifestyle",
   "type": "travel",

@@ -1,3 +1,4 @@
+import { textIn, titleOf } from 'atlas-pipeline/languages';
 import type {
   Airport,
   CallingCode,
@@ -19,10 +20,10 @@ export const placeName = (code: string, words: Words) =>
   (words.place as Record<string, string>)[code] ?? standardName(code, words);
 /** Hong Kong and Singapore are listed as territories, which says it all. */
 export const isTerritoryItself = (city: City) =>
-  LANGUAGES.some((words) => city[words.field] === placeName(city.region, words));
+  LANGUAGES.some((words) => titleOf(city, words.tag) === placeName(city.region, words));
 /** What tells a city from another of the same name in its territory. */
-export const cityMark = (city: City, { cities }: Directory, { field }: Words) =>
-  cities.some((other) => other !== city && other.region === city.region && other[field] === city[field])
+export const cityMark = (city: City, { cities }: Directory, { tag }: Words) =>
+  cities.some((other) => other !== city && other.region === city.region && titleOf(other, tag) === titleOf(city, tag))
     ? city.subdivision
     : undefined;
 /** The emergency numbers of a place, each with the services it reaches when it does not reach all of them. */
@@ -34,7 +35,7 @@ export const emergencyOf = ({ territories }: Directory, place: string, words: Wo
 export const networksAt = ({ transport }: Pick<Directory, 'transport'>, place?: string) =>
   place ? transport.filter(({ regions }) => regions.includes(place)) : [];
 export const typeName = (type: string | undefined, { types }: Directory, words: Words) =>
-  type ? ((words.type as Record<string, string>)[type] ?? types[type]?.[words.field] ?? type) : words.kind.other;
+  type ? ((words.type as Record<string, string>)[type] ?? textIn(types[type], words.tag) ?? type) : words.kind.other;
 
 export interface About {
   /** What it does, or its site when the catalog does not say. */
@@ -54,7 +55,7 @@ export function aboutOf(
   const [home] = place && place !== NOWHERE ? [place] : regions;
   const alone = Boolean(place) || regions.length === 1;
   return {
-    what: about?.[words.field] ?? (type ? typeName(type, directory, words) : domains[0]),
+    what: textIn(about, words.tag) ?? (type ? typeName(type, directory, words) : domains[0]),
     where: home && (alone ? placeName(home, words) : words.regions(regions.length)),
   };
 }

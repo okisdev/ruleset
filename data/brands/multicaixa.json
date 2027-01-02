@@ -1,7 +1,7 @@
 {
-  "name": "MULTICAIXA",
-  "zh": "MULTICAIXA",
-  "zhHant": "MULTICAIXA",
+  "names": {
+    "en": "MULTICAIXA"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

@@ -1,7 +1,9 @@
 {
-  "name": "Kbro",
-  "zh": "凯擘大宽频",
-  "zhHant": "凱擘大寬頻",
+  "names": {
+    "en": "Kbro",
+    "zh-Hans": "凯擘大宽频",
+    "zh-Hant": "凱擘大寬頻"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的宽带",

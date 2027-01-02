@@ -1,7 +1,7 @@
 {
-  "name": "Dollar Tree",
-  "zh": "Dollar Tree",
-  "zhHant": "Dollar Tree",
+  "names": {
+    "en": "Dollar Tree"
+  },
   "category": "shopping",
   "type": "household",
   "about": "美国的平价杂货店",

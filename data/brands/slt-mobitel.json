@@ -1,7 +1,7 @@
 {
-  "name": "SLT-Mobitel",
-  "zh": "SLT-Mobitel",
-  "zhHant": "SLT-Mobitel",
+  "names": {
+    "en": "SLT-Mobitel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯里兰卡的运营商",

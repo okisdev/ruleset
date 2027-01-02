@@ -1,7 +1,9 @@
 {
-  "name": "Patek Philippe",
-  "zh": "百达翡丽",
-  "zhHant": "百達翡麗",
+  "names": {
+    "en": "Patek Philippe",
+    "zh-Hans": "百达翡丽",
+    "zh-Hant": "百達翡麗"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "腕表",

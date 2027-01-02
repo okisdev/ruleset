@@ -1,7 +1,9 @@
 {
-  "name": "Manulife",
-  "zh": "宏利",
-  "zhHant": "宏利",
+  "names": {
+    "en": "Manulife",
+    "zh-Hans": "宏利",
+    "zh-Hant": "宏利"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "人身保险",

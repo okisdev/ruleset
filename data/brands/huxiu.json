@@ -1,7 +1,9 @@
 {
-  "name": "Huxiu",
-  "zh": "虎嗅",
-  "zhHant": "虎嗅",
+  "names": {
+    "en": "Huxiu",
+    "zh-Hans": "虎嗅",
+    "zh-Hant": "虎嗅"
+  },
   "category": "news",
   "type": "news",
   "about": "商业新闻",

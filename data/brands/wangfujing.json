@@ -1,7 +1,9 @@
 {
-  "name": "Wangfujing",
-  "zh": "王府井集团",
-  "zhHant": "王府井集團",
+  "names": {
+    "en": "Wangfujing",
+    "zh-Hans": "王府井集团",
+    "zh-Hant": "王府井集團"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "百货",

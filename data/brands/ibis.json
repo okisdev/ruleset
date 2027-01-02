@@ -1,7 +1,9 @@
 {
-  "name": "ibis",
-  "zh": "宜必思酒店",
-  "zhHant": "宜必思酒店",
+  "names": {
+    "en": "ibis",
+    "zh-Hans": "宜必思酒店",
+    "zh-Hant": "宜必思酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

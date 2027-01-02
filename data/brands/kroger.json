@@ -1,7 +1,7 @@
 {
-  "name": "Kroger",
-  "zh": "Kroger",
-  "zhHant": "Kroger",
+  "names": {
+    "en": "Kroger"
+  },
   "owner": "kroger",
   "category": "shopping",
   "type": "supermarket",

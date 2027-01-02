@@ -1,7 +1,9 @@
 {
-  "name": "Air Côte d'Ivoire",
-  "zh": "科特迪瓦航空",
-  "zhHant": "科特迪瓦航空",
+  "names": {
+    "en": "Air Côte d'Ivoire",
+    "zh-Hans": "科特迪瓦航空",
+    "zh-Hant": "科特迪瓦航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "科特迪瓦的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "VFS Global",
-  "zh": "威孚仕",
-  "zhHant": "威孚仕",
+  "names": {
+    "en": "VFS Global",
+    "zh-Hans": "威孚仕",
+    "zh-Hant": "威孚仕"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "签证申请中心",

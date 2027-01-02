@@ -1,7 +1,7 @@
 {
-  "name": "Eyesurf",
-  "zh": "Eyesurf",
-  "zhHant": "Eyesurf",
+  "names": {
+    "en": "Eyesurf"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Kena Mobile",
-  "zh": "Kena Mobile",
-  "zhHant": "Kena Mobile",
+  "names": {
+    "en": "Kena Mobile"
+  },
   "owner": "tim-group",
   "category": "lifestyle",
   "type": "telecom",

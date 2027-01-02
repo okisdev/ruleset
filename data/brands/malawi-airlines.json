@@ -1,7 +1,9 @@
 {
-  "name": "Malawi Airlines",
-  "zh": "马拉维航空",
-  "zhHant": "馬拉維航空",
+  "names": {
+    "en": "Malawi Airlines",
+    "zh-Hans": "马拉维航空",
+    "zh-Hant": "馬拉維航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马拉维的航空公司",

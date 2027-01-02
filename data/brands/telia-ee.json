@@ -1,7 +1,9 @@
 {
-  "name": "Telia Estonia",
-  "zh": "Telia 爱沙尼亚",
-  "zhHant": "Telia 愛沙尼亞",
+  "names": {
+    "en": "Telia Estonia",
+    "zh-Hans": "Telia 爱沙尼亚",
+    "zh-Hant": "Telia 愛沙尼亞"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

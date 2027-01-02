@@ -1,7 +1,7 @@
 {
-  "name": "Yankee Candle",
-  "zh": "Yankee Candle",
-  "zhHant": "Yankee Candle",
+  "names": {
+    "en": "Yankee Candle"
+  },
   "category": "shopping",
   "type": "household",
   "about": "香薰蜡烛",

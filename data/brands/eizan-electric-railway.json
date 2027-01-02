@@ -1,7 +1,9 @@
 {
-  "name": "Eizan Electric Railway",
-  "zh": "叡山电铁",
-  "zhHant": "叡山電鐵",
+  "names": {
+    "en": "Eizan Electric Railway",
+    "zh-Hans": "叡山电铁",
+    "zh-Hant": "叡山電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

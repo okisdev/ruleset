@@ -1,7 +1,9 @@
 {
-  "name": "EGL Tours",
-  "zh": "东瀛游",
-  "zhHant": "東瀛遊",
+  "names": {
+    "en": "EGL Tours",
+    "zh-Hans": "东瀛游",
+    "zh-Hant": "東瀛遊"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "香港的旅行社",

@@ -1,7 +1,9 @@
 {
-  "name": "Haichang Ocean Park",
-  "zh": "海昌海洋公园",
-  "zhHant": "海昌海洋公園",
+  "names": {
+    "en": "Haichang Ocean Park",
+    "zh-Hans": "海昌海洋公园",
+    "zh-Hant": "海昌海洋公園"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "海洋乐园",

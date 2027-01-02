@@ -1,7 +1,9 @@
 {
-  "name": "YiFang Taiwan Fruit Tea",
-  "zh": "一芳",
-  "zhHant": "一芳",
+  "names": {
+    "en": "YiFang Taiwan Fruit Tea",
+    "zh-Hans": "一芳",
+    "zh-Hant": "一芳"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "水果茶",

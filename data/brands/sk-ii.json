@@ -1,7 +1,7 @@
 {
-  "name": "SK-II",
-  "zh": "SK-II",
-  "zhHant": "SK-II",
+  "names": {
+    "en": "SK-II"
+  },
   "owner": "procter-gamble",
   "category": "shopping",
   "type": "health-beauty",

@@ -1,7 +1,7 @@
 {
-  "name": "Enterp Mobile",
-  "zh": "Enterp Mobile",
-  "zhHant": "Enterp Mobile",
+  "names": {
+    "en": "Enterp Mobile"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "ClassPass",
-  "zh": "ClassPass",
-  "zhHant": "ClassPass",
+  "names": {
+    "en": "ClassPass"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "健身课通票",

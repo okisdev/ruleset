@@ -1,7 +1,9 @@
 {
-  "name": "Aimer",
-  "zh": "爱慕",
-  "zhHant": "愛慕",
+  "names": {
+    "en": "Aimer",
+    "zh-Hans": "爱慕",
+    "zh-Hant": "愛慕"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "内衣",

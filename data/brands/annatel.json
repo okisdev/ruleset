@@ -1,7 +1,7 @@
 {
-  "name": "Annatel",
-  "zh": "Annatel",
-  "zhHant": "Annatel",
+  "names": {
+    "en": "Annatel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "以色列的虚拟运营商",

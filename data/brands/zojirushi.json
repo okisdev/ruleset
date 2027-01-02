@@ -1,7 +1,9 @@
 {
-  "name": "Zojirushi",
-  "zh": "象印",
-  "zhHant": "象印",
+  "names": {
+    "en": "Zojirushi",
+    "zh-Hans": "象印",
+    "zh-Hant": "象印"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "电饭煲与保温杯",

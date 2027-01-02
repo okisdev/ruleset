@@ -1,7 +1,7 @@
 {
-  "name": "Harbor House",
-  "zh": "Harbor House",
-  "zhHant": "Harbor House",
+  "names": {
+    "en": "Harbor House"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家居"

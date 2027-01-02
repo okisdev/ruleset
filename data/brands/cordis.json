@@ -1,7 +1,9 @@
 {
-  "name": "Cordis",
-  "zh": "康得思酒店",
-  "zhHant": "康得思酒店",
+  "names": {
+    "en": "Cordis",
+    "zh-Hans": "康得思酒店",
+    "zh-Hant": "康得思酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "朗廷旗下的酒店",

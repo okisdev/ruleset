@@ -1,7 +1,9 @@
 {
-  "name": "Youku",
-  "zh": "优酷",
-  "zhHant": "優酷",
+  "names": {
+    "en": "Youku",
+    "zh-Hans": "优酷",
+    "zh-Hant": "優酷"
+  },
   "owner": "alibaba",
   "category": "video",
   "type": "streaming",

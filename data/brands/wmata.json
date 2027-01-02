@@ -1,7 +1,9 @@
 {
-  "name": "WMATA",
-  "zh": "华盛顿地铁",
-  "zhHant": "華盛頓地鐵",
+  "names": {
+    "en": "WMATA",
+    "zh-Hans": "华盛顿地铁",
+    "zh-Hant": "華盛頓地鐵"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "华盛顿的公交地铁",

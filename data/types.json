@@ -1,518 +1,690 @@
 [
   {
     "id": "online-shopping",
-    "name": "Online shopping",
-    "zh": "网购",
-    "zhHant": "網購"
+    "names": {
+      "en": "Online shopping",
+      "zh-Hans": "网购",
+      "zh-Hant": "網購"
+    }
   },
   {
     "id": "supermarket",
-    "name": "Supermarket",
-    "zh": "超市",
-    "zhHant": "超市"
+    "names": {
+      "en": "Supermarket",
+      "zh-Hans": "超市",
+      "zh-Hant": "超市"
+    }
   },
   {
     "id": "fresh-food",
-    "name": "Fresh food",
-    "zh": "生鲜水果",
-    "zhHant": "生鮮水果"
+    "names": {
+      "en": "Fresh food",
+      "zh-Hans": "生鲜水果",
+      "zh-Hant": "生鮮水果"
+    }
   },
   {
     "id": "convenience-store",
-    "name": "Convenience store",
-    "zh": "便利店",
-    "zhHant": "便利店"
+    "names": {
+      "en": "Convenience store",
+      "zh-Hans": "便利店",
+      "zh-Hant": "便利店"
+    }
   },
   {
     "id": "health-beauty",
-    "name": "Health and beauty",
-    "zh": "药妆个护",
-    "zhHant": "藥妝個護"
+    "names": {
+      "en": "Health and beauty",
+      "zh-Hans": "药妆个护",
+      "zh-Hant": "藥妝個護"
+    }
   },
   {
     "id": "pharmacy",
-    "name": "Pharmacy",
-    "zh": "药店",
-    "zhHant": "藥房"
+    "names": {
+      "en": "Pharmacy",
+      "zh-Hans": "药店",
+      "zh-Hant": "藥房"
+    }
   },
   {
     "id": "duty-free",
-    "name": "Duty free",
-    "zh": "免税店",
-    "zhHant": "免稅店"
+    "names": {
+      "en": "Duty free",
+      "zh-Hans": "免税店",
+      "zh-Hant": "免稅店"
+    }
   },
   {
     "id": "mall",
-    "name": "Mall and department store",
-    "zh": "商场百货",
-    "zhHant": "商場百貨"
+    "names": {
+      "en": "Mall and department store",
+      "zh-Hans": "商场百货",
+      "zh-Hant": "商場百貨"
+    }
   },
   {
     "id": "clothing",
-    "name": "Clothing and shoes",
-    "zh": "服饰鞋包",
-    "zhHant": "服飾鞋包"
+    "names": {
+      "en": "Clothing and shoes",
+      "zh-Hans": "服饰鞋包",
+      "zh-Hant": "服飾鞋包"
+    }
   },
   {
     "id": "jewelry",
-    "name": "Jewelry and watches",
-    "zh": "珠宝钟表",
-    "zhHant": "珠寶鐘錶"
+    "names": {
+      "en": "Jewelry and watches",
+      "zh-Hans": "珠宝钟表",
+      "zh-Hant": "珠寶鐘錶"
+    }
   },
   {
     "id": "sporting-goods",
-    "name": "Sporting goods",
-    "zh": "运动户外",
-    "zhHant": "運動戶外"
+    "names": {
+      "en": "Sporting goods",
+      "zh-Hans": "运动户外",
+      "zh-Hant": "運動戶外"
+    }
   },
   {
     "id": "household",
-    "name": "Household goods",
-    "zh": "日用百货",
-    "zhHant": "日用百貨"
+    "names": {
+      "en": "Household goods",
+      "zh-Hans": "日用百货",
+      "zh-Hant": "日用百貨"
+    }
   },
   {
     "id": "furniture",
-    "name": "Furniture and appliances",
-    "zh": "家居家电",
-    "zhHant": "家居家電"
+    "names": {
+      "en": "Furniture and appliances",
+      "zh-Hans": "家居家电",
+      "zh-Hant": "家居家電"
+    }
   },
   {
     "id": "electronics",
-    "name": "Electronics",
-    "zh": "数码电子",
-    "zhHant": "數碼電子"
+    "names": {
+      "en": "Electronics",
+      "zh-Hans": "数码电子",
+      "zh-Hant": "數碼電子"
+    }
   },
   {
     "id": "toys",
-    "name": "Toys",
-    "zh": "玩具潮玩",
-    "zhHant": "玩具潮玩"
+    "names": {
+      "en": "Toys",
+      "zh-Hans": "玩具潮玩",
+      "zh-Hant": "玩具潮玩"
+    }
   },
   {
     "id": "books",
-    "name": "Books and stationery",
-    "zh": "图书文具",
-    "zhHant": "圖書文具"
+    "names": {
+      "en": "Books and stationery",
+      "zh-Hans": "图书文具",
+      "zh-Hant": "圖書文具"
+    }
   },
   {
     "id": "pet",
-    "name": "Pets",
-    "zh": "宠物",
-    "zhHant": "寵物"
+    "names": {
+      "en": "Pets",
+      "zh-Hans": "宠物",
+      "zh-Hant": "寵物"
+    }
   },
   {
     "id": "food-delivery",
-    "name": "Food delivery",
-    "zh": "外卖",
-    "zhHant": "外賣"
+    "names": {
+      "en": "Food delivery",
+      "zh-Hans": "外卖",
+      "zh-Hant": "外賣"
+    }
   },
   {
     "id": "fast-food",
-    "name": "Fast food",
-    "zh": "快餐",
-    "zhHant": "快餐"
+    "names": {
+      "en": "Fast food",
+      "zh-Hans": "快餐",
+      "zh-Hant": "快餐"
+    }
   },
   {
     "id": "restaurant",
-    "name": "Restaurant",
-    "zh": "餐厅",
-    "zhHant": "餐廳"
+    "names": {
+      "en": "Restaurant",
+      "zh-Hans": "餐厅",
+      "zh-Hant": "餐廳"
+    }
   },
   {
     "id": "cafe",
-    "name": "Coffee and tea",
-    "zh": "咖啡茶饮",
-    "zhHant": "咖啡茶飲"
+    "names": {
+      "en": "Coffee and tea",
+      "zh-Hans": "咖啡茶饮",
+      "zh-Hant": "咖啡茶飲"
+    }
   },
   {
     "id": "bakery",
-    "name": "Bakery and snacks",
-    "zh": "烘焙零食",
-    "zhHant": "烘焙零食"
+    "names": {
+      "en": "Bakery and snacks",
+      "zh-Hans": "烘焙零食",
+      "zh-Hant": "烘焙零食"
+    }
   },
   {
     "id": "bar",
-    "name": "Bar",
-    "zh": "酒吧",
-    "zhHant": "酒吧"
+    "names": {
+      "en": "Bar",
+      "zh-Hans": "酒吧",
+      "zh-Hant": "酒吧"
+    }
   },
   {
     "id": "travel",
-    "name": "Travel booking",
-    "zh": "旅行平台",
-    "zhHant": "旅行平台"
+    "names": {
+      "en": "Travel booking",
+      "zh-Hans": "旅行平台",
+      "zh-Hant": "旅行平台"
+    }
   },
   {
     "id": "lodging",
-    "name": "Lodging",
-    "zh": "住宿",
-    "zhHant": "住宿"
+    "names": {
+      "en": "Lodging",
+      "zh-Hans": "住宿",
+      "zh-Hant": "住宿"
+    }
   },
   {
     "id": "airline",
-    "name": "Air tickets",
-    "zh": "机票",
-    "zhHant": "機票"
+    "names": {
+      "en": "Air tickets",
+      "zh-Hans": "机票",
+      "zh-Hant": "機票"
+    }
   },
   {
     "id": "railway",
-    "name": "Railway",
-    "zh": "火车",
-    "zhHant": "火車"
+    "names": {
+      "en": "Railway",
+      "zh-Hans": "火车",
+      "zh-Hant": "火車"
+    }
   },
   {
     "id": "public-transport",
-    "name": "Public transport",
-    "zh": "公共交通",
-    "zhHant": "公共交通"
+    "names": {
+      "en": "Public transport",
+      "zh-Hans": "公共交通",
+      "zh-Hant": "公共交通"
+    }
   },
   {
     "id": "ride-hailing",
-    "name": "Ride hailing",
-    "zh": "打车",
-    "zhHant": "打車"
+    "names": {
+      "en": "Ride hailing",
+      "zh-Hans": "打车",
+      "zh-Hant": "打車"
+    }
   },
   {
     "id": "bike-sharing",
-    "name": "Bike sharing",
-    "zh": "共享单车",
-    "zhHant": "共享單車"
+    "names": {
+      "en": "Bike sharing",
+      "zh-Hans": "共享单车",
+      "zh-Hant": "共享單車"
+    }
   },
   {
     "id": "car-rental",
-    "name": "Car rental",
-    "zh": "租车",
-    "zhHant": "租車"
+    "names": {
+      "en": "Car rental",
+      "zh-Hans": "租车",
+      "zh-Hant": "租車"
+    }
   },
   {
     "id": "charging",
-    "name": "Charging and fuel",
-    "zh": "充电加油",
-    "zhHant": "充電加油"
+    "names": {
+      "en": "Charging and fuel",
+      "zh-Hans": "充电加油",
+      "zh-Hant": "充電加油"
+    }
   },
   {
     "id": "power-bank",
-    "name": "Power bank rental",
-    "zh": "共享充电宝",
-    "zhHant": "共享充電寶"
+    "names": {
+      "en": "Power bank rental",
+      "zh-Hans": "共享充电宝",
+      "zh-Hant": "共享充電寶"
+    }
   },
   {
     "id": "parking",
-    "name": "Parking and tolls",
-    "zh": "停车过路",
-    "zhHant": "停車過路"
+    "names": {
+      "en": "Parking and tolls",
+      "zh-Hans": "停车过路",
+      "zh-Hant": "停車過路"
+    }
   },
   {
     "id": "automaker",
-    "name": "Automaker",
-    "zh": "汽车",
-    "zhHant": "汽車"
+    "names": {
+      "en": "Automaker",
+      "zh-Hans": "汽车",
+      "zh-Hant": "汽車"
+    }
   },
   {
     "id": "car-care",
-    "name": "Car care",
-    "zh": "汽车养护",
-    "zhHant": "汽車養護"
+    "names": {
+      "en": "Car care",
+      "zh-Hans": "汽车养护",
+      "zh-Hant": "汽車養護"
+    }
   },
   {
     "id": "courier",
-    "name": "Courier",
-    "zh": "快递",
-    "zhHant": "快遞"
+    "names": {
+      "en": "Courier",
+      "zh-Hans": "快递",
+      "zh-Hant": "快遞"
+    }
   },
   {
     "id": "telecom",
-    "name": "Telecom",
-    "zh": "话费流量",
-    "zhHant": "話費流量"
+    "names": {
+      "en": "Telecom",
+      "zh-Hans": "话费流量",
+      "zh-Hant": "話費流量"
+    }
   },
   {
     "id": "utility",
-    "name": "Utilities",
-    "zh": "水电燃气",
-    "zhHant": "水電燃氣"
+    "names": {
+      "en": "Utilities",
+      "zh-Hans": "水电燃气",
+      "zh-Hant": "水電燃氣"
+    }
   },
   {
     "id": "property",
-    "name": "Property management",
-    "zh": "物业",
-    "zhHant": "物業"
+    "names": {
+      "en": "Property management",
+      "zh-Hans": "物业",
+      "zh-Hant": "物業"
+    }
   },
   {
     "id": "rental",
-    "name": "Rent",
-    "zh": "房租",
-    "zhHant": "房租"
+    "names": {
+      "en": "Rent",
+      "zh-Hans": "房租",
+      "zh-Hant": "房租"
+    }
   },
   {
     "id": "home-service",
-    "name": "Home services",
-    "zh": "生活服务",
-    "zhHant": "生活服務"
+    "names": {
+      "en": "Home services",
+      "zh-Hans": "生活服务",
+      "zh-Hant": "生活服務"
+    }
   },
   {
     "id": "software",
-    "name": "Software",
-    "zh": "软件服务",
-    "zhHant": "軟件服務"
+    "names": {
+      "en": "Software",
+      "zh-Hans": "软件服务",
+      "zh-Hant": "軟件服務"
+    }
   },
   {
     "id": "ai",
-    "name": "Artificial intelligence",
-    "zh": "人工智能",
-    "zhHant": "人工智能"
+    "names": {
+      "en": "Artificial intelligence",
+      "zh-Hans": "人工智能",
+      "zh-Hant": "人工智能"
+    }
   },
   {
     "id": "streaming",
-    "name": "Media membership",
-    "zh": "影音会员",
-    "zhHant": "影音會員"
+    "names": {
+      "en": "Media membership",
+      "zh-Hans": "影音会员",
+      "zh-Hant": "影音會員"
+    }
   },
   {
     "id": "gaming",
-    "name": "Games",
-    "zh": "游戏",
-    "zhHant": "遊戲"
+    "names": {
+      "en": "Games",
+      "zh-Hans": "游戏",
+      "zh-Hant": "遊戲"
+    }
   },
   {
     "id": "ticketing",
-    "name": "Event tickets",
-    "zh": "演出赛事",
-    "zhHant": "演出賽事"
+    "names": {
+      "en": "Event tickets",
+      "zh-Hans": "演出赛事",
+      "zh-Hant": "演出賽事"
+    }
   },
   {
     "id": "cinema",
-    "name": "Cinema",
-    "zh": "电影院",
-    "zhHant": "電影院"
+    "names": {
+      "en": "Cinema",
+      "zh-Hans": "电影院",
+      "zh-Hant": "電影院"
+    }
   },
   {
     "id": "attraction",
-    "name": "Attractions",
-    "zh": "景点乐园",
-    "zhHant": "景點樂園"
+    "names": {
+      "en": "Attractions",
+      "zh-Hans": "景点乐园",
+      "zh-Hant": "景點樂園"
+    }
   },
   {
     "id": "fitness",
-    "name": "Fitness",
-    "zh": "运动健身",
-    "zhHant": "運動健身"
+    "names": {
+      "en": "Fitness",
+      "zh-Hans": "运动健身",
+      "zh-Hant": "運動健身"
+    }
   },
   {
     "id": "lottery",
-    "name": "Lottery",
-    "zh": "彩票",
-    "zhHant": "彩票"
+    "names": {
+      "en": "Lottery",
+      "zh-Hans": "彩票",
+      "zh-Hant": "彩票"
+    }
   },
   {
     "id": "education",
-    "name": "Education",
-    "zh": "教育",
-    "zhHant": "教育"
+    "names": {
+      "en": "Education",
+      "zh-Hans": "教育",
+      "zh-Hant": "教育"
+    }
   },
   {
     "id": "healthcare",
-    "name": "Healthcare",
-    "zh": "医疗健康",
-    "zhHant": "醫療健康"
+    "names": {
+      "en": "Healthcare",
+      "zh-Hans": "医疗健康",
+      "zh-Hant": "醫療健康"
+    }
   },
   {
     "id": "government",
-    "name": "Government",
-    "zh": "政务",
-    "zhHant": "政務"
+    "names": {
+      "en": "Government",
+      "zh-Hans": "政务",
+      "zh-Hant": "政務"
+    }
   },
   {
     "id": "charity",
-    "name": "Charity",
-    "zh": "公益慈善",
-    "zhHant": "公益慈善"
+    "names": {
+      "en": "Charity",
+      "zh-Hans": "公益慈善",
+      "zh-Hant": "公益慈善"
+    }
   },
   {
     "id": "bank",
-    "name": "Bank",
-    "zh": "银行",
-    "zhHant": "銀行"
+    "names": {
+      "en": "Bank",
+      "zh-Hans": "银行",
+      "zh-Hant": "銀行"
+    }
   },
   {
     "id": "insurance",
-    "name": "Insurance",
-    "zh": "保险",
-    "zhHant": "保險"
+    "names": {
+      "en": "Insurance",
+      "zh-Hans": "保险",
+      "zh-Hant": "保險"
+    }
   },
   {
     "id": "payment",
-    "name": "Payment",
-    "zh": "支付",
-    "zhHant": "支付"
+    "names": {
+      "en": "Payment",
+      "zh-Hans": "支付",
+      "zh-Hant": "支付"
+    }
   },
   {
     "id": "broker",
-    "name": "Broker",
-    "zh": "券商",
-    "zhHant": "券商"
+    "names": {
+      "en": "Broker",
+      "zh-Hans": "券商",
+      "zh-Hant": "券商"
+    }
   },
   {
     "id": "crypto",
-    "name": "Crypto",
-    "zh": "加密货币",
-    "zhHant": "加密貨幣"
+    "names": {
+      "en": "Crypto",
+      "zh-Hans": "加密货币",
+      "zh-Hant": "加密貨幣"
+    }
   },
   {
     "id": "credit",
-    "name": "Consumer credit",
-    "zh": "消费信贷",
-    "zhHant": "消費信貸"
+    "names": {
+      "en": "Consumer credit",
+      "zh-Hans": "消费信贷",
+      "zh-Hant": "消費信貸"
+    }
   },
   {
     "id": "social",
-    "name": "Social networking",
-    "zh": "社交",
-    "zhHant": "社交"
+    "names": {
+      "en": "Social networking",
+      "zh-Hans": "社交",
+      "zh-Hant": "社交"
+    }
   },
   {
     "id": "news",
-    "name": "News and magazines",
-    "zh": "新闻报刊",
-    "zhHant": "新聞報刊"
+    "names": {
+      "en": "News and magazines",
+      "zh-Hans": "新闻报刊",
+      "zh-Hant": "新聞報刊"
+    }
   },
   {
     "id": "dating",
-    "name": "Dating",
-    "zh": "婚恋交友",
-    "zhHant": "婚戀交友"
+    "names": {
+      "en": "Dating",
+      "zh-Hans": "婚恋交友",
+      "zh-Hant": "婚戀交友"
+    }
   },
   {
     "id": "jobs",
-    "name": "Recruitment",
-    "zh": "求职招聘",
-    "zhHant": "求職招聘"
+    "names": {
+      "en": "Recruitment",
+      "zh-Hans": "求职招聘",
+      "zh-Hant": "求職招聘"
+    }
   },
   {
     "id": "food-beverage",
-    "name": "Food and beverage",
-    "zh": "食品饮料",
-    "zhHant": "食品飲料"
+    "names": {
+      "en": "Food and beverage",
+      "zh-Hans": "食品饮料",
+      "zh-Hant": "食品飲料"
+    }
   },
   {
     "id": "alcohol",
-    "name": "Alcohol",
-    "zh": "酒类",
-    "zhHant": "酒類"
+    "names": {
+      "en": "Alcohol",
+      "zh-Hans": "酒类",
+      "zh-Hant": "酒類"
+    }
   },
   {
     "id": "tobacco",
-    "name": "Tobacco",
-    "zh": "烟草",
-    "zhHant": "煙草"
+    "names": {
+      "en": "Tobacco",
+      "zh-Hans": "烟草",
+      "zh-Hant": "煙草"
+    }
   },
   {
     "id": "baby",
-    "name": "Mother and baby",
-    "zh": "母婴",
-    "zhHant": "母嬰"
+    "names": {
+      "en": "Mother and baby",
+      "zh-Hans": "母婴",
+      "zh-Hant": "母嬰"
+    }
   },
   {
     "id": "eyewear",
-    "name": "Eyewear",
-    "zh": "眼镜",
-    "zhHant": "眼鏡"
+    "names": {
+      "en": "Eyewear",
+      "zh-Hans": "眼镜",
+      "zh-Hant": "眼鏡"
+    }
   },
   {
     "id": "gifts",
-    "name": "Flowers and gifts",
-    "zh": "鲜花礼品",
-    "zhHant": "鮮花禮品"
+    "names": {
+      "en": "Flowers and gifts",
+      "zh-Hans": "鲜花礼品",
+      "zh-Hant": "鮮花禮品"
+    }
   },
   {
     "id": "medicine",
-    "name": "Medicine and supplements",
-    "zh": "药品保健",
-    "zhHant": "藥品保健"
+    "names": {
+      "en": "Medicine and supplements",
+      "zh-Hans": "药品保健",
+      "zh-Hant": "藥品保健"
+    }
   },
   {
     "id": "home-improvement",
-    "name": "Home improvement",
-    "zh": "家装建材",
-    "zhHant": "家裝建材"
+    "names": {
+      "en": "Home improvement",
+      "zh-Hans": "家装建材",
+      "zh-Hant": "家裝建材"
+    }
   },
   {
     "id": "industrial",
-    "name": "Industrial equipment",
-    "zh": "工业设备",
-    "zhHant": "工業設備"
+    "names": {
+      "en": "Industrial equipment",
+      "zh-Hans": "工业设备",
+      "zh-Hant": "工業設備"
+    }
   },
   {
     "id": "motorcycle",
-    "name": "Motorcycles and scooters",
-    "zh": "两轮车",
-    "zhHant": "兩輪車"
+    "names": {
+      "en": "Motorcycles and scooters",
+      "zh-Hans": "两轮车",
+      "zh-Hant": "兩輪車"
+    }
   },
   {
     "id": "car-dealer",
-    "name": "Car trading",
-    "zh": "汽车交易",
-    "zhHant": "汽車交易"
+    "names": {
+      "en": "Car trading",
+      "zh-Hans": "汽车交易",
+      "zh-Hant": "汽車交易"
+    }
   },
   {
     "id": "real-estate",
-    "name": "Real estate",
-    "zh": "房产",
-    "zhHant": "房產"
+    "names": {
+      "en": "Real estate",
+      "zh-Hans": "房产",
+      "zh-Hant": "房產"
+    }
   },
   {
     "id": "fund",
-    "name": "Funds and pensions",
-    "zh": "基金养老金",
-    "zhHant": "基金退休金"
+    "names": {
+      "en": "Funds and pensions",
+      "zh-Hans": "基金养老金",
+      "zh-Hant": "基金退休金"
+    }
   },
   {
     "id": "salon",
-    "name": "Hair, beauty and massage",
-    "zh": "美容美发按摩",
-    "zhHant": "美容美髮按摩"
+    "names": {
+      "en": "Hair, beauty and massage",
+      "zh-Hans": "美容美发按摩",
+      "zh-Hant": "美容美髮按摩"
+    }
   },
   {
     "id": "photography",
-    "name": "Photography and printing",
-    "zh": "摄影冲印",
-    "zhHant": "攝影沖印"
+    "names": {
+      "en": "Photography and printing",
+      "zh-Hans": "摄影冲印",
+      "zh-Hant": "攝影沖印"
+    }
   },
   {
     "id": "entertainment",
-    "name": "Karaoke and recreation",
-    "zh": "休闲娱乐",
-    "zhHant": "休閒娛樂"
+    "names": {
+      "en": "Karaoke and recreation",
+      "zh-Hans": "休闲娱乐",
+      "zh-Hant": "休閒娛樂"
+    }
   },
   {
     "id": "instruments",
-    "name": "Musical instruments",
-    "zh": "乐器",
-    "zhHant": "樂器"
+    "names": {
+      "en": "Musical instruments",
+      "zh-Hans": "乐器",
+      "zh-Hant": "樂器"
+    }
   },
   {
     "id": "cruise",
-    "name": "Cruises",
-    "zh": "邮轮",
-    "zhHant": "郵輪"
+    "names": {
+      "en": "Cruises",
+      "zh-Hans": "邮轮",
+      "zh-Hant": "郵輪"
+    }
   },
   {
     "id": "airport",
-    "name": "Airports",
-    "zh": "机场",
-    "zhHant": "機場"
+    "names": {
+      "en": "Airports",
+      "zh-Hans": "机场",
+      "zh-Hant": "機場"
+    }
   },
   {
     "id": "professional-service",
-    "name": "Tax, legal and consulting",
-    "zh": "财税法律咨询",
-    "zhHant": "財稅法律諮詢"
+    "names": {
+      "en": "Tax, legal and consulting",
+      "zh-Hans": "财税法律咨询",
+      "zh-Hant": "財稅法律諮詢"
+    }
   },
   {
     "id": "vending",
-    "name": "Vending machines",
-    "zh": "自动售货",
-    "zhHant": "自動售貨"
+    "names": {
+      "en": "Vending machines",
+      "zh-Hans": "自动售货",
+      "zh-Hant": "自動售貨"
+    }
   }
 ]

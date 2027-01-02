@@ -1,7 +1,9 @@
 {
-  "name": "Carrefour Mobile France",
-  "zh": "Carrefour Mobile 法国",
-  "zhHant": "Carrefour Mobile 法國",
+  "names": {
+    "en": "Carrefour Mobile France",
+    "zh-Hans": "Carrefour Mobile 法国",
+    "zh-Hant": "Carrefour Mobile 法國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "法国的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Allbirds",
-  "zh": "Allbirds",
-  "zhHant": "Allbirds",
+  "names": {
+    "en": "Allbirds"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的羊毛鞋",

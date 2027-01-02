@@ -1,7 +1,7 @@
 {
-  "name": "BaliFiber",
-  "zh": "BaliFiber",
-  "zhHant": "BaliFiber",
+  "names": {
+    "en": "BaliFiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

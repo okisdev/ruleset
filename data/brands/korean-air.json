@@ -1,7 +1,9 @@
 {
-  "name": "Korean Air",
-  "zh": "大韩航空",
-  "zhHant": "大韓航空",
+  "names": {
+    "en": "Korean Air",
+    "zh-Hans": "大韩航空",
+    "zh-Hant": "大韓航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "韩国的航空公司",

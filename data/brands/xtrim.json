@@ -1,7 +1,7 @@
 {
-  "name": "Xtrim",
-  "zh": "Xtrim",
-  "zhHant": "Xtrim",
+  "names": {
+    "en": "Xtrim"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "厄瓜多尔的宽带",

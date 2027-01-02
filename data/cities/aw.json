@@ -1,3 +1,3 @@
 {
-  "oranjestad": {"name":"Oranjestad","zh":"奥拉涅斯塔德","zhHant":"奧臘涅斯塔德","position":[-70.029,12.5304],"timezone":"America/Aruba","population":69000,"wikidata":"Q131243"}
+  "oranjestad": {"names":{"en":"Oranjestad","zh-Hans":"奥拉涅斯塔德","zh-Hant":"奧臘涅斯塔德"},"position":[-70.029,12.5304],"timezone":"America/Aruba","population":69000,"wikidata":"Q131243"}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "Infisical",
-  "zh": "Infisical",
-  "zhHant": "Infisical",
+  "names": {
+    "en": "Infisical"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

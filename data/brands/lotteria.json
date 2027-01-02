@@ -1,7 +1,9 @@
 {
-  "name": "Lotteria",
-  "zh": "乐天利",
-  "zhHant": "樂天利",
+  "names": {
+    "en": "Lotteria",
+    "zh-Hans": "乐天利",
+    "zh-Hant": "樂天利"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "汉堡",

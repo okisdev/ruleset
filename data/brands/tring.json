@@ -1,7 +1,7 @@
 {
-  "name": "Tring",
-  "zh": "Tring",
-  "zhHant": "Tring",
+  "names": {
+    "en": "Tring"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿尔巴尼亚的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Nowwa Coffee",
-  "zh": "挪瓦咖啡",
-  "zhHant": "挪瓦咖啡",
+  "names": {
+    "en": "Nowwa Coffee",
+    "zh-Hans": "挪瓦咖啡",
+    "zh-Hant": "挪瓦咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "咖啡",

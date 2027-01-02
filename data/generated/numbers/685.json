@@ -1,12 +1,12 @@
 {
   "places": [
-    {"name":"Apia"},
-    {"name":"Upolu Rural"},
-    {"name":"Savaii"}
+    {"names":{"en":"Apia"}},
+    {"names":{"en":"Upolu Rural"}},
+    {"names":{"en":"Savaii"}}
   ],
   "carriers": [
-    {"name":"Vodafone"},
-    {"name":"Digicel"}
+    {"names":{"en":"Vodafone"}},
+    {"names":{"en":"Digicel"}}
   ],
   "prefixes": {
     "6852": [0,null],

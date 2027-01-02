@@ -1,7 +1,7 @@
 {
-  "name": "Paranair",
-  "zh": "Paranair",
-  "zhHant": "Paranair",
+  "names": {
+    "en": "Paranair"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴拉圭的航空公司",

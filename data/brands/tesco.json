@@ -1,7 +1,9 @@
 {
-  "name": "Tesco",
-  "zh": "乐购",
-  "zhHant": "樂購",
+  "names": {
+    "en": "Tesco",
+    "zh-Hans": "乐购",
+    "zh-Hant": "樂購"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "英国的超市",

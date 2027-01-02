@@ -1,7 +1,7 @@
 {
-  "name": "NNTC",
-  "zh": "NNTC",
-  "zhHant": "NNTC",
+  "names": {
+    "en": "NNTC"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "TNT Philippines",
-  "zh": "TNT 菲律宾",
-  "zhHant": "TNT 菲律賓",
+  "names": {
+    "en": "TNT Philippines",
+    "zh-Hans": "TNT 菲律宾",
+    "zh-Hant": "TNT 菲律賓"
+  },
   "owner": "pldt",
   "category": "lifestyle",
   "type": "telecom",

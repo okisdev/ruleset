@@ -1,7 +1,7 @@
 {
-  "name": "Duluth Trading",
-  "zh": "Duluth Trading",
-  "zhHant": "Duluth Trading",
+  "names": {
+    "en": "Duluth Trading"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的工装",

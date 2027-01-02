@@ -1,7 +1,9 @@
 {
-  "name": "CETIN Serbia",
-  "zh": "CETIN 塞尔维亚",
-  "zhHant": "CETIN 塞爾維亞",
+  "names": {
+    "en": "CETIN Serbia",
+    "zh-Hans": "CETIN 塞尔维亚",
+    "zh-Hant": "CETIN 塞爾維亞"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

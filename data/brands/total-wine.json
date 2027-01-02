@@ -1,7 +1,7 @@
 {
-  "name": "Total Wine & More",
-  "zh": "Total Wine & More",
-  "zhHant": "Total Wine & More",
+  "names": {
+    "en": "Total Wine & More"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "美国的酒类超市",

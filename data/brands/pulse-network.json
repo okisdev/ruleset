@@ -1,7 +1,7 @@
 {
-  "name": "PULSE",
-  "zh": "PULSE",
-  "zhHant": "PULSE",
+  "names": {
+    "en": "PULSE"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

@@ -1,7 +1,9 @@
 {
-  "name": "Safaricom Ethiopia",
-  "zh": "Safaricom 埃塞俄比亚",
-  "zhHant": "Safaricom 埃塞俄比亞",
+  "names": {
+    "en": "Safaricom Ethiopia",
+    "zh-Hans": "Safaricom 埃塞俄比亚",
+    "zh-Hant": "Safaricom 埃塞俄比亞"
+  },
   "owner": "safaricom",
   "category": "lifestyle",
   "type": "telecom",

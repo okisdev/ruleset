@@ -1,7 +1,9 @@
 {
-  "name": "Rakuten Mobile",
-  "zh": "乐天移动",
-  "zhHant": "樂天行動",
+  "names": {
+    "en": "Rakuten Mobile",
+    "zh-Hans": "乐天移动",
+    "zh-Hant": "樂天行動"
+  },
   "owner": "rakuten",
   "category": "lifestyle",
   "type": "telecom",

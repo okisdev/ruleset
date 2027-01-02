@@ -1,7 +1,7 @@
 {
-  "name": "SMARTY",
-  "zh": "SMARTY",
-  "zhHant": "SMARTY",
+  "names": {
+    "en": "SMARTY"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

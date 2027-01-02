@@ -1,7 +1,9 @@
 {
-  "name": "bob Austria",
-  "zh": "bob 奥地利",
-  "zhHant": "bob 奧地利",
+  "names": {
+    "en": "bob Austria",
+    "zh-Hans": "bob 奥地利",
+    "zh-Hant": "bob 奧地利"
+  },
   "owner": "a1-group",
   "category": "lifestyle",
   "type": "telecom",

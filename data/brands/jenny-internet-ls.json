@@ -1,7 +1,9 @@
 {
-  "name": "Jenny Internet Lesotho",
-  "zh": "Jenny Internet 莱索托",
-  "zhHant": "Jenny Internet 萊索托",
+  "names": {
+    "en": "Jenny Internet Lesotho",
+    "zh-Hans": "Jenny Internet 莱索托",
+    "zh-Hant": "Jenny Internet 萊索托"
+  },
   "owner": "jenny-internet",
   "category": "lifestyle",
   "type": "telecom",

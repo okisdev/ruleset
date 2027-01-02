@@ -1,7 +1,7 @@
 {
-  "name": "DTC Communications",
-  "zh": "DTC Communications",
-  "zhHant": "DTC Communications",
+  "names": {
+    "en": "DTC Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

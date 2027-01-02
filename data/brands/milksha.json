@@ -1,7 +1,9 @@
 {
-  "name": "Milksha",
-  "zh": "迷客夏",
-  "zhHant": "迷客夏",
+  "names": {
+    "en": "Milksha",
+    "zh-Hans": "迷客夏",
+    "zh-Hant": "迷客夏"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "奶茶",

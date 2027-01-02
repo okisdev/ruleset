@@ -1,3 +1,3 @@
 {
-  "03bcj4564": {"name":"College of Micronesia-FSM","zh":"密克罗尼西亚大学","zhHant":"密克羅尼西亞大學","aliases":["COM-FSM","College of Micronesia","Micronesian Teacher Education Center"],"place":"Kolonia","position":[158.1598,6.9086],"domains":["comfsm.fm"],"url":"https://www.comfsm.fm/","established":1963,"links":4}
+  "03bcj4564": {"names":{"en":"College of Micronesia-FSM","zh-Hans":"密克罗尼西亚大学","zh-Hant":"密克羅尼西亞大學"},"aliases":["COM-FSM","College of Micronesia","Micronesian Teacher Education Center"],"place":"Kolonia","position":[158.1598,6.9086],"domains":["comfsm.fm"],"url":"https://www.comfsm.fm/","established":1963,"links":4}
 }

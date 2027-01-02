@@ -1,7 +1,7 @@
 {
-  "name": "Tely",
-  "zh": "Tely",
-  "zhHant": "Tely",
+  "names": {
+    "en": "Tely"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的宽带",

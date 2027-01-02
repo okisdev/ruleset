@@ -1,7 +1,7 @@
 {
-  "name": "Deepgram",
-  "zh": "Deepgram",
-  "zhHant": "Deepgram",
+  "names": {
+    "en": "Deepgram"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

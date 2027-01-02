@@ -1,4 +1,4 @@
 {
-  "0028r9r35": {"name":"Akureyri Hospital","local":"Sjúkrahúsið á Akureyri","aliases":["SAk"],"place":"Akureyri","position":[-18.0878,65.6835],"near":true,"domains":["sak.is"],"url":"https://www.sak.is/","links":0},
-  "011k7k191": {"name":"National University Hospital of Iceland","zh":"冰岛国立大学医院","zhHant":"冰島國立大學醫院","local":"Landspítali","place":"Reykjavik","position":[-21.9272,64.1383],"domains":["landspitali.is"],"url":"https://landspitali.is","established":2000,"links":8}
+  "0028r9r35": {"names":{"en":"Akureyri Hospital","is":"Sjúkrahúsið á Akureyri"},"aliases":["SAk"],"place":"Akureyri","position":[-18.0878,65.6835],"near":true,"domains":["sak.is"],"url":"https://www.sak.is/","links":0},
+  "011k7k191": {"names":{"en":"National University Hospital of Iceland","zh-Hans":"冰岛国立大学医院","zh-Hant":"冰島國立大學醫院","is":"Landspítali"},"place":"Reykjavik","position":[-21.9272,64.1383],"domains":["landspitali.is"],"url":"https://landspitali.is","established":2000,"links":8}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "PITAKA",
-  "zh": "PITAKA",
-  "zhHant": "PITAKA",
+  "names": {
+    "en": "PITAKA"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "手机壳",

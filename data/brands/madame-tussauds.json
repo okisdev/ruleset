@@ -1,7 +1,9 @@
 {
-  "name": "Madame Tussauds",
-  "zh": "杜莎夫人蜡像馆",
-  "zhHant": "杜莎夫人蠟像館",
+  "names": {
+    "en": "Madame Tussauds",
+    "zh-Hans": "杜莎夫人蜡像馆",
+    "zh-Hant": "杜莎夫人蠟像館"
+  },
   "owner": "merlin",
   "category": "lifestyle",
   "type": "attraction",

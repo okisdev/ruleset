@@ -1,7 +1,7 @@
 {
-  "name": "Fred Meyer",
-  "zh": "Fred Meyer",
-  "zhHant": "Fred Meyer",
+  "names": {
+    "en": "Fred Meyer"
+  },
   "owner": "kroger",
   "category": "shopping",
   "type": "supermarket",

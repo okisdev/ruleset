@@ -1,7 +1,9 @@
 {
-  "name": "Cigna",
-  "zh": "信诺",
-  "zhHant": "信諾",
+  "names": {
+    "en": "Cigna",
+    "zh-Hans": "信诺",
+    "zh-Hant": "信諾"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "医疗保险",

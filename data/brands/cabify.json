@@ -1,7 +1,7 @@
 {
-  "name": "Cabify",
-  "zh": "Cabify",
-  "zhHant": "Cabify",
+  "names": {
+    "en": "Cabify"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "西班牙的打车",

@@ -1,7 +1,7 @@
 {
-  "name": "Marshalls",
-  "zh": "Marshalls",
-  "zhHant": "Marshalls",
+  "names": {
+    "en": "Marshalls"
+  },
   "owner": "tjx",
   "category": "shopping",
   "type": "mall",

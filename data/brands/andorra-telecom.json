@@ -1,7 +1,7 @@
 {
-  "name": "Andorra Telecom",
-  "zh": "Andorra Telecom",
-  "zhHant": "Andorra Telecom",
+  "names": {
+    "en": "Andorra Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "安道尔的运营商",

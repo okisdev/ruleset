@@ -1,7 +1,7 @@
 {
-  "name": "KKday",
-  "zh": "KKday",
-  "zhHant": "KKday",
+  "names": {
+    "en": "KKday"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "景点门票和当地玩乐",

@@ -1,7 +1,9 @@
 {
-  "name": "Pacific Place",
-  "zh": "太古广场",
-  "zhHant": "太古廣場",
+  "names": {
+    "en": "Pacific Place",
+    "zh-Hans": "太古广场",
+    "zh-Hant": "太古廣場"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

@@ -1,7 +1,7 @@
 {
-  "name": "Mack Air",
-  "zh": "Mack Air",
-  "zhHant": "Mack Air",
+  "names": {
+    "en": "Mack Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "博茨瓦纳的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Primus Canada",
-  "zh": "Primus 加拿大",
-  "zhHant": "Primus 加拿大",
+  "names": {
+    "en": "Primus Canada",
+    "zh-Hans": "Primus 加拿大",
+    "zh-Hant": "Primus 加拿大"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Altima Telecom",
-  "zh": "Altima Telecom",
-  "zhHant": "Altima Telecom",
+  "names": {
+    "en": "Altima Telecom"
+  },
   "owner": "telus",
   "category": "lifestyle",
   "type": "telecom",

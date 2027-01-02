@@ -1,7 +1,9 @@
 {
-  "name": "Heathrow Airport",
-  "zh": "希思罗机场",
-  "zhHant": "希思羅機場",
+  "names": {
+    "en": "Heathrow Airport",
+    "zh-Hans": "希思罗机场",
+    "zh-Hant": "希思羅機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "英国的机场",

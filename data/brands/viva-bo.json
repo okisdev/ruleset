@@ -1,7 +1,9 @@
 {
-  "name": "Viva Bolivia",
-  "zh": "Viva 玻利维亚",
-  "zhHant": "Viva 玻利維亞",
+  "names": {
+    "en": "Viva Bolivia",
+    "zh-Hans": "Viva 玻利维亚",
+    "zh-Hant": "Viva 玻利維亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "玻利维亚的运营商",

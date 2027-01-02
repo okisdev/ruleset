@@ -1,7 +1,7 @@
 {
-  "name": "Musixmatch",
-  "zh": "Musixmatch",
-  "zhHant": "Musixmatch",
+  "names": {
+    "en": "Musixmatch"
+  },
   "category": "music",
   "type": "streaming",
   "about": "歌词",

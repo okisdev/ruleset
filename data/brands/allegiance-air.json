@@ -1,7 +1,7 @@
 {
-  "name": "Allegiance Air",
-  "zh": "Allegiance Air",
-  "zhHant": "Allegiance Air",
+  "names": {
+    "en": "Allegiance Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "南非的航空公司"

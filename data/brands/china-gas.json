@@ -1,7 +1,9 @@
 {
-  "name": "China Gas",
-  "zh": "中国燃气",
-  "zhHant": "中國燃氣",
+  "names": {
+    "en": "China Gas",
+    "zh-Hans": "中国燃气",
+    "zh-Hant": "中國燃氣"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "燃气",

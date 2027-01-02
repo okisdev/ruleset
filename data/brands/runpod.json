@@ -1,7 +1,7 @@
 {
-  "name": "Runpod",
-  "zh": "Runpod",
-  "zhHant": "Runpod",
+  "names": {
+    "en": "Runpod"
+  },
   "category": "cloud",
   "type": "software",
   "about": "显卡租用",

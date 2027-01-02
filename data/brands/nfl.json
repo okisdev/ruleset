@@ -1,7 +1,9 @@
 {
-  "name": "NFL",
-  "zh": "美国职业橄榄球大联盟",
-  "zhHant": "美國職業橄欖球大聯盟",
+  "names": {
+    "en": "NFL",
+    "zh-Hans": "美国职业橄榄球大联盟",
+    "zh-Hant": "美國職業橄欖球大聯盟"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "橄榄球",

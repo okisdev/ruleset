@@ -1,7 +1,9 @@
 {
-  "name": "Polestar",
-  "zh": "极星",
-  "zhHant": "極星",
+  "names": {
+    "en": "Polestar",
+    "zh-Hans": "极星",
+    "zh-Hant": "極星"
+  },
   "owner": "geely",
   "category": "lifestyle",
   "type": "automaker",

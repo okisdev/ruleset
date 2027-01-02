@@ -1,7 +1,9 @@
 {
-  "name": "NEEA",
-  "zh": "中国教育考试网",
-  "zhHant": "中國教育考試網",
+  "names": {
+    "en": "NEEA",
+    "zh-Hans": "中国教育考试网",
+    "zh-Hant": "中國教育考試網"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "考试报名",

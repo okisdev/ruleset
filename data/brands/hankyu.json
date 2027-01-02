@@ -1,7 +1,9 @@
 {
-  "name": "Hankyu Department Store",
-  "zh": "阪急百货",
-  "zhHant": "阪急百貨",
+  "names": {
+    "en": "Hankyu Department Store",
+    "zh-Hans": "阪急百货",
+    "zh-Hant": "阪急百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "日本的百货",

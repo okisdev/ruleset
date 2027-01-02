@@ -1,7 +1,7 @@
 {
-  "name": "GCash",
-  "zh": "GCash",
-  "zhHant": "GCash",
+  "names": {
+    "en": "GCash"
+  },
   "category": "finance",
   "type": "payment",
   "about": "菲律宾的支付",

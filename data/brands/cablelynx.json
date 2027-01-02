@@ -1,7 +1,7 @@
 {
-  "name": "Cablelynx Broadband",
-  "zh": "Cablelynx Broadband",
-  "zhHant": "Cablelynx Broadband",
+  "names": {
+    "en": "Cablelynx Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

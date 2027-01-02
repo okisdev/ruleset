@@ -1,7 +1,7 @@
 {
-  "name": "Famous Footwear",
-  "zh": "Famous Footwear",
-  "zhHant": "Famous Footwear",
+  "names": {
+    "en": "Famous Footwear"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的鞋店",

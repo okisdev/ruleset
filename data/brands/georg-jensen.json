@@ -1,7 +1,9 @@
 {
-  "name": "Georg Jensen",
-  "zh": "乔治杰生",
-  "zhHant": "喬治傑生",
+  "names": {
+    "en": "Georg Jensen",
+    "zh-Hans": "乔治杰生",
+    "zh-Hant": "喬治傑生"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "银饰",

@@ -1,7 +1,9 @@
 {
-  "name": "Trek",
-  "zh": "崔克",
-  "zhHant": "崔克",
+  "names": {
+    "en": "Trek",
+    "zh-Hans": "崔克",
+    "zh-Hant": "崔克"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "自行车",

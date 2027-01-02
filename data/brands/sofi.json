@@ -1,7 +1,7 @@
 {
-  "name": "SoFi",
-  "zh": "SoFi",
-  "zhHant": "SoFi",
+  "names": {
+    "en": "SoFi"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "National Healthcare Security Administration",
-  "zh": "国家医保局",
-  "zhHant": "國家醫保局",
+  "names": {
+    "en": "National Healthcare Security Administration",
+    "zh-Hans": "国家医保局",
+    "zh-Hant": "國家醫保局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "医保",

@@ -1,7 +1,7 @@
 {
-  "name": "Coastal Aviation",
-  "zh": "Coastal Aviation",
-  "zhHant": "Coastal Aviation",
+  "names": {
+    "en": "Coastal Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "坦桑尼亚的航空公司",

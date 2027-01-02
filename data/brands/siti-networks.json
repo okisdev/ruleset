@@ -1,7 +1,7 @@
 {
-  "name": "SITI Networks",
-  "zh": "SITI Networks",
-  "zhHant": "SITI Networks",
+  "names": {
+    "en": "SITI Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

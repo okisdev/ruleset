@@ -1,3 +1,3 @@
 {
-  "chisinau-international-airport": {"iata":"RMO","icao":"LUKK","type":"large","name":"Chişinău International Airport","zh":"基希讷乌国际机场","zhHant":"基希訥烏國際機場","city":"md-chisinau","timezone":"Europe/Chisinau","position":[28.9317,46.9277]}
+  "chisinau-international-airport": {"iata":"RMO","icao":"LUKK","type":"large","names":{"en":"Chişinău International Airport","zh-Hans":"基希讷乌国际机场","zh-Hant":"基希訥烏國際機場"},"city":"md-chisinau","timezone":"Europe/Chisinau","position":[28.9317,46.9277]}
 }

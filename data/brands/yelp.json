@@ -1,7 +1,7 @@
 {
-  "name": "Yelp",
-  "zh": "Yelp",
-  "zhHant": "Yelp",
+  "names": {
+    "en": "Yelp"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "美国的点评",

@@ -1,7 +1,7 @@
 {
-  "name": "Tropic Air",
-  "zh": "Tropic Air",
-  "zhHant": "Tropic Air",
+  "names": {
+    "en": "Tropic Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伯利兹的航空公司",

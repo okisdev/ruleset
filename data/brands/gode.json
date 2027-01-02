@@ -1,7 +1,7 @@
 {
-  "name": "Gode",
-  "zh": "Gode",
-  "zhHant": "Gode",
+  "names": {
+    "en": "Gode"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

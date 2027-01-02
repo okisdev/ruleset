@@ -1,7 +1,7 @@
 {
-  "name": "Penki",
-  "zh": "Penki",
-  "zhHant": "Penki",
+  "names": {
+    "en": "Penki"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的宽带",

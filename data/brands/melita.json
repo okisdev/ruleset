@@ -1,7 +1,7 @@
 {
-  "name": "Melita",
-  "zh": "Melita",
-  "zhHant": "Melita",
+  "names": {
+    "en": "Melita"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马耳他的运营商",

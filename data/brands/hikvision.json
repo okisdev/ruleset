@@ -1,7 +1,9 @@
 {
-  "name": "Hikvision",
-  "zh": "海康威视",
-  "zhHant": "海康威視",
+  "names": {
+    "en": "Hikvision",
+    "zh-Hans": "海康威视",
+    "zh-Hant": "海康威視"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "监控",

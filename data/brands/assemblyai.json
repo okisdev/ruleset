@@ -1,7 +1,7 @@
 {
-  "name": "AssemblyAI",
-  "zh": "AssemblyAI",
-  "zhHant": "AssemblyAI",
+  "names": {
+    "en": "AssemblyAI"
+  },
   "category": "ai",
   "type": "ai",
   "about": "语音识别",

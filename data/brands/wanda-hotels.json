@@ -1,7 +1,9 @@
 {
-  "name": "Wanda Hotels",
-  "zh": "万达酒店",
-  "zhHant": "萬達酒店",
+  "names": {
+    "en": "Wanda Hotels",
+    "zh-Hans": "万达酒店",
+    "zh-Hant": "萬達酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "万达旗下的酒店",

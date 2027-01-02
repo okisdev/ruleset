@@ -1,7 +1,7 @@
 {
-  "name": "Decision Telecom",
-  "zh": "Decision Telecom",
-  "zhHant": "Decision Telecom",
+  "names": {
+    "en": "Decision Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱沙尼亚的虚拟运营商",

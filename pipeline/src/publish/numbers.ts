@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import type { Brand, City, NumberChunk, NumberIndex, NumberPlace } from '../formats.ts';
+import { titleOf } from '../languages.ts';
 import type { Source } from '../load.ts';
 import { plainName } from '../networks/places.ts';
 import { carrierKey, type NumberStart } from '../numbers/load.ts';
@@ -13,14 +14,15 @@ const leastShare = (region: string) => (region === 'au' ? 0.1 : 0.5);
 type Place = NonNullable<NumberStart['place']>;
 
 /** `Springfield, IL` and `Suzano - SP` as the name and the state. Australia gives none, and its first digit stands for a group of them. */
-function partsOf({ name }: Place, region: string, digits: string) {
+function partsOf(place: Place, region: string, digits: string) {
+  const name = titleOf(place, 'en');
   const [, city, state] = /^(.*?)(?:, | - )([^,]+)$/.exec(name) ?? [name, name];
   return { city: plainName(city), state: state ?? (region === 'au' ? digits[2] : undefined) };
 }
 
 /** Finds the city of a place by its name. The state counts, and what the other places of a state are in says which one that is. */
 export function placeReader(starts: Iterable<NumberStart>, cities: City[]) {
-  const named = Map.groupBy(cities, ({ region, name }) => `${region} ${plainName(name)}`);
+  const named = Map.groupBy(cities, (city) => `${city.region} ${plainName(titleOf(city, 'en'))}`);
   const codes = new Set(cities.map(({ region, subdivision }) => `${region} ${subdivision}`));
   const votes = new Map<string, Map<string, number>>();
   const counted = new Set<string>();
@@ -49,8 +51,7 @@ export function placeReader(starts: Iterable<NumberStart>, cities: City[]) {
     const [city] = found.length === 1 ? found : [];
     return {
       region,
-      name: place.name,
-      ...(place.zh ? { zh: place.zh, zhHant: place.zhHant } : city ? { zh: city.zh, zhHant: city.zhHant } : {}),
+      names: { ...city?.names, ...place.names },
       ...(city ? { city: city.id } : {}),
     };
   };
@@ -65,9 +66,9 @@ export function carrierReader(
   const known = new Map(brands.map((brand) => [brand.id, brand]));
   const found = new Map<string, string>();
   for (const { id, region } of carriers) {
-    const { name, aliases = [] } = known.get(id)!;
+    const brand = known.get(id)!;
     const own = region && id.endsWith(`-${region}`) ? id.slice(0, -region.length - 1) : id;
-    for (const spelled of [name, ...aliases, own]) {
+    for (const spelled of [titleOf(brand, 'en'), ...(brand.aliases ?? []), own]) {
       const key = `${region} ${plainName(spelled)}`;
       if (!found.has(key)) found.set(key, id);
     }
@@ -103,7 +104,7 @@ export function buildNumbers({ numbers, subjects, directory }: Pick<Source, 'num
       };
       const prefixes = inside.map((start) => {
         const { region, place, carrier } = start;
-        const brand = carrier && brandOf(region, carrier.name);
+        const brand = carrier && brandOf(region, titleOf(carrier, 'en'));
         return [
           start.digits,
           [

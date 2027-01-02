@@ -1,7 +1,7 @@
 {
-  "name": "Church's Texas Chicken",
-  "zh": "Church's Texas Chicken",
-  "zhHant": "Church's Texas Chicken",
+  "names": {
+    "en": "Church's Texas Chicken"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的炸鸡",

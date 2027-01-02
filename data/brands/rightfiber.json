@@ -1,7 +1,7 @@
 {
-  "name": "RightFiber",
-  "zh": "RightFiber",
-  "zhHant": "RightFiber",
+  "names": {
+    "en": "RightFiber"
+  },
   "owner": "ritter",
   "category": "lifestyle",
   "type": "telecom",

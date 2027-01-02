@@ -1,7 +1,7 @@
 {
-  "name": "Armstrong",
-  "zh": "Armstrong",
-  "zhHant": "Armstrong",
+  "names": {
+    "en": "Armstrong"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

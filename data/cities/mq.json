@@ -1,3 +1,3 @@
 {
-  "fort-de-france": {"name":"Fort-de-France","zh":"法兰西堡","zhHant":"法蘭西堡","position":[-61.08,14.6104],"timezone":"America/Martinique","population":250000,"wikidata":"Q81621"}
+  "fort-de-france": {"names":{"en":"Fort-de-France","zh-Hans":"法兰西堡","zh-Hant":"法蘭西堡"},"position":[-61.08,14.6104],"timezone":"America/Martinique","population":250000,"wikidata":"Q81621"}
 }

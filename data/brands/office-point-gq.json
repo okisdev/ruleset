@@ -1,7 +1,9 @@
 {
-  "name": "Office Point Equatorial Guinea",
-  "zh": "Office Point 赤道几内亚",
-  "zhHant": "Office Point 赤道幾內亞",
+  "names": {
+    "en": "Office Point Equatorial Guinea",
+    "zh-Hans": "Office Point 赤道几内亚",
+    "zh-Hant": "Office Point 赤道幾內亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "赤道几内亚的宽带",

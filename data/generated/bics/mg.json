@@ -1,9 +1,9 @@
 {
-  "ABMGMGMG": {"name":"AccèsBanque Madagascar SA - CA","lei":"254900B1TF2LPYRA6J54"},
-  "AMDAMGM2": {"name":"ACEP Madagascar S.A","lei":"254900R1V61IGBAHBH58"},
-  "BFAVMGMG": {"name":"BRED MADAGASIKARA BANQUE POPULAIRE","lei":"549300D8RGUM42PP7Q90"},
-  "BMOIMGMG": {"name":"Banque Malgache de l'Océan Indien","lei":"2549003DOMXEZEEIW508"},
-  "CLMDMGMG": {"name":"BNI Madagascar","lei":"2549005YJE8QL5UJBK65"},
-  "PGMPMGM2": {"name":"PREMIERE AGENCE DE MICROFINANCE PAMF","lei":"2549003610VD03OOHP39"},
-  "REPUMGMG": {"name":"CENTRAL BANK OF MADAGASCAR","lei":"549300QQLTWEVIMUPV13"}
+  "ABMGMGMG": {"names":{"en":"AccèsBanque Madagascar SA - CA"},"lei":"254900B1TF2LPYRA6J54"},
+  "AMDAMGM2": {"names":{"en":"ACEP Madagascar S.A"},"lei":"254900R1V61IGBAHBH58"},
+  "BFAVMGMG": {"names":{"en":"BRED MADAGASIKARA BANQUE POPULAIRE"},"lei":"549300D8RGUM42PP7Q90"},
+  "BMOIMGMG": {"names":{"en":"Banque Malgache de l'Océan Indien"},"lei":"2549003DOMXEZEEIW508"},
+  "CLMDMGMG": {"names":{"en":"BNI Madagascar"},"lei":"2549005YJE8QL5UJBK65"},
+  "PGMPMGM2": {"names":{"en":"PREMIERE AGENCE DE MICROFINANCE PAMF"},"lei":"2549003610VD03OOHP39"},
+  "REPUMGMG": {"names":{"en":"CENTRAL BANK OF MADAGASCAR"},"lei":"549300QQLTWEVIMUPV13"}
 }

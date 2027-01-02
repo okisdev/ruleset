@@ -1,7 +1,9 @@
 {
-  "name": "Mondelez",
-  "zh": "亿滋",
-  "zhHant": "億滋",
+  "names": {
+    "en": "Mondelez",
+    "zh-Hans": "亿滋",
+    "zh-Hant": "億滋"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "奥利奥等零食",

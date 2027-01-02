@@ -1,7 +1,9 @@
 {
-  "name": "Trinity Airways",
-  "zh": "德威航空",
-  "zhHant": "德威航空",
+  "names": {
+    "en": "Trinity Airways",
+    "zh-Hans": "德威航空",
+    "zh-Hant": "德威航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

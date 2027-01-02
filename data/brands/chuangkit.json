@@ -1,7 +1,9 @@
 {
-  "name": "Chuangkit",
-  "zh": "创客贴",
-  "zhHant": "創客貼",
+  "names": {
+    "en": "Chuangkit",
+    "zh-Hans": "创客贴",
+    "zh-Hant": "創客貼"
+  },
   "category": "productivity",
   "type": "software",
   "about": "设计",

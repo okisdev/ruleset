@@ -1,7 +1,9 @@
 {
-  "name": "OCBC",
-  "zh": "华侨银行",
-  "zhHant": "華僑銀行",
+  "names": {
+    "en": "OCBC",
+    "zh-Hans": "华侨银行",
+    "zh-Hant": "華僑銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "新加坡的银行",

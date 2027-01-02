@@ -1,7 +1,7 @@
 {
-  "name": "GetJet Airlines",
-  "zh": "GetJet Airlines",
-  "zhHant": "GetJet Airlines",
+  "names": {
+    "en": "GetJet Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "立陶宛的航空公司",

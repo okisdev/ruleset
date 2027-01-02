@@ -1,7 +1,9 @@
 {
-  "name": "4PX",
-  "zh": "递四方",
-  "zhHant": "遞四方",
+  "names": {
+    "en": "4PX",
+    "zh-Hans": "递四方",
+    "zh-Hant": "遞四方"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "跨境物流",

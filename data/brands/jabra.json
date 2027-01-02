@@ -1,7 +1,9 @@
 {
-  "name": "Jabra",
-  "zh": "捷波朗",
-  "zhHant": "捷波朗",
+  "names": {
+    "en": "Jabra",
+    "zh-Hans": "捷波朗",
+    "zh-Hant": "捷波朗"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "耳机",

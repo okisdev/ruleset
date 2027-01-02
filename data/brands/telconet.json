@@ -1,7 +1,7 @@
 {
-  "name": "Telconet",
-  "zh": "Telconet",
-  "zhHant": "Telconet",
+  "names": {
+    "en": "Telconet"
+  },
   "owner": "grupo-telconet",
   "category": "lifestyle",
   "type": "telecom",

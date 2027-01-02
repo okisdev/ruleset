@@ -1,7 +1,7 @@
 {
-  "name": "GigaSports",
-  "zh": "GigaSports",
-  "zhHant": "GigaSports",
+  "names": {
+    "en": "GigaSports"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "香港的运动用品",

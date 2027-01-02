@@ -1,7 +1,7 @@
 {
-  "name": "eToro",
-  "zh": "eToro",
-  "zhHant": "eToro",
+  "names": {
+    "en": "eToro"
+  },
   "category": "finance",
   "type": "broker",
   "about": "社交交易",

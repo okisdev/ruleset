@@ -1,7 +1,9 @@
 {
-  "name": "HTX",
-  "zh": "火币",
-  "zhHant": "火幣",
+  "names": {
+    "en": "HTX",
+    "zh-Hans": "火币",
+    "zh-Hant": "火幣"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "交易所",

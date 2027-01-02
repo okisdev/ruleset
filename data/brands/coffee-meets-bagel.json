@@ -1,7 +1,7 @@
 {
-  "name": "Coffee Meets Bagel",
-  "zh": "Coffee Meets Bagel",
-  "zhHant": "Coffee Meets Bagel",
+  "names": {
+    "en": "Coffee Meets Bagel"
+  },
   "category": "social",
   "type": "dating",
   "about": "交友",

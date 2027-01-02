@@ -1,7 +1,9 @@
 {
-  "name": "Chung Hwa Book",
-  "zh": "中华书局",
-  "zhHant": "中華書局",
+  "names": {
+    "en": "Chung Hwa Book",
+    "zh-Hans": "中华书局",
+    "zh-Hant": "中華書局"
+  },
   "category": "shopping",
   "type": "books",
   "about": "书店",

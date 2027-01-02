@@ -1,7 +1,7 @@
 {
-  "name": "Appalachian Wireless",
-  "zh": "Appalachian Wireless",
-  "zhHant": "Appalachian Wireless",
+  "names": {
+    "en": "Appalachian Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Trane",
-  "zh": "特灵",
-  "zhHant": "特靈",
+  "names": {
+    "en": "Trane",
+    "zh-Hans": "特灵",
+    "zh-Hant": "特靈"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "空调",

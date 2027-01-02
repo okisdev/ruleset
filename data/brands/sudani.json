@@ -1,7 +1,7 @@
 {
-  "name": "Sudani",
-  "zh": "Sudani",
-  "zhHant": "Sudani",
+  "names": {
+    "en": "Sudani"
+  },
   "owner": "sudatel",
   "category": "lifestyle",
   "type": "telecom",

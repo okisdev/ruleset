@@ -1,7 +1,7 @@
 {
-  "name": "Yogurtland",
-  "zh": "Yogurtland",
-  "zhHant": "Yogurtland",
+  "names": {
+    "en": "Yogurtland"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "冻酸奶",

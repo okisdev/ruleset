@@ -1,7 +1,7 @@
 {
-  "name": "ACT Fibernet",
-  "zh": "ACT Fibernet",
-  "zhHant": "ACT Fibernet",
+  "names": {
+    "en": "ACT Fibernet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

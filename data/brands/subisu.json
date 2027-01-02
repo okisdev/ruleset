@@ -1,7 +1,7 @@
 {
-  "name": "Subisu",
-  "zh": "Subisu",
-  "zhHant": "Subisu",
+  "names": {
+    "en": "Subisu"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼泊尔的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "NetOne Russia",
-  "zh": "NetOne 俄罗斯",
-  "zhHant": "NetOne 俄羅斯",
+  "names": {
+    "en": "NetOne Russia",
+    "zh-Hans": "NetOne 俄罗斯",
+    "zh-Hant": "NetOne 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

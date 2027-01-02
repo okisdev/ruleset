@@ -1,7 +1,9 @@
 {
-  "name": "Adopt A Cow",
-  "zh": "认养一头牛",
-  "zhHant": "認養一頭牛",
+  "names": {
+    "en": "Adopt A Cow",
+    "zh-Hans": "认养一头牛",
+    "zh-Hant": "認養一頭牛"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "乳品",

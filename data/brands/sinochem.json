@@ -1,7 +1,9 @@
 {
-  "name": "Sinochem",
-  "zh": "中化石油",
-  "zhHant": "中化石油",
+  "names": {
+    "en": "Sinochem",
+    "zh-Hans": "中化石油",
+    "zh-Hant": "中化石油"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

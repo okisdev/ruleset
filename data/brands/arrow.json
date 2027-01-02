@@ -1,7 +1,9 @@
 {
-  "name": "Arrow",
-  "zh": "箭牌家居",
-  "zhHant": "箭牌家居",
+  "names": {
+    "en": "Arrow",
+    "zh-Hans": "箭牌家居",
+    "zh-Hant": "箭牌家居"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

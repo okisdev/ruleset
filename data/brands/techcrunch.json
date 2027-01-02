@@ -1,7 +1,7 @@
 {
-  "name": "TechCrunch",
-  "zh": "TechCrunch",
-  "zhHant": "TechCrunch",
+  "names": {
+    "en": "TechCrunch"
+  },
   "category": "news",
   "type": "news",
   "about": "科技新闻",

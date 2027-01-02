@@ -1,7 +1,9 @@
 {
-  "name": "Pipixia",
-  "zh": "皮皮虾",
-  "zhHant": "皮皮蝦",
+  "names": {
+    "en": "Pipixia",
+    "zh-Hans": "皮皮虾",
+    "zh-Hant": "皮皮蝦"
+  },
   "owner": "bytedance",
   "category": "social",
   "type": "social",

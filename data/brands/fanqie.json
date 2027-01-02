@@ -1,7 +1,9 @@
 {
-  "name": "Fanqie Novel",
-  "zh": "番茄小说",
-  "zhHant": "番茄小說",
+  "names": {
+    "en": "Fanqie Novel",
+    "zh-Hans": "番茄小说",
+    "zh-Hant": "番茄小說"
+  },
   "owner": "bytedance",
   "category": "news",
   "type": "books",

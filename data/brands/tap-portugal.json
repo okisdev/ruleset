@@ -1,7 +1,9 @@
 {
-  "name": "TAP Air Portugal",
-  "zh": "葡萄牙航空",
-  "zhHant": "葡萄牙航空",
+  "names": {
+    "en": "TAP Air Portugal",
+    "zh-Hans": "葡萄牙航空",
+    "zh-Hant": "葡萄牙航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

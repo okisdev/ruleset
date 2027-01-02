@@ -1,7 +1,7 @@
 {
-  "name": "Valley Fiber",
-  "zh": "Valley Fiber",
-  "zhHant": "Valley Fiber",
+  "names": {
+    "en": "Valley Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

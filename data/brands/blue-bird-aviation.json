@@ -1,7 +1,7 @@
 {
-  "name": "Blue Bird Aviation",
-  "zh": "Blue Bird Aviation",
-  "zhHant": "Blue Bird Aviation",
+  "names": {
+    "en": "Blue Bird Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "苏丹的航空公司",

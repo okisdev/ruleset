@@ -1,7 +1,7 @@
 {
-  "name": "Halotel",
-  "zh": "Halotel",
-  "zhHant": "Halotel",
+  "names": {
+    "en": "Halotel"
+  },
   "owner": "viettel",
   "category": "lifestyle",
   "type": "telecom",

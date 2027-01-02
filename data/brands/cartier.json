@@ -1,7 +1,9 @@
 {
-  "name": "Cartier",
-  "zh": "卡地亚",
-  "zhHant": "卡地亞",
+  "names": {
+    "en": "Cartier",
+    "zh-Hans": "卡地亚",
+    "zh-Hant": "卡地亞"
+  },
   "owner": "richemont",
   "category": "shopping",
   "type": "jewelry",

@@ -1,7 +1,7 @@
 {
-  "name": "Notability",
-  "zh": "Notability",
-  "zhHant": "Notability",
+  "names": {
+    "en": "Notability"
+  },
   "category": "productivity",
   "type": "software",
   "about": "手写笔记",

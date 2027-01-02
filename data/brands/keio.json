@@ -1,7 +1,9 @@
 {
-  "name": "Keio",
-  "zh": "京王电铁",
-  "zhHant": "京王電鐵",
+  "names": {
+    "en": "Keio",
+    "zh-Hans": "京王电铁",
+    "zh-Hant": "京王電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

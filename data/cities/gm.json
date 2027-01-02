@@ -1,9 +1,9 @@
 {
-  "banjul": {"name":"Banjul","zh":"班珠尔","zhHant":"班珠爾","subdivision":"B","position":[-16.5917,13.4539],"timezone":"Africa/Banjul","population":43000,"wikidata":"Q3726"},
-  "bansang": {"name":"Bansang","zh":"班桑","zhHant":"班桑","subdivision":"M","position":[-14.65,13.4336],"timezone":"Africa/Banjul","population":7600,"wikidata":"Q806951"},
-  "basse-santa-su": {"name":"Basse Santa Su","zh":"巴塞圣苏","zhHant":"巴塞聖蘇","subdivision":"U","position":[-14.223,13.31],"timezone":"Africa/Banjul","population":14000,"wikidata":"Q153498"},
-  "brikama": {"name":"Brikama","zh":"布里卡马","zhHant":"布里卡馬","subdivision":"W","position":[-16.6599,13.2804],"timezone":"Africa/Banjul","population":200000,"wikidata":"Q916988"},
-  "georgetown": {"name":"Georgetown","zh":"詹江布尔","zhHant":"詹江布爾","subdivision":"M","position":[-14.767,13.551],"timezone":"Africa/Banjul","population":3600,"wikidata":"Q1002786"},
-  "kerewan": {"name":"Kerewan","zh":"凯雷万","zhHant":"凱雷萬","subdivision":"N","position":[-16.095,13.494],"timezone":"Africa/Banjul","population":2800,"wikidata":"Q1478583"},
-  "mansa-konko": {"name":"Mansa Konko","zh":"曼萨孔科","zhHant":"曼薩孔科","subdivision":"L","position":[-15.6786,13.3773],"timezone":"Africa/Banjul","population":19000,"wikidata":"Q972281"}
+  "banjul": {"names":{"en":"Banjul","zh-Hans":"班珠尔","zh-Hant":"班珠爾"},"subdivision":"B","position":[-16.5917,13.4539],"timezone":"Africa/Banjul","population":43000,"wikidata":"Q3726"},
+  "bansang": {"names":{"en":"Bansang","zh-Hans":"班桑","zh-Hant":"班桑"},"subdivision":"M","position":[-14.65,13.4336],"timezone":"Africa/Banjul","population":7600,"wikidata":"Q806951"},
+  "basse-santa-su": {"names":{"en":"Basse Santa Su","zh-Hans":"巴塞圣苏","zh-Hant":"巴塞聖蘇"},"subdivision":"U","position":[-14.223,13.31],"timezone":"Africa/Banjul","population":14000,"wikidata":"Q153498"},
+  "brikama": {"names":{"en":"Brikama","zh-Hans":"布里卡马","zh-Hant":"布里卡馬"},"subdivision":"W","position":[-16.6599,13.2804],"timezone":"Africa/Banjul","population":200000,"wikidata":"Q916988"},
+  "georgetown": {"names":{"en":"Georgetown","zh-Hans":"詹江布尔","zh-Hant":"詹江布爾"},"subdivision":"M","position":[-14.767,13.551],"timezone":"Africa/Banjul","population":3600,"wikidata":"Q1002786"},
+  "kerewan": {"names":{"en":"Kerewan","zh-Hans":"凯雷万","zh-Hant":"凱雷萬"},"subdivision":"N","position":[-16.095,13.494],"timezone":"Africa/Banjul","population":2800,"wikidata":"Q1478583"},
+  "mansa-konko": {"names":{"en":"Mansa Konko","zh-Hans":"曼萨孔科","zh-Hant":"曼薩孔科"},"subdivision":"L","position":[-15.6786,13.3773],"timezone":"Africa/Banjul","population":19000,"wikidata":"Q972281"}
 }

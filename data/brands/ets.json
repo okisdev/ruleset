@@ -1,7 +1,7 @@
 {
-  "name": "ETS",
-  "zh": "ETS",
-  "zhHant": "ETS",
+  "names": {
+    "en": "ETS"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "托福和 GRE 考试",

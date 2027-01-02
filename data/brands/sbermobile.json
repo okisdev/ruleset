@@ -1,7 +1,7 @@
 {
-  "name": "SberMobile",
-  "zh": "SberMobile",
-  "zhHant": "SberMobile",
+  "names": {
+    "en": "SberMobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的虚拟运营商",

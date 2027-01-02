@@ -1,15 +1,15 @@
 {
-  "q420603": {"type":"metro","name":"Baikonur","zh":"拜科努尔站","zhHant":"拜科努爾站","local":"Байконур","position":[76.9272,43.2411],"links":14},
-  "q638963": {"type":"metro","name":"Abay","zh":"阿拜站","zhHant":"阿拜站","local":"Абая","position":[76.9484,43.2425],"links":15},
-  "q746678": {"type":"metro","name":"Zhibek Zholy","zh":"丝绸之路站","zhHant":"絲綢之路站","local":"Жибек Жолы","position":[76.9458,43.2619],"links":15},
-  "q2002989": {"type":"metro","name":"Raiymbek batyr","zh":"拉伊姆别克·巴特尔站","zhHant":"拉伊姆別克·巴特爾站","local":"Райымбек батыра","position":[76.9447,43.2703],"links":16},
-  "q2072127": {"type":"metro","name":"Almaly","zh":"阿尔马雷站","zhHant":"阿爾馬雷站","local":"Алмалы","position":[76.9469,43.2517],"links":15},
-  "q2072183": {"type":"metro","name":"Auezov Theater","zh":"奥耶佐夫剧院站","zhHant":"奧耶佐夫劇院站","local":"Театр имени Мухтара Ауэзова","position":[76.9172,43.2403],"links":15},
-  "q2072205": {"type":"metro","name":"Alatau","zh":"阿拉塔乌站","zhHant":"阿拉塔烏站","local":"Алатау","position":[76.8967,43.2386],"links":15},
-  "q3024359": {"type":"metro","name":"Sayran","zh":"赛兰站","zhHant":"賽蘭站","local":"Сайран","position":[76.8783,43.2369],"links":11},
-  "q3024377": {"type":"metro","name":"Moskva","zh":"莫斯科站","zhHant":"莫斯科站","local":"Москва","position":[76.8661,43.2293],"links":12},
-  "q4408837": {"type":"metro","name":"Saryarka","zh":"萨里亚卡站","zhHant":"薩里亞卡站","local":"Сары-Арка","position":[76.8582,43.2237],"links":8},
-  "q30897698": {"type":"metro","name":"Bauyrjan Momyshuly","zh":"包尔江·玛穆什站","zhHant":"包爾江·瑪穆什站","local":"Бауыржана Момышулы","position":[76.8378,43.2164],"links":8},
-  "q48988288": {"type":"metro","name":"Kalkaman","zh":"卡尔卡曼站","zhHant":"卡爾卡曼站","local":"Калкаман","position":[76.8106,43.21],"links":5},
-  "q137551659": {"type":"metro","name":"Airport","local":"Аэропорт","position":[71.4586,51.0281],"links":2}
+  "q420603": {"type":"metro","names":{"en":"Baikonur","zh-Hans":"拜科努尔站","zh-Hant":"拜科努爾站","ru":"Байконур"},"position":[76.9272,43.2411],"links":14},
+  "q638963": {"type":"metro","names":{"en":"Abay","zh-Hans":"阿拜站","zh-Hant":"阿拜站","ru":"Абая"},"position":[76.9484,43.2425],"links":15},
+  "q746678": {"type":"metro","names":{"en":"Zhibek Zholy","zh-Hans":"丝绸之路站","zh-Hant":"絲綢之路站","ru":"Жибек Жолы"},"position":[76.9458,43.2619],"links":15},
+  "q2002989": {"type":"metro","names":{"en":"Raiymbek batyr","zh-Hans":"拉伊姆别克·巴特尔站","zh-Hant":"拉伊姆別克·巴特爾站","ru":"Райымбек батыра"},"position":[76.9447,43.2703],"links":16},
+  "q2072127": {"type":"metro","names":{"en":"Almaly","zh-Hans":"阿尔马雷站","zh-Hant":"阿爾馬雷站","ru":"Алмалы"},"position":[76.9469,43.2517],"links":15},
+  "q2072183": {"type":"metro","names":{"en":"Auezov Theater","zh-Hans":"奥耶佐夫剧院站","zh-Hant":"奧耶佐夫劇院站","ru":"Театр имени Мухтара Ауэзова"},"position":[76.9172,43.2403],"links":15},
+  "q2072205": {"type":"metro","names":{"en":"Alatau","zh-Hans":"阿拉塔乌站","zh-Hant":"阿拉塔烏站","ru":"Алатау"},"position":[76.8967,43.2386],"links":15},
+  "q3024359": {"type":"metro","names":{"en":"Sayran","zh-Hans":"赛兰站","zh-Hant":"賽蘭站","ru":"Сайран"},"position":[76.8783,43.2369],"links":11},
+  "q3024377": {"type":"metro","names":{"en":"Moskva","zh-Hans":"莫斯科站","zh-Hant":"莫斯科站","ru":"Москва"},"position":[76.8661,43.2293],"links":12},
+  "q4408837": {"type":"metro","names":{"en":"Saryarka","zh-Hans":"萨里亚卡站","zh-Hant":"薩里亞卡站","ru":"Сары-Арка"},"position":[76.8582,43.2237],"links":8},
+  "q30897698": {"type":"metro","names":{"en":"Bauyrjan Momyshuly","zh-Hans":"包尔江·玛穆什站","zh-Hant":"包爾江·瑪穆什站","ru":"Бауыржана Момышулы"},"position":[76.8378,43.2164],"links":8},
+  "q48988288": {"type":"metro","names":{"en":"Kalkaman","zh-Hans":"卡尔卡曼站","zh-Hant":"卡爾卡曼站","ru":"Калкаман"},"position":[76.8106,43.21],"links":5},
+  "q137551659": {"type":"metro","names":{"en":"Airport","ru":"Аэропорт"},"position":[71.4586,51.0281],"links":2}
 }

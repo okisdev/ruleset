@@ -1,7 +1,7 @@
 {
-  "name": "MobiFone",
-  "zh": "MobiFone",
-  "zhHant": "MobiFone",
+  "names": {
+    "en": "MobiFone"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的运营商",

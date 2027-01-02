@@ -1,7 +1,9 @@
 {
-  "name": "21st Century Business Herald",
-  "zh": "21 世纪经济报道",
-  "zhHant": "21 世紀經濟報道",
+  "names": {
+    "en": "21st Century Business Herald",
+    "zh-Hans": "21 世纪经济报道",
+    "zh-Hant": "21 世紀經濟報道"
+  },
   "category": "news",
   "type": "news",
   "about": "财经报纸",

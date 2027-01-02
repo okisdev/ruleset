@@ -1,7 +1,7 @@
 {
-  "name": "Postman",
-  "zh": "Postman",
-  "zhHant": "Postman",
+  "names": {
+    "en": "Postman"
+  },
   "category": "developer",
   "type": "software",
   "about": "接口调试",

@@ -1,7 +1,9 @@
 {
-  "name": "Rinnai",
-  "zh": "林内",
-  "zhHant": "林內",
+  "names": {
+    "en": "Rinnai",
+    "zh-Hans": "林内",
+    "zh-Hant": "林內"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "热水器",

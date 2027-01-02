@@ -1,7 +1,9 @@
 {
-  "name": "AXA",
-  "zh": "安盛",
-  "zhHant": "安盛",
+  "names": {
+    "en": "AXA",
+    "zh-Hans": "安盛",
+    "zh-Hant": "安盛"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险",

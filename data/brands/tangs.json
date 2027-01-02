@@ -1,7 +1,9 @@
 {
-  "name": "TANGS",
-  "zh": "诗家董",
-  "zhHant": "詩家董",
+  "names": {
+    "en": "TANGS",
+    "zh-Hans": "诗家董",
+    "zh-Hant": "詩家董"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "新加坡的百货",

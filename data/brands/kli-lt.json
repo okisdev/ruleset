@@ -1,7 +1,7 @@
 {
-  "name": "KLI",
-  "zh": "KLI",
-  "zhHant": "KLI",
+  "names": {
+    "en": "KLI"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的宽带",

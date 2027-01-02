@@ -1,7 +1,7 @@
 {
-  "name": "WaterWalk",
-  "zh": "WaterWalk",
-  "zhHant": "WaterWalk",
+  "names": {
+    "en": "WaterWalk"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

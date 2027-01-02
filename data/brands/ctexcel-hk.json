@@ -1,7 +1,9 @@
 {
-  "name": "China Telecom Hong Kong",
-  "zh": "中国电信香港",
-  "zhHant": "中國電信香港",
+  "names": {
+    "en": "China Telecom Hong Kong",
+    "zh-Hans": "中国电信香港",
+    "zh-Hant": "中國電信香港"
+  },
   "owner": "china-telecom",
   "category": "lifestyle",
   "type": "telecom",

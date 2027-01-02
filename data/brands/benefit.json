@@ -1,7 +1,9 @@
 {
-  "name": "Benefit Cosmetics",
-  "zh": "贝玲妃",
-  "zhHant": "貝玲妃",
+  "names": {
+    "en": "Benefit Cosmetics",
+    "zh-Hans": "贝玲妃",
+    "zh-Hant": "貝玲妃"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "health-beauty",

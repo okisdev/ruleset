@@ -1,7 +1,7 @@
 {
-  "name": "Spencer's",
-  "zh": "Spencer's",
-  "zhHant": "Spencer's",
+  "names": {
+    "en": "Spencer's"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "美国的礼品店",

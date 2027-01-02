@@ -1,7 +1,7 @@
 {
-  "name": "VinaPhone",
-  "zh": "VinaPhone",
-  "zhHant": "VinaPhone",
+  "names": {
+    "en": "VinaPhone"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的运营商",

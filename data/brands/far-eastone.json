@@ -1,7 +1,9 @@
 {
-  "name": "FarEasTone",
-  "zh": "远传电信",
-  "zhHant": "遠傳電信",
+  "names": {
+    "en": "FarEasTone",
+    "zh-Hans": "远传电信",
+    "zh-Hant": "遠傳電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Cineworld",
-  "zh": "Cineworld",
-  "zhHant": "Cineworld",
+  "names": {
+    "en": "Cineworld"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "英国的影院",

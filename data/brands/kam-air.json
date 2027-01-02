@@ -1,7 +1,9 @@
 {
-  "name": "Kam Air",
-  "zh": "卡姆航空",
-  "zhHant": "卡姆航空",
+  "names": {
+    "en": "Kam Air",
+    "zh-Hans": "卡姆航空",
+    "zh-Hant": "卡姆航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿富汗的航空公司",

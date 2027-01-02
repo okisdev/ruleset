@@ -1,7 +1,7 @@
 {
-  "name": "Bolignet-Aarhus",
-  "zh": "Bolignet-Aarhus",
-  "zhHant": "Bolignet-Aarhus",
+  "names": {
+    "en": "Bolignet-Aarhus"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

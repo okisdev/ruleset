@@ -1,7 +1,9 @@
 {
-  "name": "China Merchants Property",
-  "zh": "招商积余",
-  "zhHant": "招商積餘",
+  "names": {
+    "en": "China Merchants Property",
+    "zh-Hans": "招商积余",
+    "zh-Hant": "招商積餘"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业",

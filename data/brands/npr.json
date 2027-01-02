@@ -1,7 +1,9 @@
 {
-  "name": "NPR",
-  "zh": "美国国家公共电台",
-  "zhHant": "美國國家公共電台",
+  "names": {
+    "en": "NPR",
+    "zh-Hans": "美国国家公共电台",
+    "zh-Hant": "美國國家公共電台"
+  },
   "category": "news",
   "type": "news",
   "about": "广播",

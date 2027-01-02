@@ -1,7 +1,9 @@
 {
-  "name": "Transport for London",
-  "zh": "伦敦交通局",
-  "zhHant": "倫敦交通局",
+  "names": {
+    "en": "Transport for London",
+    "zh-Hans": "伦敦交通局",
+    "zh-Hant": "倫敦交通局"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "伦敦的公交地铁",

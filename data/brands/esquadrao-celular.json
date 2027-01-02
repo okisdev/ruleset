@@ -1,7 +1,7 @@
 {
-  "name": "Esquadrão Celular",
-  "zh": "Esquadrão Celular",
-  "zhHant": "Esquadrão Celular",
+  "names": {
+    "en": "Esquadrão Celular"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

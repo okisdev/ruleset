@@ -1,7 +1,9 @@
 {
-  "name": "Echigo Tokimeki Railway",
-  "zh": "越后心动铁道",
-  "zhHant": "越後心動鐵道",
+  "names": {
+    "en": "Echigo Tokimeki Railway",
+    "zh-Hans": "越后心动铁道",
+    "zh-Hant": "越後心動鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

@@ -1,7 +1,9 @@
 {
-  "name": "Randstad",
-  "zh": "任仕达",
-  "zhHant": "任仕達",
+  "names": {
+    "en": "Randstad",
+    "zh-Hans": "任仕达",
+    "zh-Hant": "任仕達"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "猎头",

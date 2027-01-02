@@ -1,7 +1,9 @@
 {
-  "name": "Babytree",
-  "zh": "宝宝树",
-  "zhHant": "寶寶樹",
+  "names": {
+    "en": "Babytree",
+    "zh-Hans": "宝宝树",
+    "zh-Hant": "寶寶樹"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "母婴社区",

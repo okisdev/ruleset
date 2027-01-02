@@ -1,7 +1,9 @@
 {
-  "name": "Max Mara",
-  "zh": "麦丝玛拉",
-  "zhHant": "麥絲瑪拉",
+  "names": {
+    "en": "Max Mara",
+    "zh-Hans": "麦丝玛拉",
+    "zh-Hant": "麥絲瑪拉"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

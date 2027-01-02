@@ -1,7 +1,9 @@
 {
-  "name": "Keytop",
-  "zh": "科拓停车",
-  "zhHant": "科拓停車",
+  "names": {
+    "en": "Keytop",
+    "zh-Hans": "科拓停车",
+    "zh-Hant": "科拓停車"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "停车系统",

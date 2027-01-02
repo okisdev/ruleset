@@ -1,7 +1,9 @@
 {
-  "name": "Comium Gambia",
-  "zh": "Comium 冈比亚",
-  "zhHant": "Comium 岡比亞",
+  "names": {
+    "en": "Comium Gambia",
+    "zh-Hans": "Comium 冈比亚",
+    "zh-Hant": "Comium 岡比亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "冈比亚的运营商",

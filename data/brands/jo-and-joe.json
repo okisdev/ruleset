@@ -1,7 +1,7 @@
 {
-  "name": "JO&JOE",
-  "zh": "JO&JOE",
-  "zhHant": "JO&JOE",
+  "names": {
+    "en": "JO&JOE"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

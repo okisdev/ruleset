@@ -1,7 +1,9 @@
 {
-  "name": "NARS",
-  "zh": "娜斯",
-  "zhHant": "娜斯",
+  "names": {
+    "en": "NARS",
+    "zh-Hans": "娜斯",
+    "zh-Hant": "娜斯"
+  },
   "owner": "shiseido",
   "category": "shopping",
   "type": "health-beauty",

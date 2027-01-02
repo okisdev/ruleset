@@ -1,7 +1,7 @@
 {
-  "name": "Z Air",
-  "zh": "Z Air",
-  "zhHant": "Z Air",
+  "names": {
+    "en": "Z Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "库拉索的航空公司",

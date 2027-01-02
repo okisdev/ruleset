@@ -1,7 +1,7 @@
 {
-  "name": "Guess",
-  "zh": "Guess",
-  "zhHant": "Guess",
+  "names": {
+    "en": "Guess"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

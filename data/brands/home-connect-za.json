@@ -1,7 +1,7 @@
 {
-  "name": "Home-Connect",
-  "zh": "Home-Connect",
-  "zhHant": "Home-Connect",
+  "names": {
+    "en": "Home-Connect"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

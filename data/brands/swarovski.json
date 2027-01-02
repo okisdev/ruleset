@@ -1,7 +1,9 @@
 {
-  "name": "Swarovski",
-  "zh": "施华洛世奇",
-  "zhHant": "施華洛世奇",
+  "names": {
+    "en": "Swarovski",
+    "zh-Hans": "施华洛世奇",
+    "zh-Hant": "施華洛世奇"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "水晶饰品",

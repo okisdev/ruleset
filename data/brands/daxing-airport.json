@@ -1,7 +1,9 @@
 {
-  "name": "Beijing Daxing International Airport",
-  "zh": "北京大兴国际机场",
-  "zhHant": "北京大興國際機場",
+  "names": {
+    "en": "Beijing Daxing International Airport",
+    "zh-Hans": "北京大兴国际机场",
+    "zh-Hant": "北京大興國際機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "机场",

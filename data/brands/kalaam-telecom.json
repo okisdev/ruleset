@@ -1,7 +1,7 @@
 {
-  "name": "Kalaam Telecom",
-  "zh": "Kalaam Telecom",
-  "zhHant": "Kalaam Telecom",
+  "names": {
+    "en": "Kalaam Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴林、科威特、沙特阿拉伯的宽带",

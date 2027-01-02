@@ -1,7 +1,7 @@
 {
-  "name": "AIS Airlines",
-  "zh": "AIS Airlines",
-  "zhHant": "AIS Airlines",
+  "names": {
+    "en": "AIS Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "荷兰的航空公司",

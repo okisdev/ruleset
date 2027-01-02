@@ -1,7 +1,7 @@
 {
-  "name": "BritBox",
-  "zh": "BritBox",
-  "zhHant": "BritBox",
+  "names": {
+    "en": "BritBox"
+  },
   "category": "video",
   "type": "streaming",
   "about": "英剧",

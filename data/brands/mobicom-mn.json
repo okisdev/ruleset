@@ -1,7 +1,9 @@
 {
-  "name": "MobiCom Mongolia",
-  "zh": "MobiCom 蒙古",
-  "zhHant": "MobiCom 蒙古",
+  "names": {
+    "en": "MobiCom Mongolia",
+    "zh-Hans": "MobiCom 蒙古",
+    "zh-Hant": "MobiCom 蒙古"
+  },
   "owner": "kddi",
   "category": "lifestyle",
   "type": "telecom",

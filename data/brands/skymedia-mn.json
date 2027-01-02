@@ -1,7 +1,9 @@
 {
-  "name": "Skymedia Mongolia",
-  "zh": "Skymedia 蒙古",
-  "zhHant": "Skymedia 蒙古",
+  "names": {
+    "en": "Skymedia Mongolia",
+    "zh-Hans": "Skymedia 蒙古",
+    "zh-Hant": "Skymedia 蒙古"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "蒙古的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Match.com",
-  "zh": "Match.com",
-  "zhHant": "Match.com",
+  "names": {
+    "en": "Match.com"
+  },
   "owner": "match-group",
   "category": "social",
   "type": "dating",

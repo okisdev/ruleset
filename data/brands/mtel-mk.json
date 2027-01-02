@@ -1,7 +1,9 @@
 {
-  "name": "MTEL North Macedonia",
-  "zh": "MTEL 北马其顿",
-  "zhHant": "MTEL 北馬其頓",
+  "names": {
+    "en": "MTEL North Macedonia",
+    "zh-Hans": "MTEL 北马其顿",
+    "zh-Hant": "MTEL 北馬其頓"
+  },
   "owner": "telekom-srbija",
   "category": "lifestyle",
   "type": "telecom",

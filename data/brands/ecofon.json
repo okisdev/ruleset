@@ -1,7 +1,7 @@
 {
-  "name": "Ecofon",
-  "zh": "Ecofon",
-  "zhHant": "Ecofon",
+  "names": {
+    "en": "Ecofon"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的宽带",

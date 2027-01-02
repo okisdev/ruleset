@@ -1,7 +1,9 @@
 {
-  "name": "Marina Bay Sands",
-  "zh": "滨海湾金沙",
-  "zhHant": "濱海灣金沙",
+  "names": {
+    "en": "Marina Bay Sands",
+    "zh-Hans": "滨海湾金沙",
+    "zh-Hant": "濱海灣金沙"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "新加坡的度假村",

@@ -1,7 +1,7 @@
 {
-  "name": "Yard House",
-  "zh": "Yard House",
-  "zhHant": "Yard House",
+  "names": {
+    "en": "Yard House"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的餐厅",

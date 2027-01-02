@@ -1,7 +1,7 @@
 {
-  "name": "FlightAware",
-  "zh": "FlightAware",
-  "zhHant": "FlightAware",
+  "names": {
+    "en": "FlightAware"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "航班信息",

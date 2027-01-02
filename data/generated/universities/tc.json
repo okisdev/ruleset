@@ -1,3 +1,3 @@
 {
-  "03z1phr67": {"name":"Charisma University","zh":"恩赐大学","zhHant":"恩賜大學","aliases":["CU"],"place":"Grace Bay","position":[-72.1847,21.7931],"domains":["charismauniversity.org"],"url":"https://www.charismauniversity.org/","established":2011,"links":4}
+  "03z1phr67": {"names":{"en":"Charisma University","zh-Hans":"恩赐大学","zh-Hant":"恩賜大學"},"aliases":["CU"],"place":"Grace Bay","position":[-72.1847,21.7931],"domains":["charismauniversity.org"],"url":"https://www.charismauniversity.org/","established":2011,"links":4}
 }

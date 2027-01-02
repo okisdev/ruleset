@@ -1,7 +1,9 @@
 {
-  "name": "Heybox",
-  "zh": "小黑盒",
-  "zhHant": "小黑盒",
+  "names": {
+    "en": "Heybox",
+    "zh-Hans": "小黑盒",
+    "zh-Hant": "小黑盒"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏社区",

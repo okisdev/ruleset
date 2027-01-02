@@ -1,7 +1,7 @@
 {
-  "name": "MTNL",
-  "zh": "MTNL",
-  "zhHant": "MTNL",
+  "names": {
+    "en": "MTNL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的运营商",

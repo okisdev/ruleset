@@ -1,7 +1,7 @@
 {
-  "name": "V.tal",
-  "zh": "V.tal",
-  "zhHant": "V.tal",
+  "names": {
+    "en": "V.tal"
+  },
   "owner": "vtal",
   "category": "lifestyle",
   "type": "telecom",

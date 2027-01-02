@@ -1,7 +1,9 @@
 {
-  "name": "Zhenai",
-  "zh": "珍爱网",
-  "zhHant": "珍愛網",
+  "names": {
+    "en": "Zhenai",
+    "zh-Hans": "珍爱网",
+    "zh-Hant": "珍愛網"
+  },
   "category": "social",
   "type": "dating",
   "about": "交友",

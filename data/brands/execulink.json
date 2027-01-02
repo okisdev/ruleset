@@ -1,7 +1,7 @@
 {
-  "name": "Execulink Telecom",
-  "zh": "Execulink Telecom",
-  "zhHant": "Execulink Telecom",
+  "names": {
+    "en": "Execulink Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

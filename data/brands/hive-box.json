@@ -1,7 +1,9 @@
 {
-  "name": "Hive Box",
-  "zh": "丰巢",
-  "zhHant": "豐巢",
+  "names": {
+    "en": "Hive Box",
+    "zh-Hans": "丰巢",
+    "zh-Hant": "豐巢"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递柜",

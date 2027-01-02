@@ -1,7 +1,7 @@
 {
-  "name": "Neptuno",
-  "zh": "Neptuno",
-  "zhHant": "Neptuno",
+  "names": {
+    "en": "Neptuno"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波多黎各的宽带",

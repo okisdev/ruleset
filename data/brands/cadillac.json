@@ -1,7 +1,9 @@
 {
-  "name": "Cadillac",
-  "zh": "凯迪拉克",
-  "zhHant": "凱迪拉克",
+  "names": {
+    "en": "Cadillac",
+    "zh-Hans": "凯迪拉克",
+    "zh-Hant": "凱迪拉克"
+  },
   "owner": "general-motors",
   "category": "lifestyle",
   "type": "automaker",

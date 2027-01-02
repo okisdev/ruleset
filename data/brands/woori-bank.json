@@ -1,7 +1,9 @@
 {
-  "name": "Woori Bank",
-  "zh": "友利银行",
-  "zhHant": "友利銀行",
+  "names": {
+    "en": "Woori Bank",
+    "zh-Hans": "友利银行",
+    "zh-Hant": "友利銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "韩国的银行",

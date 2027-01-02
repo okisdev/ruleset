@@ -1,4 +1,4 @@
-import type { Names } from '../formats.ts';
+import type { Named, Names } from '../formats.ts';
 import { daySeconds } from '../transport/calendar.ts';
 import { loadSubdivisions } from '../transport/load.ts';
 import { frameOf } from '../transport/geometry.ts';
@@ -233,9 +233,7 @@ function networkFiles(
   const { manifest, versions, places, lines, timetables } = network;
   const {
     id,
-    name,
-    zh,
-    zhHant,
+    names,
     aliases,
     regions,
     timezone,
@@ -276,7 +274,7 @@ function networkFiles(
   if (network.labels) save('labels', network.labels);
   save(
     'operators',
-    network.operators.map((operator): NamedOperator => ({ ...brands.get(operator.id)!, ...operator })),
+    network.operators.map((operator): NamedOperator => ({ names: brands.get(operator.id)!, ...operator })),
   );
   if (services.length) save('services', services);
   if (infrastructure.length) save('infrastructure', infrastructure);
@@ -328,9 +326,7 @@ function networkFiles(
   };
   return {
     id,
-    name,
-    zh,
-    zhHant,
+    names,
     ...(aliases ? { aliases } : {}),
     regions,
     timezone,
@@ -358,9 +354,9 @@ function networkFiles(
   };
 }
 
-export function transportFiles(networks: Stored[], brands: (Names & { id: string })[], around: Around) {
+export function transportFiles(networks: Stored[], brands: (Named & { id: string })[], around: Around) {
   const files = new Map<string, string>();
-  const named = new Map(brands.map(({ id, name, zh, zhHant }) => [id, { name, zh, zhHant }]));
+  const named = new Map(brands.map(({ id, names }) => [id, names]));
   const entries = networks.map((network) => networkFiles(network, named, around, files));
   const used = new Set(networks.flatMap(({ places }) => places.flatMap(({ subdivision }) => subdivision ?? [])));
   const subdivisions = Object.fromEntries(Object.entries(loadSubdivisions()).filter(([id]) => used.has(id)));

@@ -1,7 +1,7 @@
 {
-  "name": "Trulia",
-  "zh": "Trulia",
-  "zhHant": "Trulia",
+  "names": {
+    "en": "Trulia"
+  },
   "owner": "zillow-group",
   "category": "lifestyle",
   "type": "real-estate",

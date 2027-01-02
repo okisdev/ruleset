@@ -1,7 +1,9 @@
 {
-  "name": "General Mills",
-  "zh": "通用磨坊",
-  "zhHant": "通用磨坊",
+  "names": {
+    "en": "General Mills",
+    "zh-Hans": "通用磨坊",
+    "zh-Hant": "通用磨坊"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "食品",

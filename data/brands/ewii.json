@@ -1,7 +1,7 @@
 {
-  "name": "EWII",
-  "zh": "EWII",
-  "zhHant": "EWII",
+  "names": {
+    "en": "EWII"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

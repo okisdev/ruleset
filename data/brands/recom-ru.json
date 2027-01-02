@@ -1,7 +1,9 @@
 {
-  "name": "Recom Russia",
-  "zh": "Recom 俄罗斯",
-  "zhHant": "Recom 俄羅斯",
+  "names": {
+    "en": "Recom Russia",
+    "zh-Hans": "Recom 俄罗斯",
+    "zh-Hant": "Recom 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

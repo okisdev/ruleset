@@ -1,7 +1,7 @@
 {
-  "name": "Synthesia",
-  "zh": "Synthesia",
-  "zhHant": "Synthesia",
+  "names": {
+    "en": "Synthesia"
+  },
   "category": "ai",
   "type": "ai",
   "about": "数字人",

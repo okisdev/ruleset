@@ -1,7 +1,9 @@
 {
-  "name": "TEPCO",
-  "zh": "东京电力",
-  "zhHant": "東京電力",
+  "names": {
+    "en": "TEPCO",
+    "zh-Hans": "东京电力",
+    "zh-Hant": "東京電力"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "日本的电力",

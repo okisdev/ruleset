@@ -1,7 +1,7 @@
 {
-  "name": "emart24",
-  "zh": "emart24",
-  "zhHant": "emart24",
+  "names": {
+    "en": "emart24"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "韩国的连锁便利店",

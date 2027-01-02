@@ -1,7 +1,9 @@
 {
-  "name": "Xiao Nan Guo",
-  "zh": "小南国",
-  "zhHant": "小南國",
+  "names": {
+    "en": "Xiao Nan Guo",
+    "zh-Hans": "小南国",
+    "zh-Hant": "小南國"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "上海菜",

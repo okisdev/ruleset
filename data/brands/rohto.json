@@ -1,7 +1,9 @@
 {
-  "name": "Rohto",
-  "zh": "乐敦",
-  "zhHant": "樂敦",
+  "names": {
+    "en": "Rohto",
+    "zh-Hans": "乐敦",
+    "zh-Hant": "樂敦"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "肌研与眼药水",

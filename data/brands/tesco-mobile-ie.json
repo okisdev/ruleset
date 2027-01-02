@@ -1,7 +1,9 @@
 {
-  "name": "Tesco Mobile Ireland",
-  "zh": "Tesco Mobile 爱尔兰",
-  "zhHant": "Tesco Mobile 愛爾蘭",
+  "names": {
+    "en": "Tesco Mobile Ireland",
+    "zh-Hans": "Tesco Mobile 爱尔兰",
+    "zh-Hant": "Tesco Mobile 愛爾蘭"
+  },
   "owner": "tesco",
   "category": "lifestyle",
   "type": "telecom",

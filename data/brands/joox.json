@@ -1,7 +1,7 @@
 {
-  "name": "JOOX",
-  "zh": "JOOX",
-  "zhHant": "JOOX",
+  "names": {
+    "en": "JOOX"
+  },
   "owner": "tencent",
   "category": "music",
   "type": "streaming",

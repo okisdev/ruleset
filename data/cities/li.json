@@ -1,3 +1,3 @@
 {
-  "vaduz": {"name":"Vaduz","zh":"瓦都兹","zhHant":"華杜茲","subdivision":"11","position":[9.5167,47.1337],"timezone":"Europe/Vaduz","population":36000,"wikidata":"Q1844"}
+  "vaduz": {"names":{"en":"Vaduz","zh-Hans":"瓦都兹","zh-Hant":"華杜茲"},"subdivision":"11","position":[9.5167,47.1337],"timezone":"Europe/Vaduz","population":36000,"wikidata":"Q1844"}
 }

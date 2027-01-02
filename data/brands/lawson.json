@@ -1,7 +1,9 @@
 {
-  "name": "Lawson",
-  "zh": "罗森",
-  "zhHant": "羅森",
+  "names": {
+    "en": "Lawson",
+    "zh-Hans": "罗森",
+    "zh-Hant": "羅森"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "日系连锁便利店",

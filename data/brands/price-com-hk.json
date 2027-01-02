@@ -1,7 +1,9 @@
 {
-  "name": "Price.com.hk",
-  "zh": "香港格价网",
-  "zhHant": "香港格價網",
+  "names": {
+    "en": "Price.com.hk",
+    "zh-Hans": "香港格价网",
+    "zh-Hant": "香港格價網"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "香港的比价",

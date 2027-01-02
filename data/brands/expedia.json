@@ -1,7 +1,9 @@
 {
-  "name": "Expedia",
-  "zh": "亿客行",
-  "zhHant": "智遊網",
+  "names": {
+    "en": "Expedia",
+    "zh-Hans": "亿客行",
+    "zh-Hant": "智遊網"
+  },
   "owner": "expedia-group",
   "category": "lifestyle",
   "type": "travel",

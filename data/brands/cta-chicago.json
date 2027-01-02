@@ -1,7 +1,7 @@
 {
-  "name": "CTA",
-  "zh": "CTA",
-  "zhHant": "CTA",
+  "names": {
+    "en": "CTA"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "芝加哥的公交地铁",

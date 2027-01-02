@@ -1,7 +1,9 @@
 {
-  "name": "Uber",
-  "zh": "优步",
-  "zhHant": "優步",
+  "names": {
+    "en": "Uber",
+    "zh-Hans": "优步",
+    "zh-Hant": "優步"
+  },
   "owner": "uber",
   "category": "lifestyle",
   "type": "ride-hailing",

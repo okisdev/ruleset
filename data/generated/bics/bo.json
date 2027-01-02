@@ -1,10 +1,10 @@
 {
-  "BANIBOLX": {"name":"Banco Bisa S.A.","lei":"959800P47TRHU02BCG38"},
-  "BCEBBOLP": {"name":"Banco Central De Bolivia","lei":"549300JP3R5ZCN3Y0W95"},
-  "BCPLBOLX": {"name":"BANCO DE CREDITO DE BOLIVIA S.A.","lei":"549300WPOGGC3U5MLF87"},
-  "BNBOBOLX": {"name":"Banco Nacional de Bolivia S.A.","lei":"2549001ZVMA0RHLTU649"},
-  "BOEOBO22": {"name":"BANCO ECONOMICO S.A.","lei":"984500E6N10CBF80LE25"},
-  "GNDRBO22": {"name":"BANCO GANADERO S.A. \"BANGASA\"","lei":"254900M01PH5W0D8OK92"},
-  "MERBBOLX": {"name":"BANCO MERCANTIL SANTA CRUZ S.A.","lei":"25490010IISQ8WULOA05"},
-  "NACNBOLP": {"name":"BANCO DE LA NACION ARGENTINA","lei":"549300CN35YG4W2KM746"}
+  "BANIBOLX": {"names":{"en":"Banco Bisa S.A."},"lei":"959800P47TRHU02BCG38"},
+  "BCEBBOLP": {"names":{"en":"Banco Central De Bolivia"},"lei":"549300JP3R5ZCN3Y0W95"},
+  "BCPLBOLX": {"names":{"en":"BANCO DE CREDITO DE BOLIVIA S.A."},"lei":"549300WPOGGC3U5MLF87"},
+  "BNBOBOLX": {"names":{"en":"Banco Nacional de Bolivia S.A."},"lei":"2549001ZVMA0RHLTU649"},
+  "BOEOBO22": {"names":{"en":"BANCO ECONOMICO S.A."},"lei":"984500E6N10CBF80LE25"},
+  "GNDRBO22": {"names":{"en":"BANCO GANADERO S.A. \"BANGASA\""},"lei":"254900M01PH5W0D8OK92"},
+  "MERBBOLX": {"names":{"en":"BANCO MERCANTIL SANTA CRUZ S.A."},"lei":"25490010IISQ8WULOA05"},
+  "NACNBOLP": {"names":{"en":"BANCO DE LA NACION ARGENTINA"},"lei":"549300CN35YG4W2KM746"}
 }

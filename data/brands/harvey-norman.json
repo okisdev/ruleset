@@ -1,7 +1,7 @@
 {
-  "name": "Harvey Norman",
-  "zh": "Harvey Norman",
-  "zhHant": "Harvey Norman",
+  "names": {
+    "en": "Harvey Norman"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "澳大利亚的家电家具",

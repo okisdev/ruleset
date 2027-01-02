@@ -1,7 +1,9 @@
 {
-  "name": "La Quinta",
-  "zh": "拉昆塔酒店",
-  "zhHant": "拉昆塔酒店",
+  "names": {
+    "en": "La Quinta",
+    "zh-Hans": "拉昆塔酒店",
+    "zh-Hant": "拉昆塔酒店"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

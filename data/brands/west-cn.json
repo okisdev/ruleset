@@ -1,7 +1,9 @@
 {
-  "name": "West.cn",
-  "zh": "西部数码",
-  "zhHant": "西部數碼",
+  "names": {
+    "en": "West.cn",
+    "zh-Hans": "西部数码",
+    "zh-Hant": "西部數碼"
+  },
   "category": "cloud",
   "type": "software",
   "about": "域名与主机",

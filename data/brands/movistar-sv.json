@@ -1,7 +1,9 @@
 {
-  "name": "Movistar El Salvador",
-  "zh": "Movistar 萨尔瓦多",
-  "zhHant": "Movistar 薩爾瓦多",
+  "names": {
+    "en": "Movistar El Salvador",
+    "zh-Hans": "Movistar 萨尔瓦多",
+    "zh-Hant": "Movistar 薩爾瓦多"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "萨尔瓦多的运营商",

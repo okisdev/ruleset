@@ -1,7 +1,9 @@
 {
-  "name": "Chow Sang Sang",
-  "zh": "周生生",
-  "zhHant": "周生生",
+  "names": {
+    "en": "Chow Sang Sang",
+    "zh-Hans": "周生生",
+    "zh-Hant": "周生生"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "珠宝和黄金",

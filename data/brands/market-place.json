@@ -1,7 +1,7 @@
 {
-  "name": "Market Place",
-  "zh": "Market Place",
-  "zhHant": "Market Place",
+  "names": {
+    "en": "Market Place"
+  },
   "owner": "dfi-retail",
   "category": "shopping",
   "type": "supermarket",

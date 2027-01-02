@@ -1,7 +1,7 @@
 {
-  "name": "Rocket Mobile",
-  "zh": "Rocket Mobile",
-  "zhHant": "Rocket Mobile",
+  "names": {
+    "en": "Rocket Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的虚拟运营商",

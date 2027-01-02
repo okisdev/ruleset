@@ -1,7 +1,9 @@
 {
-  "name": "Erke",
-  "zh": "鸿星尔克",
-  "zhHant": "鴻星爾克",
+  "names": {
+    "en": "Erke",
+    "zh-Hans": "鸿星尔克",
+    "zh-Hant": "鴻星爾克"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋",

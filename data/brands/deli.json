@@ -1,7 +1,9 @@
 {
-  "name": "Deli",
-  "zh": "得力",
-  "zhHant": "得力",
+  "names": {
+    "en": "Deli",
+    "zh-Hans": "得力",
+    "zh-Hant": "得力"
+  },
   "category": "shopping",
   "type": "books",
   "about": "文具",

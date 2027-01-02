@@ -1,7 +1,7 @@
 {
-  "name": "Ubuntu",
-  "zh": "Ubuntu",
-  "zhHant": "Ubuntu",
+  "names": {
+    "en": "Ubuntu"
+  },
   "category": "developer",
   "type": "software",
   "about": "Linux系统",

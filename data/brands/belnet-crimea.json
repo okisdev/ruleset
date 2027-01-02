@@ -1,7 +1,7 @@
 {
-  "name": "BelNet Crimea",
-  "zh": "BelNet Crimea",
-  "zhHant": "BelNet Crimea",
+  "names": {
+    "en": "BelNet Crimea"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Orange Caraïbe",
-  "zh": "Orange Caraïbe",
-  "zhHant": "Orange Caraïbe",
+  "names": {
+    "en": "Orange Caraïbe"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

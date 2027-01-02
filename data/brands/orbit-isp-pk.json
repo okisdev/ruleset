@@ -1,7 +1,9 @@
 {
-  "name": "Orbit Internet Pakistan",
-  "zh": "Orbit Internet 巴基斯坦",
-  "zhHant": "Orbit Internet 巴基斯坦",
+  "names": {
+    "en": "Orbit Internet Pakistan",
+    "zh-Hans": "Orbit Internet 巴基斯坦",
+    "zh-Hant": "Orbit Internet 巴基斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Nepal Airlines",
-  "zh": "尼泊尔航空",
-  "zhHant": "尼泊爾航空",
+  "names": {
+    "en": "Nepal Airlines",
+    "zh-Hans": "尼泊尔航空",
+    "zh-Hant": "尼泊爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "尼泊尔的航空公司",

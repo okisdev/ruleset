@@ -1,7 +1,7 @@
 {
-  "name": "Fly Khiva",
-  "zh": "Fly Khiva",
-  "zhHant": "Fly Khiva",
+  "names": {
+    "en": "Fly Khiva"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌兹别克斯坦的航空公司",

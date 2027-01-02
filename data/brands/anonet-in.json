@@ -1,7 +1,7 @@
 {
-  "name": "Anonet",
-  "zh": "Anonet",
-  "zhHant": "Anonet",
+  "names": {
+    "en": "Anonet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

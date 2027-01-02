@@ -1,7 +1,7 @@
 {
-  "name": "Lemon Squeezy",
-  "zh": "Lemon Squeezy",
-  "zhHant": "Lemon Squeezy",
+  "names": {
+    "en": "Lemon Squeezy"
+  },
   "category": "productivity",
   "type": "software",
   "about": "软件的代收款方",

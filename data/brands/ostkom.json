@@ -1,7 +1,7 @@
 {
-  "name": "Ostkom",
-  "zh": "Ostkom",
-  "zhHant": "Ostkom",
+  "names": {
+    "en": "Ostkom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "拉脱维亚的宽带",

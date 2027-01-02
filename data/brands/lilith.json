@@ -1,7 +1,9 @@
 {
-  "name": "Lilith Games",
-  "zh": "莉莉丝",
-  "zhHant": "莉莉絲",
+  "names": {
+    "en": "Lilith Games",
+    "zh-Hans": "莉莉丝",
+    "zh-Hant": "莉莉絲"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏",

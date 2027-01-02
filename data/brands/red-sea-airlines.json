@@ -1,7 +1,7 @@
 {
-  "name": "Red Sea Airlines",
-  "zh": "Red Sea Airlines",
-  "zhHant": "Red Sea Airlines",
+  "names": {
+    "en": "Red Sea Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "埃及的航空公司",

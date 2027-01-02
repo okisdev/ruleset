@@ -1,7 +1,9 @@
 {
-  "name": "Dongyi Risheng",
-  "zh": "东易日盛",
-  "zhHant": "東易日盛",
+  "names": {
+    "en": "Dongyi Risheng",
+    "zh-Hans": "东易日盛",
+    "zh-Hant": "東易日盛"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "装修公司",

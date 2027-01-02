@@ -1,7 +1,9 @@
 {
-  "name": "Zeekr",
-  "zh": "极氪",
-  "zhHant": "極氪",
+  "names": {
+    "en": "Zeekr",
+    "zh-Hans": "极氪",
+    "zh-Hant": "極氪"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "电动车",

@@ -1,7 +1,9 @@
 {
-  "name": "IWC",
-  "zh": "万国表",
-  "zhHant": "萬國表",
+  "names": {
+    "en": "IWC",
+    "zh-Hans": "万国表",
+    "zh-Hant": "萬國表"
+  },
   "owner": "richemont",
   "category": "shopping",
   "type": "jewelry",

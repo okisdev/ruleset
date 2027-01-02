@@ -1,7 +1,7 @@
 {
-  "name": "Inmart",
-  "zh": "Inmart",
-  "zhHant": "Inmart",
+  "names": {
+    "en": "Inmart"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

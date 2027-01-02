@@ -1,7 +1,9 @@
 {
-  "name": "Tian'e Daojia",
-  "zh": "天鹅到家",
-  "zhHant": "天鵝到家",
+  "names": {
+    "en": "Tian'e Daojia",
+    "zh-Hans": "天鹅到家",
+    "zh-Hant": "天鵝到家"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "保洁和保姆",

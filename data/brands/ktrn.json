@@ -1,7 +1,7 @@
 {
-  "name": "KT Rwanda Networks",
-  "zh": "KT Rwanda Networks",
-  "zhHant": "KT Rwanda Networks",
+  "names": {
+    "en": "KT Rwanda Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "卢旺达的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "One Communications Bermuda",
-  "zh": "One Communications 百慕大",
-  "zhHant": "One Communications 百慕達",
+  "names": {
+    "en": "One Communications Bermuda",
+    "zh-Hans": "One Communications 百慕大",
+    "zh-Hant": "One Communications 百慕達"
+  },
   "owner": "atn-international",
   "category": "lifestyle",
   "type": "telecom",

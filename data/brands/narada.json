@@ -1,7 +1,9 @@
 {
-  "name": "Narada Hotels",
-  "zh": "君澜酒店",
-  "zhHant": "君瀾酒店",
+  "names": {
+    "en": "Narada Hotels",
+    "zh-Hans": "君澜酒店",
+    "zh-Hant": "君瀾酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "度假酒店",

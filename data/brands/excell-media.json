@@ -1,7 +1,7 @@
 {
-  "name": "Excell Media",
-  "zh": "Excell Media",
-  "zhHant": "Excell Media",
+  "names": {
+    "en": "Excell Media"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

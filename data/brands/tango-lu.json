@@ -1,7 +1,9 @@
 {
-  "name": "Tango Luxembourg",
-  "zh": "Tango 卢森堡",
-  "zhHant": "Tango 盧森堡",
+  "names": {
+    "en": "Tango Luxembourg",
+    "zh-Hans": "Tango 卢森堡",
+    "zh-Hant": "Tango 盧森堡"
+  },
   "owner": "proximus-group",
   "category": "lifestyle",
   "type": "telecom",

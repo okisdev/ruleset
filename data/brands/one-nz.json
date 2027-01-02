@@ -1,7 +1,7 @@
 {
-  "name": "One NZ",
-  "zh": "One NZ",
-  "zhHant": "One NZ",
+  "names": {
+    "en": "One NZ"
+  },
   "owner": "one-nz",
   "category": "lifestyle",
   "type": "telecom",

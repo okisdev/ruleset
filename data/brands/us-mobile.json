@@ -1,7 +1,7 @@
 {
-  "name": "US Mobile",
-  "zh": "US Mobile",
-  "zhHant": "US Mobile",
+  "names": {
+    "en": "US Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的手机卡",

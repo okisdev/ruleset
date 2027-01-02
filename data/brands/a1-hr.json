@@ -1,7 +1,9 @@
 {
-  "name": "A1 Croatia",
-  "zh": "A1 克罗地亚",
-  "zhHant": "A1 克羅地亞",
+  "names": {
+    "en": "A1 Croatia",
+    "zh-Hans": "A1 克罗地亚",
+    "zh-Hant": "A1 克羅地亞"
+  },
   "owner": "a1-group",
   "category": "lifestyle",
   "type": "telecom",

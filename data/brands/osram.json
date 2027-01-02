@@ -1,7 +1,9 @@
 {
-  "name": "Osram",
-  "zh": "欧司朗",
-  "zhHant": "歐司朗",
+  "names": {
+    "en": "Osram",
+    "zh-Hans": "欧司朗",
+    "zh-Hant": "歐司朗"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "照明",

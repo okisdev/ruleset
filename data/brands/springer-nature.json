@@ -1,7 +1,9 @@
 {
-  "name": "Springer Nature",
-  "zh": "施普林格·自然",
-  "zhHant": "施普林格·自然",
+  "names": {
+    "en": "Springer Nature",
+    "zh-Hans": "施普林格·自然",
+    "zh-Hant": "施普林格·自然"
+  },
   "category": "shopping",
   "type": "books",
   "about": "学术出版",

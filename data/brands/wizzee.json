@@ -1,7 +1,7 @@
 {
-  "name": "Wizzee",
-  "zh": "Wizzee",
-  "zhHant": "Wizzee",
+  "names": {
+    "en": "Wizzee"
+  },
   "owner": "digicel-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "MIAT Mongolian Airlines",
-  "zh": "蒙古民航",
-  "zhHant": "蒙古民航",
+  "names": {
+    "en": "MIAT Mongolian Airlines",
+    "zh-Hans": "蒙古民航",
+    "zh-Hant": "蒙古民航"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "蒙古的航空公司",

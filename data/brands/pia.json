@@ -1,7 +1,9 @@
 {
-  "name": "Ticket Pia",
-  "zh": "PIA",
-  "zhHant": "PIA",
+  "names": {
+    "en": "Ticket Pia",
+    "zh-Hans": "PIA",
+    "zh-Hant": "PIA"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "日本的演出票",

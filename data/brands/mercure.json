@@ -1,7 +1,9 @@
 {
-  "name": "Mercure",
-  "zh": "美居酒店",
-  "zhHant": "美居酒店",
+  "names": {
+    "en": "Mercure",
+    "zh-Hans": "美居酒店",
+    "zh-Hant": "美居酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

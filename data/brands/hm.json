@@ -1,7 +1,7 @@
 {
-  "name": "H&M",
-  "zh": "H&M",
-  "zhHant": "H&M",
+  "names": {
+    "en": "H&M"
+  },
   "owner": "hm-group",
   "category": "shopping",
   "type": "clothing",

@@ -1,5 +1,5 @@
 {
-  "klaksvik": {"name":"Klaksvík","zh":"克拉克斯维克","zhHant":"克拉克斯維克","position":[-6.539,62.2375],"timezone":"Atlantic/Faroe","population":4700,"wikidata":"Q189361"},
-  "torshavn": {"name":"Tórshavn","zh":"托尔斯港","zhHant":"托爾斯港","position":[-6.82,62.03],"timezone":"Atlantic/Faroe","population":14000,"wikidata":"Q10704"},
-  "vagar": {"name":"Vágar","zh":"沃格岛","zhHant":"沃格島","position":[-7.2667,62.0833],"timezone":"Atlantic/Faroe","wikidata":"Q207675"}
+  "klaksvik": {"names":{"en":"Klaksvík","zh-Hans":"克拉克斯维克","zh-Hant":"克拉克斯維克"},"position":[-6.539,62.2375],"timezone":"Atlantic/Faroe","population":4700,"wikidata":"Q189361"},
+  "torshavn": {"names":{"en":"Tórshavn","zh-Hans":"托尔斯港","zh-Hant":"托爾斯港"},"position":[-6.82,62.03],"timezone":"Atlantic/Faroe","population":14000,"wikidata":"Q10704"},
+  "vagar": {"names":{"en":"Vágar","zh-Hans":"沃格岛","zh-Hant":"沃格島"},"position":[-7.2667,62.0833],"timezone":"Atlantic/Faroe","wikidata":"Q207675"}
 }

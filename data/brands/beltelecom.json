@@ -1,7 +1,7 @@
 {
-  "name": "Beltelecom",
-  "zh": "Beltelecom",
-  "zhHant": "Beltelecom",
+  "names": {
+    "en": "Beltelecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "白俄罗斯的宽带",

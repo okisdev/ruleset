@@ -1,7 +1,9 @@
 {
-  "name": "Watarase Keikoku Railway",
-  "zh": "渡良濑溪谷铁道",
-  "zhHant": "渡良瀨溪谷鐵道",
+  "names": {
+    "en": "Watarase Keikoku Railway",
+    "zh-Hans": "渡良濑溪谷铁道",
+    "zh-Hant": "渡良瀨溪谷鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

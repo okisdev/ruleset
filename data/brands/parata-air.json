@@ -1,7 +1,7 @@
 {
-  "name": "Parata Air",
-  "zh": "Parata Air",
-  "zhHant": "Parata Air",
+  "names": {
+    "en": "Parata Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "韩国的航空公司",

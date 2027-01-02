@@ -1,7 +1,9 @@
 {
-  "name": "Metaso",
-  "zh": "秘塔",
-  "zhHant": "秘塔",
+  "names": {
+    "en": "Metaso",
+    "zh-Hans": "秘塔",
+    "zh-Hant": "秘塔"
+  },
   "category": "ai",
   "type": "ai",
   "about": "搜索",

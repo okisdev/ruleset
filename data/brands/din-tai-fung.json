@@ -1,7 +1,9 @@
 {
-  "name": "Din Tai Fung",
-  "zh": "鼎泰丰",
-  "zhHant": "鼎泰豐",
+  "names": {
+    "en": "Din Tai Fung",
+    "zh-Hans": "鼎泰丰",
+    "zh-Hant": "鼎泰豐"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "小笼包",

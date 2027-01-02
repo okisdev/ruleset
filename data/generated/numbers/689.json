@@ -1,14 +1,14 @@
 {
   "places": [
-    {"name":"Îles du Vent(IDV)"},
-    {"name":"Îles Sous-le-vent(ISLV)"},
-    {"name":"Polynesia"},
-    {"name":"Remote Archipelago"}
+    {"names":{"en":"Îles du Vent(IDV)"}},
+    {"names":{"en":"Îles Sous-le-vent(ISLV)"}},
+    {"names":{"en":"Polynesia"}},
+    {"names":{"en":"Remote Archipelago"}}
   ],
   "carriers": [
-    {"name":"Vini"},
-    {"name":"Viti"},
-    {"name":"Vodafone"}
+    {"names":{"en":"Vini"}},
+    {"names":{"en":"Viti"}},
+    {"names":{"en":"Vodafone"}}
   ],
   "prefixes": {
     "689404": [0,null],

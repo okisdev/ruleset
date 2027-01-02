@@ -1,7 +1,7 @@
 {
-  "name": "Iraqcell",
-  "zh": "Iraqcell",
-  "zhHant": "Iraqcell",
+  "names": {
+    "en": "Iraqcell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的宽带",

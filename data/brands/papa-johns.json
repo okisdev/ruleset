@@ -1,7 +1,9 @@
 {
-  "name": "Papa Johns",
-  "zh": "棒约翰",
-  "zhHant": "棒約翰",
+  "names": {
+    "en": "Papa Johns",
+    "zh-Hans": "棒约翰",
+    "zh-Hant": "棒約翰"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "比萨",

@@ -1,7 +1,9 @@
 {
-  "name": "Dodge",
-  "zh": "道奇",
-  "zhHant": "道奇",
+  "names": {
+    "en": "Dodge",
+    "zh-Hans": "道奇",
+    "zh-Hant": "道奇"
+  },
   "owner": "stellantis",
   "category": "lifestyle",
   "type": "automaker",

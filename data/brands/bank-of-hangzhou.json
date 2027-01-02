@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Hangzhou",
-  "zh": "杭州银行",
-  "zhHant": "杭州銀行",
+  "names": {
+    "en": "Bank of Hangzhou",
+    "zh-Hans": "杭州银行",
+    "zh-Hant": "杭州銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

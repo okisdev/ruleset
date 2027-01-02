@@ -1,7 +1,9 @@
 {
-  "name": "Virgin Mobile Colombia",
-  "zh": "Virgin Mobile 哥伦比亚",
-  "zhHant": "Virgin Mobile 哥倫比亞",
+  "names": {
+    "en": "Virgin Mobile Colombia",
+    "zh-Hans": "Virgin Mobile 哥伦比亚",
+    "zh-Hant": "Virgin Mobile 哥倫比亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "TVCABO Mozambique",
-  "zh": "TVCABO 莫桑比克",
-  "zhHant": "TVCABO 莫桑比克",
+  "names": {
+    "en": "TVCABO Mozambique",
+    "zh-Hans": "TVCABO 莫桑比克",
+    "zh-Hant": "TVCABO 莫桑比克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "莫桑比克的宽带",

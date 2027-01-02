@@ -1,7 +1,7 @@
 {
-  "name": "Algérie Télécom Satellite",
-  "zh": "Algérie Télécom Satellite",
-  "zhHant": "Algérie Télécom Satellite",
+  "names": {
+    "en": "Algérie Télécom Satellite"
+  },
   "owner": "algerie-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

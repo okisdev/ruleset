@@ -1,7 +1,9 @@
 {
-  "name": "Mitake Tozan Railway",
-  "zh": "御岳登山铁道",
-  "zhHant": "御岳登山鐵道",
+  "names": {
+    "en": "Mitake Tozan Railway",
+    "zh-Hans": "御岳登山铁道",
+    "zh-Hant": "御岳登山鐵道"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

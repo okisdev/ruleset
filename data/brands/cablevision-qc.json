@@ -1,7 +1,7 @@
 {
-  "name": "Cablevision du Nord de Québec",
-  "zh": "Cablevision du Nord de Québec",
-  "zhHant": "Cablevision du Nord de Québec",
+  "names": {
+    "en": "Cablevision du Nord de Québec"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

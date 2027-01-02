@@ -1,7 +1,7 @@
 {
-  "name": "Hulum",
-  "zh": "Hulum",
-  "zhHant": "Hulum",
+  "names": {
+    "en": "Hulum"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的宽带",

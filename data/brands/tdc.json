@@ -1,7 +1,7 @@
 {
-  "name": "TDC",
-  "zh": "TDC",
-  "zhHant": "TDC",
+  "names": {
+    "en": "TDC"
+  },
   "owner": "tdc-group",
   "category": "lifestyle",
   "type": "telecom",

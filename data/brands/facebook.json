@@ -1,7 +1,7 @@
 {
-  "name": "Facebook",
-  "zh": "Facebook",
-  "zhHant": "Facebook",
+  "names": {
+    "en": "Facebook"
+  },
   "owner": "meta",
   "category": "social",
   "type": "social",

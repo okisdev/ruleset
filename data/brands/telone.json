@@ -1,7 +1,7 @@
 {
-  "name": "TelOne",
-  "zh": "TelOne",
-  "zhHant": "TelOne",
+  "names": {
+    "en": "TelOne"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "津巴布韦的宽带",

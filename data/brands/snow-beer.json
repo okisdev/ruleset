@@ -1,7 +1,9 @@
 {
-  "name": "Snow Beer",
-  "zh": "雪花啤酒",
-  "zhHant": "雪花啤酒",
+  "names": {
+    "en": "Snow Beer",
+    "zh-Hans": "雪花啤酒",
+    "zh-Hant": "雪花啤酒"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "啤酒",

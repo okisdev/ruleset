@@ -1,7 +1,9 @@
 {
-  "name": "Fotile",
-  "zh": "方太",
-  "zhHant": "方太",
+  "names": {
+    "en": "Fotile",
+    "zh-Hans": "方太",
+    "zh-Hant": "方太"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "厨房电器",

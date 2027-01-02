@@ -1,7 +1,9 @@
 {
-  "name": "Sagawa Express",
-  "zh": "佐川急便",
-  "zhHant": "佐川急便",
+  "names": {
+    "en": "Sagawa Express",
+    "zh-Hans": "佐川急便",
+    "zh-Hant": "佐川急便"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "日本的快递",

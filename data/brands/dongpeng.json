@@ -1,7 +1,9 @@
 {
-  "name": "Dongpeng",
-  "zh": "东鹏瓷砖",
-  "zhHant": "東鵬瓷磚",
+  "names": {
+    "en": "Dongpeng",
+    "zh-Hans": "东鹏瓷砖",
+    "zh-Hant": "東鵬瓷磚"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "瓷砖",

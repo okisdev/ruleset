@@ -1,4 +1,4 @@
 {
-  "00t1xpx62": {"name":"Hôpital Kirchberg","place":"Luxembourg","position":[6.1327,49.6098],"near":true,"domains":["hkb.lu"],"url":"https://www.hkb.lu/fr/","established":2003,"links":0},
-  "03xq7w797": {"name":"Luxembourg Hospital Centre","local":"Centre Hospitalier de Luxembourg","aliases":["CHL"],"place":"Luxembourg","position":[6.1011,49.6187],"domains":["chl.lu"],"url":"https://www.chl.lu/","established":1975,"links":8}
+  "00t1xpx62": {"names":{"en":"Hôpital Kirchberg"},"place":"Luxembourg","position":[6.1327,49.6098],"near":true,"domains":["hkb.lu"],"url":"https://www.hkb.lu/fr/","established":2003,"links":0},
+  "03xq7w797": {"names":{"en":"Luxembourg Hospital Centre","fr":"Centre Hospitalier de Luxembourg"},"aliases":["CHL"],"place":"Luxembourg","position":[6.1011,49.6187],"domains":["chl.lu"],"url":"https://www.chl.lu/","established":1975,"links":8}
 }

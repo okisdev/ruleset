@@ -1,3 +1,3 @@
 {
-  "antonio-b-won-pat-international-airport": {"iata":"GUM","icao":"PGUM","type":"large","name":"Antonio B. Won Pat International Airport","zh":"安东尼奥·汪帕特国际机场","zhHant":"安東尼奧·汪帕特國際機場","city":"gu-guam","timezone":"Pacific/Guam","position":[144.7973,13.485]}
+  "antonio-b-won-pat-international-airport": {"iata":"GUM","icao":"PGUM","type":"large","names":{"en":"Antonio B. Won Pat International Airport","zh-Hans":"安东尼奥·汪帕特国际机场","zh-Hant":"安東尼奧·汪帕特國際機場"},"city":"gu-guam","timezone":"Pacific/Guam","position":[144.7973,13.485]}
 }

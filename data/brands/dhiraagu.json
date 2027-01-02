@@ -1,7 +1,7 @@
 {
-  "name": "Dhiraagu",
-  "zh": "Dhiraagu",
-  "zhHant": "Dhiraagu",
+  "names": {
+    "en": "Dhiraagu"
+  },
   "owner": "beyon",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Zayo",
-  "zh": "Zayo",
-  "zhHant": "Zayo",
+  "names": {
+    "en": "Zayo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国、加拿大的宽带",

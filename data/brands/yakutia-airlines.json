@@ -1,7 +1,9 @@
 {
-  "name": "Yakutia Airlines",
-  "zh": "雅库茨克航空",
-  "zhHant": "雅庫茨克航空",
+  "names": {
+    "en": "Yakutia Airlines",
+    "zh-Hans": "雅库茨克航空",
+    "zh-Hant": "雅庫茨克航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司",

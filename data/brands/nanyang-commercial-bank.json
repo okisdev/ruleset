@@ -1,7 +1,9 @@
 {
-  "name": "Nanyang Commercial Bank",
-  "zh": "南洋商业银行",
-  "zhHant": "南洋商業銀行",
+  "names": {
+    "en": "Nanyang Commercial Bank",
+    "zh-Hans": "南洋商业银行",
+    "zh-Hant": "南洋商業銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "Xiaomi",
-  "zh": "小米",
-  "zhHant": "小米",
+  "names": {
+    "en": "Xiaomi",
+    "zh-Hans": "小米",
+    "zh-Hant": "小米"
+  },
   "owner": "xiaomi",
   "category": "platform",
   "type": "electronics",

@@ -1,7 +1,9 @@
 {
-  "name": "LIFE Supermarket",
-  "zh": "LIFE 超市",
-  "zhHant": "LIFE 超市",
+  "names": {
+    "en": "LIFE Supermarket",
+    "zh-Hans": "LIFE 超市",
+    "zh-Hant": "LIFE 超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "日本的超市",

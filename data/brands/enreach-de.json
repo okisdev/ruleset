@@ -1,7 +1,9 @@
 {
-  "name": "Enreach Germany",
-  "zh": "Enreach 德国",
-  "zhHant": "Enreach 德國",
+  "names": {
+    "en": "Enreach Germany",
+    "zh-Hans": "Enreach 德国",
+    "zh-Hant": "Enreach 德國"
+  },
   "owner": "enreach",
   "category": "lifestyle",
   "type": "telecom",

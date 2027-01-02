@@ -1,7 +1,9 @@
 {
-  "name": "Qantas",
-  "zh": "澳洲航空",
-  "zhHant": "澳洲航空",
+  "names": {
+    "en": "Qantas",
+    "zh-Hans": "澳洲航空",
+    "zh-Hant": "澳洲航空"
+  },
   "owner": "qantas-group",
   "category": "lifestyle",
   "type": "airline",

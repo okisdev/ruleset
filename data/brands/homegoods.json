@@ -1,7 +1,7 @@
 {
-  "name": "HomeGoods",
-  "zh": "HomeGoods",
-  "zhHant": "HomeGoods",
+  "names": {
+    "en": "HomeGoods"
+  },
   "owner": "tjx",
   "category": "shopping",
   "type": "household",

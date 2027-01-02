@@ -1,7 +1,9 @@
 {
-  "name": "Movistar Venezuela",
-  "zh": "Movistar 委内瑞拉",
-  "zhHant": "Movistar 委內瑞拉",
+  "names": {
+    "en": "Movistar Venezuela",
+    "zh-Hans": "Movistar 委内瑞拉",
+    "zh-Hant": "Movistar 委內瑞拉"
+  },
   "owner": "telefonica",
   "category": "lifestyle",
   "type": "telecom",

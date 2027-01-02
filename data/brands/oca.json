@@ -1,7 +1,7 @@
 {
-  "name": "OCA",
-  "zh": "OCA",
-  "zhHant": "OCA",
+  "names": {
+    "en": "OCA"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

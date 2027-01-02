@@ -1,7 +1,9 @@
 {
-  "name": "PARKnSHOP",
-  "zh": "百佳",
-  "zhHant": "百佳",
+  "names": {
+    "en": "PARKnSHOP",
+    "zh-Hans": "百佳",
+    "zh-Hant": "百佳"
+  },
   "owner": "as-watson",
   "category": "shopping",
   "type": "supermarket",

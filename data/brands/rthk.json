@@ -1,7 +1,9 @@
 {
-  "name": "RTHK",
-  "zh": "香港电台",
-  "zhHant": "香港電台",
+  "names": {
+    "en": "RTHK",
+    "zh-Hans": "香港电台",
+    "zh-Hant": "香港電台"
+  },
   "category": "news",
   "type": "news",
   "about": "香港的公共广播",

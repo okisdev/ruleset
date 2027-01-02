@@ -1,7 +1,9 @@
 {
-  "name": "avid hotels",
-  "zh": "avid 酒店",
-  "zhHant": "avid 酒店",
+  "names": {
+    "en": "avid hotels",
+    "zh-Hans": "avid 酒店",
+    "zh-Hant": "avid 酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "Trace Mobile South Africa",
-  "zh": "Trace Mobile 南非",
-  "zhHant": "Trace Mobile 南非",
+  "names": {
+    "en": "Trace Mobile South Africa",
+    "zh-Hans": "Trace Mobile 南非",
+    "zh-Hant": "Trace Mobile 南非"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的虚拟运营商",

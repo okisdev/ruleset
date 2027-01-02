@@ -1,7 +1,7 @@
 {
-  "name": "GoDaddy",
-  "zh": "GoDaddy",
-  "zhHant": "GoDaddy",
+  "names": {
+    "en": "GoDaddy"
+  },
   "category": "cloud",
   "type": "software",
   "about": "域名",

@@ -1,7 +1,7 @@
 {
-  "name": "Currys",
-  "zh": "Currys",
-  "zhHant": "Currys",
+  "names": {
+    "en": "Currys"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "英国的家电连锁",

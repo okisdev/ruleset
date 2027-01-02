@@ -1,7 +1,9 @@
 {
-  "name": "Kempinski",
-  "zh": "凯宾斯基酒店",
-  "zhHant": "凱賓斯基酒店",
+  "names": {
+    "en": "Kempinski",
+    "zh-Hans": "凯宾斯基酒店",
+    "zh-Hant": "凱賓斯基酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "欧洲的奢华酒店",

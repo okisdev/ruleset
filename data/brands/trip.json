@@ -1,7 +1,9 @@
 {
-  "name": "Trip.com",
-  "zh": "携程",
-  "zhHant": "攜程",
+  "names": {
+    "en": "Trip.com",
+    "zh-Hans": "携程",
+    "zh-Hant": "攜程"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "机票、酒店和火车票",

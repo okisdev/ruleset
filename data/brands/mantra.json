@@ -1,7 +1,7 @@
 {
-  "name": "Mantra",
-  "zh": "Mantra",
-  "zhHant": "Mantra",
+  "names": {
+    "en": "Mantra"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

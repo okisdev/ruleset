@@ -1,7 +1,9 @@
 {
-  "name": "GlobalNet Myanmar",
-  "zh": "GlobalNet 缅甸",
-  "zhHant": "GlobalNet 緬甸",
+  "names": {
+    "en": "GlobalNet Myanmar",
+    "zh-Hans": "GlobalNet 缅甸",
+    "zh-Hant": "GlobalNet 緬甸"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的宽带",

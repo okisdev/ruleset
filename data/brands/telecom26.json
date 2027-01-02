@@ -1,7 +1,7 @@
 {
-  "name": "Telecom26",
-  "zh": "Telecom26",
-  "zhHant": "Telecom26",
+  "names": {
+    "en": "Telecom26"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

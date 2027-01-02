@@ -1,7 +1,7 @@
 {
-  "name": "EscapeNet",
-  "zh": "EscapeNet",
-  "zhHant": "EscapeNet",
+  "names": {
+    "en": "EscapeNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的宽带",

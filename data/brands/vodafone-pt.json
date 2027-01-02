@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Portugal",
-  "zh": "Vodafone 葡萄牙",
-  "zhHant": "Vodafone 葡萄牙",
+  "names": {
+    "en": "Vodafone Portugal",
+    "zh-Hans": "Vodafone 葡萄牙",
+    "zh-Hant": "Vodafone 葡萄牙"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

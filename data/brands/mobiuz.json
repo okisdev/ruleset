@@ -1,7 +1,7 @@
 {
-  "name": "Mobiuz",
-  "zh": "Mobiuz",
-  "zhHant": "Mobiuz",
+  "names": {
+    "en": "Mobiuz"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌兹别克斯坦的运营商",

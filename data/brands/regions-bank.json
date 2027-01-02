@@ -1,7 +1,7 @@
 {
-  "name": "Regions Bank",
-  "zh": "Regions Bank",
-  "zhHant": "Regions Bank",
+  "names": {
+    "en": "Regions Bank"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的银行",

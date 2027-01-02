@@ -1,7 +1,7 @@
 {
-  "name": "Myriota",
-  "zh": "Myriota",
-  "zhHant": "Myriota",
+  "names": {
+    "en": "Myriota"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的卫星通信",

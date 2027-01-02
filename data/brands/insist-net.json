@@ -1,7 +1,7 @@
 {
-  "name": "InSIST NET",
-  "zh": "InSIST NET",
-  "zhHant": "InSIST NET",
+  "names": {
+    "en": "InSIST NET"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "冈比亚的宽带",

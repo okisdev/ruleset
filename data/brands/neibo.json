@@ -1,7 +1,7 @@
 {
-  "name": "Neibo",
-  "zh": "Neibo",
-  "zhHant": "Neibo",
+  "names": {
+    "en": "Neibo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "比利时的虚拟运营商",

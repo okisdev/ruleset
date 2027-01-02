@@ -1,7 +1,7 @@
 {
-  "name": "Allegro",
-  "zh": "Allegro",
-  "zhHant": "Allegro",
+  "names": {
+    "en": "Allegro"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "波兰的网购",

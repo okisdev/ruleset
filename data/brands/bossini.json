@@ -1,7 +1,9 @@
 {
-  "name": "bossini",
-  "zh": "堡狮龙",
-  "zhHant": "堡獅龍",
+  "names": {
+    "en": "bossini",
+    "zh-Hans": "堡狮龙",
+    "zh-Hant": "堡獅龍"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "香港的服装",

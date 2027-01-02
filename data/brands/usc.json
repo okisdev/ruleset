@@ -1,7 +1,9 @@
 {
-  "name": "University of Southern California",
-  "zh": "南加州大学",
-  "zhHant": "南加州大學",
+  "names": {
+    "en": "University of Southern California",
+    "zh-Hans": "南加州大学",
+    "zh-Hant": "南加州大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

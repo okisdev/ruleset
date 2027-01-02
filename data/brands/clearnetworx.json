@@ -1,7 +1,7 @@
 {
-  "name": "Clearnetworx",
-  "zh": "Clearnetworx",
-  "zhHant": "Clearnetworx",
+  "names": {
+    "en": "Clearnetworx"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

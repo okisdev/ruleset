@@ -1,7 +1,9 @@
 {
-  "name": "Noto Railway",
-  "zh": "能登铁道",
-  "zhHant": "能登鐵道",
+  "names": {
+    "en": "Noto Railway",
+    "zh-Hans": "能登铁道",
+    "zh-Hant": "能登鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

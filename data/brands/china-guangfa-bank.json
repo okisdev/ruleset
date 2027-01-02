@@ -1,7 +1,9 @@
 {
-  "name": "China Guangfa Bank",
-  "zh": "广发银行",
-  "zhHant": "廣發銀行",
+  "names": {
+    "en": "China Guangfa Bank",
+    "zh-Hans": "广发银行",
+    "zh-Hant": "廣發銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

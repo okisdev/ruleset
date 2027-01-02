@@ -1,7 +1,9 @@
 {
-  "name": "Bank of America",
-  "zh": "美国银行",
-  "zhHant": "美國銀行",
+  "names": {
+    "en": "Bank of America",
+    "zh-Hans": "美国银行",
+    "zh-Hant": "美國銀行"
+  },
   "category": "finance",
   "type": "bank",
   "aliases": [

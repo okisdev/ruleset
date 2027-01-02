@@ -1,7 +1,9 @@
 {
-  "name": "Vega Telecom Ukraine",
-  "zh": "Vega Telecom 乌克兰",
-  "zhHant": "Vega Telecom 烏克蘭",
+  "names": {
+    "en": "Vega Telecom Ukraine",
+    "zh-Hans": "Vega Telecom 乌克兰",
+    "zh-Hant": "Vega Telecom 烏克蘭"
+  },
   "owner": "neqsol",
   "category": "lifestyle",
   "type": "telecom",

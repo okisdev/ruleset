@@ -1,7 +1,7 @@
 {
-  "name": "FlyMe",
-  "zh": "FlyMe",
-  "zhHant": "FlyMe",
+  "names": {
+    "en": "FlyMe"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马尔代夫的航空公司",

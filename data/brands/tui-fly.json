@@ -1,7 +1,9 @@
 {
-  "name": "TUI fly",
-  "zh": "TUI fly 德国",
-  "zhHant": "TUI fly 德國",
+  "names": {
+    "en": "TUI fly",
+    "zh-Hans": "TUI fly 德国",
+    "zh-Hant": "TUI fly 德國"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "德国的航空公司",

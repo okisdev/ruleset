@@ -1,7 +1,9 @@
 {
-  "name": "Cable Color Guatemala",
-  "zh": "Cable Color 危地马拉",
-  "zhHant": "Cable Color 危地馬拉",
+  "names": {
+    "en": "Cable Color Guatemala",
+    "zh-Hans": "Cable Color 危地马拉",
+    "zh-Hant": "Cable Color 危地馬拉"
+  },
   "owner": "cable-color",
   "category": "lifestyle",
   "type": "telecom",

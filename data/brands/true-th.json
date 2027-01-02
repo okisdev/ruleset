@@ -1,7 +1,9 @@
 {
-  "name": "True Thailand",
-  "zh": "True 泰国",
-  "zhHant": "True 泰國",
+  "names": {
+    "en": "True Thailand",
+    "zh-Hans": "True 泰国",
+    "zh-Hant": "True 泰國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "泰国的运营商",

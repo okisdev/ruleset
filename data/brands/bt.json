@@ -1,7 +1,9 @@
 {
-  "name": "BT",
-  "zh": "英国电信",
-  "zhHant": "英國電信",
+  "names": {
+    "en": "BT",
+    "zh-Hans": "英国电信",
+    "zh-Hant": "英國電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的运营商",

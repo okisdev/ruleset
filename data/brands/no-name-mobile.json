@@ -1,7 +1,7 @@
 {
-  "name": "No Name Mobile",
-  "zh": "No Name Mobile",
-  "zhHant": "No Name Mobile",
+  "names": {
+    "en": "No Name Mobile"
+  },
   "owner": "loblaw",
   "category": "lifestyle",
   "type": "telecom",

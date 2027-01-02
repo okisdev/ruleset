@@ -1,7 +1,7 @@
 {
-  "name": "Proflight Zambia",
-  "zh": "Proflight Zambia",
-  "zhHant": "Proflight Zambia",
+  "names": {
+    "en": "Proflight Zambia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "赞比亚的航空公司",

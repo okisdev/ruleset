@@ -1,6 +1,6 @@
 {
-  "al-khalil": {"name":"Al Khalil","zh":"希伯仑","zhHant":"希伯侖","subdivision":"WBK","position":[35.0956,31.5406],"timezone":"Asia/Gaza","population":280000,"wikidata":"Q168225"},
-  "gaza-city": {"name":"Gaza City","zh":"加萨","zhHant":"加薩","subdivision":"GZZ","position":[34.445,31.53],"timezone":"Asia/Gaza","population":510000,"wikidata":"Q47492"},
-  "nablus": {"name":"Nablus","zh":"纳布卢斯","zhHant":"納布盧斯","subdivision":"WBK","position":[35.2544,32.2215],"timezone":"Asia/Gaza","population":220000,"wikidata":"Q214178"},
-  "ramallah": {"name":"Ramallah","zh":"拉姆安拉","zhHant":"拉姆安拉","subdivision":"WBK","position":[35.2062,31.9029],"timezone":"Asia/Gaza","population":25000,"wikidata":"Q158119"}
+  "al-khalil": {"names":{"en":"Al Khalil","zh-Hans":"希伯仑","zh-Hant":"希伯侖"},"subdivision":"WBK","position":[35.0956,31.5406],"timezone":"Asia/Gaza","population":280000,"wikidata":"Q168225"},
+  "gaza-city": {"names":{"en":"Gaza City","zh-Hans":"加萨","zh-Hant":"加薩"},"subdivision":"GZZ","position":[34.445,31.53],"timezone":"Asia/Gaza","population":510000,"wikidata":"Q47492"},
+  "nablus": {"names":{"en":"Nablus","zh-Hans":"纳布卢斯","zh-Hant":"納布盧斯"},"subdivision":"WBK","position":[35.2544,32.2215],"timezone":"Asia/Gaza","population":220000,"wikidata":"Q214178"},
+  "ramallah": {"names":{"en":"Ramallah","zh-Hans":"拉姆安拉","zh-Hant":"拉姆安拉"},"subdivision":"WBK","position":[35.2062,31.9029],"timezone":"Asia/Gaza","population":25000,"wikidata":"Q158119"}
 }

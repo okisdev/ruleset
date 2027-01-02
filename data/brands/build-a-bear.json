@@ -1,7 +1,7 @@
 {
-  "name": "Build-A-Bear",
-  "zh": "Build-A-Bear",
-  "zhHant": "Build-A-Bear",
+  "names": {
+    "en": "Build-A-Bear"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "玩具熊",

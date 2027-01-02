@@ -1,7 +1,9 @@
 {
-  "name": "Wagas",
-  "zh": "沃歌斯",
-  "zhHant": "沃歌斯",
+  "names": {
+    "en": "Wagas",
+    "zh-Hans": "沃歌斯",
+    "zh-Hant": "沃歌斯"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "轻食",

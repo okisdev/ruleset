@@ -1,7 +1,7 @@
 {
-  "name": "Turkmentelecom",
-  "zh": "Turkmentelecom",
-  "zhHant": "Turkmentelecom",
+  "names": {
+    "en": "Turkmentelecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土库曼斯坦的宽带",

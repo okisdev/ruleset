@@ -1,7 +1,9 @@
 {
-  "name": "Clinique",
-  "zh": "倩碧",
-  "zhHant": "倩碧",
+  "names": {
+    "en": "Clinique",
+    "zh-Hans": "倩碧",
+    "zh-Hant": "倩碧"
+  },
   "owner": "estee-lauder-companies",
   "category": "shopping",
   "type": "health-beauty",

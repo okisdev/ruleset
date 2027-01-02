@@ -1,7 +1,9 @@
 {
-  "name": "China Satcom",
-  "zh": "中国卫通",
-  "zhHant": "中國衛通",
+  "names": {
+    "en": "China Satcom",
+    "zh-Hans": "中国卫通",
+    "zh-Hant": "中國衛通"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的卫星通信",

@@ -1,7 +1,7 @@
 {
-  "name": "Beyond Meat",
-  "zh": "Beyond Meat",
-  "zhHant": "Beyond Meat",
+  "names": {
+    "en": "Beyond Meat"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "植物肉",

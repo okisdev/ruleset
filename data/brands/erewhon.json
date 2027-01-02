@@ -1,7 +1,7 @@
 {
-  "name": "Erewhon",
-  "zh": "Erewhon",
-  "zhHant": "Erewhon",
+  "names": {
+    "en": "Erewhon"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "洛杉矶的有机超市",

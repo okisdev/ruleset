@@ -1,7 +1,7 @@
 {
-  "name": "Excitel",
-  "zh": "Excitel",
-  "zhHant": "Excitel",
+  "names": {
+    "en": "Excitel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

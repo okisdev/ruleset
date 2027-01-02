@@ -1,4 +1,4 @@
 {
-  "00hwt9s33": {"name":"St Francis’ Hospital","place":"Chipata","position":[32.65,-13.6333],"near":true,"domains":["saintfrancishospital.net"],"url":"https://www.saintfrancishospital.net/","links":0},
-  "03zn9xk79": {"name":"University Teaching Hospital","aliases":["UTH"],"place":"Lusaka","position":[28.3137,-15.4321],"domains":["uth.gov.zm"],"url":"https://www.uth.gov.zm/","established":1974,"links":6}
+  "00hwt9s33": {"names":{"en":"St Francis’ Hospital"},"place":"Chipata","position":[32.65,-13.6333],"near":true,"domains":["saintfrancishospital.net"],"url":"https://www.saintfrancishospital.net/","links":0},
+  "03zn9xk79": {"names":{"en":"University Teaching Hospital"},"aliases":["UTH"],"place":"Lusaka","position":[28.3137,-15.4321],"domains":["uth.gov.zm"],"url":"https://www.uth.gov.zm/","established":1974,"links":6}
 }

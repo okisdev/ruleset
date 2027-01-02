@@ -1,7 +1,9 @@
 {
-  "name": "Blueline Madagascar",
-  "zh": "Blueline 马达加斯加",
-  "zhHant": "Blueline 馬達加斯加",
+  "names": {
+    "en": "Blueline Madagascar",
+    "zh-Hans": "Blueline 马达加斯加",
+    "zh-Hant": "Blueline 馬達加斯加"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马达加斯加的运营商",

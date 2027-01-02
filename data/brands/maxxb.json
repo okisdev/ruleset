@@ -1,7 +1,7 @@
 {
-  "name": "MaxxB Fiber Internet",
-  "zh": "MaxxB Fiber Internet",
-  "zhHant": "MaxxB Fiber Internet",
+  "names": {
+    "en": "MaxxB Fiber Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的宽带",

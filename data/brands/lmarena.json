@@ -1,7 +1,7 @@
 {
-  "name": "LMArena",
-  "zh": "LMArena",
-  "zhHant": "LMArena",
+  "names": {
+    "en": "LMArena"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

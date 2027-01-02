@@ -1,7 +1,9 @@
 {
-  "name": "C&S Paper",
-  "zh": "中顺洁柔",
-  "zhHant": "中順潔柔",
+  "names": {
+    "en": "C&S Paper",
+    "zh-Hans": "中顺洁柔",
+    "zh-Hant": "中順潔柔"
+  },
   "category": "shopping",
   "type": "household",
   "about": "纸巾",

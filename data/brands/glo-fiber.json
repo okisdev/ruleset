@@ -1,7 +1,7 @@
 {
-  "name": "Glo Fiber",
-  "zh": "Glo Fiber",
-  "zhHant": "Glo Fiber",
+  "names": {
+    "en": "Glo Fiber"
+  },
   "owner": "shentel",
   "category": "lifestyle",
   "type": "telecom",

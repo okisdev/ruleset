@@ -1,7 +1,7 @@
 {
-  "name": "Hathway",
-  "zh": "Hathway",
-  "zhHant": "Hathway",
+  "names": {
+    "en": "Hathway"
+  },
   "owner": "reliance-industries",
   "category": "lifestyle",
   "type": "telecom",

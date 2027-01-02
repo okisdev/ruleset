@@ -1,7 +1,7 @@
 {
-  "name": "InterCaribbean Airways",
-  "zh": "InterCaribbean Airways",
-  "zhHant": "InterCaribbean Airways",
+  "names": {
+    "en": "InterCaribbean Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "特克斯和凯科斯群岛的航空公司",

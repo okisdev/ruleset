@@ -1,7 +1,9 @@
 {
-  "name": "Apple Intelligence",
-  "zh": "Apple 智能",
-  "zhHant": "Apple 智能",
+  "names": {
+    "en": "Apple Intelligence",
+    "zh-Hans": "Apple 智能",
+    "zh-Hant": "Apple 智能"
+  },
   "owner": "apple",
   "category": "ai",
   "type": "ai",

@@ -1,7 +1,9 @@
 {
-  "name": "RIO",
-  "zh": "锐澳",
-  "zhHant": "鋭澳",
+  "names": {
+    "en": "RIO",
+    "zh-Hans": "锐澳",
+    "zh-Hant": "鋭澳"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "预调酒"

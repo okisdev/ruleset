@@ -1,7 +1,7 @@
 {
-  "name": "R",
-  "zh": "R",
-  "zhHant": "R",
+  "names": {
+    "en": "R"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

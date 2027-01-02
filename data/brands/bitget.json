@@ -1,7 +1,7 @@
 {
-  "name": "Bitget",
-  "zh": "Bitget",
-  "zhHant": "Bitget",
+  "names": {
+    "en": "Bitget"
+  },
   "category": "finance",
   "type": "crypto",
   "domains": [

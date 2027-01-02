@@ -1,7 +1,7 @@
 {
-  "name": "Ulta Beauty",
-  "zh": "Ulta Beauty",
-  "zhHant": "Ulta Beauty",
+  "names": {
+    "en": "Ulta Beauty"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "美国的化妆品连锁",

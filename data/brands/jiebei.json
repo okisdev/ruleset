@@ -1,7 +1,9 @@
 {
-  "name": "Jiebei",
-  "zh": "借呗",
-  "zhHant": "借唄",
+  "names": {
+    "en": "Jiebei",
+    "zh-Hans": "借呗",
+    "zh-Hant": "借唄"
+  },
   "owner": "ant-group",
   "category": "finance",
   "type": "credit",

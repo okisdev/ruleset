@@ -1,7 +1,7 @@
 {
-  "name": "Fiverr",
-  "zh": "Fiverr",
-  "zhHant": "Fiverr",
+  "names": {
+    "en": "Fiverr"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "自由职业",

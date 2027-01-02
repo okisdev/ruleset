@@ -1,7 +1,9 @@
 {
-  "name": "Tineco",
-  "zh": "添可",
-  "zhHant": "添可",
+  "names": {
+    "en": "Tineco",
+    "zh-Hans": "添可",
+    "zh-Hant": "添可"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "洗地机",

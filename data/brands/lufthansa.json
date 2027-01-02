@@ -1,7 +1,9 @@
 {
-  "name": "Lufthansa",
-  "zh": "汉莎航空",
-  "zhHant": "漢莎航空",
+  "names": {
+    "en": "Lufthansa",
+    "zh-Hans": "汉莎航空",
+    "zh-Hant": "漢莎航空"
+  },
   "owner": "lufthansa-group",
   "category": "lifestyle",
   "type": "airline",

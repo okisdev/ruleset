@@ -1,7 +1,9 @@
 {
-  "name": "TAROM",
-  "zh": "罗马尼亚航空",
-  "zhHant": "羅馬尼亞航空",
+  "names": {
+    "en": "TAROM",
+    "zh-Hans": "罗马尼亚航空",
+    "zh-Hant": "羅馬尼亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "罗马尼亚的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "T-Mobile Czech Republic",
-  "zh": "T-Mobile 捷克",
-  "zhHant": "T-Mobile 捷克",
+  "names": {
+    "en": "T-Mobile Czech Republic",
+    "zh-Hans": "T-Mobile 捷克",
+    "zh-Hant": "T-Mobile 捷克"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

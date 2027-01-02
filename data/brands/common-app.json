@@ -1,7 +1,7 @@
 {
-  "name": "Common App",
-  "zh": "Common App",
-  "zhHant": "Common App",
+  "names": {
+    "en": "Common App"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "美国大学申请",

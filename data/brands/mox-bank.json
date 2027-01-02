@@ -1,7 +1,7 @@
 {
-  "name": "Mox Bank",
-  "zh": "Mox Bank",
-  "zhHant": "Mox Bank",
+  "names": {
+    "en": "Mox Bank"
+  },
   "owner": "standard-chartered",
   "category": "finance",
   "type": "bank",

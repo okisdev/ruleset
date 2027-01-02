@@ -1,7 +1,9 @@
 {
-  "name": "Roblox",
-  "zh": "罗布乐思",
-  "zhHant": "羅布樂思",
+  "names": {
+    "en": "Roblox",
+    "zh-Hans": "罗布乐思",
+    "zh-Hant": "羅布樂思"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏平台",

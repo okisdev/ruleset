@@ -1,7 +1,7 @@
 {
-  "name": "Wag!",
-  "zh": "Wag!",
-  "zhHant": "Wag!",
+  "names": {
+    "en": "Wag!"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "遛狗",

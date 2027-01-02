@@ -1,7 +1,7 @@
 {
-  "name": "PayPak",
-  "zh": "PayPak",
-  "zhHant": "PayPak",
+  "names": {
+    "en": "PayPak"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

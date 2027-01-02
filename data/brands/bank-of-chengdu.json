@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Chengdu",
-  "zh": "成都银行",
-  "zhHant": "成都銀行",
+  "names": {
+    "en": "Bank of Chengdu",
+    "zh-Hans": "成都银行",
+    "zh-Hant": "成都銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

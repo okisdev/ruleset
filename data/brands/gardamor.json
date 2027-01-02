@@ -1,7 +1,7 @@
 {
-  "name": "Gardamor",
-  "zh": "Gardamor",
-  "zhHant": "Gardamor",
+  "names": {
+    "en": "Gardamor"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "东帝汶的宽带",

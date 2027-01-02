@@ -1,7 +1,9 @@
 {
-  "name": "Kongfuzi",
-  "zh": "孔夫子旧书网",
-  "zhHant": "孔夫子舊書網",
+  "names": {
+    "en": "Kongfuzi",
+    "zh-Hans": "孔夫子旧书网",
+    "zh-Hant": "孔夫子舊書網"
+  },
   "category": "shopping",
   "type": "books",
   "about": "二手书",

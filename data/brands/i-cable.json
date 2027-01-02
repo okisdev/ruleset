@@ -1,7 +1,9 @@
 {
-  "name": "i-CABLE",
-  "zh": "有线宽频",
-  "zhHant": "有線寬頻",
+  "names": {
+    "en": "i-CABLE",
+    "zh-Hans": "有线宽频",
+    "zh-Hant": "有線寬頻"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的宽带与电视",

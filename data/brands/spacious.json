@@ -1,7 +1,9 @@
 {
-  "name": "Spacious",
-  "zh": "千居",
-  "zhHant": "千居",
+  "names": {
+    "en": "Spacious",
+    "zh-Hans": "千居",
+    "zh-Hant": "千居"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的房产平台",

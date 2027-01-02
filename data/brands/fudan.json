@@ -1,7 +1,9 @@
 {
-  "name": "Fudan University",
-  "zh": "复旦大学",
-  "zhHant": "復旦大學",
+  "names": {
+    "en": "Fudan University",
+    "zh-Hans": "复旦大学",
+    "zh-Hant": "復旦大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

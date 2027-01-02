@@ -1,7 +1,7 @@
 {
-  "name": "Fibex Telecom",
-  "zh": "Fibex Telecom",
-  "zhHant": "Fibex Telecom",
+  "names": {
+    "en": "Fibex Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

@@ -1,8 +1,8 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Digicel"},
-    {"name":"Natcom"}
+    {"names":{"en":"Digicel"}},
+    {"names":{"en":"Natcom"}}
   ],
   "prefixes": {
     "5093": [null,0],

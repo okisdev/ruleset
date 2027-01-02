@@ -1,7 +1,9 @@
 {
-  "name": "Books.com.tw",
-  "zh": "博客来",
-  "zhHant": "博客來",
+  "names": {
+    "en": "Books.com.tw",
+    "zh-Hans": "博客来",
+    "zh-Hant": "博客來"
+  },
   "category": "shopping",
   "type": "books",
   "about": "台湾的网上书店",

@@ -1,7 +1,9 @@
 {
-  "name": "Hengfeng Bank",
-  "zh": "恒丰银行",
-  "zhHant": "恒豐銀行",
+  "names": {
+    "en": "Hengfeng Bank",
+    "zh-Hans": "恒丰银行",
+    "zh-Hant": "恒豐銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

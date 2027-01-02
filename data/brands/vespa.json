@@ -1,7 +1,9 @@
 {
-  "name": "Vespa",
-  "zh": "韦士柏",
-  "zhHant": "韋士柏",
+  "names": {
+    "en": "Vespa",
+    "zh-Hans": "韦士柏",
+    "zh-Hant": "韋士柏"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "踏板车",

@@ -1,7 +1,7 @@
 {
-  "name": "Varo Bank",
-  "zh": "Varo Bank",
-  "zhHant": "Varo Bank",
+  "names": {
+    "en": "Varo Bank"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的数字银行",

@@ -1,7 +1,7 @@
 {
-  "name": "Radisson Individuals",
-  "zh": "Radisson Individuals",
-  "zhHant": "Radisson Individuals",
+  "names": {
+    "en": "Radisson Individuals"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Monaco Telecom"}
+    {"names":{"en":"Monaco Telecom"}}
   ],
   "prefixes": {
     "3773": [null,0],

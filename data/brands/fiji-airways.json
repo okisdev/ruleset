@@ -1,7 +1,9 @@
 {
-  "name": "Fiji Airways",
-  "zh": "斐济航空",
-  "zhHant": "斐濟航空",
+  "names": {
+    "en": "Fiji Airways",
+    "zh-Hans": "斐济航空",
+    "zh-Hant": "斐濟航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "斐济的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Hill's Pet",
-  "zh": "希尔思",
-  "zhHant": "希爾思",
+  "names": {
+    "en": "Hill's Pet",
+    "zh-Hans": "希尔思",
+    "zh-Hant": "希爾思"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "宠物粮",

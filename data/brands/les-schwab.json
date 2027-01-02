@@ -1,7 +1,7 @@
 {
-  "name": "Les Schwab",
-  "zh": "Les Schwab",
-  "zhHant": "Les Schwab",
+  "names": {
+    "en": "Les Schwab"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "美国的轮胎店",

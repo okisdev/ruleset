@@ -1,7 +1,9 @@
 {
-  "name": "Tmall Auto Care",
-  "zh": "天猫养车",
-  "zhHant": "天貓養車",
+  "names": {
+    "en": "Tmall Auto Care",
+    "zh-Hans": "天猫养车",
+    "zh-Hant": "天貓養車"
+  },
   "owner": "alibaba",
   "category": "lifestyle",
   "type": "car-care",

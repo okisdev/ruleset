@@ -1,7 +1,9 @@
 {
-  "name": "Novotel",
-  "zh": "诺富特酒店",
-  "zhHant": "諾富特酒店",
+  "names": {
+    "en": "Novotel",
+    "zh-Hans": "诺富特酒店",
+    "zh-Hant": "諾富特酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,4 +1,4 @@
 {
-  "lauriston-airport": {"iata":"CRU","icao":"TGPZ","type":"small","name":"Lauriston Airport","zh":"卡里亚库岛机场","zhHant":"卡里亞庫島機場","city":"gd-carriacou","timezone":"America/Grenada","position":[-61.4728,12.4761]},
-  "maurice-bishop-international-airport": {"iata":"GND","icao":"TGPY","type":"large","name":"Maurice Bishop International Airport","zh":"莫里斯·毕晓普国际机场","zhHant":"格瑞那達","city":"gd-grenada","timezone":"America/Grenada","position":[-61.7853,12.004]}
+  "lauriston-airport": {"iata":"CRU","icao":"TGPZ","type":"small","names":{"en":"Lauriston Airport","zh-Hans":"卡里亚库岛机场","zh-Hant":"卡里亞庫島機場"},"city":"gd-carriacou","timezone":"America/Grenada","position":[-61.4728,12.4761]},
+  "maurice-bishop-international-airport": {"iata":"GND","icao":"TGPY","type":"large","names":{"en":"Maurice Bishop International Airport","zh-Hans":"莫里斯·毕晓普国际机场","zh-Hant":"格瑞那達"},"city":"gd-grenada","timezone":"America/Grenada","position":[-61.7853,12.004]}
 }

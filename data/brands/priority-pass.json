@@ -1,7 +1,7 @@
 {
-  "name": "Priority Pass",
-  "zh": "Priority Pass",
-  "zhHant": "Priority Pass",
+  "names": {
+    "en": "Priority Pass"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "机场贵宾室",

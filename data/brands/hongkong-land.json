@@ -1,7 +1,9 @@
 {
-  "name": "Hongkong Land",
-  "zh": "置地公司",
-  "zhHant": "置地公司",
+  "names": {
+    "en": "Hongkong Land",
+    "zh-Hans": "置地公司",
+    "zh-Hant": "置地公司"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的开发商",

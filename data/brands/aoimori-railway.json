@@ -1,7 +1,9 @@
 {
-  "name": "Aoimori Railway",
-  "zh": "青森铁道",
-  "zhHant": "青森鐵道",
+  "names": {
+    "en": "Aoimori Railway",
+    "zh-Hans": "青森铁道",
+    "zh-Hant": "青森鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

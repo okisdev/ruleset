@@ -1,7 +1,7 @@
 {
-  "name": "Onsite Internet Solutions",
-  "zh": "Onsite Internet Solutions",
-  "zhHant": "Onsite Internet Solutions",
+  "names": {
+    "en": "Onsite Internet Solutions"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的宽带",

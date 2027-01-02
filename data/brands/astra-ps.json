@@ -1,7 +1,9 @@
 {
-  "name": "Astra Palestine",
-  "zh": "Astra 巴勒斯坦",
-  "zhHant": "Astra 巴勒斯坦",
+  "names": {
+    "en": "Astra Palestine",
+    "zh-Hans": "Astra 巴勒斯坦",
+    "zh-Hant": "Astra 巴勒斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴勒斯坦的宽带",

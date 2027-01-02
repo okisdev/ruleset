@@ -1,7 +1,9 @@
 {
-  "name": "Don Quijote",
-  "zh": "唐吉诃德",
-  "zhHant": "唐吉訶德",
+  "names": {
+    "en": "Don Quijote",
+    "zh-Hans": "唐吉诃德",
+    "zh-Hant": "唐吉訶德"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日本的折扣店",

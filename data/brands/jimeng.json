@@ -1,7 +1,9 @@
 {
-  "name": "Jimeng",
-  "zh": "即梦",
-  "zhHant": "即夢",
+  "names": {
+    "en": "Jimeng",
+    "zh-Hans": "即梦",
+    "zh-Hant": "即夢"
+  },
   "owner": "bytedance",
   "category": "ai",
   "type": "ai",

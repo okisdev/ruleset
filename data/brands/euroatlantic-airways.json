@@ -1,7 +1,9 @@
 {
-  "name": "EuroAtlantic Airways",
-  "zh": "欧洲大西洋航空",
-  "zhHant": "歐洲大西洋航空",
+  "names": {
+    "en": "EuroAtlantic Airways",
+    "zh-Hans": "欧洲大西洋航空",
+    "zh-Hant": "歐洲大西洋航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "葡萄牙的航空公司",

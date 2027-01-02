@@ -1,7 +1,9 @@
 {
-  "name": "JetBlue",
-  "zh": "捷蓝航空",
-  "zhHant": "捷藍航空",
+  "names": {
+    "en": "JetBlue",
+    "zh-Hans": "捷蓝航空",
+    "zh-Hant": "捷藍航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

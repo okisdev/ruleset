@@ -1,7 +1,7 @@
 {
-  "name": "Lime",
-  "zh": "Lime",
-  "zhHant": "Lime",
+  "names": {
+    "en": "Lime"
+  },
   "category": "lifestyle",
   "type": "bike-sharing",
   "about": "共享滑板车和单车",

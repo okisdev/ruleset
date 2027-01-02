@@ -1,7 +1,9 @@
 {
-  "name": "Ishiya",
-  "zh": "石屋制果",
-  "zhHant": "石屋製果",
+  "names": {
+    "en": "Ishiya",
+    "zh-Hans": "石屋制果",
+    "zh-Hant": "石屋製果"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "日本的伴手礼",

@@ -1,7 +1,7 @@
 {
-  "name": "Railway",
-  "zh": "Railway",
-  "zhHant": "Railway",
+  "names": {
+    "en": "Railway"
+  },
   "category": "cloud",
   "type": "software",
   "about": "应用托管",

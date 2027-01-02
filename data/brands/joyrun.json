@@ -1,7 +1,9 @@
 {
-  "name": "Joyrun",
-  "zh": "悦跑圈",
-  "zhHant": "悦跑圈",
+  "names": {
+    "en": "Joyrun",
+    "zh-Hans": "悦跑圈",
+    "zh-Hant": "悦跑圈"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "跑步",

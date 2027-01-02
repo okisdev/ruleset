@@ -1,14 +1,14 @@
 {
-  "brokopondo": {"name":"Brokopondo","zh":"布罗科蓬多","zhHant":"布羅科蓬多","subdivision":"BR","position":[-55.02,5.0404],"timezone":"America/Paramaribo","population":8300,"wikidata":"Q926060"},
-  "brownsweg": {"name":"Brownsweg","zh":"布朗斯威格","zhHant":"布朗斯威格","subdivision":"BR","position":[-55.17,5.02],"timezone":"America/Paramaribo","population":4600,"wikidata":"Q927447"},
-  "cottica": {"name":"Cottica","zh":"科蒂卡","zhHant":"科蒂卡","subdivision":"SI","position":[-54.2333,3.85],"timezone":"America/Paramaribo","population":29000,"wikidata":"Q1376242"},
-  "drietabbetje": {"name":"Drietabbetje","zh":"德里塔贝切","zhHant":"德里塔貝切","subdivision":"SI","position":[-54.6761,4.1139],"timezone":"America/Paramaribo","wikidata":"Q2418540"},
-  "groningen": {"name":"Groningen","zh":"格罗宁根","zhHant":"格羅寧根","subdivision":"SA","position":[-55.481,5.797],"timezone":"America/Paramaribo","population":3200,"wikidata":"Q508935"},
-  "moengo": {"name":"Moengo","zh":"蒙戈","zhHant":"蒙戈","subdivision":"MA","position":[-54.41,5.63],"timezone":"America/Paramaribo","population":7800,"wikidata":"Q24226"},
-  "nieuw-amsterdam": {"name":"Nieuw Amsterdam","zh":"新阿姆斯特丹","zhHant":"新阿姆斯特丹","subdivision":"CM","position":[-55.07,5.91],"timezone":"America/Paramaribo","population":4900,"wikidata":"Q762619"},
-  "nieuw-nickerie": {"name":"Nieuw Nickerie","zh":"新尼克里","zhHant":"新尼克里","subdivision":"NI","position":[-56.99,5.9504],"timezone":"America/Paramaribo","population":16000,"wikidata":"Q738313"},
-  "onverwacht": {"name":"Onverwacht","zh":"翁弗瓦赫特","zhHant":"安佛瓦契","subdivision":"PR","position":[-55.2,5.6],"timezone":"America/Paramaribo","population":2100,"wikidata":"Q1861566"},
-  "paramaribo": {"name":"Paramaribo","zh":"帕拉马里博","zhHant":"巴拉馬利波","subdivision":"PM","position":[-55.167,5.835],"timezone":"America/Paramaribo","population":250000,"wikidata":"Q3001"},
-  "totness": {"name":"Totness","zh":"托特内斯","zhHant":"托尼斯","subdivision":"CR","position":[-56.32,5.8904],"timezone":"America/Paramaribo","population":1700,"wikidata":"Q1357920"},
-  "wageningen": {"name":"Wageningen","zh":"瓦赫宁恩","zhHant":"瓦赫寧恩","subdivision":"NI","position":[-56.6864,5.7689],"timezone":"America/Paramaribo","wikidata":"Q24224"}
+  "brokopondo": {"names":{"en":"Brokopondo","zh-Hans":"布罗科蓬多","zh-Hant":"布羅科蓬多"},"subdivision":"BR","position":[-55.02,5.0404],"timezone":"America/Paramaribo","population":8300,"wikidata":"Q926060"},
+  "brownsweg": {"names":{"en":"Brownsweg","zh-Hans":"布朗斯威格","zh-Hant":"布朗斯威格"},"subdivision":"BR","position":[-55.17,5.02],"timezone":"America/Paramaribo","population":4600,"wikidata":"Q927447"},
+  "cottica": {"names":{"en":"Cottica","zh-Hans":"科蒂卡","zh-Hant":"科蒂卡"},"subdivision":"SI","position":[-54.2333,3.85],"timezone":"America/Paramaribo","population":29000,"wikidata":"Q1376242"},
+  "drietabbetje": {"names":{"en":"Drietabbetje","zh-Hans":"德里塔贝切","zh-Hant":"德里塔貝切"},"subdivision":"SI","position":[-54.6761,4.1139],"timezone":"America/Paramaribo","wikidata":"Q2418540"},
+  "groningen": {"names":{"en":"Groningen","zh-Hans":"格罗宁根","zh-Hant":"格羅寧根"},"subdivision":"SA","position":[-55.481,5.797],"timezone":"America/Paramaribo","population":3200,"wikidata":"Q508935"},
+  "moengo": {"names":{"en":"Moengo","zh-Hans":"蒙戈","zh-Hant":"蒙戈"},"subdivision":"MA","position":[-54.41,5.63],"timezone":"America/Paramaribo","population":7800,"wikidata":"Q24226"},
+  "nieuw-amsterdam": {"names":{"en":"Nieuw Amsterdam","zh-Hans":"新阿姆斯特丹","zh-Hant":"新阿姆斯特丹"},"subdivision":"CM","position":[-55.07,5.91],"timezone":"America/Paramaribo","population":4900,"wikidata":"Q762619"},
+  "nieuw-nickerie": {"names":{"en":"Nieuw Nickerie","zh-Hans":"新尼克里","zh-Hant":"新尼克里"},"subdivision":"NI","position":[-56.99,5.9504],"timezone":"America/Paramaribo","population":16000,"wikidata":"Q738313"},
+  "onverwacht": {"names":{"en":"Onverwacht","zh-Hans":"翁弗瓦赫特","zh-Hant":"安佛瓦契"},"subdivision":"PR","position":[-55.2,5.6],"timezone":"America/Paramaribo","population":2100,"wikidata":"Q1861566"},
+  "paramaribo": {"names":{"en":"Paramaribo","zh-Hans":"帕拉马里博","zh-Hant":"巴拉馬利波"},"subdivision":"PM","position":[-55.167,5.835],"timezone":"America/Paramaribo","population":250000,"wikidata":"Q3001"},
+  "totness": {"names":{"en":"Totness","zh-Hans":"托特内斯","zh-Hant":"托尼斯"},"subdivision":"CR","position":[-56.32,5.8904],"timezone":"America/Paramaribo","population":1700,"wikidata":"Q1357920"},
+  "wageningen": {"names":{"en":"Wageningen","zh-Hans":"瓦赫宁恩","zh-Hant":"瓦赫寧恩"},"subdivision":"NI","position":[-56.6864,5.7689],"timezone":"America/Paramaribo","wikidata":"Q24224"}
 }

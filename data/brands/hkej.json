@@ -1,7 +1,9 @@
 {
-  "name": "HKEJ",
-  "zh": "信报",
-  "zhHant": "信報",
+  "names": {
+    "en": "HKEJ",
+    "zh-Hans": "信报",
+    "zh-Hant": "信報"
+  },
   "category": "news",
   "type": "news",
   "about": "香港的报纸",

@@ -1,7 +1,9 @@
 {
-  "name": "Fastlink Lithuania",
-  "zh": "Fastlink 立陶宛",
-  "zhHant": "Fastlink 立陶宛",
+  "names": {
+    "en": "Fastlink Lithuania",
+    "zh-Hans": "Fastlink 立陶宛",
+    "zh-Hant": "Fastlink 立陶宛"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的宽带",

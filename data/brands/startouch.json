@@ -1,7 +1,7 @@
 {
-  "name": "Startouch",
-  "zh": "Startouch",
-  "zhHant": "Startouch",
+  "names": {
+    "en": "Startouch"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

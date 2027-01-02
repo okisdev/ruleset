@@ -1,7 +1,9 @@
 {
-  "name": "spusu UK",
-  "zh": "spusu 英国",
-  "zhHant": "spusu 英國",
+  "names": {
+    "en": "spusu UK",
+    "zh-Hans": "spusu 英国",
+    "zh-Hant": "spusu 英國"
+  },
   "owner": "mass-response",
   "category": "lifestyle",
   "type": "telecom",

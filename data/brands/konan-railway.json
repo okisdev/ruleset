@@ -1,7 +1,9 @@
 {
-  "name": "Konan Railway",
-  "zh": "弘南铁道",
-  "zhHant": "弘南鐵道",
+  "names": {
+    "en": "Konan Railway",
+    "zh-Hans": "弘南铁道",
+    "zh-Hant": "弘南鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

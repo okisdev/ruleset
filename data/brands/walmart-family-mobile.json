@@ -1,7 +1,7 @@
 {
-  "name": "Walmart Family Mobile",
-  "zh": "Walmart Family Mobile",
-  "zhHant": "Walmart Family Mobile",
+  "names": {
+    "en": "Walmart Family Mobile"
+  },
   "owner": "verizon",
   "category": "lifestyle",
   "type": "telecom",

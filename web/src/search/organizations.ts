@@ -1,4 +1,5 @@
 import type { OrganizationKind, OrganizationNames } from 'atlas-pipeline/formats';
+import { textsOf } from 'atlas-pipeline/languages';
 import { ORGANIZATIONS } from '../page/kinds.ts';
 import { type Hit, INSIDE, START, WHOLE, WORD } from './hit.ts';
 import { isHan, marked, plain, wordsOf } from './text.ts';
@@ -29,8 +30,8 @@ function entriesOf(list: OrganizationNames[]) {
     entries = list.flatMap((organization, index) => {
       /* A brand of the directory stands for it. */
       if (organization.brand) return [];
-      const { name, zh, zhHant, local, aliases = [] } = organization;
-      const names = [name, zh, zhHant, local].filter((text) => text !== undefined).map(plain);
+      const { aliases = [] } = organization;
+      const names = textsOf(organization).map(plain);
       const others = aliases.map(plain);
       const words = [...names, ...others].flatMap(wordsOf);
       const essences = names.map((name) => essence(wordsOf(name)));

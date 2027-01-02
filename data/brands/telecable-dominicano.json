@@ -1,7 +1,7 @@
 {
-  "name": "Telecable Dominicano",
-  "zh": "Telecable Dominicano",
-  "zhHant": "Telecable Dominicano",
+  "names": {
+    "en": "Telecable Dominicano"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

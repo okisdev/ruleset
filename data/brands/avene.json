@@ -1,7 +1,9 @@
 {
-  "name": "Avène",
-  "zh": "雅漾",
-  "zhHant": "雅漾",
+  "names": {
+    "en": "Avène",
+    "zh-Hans": "雅漾",
+    "zh-Hant": "雅漾"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

@@ -1,7 +1,9 @@
 {
-  "name": "Xerox",
-  "zh": "施乐",
-  "zhHant": "施樂",
+  "names": {
+    "en": "Xerox",
+    "zh-Hans": "施乐",
+    "zh-Hant": "施樂"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "打印机",

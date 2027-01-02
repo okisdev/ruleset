@@ -1,7 +1,7 @@
 {
-  "name": "moomoo",
-  "zh": "moomoo",
-  "zhHant": "moomoo",
+  "names": {
+    "en": "moomoo"
+  },
   "category": "finance",
   "type": "broker",
   "about": "富途的海外券商",

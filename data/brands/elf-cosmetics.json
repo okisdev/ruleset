@@ -1,7 +1,7 @@
 {
-  "name": "e.l.f. Cosmetics",
-  "zh": "e.l.f. Cosmetics",
-  "zhHant": "e.l.f. Cosmetics",
+  "names": {
+    "en": "e.l.f. Cosmetics"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "彩妆",

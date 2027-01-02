@@ -1,7 +1,9 @@
 {
-  "name": "Snail Mobile",
-  "zh": "蜗牛移动",
-  "zhHant": "蝸牛移動",
+  "names": {
+    "en": "Snail Mobile",
+    "zh-Hans": "蜗牛移动",
+    "zh-Hant": "蝸牛移動"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的虚拟运营商",

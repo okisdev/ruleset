@@ -1,7 +1,7 @@
 {
-  "name": "Foot Locker",
-  "zh": "Foot Locker",
-  "zhHant": "Foot Locker",
+  "names": {
+    "en": "Foot Locker"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的运动鞋店",

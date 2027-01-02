@@ -1,7 +1,7 @@
 {
-  "name": "Manus",
-  "zh": "Manus",
-  "zhHant": "Manus",
+  "names": {
+    "en": "Manus"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

@@ -1,7 +1,7 @@
 {
-  "name": "ON Internet",
-  "zh": "ON Internet",
-  "zhHant": "ON Internet",
+  "names": {
+    "en": "ON Internet"
+  },
   "owner": "dish-mexico",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Flō Networks",
-  "zh": "Flō Networks",
-  "zhHant": "Flō Networks",
+  "names": {
+    "en": "Flō Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的宽带",

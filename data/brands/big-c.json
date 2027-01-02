@@ -1,7 +1,7 @@
 {
-  "name": "Big C",
-  "zh": "Big C",
-  "zhHant": "Big C",
+  "names": {
+    "en": "Big C"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "泰国的大卖场",

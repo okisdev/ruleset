@@ -1,7 +1,7 @@
 {
-  "name": "Zimex Aviation",
-  "zh": "Zimex Aviation",
-  "zhHant": "Zimex Aviation",
+  "names": {
+    "en": "Zimex Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "瑞士的航空公司",

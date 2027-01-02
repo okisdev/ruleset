@@ -1,7 +1,7 @@
 {
-  "name": "Family Dollar",
-  "zh": "Family Dollar",
-  "zhHant": "Family Dollar",
+  "names": {
+    "en": "Family Dollar"
+  },
   "category": "shopping",
   "type": "household",
   "about": "美国的折扣店",

@@ -1,7 +1,9 @@
 {
-  "name": "GOMO Thailand",
-  "zh": "GOMO 泰国",
-  "zhHant": "GOMO 泰國",
+  "names": {
+    "en": "GOMO Thailand",
+    "zh-Hans": "GOMO 泰国",
+    "zh-Hant": "GOMO 泰國"
+  },
   "owner": "ais",
   "category": "lifestyle",
   "type": "telecom",

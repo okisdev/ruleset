@@ -1,7 +1,9 @@
 {
-  "name": "Hard Rock Cafe",
-  "zh": "硬石餐厅",
-  "zhHant": "硬石餐廳",
+  "names": {
+    "en": "Hard Rock Cafe",
+    "zh-Hans": "硬石餐厅",
+    "zh-Hant": "硬石餐廳"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "主题餐厅",

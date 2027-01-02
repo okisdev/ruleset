@@ -1,7 +1,7 @@
 {
-  "name": "Zenni Optical",
-  "zh": "Zenni Optical",
-  "zhHant": "Zenni Optical",
+  "names": {
+    "en": "Zenni Optical"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "美国的网售眼镜",

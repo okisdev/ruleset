@@ -1,7 +1,7 @@
 {
-  "name": "Docker",
-  "zh": "Docker",
-  "zhHant": "Docker",
+  "names": {
+    "en": "Docker"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

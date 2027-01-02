@@ -1,7 +1,7 @@
 {
-  "name": "Google Fi",
-  "zh": "Google Fi",
-  "zhHant": "Google Fi",
+  "names": {
+    "en": "Google Fi"
+  },
   "owner": "google",
   "category": "lifestyle",
   "type": "telecom",

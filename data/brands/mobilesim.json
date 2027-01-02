@@ -1,7 +1,7 @@
 {
-  "name": "MobileSIM",
-  "zh": "MobileSIM",
-  "zhHant": "MobileSIM",
+  "names": {
+    "en": "MobileSIM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

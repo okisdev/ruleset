@@ -1,7 +1,7 @@
 {
-  "name": "Zettle",
-  "zh": "Zettle",
-  "zhHant": "Zettle",
+  "names": {
+    "en": "Zettle"
+  },
   "owner": "paypal-holdings",
   "category": "finance",
   "type": "payment",

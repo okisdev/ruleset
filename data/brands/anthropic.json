@@ -1,7 +1,7 @@
 {
-  "name": "Anthropic",
-  "zh": "Anthropic",
-  "zhHant": "Anthropic",
+  "names": {
+    "en": "Anthropic"
+  },
   "category": "ai",
   "type": "ai",
   "about": "Claude",

@@ -1,7 +1,9 @@
 {
-  "name": "Bonski",
-  "zh": "热雪奇迹",
-  "zhHant": "熱雪奇蹟",
+  "names": {
+    "en": "Bonski",
+    "zh-Hans": "热雪奇迹",
+    "zh-Hant": "熱雪奇蹟"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "室内滑雪",

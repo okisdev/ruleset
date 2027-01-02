@@ -1,7 +1,9 @@
 {
-  "name": "Lamy",
-  "zh": "凌美",
-  "zhHant": "凌美",
+  "names": {
+    "en": "Lamy",
+    "zh-Hans": "凌美",
+    "zh-Hant": "凌美"
+  },
   "category": "shopping",
   "type": "books",
   "about": "钢笔",

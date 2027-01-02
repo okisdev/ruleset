@@ -1,7 +1,7 @@
 {
-  "name": "Fireworks AI",
-  "zh": "Fireworks AI",
-  "zhHant": "Fireworks AI",
+  "names": {
+    "en": "Fireworks AI"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

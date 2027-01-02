@@ -1,7 +1,9 @@
 {
-  "name": "Wallace",
-  "zh": "华莱士",
-  "zhHant": "華萊士",
+  "names": {
+    "en": "Wallace",
+    "zh-Hans": "华莱士",
+    "zh-Hant": "華萊士"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "炸鸡汉堡",

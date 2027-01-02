@@ -1,7 +1,9 @@
 {
-  "name": "Lizhi",
-  "zh": "荔枝",
-  "zhHant": "荔枝",
+  "names": {
+    "en": "Lizhi",
+    "zh-Hans": "荔枝",
+    "zh-Hant": "荔枝"
+  },
   "category": "music",
   "type": "streaming",
   "about": "音频",

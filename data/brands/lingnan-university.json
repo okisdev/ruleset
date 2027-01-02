@@ -1,7 +1,9 @@
 {
-  "name": "Lingnan University",
-  "zh": "岭南大学",
-  "zhHant": "嶺南大學",
+  "names": {
+    "en": "Lingnan University",
+    "zh-Hans": "岭南大学",
+    "zh-Hant": "嶺南大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

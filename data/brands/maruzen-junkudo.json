@@ -1,7 +1,9 @@
 {
-  "name": "Maruzen Junkudo",
-  "zh": "丸善淳久堂",
-  "zhHant": "丸善淳久堂",
+  "names": {
+    "en": "Maruzen Junkudo",
+    "zh-Hans": "丸善淳久堂",
+    "zh-Hant": "丸善淳久堂"
+  },
   "category": "shopping",
   "type": "books",
   "about": "日本的书店",

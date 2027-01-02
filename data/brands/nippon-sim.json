@@ -1,7 +1,7 @@
 {
-  "name": "Nippon SIM",
-  "zh": "Nippon SIM",
-  "zhHant": "Nippon SIM",
+  "names": {
+    "en": "Nippon SIM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

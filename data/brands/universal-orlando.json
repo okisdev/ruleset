@@ -1,7 +1,9 @@
 {
-  "name": "Universal Orlando Resort",
-  "zh": "奥兰多环球影城",
-  "zhHant": "奧蘭多環球影城",
+  "names": {
+    "en": "Universal Orlando Resort",
+    "zh-Hans": "奥兰多环球影城",
+    "zh-Hant": "奧蘭多環球影城"
+  },
   "owner": "comcast",
   "category": "lifestyle",
   "type": "attraction",

@@ -1,7 +1,9 @@
 {
-  "name": "Conviasa",
-  "zh": "委内瑞拉航空",
-  "zhHant": "委內瑞拉航空",
+  "names": {
+    "en": "Conviasa",
+    "zh-Hans": "委内瑞拉航空",
+    "zh-Hant": "委內瑞拉航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "委内瑞拉的航空公司",

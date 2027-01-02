@@ -1,7 +1,9 @@
 {
-  "name": "Tether",
-  "zh": "泰达币",
-  "zhHant": "泰達幣",
+  "names": {
+    "en": "Tether",
+    "zh-Hans": "泰达币",
+    "zh-Hant": "泰達幣"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "稳定币发行商",

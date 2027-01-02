@@ -1,7 +1,9 @@
 {
-  "name": "Belavia",
-  "zh": "白俄罗斯国家航空",
-  "zhHant": "白俄羅斯國家航空",
+  "names": {
+    "en": "Belavia",
+    "zh-Hans": "白俄罗斯国家航空",
+    "zh-Hant": "白俄羅斯國家航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "白俄罗斯的航空公司",

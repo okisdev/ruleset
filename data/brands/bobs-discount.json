@@ -1,7 +1,7 @@
 {
-  "name": "Bob's Discount Furniture",
-  "zh": "Bob's Discount Furniture",
-  "zhHant": "Bob's Discount Furniture",
+  "names": {
+    "en": "Bob's Discount Furniture"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "美国的家具",

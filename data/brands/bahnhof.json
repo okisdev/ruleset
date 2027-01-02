@@ -1,7 +1,7 @@
 {
-  "name": "Bahnhof",
-  "zh": "Bahnhof",
-  "zhHant": "Bahnhof",
+  "names": {
+    "en": "Bahnhof"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞典的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Chorus",
-  "zh": "Chorus",
-  "zhHant": "Chorus",
+  "names": {
+    "en": "Chorus"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

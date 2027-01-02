@@ -1,7 +1,9 @@
 {
-  "name": "Radisson Collection",
-  "zh": "丽笙精选",
-  "zhHant": "麗笙精選",
+  "names": {
+    "en": "Radisson Collection",
+    "zh-Hans": "丽笙精选",
+    "zh-Hant": "麗笙精選"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

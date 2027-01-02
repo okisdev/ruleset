@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Disney Resort",
-  "zh": "上海迪士尼度假区",
-  "zhHant": "上海迪士尼度假區",
+  "names": {
+    "en": "Shanghai Disney Resort",
+    "zh-Hans": "上海迪士尼度假区",
+    "zh-Hant": "上海迪士尼度假區"
+  },
   "owner": "disney",
   "category": "lifestyle",
   "type": "attraction",

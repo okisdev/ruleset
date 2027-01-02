@@ -1,7 +1,7 @@
 {
-  "name": "Paraisópolis Celular",
-  "zh": "Paraisópolis Celular",
-  "zhHant": "Paraisópolis Celular",
+  "names": {
+    "en": "Paraisópolis Celular"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

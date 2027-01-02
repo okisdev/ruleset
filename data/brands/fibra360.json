@@ -1,7 +1,7 @@
 {
-  "name": "Fibra360",
-  "zh": "Fibra360",
-  "zhHant": "Fibra360",
+  "names": {
+    "en": "Fibra360"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Marks & Spencer",
-  "zh": "玛莎百货",
-  "zhHant": "瑪莎百貨",
+  "names": {
+    "en": "Marks & Spencer",
+    "zh-Hans": "玛莎百货",
+    "zh-Hant": "瑪莎百貨"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "英国的百货与食品",

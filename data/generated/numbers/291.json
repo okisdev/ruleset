@@ -1,7 +1,7 @@
 {
   "places": [],
   "carriers": [
-    {"name":"EriTel"}
+    {"names":{"en":"EriTel"}}
   ],
   "prefixes": {
     "29117": [null,0],

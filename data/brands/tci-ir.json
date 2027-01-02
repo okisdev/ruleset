@@ -1,7 +1,9 @@
 {
-  "name": "Telecommunication Company of Iran",
-  "zh": "Telecommunication Company of 伊朗",
-  "zhHant": "Telecommunication Company of 伊朗",
+  "names": {
+    "en": "Telecommunication Company of Iran",
+    "zh-Hans": "Telecommunication Company of 伊朗",
+    "zh-Hant": "Telecommunication Company of 伊朗"
+  },
   "owner": "tci-ir",
   "category": "lifestyle",
   "type": "telecom",

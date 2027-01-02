@@ -1,7 +1,7 @@
 {
-  "name": "Yute Commuter Service",
-  "zh": "Yute Commuter Service",
-  "zhHant": "Yute Commuter Service",
+  "names": {
+    "en": "Yute Commuter Service"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

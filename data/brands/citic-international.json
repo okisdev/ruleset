@@ -1,7 +1,9 @@
 {
-  "name": "China CITIC Bank International",
-  "zh": "信银国际",
-  "zhHant": "信銀國際",
+  "names": {
+    "en": "China CITIC Bank International",
+    "zh-Hans": "信银国际",
+    "zh-Hant": "信銀國際"
+  },
   "owner": "citic",
   "category": "finance",
   "type": "bank",

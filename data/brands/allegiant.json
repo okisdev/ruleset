@@ -1,7 +1,9 @@
 {
-  "name": "Allegiant Air",
-  "zh": "忠实航空",
-  "zhHant": "忠實航空",
+  "names": {
+    "en": "Allegiant Air",
+    "zh-Hans": "忠实航空",
+    "zh-Hant": "忠實航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

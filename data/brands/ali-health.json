@@ -1,7 +1,9 @@
 {
-  "name": "Alibaba Health",
-  "zh": "阿里健康",
-  "zhHant": "阿里健康",
+  "names": {
+    "en": "Alibaba Health",
+    "zh-Hans": "阿里健康",
+    "zh-Hant": "阿里健康"
+  },
   "owner": "alibaba",
   "category": "lifestyle",
   "type": "healthcare",

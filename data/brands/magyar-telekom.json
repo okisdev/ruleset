@@ -1,7 +1,7 @@
 {
-  "name": "Magyar Telekom",
-  "zh": "Magyar Telekom",
-  "zhHant": "Magyar Telekom",
+  "names": {
+    "en": "Magyar Telekom"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

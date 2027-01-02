@@ -1,7 +1,9 @@
 {
-  "name": "Claro Nicaragua",
-  "zh": "Claro 尼加拉瓜",
-  "zhHant": "Claro 尼加拉瓜",
+  "names": {
+    "en": "Claro Nicaragua",
+    "zh-Hans": "Claro 尼加拉瓜",
+    "zh-Hant": "Claro 尼加拉瓜"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

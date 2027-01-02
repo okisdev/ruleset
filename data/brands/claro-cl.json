@@ -1,7 +1,9 @@
 {
-  "name": "Claro Chile",
-  "zh": "Claro 智利",
-  "zhHant": "Claro 智利",
+  "names": {
+    "en": "Claro Chile",
+    "zh-Hans": "Claro 智利",
+    "zh-Hant": "Claro 智利"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

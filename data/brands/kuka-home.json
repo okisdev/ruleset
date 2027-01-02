@@ -1,7 +1,9 @@
 {
-  "name": "KUKA Home",
-  "zh": "顾家家居",
-  "zhHant": "顧家家居",
+  "names": {
+    "en": "KUKA Home",
+    "zh-Hans": "顾家家居",
+    "zh-Hant": "顧家家居"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "沙发",

@@ -1,7 +1,9 @@
 {
-  "name": "Hopson One",
-  "zh": "合生汇",
-  "zhHant": "合生匯",
+  "names": {
+    "en": "Hopson One",
+    "zh-Hans": "合生汇",
+    "zh-Hant": "合生匯"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "商场",

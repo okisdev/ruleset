@@ -1,7 +1,9 @@
 {
-  "name": "Akasa Air",
-  "zh": "阿卡萨航空",
-  "zhHant": "阿卡薩航空",
+  "names": {
+    "en": "Akasa Air",
+    "zh-Hans": "阿卡萨航空",
+    "zh-Hant": "阿卡薩航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度的航空公司",

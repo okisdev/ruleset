@@ -1,7 +1,9 @@
 {
-  "name": "Rasonic",
-  "zh": "乐信牌",
-  "zhHant": "樂信牌",
+  "names": {
+    "en": "Rasonic",
+    "zh-Hans": "乐信牌",
+    "zh-Hant": "樂信牌"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "香港的家电",

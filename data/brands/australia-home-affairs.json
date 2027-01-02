@@ -1,7 +1,9 @@
 {
-  "name": "Australian Home Affairs",
-  "zh": "澳大利亚内政部",
-  "zhHant": "澳洲內政部",
+  "names": {
+    "en": "Australian Home Affairs",
+    "zh-Hans": "澳大利亚内政部",
+    "zh-Hant": "澳洲內政部"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "签证",

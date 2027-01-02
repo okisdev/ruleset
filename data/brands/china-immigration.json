@@ -1,7 +1,9 @@
 {
-  "name": "National Immigration Administration",
-  "zh": "国家移民管理局",
-  "zhHant": "國家移民管理局",
+  "names": {
+    "en": "National Immigration Administration",
+    "zh-Hans": "国家移民管理局",
+    "zh-Hant": "國家移民管理局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "护照和通行证",

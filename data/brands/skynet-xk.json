@@ -1,7 +1,9 @@
 {
-  "name": "Sky Net Kosovo",
-  "zh": "Sky Net 科索沃",
-  "zhHant": "Sky Net 科索沃",
+  "names": {
+    "en": "Sky Net Kosovo",
+    "zh-Hans": "Sky Net 科索沃",
+    "zh-Hant": "Sky Net 科索沃"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "科索沃的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Fujifilm",
-  "zh": "富士胶片",
-  "zhHant": "富士膠片",
+  "names": {
+    "en": "Fujifilm",
+    "zh-Hans": "富士胶片",
+    "zh-Hant": "富士膠片"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "相机与胶片",

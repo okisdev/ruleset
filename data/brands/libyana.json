@@ -1,7 +1,7 @@
 {
-  "name": "Libyana",
-  "zh": "Libyana",
-  "zhHant": "Libyana",
+  "names": {
+    "en": "Libyana"
+  },
   "owner": "lptic",
   "category": "lifestyle",
   "type": "telecom",

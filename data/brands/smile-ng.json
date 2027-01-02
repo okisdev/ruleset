@@ -1,7 +1,9 @@
 {
-  "name": "Smile Nigeria",
-  "zh": "Smile 尼日利亚",
-  "zhHant": "Smile 尼日利亞",
+  "names": {
+    "en": "Smile Nigeria",
+    "zh-Hans": "Smile 尼日利亚",
+    "zh-Hant": "Smile 尼日利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼日利亚的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Five Below",
-  "zh": "Five Below",
-  "zhHant": "Five Below",
+  "names": {
+    "en": "Five Below"
+  },
   "category": "shopping",
   "type": "household",
   "about": "美国的平价杂货店",

@@ -1,7 +1,7 @@
 {
-  "name": "Syfe",
-  "zh": "Syfe",
-  "zhHant": "Syfe",
+  "names": {
+    "en": "Syfe"
+  },
   "category": "finance",
   "type": "fund",
   "about": "智能投顾",

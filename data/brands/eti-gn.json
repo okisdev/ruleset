@@ -1,7 +1,9 @@
 {
-  "name": "ETI Guinea",
-  "zh": "ETI 几内亚",
-  "zhHant": "ETI 幾內亞",
+  "names": {
+    "en": "ETI Guinea",
+    "zh-Hans": "ETI 几内亚",
+    "zh-Hant": "ETI 幾內亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "几内亚的宽带",

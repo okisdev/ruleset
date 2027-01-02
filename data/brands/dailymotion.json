@@ -1,7 +1,7 @@
 {
-  "name": "Dailymotion",
-  "zh": "Dailymotion",
-  "zhHant": "Dailymotion",
+  "names": {
+    "en": "Dailymotion"
+  },
   "category": "video",
   "type": "streaming",
   "about": "视频",

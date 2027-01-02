@@ -1,7 +1,7 @@
 {
-  "name": "TeamViewer",
-  "zh": "TeamViewer",
-  "zhHant": "TeamViewer",
+  "names": {
+    "en": "TeamViewer"
+  },
   "category": "productivity",
   "type": "software",
   "about": "远程控制",

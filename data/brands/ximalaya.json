@@ -1,7 +1,9 @@
 {
-  "name": "Ximalaya",
-  "zh": "喜马拉雅",
-  "zhHant": "喜馬拉雅",
+  "names": {
+    "en": "Ximalaya",
+    "zh-Hans": "喜马拉雅",
+    "zh-Hant": "喜馬拉雅"
+  },
   "category": "music",
   "type": "streaming",
   "about": "播客和有声书",

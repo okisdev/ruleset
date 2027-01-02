@@ -1,7 +1,9 @@
 {
-  "name": "CANDYSIGN",
-  "zh": "制糖工厂",
-  "zhHant": "製糖工廠",
+  "names": {
+    "en": "CANDYSIGN",
+    "zh-Hans": "制糖工厂",
+    "zh-Hant": "製糖工廠"
+  },
   "category": "lifestyle",
   "type": "electronics",
   "about": "充电配件",

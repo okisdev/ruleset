@@ -1,7 +1,7 @@
 {
-  "name": "Empower",
-  "zh": "Empower",
-  "zhHant": "Empower",
+  "names": {
+    "en": "Empower"
+  },
   "category": "finance",
   "type": "fund",
   "about": "美国的退休账户",

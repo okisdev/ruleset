@@ -1,7 +1,9 @@
 {
-  "name": "Air Arabia",
-  "zh": "阿拉伯航空",
-  "zhHant": "阿拉伯航空",
+  "names": {
+    "en": "Air Arabia",
+    "zh-Hans": "阿拉伯航空",
+    "zh-Hant": "阿拉伯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿联酋的航空公司",

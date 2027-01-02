@@ -1,7 +1,9 @@
 {
-  "name": "Orion",
-  "zh": "好丽友",
-  "zhHant": "好麗友",
+  "names": {
+    "en": "Orion",
+    "zh-Hans": "好丽友",
+    "zh-Hant": "好麗友"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "零食",

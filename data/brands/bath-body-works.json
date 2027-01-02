@@ -1,7 +1,7 @@
 {
-  "name": "Bath & Body Works",
-  "zh": "Bath & Body Works",
-  "zhHant": "Bath & Body Works",
+  "names": {
+    "en": "Bath & Body Works"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "美国的沐浴和香氛",

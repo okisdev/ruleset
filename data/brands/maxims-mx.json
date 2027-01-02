@@ -1,7 +1,9 @@
 {
-  "name": "Maxim's MX",
-  "zh": "美心MX",
-  "zhHant": "美心MX",
+  "names": {
+    "en": "Maxim's MX",
+    "zh-Hans": "美心MX",
+    "zh-Hant": "美心MX"
+  },
   "owner": "maxims",
   "category": "lifestyle",
   "type": "fast-food",

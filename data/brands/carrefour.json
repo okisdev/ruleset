@@ -1,7 +1,9 @@
 {
-  "name": "Carrefour",
-  "zh": "家乐福",
-  "zhHant": "家樂福",
+  "names": {
+    "en": "Carrefour",
+    "zh-Hans": "家乐福",
+    "zh-Hant": "家樂福"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "法国的大卖场",

@@ -1,7 +1,9 @@
 {
-  "name": "Huaxia Eye Hospital",
-  "zh": "华厦眼科",
-  "zhHant": "華廈眼科",
+  "names": {
+    "en": "Huaxia Eye Hospital",
+    "zh-Hans": "华厦眼科",
+    "zh-Hant": "華廈眼科"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "眼科医院",

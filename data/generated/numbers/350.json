@@ -1,9 +1,9 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Gibfibre"},
-    {"name":"GibTel"},
-    {"name":"Melmasti"}
+    {"names":{"en":"Gibfibre"}},
+    {"names":{"en":"GibTel"}},
+    {"names":{"en":"Melmasti"}}
   ],
   "prefixes": {
     "35051": [null,0],

@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Disneyland",
-  "zh": "香港迪士尼乐园",
-  "zhHant": "香港迪士尼樂園",
+  "names": {
+    "en": "Hong Kong Disneyland",
+    "zh-Hans": "香港迪士尼乐园",
+    "zh-Hant": "香港迪士尼樂園"
+  },
   "owner": "disney",
   "category": "lifestyle",
   "type": "attraction",

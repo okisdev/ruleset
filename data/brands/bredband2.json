@@ -1,7 +1,7 @@
 {
-  "name": "Bredband2",
-  "zh": "Bredband2",
-  "zhHant": "Bredband2",
+  "names": {
+    "en": "Bredband2"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞典的宽带",

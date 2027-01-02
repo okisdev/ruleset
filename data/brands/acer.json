@@ -1,7 +1,9 @@
 {
-  "name": "Acer",
-  "zh": "宏碁",
-  "zhHant": "宏碁",
+  "names": {
+    "en": "Acer",
+    "zh-Hans": "宏碁",
+    "zh-Hant": "宏碁"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "电脑",

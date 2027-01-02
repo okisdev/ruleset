@@ -1,7 +1,7 @@
 {
-  "name": "Stop & Shop",
-  "zh": "Stop & Shop",
-  "zhHant": "Stop & Shop",
+  "names": {
+    "en": "Stop & Shop"
+  },
   "owner": "ahold-delhaize",
   "category": "shopping",
   "type": "supermarket",

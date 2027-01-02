@@ -1,7 +1,7 @@
 {
-  "name": "Freedomsat",
-  "zh": "Freedomsat",
-  "zhHant": "Freedomsat",
+  "names": {
+    "en": "Freedomsat"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的卫星通信",

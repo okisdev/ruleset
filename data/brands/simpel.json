@@ -1,7 +1,7 @@
 {
-  "name": "Simpel",
-  "zh": "Simpel",
-  "zhHant": "Simpel",
+  "names": {
+    "en": "Simpel"
+  },
   "owner": "odido",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Coopeguanacaste",
-  "zh": "Coopeguanacaste",
-  "zhHant": "Coopeguanacaste",
+  "names": {
+    "en": "Coopeguanacaste"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "哥斯达黎加的能源公司，兼营宽带",

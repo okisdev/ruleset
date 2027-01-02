@@ -1,7 +1,9 @@
 {
-  "name": "Play Poland",
-  "zh": "Play 波兰",
-  "zhHant": "Play 波蘭",
+  "names": {
+    "en": "Play Poland",
+    "zh-Hans": "Play 波兰",
+    "zh-Hant": "Play 波蘭"
+  },
   "owner": "iliad-group",
   "category": "lifestyle",
   "type": "telecom",

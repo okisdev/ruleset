@@ -1,7 +1,9 @@
 {
-  "name": "Shonan Monorail",
-  "zh": "湘南单轨电车",
-  "zhHant": "湘南單軌電車",
+  "names": {
+    "en": "Shonan Monorail",
+    "zh-Hans": "湘南单轨电车",
+    "zh-Hant": "湘南單軌電車"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的单轨电车",

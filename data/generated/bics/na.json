@@ -1,9 +1,9 @@
 {
-  "BBNLNANA": {"name":"BANK BIC NAMIBIA LIMITED","lei":"549300EKSPGLIOFNIL18"},
-  "BWLINANX": {"name":"Bank Windhoek Limited","lei":"254900EMS4ER3PNV8B15"},
-  "CBKNNANX": {"name":"BANK OF NAMIBIA","lei":"549300DZ1EJ2E3OFRX83"},
-  "FIRNNANX": {"name":"FIRST NATIONAL BANK OF NAMIBIA LIMITED","lei":"213800LOOIKEUNRJNB34"},
-  "FLMSNANX": {"name":"Simonis Storm Securities (Proprietary) Limited","lei":"549300UU5CUEOOXQU935"},
-  "SBNMNANX": {"name":"Standard Bank Namibia Limited","lei":"254900K6TJFDYKSQWV49"},
-  "XNAMNAN1": {"name":"NAMIBIA SECURITIES EXCHANGE","lei":"213800YEVZJ54GZQT342"}
+  "BBNLNANA": {"names":{"en":"BANK BIC NAMIBIA LIMITED"},"lei":"549300EKSPGLIOFNIL18"},
+  "BWLINANX": {"names":{"en":"Bank Windhoek Limited"},"lei":"254900EMS4ER3PNV8B15"},
+  "CBKNNANX": {"names":{"en":"BANK OF NAMIBIA"},"lei":"549300DZ1EJ2E3OFRX83"},
+  "FIRNNANX": {"names":{"en":"FIRST NATIONAL BANK OF NAMIBIA LIMITED"},"lei":"213800LOOIKEUNRJNB34"},
+  "FLMSNANX": {"names":{"en":"Simonis Storm Securities (Proprietary) Limited"},"lei":"549300UU5CUEOOXQU935"},
+  "SBNMNANX": {"names":{"en":"Standard Bank Namibia Limited"},"lei":"254900K6TJFDYKSQWV49"},
+  "XNAMNAN1": {"names":{"en":"NAMIBIA SECURITIES EXCHANGE"},"lei":"213800YEVZJ54GZQT342"}
 }

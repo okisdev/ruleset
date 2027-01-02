@@ -1,7 +1,9 @@
 {
-  "name": "Urumqi Air",
-  "zh": "乌鲁木齐航空",
-  "zhHant": "烏魯木齊航空",
+  "names": {
+    "en": "Urumqi Air",
+    "zh-Hans": "乌鲁木齐航空",
+    "zh-Hant": "烏魯木齊航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

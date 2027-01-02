@@ -1,7 +1,7 @@
 {
-  "name": "Oui Móvil",
-  "zh": "Oui Móvil",
-  "zhHant": "Oui Móvil",
+  "names": {
+    "en": "Oui Móvil"
+  },
   "owner": "grupo-salinas",
   "category": "lifestyle",
   "type": "telecom",

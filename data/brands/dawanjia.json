@@ -1,7 +1,9 @@
 {
-  "name": "Dawanjia",
-  "zh": "大玩家超乐场",
-  "zhHant": "大玩家超樂場",
+  "names": {
+    "en": "Dawanjia",
+    "zh-Hans": "大玩家超乐场",
+    "zh-Hant": "大玩家超樂場"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "街机",

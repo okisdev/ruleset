@@ -1,7 +1,9 @@
 {
-  "name": "Gillette",
-  "zh": "吉列",
-  "zhHant": "吉列",
+  "names": {
+    "en": "Gillette",
+    "zh-Hans": "吉列",
+    "zh-Hant": "吉列"
+  },
   "owner": "procter-gamble",
   "category": "shopping",
   "type": "health-beauty",

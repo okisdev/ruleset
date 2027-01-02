@@ -1,7 +1,9 @@
 {
-  "name": "Vision Technologies Bangladesh",
-  "zh": "Vision Technologies 孟加拉国",
-  "zhHant": "Vision Technologies 孟加拉",
+  "names": {
+    "en": "Vision Technologies Bangladesh",
+    "zh-Hans": "Vision Technologies 孟加拉国",
+    "zh-Hant": "Vision Technologies 孟加拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

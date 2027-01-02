@@ -1,7 +1,9 @@
 {
-  "name": "Superdry",
-  "zh": "极度干燥",
-  "zhHant": "極度乾燥",
+  "names": {
+    "en": "Superdry",
+    "zh-Hans": "极度干燥",
+    "zh-Hant": "極度乾燥"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

@@ -1,7 +1,7 @@
 {
-  "name": "MSN",
-  "zh": "MSN",
-  "zhHant": "MSN",
+  "names": {
+    "en": "MSN"
+  },
   "owner": "microsoft",
   "category": "news",
   "type": "news",

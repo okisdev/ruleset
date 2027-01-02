@@ -1,7 +1,7 @@
 {
-  "name": "B&H Photo Video",
-  "zh": "B&H Photo Video",
-  "zhHant": "B&H Photo Video",
+  "names": {
+    "en": "B&H Photo Video"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "美国的摄影器材店",

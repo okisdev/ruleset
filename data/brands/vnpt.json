@@ -1,7 +1,7 @@
 {
-  "name": "VNPT",
-  "zh": "VNPT",
-  "zhHant": "VNPT",
+  "names": {
+    "en": "VNPT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的卫星宽带",

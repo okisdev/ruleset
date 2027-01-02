@@ -1,7 +1,9 @@
 {
-  "name": "Kyoto Tango Railway",
-  "zh": "京都丹后铁道",
-  "zhHant": "京都丹後鐵道",
+  "names": {
+    "en": "Kyoto Tango Railway",
+    "zh-Hans": "京都丹后铁道",
+    "zh-Hant": "京都丹後鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

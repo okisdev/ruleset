@@ -1,7 +1,7 @@
 {
-  "name": "Viator",
-  "zh": "Viator",
-  "zhHant": "Viator",
+  "names": {
+    "en": "Viator"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "当地游玩",

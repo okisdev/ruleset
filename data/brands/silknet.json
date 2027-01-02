@@ -1,7 +1,7 @@
 {
-  "name": "Silknet",
-  "zh": "Silknet",
-  "zhHant": "Silknet",
+  "names": {
+    "en": "Silknet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的运营商",

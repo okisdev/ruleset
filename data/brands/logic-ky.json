@@ -1,7 +1,7 @@
 {
-  "name": "Logic Cayman",
-  "zh": "Logic Cayman",
-  "zhHant": "Logic Cayman",
+  "names": {
+    "en": "Logic Cayman"
+  },
   "owner": "atn-international",
   "category": "lifestyle",
   "type": "telecom",

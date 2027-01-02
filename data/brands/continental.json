@@ -1,7 +1,9 @@
 {
-  "name": "Continental",
-  "zh": "德国马牌",
-  "zhHant": "德國馬牌",
+  "names": {
+    "en": "Continental",
+    "zh-Hans": "德国马牌",
+    "zh-Hant": "德國馬牌"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "轮胎",

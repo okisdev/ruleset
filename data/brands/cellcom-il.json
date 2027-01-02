@@ -1,7 +1,9 @@
 {
-  "name": "Cellcom Israel",
-  "zh": "Cellcom 以色列",
-  "zhHant": "Cellcom 以色列",
+  "names": {
+    "en": "Cellcom Israel",
+    "zh-Hans": "Cellcom 以色列",
+    "zh-Hant": "Cellcom 以色列"
+  },
   "owner": "cellcom-il",
   "category": "lifestyle",
   "type": "telecom",

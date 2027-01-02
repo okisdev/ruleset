@@ -1,7 +1,7 @@
 {
-  "name": "APUA inet",
-  "zh": "APUA inet",
-  "zhHant": "APUA inet",
+  "names": {
+    "en": "APUA inet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "安提瓜和巴布达的运营商",

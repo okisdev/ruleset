@@ -1,7 +1,7 @@
 {
-  "name": "Tuvalu Telecom",
-  "zh": "Tuvalu Telecom",
-  "zhHant": "Tuvalu Telecom",
+  "names": {
+    "en": "Tuvalu Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "图瓦卢的运营商",

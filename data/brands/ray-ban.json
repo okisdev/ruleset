@@ -1,7 +1,9 @@
 {
-  "name": "Ray-Ban",
-  "zh": "雷朋",
-  "zhHant": "雷朋",
+  "names": {
+    "en": "Ray-Ban",
+    "zh-Hans": "雷朋",
+    "zh-Hant": "雷朋"
+  },
   "owner": "luxottica",
   "category": "shopping",
   "type": "eyewear",

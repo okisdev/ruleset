@@ -1,7 +1,9 @@
 {
-  "name": "State Taxation Administration",
-  "zh": "国家税务总局",
-  "zhHant": "國家稅務總局",
+  "names": {
+    "en": "State Taxation Administration",
+    "zh-Hans": "国家税务总局",
+    "zh-Hant": "國家稅務總局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "税款",

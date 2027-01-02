@@ -1,7 +1,7 @@
 {
-  "name": "Tabnine",
-  "zh": "Tabnine",
-  "zhHant": "Tabnine",
+  "names": {
+    "en": "Tabnine"
+  },
   "category": "ai",
   "type": "software",
   "domains": [

@@ -1,7 +1,7 @@
 {
-  "name": "Gandi",
-  "zh": "Gandi",
-  "zhHant": "Gandi",
+  "names": {
+    "en": "Gandi"
+  },
   "category": "cloud",
   "type": "software",
   "about": "域名",

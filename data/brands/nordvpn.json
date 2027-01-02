@@ -1,7 +1,7 @@
 {
-  "name": "NordVPN",
-  "zh": "NordVPN",
-  "zhHant": "NordVPN",
+  "names": {
+    "en": "NordVPN"
+  },
   "category": "productivity",
   "type": "software",
   "about": "VPN",

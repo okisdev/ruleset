@@ -1,7 +1,9 @@
 {
-  "name": "Parkson",
-  "zh": "百盛",
-  "zhHant": "百盛",
+  "names": {
+    "en": "Parkson",
+    "zh-Hans": "百盛",
+    "zh-Hant": "百盛"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "百货",

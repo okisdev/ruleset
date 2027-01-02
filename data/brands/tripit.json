@@ -1,7 +1,7 @@
 {
-  "name": "TripIt",
-  "zh": "TripIt",
-  "zhHant": "TripIt",
+  "names": {
+    "en": "TripIt"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "行程整理",

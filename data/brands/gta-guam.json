@@ -1,7 +1,7 @@
 {
-  "name": "GTA",
-  "zh": "GTA",
-  "zhHant": "GTA",
+  "names": {
+    "en": "GTA"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "关岛的运营商",

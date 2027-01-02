@@ -1,7 +1,7 @@
 {
-  "name": "Aeroitalia",
-  "zh": "Aeroitalia",
-  "zhHant": "Aeroitalia",
+  "names": {
+    "en": "Aeroitalia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "意大利的航空公司",

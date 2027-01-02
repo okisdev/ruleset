@@ -1,7 +1,9 @@
 {
-  "name": "Gtd Colombia",
-  "zh": "Gtd 哥伦比亚",
-  "zhHant": "Gtd 哥倫比亞",
+  "names": {
+    "en": "Gtd Colombia",
+    "zh-Hans": "Gtd 哥伦比亚",
+    "zh-Hant": "Gtd 哥倫比亞"
+  },
   "owner": "grupo-gtd",
   "category": "lifestyle",
   "type": "telecom",

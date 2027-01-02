@@ -1,7 +1,7 @@
 {
-  "name": "Letai",
-  "zh": "Letai",
-  "zhHant": "Letai",
+  "names": {
+    "en": "Letai"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的运营商",

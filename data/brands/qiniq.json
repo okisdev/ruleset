@@ -1,7 +1,7 @@
 {
-  "name": "Qiniq",
-  "zh": "Qiniq",
-  "zhHant": "Qiniq",
+  "names": {
+    "en": "Qiniq"
+  },
   "owner": "ssi-canada",
   "category": "lifestyle",
   "type": "telecom",

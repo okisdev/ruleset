@@ -1,7 +1,9 @@
 {
-  "name": "Mammut",
-  "zh": "猛犸象",
-  "zhHant": "猛獁象",
+  "names": {
+    "en": "Mammut",
+    "zh-Hans": "猛犸象",
+    "zh-Hant": "猛獁象"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "户外服装",

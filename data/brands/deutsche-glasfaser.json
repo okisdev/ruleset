@@ -1,7 +1,7 @@
 {
-  "name": "Deutsche Glasfaser",
-  "zh": "Deutsche Glasfaser",
-  "zhHant": "Deutsche Glasfaser",
+  "names": {
+    "en": "Deutsche Glasfaser"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的宽带",

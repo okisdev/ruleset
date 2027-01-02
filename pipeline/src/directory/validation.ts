@@ -1,4 +1,4 @@
-import type { Names } from '../formats.ts';
+import type { Named, Names } from '../formats.ts';
 
 export interface Checks {
   fail: (message: string) => void;
@@ -19,10 +19,28 @@ export const isList = (value: unknown, accepts: (item: any) => boolean) =>
   new Set(value).size === value.length &&
   value.every((item) => accepts(item));
 
-/** English, Simplified Chinese and Traditional Chinese each have a field. A brand without a Chinese name repeats the one it uses. */
-export function nameError({ name, zh, zhHant }: Partial<Names>) {
-  if (![name, zh, zhHant].every(isText)) return 'name, zh and zhHant are each required as one line of text';
-  if (/\p{Script=Han}/u.test(name!)) return 'name is in English';
+const isLanguage = (tag: string) => /^[a-z]{2,3}(-[A-Z][a-z]{3})?$/.test(tag);
+export function namesError(names: Names | undefined) {
+  if (typeof names !== 'object' || names === null || !Object.values(names).length) return 'needs names';
+  const wrong = Object.keys(names).find((tag) => !isLanguage(tag) || !isText(names[tag]));
+  if (wrong !== undefined) return `names: ${wrong} is a language with one line of text`;
+  return undefined;
+}
+/** Chinese has a name in both scripts or none, and one that only repeats the English name is left out. */
+export function pairError(names: Names | undefined) {
+  const error = namesError(names);
+  if (error) return error;
+  const { en, 'zh-Hans': simplified, 'zh-Hant': traditional } = names!;
+  if (!simplified !== !traditional) return 'zh-Hans and zh-Hant come together';
+  if (en && simplified === en && traditional === en) return 'leave out a Chinese name that repeats the English one';
+  return undefined;
+}
+/** What the directory keeps by hand has an English name at least. */
+export function nameError({ names }: Partial<Named>) {
+  const error = pairError(names);
+  if (error) return error;
+  if (!names?.en) return 'needs an English name';
+  if (/\p{Script=Han}/u.test(names.en)) return 'the name under en is in English';
   return undefined;
 }
 

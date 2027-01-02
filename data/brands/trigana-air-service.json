@@ -1,7 +1,7 @@
 {
-  "name": "Trigana Air Service",
-  "zh": "Trigana Air Service",
-  "zhHant": "Trigana Air Service",
+  "names": {
+    "en": "Trigana Air Service"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的航空公司",

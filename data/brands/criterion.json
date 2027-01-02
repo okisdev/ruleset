@@ -1,7 +1,9 @@
 {
-  "name": "Criterion Channel",
-  "zh": "标准收藏",
-  "zhHant": "標準收藏",
+  "names": {
+    "en": "Criterion Channel",
+    "zh-Hans": "标准收藏",
+    "zh-Hant": "標準收藏"
+  },
   "category": "video",
   "type": "streaming",
   "about": "艺术电影",

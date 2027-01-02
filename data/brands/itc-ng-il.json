@@ -1,7 +1,9 @@
 {
-  "name": "ITC NG Israel",
-  "zh": "ITC NG 以色列",
-  "zhHant": "ITC NG 以色列",
+  "names": {
+    "en": "ITC NG Israel",
+    "zh-Hans": "ITC NG 以色列",
+    "zh-Hant": "ITC NG 以色列"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "以色列的宽带",

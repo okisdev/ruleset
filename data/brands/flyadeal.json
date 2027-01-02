@@ -1,7 +1,7 @@
 {
-  "name": "flyadeal",
-  "zh": "flyadeal",
-  "zhHant": "flyadeal",
+  "names": {
+    "en": "flyadeal"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "沙特的航空公司",

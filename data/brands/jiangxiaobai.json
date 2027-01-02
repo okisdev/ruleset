@@ -1,7 +1,9 @@
 {
-  "name": "Jiangxiaobai",
-  "zh": "江小白",
-  "zhHant": "江小白",
+  "names": {
+    "en": "Jiangxiaobai",
+    "zh-Hans": "江小白",
+    "zh-Hant": "江小白"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "白酒",

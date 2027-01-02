@@ -1,7 +1,9 @@
 {
-  "name": "Telkom Indonesia",
-  "zh": "Telkom 印度尼西亚",
-  "zhHant": "Telkom 印尼",
+  "names": {
+    "en": "Telkom Indonesia",
+    "zh-Hans": "Telkom 印度尼西亚",
+    "zh-Hant": "Telkom 印尼"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

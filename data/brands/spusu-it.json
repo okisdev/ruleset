@@ -1,7 +1,9 @@
 {
-  "name": "spusu Italy",
-  "zh": "spusu 意大利",
-  "zhHant": "spusu 意大利",
+  "names": {
+    "en": "spusu Italy",
+    "zh-Hans": "spusu 意大利",
+    "zh-Hant": "spusu 意大利"
+  },
   "owner": "mass-response",
   "category": "lifestyle",
   "type": "telecom",

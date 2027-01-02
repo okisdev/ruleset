@@ -1,7 +1,9 @@
 {
-  "name": "Loganair",
-  "zh": "洛根航空",
-  "zhHant": "洛根航空",
+  "names": {
+    "en": "Loganair",
+    "zh-Hans": "洛根航空",
+    "zh-Hant": "洛根航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "英国的航空公司",

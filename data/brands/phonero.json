@@ -1,7 +1,7 @@
 {
-  "name": "Phonero",
-  "zh": "Phonero",
-  "zhHant": "Phonero",
+  "names": {
+    "en": "Phonero"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

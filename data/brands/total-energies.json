@@ -1,7 +1,9 @@
 {
-  "name": "TotalEnergies",
-  "zh": "道达尔能源",
-  "zhHant": "道達爾能源",
+  "names": {
+    "en": "TotalEnergies",
+    "zh-Hans": "道达尔能源",
+    "zh-Hant": "道達爾能源"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

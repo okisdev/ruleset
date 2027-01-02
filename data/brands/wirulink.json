@@ -1,7 +1,7 @@
 {
-  "name": "WIRUlink",
-  "zh": "WIRUlink",
-  "zhHant": "WIRUlink",
+  "names": {
+    "en": "WIRUlink"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

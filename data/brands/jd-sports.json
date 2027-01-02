@@ -1,7 +1,7 @@
 {
-  "name": "JD Sports",
-  "zh": "JD Sports",
-  "zhHant": "JD Sports",
+  "names": {
+    "en": "JD Sports"
+  },
   "owner": "jd-sports",
   "category": "shopping",
   "type": "clothing",

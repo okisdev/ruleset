@@ -1,7 +1,7 @@
 {
-  "name": "Nihao Mobile",
-  "zh": "Nihao Mobile",
-  "zhHant": "Nihao Mobile",
+  "names": {
+    "en": "Nihao Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的虚拟运营商",

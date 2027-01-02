@@ -1,7 +1,7 @@
 {
-  "name": "eir",
-  "zh": "eir",
-  "zhHant": "eir",
+  "names": {
+    "en": "eir"
+  },
   "owner": "eir-group",
   "category": "lifestyle",
   "type": "telecom",

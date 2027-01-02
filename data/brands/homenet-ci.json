@@ -1,7 +1,7 @@
 {
-  "name": "HomeNet Channel Islands",
-  "zh": "HomeNet Channel Islands",
-  "zhHant": "HomeNet Channel Islands",
+  "names": {
+    "en": "HomeNet Channel Islands"
+  },
   "owner": "newtel",
   "category": "lifestyle",
   "type": "telecom",

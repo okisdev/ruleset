@@ -1,7 +1,9 @@
 {
-  "name": "BandwagonHost",
-  "zh": "搬瓦工",
-  "zhHant": "搬瓦工",
+  "names": {
+    "en": "BandwagonHost",
+    "zh-Hans": "搬瓦工",
+    "zh-Hant": "搬瓦工"
+  },
   "category": "cloud",
   "type": "software",
   "about": "云主机",

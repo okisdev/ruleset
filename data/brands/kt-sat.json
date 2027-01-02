@@ -1,7 +1,7 @@
 {
-  "name": "KT SAT",
-  "zh": "KT SAT",
-  "zhHant": "KT SAT",
+  "names": {
+    "en": "KT SAT"
+  },
   "owner": "kt",
   "category": "lifestyle",
   "type": "telecom",

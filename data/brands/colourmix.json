@@ -1,7 +1,9 @@
 {
-  "name": "Colourmix",
-  "zh": "卡莱美",
-  "zhHant": "卡萊美",
+  "names": {
+    "en": "Colourmix",
+    "zh-Hans": "卡莱美",
+    "zh-Hant": "卡萊美"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "香港的美妆连锁",

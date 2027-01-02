@@ -1,7 +1,7 @@
 {
-  "name": "Fandango",
-  "zh": "Fandango",
-  "zhHant": "Fandango",
+  "names": {
+    "en": "Fandango"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "美国的电影票",

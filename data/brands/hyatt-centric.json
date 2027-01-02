@@ -1,7 +1,9 @@
 {
-  "name": "Hyatt Centric",
-  "zh": "凯悦尚萃酒店",
-  "zhHant": "凱悅尚萃酒店",
+  "names": {
+    "en": "Hyatt Centric",
+    "zh-Hans": "凯悦尚萃酒店",
+    "zh-Hant": "凱悅尚萃酒店"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

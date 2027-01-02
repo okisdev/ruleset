@@ -1,7 +1,7 @@
 {
-  "bnadz": {"region":"us","name":"Dream Nashville","city":"Nashville","address":"210 4th Ave N, 37219","url":"https://www.hyatt.com/dream-hotels/en-US/bnadz-dream-nashville","position":[-86.7791,36.1643]},
-  "laxdz": {"region":"us","name":"Dream Hollywood","city":"Hollywood","address":"6417 Selma Ave, 90028","url":"https://www.hyatt.com/dream-hotels/en-US/laxdz-dream-hollywood","position":[-118.3302,34.1002]},
-  "miadz": {"region":"us","name":"Dream South Beach","city":"Miami Beach","address":"1111 Collins Ave, 33139","url":"https://www.hyatt.com/dream-hotels/en-US/miadz-dream-south-beach","position":[-80.1312,25.7824]},
-  "nycdd": {"region":"us","name":"Dream Downtown","city":"New York","address":"355 W 16th Street, 10011","url":"https://www.hyatt.com/dream-hotels/en-US/nycdd-dream-downtown","position":[-74.0035,40.7425]},
-  "nycdm": {"region":"us","name":"Dream Midtown","city":"New York","address":"210 W 55th Street, 10019","url":"https://www.hyatt.com/dream-hotels/en-US/nycdm-dream-midtown","position":[-73.982,40.7646]}
+  "bnadz": {"region":"us","names":{"en":"Dream Nashville"},"city":"Nashville","address":"210 4th Ave N, 37219","url":"https://www.hyatt.com/dream-hotels/en-US/bnadz-dream-nashville","position":[-86.7791,36.1643]},
+  "laxdz": {"region":"us","names":{"en":"Dream Hollywood"},"city":"Hollywood","address":"6417 Selma Ave, 90028","url":"https://www.hyatt.com/dream-hotels/en-US/laxdz-dream-hollywood","position":[-118.3302,34.1002]},
+  "miadz": {"region":"us","names":{"en":"Dream South Beach"},"city":"Miami Beach","address":"1111 Collins Ave, 33139","url":"https://www.hyatt.com/dream-hotels/en-US/miadz-dream-south-beach","position":[-80.1312,25.7824]},
+  "nycdd": {"region":"us","names":{"en":"Dream Downtown"},"city":"New York","address":"355 W 16th Street, 10011","url":"https://www.hyatt.com/dream-hotels/en-US/nycdd-dream-downtown","position":[-74.0035,40.7425]},
+  "nycdm": {"region":"us","names":{"en":"Dream Midtown"},"city":"New York","address":"210 W 55th Street, 10019","url":"https://www.hyatt.com/dream-hotels/en-US/nycdm-dream-midtown","position":[-73.982,40.7646]}
 }

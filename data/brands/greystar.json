@@ -1,7 +1,7 @@
 {
-  "name": "Greystar",
-  "zh": "Greystar",
-  "zhHant": "Greystar",
+  "names": {
+    "en": "Greystar"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "美国的公寓管理",

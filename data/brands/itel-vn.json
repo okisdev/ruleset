@@ -1,7 +1,9 @@
 {
-  "name": "iTel Vietnam",
-  "zh": "iTel 越南",
-  "zhHant": "iTel 越南",
+  "names": {
+    "en": "iTel Vietnam",
+    "zh-Hans": "iTel 越南",
+    "zh-Hant": "iTel 越南"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的虚拟运营商",

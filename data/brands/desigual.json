@@ -1,7 +1,7 @@
 {
-  "name": "Desigual",
-  "zh": "Desigual",
-  "zhHant": "Desigual",
+  "names": {
+    "en": "Desigual"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

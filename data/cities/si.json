@@ -1,4 +1,4 @@
 {
-  "ljubljana": {"name":"Ljubljana","zh":"卢布尔雅那","zhHant":"盧布爾雅那","subdivision":"061","position":[14.515,46.0553],"timezone":"Europe/Ljubljana","population":310000,"wikidata":"Q437"},
-  "maribor": {"name":"Maribor","zh":"马里博尔","zhHant":"馬里博爾","subdivision":"070","position":[15.65,46.5405],"timezone":"Europe/Ljubljana","population":110000,"wikidata":"Q1010"}
+  "ljubljana": {"names":{"en":"Ljubljana","zh-Hans":"卢布尔雅那","zh-Hant":"盧布爾雅那"},"subdivision":"061","position":[14.515,46.0553],"timezone":"Europe/Ljubljana","population":310000,"wikidata":"Q437"},
+  "maribor": {"names":{"en":"Maribor","zh-Hans":"马里博尔","zh-Hant":"馬里博爾"},"subdivision":"070","position":[15.65,46.5405],"timezone":"Europe/Ljubljana","population":110000,"wikidata":"Q1010"}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Nikon",
-  "zh": "尼康",
-  "zhHant": "尼康",
+  "names": {
+    "en": "Nikon",
+    "zh-Hans": "尼康",
+    "zh-Hant": "尼康"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "相机",

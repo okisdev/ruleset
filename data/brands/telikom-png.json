@@ -1,7 +1,7 @@
 {
-  "name": "Telikom PNG",
-  "zh": "Telikom PNG",
-  "zhHant": "Telikom PNG",
+  "names": {
+    "en": "Telikom PNG"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴布亚新几内亚的运营商",

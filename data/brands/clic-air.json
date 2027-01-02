@@ -1,7 +1,7 @@
 {
-  "name": "Clic Air",
-  "zh": "Clic Air",
-  "zhHant": "Clic Air",
+  "names": {
+    "en": "Clic Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "哥伦比亚的航空公司",

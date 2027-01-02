@@ -1,15 +1,16 @@
-import type { Point, Titles } from './model.ts';
+import type { Names } from '../formats.ts';
+import type { Point } from './model.ts';
 
 /** One departure or arrival. A code is one of the scheme that the feed of the network names. */
 export interface LiveCall {
   line: string;
   /** Where it goes: a code, or the words of the source. */
   to?: string;
-  towards?: Partial<Titles>;
+  towards?: Names;
   platform?: string;
   /** Milliseconds since 1970, with the words of the source when it gives no time. */
   time?: number;
-  label?: Partial<Titles>;
+  label?: Names;
   /** Comes from observations and not from the timetable. */
   monitored?: boolean;
   arrives?: true;
@@ -23,7 +24,7 @@ export interface LiveCall {
   cars?: number;
   via?: string;
   special?: true;
-  remark?: Partial<Titles>;
+  remark?: Names;
 }
 export interface LiveBoard {
   updated: number;
@@ -59,7 +60,7 @@ export interface LiveNotice {
   place?: string;
   normal?: true;
   level?: 'low' | 'medium' | 'high';
-  text?: Partial<Titles>;
+  text?: Names;
   published?: number;
   until?: number;
 }

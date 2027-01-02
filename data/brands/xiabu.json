@@ -1,7 +1,9 @@
 {
-  "name": "Xiabu Xiabu",
-  "zh": "呷哺呷哺",
-  "zhHant": "呷哺呷哺",
+  "names": {
+    "en": "Xiabu Xiabu",
+    "zh-Hans": "呷哺呷哺",
+    "zh-Hant": "呷哺呷哺"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "小火锅",

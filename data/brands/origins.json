@@ -1,7 +1,9 @@
 {
-  "name": "Origins",
-  "zh": "悦木之源",
-  "zhHant": "悦木之源",
+  "names": {
+    "en": "Origins",
+    "zh-Hans": "悦木之源",
+    "zh-Hant": "悦木之源"
+  },
   "owner": "estee-lauder-companies",
   "category": "shopping",
   "type": "health-beauty",

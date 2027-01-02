@@ -1,7 +1,7 @@
 {
-  "name": "One Communications",
-  "zh": "One Communications",
-  "zhHant": "One Communications",
+  "names": {
+    "en": "One Communications"
+  },
   "owner": "atn-international",
   "category": "lifestyle",
   "type": "telecom",

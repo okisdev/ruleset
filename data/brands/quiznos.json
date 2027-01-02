@@ -1,7 +1,7 @@
 {
-  "name": "Quiznos",
-  "zh": "Quiznos",
-  "zhHant": "Quiznos",
+  "names": {
+    "en": "Quiznos"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的三明治",

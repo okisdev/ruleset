@@ -1,7 +1,9 @@
 {
-  "name": "JR Central",
-  "zh": "JR 东海",
-  "zhHant": "JR 東海",
+  "names": {
+    "en": "JR Central",
+    "zh-Hans": "JR 东海",
+    "zh-Hant": "JR 東海"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "东海道新干线",

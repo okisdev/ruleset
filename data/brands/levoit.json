@@ -1,7 +1,7 @@
 {
-  "name": "Levoit",
-  "zh": "Levoit",
-  "zhHant": "Levoit",
+  "names": {
+    "en": "Levoit"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "空气净化器",

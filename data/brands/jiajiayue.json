@@ -1,7 +1,9 @@
 {
-  "name": "Jiajiayue",
-  "zh": "家家悦",
-  "zhHant": "家家悦",
+  "names": {
+    "en": "Jiajiayue",
+    "zh-Hans": "家家悦",
+    "zh-Hant": "家家悦"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "山东的超市",

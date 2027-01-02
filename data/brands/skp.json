@@ -1,7 +1,7 @@
 {
-  "name": "SKP",
-  "zh": "SKP",
-  "zhHant": "SKP",
+  "names": {
+    "en": "SKP"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "高端百货",

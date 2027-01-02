@@ -1,7 +1,9 @@
 {
-  "name": "Taiwan Railway",
-  "zh": "台湾铁路",
-  "zhHant": "臺灣鐵路",
+  "names": {
+    "en": "Taiwan Railway",
+    "zh-Hans": "台湾铁路",
+    "zh-Hant": "臺灣鐵路"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "台湾的铁路",

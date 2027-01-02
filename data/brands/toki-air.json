@@ -1,7 +1,7 @@
 {
-  "name": "Toki Air",
-  "zh": "Toki Air",
-  "zhHant": "Toki Air",
+  "names": {
+    "en": "Toki Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

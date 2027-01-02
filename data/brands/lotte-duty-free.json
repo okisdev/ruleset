@@ -1,7 +1,9 @@
 {
-  "name": "Lotte Duty Free",
-  "zh": "乐天免税店",
-  "zhHant": "樂天免稅店",
+  "names": {
+    "en": "Lotte Duty Free",
+    "zh-Hans": "乐天免税店",
+    "zh-Hant": "樂天免稅店"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "韩国乐天免税店",

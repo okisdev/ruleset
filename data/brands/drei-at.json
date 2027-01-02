@@ -1,7 +1,9 @@
 {
-  "name": "Drei Austria",
-  "zh": "Drei 奥地利",
-  "zhHant": "Drei 奧地利",
+  "names": {
+    "en": "Drei Austria",
+    "zh-Hans": "Drei 奥地利",
+    "zh-Hant": "Drei 奧地利"
+  },
   "owner": "ck-hutchison",
   "category": "lifestyle",
   "type": "telecom",

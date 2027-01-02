@@ -1,7 +1,9 @@
 {
-  "name": "Chaumet",
-  "zh": "尚美巴黎",
-  "zhHant": "尚美巴黎",
+  "names": {
+    "en": "Chaumet",
+    "zh-Hans": "尚美巴黎",
+    "zh-Hant": "尚美巴黎"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "jewelry",

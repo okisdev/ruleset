@@ -1,7 +1,9 @@
 {
-  "name": "DHL",
-  "zh": "敦豪",
-  "zhHant": "敦豪",
+  "names": {
+    "en": "DHL",
+    "zh-Hans": "敦豪",
+    "zh-Hant": "敦豪"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "国际快递",

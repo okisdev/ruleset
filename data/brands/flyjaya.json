@@ -1,7 +1,7 @@
 {
-  "name": "FlyJaya",
-  "zh": "FlyJaya",
-  "zhHant": "FlyJaya",
+  "names": {
+    "en": "FlyJaya"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的航空公司",

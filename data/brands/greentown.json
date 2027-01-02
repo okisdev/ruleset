@@ -1,7 +1,9 @@
 {
-  "name": "Greentown",
-  "zh": "绿城中国",
-  "zhHant": "綠城中國",
+  "names": {
+    "en": "Greentown",
+    "zh-Hans": "绿城中国",
+    "zh-Hant": "綠城中國"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "开发商",

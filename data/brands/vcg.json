@@ -1,7 +1,9 @@
 {
-  "name": "Visual China Group",
-  "zh": "视觉中国",
-  "zhHant": "視覺中國",
+  "names": {
+    "en": "Visual China Group",
+    "zh-Hans": "视觉中国",
+    "zh-Hant": "視覺中國"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "图片素材",

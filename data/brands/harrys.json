@@ -1,7 +1,7 @@
 {
-  "name": "Harry's",
-  "zh": "Harry's",
-  "zhHant": "Harry's",
+  "names": {
+    "en": "Harry's"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "剃须刀",

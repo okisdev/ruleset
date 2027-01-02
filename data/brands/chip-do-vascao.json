@@ -1,7 +1,7 @@
 {
-  "name": "Chip do Vascão",
-  "zh": "Chip do Vascão",
-  "zhHant": "Chip do Vascão",
+  "names": {
+    "en": "Chip do Vascão"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

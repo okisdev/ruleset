@@ -1,7 +1,9 @@
 {
-  "name": "Iberostar Beachfront Resorts",
-  "zh": "伊贝罗斯塔海滨度假村",
-  "zhHant": "伊貝羅斯塔海濱度假村",
+  "names": {
+    "en": "Iberostar Beachfront Resorts",
+    "zh-Hans": "伊贝罗斯塔海滨度假村",
+    "zh-Hant": "伊貝羅斯塔海濱度假村"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

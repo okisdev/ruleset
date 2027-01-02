@@ -1,7 +1,7 @@
 {
-  "name": "Casper",
-  "zh": "Casper",
-  "zhHant": "Casper",
+  "names": {
+    "en": "Casper"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "床垫",

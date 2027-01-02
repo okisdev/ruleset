@@ -1,7 +1,7 @@
 {
-  "name": "ABEMA",
-  "zh": "ABEMA",
-  "zhHant": "ABEMA",
+  "names": {
+    "en": "ABEMA"
+  },
   "category": "video",
   "type": "streaming",
   "about": "日本的网络电视",

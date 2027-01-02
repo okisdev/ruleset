@@ -1,7 +1,7 @@
 {
-  "name": "Fly Jinnah",
-  "zh": "Fly Jinnah",
-  "zhHant": "Fly Jinnah",
+  "names": {
+    "en": "Fly Jinnah"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴基斯坦的航空公司",

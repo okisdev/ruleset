@@ -1,7 +1,9 @@
 {
-  "name": "KitchenAid",
-  "zh": "凯膳怡",
-  "zhHant": "凱膳怡",
+  "names": {
+    "en": "KitchenAid",
+    "zh-Hans": "凯膳怡",
+    "zh-Hant": "凱膳怡"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "厨房电器",

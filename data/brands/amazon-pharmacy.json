@@ -1,7 +1,7 @@
 {
-  "name": "Amazon Pharmacy",
-  "zh": "Amazon Pharmacy",
-  "zhHant": "Amazon Pharmacy",
+  "names": {
+    "en": "Amazon Pharmacy"
+  },
   "owner": "amazon",
   "category": "shopping",
   "type": "pharmacy",

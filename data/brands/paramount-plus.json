@@ -1,7 +1,9 @@
 {
-  "name": "Paramount+",
-  "zh": "派拉蒙+",
-  "zhHant": "派拉蒙+",
+  "names": {
+    "en": "Paramount+",
+    "zh-Hans": "派拉蒙+",
+    "zh-Hant": "派拉蒙+"
+  },
   "owner": "paramount",
   "category": "video",
   "type": "streaming",

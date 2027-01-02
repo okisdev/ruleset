@@ -1,7 +1,7 @@
 {
-  "name": "PureGym",
-  "zh": "PureGym",
-  "zhHant": "PureGym",
+  "names": {
+    "en": "PureGym"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "英国的健身房",

@@ -1,7 +1,7 @@
 {
-  "name": "Sierra Wireless",
-  "zh": "Sierra Wireless",
-  "zhHant": "Sierra Wireless",
+  "names": {
+    "en": "Sierra Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "法国、瑞典的虚拟运营商",

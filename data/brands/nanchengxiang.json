@@ -1,7 +1,9 @@
 {
-  "name": "Nanchengxiang",
-  "zh": "南城香",
-  "zhHant": "南城香",
+  "names": {
+    "en": "Nanchengxiang",
+    "zh-Hans": "南城香",
+    "zh-Hant": "南城香"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "北京的快餐",

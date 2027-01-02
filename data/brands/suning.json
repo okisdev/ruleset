@@ -1,7 +1,9 @@
 {
-  "name": "Suning",
-  "zh": "苏宁易购",
-  "zhHant": "蘇寧易購",
+  "names": {
+    "en": "Suning",
+    "zh-Hans": "苏宁易购",
+    "zh-Hant": "蘇寧易購"
+  },
   "category": "shopping",
   "type": "household",
   "about": "家电和综合电商",

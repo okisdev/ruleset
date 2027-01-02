@@ -1,7 +1,7 @@
 {
-  "name": "Tamaani",
-  "zh": "Tamaani",
-  "zhHant": "Tamaani",
+  "names": {
+    "en": "Tamaani"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

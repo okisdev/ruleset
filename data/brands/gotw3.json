@@ -1,7 +1,7 @@
 {
-  "name": "GotW3",
-  "zh": "GotW3",
-  "zhHant": "GotW3",
+  "names": {
+    "en": "GotW3"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Cinnabon",
-  "zh": "Cinnabon",
-  "zhHant": "Cinnabon",
+  "names": {
+    "en": "Cinnabon"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "肉桂卷",

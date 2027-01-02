@@ -1,7 +1,9 @@
 {
-  "name": "Balabala",
-  "zh": "巴拉巴拉",
-  "zhHant": "巴拉巴拉",
+  "names": {
+    "en": "Balabala",
+    "zh-Hans": "巴拉巴拉",
+    "zh-Hant": "巴拉巴拉"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "童装",

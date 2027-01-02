@@ -1,7 +1,7 @@
 {
-  "name": "Taliya",
-  "zh": "Taliya",
-  "zhHant": "Taliya",
+  "names": {
+    "en": "Taliya"
+  },
   "owner": "tci-ir",
   "category": "lifestyle",
   "type": "telecom",

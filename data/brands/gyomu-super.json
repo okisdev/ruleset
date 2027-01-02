@@ -1,7 +1,9 @@
 {
-  "name": "Gyomu Super",
-  "zh": "业务超市",
-  "zhHant": "業務超市",
+  "names": {
+    "en": "Gyomu Super",
+    "zh-Hans": "业务超市",
+    "zh-Hant": "業務超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "日本的平价超市",

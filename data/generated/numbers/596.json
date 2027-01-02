@@ -1,10 +1,10 @@
 {
   "places": [],
   "carriers": [
-    {"name":"SFR Caraibe"},
-    {"name":"Digicel"},
-    {"name":"Orange"},
-    {"name":"Free Caraïbe"}
+    {"names":{"en":"SFR Caraibe"}},
+    {"names":{"en":"Digicel"}},
+    {"names":{"en":"Orange"}},
+    {"names":{"en":"Free Caraïbe"}}
   ],
   "prefixes": {
     "5966960": [null,0],

@@ -1,7 +1,9 @@
 {
-  "name": "LianLian Pay",
-  "zh": "连连支付",
-  "zhHant": "連連支付",
+  "names": {
+    "en": "LianLian Pay",
+    "zh-Hans": "连连支付",
+    "zh-Hant": "連連支付"
+  },
   "category": "finance",
   "type": "payment",
   "about": "跨境收付",

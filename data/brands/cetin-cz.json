@@ -1,7 +1,9 @@
 {
-  "name": "CETIN Czech Republic",
-  "zh": "CETIN 捷克",
-  "zhHant": "CETIN 捷克",
+  "names": {
+    "en": "CETIN Czech Republic",
+    "zh-Hans": "CETIN 捷克",
+    "zh-Hant": "CETIN 捷克"
+  },
   "owner": "ppf-group",
   "category": "lifestyle",
   "type": "telecom",

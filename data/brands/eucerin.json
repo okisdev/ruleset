@@ -1,7 +1,9 @@
 {
-  "name": "Eucerin",
-  "zh": "优色林",
-  "zhHant": "優色林",
+  "names": {
+    "en": "Eucerin",
+    "zh-Hans": "优色林",
+    "zh-Hant": "優色林"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

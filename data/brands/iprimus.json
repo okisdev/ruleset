@@ -1,7 +1,7 @@
 {
-  "name": "iPrimus",
-  "zh": "iPrimus",
-  "zhHant": "iPrimus",
+  "names": {
+    "en": "iPrimus"
+  },
   "owner": "vocus",
   "category": "lifestyle",
   "type": "telecom",

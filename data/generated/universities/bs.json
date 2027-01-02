@@ -1,4 +1,4 @@
 {
-  "01aspja26": {"name":"University of the West Indies","place":"Nassau","position":[-77.3533,25.0617],"domains":["open.uwi.edu"],"url":"https://open.uwi.edu/bahamas","established":1948,"links":0},
-  "01c8qhb70": {"name":"College of The Bahamas","aliases":["UB","University of the Bahamas"],"place":"Nassau","position":[-77.3533,25.0617],"domains":["ub.edu.bs"],"url":"https://www.ub.edu.bs/","established":1974,"links":6}
+  "01aspja26": {"names":{"en":"University of the West Indies"},"place":"Nassau","position":[-77.3533,25.0617],"domains":["open.uwi.edu"],"url":"https://open.uwi.edu/bahamas","established":1948,"links":0},
+  "01c8qhb70": {"names":{"en":"College of The Bahamas"},"aliases":["UB","University of the Bahamas"],"place":"Nassau","position":[-77.3533,25.0617],"domains":["ub.edu.bs"],"url":"https://www.ub.edu.bs/","established":1974,"links":6}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Zain Saudi Arabia",
-  "zh": "Zain 沙特阿拉伯",
-  "zhHant": "Zain 沙地阿拉伯",
+  "names": {
+    "en": "Zain Saudi Arabia",
+    "zh-Hans": "Zain 沙特阿拉伯",
+    "zh-Hant": "Zain 沙地阿拉伯"
+  },
   "owner": "zain-group",
   "category": "lifestyle",
   "type": "telecom",

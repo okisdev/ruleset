@@ -1,7 +1,7 @@
 {
-  "name": "Inngest",
-  "zh": "Inngest",
-  "zhHant": "Inngest",
+  "names": {
+    "en": "Inngest"
+  },
   "category": "developer",
   "type": "software",
   "about": "后台任务",

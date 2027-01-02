@@ -1,11 +1,11 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Tele2"},
-    {"name":"Bite Latvia"},
-    {"name":"LMT"},
-    {"name":"Triatel"},
-    {"name":"UNISTARS"}
+    {"names":{"en":"Tele2"}},
+    {"names":{"en":"Bite Latvia"}},
+    {"names":{"en":"LMT"}},
+    {"names":{"en":"Triatel"}},
+    {"names":{"en":"UNISTARS"}}
   ],
   "prefixes": {
     "371200": [null,0],

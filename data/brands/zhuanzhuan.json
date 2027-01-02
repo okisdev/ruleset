@@ -1,7 +1,9 @@
 {
-  "name": "Zhuanzhuan",
-  "zh": "转转",
-  "zhHant": "轉轉",
+  "names": {
+    "en": "Zhuanzhuan",
+    "zh-Hans": "转转",
+    "zh-Hant": "轉轉"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "二手交易平台",

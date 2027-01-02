@@ -1,7 +1,9 @@
 {
-  "name": "Home2 Suites",
-  "zh": "希尔顿惠庭酒店",
-  "zhHant": "希爾頓惠庭酒店",
+  "names": {
+    "en": "Home2 Suites",
+    "zh-Hans": "希尔顿惠庭酒店",
+    "zh-Hant": "希爾頓惠庭酒店"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

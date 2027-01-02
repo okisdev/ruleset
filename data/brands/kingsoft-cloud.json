@@ -1,7 +1,9 @@
 {
-  "name": "Kingsoft Cloud",
-  "zh": "金山云",
-  "zhHant": "金山雲",
+  "names": {
+    "en": "Kingsoft Cloud",
+    "zh-Hans": "金山云",
+    "zh-Hant": "金山雲"
+  },
   "category": "cloud",
   "type": "software",
   "domains": [

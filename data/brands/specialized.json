@@ -1,7 +1,9 @@
 {
-  "name": "Specialized",
-  "zh": "闪电",
-  "zhHant": "閃電",
+  "names": {
+    "en": "Specialized",
+    "zh-Hans": "闪电",
+    "zh-Hant": "閃電"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "自行车",

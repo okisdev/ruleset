@@ -1,7 +1,7 @@
 {
-  "name": "EcoMobile",
-  "zh": "EcoMobile",
-  "zhHant": "EcoMobile",
+  "names": {
+    "en": "EcoMobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

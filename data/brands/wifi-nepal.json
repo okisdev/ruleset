@@ -1,7 +1,9 @@
 {
-  "name": "WiFi Nepal",
-  "zh": "WiFi 尼泊尔",
-  "zhHant": "WiFi 尼泊爾",
+  "names": {
+    "en": "WiFi Nepal",
+    "zh-Hans": "WiFi 尼泊尔",
+    "zh-Hant": "WiFi 尼泊爾"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼泊尔的宽带",

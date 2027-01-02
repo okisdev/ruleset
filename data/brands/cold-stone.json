@@ -1,7 +1,9 @@
 {
-  "name": "Cold Stone Creamery",
-  "zh": "酷圣石",
-  "zhHant": "酷聖石",
+  "names": {
+    "en": "Cold Stone Creamery",
+    "zh-Hans": "酷圣石",
+    "zh-Hant": "酷聖石"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "冰淇淋",

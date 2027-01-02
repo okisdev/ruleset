@@ -1,7 +1,7 @@
 {
-  "name": "23andMe",
-  "zh": "23andMe",
-  "zhHant": "23andMe",
+  "names": {
+    "en": "23andMe"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "基因检测",

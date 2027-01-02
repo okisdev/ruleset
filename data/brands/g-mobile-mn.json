@@ -1,7 +1,9 @@
 {
-  "name": "G-Mobile Mongolia",
-  "zh": "G-Mobile 蒙古",
-  "zhHant": "G-Mobile 蒙古",
+  "names": {
+    "en": "G-Mobile Mongolia",
+    "zh-Hans": "G-Mobile 蒙古",
+    "zh-Hant": "G-Mobile 蒙古"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "蒙古的运营商",

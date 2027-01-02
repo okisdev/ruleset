@@ -1,7 +1,9 @@
 {
-  "name": "Gulf",
-  "zh": "海湾石油",
-  "zhHant": "海灣石油",
+  "names": {
+    "en": "Gulf",
+    "zh-Hans": "海湾石油",
+    "zh-Hant": "海灣石油"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

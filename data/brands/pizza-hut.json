@@ -1,7 +1,9 @@
 {
-  "name": "Pizza Hut",
-  "zh": "必胜客",
-  "zhHant": "必勝客",
+  "names": {
+    "en": "Pizza Hut",
+    "zh-Hans": "必胜客",
+    "zh-Hant": "必勝客"
+  },
   "owner": "yum",
   "category": "lifestyle",
   "type": "fast-food",

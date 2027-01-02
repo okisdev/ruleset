@@ -1,7 +1,9 @@
 {
-  "name": "JD Auto Care",
-  "zh": "京东养车",
-  "zhHant": "京東養車",
+  "names": {
+    "en": "JD Auto Care",
+    "zh-Hans": "京东养车",
+    "zh-Hant": "京東養車"
+  },
   "owner": "jd",
   "category": "lifestyle",
   "type": "car-care",

@@ -1,7 +1,9 @@
 {
-  "name": "Mercury New Zealand",
-  "zh": "Mercury 新西兰",
-  "zhHant": "Mercury 紐西蘭",
+  "names": {
+    "en": "Mercury New Zealand",
+    "zh-Hans": "Mercury 新西兰",
+    "zh-Hant": "Mercury 紐西蘭"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "新西兰的能源公司，兼营手机和宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Beneunder",
-  "zh": "蕉下",
-  "zhHant": "蕉下",
+  "names": {
+    "en": "Beneunder",
+    "zh-Hans": "蕉下",
+    "zh-Hant": "蕉下"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "防晒服",

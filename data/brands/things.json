@@ -1,7 +1,7 @@
 {
-  "name": "Things",
-  "zh": "Things",
-  "zhHant": "Things",
+  "names": {
+    "en": "Things"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

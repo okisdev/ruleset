@@ -1,7 +1,7 @@
 {
-  "name": "USAA",
-  "zh": "USAA",
-  "zhHant": "USAA",
+  "names": {
+    "en": "USAA"
+  },
   "category": "finance",
   "type": "bank",
   "about": "军人金融",

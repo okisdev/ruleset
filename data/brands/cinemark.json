@@ -1,7 +1,7 @@
 {
-  "name": "Cinemark",
-  "zh": "Cinemark",
-  "zhHant": "Cinemark",
+  "names": {
+    "en": "Cinemark"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "美国的影院",

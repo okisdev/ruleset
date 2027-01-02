@@ -1,7 +1,7 @@
 {
-  "name": "SADV",
-  "zh": "SADV",
-  "zhHant": "SADV",
+  "names": {
+    "en": "SADV"
+  },
   "owner": "maziv",
   "category": "lifestyle",
   "type": "telecom",

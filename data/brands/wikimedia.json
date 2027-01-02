@@ -1,7 +1,9 @@
 {
-  "name": "Wikimedia Foundation",
-  "zh": "维基媒体基金会",
-  "zhHant": "維基媒體基金會",
+  "names": {
+    "en": "Wikimedia Foundation",
+    "zh-Hans": "维基媒体基金会",
+    "zh-Hant": "維基媒體基金會"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "维基百科的捐款",

@@ -1,7 +1,7 @@
 {
-  "basse-terre-baillif-airport": {"iata":"BBR","icao":"TFFB","type":"small","name":"Basse-Terre Baillif Airport","zh":"巴斯特尔机场","zhHant":"巴士地機場","city":"gp-basse-terre","timezone":"America/Guadeloupe","position":[-61.7429,16.0136]},
-  "la-desirade-airport": {"iata":"DSD","icao":"TFFA","type":"small","name":"La Désirade Airport","zh":"拉代西拉德岛机场","zhHant":"拉代西拉德島機場","city":"gp-la-desirade","timezone":"America/Guadeloupe","position":[-61.0844,16.2969]},
-  "marie-galante-airport": {"iata":"GBJ","icao":"TFFM","type":"medium","name":"Marie-Galante Airport","zh":"玛丽-加朗特机场","zhHant":"瑪麗-加朗特機場","city":"gp-grand-bourg","timezone":"America/Guadeloupe","position":[-61.2701,15.8689]},
-  "maryse-conde-international-airport": {"iata":"PTP","icao":"TFFR","type":"large","name":"Maryse Condé International Airport","zh":"皮特尔角城国际机场","zhHant":"皮特爾角城國際機場","city":"gp-pointe-a-pitre","timezone":"America/Guadeloupe","position":[-61.5328,16.2654]},
-  "st-francois-airport": {"iata":"SFC","icao":"TFFC","type":"small","name":"St-François Airport","zh":"St-François Airport","zhHant":"St-François Airport","city":{"name":"St-François","zh":"St-François","zhHant":"St-François"},"timezone":"America/Guadeloupe","position":[-61.2625,16.2578]}
+  "basse-terre-baillif-airport": {"iata":"BBR","icao":"TFFB","type":"small","names":{"en":"Basse-Terre Baillif Airport","zh-Hans":"巴斯特尔机场","zh-Hant":"巴士地機場"},"city":"gp-basse-terre","timezone":"America/Guadeloupe","position":[-61.7429,16.0136]},
+  "la-desirade-airport": {"iata":"DSD","icao":"TFFA","type":"small","names":{"en":"La Désirade Airport","zh-Hans":"拉代西拉德岛机场","zh-Hant":"拉代西拉德島機場"},"city":"gp-la-desirade","timezone":"America/Guadeloupe","position":[-61.0844,16.2969]},
+  "marie-galante-airport": {"iata":"GBJ","icao":"TFFM","type":"medium","names":{"en":"Marie-Galante Airport","zh-Hans":"玛丽-加朗特机场","zh-Hant":"瑪麗-加朗特機場"},"city":"gp-grand-bourg","timezone":"America/Guadeloupe","position":[-61.2701,15.8689]},
+  "maryse-conde-international-airport": {"iata":"PTP","icao":"TFFR","type":"large","names":{"en":"Maryse Condé International Airport","zh-Hans":"皮特尔角城国际机场","zh-Hant":"皮特爾角城國際機場"},"city":"gp-pointe-a-pitre","timezone":"America/Guadeloupe","position":[-61.5328,16.2654]},
+  "st-francois-airport": {"iata":"SFC","icao":"TFFC","type":"small","names":{"en":"St-François Airport"},"city":{"names":{"en":"St-François"}},"timezone":"America/Guadeloupe","position":[-61.2625,16.2578]}
 }

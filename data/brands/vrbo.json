@@ -1,7 +1,7 @@
 {
-  "name": "Vrbo",
-  "zh": "Vrbo",
-  "zhHant": "Vrbo",
+  "names": {
+    "en": "Vrbo"
+  },
   "owner": "expedia-group",
   "category": "lifestyle",
   "type": "travel",

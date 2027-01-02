@@ -1,7 +1,9 @@
 {
-  "name": "Hong Thai Travel",
-  "zh": "康泰旅行社",
-  "zhHant": "康泰旅行社",
+  "names": {
+    "en": "Hong Thai Travel",
+    "zh-Hans": "康泰旅行社",
+    "zh-Hant": "康泰旅行社"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "香港的旅行社",

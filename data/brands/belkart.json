@@ -1,7 +1,7 @@
 {
-  "name": "BELKART",
-  "zh": "BELKART",
-  "zhHant": "BELKART",
+  "names": {
+    "en": "BELKART"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

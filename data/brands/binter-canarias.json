@@ -1,7 +1,9 @@
 {
-  "name": "Binter Canarias",
-  "zh": "宾特航空",
-  "zhHant": "賓特航空",
+  "names": {
+    "en": "Binter Canarias",
+    "zh-Hans": "宾特航空",
+    "zh-Hant": "賓特航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的航空公司",

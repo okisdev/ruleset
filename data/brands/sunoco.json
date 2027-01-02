@@ -1,7 +1,7 @@
 {
-  "name": "Sunoco",
-  "zh": "Sunoco",
-  "zhHant": "Sunoco",
+  "names": {
+    "en": "Sunoco"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

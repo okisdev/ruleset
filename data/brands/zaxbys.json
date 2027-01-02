@@ -1,7 +1,7 @@
 {
-  "name": "Zaxby's",
-  "zh": "Zaxby's",
-  "zhHant": "Zaxby's",
+  "names": {
+    "en": "Zaxby's"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的炸鸡",

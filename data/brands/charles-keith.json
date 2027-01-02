@@ -1,7 +1,9 @@
 {
-  "name": "Charles & Keith",
-  "zh": "小 CK",
-  "zhHant": "小 CK",
+  "names": {
+    "en": "Charles & Keith",
+    "zh-Hans": "小 CK",
+    "zh-Hant": "小 CK"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "鞋包",

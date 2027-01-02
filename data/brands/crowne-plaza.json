@@ -1,7 +1,9 @@
 {
-  "name": "Crowne Plaza",
-  "zh": "皇冠假日酒店",
-  "zhHant": "皇冠假日酒店",
+  "names": {
+    "en": "Crowne Plaza",
+    "zh-Hans": "皇冠假日酒店",
+    "zh-Hant": "皇冠假日酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

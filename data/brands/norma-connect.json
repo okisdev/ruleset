@@ -1,7 +1,7 @@
 {
-  "name": "NORMA Connect",
-  "zh": "NORMA Connect",
-  "zhHant": "NORMA Connect",
+  "names": {
+    "en": "NORMA Connect"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的虚拟运营商",

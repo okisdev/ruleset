@@ -1,7 +1,9 @@
 {
-  "name": "Aima",
-  "zh": "爱玛",
-  "zhHant": "愛瑪",
+  "names": {
+    "en": "Aima",
+    "zh-Hans": "爱玛",
+    "zh-Hant": "愛瑪"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "电动车",

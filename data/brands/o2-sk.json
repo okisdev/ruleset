@@ -1,7 +1,9 @@
 {
-  "name": "O2 Slovakia",
-  "zh": "O2 斯洛伐克",
-  "zhHant": "O2 斯洛伐克",
+  "names": {
+    "en": "O2 Slovakia",
+    "zh-Hans": "O2 斯洛伐克",
+    "zh-Hant": "O2 斯洛伐克"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

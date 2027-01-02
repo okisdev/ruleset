@@ -1,7 +1,9 @@
 {
-  "name": "e& UAE",
-  "zh": "e& 阿联酋",
-  "zhHant": "e& 阿聯酋",
+  "names": {
+    "en": "e& UAE",
+    "zh-Hans": "e& 阿联酋",
+    "zh-Hant": "e& 阿聯酋"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Voyah",
-  "zh": "岚图",
-  "zhHant": "嵐圖",
+  "names": {
+    "en": "Voyah",
+    "zh-Hans": "岚图",
+    "zh-Hant": "嵐圖"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

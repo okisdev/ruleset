@@ -1,7 +1,7 @@
 {
-  "name": "Turso",
-  "zh": "Turso",
-  "zhHant": "Turso",
+  "names": {
+    "en": "Turso"
+  },
   "category": "developer",
   "type": "software",
   "about": "数据库",

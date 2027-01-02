@@ -1,7 +1,9 @@
 {
-  "name": "Peking University",
-  "zh": "北京大学",
-  "zhHant": "北京大學",
+  "names": {
+    "en": "Peking University",
+    "zh-Hans": "北京大学",
+    "zh-Hant": "北京大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

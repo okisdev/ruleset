@@ -1,7 +1,9 @@
 {
-  "name": "Beeline Uzbekistan",
-  "zh": "Beeline 乌兹别克斯坦",
-  "zhHant": "Beeline 烏茲別克",
+  "names": {
+    "en": "Beeline Uzbekistan",
+    "zh-Hans": "Beeline 乌兹别克斯坦",
+    "zh-Hant": "Beeline 烏茲別克"
+  },
   "owner": "veon",
   "category": "lifestyle",
   "type": "telecom",

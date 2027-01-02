@@ -1,7 +1,9 @@
 {
-  "name": "PingPong",
-  "zh": "PingPong 支付",
-  "zhHant": "PingPong 支付",
+  "names": {
+    "en": "PingPong",
+    "zh-Hans": "PingPong 支付",
+    "zh-Hant": "PingPong 支付"
+  },
   "category": "finance",
   "type": "payment",
   "about": "跨境收付",

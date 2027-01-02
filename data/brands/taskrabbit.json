@@ -1,7 +1,7 @@
 {
-  "name": "Taskrabbit",
-  "zh": "Taskrabbit",
-  "zhHant": "Taskrabbit",
+  "names": {
+    "en": "Taskrabbit"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "家政和跑腿",

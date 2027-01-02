@@ -1,7 +1,9 @@
 {
-  "name": "Copa Airlines",
-  "zh": "巴拿马航空",
-  "zhHant": "巴拿馬航空",
+  "names": {
+    "en": "Copa Airlines",
+    "zh-Hans": "巴拿马航空",
+    "zh-Hant": "巴拿馬航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

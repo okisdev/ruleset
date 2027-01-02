@@ -1,7 +1,9 @@
 {
-  "name": "Oral-B",
-  "zh": "欧乐 B",
-  "zhHant": "歐樂 B",
+  "names": {
+    "en": "Oral-B",
+    "zh-Hans": "欧乐 B",
+    "zh-Hant": "歐樂 B"
+  },
   "owner": "procter-gamble",
   "category": "shopping",
   "type": "health-beauty",

@@ -1,7 +1,7 @@
 {
-  "name": "AdenNet",
-  "zh": "AdenNet",
-  "zhHant": "AdenNet",
+  "names": {
+    "en": "AdenNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "也门的宽带",

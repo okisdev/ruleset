@@ -1,7 +1,9 @@
 {
-  "name": "Thai Airways",
-  "zh": "泰国航空",
-  "zhHant": "泰國航空",
+  "names": {
+    "en": "Thai Airways",
+    "zh-Hans": "泰国航空",
+    "zh-Hant": "泰國航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "泰国的航空公司",

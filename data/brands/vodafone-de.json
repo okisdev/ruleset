@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Germany",
-  "zh": "Vodafone 德国",
-  "zhHant": "Vodafone 德國",
+  "names": {
+    "en": "Vodafone Germany",
+    "zh-Hans": "Vodafone 德国",
+    "zh-Hant": "Vodafone 德國"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

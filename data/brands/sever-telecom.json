@@ -1,7 +1,7 @@
 {
-  "name": "Sever Telecom",
-  "zh": "Sever Telecom",
-  "zhHant": "Sever Telecom",
+  "names": {
+    "en": "Sever Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Dewu",
-  "zh": "得物",
-  "zhHant": "得物",
+  "names": {
+    "en": "Dewu",
+    "zh-Hans": "得物",
+    "zh-Hant": "得物"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "潮流鞋服和鉴定",

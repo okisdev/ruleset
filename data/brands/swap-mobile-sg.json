@@ -1,7 +1,9 @@
 {
-  "name": "SWAP Mobile Singapore",
-  "zh": "SWAP Mobile 新加坡",
-  "zhHant": "SWAP Mobile 新加坡",
+  "names": {
+    "en": "SWAP Mobile Singapore",
+    "zh-Hans": "SWAP Mobile 新加坡",
+    "zh-Hant": "SWAP Mobile 新加坡"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新加坡的虚拟运营商",

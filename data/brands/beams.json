@@ -1,7 +1,7 @@
 {
-  "name": "BEAMS",
-  "zh": "BEAMS",
-  "zhHant": "BEAMS",
+  "names": {
+    "en": "BEAMS"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "日本的服装",

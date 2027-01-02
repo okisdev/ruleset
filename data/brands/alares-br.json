@@ -1,7 +1,7 @@
 {
-  "name": "Alares",
-  "zh": "Alares",
-  "zhHant": "Alares",
+  "names": {
+    "en": "Alares"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的宽带",

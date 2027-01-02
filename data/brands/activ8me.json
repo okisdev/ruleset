@@ -1,7 +1,7 @@
 {
-  "name": "Activ8me",
-  "zh": "Activ8me",
-  "zhHant": "Activ8me",
+  "names": {
+    "en": "Activ8me"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的卫星宽带",

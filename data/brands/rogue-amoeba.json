@@ -1,7 +1,7 @@
 {
-  "name": "Rogue Amoeba",
-  "zh": "Rogue Amoeba",
-  "zhHant": "Rogue Amoeba",
+  "names": {
+    "en": "Rogue Amoeba"
+  },
   "category": "productivity",
   "type": "software",
   "about": "音频工具",

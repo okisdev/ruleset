@@ -1,7 +1,9 @@
 {
-  "name": "National Geographic",
-  "zh": "国家地理",
-  "zhHant": "國家地理",
+  "names": {
+    "en": "National Geographic",
+    "zh-Hans": "国家地理",
+    "zh-Hant": "國家地理"
+  },
   "category": "news",
   "type": "news",
   "about": "杂志",

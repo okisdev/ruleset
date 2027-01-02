@@ -1,7 +1,7 @@
 {
-  "name": "HIGH Mobile",
-  "zh": "HIGH Mobile",
-  "zhHant": "HIGH Mobile",
+  "names": {
+    "en": "HIGH Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的虚拟运营商",

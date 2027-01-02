@@ -1,7 +1,7 @@
 {
-  "name": "iQ Networks",
-  "zh": "iQ Networks",
-  "zhHant": "iQ Networks",
+  "names": {
+    "en": "iQ Networks"
+  },
   "owner": "iq-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,1782 +1,2070 @@
 {
   "1global": {
-    "name": "1GLOBAL",
-    "zh": "1GLOBAL",
-    "zhHant": "1GLOBAL"
+    "names": {
+      "en": "1GLOBAL"
+    }
   },
   "2degrees": {
-    "name": "2degrees",
-    "zh": "2degrees",
-    "zhHant": "2degrees"
+    "names": {
+      "en": "2degrees"
+    }
   },
   "4ig": {
-    "name": "4iG",
-    "zh": "4iG",
-    "zhHant": "4iG"
+    "names": {
+      "en": "4iG"
+    }
   },
   "58-group": {
-    "name": "58.com",
-    "zh": "58 同城",
-    "zhHant": "58 同城"
+    "names": {
+      "en": "58.com",
+      "zh-Hans": "58 同城",
+      "zh-Hant": "58 同城"
+    }
   },
   "a1-group": {
-    "name": "A1 Group",
-    "zh": "A1 Group",
-    "zhHant": "A1 Group"
+    "names": {
+      "en": "A1 Group"
+    }
   },
   "abercrombie": {
-    "name": "Abercrombie & Fitch",
-    "zh": "Abercrombie & Fitch",
-    "zhHant": "Abercrombie & Fitch"
+    "names": {
+      "en": "Abercrombie & Fitch"
+    }
   },
   "accor": {
-    "name": "Accor",
-    "zh": "雅高",
-    "zhHant": "雅高"
+    "names": {
+      "en": "Accor",
+      "zh-Hans": "雅高",
+      "zh-Hant": "雅高"
+    }
   },
   "afghan-telecom": {
-    "name": "Afghan Telecom",
-    "zh": "Afghan Telecom",
-    "zhHant": "Afghan Telecom"
+    "names": {
+      "en": "Afghan Telecom"
+    }
   },
   "africell-group": {
-    "name": "Africell Group",
-    "zh": "Africell Group",
-    "zhHant": "Africell Group"
+    "names": {
+      "en": "Africell Group"
+    }
   },
   "afrihost": {
-    "name": "Afrihost",
-    "zh": "Afrihost",
-    "zhHant": "Afrihost"
+    "names": {
+      "en": "Afrihost"
+    }
   },
   "agl-energy": {
-    "name": "AGL Energy",
-    "zh": "AGL Energy",
-    "zhHant": "AGL Energy"
+    "names": {
+      "en": "AGL Energy"
+    }
   },
   "ahold-delhaize": {
-    "name": "Ahold Delhaize",
-    "zh": "阿霍德德尔海兹",
-    "zhHant": "阿霍德德爾海茲"
+    "names": {
+      "en": "Ahold Delhaize",
+      "zh-Hans": "阿霍德德尔海兹",
+      "zh-Hant": "阿霍德德爾海茲"
+    }
   },
   "air-france-klm": {
-    "name": "Air France-KLM",
-    "zh": "法荷航集团",
-    "zhHant": "法荷航集團"
+    "names": {
+      "en": "Air France-KLM",
+      "zh-Hans": "法荷航集团",
+      "zh-Hant": "法荷航集團"
+    }
   },
   "airtel-group": {
-    "name": "Bharti Airtel",
-    "zh": "Bharti Airtel",
-    "zhHant": "Bharti Airtel"
+    "names": {
+      "en": "Bharti Airtel"
+    }
   },
   "ais": {
-    "name": "AIS",
-    "zh": "AIS",
-    "zhHant": "AIS"
+    "names": {
+      "en": "AIS"
+    }
   },
   "alaska-air": {
-    "name": "Alaska Air Group",
-    "zh": "阿拉斯加航空集团",
-    "zhHant": "阿拉斯加航空集團"
+    "names": {
+      "en": "Alaska Air Group",
+      "zh-Hans": "阿拉斯加航空集团",
+      "zh-Hant": "阿拉斯加航空集團"
+    }
   },
   "albertsons": {
-    "name": "Albertsons",
-    "zh": "Albertsons",
-    "zhHant": "Albertsons"
+    "names": {
+      "en": "Albertsons"
+    }
   },
   "algerie-telecom-group": {
-    "name": "Groupe Télécom Algérie",
-    "zh": "Groupe Télécom Algérie",
-    "zhHant": "Groupe Télécom Algérie"
+    "names": {
+      "en": "Groupe Télécom Algérie"
+    }
   },
   "alibaba": {
-    "name": "Alibaba",
-    "zh": "阿里巴巴",
-    "zhHant": "阿里巴巴"
+    "names": {
+      "en": "Alibaba",
+      "zh-Hans": "阿里巴巴",
+      "zh-Hant": "阿里巴巴"
+    }
   },
   "altafiber": {
-    "name": "altafiber",
-    "zh": "altafiber",
-    "zhHant": "altafiber"
+    "names": {
+      "en": "altafiber"
+    }
   },
   "alterra": {
-    "name": "Alterra Mountain",
-    "zh": "Alterra",
-    "zhHant": "Alterra"
+    "names": {
+      "en": "Alterra Mountain",
+      "zh-Hans": "Alterra",
+      "zh-Hant": "Alterra"
+    }
   },
   "altice": {
-    "name": "Altice",
-    "zh": "Altice",
-    "zhHant": "Altice"
+    "names": {
+      "en": "Altice"
+    }
   },
   "amazon": {
-    "name": "Amazon",
-    "zh": "亚马逊",
-    "zhHant": "亞馬遜"
+    "names": {
+      "en": "Amazon",
+      "zh-Hans": "亚马逊",
+      "zh-Hant": "亞馬遜"
+    }
   },
   "america-movil": {
-    "name": "América Móvil",
-    "zh": "美洲电信",
-    "zhHant": "美洲電信"
+    "names": {
+      "en": "América Móvil",
+      "zh-Hans": "美洲电信",
+      "zh-Hant": "美洲電信"
+    }
   },
   "amorepacific": {
-    "name": "Amorepacific",
-    "zh": "爱茉莉太平洋",
-    "zhHant": "愛茉莉太平洋"
+    "names": {
+      "en": "Amorepacific",
+      "zh-Hans": "爱茉莉太平洋",
+      "zh-Hant": "愛茉莉太平洋"
+    }
   },
   "ant-group": {
-    "name": "Ant Group",
-    "zh": "蚂蚁集团",
-    "zhHant": "螞蟻集團"
+    "names": {
+      "en": "Ant Group",
+      "zh-Hans": "蚂蚁集团",
+      "zh-Hant": "螞蟻集團"
+    }
   },
   "anysphere": {
-    "name": "Anysphere",
-    "zh": "Anysphere",
-    "zhHant": "Anysphere"
+    "names": {
+      "en": "Anysphere"
+    }
   },
   "apple": {
-    "name": "Apple",
-    "zh": "苹果",
-    "zhHant": "蘋果"
+    "names": {
+      "en": "Apple",
+      "zh-Hans": "苹果",
+      "zh-Hant": "蘋果"
+    }
   },
   "as-watson": {
-    "name": "AS Watson Group",
-    "zh": "屈臣氏集团",
-    "zhHant": "屈臣氏集團"
+    "names": {
+      "en": "AS Watson Group",
+      "zh-Hans": "屈臣氏集团",
+      "zh-Hant": "屈臣氏集團"
+    }
   },
   "ath": {
-    "name": "Amalgamated Telecom Holdings",
-    "zh": "Amalgamated Telecom Holdings",
-    "zhHant": "Amalgamated Telecom Holdings"
+    "names": {
+      "en": "Amalgamated Telecom Holdings"
+    }
   },
   "atn-international": {
-    "name": "ATN International",
-    "zh": "ATN International",
-    "zhHant": "ATN International"
+    "names": {
+      "en": "ATN International"
+    }
   },
   "att": {
-    "name": "AT&T",
-    "zh": "AT&T",
-    "zhHant": "AT&T"
+    "names": {
+      "en": "AT&T"
+    }
   },
   "avis-budget": {
-    "name": "Avis Budget Group",
-    "zh": "安飞士巴吉集团",
-    "zhHant": "安飛士巴吉集團"
+    "names": {
+      "en": "Avis Budget Group",
+      "zh-Hans": "安飞士巴吉集团",
+      "zh-Hant": "安飛士巴吉集團"
+    }
   },
   "axian": {
-    "name": "AXIAN Telecom",
-    "zh": "AXIAN Telecom",
-    "zhHant": "AXIAN Telecom"
+    "names": {
+      "en": "AXIAN Telecom"
+    }
   },
   "axiata": {
-    "name": "Axiata",
-    "zh": "Axiata",
-    "zhHant": "Axiata"
+    "names": {
+      "en": "Axiata"
+    }
   },
   "babilon": {
-    "name": "Babilon",
-    "zh": "Babilon",
-    "zhHant": "Babilon"
+    "names": {
+      "en": "Babilon"
+    }
   },
   "baidu": {
-    "name": "Baidu",
-    "zh": "百度",
-    "zhHant": "百度"
+    "names": {
+      "en": "Baidu",
+      "zh-Hans": "百度",
+      "zh-Hant": "百度"
+    }
   },
   "bce": {
-    "name": "BCE",
-    "zh": "BCE",
-    "zhHant": "BCE"
+    "names": {
+      "en": "BCE"
+    }
   },
   "best-western": {
-    "name": "Best Western",
-    "zh": "最佳西方",
-    "zhHant": "最佳西方"
+    "names": {
+      "en": "Best Western",
+      "zh-Hans": "最佳西方",
+      "zh-Hant": "最佳西方"
+    }
   },
   "beyon": {
-    "name": "Beyon",
-    "zh": "Beyon",
-    "zhHant": "Beyon"
+    "names": {
+      "en": "Beyon"
+    }
   },
   "beyond-one": {
-    "name": "Beyond ONE",
-    "zh": "Beyond ONE",
-    "zhHant": "Beyond ONE"
+    "names": {
+      "en": "Beyond ONE"
+    }
   },
   "bezeq": {
-    "name": "Bezeq",
-    "zh": "Bezeq",
-    "zhHant": "Bezeq"
+    "names": {
+      "en": "Bezeq"
+    }
   },
   "bite-group": {
-    "name": "Bitė Group",
-    "zh": "Bitė Group",
-    "zhHant": "Bitė Group"
+    "names": {
+      "en": "Bitė Group"
+    }
   },
   "block": {
-    "name": "Block",
-    "zh": "Block",
-    "zhHant": "Block"
+    "names": {
+      "en": "Block"
+    }
   },
   "bmw-group": {
-    "name": "BMW Group",
-    "zh": "宝马集团",
-    "zhHant": "寶馬集團"
+    "names": {
+      "en": "BMW Group",
+      "zh-Hans": "宝马集团",
+      "zh-Hant": "寶馬集團"
+    }
   },
   "boc": {
-    "name": "Bank of China",
-    "zh": "中国银行",
-    "zhHant": "中國銀行"
+    "names": {
+      "en": "Bank of China",
+      "zh-Hans": "中国银行",
+      "zh-Hant": "中國銀行"
+    }
   },
   "bocom": {
-    "name": "Bank of Communications",
-    "zh": "交通银行",
-    "zhHant": "交通銀行"
+    "names": {
+      "en": "Bank of Communications",
+      "zh-Hans": "交通银行",
+      "zh-Hant": "交通銀行"
+    }
   },
   "booking-holdings": {
-    "name": "Booking Holdings",
-    "zh": "缤客控股",
-    "zhHant": "繽客控股"
+    "names": {
+      "en": "Booking Holdings",
+      "zh-Hans": "缤客控股",
+      "zh-Hant": "繽客控股"
+    }
   },
   "bouygues": {
-    "name": "Bouygues Telecom",
-    "zh": "Bouygues Telecom",
-    "zhHant": "Bouygues Telecom"
+    "names": {
+      "en": "Bouygues Telecom"
+    }
   },
   "bt-group": {
-    "name": "BT Group",
-    "zh": "英国电信集团",
-    "zhHant": "英國電信集團"
+    "names": {
+      "en": "BT Group",
+      "zh-Hans": "英国电信集团",
+      "zh-Hant": "英國電信集團"
+    }
   },
   "byd-group": {
-    "name": "BYD",
-    "zh": "比亚迪",
-    "zhHant": "比亞迪"
+    "names": {
+      "en": "BYD",
+      "zh-Hans": "比亚迪",
+      "zh-Hant": "比亞迪"
+    }
   },
   "bytedance": {
-    "name": "ByteDance",
-    "zh": "字节跳动",
-    "zhHant": "字節跳動"
+    "names": {
+      "en": "ByteDance",
+      "zh-Hans": "字节跳动",
+      "zh-Hant": "字節跳動"
+    }
   },
   "cable-bahamas": {
-    "name": "Cable Bahamas",
-    "zh": "Cable Bahamas",
-    "zhHant": "Cable Bahamas"
+    "names": {
+      "en": "Cable Bahamas"
+    }
   },
   "cable-color": {
-    "name": "Grupo Cable Color",
-    "zh": "Grupo Cable Color",
-    "zhHant": "Grupo Cable Color"
+    "names": {
+      "en": "Grupo Cable Color"
+    }
   },
   "canal-plus": {
-    "name": "CANAL+",
-    "zh": "CANAL+",
-    "zhHant": "CANAL+"
+    "names": {
+      "en": "CANAL+"
+    }
   },
   "cantv": {
-    "name": "CANTV",
-    "zh": "CANTV",
-    "zhHant": "CANTV"
+    "names": {
+      "en": "CANTV"
+    }
   },
   "canva-group": {
-    "name": "Canva",
-    "zh": "Canva",
-    "zhHant": "Canva"
+    "names": {
+      "en": "Canva"
+    }
   },
   "cassava-technologies": {
-    "name": "Cassava Technologies",
-    "zh": "Cassava Technologies",
-    "zhHant": "Cassava Technologies"
+    "names": {
+      "en": "Cassava Technologies"
+    }
   },
   "ccb": {
-    "name": "China Construction Bank",
-    "zh": "建设银行",
-    "zhHant": "建設銀行"
+    "names": {
+      "en": "China Construction Bank",
+      "zh-Hans": "建设银行",
+      "zh-Hant": "建設銀行"
+    }
   },
   "cell-c": {
-    "name": "Cell C",
-    "zh": "Cell C",
-    "zhHant": "Cell C"
+    "names": {
+      "en": "Cell C"
+    }
   },
   "cellcom-il": {
-    "name": "Cellcom Israel",
-    "zh": "Cellcom Israel",
-    "zhHant": "Cellcom Israel"
+    "names": {
+      "en": "Cellcom Israel"
+    }
   },
   "chilimobil": {
-    "name": "Chilimobil",
-    "zh": "Chilimobil",
-    "zhHant": "Chilimobil"
+    "names": {
+      "en": "Chilimobil"
+    }
   },
   "china-mobile": {
-    "name": "China Mobile",
-    "zh": "中国移动",
-    "zhHant": "中國移動"
+    "names": {
+      "en": "China Mobile",
+      "zh-Hans": "中国移动",
+      "zh-Hant": "中國移動"
+    }
   },
   "china-post": {
-    "name": "China Post",
-    "zh": "中国邮政",
-    "zhHant": "中國郵政"
+    "names": {
+      "en": "China Post",
+      "zh-Hans": "中国邮政",
+      "zh-Hant": "中國郵政"
+    }
   },
   "china-resources": {
-    "name": "China Resources",
-    "zh": "华润",
-    "zhHant": "華潤"
+    "names": {
+      "en": "China Resources",
+      "zh-Hans": "华润",
+      "zh-Hant": "華潤"
+    }
   },
   "china-telecom": {
-    "name": "China Telecom",
-    "zh": "中国电信",
-    "zhHant": "中國電信"
+    "names": {
+      "en": "China Telecom",
+      "zh-Hans": "中国电信",
+      "zh-Hant": "中國電信"
+    }
   },
   "china-unicom": {
-    "name": "China Unicom",
-    "zh": "中国联通",
-    "zhHant": "中國聯通"
+    "names": {
+      "en": "China Unicom",
+      "zh-Hans": "中国联通",
+      "zh-Hant": "中國聯通"
+    }
   },
   "choice-hotels": {
-    "name": "Choice Hotels",
-    "zh": "精选国际酒店",
-    "zhHant": "精選國際酒店"
+    "names": {
+      "en": "Choice Hotels",
+      "zh-Hans": "精选国际酒店",
+      "zh-Hant": "精選國際酒店"
+    }
   },
   "citic": {
-    "name": "China CITIC Bank",
-    "zh": "中信银行",
-    "zhHant": "中信銀行"
+    "names": {
+      "en": "China CITIC Bank",
+      "zh-Hans": "中信银行",
+      "zh-Hant": "中信銀行"
+    }
   },
   "ck-hutchison": {
-    "name": "CK Hutchison",
-    "zh": "长江和记",
-    "zhHant": "長江和記"
+    "names": {
+      "en": "CK Hutchison",
+      "zh-Hans": "长江和记",
+      "zh-Hant": "長江和記"
+    }
   },
   "cmb": {
-    "name": "China Merchants Bank",
-    "zh": "招商银行",
-    "zhHant": "招商銀行"
+    "names": {
+      "en": "China Merchants Bank",
+      "zh-Hans": "招商银行",
+      "zh-Hant": "招商銀行"
+    }
   },
   "cogeco": {
-    "name": "Cogeco",
-    "zh": "Cogeco",
-    "zhHant": "Cogeco"
+    "names": {
+      "en": "Cogeco"
+    }
   },
   "cognition": {
-    "name": "Cognition",
-    "zh": "Cognition",
-    "zhHant": "Cognition"
+    "names": {
+      "en": "Cognition"
+    }
   },
   "comcast": {
-    "name": "Comcast",
-    "zh": "康卡斯特",
-    "zhHant": "康卡斯特"
+    "names": {
+      "en": "Comcast",
+      "zh-Hans": "康卡斯特",
+      "zh-Hant": "康卡斯特"
+    }
   },
   "conde-nast": {
-    "name": "Condé Nast",
-    "zh": "康泰纳仕",
-    "zhHant": "康泰納仕"
+    "names": {
+      "en": "Condé Nast",
+      "zh-Hans": "康泰纳仕",
+      "zh-Hant": "康泰納仕"
+    }
   },
   "converge-ict": {
-    "name": "Converge ICT",
-    "zh": "Converge ICT",
-    "zhHant": "Converge ICT"
+    "names": {
+      "en": "Converge ICT"
+    }
   },
   "copaco": {
-    "name": "Copaco",
-    "zh": "Copaco",
-    "zhHant": "Copaco"
+    "names": {
+      "en": "Copaco"
+    }
   },
   "csc-telecom": {
-    "name": "CSC Telecom",
-    "zh": "CSC Telecom",
-    "zhHant": "CSC Telecom"
+    "names": {
+      "en": "CSC Telecom"
+    }
   },
   "cvs-health": {
-    "name": "CVS Health",
-    "zh": "CVS Health",
-    "zhHant": "CVS Health"
+    "names": {
+      "en": "CVS Health"
+    }
   },
   "dfi-retail": {
-    "name": "DFI Retail Group",
-    "zh": "DFI零售集团",
-    "zhHant": "DFI零售集團"
+    "names": {
+      "en": "DFI Retail Group",
+      "zh-Hans": "DFI零售集团",
+      "zh-Hant": "DFI零售集團"
+    }
   },
   "diageo": {
-    "name": "Diageo",
-    "zh": "帝亚吉欧",
-    "zhHant": "帝亞吉歐"
+    "names": {
+      "en": "Diageo",
+      "zh-Hans": "帝亚吉欧",
+      "zh-Hant": "帝亞吉歐"
+    }
   },
   "digi-group": {
-    "name": "DIGI Communications",
-    "zh": "DIGI Communications",
-    "zhHant": "DIGI Communications"
+    "names": {
+      "en": "DIGI Communications"
+    }
   },
   "digicel-group": {
-    "name": "Digicel Group",
-    "zh": "Digicel Group",
-    "zhHant": "Digicel Group"
+    "names": {
+      "en": "Digicel Group"
+    }
   },
   "diri-telecom": {
-    "name": "Diri Telecomunicaciones",
-    "zh": "Diri Telecomunicaciones",
-    "zhHant": "Diri Telecomunicaciones"
+    "names": {
+      "en": "Diri Telecomunicaciones"
+    }
   },
   "dish-mexico": {
-    "name": "Dish México",
-    "zh": "Dish México",
-    "zhHant": "Dish México"
+    "names": {
+      "en": "Dish México"
+    }
   },
   "disney": {
-    "name": "Disney",
-    "zh": "迪士尼",
-    "zhHant": "迪士尼"
+    "names": {
+      "en": "Disney",
+      "zh-Hans": "迪士尼",
+      "zh-Hant": "迪士尼"
+    }
   },
   "dry-telecom": {
-    "name": "Dry Telecom",
-    "zh": "Dry Telecom",
-    "zhHant": "Dry Telecom"
+    "names": {
+      "en": "Dry Telecom"
+    }
   },
   "dvl-telecom": {
-    "name": "DVL Telecom",
-    "zh": "DVL Telecom",
-    "zhHant": "DVL Telecom"
+    "names": {
+      "en": "DVL Telecom"
+    }
   },
   "e-and": {
-    "name": "e&",
-    "zh": "e&",
-    "zhHant": "e&"
+    "names": {
+      "en": "e&"
+    }
   },
   "easypark": {
-    "name": "EasyPark Group",
-    "zh": "EasyPark 集团",
-    "zhHant": "EasyPark 集團"
+    "names": {
+      "en": "EasyPark Group",
+      "zh-Hans": "EasyPark 集团",
+      "zh-Hant": "EasyPark 集團"
+    }
   },
   "echostar": {
-    "name": "EchoStar",
-    "zh": "EchoStar",
-    "zhHant": "EchoStar"
+    "names": {
+      "en": "EchoStar"
+    }
   },
   "econet-group": {
-    "name": "Econet Group",
-    "zh": "Econet Group",
-    "zhHant": "Econet Group"
+    "names": {
+      "en": "Econet Group"
+    }
   },
   "eir-group": {
-    "name": "eir",
-    "zh": "eir",
-    "zhHant": "eir"
+    "names": {
+      "en": "eir"
+    }
   },
   "eitc": {
-    "name": "Emirates Integrated Telecommunications Company",
-    "zh": "Emirates Integrated Telecommunications Company",
-    "zhHant": "Emirates Integrated Telecommunications Company"
+    "names": {
+      "en": "Emirates Integrated Telecommunications Company"
+    }
   },
   "electric-kiwi": {
-    "name": "Electric Kiwi",
-    "zh": "Electric Kiwi",
-    "zhHant": "Electric Kiwi"
+    "names": {
+      "en": "Electric Kiwi"
+    }
   },
   "elisa": {
-    "name": "Elisa",
-    "zh": "Elisa",
-    "zhHant": "Elisa"
+    "names": {
+      "en": "Elisa"
+    }
   },
   "enreach": {
-    "name": "Enreach",
-    "zh": "Enreach",
-    "zhHant": "Enreach"
+    "names": {
+      "en": "Enreach"
+    }
   },
   "entel": {
-    "name": "Entel",
-    "zh": "Entel",
-    "zhHant": "Entel"
+    "names": {
+      "en": "Entel"
+    }
   },
   "enterprise-mobility": {
-    "name": "Enterprise Mobility",
-    "zh": "Enterprise Mobility",
-    "zhHant": "Enterprise Mobility"
+    "names": {
+      "en": "Enterprise Mobility"
+    }
   },
   "estee-lauder-companies": {
-    "name": "Estée Lauder Companies",
-    "zh": "雅诗兰黛集团",
-    "zhHant": "雅詩蘭黛集團"
+    "names": {
+      "en": "Estée Lauder Companies",
+      "zh-Hans": "雅诗兰黛集团",
+      "zh-Hant": "雅詩蘭黛集團"
+    }
   },
   "eutelsat-group": {
-    "name": "Eutelsat Group",
-    "zh": "Eutelsat Group",
-    "zhHant": "Eutelsat Group"
+    "names": {
+      "en": "Eutelsat Group"
+    }
   },
   "ewe-group": {
-    "name": "EWE",
-    "zh": "EWE",
-    "zhHant": "EWE"
+    "names": {
+      "en": "EWE"
+    }
   },
   "expedia-group": {
-    "name": "Expedia Group",
-    "zh": "亿客行集团",
-    "zhHant": "智遊網集團"
+    "names": {
+      "en": "Expedia Group",
+      "zh-Hans": "亿客行集团",
+      "zh-Hant": "智遊網集團"
+    }
   },
   "fast-retailing": {
-    "name": "Fast Retailing",
-    "zh": "迅销",
-    "zhHant": "迅銷"
+    "names": {
+      "en": "Fast Retailing",
+      "zh-Hans": "迅销",
+      "zh-Hant": "迅銷"
+    }
   },
   "fedex": {
-    "name": "FedEx",
-    "zh": "联邦快递",
-    "zhHant": "聯邦快遞"
+    "names": {
+      "en": "FedEx",
+      "zh-Hans": "联邦快递",
+      "zh-Hant": "聯邦快遞"
+    }
   },
   "ford-motor": {
-    "name": "Ford Motor",
-    "zh": "福特汽车",
-    "zhHant": "福特汽車"
+    "names": {
+      "en": "Ford Motor",
+      "zh-Hans": "福特汽车",
+      "zh-Hant": "福特汽車"
+    }
   },
   "fpt": {
-    "name": "FPT",
-    "zh": "FPT",
-    "zhHant": "FPT"
+    "names": {
+      "en": "FPT"
+    }
   },
   "freenet-group": {
-    "name": "freenet",
-    "zh": "freenet",
-    "zhHant": "freenet"
+    "names": {
+      "en": "freenet"
+    }
   },
   "gamtel": {
-    "name": "Gamtel",
-    "zh": "Gamtel",
-    "zhHant": "Gamtel"
+    "names": {
+      "en": "Gamtel"
+    }
   },
   "gap": {
-    "name": "Gap Inc.",
-    "zh": "盖璞集团",
-    "zhHant": "蓋璞集團"
+    "names": {
+      "en": "Gap Inc.",
+      "zh-Hans": "盖璞集团",
+      "zh-Hant": "蓋璞集團"
+    }
   },
   "geely": {
-    "name": "Geely",
-    "zh": "吉利",
-    "zhHant": "吉利"
+    "names": {
+      "en": "Geely",
+      "zh-Hans": "吉利",
+      "zh-Hant": "吉利"
+    }
   },
   "general-motors": {
-    "name": "General Motors",
-    "zh": "通用汽车",
-    "zhHant": "通用汽車"
+    "names": {
+      "en": "General Motors",
+      "zh-Hans": "通用汽车",
+      "zh-Hant": "通用汽車"
+    }
   },
   "globalconnect": {
-    "name": "GlobalConnect",
-    "zh": "GlobalConnect",
-    "zhHant": "GlobalConnect"
+    "names": {
+      "en": "GlobalConnect"
+    }
   },
   "globalstar": {
-    "name": "Globalstar",
-    "zh": "Globalstar",
-    "zhHant": "Globalstar"
+    "names": {
+      "en": "Globalstar"
+    }
   },
   "globe-ph": {
-    "name": "Globe Telecom",
-    "zh": "Globe Telecom",
-    "zhHant": "Globe Telecom"
+    "names": {
+      "en": "Globe Telecom"
+    }
   },
   "google": {
-    "name": "Google",
-    "zh": "谷歌",
-    "zhHant": "谷歌"
+    "names": {
+      "en": "Google",
+      "zh-Hans": "谷歌",
+      "zh-Hant": "谷歌"
+    }
   },
   "grupo-aire": {
-    "name": "Grupo Aire",
-    "zh": "Grupo Aire",
-    "zhHant": "Grupo Aire"
+    "names": {
+      "en": "Grupo Aire"
+    }
   },
   "grupo-gtd": {
-    "name": "Grupo Gtd",
-    "zh": "Grupo Gtd",
-    "zhHant": "Grupo Gtd"
+    "names": {
+      "en": "Grupo Gtd"
+    }
   },
   "grupo-ice": {
-    "name": "Grupo ICE",
-    "zh": "Grupo ICE",
-    "zhHant": "Grupo ICE"
+    "names": {
+      "en": "Grupo ICE"
+    }
   },
   "grupo-salinas": {
-    "name": "Grupo Salinas",
-    "zh": "Grupo Salinas",
-    "zhHant": "Grupo Salinas"
+    "names": {
+      "en": "Grupo Salinas"
+    }
   },
   "grupo-telconet": {
-    "name": "Grupo Telconet",
-    "zh": "Grupo Telconet",
-    "zhHant": "Grupo Telconet"
+    "names": {
+      "en": "Grupo Telconet"
+    }
   },
   "grupo-televisa": {
-    "name": "Grupo Televisa",
-    "zh": "Grupo Televisa",
-    "zhHant": "Grupo Televisa"
+    "names": {
+      "en": "Grupo Televisa"
+    }
   },
   "haleon": {
-    "name": "Haleon",
-    "zh": "赫力昂",
-    "zhHant": "赫力昂"
+    "names": {
+      "en": "Haleon",
+      "zh-Hans": "赫力昂",
+      "zh-Hant": "赫力昂"
+    }
   },
   "hasbro": {
-    "name": "Hasbro",
-    "zh": "孩之宝",
-    "zhHant": "孩之寶"
+    "names": {
+      "en": "Hasbro",
+      "zh-Hans": "孩之宝",
+      "zh-Hant": "孩之寶"
+    }
   },
   "hertz-global": {
-    "name": "Hertz",
-    "zh": "赫兹",
-    "zhHant": "赫茲"
+    "names": {
+      "en": "Hertz",
+      "zh-Hans": "赫兹",
+      "zh-Hant": "赫茲"
+    }
   },
   "hilton": {
-    "name": "Hilton",
-    "zh": "希尔顿",
-    "zhHant": "希爾頓"
+    "names": {
+      "en": "Hilton",
+      "zh-Hans": "希尔顿",
+      "zh-Hant": "希爾頓"
+    }
   },
   "hk-government-group": {
-    "name": "Hong Kong Government",
-    "zh": "香港特区政府",
-    "zhHant": "香港特區政府"
+    "names": {
+      "en": "Hong Kong Government",
+      "zh-Hans": "香港特区政府",
+      "zh-Hant": "香港特區政府"
+    }
   },
   "hm-group": {
-    "name": "H&M Group",
-    "zh": "H&M 集团",
-    "zhHant": "H&M 集團"
+    "names": {
+      "en": "H&M Group",
+      "zh-Hans": "H&M 集团",
+      "zh-Hant": "H&M 集團"
+    }
   },
   "hsbc": {
-    "name": "HSBC",
-    "zh": "汇丰",
-    "zhHant": "滙豐"
+    "names": {
+      "en": "HSBC",
+      "zh-Hans": "汇丰",
+      "zh-Hant": "滙豐"
+    }
   },
   "hth-communications": {
-    "name": "HTH Communications",
-    "zh": "HTH Communications",
-    "zhHant": "HTH Communications"
+    "names": {
+      "en": "HTH Communications"
+    }
   },
   "huawei": {
-    "name": "Huawei",
-    "zh": "华为",
-    "zhHant": "華為"
+    "names": {
+      "en": "Huawei",
+      "zh-Hans": "华为",
+      "zh-Hant": "華為"
+    }
   },
   "huazhu": {
-    "name": "H World",
-    "zh": "华住集团",
-    "zhHant": "華住集團"
+    "names": {
+      "en": "H World",
+      "zh-Hans": "华住集团",
+      "zh-Hant": "華住集團"
+    }
   },
   "hyatt": {
-    "name": "Hyatt",
-    "zh": "凯悦",
-    "zhHant": "凱悦"
+    "names": {
+      "en": "Hyatt",
+      "zh-Hans": "凯悦",
+      "zh-Hant": "凱悦"
+    }
   },
   "i-wireless": {
-    "name": "i-wireless",
-    "zh": "i-wireless",
-    "zhHant": "i-wireless"
+    "names": {
+      "en": "i-wireless"
+    }
   },
   "icbc": {
-    "name": "Industrial and Commercial Bank of China",
-    "zh": "工商银行",
-    "zhHant": "工商銀行"
+    "names": {
+      "en": "Industrial and Commercial Bank of China",
+      "zh-Hans": "工商银行",
+      "zh-Hant": "工商銀行"
+    }
   },
   "ihg": {
-    "name": "IHG",
-    "zh": "洲际酒店集团",
-    "zhHant": "洲際酒店集團"
+    "names": {
+      "en": "IHG",
+      "zh-Hans": "洲际酒店集团",
+      "zh-Hant": "洲際酒店集團"
+    }
   },
   "iliad-group": {
-    "name": "Iliad Group",
-    "zh": "Iliad Group",
-    "zhHant": "Iliad Group"
+    "names": {
+      "en": "Iliad Group"
+    }
   },
   "inditex": {
-    "name": "Inditex",
-    "zh": "印地纺集团",
-    "zhHant": "印地紡集團"
+    "names": {
+      "en": "Inditex",
+      "zh-Hans": "印地纺集团",
+      "zh-Hant": "印地紡集團"
+    }
   },
   "indosat": {
-    "name": "Indosat Ooredoo Hutchison",
-    "zh": "Indosat Ooredoo Hutchison",
-    "zhHant": "Indosat Ooredoo Hutchison"
+    "names": {
+      "en": "Indosat Ooredoo Hutchison"
+    }
   },
   "inspire-brands": {
-    "name": "Inspire Brands",
-    "zh": "Inspire Brands",
-    "zhHant": "Inspire Brands"
+    "names": {
+      "en": "Inspire Brands"
+    }
   },
   "intelfon": {
-    "name": "Intelfon",
-    "zh": "Intelfon",
-    "zhHant": "Intelfon"
+    "names": {
+      "en": "Intelfon"
+    }
   },
   "intuit": {
-    "name": "Intuit",
-    "zh": "财捷",
-    "zhHant": "財捷"
+    "names": {
+      "en": "Intuit",
+      "zh-Hans": "财捷",
+      "zh-Hant": "財捷"
+    }
   },
   "iq-group": {
-    "name": "iQ Group",
-    "zh": "iQ Group",
-    "zhHant": "iQ Group"
+    "names": {
+      "en": "iQ Group"
+    }
   },
   "iristel": {
-    "name": "Iristel",
-    "zh": "Iristel",
-    "zhHant": "Iristel"
+    "names": {
+      "en": "Iristel"
+    }
   },
   "j-crew": {
-    "name": "J.Crew",
-    "zh": "J.Crew",
-    "zhHant": "J.Crew"
+    "names": {
+      "en": "J.Crew"
+    }
   },
   "jb-hi-fi": {
-    "name": "JB Hi-Fi Group",
-    "zh": "JB Hi-Fi Group",
-    "zhHant": "JB Hi-Fi Group"
+    "names": {
+      "en": "JB Hi-Fi Group"
+    }
   },
   "jd": {
-    "name": "JD",
-    "zh": "京东",
-    "zhHant": "京東"
+    "names": {
+      "en": "JD",
+      "zh-Hans": "京东",
+      "zh-Hant": "京東"
+    }
   },
   "jd-sports": {
-    "name": "JD Sports",
-    "zh": "JD Sports",
-    "zhHant": "JD Sports"
+    "names": {
+      "en": "JD Sports"
+    }
   },
   "jenny-internet": {
-    "name": "Jenny Internet",
-    "zh": "Jenny Internet",
-    "zhHant": "Jenny Internet"
+    "names": {
+      "en": "Jenny Internet"
+    }
   },
   "jinjiang": {
-    "name": "Jin Jiang",
-    "zh": "锦江",
-    "zhHant": "錦江"
+    "names": {
+      "en": "Jin Jiang",
+      "zh-Hans": "锦江",
+      "zh-Hant": "錦江"
+    }
   },
   "john-lewis": {
-    "name": "John Lewis Partnership",
-    "zh": "约翰路易斯合伙公司",
-    "zhHant": "約翰路易斯合夥公司"
+    "names": {
+      "en": "John Lewis Partnership",
+      "zh-Hans": "约翰路易斯合伙公司",
+      "zh-Hant": "約翰路易斯合夥公司"
+    }
   },
   "johnson-johnson": {
-    "name": "Johnson & Johnson",
-    "zh": "强生",
-    "zhHant": "強生"
+    "names": {
+      "en": "Johnson & Johnson",
+      "zh-Hans": "强生",
+      "zh-Hant": "強生"
+    }
   },
   "jr-east": {
-    "name": "JR East",
-    "zh": "JR 东日本",
-    "zhHant": "JR 東日本"
+    "names": {
+      "en": "JR East",
+      "zh-Hans": "JR 东日本",
+      "zh-Hant": "JR 東日本"
+    }
   },
   "k-telecom": {
-    "name": "K-Telecom",
-    "zh": "K-Telecom",
-    "zhHant": "K-Telecom"
+    "names": {
+      "en": "K-Telecom"
+    }
   },
   "kakao": {
-    "name": "Kakao",
-    "zh": "Kakao",
-    "zhHant": "Kakao"
+    "names": {
+      "en": "Kakao"
+    }
   },
   "kazakhtelecom": {
-    "name": "Kazakhtelecom",
-    "zh": "Kazakhtelecom",
-    "zhHant": "Kazakhtelecom"
+    "names": {
+      "en": "Kazakhtelecom"
+    }
   },
   "kddi": {
-    "name": "KDDI",
-    "zh": "KDDI",
-    "zhHant": "KDDI"
+    "names": {
+      "en": "KDDI"
+    }
   },
   "ke-holdings": {
-    "name": "KE Holdings",
-    "zh": "贝壳",
-    "zhHant": "貝殼"
+    "names": {
+      "en": "KE Holdings",
+      "zh-Hans": "贝壳",
+      "zh-Hant": "貝殼"
+    }
   },
   "kering": {
-    "name": "Kering",
-    "zh": "开云集团",
-    "zhHant": "開雲集團"
+    "names": {
+      "en": "Kering",
+      "zh-Hans": "开云集团",
+      "zh-Hant": "開雲集團"
+    }
   },
   "kimberly-clark": {
-    "name": "Kimberly-Clark",
-    "zh": "金佰利",
-    "zhHant": "金佰利"
+    "names": {
+      "en": "Kimberly-Clark",
+      "zh-Hans": "金佰利",
+      "zh-Hant": "金佰利"
+    }
   },
   "kogan": {
-    "name": "Kogan.com",
-    "zh": "Kogan.com",
-    "zhHant": "Kogan.com"
+    "names": {
+      "en": "Kogan.com"
+    }
   },
   "kpn": {
-    "name": "KPN",
-    "zh": "KPN",
-    "zhHant": "KPN"
+    "names": {
+      "en": "KPN"
+    }
   },
   "kroger": {
-    "name": "Kroger",
-    "zh": "Kroger",
-    "zhHant": "Kroger"
+    "names": {
+      "en": "Kroger"
+    }
   },
   "kt": {
-    "name": "KT",
-    "zh": "KT",
-    "zhHant": "KT"
+    "names": {
+      "en": "KT"
+    }
   },
   "lakson-group": {
-    "name": "Lakson Group",
-    "zh": "Lakson Group",
-    "zhHant": "Lakson Group"
+    "names": {
+      "en": "Lakson Group"
+    }
   },
   "lalatech": {
-    "name": "Lalatech",
-    "zh": "拉拉科技",
-    "zhHant": "拉拉科技"
+    "names": {
+      "en": "Lalatech",
+      "zh-Hans": "拉拉科技",
+      "zh-Hant": "拉拉科技"
+    }
   },
   "lebara-group": {
-    "name": "Lebara",
-    "zh": "Lebara",
-    "zhHant": "Lebara"
+    "names": {
+      "en": "Lebara"
+    }
   },
   "lg-uplus": {
-    "name": "LG U+",
-    "zh": "LG U+",
-    "zhHant": "LG U+"
+    "names": {
+      "en": "LG U+"
+    }
   },
   "liberty-global": {
-    "name": "Liberty Global",
-    "zh": "Liberty Global",
-    "zhHant": "Liberty Global"
+    "names": {
+      "en": "Liberty Global"
+    }
   },
   "liberty-latin-america": {
-    "name": "Liberty Latin America",
-    "zh": "Liberty Latin America",
-    "zhHant": "Liberty Latin America"
+    "names": {
+      "en": "Liberty Latin America"
+    }
   },
   "live-nation": {
-    "name": "Live Nation",
-    "zh": "理想国演艺",
-    "zhHant": "理想國演藝"
+    "names": {
+      "en": "Live Nation",
+      "zh-Hans": "理想国演艺",
+      "zh-Hant": "理想國演藝"
+    }
   },
   "loblaw": {
-    "name": "Loblaw Companies",
-    "zh": "Loblaw Companies",
-    "zhHant": "Loblaw Companies"
+    "names": {
+      "en": "Loblaw Companies"
+    }
   },
   "longfor": {
-    "name": "Longfor",
-    "zh": "龙湖",
-    "zhHant": "龍湖"
+    "names": {
+      "en": "Longfor",
+      "zh-Hans": "龙湖",
+      "zh-Hant": "龍湖"
+    }
   },
   "loreal": {
-    "name": "L'Oréal",
-    "zh": "欧莱雅",
-    "zhHant": "歐萊雅"
+    "names": {
+      "en": "L'Oréal",
+      "zh-Hans": "欧莱雅",
+      "zh-Hant": "歐萊雅"
+    }
   },
   "lptic": {
-    "name": "Libyan Post Telecommunications and Information Technology Company",
-    "zh": "Libyan Post Telecommunications and Information Technology Company",
-    "zhHant": "Libyan Post Telecommunications and Information Technology Company"
+    "names": {
+      "en": "Libyan Post Telecommunications and Information Technology Company"
+    }
   },
   "lufthansa-group": {
-    "name": "Lufthansa Group",
-    "zh": "汉莎航空集团",
-    "zhHant": "漢莎航空集團"
+    "names": {
+      "en": "Lufthansa Group",
+      "zh-Hans": "汉莎航空集团",
+      "zh-Hant": "漢莎航空集團"
+    }
   },
   "luxottica": {
-    "name": "EssilorLuxottica",
-    "zh": "依视路陆逊梯卡",
-    "zhHant": "依視路陸遜梯卡"
+    "names": {
+      "en": "EssilorLuxottica",
+      "zh-Hans": "依视路陆逊梯卡",
+      "zh-Hant": "依視路陸遜梯卡"
+    }
   },
   "lvmh": {
-    "name": "LVMH",
-    "zh": "路威酩轩",
-    "zhHant": "路威酩軒"
+    "names": {
+      "en": "LVMH",
+      "zh-Hans": "路威酩轩",
+      "zh-Hant": "路威酩軒"
+    }
   },
   "lycamobile-group": {
-    "name": "Lyca Mobile Group",
-    "zh": "Lyca Mobile Group",
-    "zhHant": "Lyca Mobile Group"
+    "names": {
+      "en": "Lyca Mobile Group"
+    }
   },
   "lyft": {
-    "name": "Lyft",
-    "zh": "Lyft",
-    "zhHant": "Lyft"
+    "names": {
+      "en": "Lyft"
+    }
   },
   "lyse": {
-    "name": "Lyse",
-    "zh": "Lyse",
-    "zhHant": "Lyse"
+    "names": {
+      "en": "Lyse"
+    }
   },
   "macys": {
-    "name": "Macy's",
-    "zh": "梅西百货",
-    "zhHant": "梅西百貨"
+    "names": {
+      "en": "Macy's",
+      "zh-Hans": "梅西百货",
+      "zh-Hant": "梅西百貨"
+    }
   },
   "majan-telecommunications": {
-    "name": "Majan Telecommunications",
-    "zh": "Majan Telecommunications",
-    "zhHant": "Majan Telecommunications"
+    "names": {
+      "en": "Majan Telecommunications"
+    }
   },
   "maroc-telecom-group": {
-    "name": "Maroc Telecom Group",
-    "zh": "Maroc Telecom Group",
-    "zhHant": "Maroc Telecom Group"
+    "names": {
+      "en": "Maroc Telecom Group"
+    }
   },
   "marriott": {
-    "name": "Marriott",
-    "zh": "万豪",
-    "zhHant": "萬豪"
+    "names": {
+      "en": "Marriott",
+      "zh-Hans": "万豪",
+      "zh-Hant": "萬豪"
+    }
   },
   "mass-response": {
-    "name": "Mass Response",
-    "zh": "Mass Response",
-    "zhHant": "Mass Response"
+    "names": {
+      "en": "Mass Response"
+    }
   },
   "match-group": {
-    "name": "Match Group",
-    "zh": "Match 集团",
-    "zhHant": "Match 集團"
+    "names": {
+      "en": "Match Group",
+      "zh-Hans": "Match 集团",
+      "zh-Hant": "Match 集團"
+    }
   },
   "maxims": {
-    "name": "Maxim's",
-    "zh": "美心集团",
-    "zhHant": "美心集團"
+    "names": {
+      "en": "Maxim's",
+      "zh-Hans": "美心集团",
+      "zh-Hant": "美心集團"
+    }
   },
   "maziv": {
-    "name": "Maziv",
-    "zh": "Maziv",
-    "zhHant": "Maziv"
+    "names": {
+      "en": "Maziv"
+    }
   },
   "megafon": {
-    "name": "MegaFon",
-    "zh": "MegaFon",
-    "zhHant": "MegaFon"
+    "names": {
+      "en": "MegaFon"
+    }
   },
   "meituan": {
-    "name": "Meituan",
-    "zh": "美团",
-    "zhHant": "美團"
+    "names": {
+      "en": "Meituan",
+      "zh-Hans": "美团",
+      "zh-Hant": "美團"
+    }
   },
   "merlin": {
-    "name": "Merlin Entertainments",
-    "zh": "默林娱乐",
-    "zhHant": "默林娛樂"
+    "names": {
+      "en": "Merlin Entertainments",
+      "zh-Hans": "默林娱乐",
+      "zh-Hant": "默林娛樂"
+    }
   },
   "meta": {
-    "name": "Meta",
-    "zh": "Meta",
-    "zhHant": "Meta"
+    "names": {
+      "en": "Meta"
+    }
   },
   "michelin": {
-    "name": "Michelin",
-    "zh": "米其林",
-    "zhHant": "米其林"
+    "names": {
+      "en": "Michelin",
+      "zh-Hans": "米其林",
+      "zh-Hant": "米其林"
+    }
   },
   "microsoft": {
-    "name": "Microsoft",
-    "zh": "微软",
-    "zhHant": "微軟"
+    "names": {
+      "en": "Microsoft",
+      "zh-Hans": "微软",
+      "zh-Hant": "微軟"
+    }
   },
   "mihoyo": {
-    "name": "miHoYo",
-    "zh": "米哈游",
-    "zhHant": "米哈游"
+    "names": {
+      "en": "miHoYo",
+      "zh-Hans": "米哈游",
+      "zh-Hant": "米哈游"
+    }
   },
   "millicom": {
-    "name": "Millicom",
-    "zh": "Millicom",
-    "zhHant": "Millicom"
+    "names": {
+      "en": "Millicom"
+    }
   },
   "miniso": {
-    "name": "MINISO",
-    "zh": "名创优品",
-    "zhHant": "名創優品"
+    "names": {
+      "en": "MINISO",
+      "zh-Hans": "名创优品",
+      "zh-Hant": "名創優品"
+    }
   },
   "miranda-media": {
-    "name": "Miranda-Media",
-    "zh": "Miranda-Media",
-    "zhHant": "Miranda-Media"
+    "names": {
+      "en": "Miranda-Media"
+    }
   },
   "monaco-telecom": {
-    "name": "Monaco Telecom",
-    "zh": "Monaco Telecom",
-    "zhHant": "Monaco Telecom"
+    "names": {
+      "en": "Monaco Telecom"
+    }
   },
   "mtn-group": {
-    "name": "MTN Group",
-    "zh": "MTN Group",
-    "zhHant": "MTN Group"
+    "names": {
+      "en": "MTN Group"
+    }
   },
   "mtr-group": {
-    "name": "MTR",
-    "zh": "港铁",
-    "zhHant": "港鐵"
+    "names": {
+      "en": "MTR",
+      "zh-Hans": "港铁",
+      "zh-Hant": "港鐵"
+    }
   },
   "mts-group": {
-    "name": "MTS Group",
-    "zh": "MTS Group",
-    "zhHant": "MTS Group"
+    "names": {
+      "en": "MTS Group"
+    }
   },
   "naver": {
-    "name": "Naver",
-    "zh": "Naver",
-    "zhHant": "Naver"
+    "names": {
+      "en": "Naver"
+    }
   },
   "neqsol": {
-    "name": "NEQSOL Holding",
-    "zh": "NEQSOL Holding",
-    "zhHant": "NEQSOL Holding"
+    "names": {
+      "en": "NEQSOL Holding"
+    }
   },
   "nestle": {
-    "name": "Nestlé",
-    "zh": "雀巢",
-    "zhHant": "雀巢"
+    "names": {
+      "en": "Nestlé",
+      "zh-Hans": "雀巢",
+      "zh-Hant": "雀巢"
+    }
   },
   "netcologne": {
-    "name": "NetCologne",
-    "zh": "NetCologne",
-    "zhHant": "NetCologne"
+    "names": {
+      "en": "NetCologne"
+    }
   },
   "netease": {
-    "name": "NetEase",
-    "zh": "网易",
-    "zhHant": "網易"
+    "names": {
+      "en": "NetEase",
+      "zh-Hans": "网易",
+      "zh-Hant": "網易"
+    }
   },
   "newtel": {
-    "name": "Newtel",
-    "zh": "Newtel",
-    "zhHant": "Newtel"
+    "names": {
+      "en": "Newtel"
+    }
   },
   "norlys": {
-    "name": "Norlys",
-    "zh": "Norlys",
-    "zhHant": "Norlys"
+    "names": {
+      "en": "Norlys"
+    }
   },
   "nos-group": {
-    "name": "NOS",
-    "zh": "NOS",
-    "zhHant": "NOS"
+    "names": {
+      "en": "NOS"
+    }
   },
   "ntt": {
-    "name": "NTT",
-    "zh": "NTT",
-    "zhHant": "NTT"
+    "names": {
+      "en": "NTT"
+    }
   },
   "ntt-docomo": {
-    "name": "NTT Docomo",
-    "zh": "NTT Docomo",
-    "zhHant": "NTT Docomo"
+    "names": {
+      "en": "NTT Docomo"
+    }
   },
   "oct": {
-    "name": "OCT",
-    "zh": "华侨城",
-    "zhHant": "華僑城"
+    "names": {
+      "en": "OCT",
+      "zh-Hans": "华侨城",
+      "zh-Hant": "華僑城"
+    }
   },
   "odido": {
-    "name": "Odido",
-    "zh": "Odido",
-    "zhHant": "Odido"
+    "names": {
+      "en": "Odido"
+    }
   },
   "one-nz": {
-    "name": "One New Zealand",
-    "zh": "One New Zealand",
-    "zhHant": "One New Zealand"
+    "names": {
+      "en": "One New Zealand"
+    }
   },
   "ooredoo-group": {
-    "name": "Ooredoo Group",
-    "zh": "Ooredoo Group",
-    "zhHant": "Ooredoo Group"
+    "names": {
+      "en": "Ooredoo Group"
+    }
   },
   "optage": {
-    "name": "OPTAGE",
-    "zh": "OPTAGE",
-    "zhHant": "OPTAGE"
+    "names": {
+      "en": "OPTAGE"
+    }
   },
   "orange-group": {
-    "name": "Orange Group",
-    "zh": "Orange 集团",
-    "zhHant": "Orange 集團"
+    "names": {
+      "en": "Orange Group",
+      "zh-Hans": "Orange 集团",
+      "zh-Hant": "Orange 集團"
+    }
   },
   "paltel-group": {
-    "name": "Paltel Group",
-    "zh": "Paltel Group",
-    "zhHant": "Paltel Group"
+    "names": {
+      "en": "Paltel Group"
+    }
   },
   "paramount": {
-    "name": "Paramount",
-    "zh": "派拉蒙",
-    "zhHant": "派拉蒙"
+    "names": {
+      "en": "Paramount",
+      "zh-Hans": "派拉蒙",
+      "zh-Hant": "派拉蒙"
+    }
   },
   "paratus-group": {
-    "name": "Paratus Group",
-    "zh": "Paratus Group",
-    "zhHant": "Paratus Group"
+    "names": {
+      "en": "Paratus Group"
+    }
   },
   "paypal-holdings": {
-    "name": "PayPal",
-    "zh": "贝宝",
-    "zhHant": "貝寶"
+    "names": {
+      "en": "PayPal",
+      "zh-Hans": "贝宝",
+      "zh-Hant": "貝寶"
+    }
   },
   "pccw": {
-    "name": "PCCW",
-    "zh": "电讯盈科",
-    "zhHant": "電訊盈科"
+    "names": {
+      "en": "PCCW",
+      "zh-Hans": "电讯盈科",
+      "zh-Hant": "電訊盈科"
+    }
   },
   "phillips-66": {
-    "name": "Phillips 66",
-    "zh": "Phillips 66",
-    "zhHant": "Phillips 66"
+    "names": {
+      "en": "Phillips 66"
+    }
   },
   "ping-an": {
-    "name": "Ping An",
-    "zh": "平安",
-    "zhHant": "平安"
+    "names": {
+      "en": "Ping An",
+      "zh-Hans": "平安",
+      "zh-Hant": "平安"
+    }
   },
   "pivotel-group": {
-    "name": "Pivotel Group",
-    "zh": "Pivotel Group",
-    "zhHant": "Pivotel Group"
+    "names": {
+      "en": "Pivotel Group"
+    }
   },
   "pldt": {
-    "name": "PLDT",
-    "zh": "PLDT",
-    "zhHant": "PLDT"
+    "names": {
+      "en": "PLDT"
+    }
   },
   "polsat-plus": {
-    "name": "Polsat Plus Group",
-    "zh": "Polsat Plus Group",
-    "zhHant": "Polsat Plus Group"
+    "names": {
+      "en": "Polsat Plus Group"
+    }
   },
   "post-lu": {
-    "name": "POST Luxembourg",
-    "zh": "POST Luxembourg",
-    "zhHant": "POST Luxembourg"
+    "names": {
+      "en": "POST Luxembourg"
+    }
   },
   "power-international-holding": {
-    "name": "Power International Holding",
-    "zh": "Power International Holding",
-    "zhHant": "Power International Holding"
+    "names": {
+      "en": "Power International Holding"
+    }
   },
   "ppf-group": {
-    "name": "PPF Group",
-    "zh": "PPF Group",
-    "zhHant": "PPF Group"
+    "names": {
+      "en": "PPF Group"
+    }
   },
   "procter-gamble": {
-    "name": "Procter & Gamble",
-    "zh": "宝洁",
-    "zhHant": "寶潔"
+    "names": {
+      "en": "Procter & Gamble",
+      "zh-Hans": "宝洁",
+      "zh-Hant": "寶潔"
+    }
   },
   "proximus-group": {
-    "name": "Proximus Group",
-    "zh": "Proximus Group",
-    "zhHant": "Proximus Group"
+    "names": {
+      "en": "Proximus Group"
+    }
   },
   "ptcl-group": {
-    "name": "PTCL Group",
-    "zh": "PTCL Group",
-    "zhHant": "PTCL Group"
+    "names": {
+      "en": "PTCL Group"
+    }
   },
   "puntonet": {
-    "name": "Puntonet",
-    "zh": "Puntonet",
-    "zhHant": "Puntonet"
+    "names": {
+      "en": "Puntonet"
+    }
   },
   "pvh": {
-    "name": "PVH",
-    "zh": "PVH 集团",
-    "zhHant": "PVH 集團"
+    "names": {
+      "en": "PVH",
+      "zh-Hans": "PVH 集团",
+      "zh-Hant": "PVH 集團"
+    }
   },
   "qantas-group": {
-    "name": "Qantas Group",
-    "zh": "澳洲航空集团",
-    "zhHant": "澳洲航空集團"
+    "names": {
+      "en": "Qantas Group",
+      "zh-Hans": "澳洲航空集团",
+      "zh-Hant": "澳洲航空集團"
+    }
   },
   "qgroup": {
-    "name": "QGroup",
-    "zh": "QGroup",
-    "zhHant": "QGroup"
+    "names": {
+      "en": "QGroup"
+    }
   },
   "qtnet": {
-    "name": "QTnet",
-    "zh": "QTnet",
-    "zhHant": "QTnet"
+    "names": {
+      "en": "QTnet"
+    }
   },
   "quebecor": {
-    "name": "Quebecor",
-    "zh": "Quebecor",
-    "zhHant": "Quebecor"
+    "names": {
+      "en": "Quebecor"
+    }
   },
   "rakuten": {
-    "name": "Rakuten",
-    "zh": "乐天",
-    "zhHant": "樂天"
+    "names": {
+      "en": "Rakuten",
+      "zh-Hans": "乐天",
+      "zh-Hant": "樂天"
+    }
   },
   "reckitt": {
-    "name": "Reckitt",
-    "zh": "利洁时",
-    "zhHant": "利潔時"
+    "names": {
+      "en": "Reckitt",
+      "zh-Hans": "利洁时",
+      "zh-Hant": "利潔時"
+    }
   },
   "red-pocket": {
-    "name": "Red Pocket Mobile",
-    "zh": "Red Pocket Mobile",
-    "zhHant": "Red Pocket Mobile"
+    "names": {
+      "en": "Red Pocket Mobile"
+    }
   },
   "reliance-industries": {
-    "name": "Reliance Industries",
-    "zh": "信实工业",
-    "zhHant": "信實工業"
+    "names": {
+      "en": "Reliance Industries",
+      "zh-Hans": "信实工业",
+      "zh-Hant": "信實工業"
+    }
   },
   "rewe-group": {
-    "name": "REWE Group",
-    "zh": "REWE Group",
-    "zhHant": "REWE Group"
+    "names": {
+      "en": "REWE Group"
+    }
   },
   "richemont": {
-    "name": "Richemont",
-    "zh": "历峰集团",
-    "zhHant": "歷峯集團"
+    "names": {
+      "en": "Richemont",
+      "zh-Hans": "历峰集团",
+      "zh-Hant": "歷峯集團"
+    }
   },
   "ritter": {
-    "name": "Ritter Communications",
-    "zh": "Ritter Communications",
-    "zhHant": "Ritter Communications"
+    "names": {
+      "en": "Ritter Communications"
+    }
   },
   "rogers": {
-    "name": "Rogers Communications",
-    "zh": "Rogers Communications",
-    "zhHant": "Rogers Communications"
+    "names": {
+      "en": "Rogers Communications"
+    }
   },
   "rostelecom": {
-    "name": "Rostelecom",
-    "zh": "Rostelecom",
-    "zhHant": "Rostelecom"
+    "names": {
+      "en": "Rostelecom"
+    }
   },
   "royal-group-kh": {
-    "name": "Royal Group",
-    "zh": "Royal Group",
-    "zhHant": "Royal Group"
+    "names": {
+      "en": "Royal Group"
+    }
   },
   "safaricom": {
-    "name": "Safaricom",
-    "zh": "Safaricom",
-    "zhHant": "Safaricom"
+    "names": {
+      "en": "Safaricom"
+    }
   },
   "salt-mobile": {
-    "name": "Salt Mobile",
-    "zh": "Salt Mobile",
-    "zhHant": "Salt Mobile"
+    "names": {
+      "en": "Salt Mobile"
+    }
   },
   "sasktel": {
-    "name": "SaskTel",
-    "zh": "SaskTel",
-    "zhHant": "SaskTel"
+    "names": {
+      "en": "SaskTel"
+    }
   },
   "savanna-fibre": {
-    "name": "Savanna Fibre",
-    "zh": "Savanna Fibre",
-    "zhHant": "Savanna Fibre"
+    "names": {
+      "en": "Savanna Fibre"
+    }
   },
   "schwarz-group": {
-    "name": "Schwarz Group",
-    "zh": "Schwarz Group",
-    "zhHant": "Schwarz Group"
+    "names": {
+      "en": "Schwarz Group"
+    }
   },
   "sf-holding": {
-    "name": "SF Holding",
-    "zh": "顺丰控股",
-    "zhHant": "順豐控股"
+    "names": {
+      "en": "SF Holding",
+      "zh-Hans": "顺丰控股",
+      "zh-Hant": "順豐控股"
+    }
   },
   "shangri-la": {
-    "name": "Shangri-La",
-    "zh": "香格里拉",
-    "zhHant": "香格里拉"
+    "names": {
+      "en": "Shangri-La",
+      "zh-Hans": "香格里拉",
+      "zh-Hant": "香格里拉"
+    }
   },
   "shatel": {
-    "name": "Shatel Group",
-    "zh": "Shatel Group",
-    "zhHant": "Shatel Group"
+    "names": {
+      "en": "Shatel Group"
+    }
   },
   "shentel": {
-    "name": "Shentel",
-    "zh": "Shentel",
-    "zhHant": "Shentel"
+    "names": {
+      "en": "Shentel"
+    }
   },
   "shiseido": {
-    "name": "Shiseido",
-    "zh": "资生堂",
-    "zhHant": "資生堂"
+    "names": {
+      "en": "Shiseido",
+      "zh-Hans": "资生堂",
+      "zh-Hant": "資生堂"
+    }
   },
   "simba-fiber": {
-    "name": "Simba Fiber Africa",
-    "zh": "Simba Fiber Africa",
-    "zhHant": "Simba Fiber Africa"
+    "names": {
+      "en": "Simba Fiber Africa"
+    }
   },
   "singtel": {
-    "name": "Singtel",
-    "zh": "新加坡电信",
-    "zhHant": "新加坡電信"
+    "names": {
+      "en": "Singtel",
+      "zh-Hans": "新加坡电信",
+      "zh-Hant": "新加坡電信"
+    }
   },
   "siriusxm-group": {
-    "name": "SiriusXM",
-    "zh": "SiriusXM",
-    "zhHant": "SiriusXM"
+    "names": {
+      "en": "SiriusXM"
+    }
   },
   "sk-telecom": {
-    "name": "SK Telecom",
-    "zh": "SK 电讯",
-    "zhHant": "SK 電訊"
+    "names": {
+      "en": "SK Telecom",
+      "zh-Hans": "SK 电讯",
+      "zh-Hant": "SK 電訊"
+    }
   },
   "smith-bagley": {
-    "name": "Smith Bagley",
-    "zh": "Smith Bagley",
-    "zhHant": "Smith Bagley"
+    "names": {
+      "en": "Smith Bagley"
+    }
   },
   "softbank": {
-    "name": "SoftBank",
-    "zh": "软银",
-    "zhHant": "軟銀"
+    "names": {
+      "en": "SoftBank",
+      "zh-Hans": "软银",
+      "zh-Hant": "軟銀"
+    }
   },
   "somcable": {
-    "name": "SomCable",
-    "zh": "SomCable",
-    "zhHant": "SomCable"
+    "names": {
+      "en": "SomCable"
+    }
   },
   "sony-network-communications": {
-    "name": "Sony Network Communications",
-    "zh": "Sony Network Communications",
-    "zhHant": "Sony Network Communications"
+    "names": {
+      "en": "Sony Network Communications"
+    }
   },
   "space42": {
-    "name": "Space42",
-    "zh": "Space42",
-    "zhHant": "Space42"
+    "names": {
+      "en": "Space42"
+    }
   },
   "spark-nz": {
-    "name": "Spark New Zealand",
-    "zh": "Spark New Zealand",
-    "zhHant": "Spark New Zealand"
+    "names": {
+      "en": "Spark New Zealand"
+    }
   },
   "ssi-canada": {
-    "name": "SSi Canada",
-    "zh": "SSi Canada",
-    "zhHant": "SSi Canada"
+    "names": {
+      "en": "SSi Canada"
+    }
   },
   "standard-chartered": {
-    "name": "Standard Chartered",
-    "zh": "渣打",
-    "zhHant": "渣打"
+    "names": {
+      "en": "Standard Chartered",
+      "zh-Hans": "渣打",
+      "zh-Hant": "渣打"
+    }
   },
   "starhub": {
-    "name": "StarHub",
-    "zh": "星和",
-    "zhHant": "星和"
+    "names": {
+      "en": "StarHub",
+      "zh-Hans": "星和",
+      "zh-Hant": "星和"
+    }
   },
   "state-grid": {
-    "name": "State Grid",
-    "zh": "国家电网",
-    "zhHant": "國家電網"
+    "names": {
+      "en": "State Grid",
+      "zh-Hans": "国家电网",
+      "zh-Hant": "國家電網"
+    }
   },
   "stc-group": {
-    "name": "stc Group",
-    "zh": "stc Group",
-    "zhHant": "stc Group"
+    "names": {
+      "en": "stc Group"
+    }
   },
   "stellantis": {
-    "name": "Stellantis",
-    "zh": "斯特兰蒂斯",
-    "zhHant": "斯特蘭蒂斯"
+    "names": {
+      "en": "Stellantis",
+      "zh-Hans": "斯特兰蒂斯",
+      "zh-Hant": "斯特蘭蒂斯"
+    }
   },
   "sudatel": {
-    "name": "Sudatel Telecom Group",
-    "zh": "Sudatel Telecom Group",
-    "zhHant": "Sudatel Telecom Group"
+    "names": {
+      "en": "Sudatel Telecom Group"
+    }
   },
   "sunrise-group": {
-    "name": "Sunrise",
-    "zh": "Sunrise",
-    "zhHant": "Sunrise"
+    "names": {
+      "en": "Sunrise"
+    }
   },
   "superloop": {
-    "name": "Superloop",
-    "zh": "Superloop",
-    "zhHant": "Superloop"
+    "names": {
+      "en": "Superloop"
+    }
   },
   "swan-sk": {
-    "name": "SWAN",
-    "zh": "SWAN",
-    "zhHant": "SWAN"
+    "names": {
+      "en": "SWAN"
+    }
   },
   "swatch-group": {
-    "name": "Swatch Group",
-    "zh": "斯沃琪集团",
-    "zhHant": "斯沃琪集團"
+    "names": {
+      "en": "Swatch Group",
+      "zh-Hans": "斯沃琪集团",
+      "zh-Hant": "斯沃琪集團"
+    }
   },
   "swire": {
-    "name": "Swire",
-    "zh": "太古",
-    "zhHant": "太古"
+    "names": {
+      "en": "Swire",
+      "zh-Hans": "太古",
+      "zh-Hant": "太古"
+    }
   },
   "swisscom-group": {
-    "name": "Swisscom",
-    "zh": "瑞士电信",
-    "zhHant": "瑞士電信"
+    "names": {
+      "en": "Swisscom",
+      "zh-Hans": "瑞士电信",
+      "zh-Hant": "瑞士電信"
+    }
   },
   "t-mobile": {
-    "name": "T-Mobile",
-    "zh": "T-Mobile",
-    "zhHant": "T-Mobile"
+    "names": {
+      "en": "T-Mobile"
+    }
   },
   "take-two": {
-    "name": "Take-Two Interactive",
-    "zh": "Take-Two 互动",
-    "zhHant": "Take-Two 互動"
+    "names": {
+      "en": "Take-Two Interactive",
+      "zh-Hans": "Take-Two 互动",
+      "zh-Hant": "Take-Two 互動"
+    }
   },
   "tam-jai-international": {
-    "name": "Tam Jai International",
-    "zh": "谭仔国际",
-    "zhHant": "譚仔國際"
+    "names": {
+      "en": "Tam Jai International",
+      "zh-Hans": "谭仔国际",
+      "zh-Hant": "譚仔國際"
+    }
   },
   "tapestry": {
-    "name": "Tapestry",
-    "zh": "泰佩思琦",
-    "zhHant": "泰佩思琦"
+    "names": {
+      "en": "Tapestry",
+      "zh-Hans": "泰佩思琦",
+      "zh-Hant": "泰佩思琦"
+    }
   },
   "tata-group": {
-    "name": "Tata Group",
-    "zh": "塔塔集团",
-    "zhHant": "塔塔集團"
+    "names": {
+      "en": "Tata Group",
+      "zh-Hans": "塔塔集团",
+      "zh-Hant": "塔塔集團"
+    }
   },
   "tchibo": {
-    "name": "Tchibo",
-    "zh": "Tchibo",
-    "zhHant": "Tchibo"
+    "names": {
+      "en": "Tchibo"
+    }
   },
   "tci-ir": {
-    "name": "Telecommunication Company of Iran",
-    "zh": "Telecommunication Company of Iran",
-    "zhHant": "Telecommunication Company of Iran"
+    "names": {
+      "en": "Telecommunication Company of Iran"
+    }
   },
   "tdc-group": {
-    "name": "TDC Group",
-    "zh": "TDC Group",
-    "zhHant": "TDC Group"
+    "names": {
+      "en": "TDC Group"
+    }
   },
   "telavox": {
-    "name": "Telavox",
-    "zh": "Telavox",
-    "zhHant": "Telavox"
+    "names": {
+      "en": "Telavox"
+    }
   },
   "tele2-group": {
-    "name": "Tele2",
-    "zh": "Tele2",
-    "zhHant": "Tele2"
+    "names": {
+      "en": "Tele2"
+    }
   },
   "telecel-group": {
-    "name": "Telecel Group",
-    "zh": "Telecel Group",
-    "zhHant": "Telecel Group"
+    "names": {
+      "en": "Telecel Group"
+    }
   },
   "telecom-argentina": {
-    "name": "Telecom Argentina",
-    "zh": "Telecom Argentina",
-    "zhHant": "Telecom Argentina"
+    "names": {
+      "en": "Telecom Argentina"
+    }
   },
   "telefonica": {
-    "name": "Telefónica",
-    "zh": "西班牙电信",
-    "zhHant": "西班牙電信"
+    "names": {
+      "en": "Telefónica",
+      "zh-Hans": "西班牙电信",
+      "zh-Hant": "西班牙電信"
+    }
   },
   "telekom-group": {
-    "name": "Deutsche Telekom",
-    "zh": "德国电信",
-    "zhHant": "德國電信"
+    "names": {
+      "en": "Deutsche Telekom",
+      "zh-Hans": "德国电信",
+      "zh-Hant": "德國電信"
+    }
   },
   "telekom-slovenije": {
-    "name": "Telekom Slovenije",
-    "zh": "Telekom Slovenije",
-    "zhHant": "Telekom Slovenije"
+    "names": {
+      "en": "Telekom Slovenije"
+    }
   },
   "telekom-srbija": {
-    "name": "Telekom Srbija",
-    "zh": "Telekom Srbija",
-    "zhHant": "Telekom Srbija"
+    "names": {
+      "en": "Telekom Srbija"
+    }
   },
   "telenor-group": {
-    "name": "Telenor Group",
-    "zh": "挪威电信",
-    "zhHant": "挪威電信"
+    "names": {
+      "en": "Telenor Group",
+      "zh-Hans": "挪威电信",
+      "zh-Hant": "挪威電信"
+    }
   },
   "telia-company": {
-    "name": "Telia Company",
-    "zh": "Telia Company",
-    "zhHant": "Telia Company"
+    "names": {
+      "en": "Telia Company"
+    }
   },
   "telkom-indonesia": {
-    "name": "Telkom Indonesia",
-    "zh": "印尼电信",
-    "zhHant": "印尼電信"
+    "names": {
+      "en": "Telkom Indonesia",
+      "zh-Hans": "印尼电信",
+      "zh-Hant": "印尼電信"
+    }
   },
   "telkom-sa": {
-    "name": "Telkom SA",
-    "zh": "Telkom SA",
-    "zhHant": "Telkom SA"
+    "names": {
+      "en": "Telkom SA"
+    }
   },
   "telrite": {
-    "name": "Telrite Holdings",
-    "zh": "Telrite Holdings",
-    "zhHant": "Telrite Holdings"
+    "names": {
+      "en": "Telrite Holdings"
+    }
   },
   "telstra-group": {
-    "name": "Telstra Group",
-    "zh": "澳洲电讯",
-    "zhHant": "澳洲電訊"
+    "names": {
+      "en": "Telstra Group",
+      "zh-Hans": "澳洲电讯",
+      "zh-Hant": "澳洲電訊"
+    }
   },
   "telus": {
-    "name": "TELUS",
-    "zh": "TELUS",
-    "zhHant": "TELUS"
+    "names": {
+      "en": "TELUS"
+    }
   },
   "tencent": {
-    "name": "Tencent",
-    "zh": "腾讯",
-    "zhHant": "騰訊"
+    "names": {
+      "en": "Tencent",
+      "zh-Hans": "腾讯",
+      "zh-Hant": "騰訊"
+    }
   },
   "tesco": {
-    "name": "Tesco",
-    "zh": "乐购",
-    "zhHant": "樂購"
+    "names": {
+      "en": "Tesco",
+      "zh-Hans": "乐购",
+      "zh-Hant": "樂購"
+    }
   },
   "tim-group": {
-    "name": "TIM Group",
-    "zh": "意大利电信",
-    "zhHant": "意大利電信"
+    "names": {
+      "en": "TIM Group",
+      "zh-Hans": "意大利电信",
+      "zh-Hant": "意大利電信"
+    }
   },
   "tjx": {
-    "name": "TJX",
-    "zh": "TJX",
-    "zhHant": "TJX"
+    "names": {
+      "en": "TJX"
+    }
   },
   "tokai-communications": {
-    "name": "TOKAI Communications",
-    "zh": "TOKAI Communications",
-    "zhHant": "TOKAI Communications"
+    "names": {
+      "en": "TOKAI Communications"
+    }
   },
   "tongcheng": {
-    "name": "Tongcheng Travel",
-    "zh": "同程旅行",
-    "zhHant": "同程旅行"
+    "names": {
+      "en": "Tongcheng Travel",
+      "zh-Hans": "同程旅行",
+      "zh-Hant": "同程旅行"
+    }
   },
   "top-connect": {
-    "name": "Top Connect",
-    "zh": "Top Connect",
-    "zhHant": "Top Connect"
+    "names": {
+      "en": "Top Connect"
+    }
   },
   "toyota": {
-    "name": "Toyota",
-    "zh": "丰田",
-    "zhHant": "豐田"
+    "names": {
+      "en": "Toyota",
+      "zh-Hans": "丰田",
+      "zh-Hant": "豐田"
+    }
   },
   "tpg-telecom": {
-    "name": "TPG Telecom",
-    "zh": "TPG Telecom",
-    "zhHant": "TPG Telecom"
+    "names": {
+      "en": "TPG Telecom"
+    }
   },
   "true-th": {
-    "name": "True Corporation",
-    "zh": "True Corporation",
-    "zhHant": "True Corporation"
+    "names": {
+      "en": "True Corporation"
+    }
   },
   "tstt": {
-    "name": "TSTT",
-    "zh": "TSTT",
-    "zhHant": "TSTT"
+    "names": {
+      "en": "TSTT"
+    }
   },
   "tunisie-telecom": {
-    "name": "Tunisie Telecom",
-    "zh": "Tunisie Telecom",
-    "zhHant": "Tunisie Telecom"
+    "names": {
+      "en": "Tunisie Telecom"
+    }
   },
   "turkcell": {
-    "name": "Turkcell Group",
-    "zh": "Turkcell Group",
-    "zhHant": "Turkcell Group"
+    "names": {
+      "en": "Turkcell Group"
+    }
   },
   "uber": {
-    "name": "Uber",
-    "zh": "优步",
-    "zhHant": "優步"
+    "names": {
+      "en": "Uber",
+      "zh-Hans": "优步",
+      "zh-Hant": "優步"
+    }
   },
   "ukrtelecom": {
-    "name": "Ukrtelecom",
-    "zh": "Ukrtelecom",
-    "zhHant": "Ukrtelecom"
+    "names": {
+      "en": "Ukrtelecom"
+    }
   },
   "unilever": {
-    "name": "Unilever",
-    "zh": "联合利华",
-    "zhHant": "聯合利華"
+    "names": {
+      "en": "Unilever",
+      "zh-Hans": "联合利华",
+      "zh-Hant": "聯合利華"
+    }
   },
   "unionpay": {
-    "name": "China UnionPay",
-    "zh": "银联",
-    "zhHant": "銀聯"
+    "names": {
+      "en": "China UnionPay",
+      "zh-Hans": "银联",
+      "zh-Hant": "銀聯"
+    }
   },
   "united-group": {
-    "name": "United Group",
-    "zh": "United Group",
-    "zhHant": "United Group"
+    "names": {
+      "en": "United Group"
+    }
   },
   "united-internet": {
-    "name": "United Internet",
-    "zh": "United Internet",
-    "zhHant": "United Internet"
+    "names": {
+      "en": "United Internet"
+    }
   },
   "unitel-group-mn": {
-    "name": "Unitel Group",
-    "zh": "Unitel Group",
-    "zhHant": "Unitel Group"
+    "names": {
+      "en": "Unitel Group"
+    }
   },
   "uniti-group-au": {
-    "name": "Uniti Group",
-    "zh": "Uniti Group",
-    "zhHant": "Uniti Group"
+    "names": {
+      "en": "Uniti Group"
+    }
   },
   "urbn": {
-    "name": "URBN",
-    "zh": "URBN",
-    "zhHant": "URBN"
+    "names": {
+      "en": "URBN"
+    }
   },
   "vanke": {
-    "name": "Vanke",
-    "zh": "万科",
-    "zhHant": "萬科"
+    "names": {
+      "en": "Vanke",
+      "zh-Hans": "万科",
+      "zh-Hant": "萬科"
+    }
   },
   "vectra-group": {
-    "name": "Vectra Group",
-    "zh": "Vectra Group",
-    "zhHant": "Vectra Group"
+    "names": {
+      "en": "Vectra Group"
+    }
   },
   "veon": {
-    "name": "VEON",
-    "zh": "VEON",
-    "zhHant": "VEON"
+    "names": {
+      "en": "VEON"
+    }
   },
   "vercel": {
-    "name": "Vercel",
-    "zh": "Vercel",
-    "zhHant": "Vercel"
+    "names": {
+      "en": "Vercel"
+    }
   },
   "verizon": {
-    "name": "Verizon",
-    "zh": "威瑞森",
-    "zhHant": "威瑞森"
+    "names": {
+      "en": "Verizon",
+      "zh-Hans": "威瑞森",
+      "zh-Hant": "威瑞森"
+    }
   },
   "viettel": {
-    "name": "Viettel",
-    "zh": "越南军用电子电信",
-    "zhHant": "越南軍用電子電信"
+    "names": {
+      "en": "Viettel",
+      "zh-Hans": "越南军用电子电信",
+      "zh-Hant": "越南軍用電子電信"
+    }
   },
   "vocus": {
-    "name": "Vocus Group",
-    "zh": "Vocus Group",
-    "zhHant": "Vocus Group"
+    "names": {
+      "en": "Vocus Group"
+    }
   },
   "vodacom-group": {
-    "name": "Vodacom Group",
-    "zh": "Vodacom Group",
-    "zhHant": "Vodacom Group"
+    "names": {
+      "en": "Vodacom Group"
+    }
   },
   "vodafone-group": {
-    "name": "Vodafone Group",
-    "zh": "沃达丰集团",
-    "zhHant": "沃達豐集團"
+    "names": {
+      "en": "Vodafone Group",
+      "zh-Hans": "沃达丰集团",
+      "zh-Hant": "沃達豐集團"
+    }
   },
   "vodafoneziggo": {
-    "name": "VodafoneZiggo",
-    "zh": "VodafoneZiggo",
-    "zhHant": "VodafoneZiggo"
+    "names": {
+      "en": "VodafoneZiggo"
+    }
   },
   "volkswagen-group": {
-    "name": "Volkswagen Group",
-    "zh": "大众集团",
-    "zhHant": "大眾集團"
+    "names": {
+      "en": "Volkswagen Group",
+      "zh-Hans": "大众集团",
+      "zh-Hant": "大眾集團"
+    }
   },
   "vrio": {
-    "name": "Vrio",
-    "zh": "Vrio",
-    "zhHant": "Vrio"
+    "names": {
+      "en": "Vrio"
+    }
   },
   "vtal": {
-    "name": "V.tal",
-    "zh": "V.tal",
-    "zhHant": "V.tal"
+    "names": {
+      "en": "V.tal"
+    }
   },
   "walmart": {
-    "name": "Walmart",
-    "zh": "沃尔玛",
-    "zhHant": "沃爾瑪"
+    "names": {
+      "en": "Walmart",
+      "zh-Hans": "沃尔玛",
+      "zh-Hant": "沃爾瑪"
+    }
   },
   "wana-corporate": {
-    "name": "Wana Corporate",
-    "zh": "Wana Corporate",
-    "zhHant": "Wana Corporate"
+    "names": {
+      "en": "Wana Corporate"
+    }
   },
   "wananchi-group": {
-    "name": "Wananchi Group",
-    "zh": "Wananchi Group",
-    "zhHant": "Wananchi Group"
+    "names": {
+      "en": "Wananchi Group"
+    }
   },
   "webafrica": {
-    "name": "Webafrica",
-    "zh": "Webafrica",
-    "zhHant": "Webafrica"
+    "names": {
+      "en": "Webafrica"
+    }
   },
   "williams-sonoma": {
-    "name": "Williams Sonoma",
-    "zh": "Williams Sonoma",
-    "zhHant": "Williams Sonoma"
+    "names": {
+      "en": "Williams Sonoma"
+    }
   },
   "wyndham": {
-    "name": "Wyndham",
-    "zh": "温德姆",
-    "zhHant": "温德姆"
+    "names": {
+      "en": "Wyndham",
+      "zh-Hans": "温德姆",
+      "zh-Hant": "温德姆"
+    }
   },
   "xiaohongshu": {
-    "name": "Xiaohongshu",
-    "zh": "小红书",
-    "zhHant": "小紅書"
+    "names": {
+      "en": "Xiaohongshu",
+      "zh-Hans": "小红书",
+      "zh-Hant": "小紅書"
+    }
   },
   "xiaomi": {
-    "name": "Xiaomi",
-    "zh": "小米",
-    "zhHant": "小米"
+    "names": {
+      "en": "Xiaomi",
+      "zh-Hans": "小米",
+      "zh-Hant": "小米"
+    }
   },
   "xlsmart": {
-    "name": "XLSMART",
-    "zh": "XLSMART",
-    "zhHant": "XLSMART"
+    "names": {
+      "en": "XLSMART"
+    }
   },
   "yum": {
-    "name": "Yum! Brands",
-    "zh": "百胜餐饮",
-    "zhHant": "百勝餐飲"
+    "names": {
+      "en": "Yum! Brands",
+      "zh-Hans": "百胜餐饮",
+      "zh-Hant": "百勝餐飲"
+    }
   },
   "zain-group": {
-    "name": "Zain Group",
-    "zh": "Zain Group",
-    "zhHant": "Zain Group"
+    "names": {
+      "en": "Zain Group"
+    }
   },
   "zegona": {
-    "name": "Zegona Communications",
-    "zh": "Zegona Communications",
-    "zhHant": "Zegona Communications"
+    "names": {
+      "en": "Zegona Communications"
+    }
   },
   "zillow-group": {
-    "name": "Zillow Group",
-    "zh": "Zillow 集团",
-    "zhHant": "Zillow 集團"
+    "names": {
+      "en": "Zillow Group",
+      "zh-Hans": "Zillow 集团",
+      "zh-Hant": "Zillow 集團"
+    }
   },
   "ztar-mobile": {
-    "name": "Ztar Mobile",
-    "zh": "Ztar Mobile",
-    "zhHant": "Ztar Mobile"
+    "names": {
+      "en": "Ztar Mobile"
+    }
   }
 }

@@ -1,3 +1,3 @@
 {
-  "05cdyhf91": {"name":"University of Aruba","zh":"阿鲁巴大学","zhHant":"阿魯巴大學","local":"Universiteit van Aruba","aliases":["UA"],"place":"Oranjestad","position":[-70.0342,12.5234],"domains":["ua.aw"],"url":"https://www.ua.aw/","established":1988,"links":7}
+  "05cdyhf91": {"names":{"en":"University of Aruba","zh-Hans":"阿鲁巴大学","zh-Hant":"阿魯巴大學","nl":"Universiteit van Aruba"},"aliases":["UA"],"place":"Oranjestad","position":[-70.0342,12.5234],"domains":["ua.aw"],"url":"https://www.ua.aw/","established":1988,"links":7}
 }

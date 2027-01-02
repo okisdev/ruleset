@@ -1,7 +1,7 @@
 {
-  "name": "Seria",
-  "zh": "Seria",
-  "zhHant": "Seria",
+  "names": {
+    "en": "Seria"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日本的百元店",

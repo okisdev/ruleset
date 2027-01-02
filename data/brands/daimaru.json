@@ -1,7 +1,9 @@
 {
-  "name": "Daimaru",
-  "zh": "大丸",
-  "zhHant": "大丸",
+  "names": {
+    "en": "Daimaru",
+    "zh-Hans": "大丸",
+    "zh-Hant": "大丸"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "日本的百货",

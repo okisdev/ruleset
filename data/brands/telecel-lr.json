@@ -1,7 +1,9 @@
 {
-  "name": "Telecel Liberia",
-  "zh": "Telecel 利比里亚",
-  "zhHant": "Telecel 利比里亞",
+  "names": {
+    "en": "Telecel Liberia",
+    "zh-Hans": "Telecel 利比里亚",
+    "zh-Hant": "Telecel 利比里亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "利比里亚的宽带",

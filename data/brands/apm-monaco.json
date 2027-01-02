@@ -1,7 +1,9 @@
 {
-  "name": "APM Monaco",
-  "zh": "APM 摩纳哥",
-  "zhHant": "APM 摩納哥",
+  "names": {
+    "en": "APM Monaco",
+    "zh-Hans": "APM 摩纳哥",
+    "zh-Hant": "APM 摩納哥"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "饰品",

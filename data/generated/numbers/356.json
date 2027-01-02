@@ -1,9 +1,9 @@
 {
   "places": [],
   "carriers": [
-    {"name":"GO Mobile"},
-    {"name":"Melita Mobile"},
-    {"name":"epic"}
+    {"names":{"en":"GO Mobile"}},
+    {"names":{"en":"Melita Mobile"}},
+    {"names":{"en":"epic"}}
   ],
   "prefixes": {
     "35672": [null,0],

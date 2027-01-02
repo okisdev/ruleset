@@ -1,7 +1,9 @@
 {
-  "name": "ZTE",
-  "zh": "中兴",
-  "zhHant": "中興",
+  "names": {
+    "en": "ZTE",
+    "zh-Hans": "中兴",
+    "zh-Hant": "中興"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "手机与通信设备",

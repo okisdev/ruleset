@@ -1,7 +1,7 @@
 {
-  "name": "Europcar",
-  "zh": "Europcar",
-  "zhHant": "Europcar",
+  "names": {
+    "en": "Europcar"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "租车",

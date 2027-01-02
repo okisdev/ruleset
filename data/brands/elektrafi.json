@@ -1,7 +1,7 @@
 {
-  "name": "ElektraFi",
-  "zh": "ElektraFi",
-  "zhHant": "ElektraFi",
+  "names": {
+    "en": "ElektraFi"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Orange Business",
-  "zh": "Orange Business",
-  "zhHant": "Orange Business",
+  "names": {
+    "en": "Orange Business"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Luxair",
-  "zh": "卢森堡航空",
-  "zhHant": "盧森堡航空",
+  "names": {
+    "en": "Luxair",
+    "zh-Hans": "卢森堡航空",
+    "zh-Hant": "盧森堡航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "卢森堡的航空公司",

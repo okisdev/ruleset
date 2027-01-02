@@ -1,7 +1,7 @@
 {
-  "name": "Minted",
-  "zh": "Minted",
-  "zhHant": "Minted",
+  "names": {
+    "en": "Minted"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "设计印刷品",

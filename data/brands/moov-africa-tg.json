@@ -1,7 +1,9 @@
 {
-  "name": "Moov Africa Togo",
-  "zh": "Moov Africa 多哥",
-  "zhHant": "Moov Africa 多哥",
+  "names": {
+    "en": "Moov Africa Togo",
+    "zh-Hans": "Moov Africa 多哥",
+    "zh-Hant": "Moov Africa 多哥"
+  },
   "owner": "maroc-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

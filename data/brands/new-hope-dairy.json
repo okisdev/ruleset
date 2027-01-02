@@ -1,7 +1,9 @@
 {
-  "name": "New Hope Dairy",
-  "zh": "新希望乳业",
-  "zhHant": "新希望乳業",
+  "names": {
+    "en": "New Hope Dairy",
+    "zh-Hans": "新希望乳业",
+    "zh-Hant": "新希望乳業"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "乳品",

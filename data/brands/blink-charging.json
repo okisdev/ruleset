@@ -1,7 +1,7 @@
 {
-  "name": "Blink Charging",
-  "zh": "Blink Charging",
-  "zhHant": "Blink Charging",
+  "names": {
+    "en": "Blink Charging"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "美国的充电站",

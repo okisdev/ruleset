@@ -1,7 +1,9 @@
 {
-  "name": "MaiMemo",
-  "zh": "墨墨背单词",
-  "zhHant": "墨墨背單詞",
+  "names": {
+    "en": "MaiMemo",
+    "zh-Hans": "墨墨背单词",
+    "zh-Hant": "墨墨背單詞"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "背单词",

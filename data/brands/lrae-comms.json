@@ -1,7 +1,7 @@
 {
-  "name": "LRAE Comms Group",
-  "zh": "LRAE Comms Group",
-  "zhHant": "LRAE Comms Group",
+  "names": {
+    "en": "LRAE Comms Group"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

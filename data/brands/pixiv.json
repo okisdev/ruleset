@@ -1,7 +1,7 @@
 {
-  "name": "pixiv",
-  "zh": "pixiv",
-  "zhHant": "pixiv",
+  "names": {
+    "en": "pixiv"
+  },
   "category": "social",
   "type": "social",
   "about": "插画社区",

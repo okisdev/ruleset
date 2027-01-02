@@ -1,7 +1,7 @@
 {
-  "name": "Veenet Africa",
-  "zh": "Veenet Africa",
-  "zhHant": "Veenet Africa",
+  "names": {
+    "en": "Veenet Africa"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的宽带",

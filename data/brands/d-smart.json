@@ -1,7 +1,7 @@
 {
-  "name": "D-Smart",
-  "zh": "D-Smart",
-  "zhHant": "D-Smart",
+  "names": {
+    "en": "D-Smart"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "VOXI",
-  "zh": "VOXI",
-  "zhHant": "VOXI",
+  "names": {
+    "en": "VOXI"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

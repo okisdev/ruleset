@@ -1,7 +1,9 @@
 {
-  "name": "Liepin",
-  "zh": "猎聘",
-  "zhHant": "獵聘",
+  "names": {
+    "en": "Liepin",
+    "zh-Hans": "猎聘",
+    "zh-Hant": "獵聘"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "招聘",

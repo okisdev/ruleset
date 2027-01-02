@@ -1,7 +1,7 @@
 {
-  "name": "Theory",
-  "zh": "Theory",
-  "zhHant": "Theory",
+  "names": {
+    "en": "Theory"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

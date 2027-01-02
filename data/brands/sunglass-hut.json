@@ -1,7 +1,7 @@
 {
-  "name": "Sunglass Hut",
-  "zh": "Sunglass Hut",
-  "zhHant": "Sunglass Hut",
+  "names": {
+    "en": "Sunglass Hut"
+  },
   "owner": "luxottica",
   "category": "shopping",
   "type": "eyewear",

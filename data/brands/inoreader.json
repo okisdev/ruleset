@@ -1,7 +1,7 @@
 {
-  "name": "Inoreader",
-  "zh": "Inoreader",
-  "zhHant": "Inoreader",
+  "names": {
+    "en": "Inoreader"
+  },
   "category": "news",
   "type": "news",
   "about": "订阅阅读器",

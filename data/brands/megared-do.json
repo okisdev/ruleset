@@ -1,7 +1,9 @@
 {
-  "name": "MegaRED Dominican Republic",
-  "zh": "MegaRED 多米尼加共和国",
-  "zhHant": "MegaRED 多米尼加共和國",
+  "names": {
+    "en": "MegaRED Dominican Republic",
+    "zh-Hans": "MegaRED 多米尼加共和国",
+    "zh-Hant": "MegaRED 多米尼加共和國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

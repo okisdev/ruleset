@@ -1,7 +1,9 @@
 {
-  "name": "Rocket Mobile Japan",
-  "zh": "Rocket Mobile 日本",
-  "zhHant": "Rocket Mobile 日本",
+  "names": {
+    "en": "Rocket Mobile Japan",
+    "zh-Hans": "Rocket Mobile 日本",
+    "zh-Hant": "Rocket Mobile 日本"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Deutsche Bahn",
-  "zh": "德国铁路",
-  "zhHant": "德國鐵路",
+  "names": {
+    "en": "Deutsche Bahn",
+    "zh-Hans": "德国铁路",
+    "zh-Hant": "德國鐵路"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "德国的铁路",

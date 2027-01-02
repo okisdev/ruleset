@@ -1,7 +1,7 @@
 {
-  "name": "Packagist",
-  "zh": "Packagist",
-  "zhHant": "Packagist",
+  "names": {
+    "en": "Packagist"
+  },
   "category": "developer",
   "type": "software",
   "about": "软件源",

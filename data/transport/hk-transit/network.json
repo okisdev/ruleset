@@ -1,8 +1,10 @@
 {
   "id": "hk-transit",
-  "name": "Hong Kong rail and trams",
-  "zh": "香港铁路和电车",
-  "zhHant": "香港鐵路和電車",
+  "names": {
+    "en": "Hong Kong rail and trams",
+    "zh-Hans": "香港铁路和电车",
+    "zh-Hant": "香港鐵路和電車"
+  },
   "aliases": [
     "MTR",
     "Hong Kong transit",
@@ -90,13 +92,15 @@
   },
   "guides": [
     {
-      "name": "First and last trains",
-      "zh": "首末班车",
-      "zhHant": "首末班車",
+      "names": {
+        "en": "First and last trains",
+        "zh-Hans": "首末班车",
+        "zh-Hant": "首末班車"
+      },
       "address": {
-        "name": "https://www.mtr.com.hk/en/customer/services/service_hours_search.php?query_type=search&station={code}",
-        "zh": "https://www.mtr.com.hk/ch/customer/services/service_hours_search.php?query_type=search&station={code}",
-        "zhHant": "https://www.mtr.com.hk/ch/customer/services/service_hours_search.php?query_type=search&station={code}"
+        "en": "https://www.mtr.com.hk/en/customer/services/service_hours_search.php?query_type=search&station={code}",
+        "zh-Hans": "https://www.mtr.com.hk/ch/customer/services/service_hours_search.php?query_type=search&station={code}",
+        "zh-Hant": "https://www.mtr.com.hk/ch/customer/services/service_hours_search.php?query_type=search&station={code}"
       },
       "schemes": [
         "mtr-fare-rail",
@@ -104,26 +108,30 @@
       ]
     },
     {
-      "name": "First and last trains",
-      "zh": "首末班车",
-      "zhHant": "首末班車",
+      "names": {
+        "en": "First and last trains",
+        "zh-Hans": "首末班车",
+        "zh-Hant": "首末班車"
+      },
       "address": {
-        "name": "https://www.mtr.com.hk/en/customer/services/schedule_index.html",
-        "zh": "https://www.mtr.com.hk/ch/customer/services/schedule_index.html",
-        "zhHant": "https://www.mtr.com.hk/ch/customer/services/schedule_index.html"
+        "en": "https://www.mtr.com.hk/en/customer/services/schedule_index.html",
+        "zh-Hans": "https://www.mtr.com.hk/ch/customer/services/schedule_index.html",
+        "zh-Hant": "https://www.mtr.com.hk/ch/customer/services/schedule_index.html"
       },
       "schemes": [
         "mtr-light-rail"
       ]
     },
     {
-      "name": "Train frequency",
-      "zh": "行车间隔",
-      "zhHant": "行車間隔",
+      "names": {
+        "en": "Train frequency",
+        "zh-Hans": "行车间隔",
+        "zh-Hant": "行車間隔"
+      },
       "address": {
-        "name": "https://www.mtr.com.hk/en/customer/services/train_service_index.html",
-        "zh": "https://www.mtr.com.hk/ch/customer/services/train_service_index.html",
-        "zhHant": "https://www.mtr.com.hk/ch/customer/services/train_service_index.html"
+        "en": "https://www.mtr.com.hk/en/customer/services/train_service_index.html",
+        "zh-Hans": "https://www.mtr.com.hk/ch/customer/services/train_service_index.html",
+        "zh-Hant": "https://www.mtr.com.hk/ch/customer/services/train_service_index.html"
       },
       "schemes": [
         "mtr-fare-rail",

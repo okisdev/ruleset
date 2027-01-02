@@ -1,7 +1,7 @@
 {
-  "name": "Norlandair",
-  "zh": "Norlandair",
-  "zhHant": "Norlandair",
+  "names": {
+    "en": "Norlandair"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "冰岛的航空公司",

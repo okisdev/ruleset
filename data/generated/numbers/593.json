@@ -1,17 +1,17 @@
 {
   "places": [
-    {"name":"Pichincha"},
-    {"name":"Cotopaxi/Tungurahua/Chimborazo/Bolívar/Pastaza"},
-    {"name":"Carchi/Imbabura/Esmeraldas/Sucumbíos/Napo/Orellana"},
-    {"name":"Azuay/Cañar/Morona Santiago"},
-    {"name":"Guayas"},
-    {"name":"Manabí/Los Ríos/Galápagos"},
-    {"name":"Loja/El Oro/Zamora Chinchipe"}
+    {"names":{"en":"Pichincha"}},
+    {"names":{"en":"Cotopaxi/Tungurahua/Chimborazo/Bolívar/Pastaza"}},
+    {"names":{"en":"Carchi/Imbabura/Esmeraldas/Sucumbíos/Napo/Orellana"}},
+    {"names":{"en":"Azuay/Cañar/Morona Santiago"}},
+    {"names":{"en":"Guayas"}},
+    {"names":{"en":"Manabí/Los Ríos/Galápagos"}},
+    {"names":{"en":"Loja/El Oro/Zamora Chinchipe"}}
   ],
   "carriers": [
-    {"name":"Tigo"},
-    {"name":"Claro"},
-    {"name":"CNT"}
+    {"names":{"en":"Tigo"}},
+    {"names":{"en":"Claro"}},
+    {"names":{"en":"CNT"}}
   ],
   "prefixes": {
     "59322": [0,null],

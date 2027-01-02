@@ -1,7 +1,9 @@
 {
-  "name": "CCB Asia",
-  "zh": "建行亚洲",
-  "zhHant": "建行亞洲",
+  "names": {
+    "en": "CCB Asia",
+    "zh-Hans": "建行亚洲",
+    "zh-Hant": "建行亞洲"
+  },
   "owner": "ccb",
   "category": "finance",
   "type": "bank",

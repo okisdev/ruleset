@@ -1,7 +1,9 @@
 {
-  "name": "DIRECTV Puerto Rico",
-  "zh": "DIRECTV 波多黎各",
-  "zhHant": "DIRECTV 波多黎各",
+  "names": {
+    "en": "DIRECTV Puerto Rico",
+    "zh-Hans": "DIRECTV 波多黎各",
+    "zh-Hant": "DIRECTV 波多黎各"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波多黎各的卫星通信",

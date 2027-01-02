@@ -1,7 +1,9 @@
 {
-  "name": "B&Q",
-  "zh": "百安居",
-  "zhHant": "百安居",
+  "names": {
+    "en": "B&Q",
+    "zh-Hans": "百安居",
+    "zh-Hant": "百安居"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "英国的家装卖场",

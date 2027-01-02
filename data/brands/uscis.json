@@ -1,7 +1,9 @@
 {
-  "name": "USCIS",
-  "zh": "美国公民及移民服务局",
-  "zhHant": "美國公民及移民服務局",
+  "names": {
+    "en": "USCIS",
+    "zh-Hans": "美国公民及移民服务局",
+    "zh-Hant": "美國公民及移民服務局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "美国的移民申请费",

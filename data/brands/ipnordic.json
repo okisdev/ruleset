@@ -1,7 +1,7 @@
 {
-  "name": "ipnordic",
-  "zh": "ipnordic",
-  "zhHant": "ipnordic",
+  "names": {
+    "en": "ipnordic"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的虚拟运营商",

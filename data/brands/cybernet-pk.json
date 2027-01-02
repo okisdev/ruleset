@@ -1,7 +1,9 @@
 {
-  "name": "Cybernet Pakistan",
-  "zh": "Cybernet 巴基斯坦",
-  "zhHant": "Cybernet 巴基斯坦",
+  "names": {
+    "en": "Cybernet Pakistan",
+    "zh-Hans": "Cybernet 巴基斯坦",
+    "zh-Hant": "Cybernet 巴基斯坦"
+  },
   "owner": "lakson-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Langsha",
-  "zh": "浪莎",
-  "zhHant": "浪莎",
+  "names": {
+    "en": "Langsha",
+    "zh-Hans": "浪莎",
+    "zh-Hant": "浪莎"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "袜子",

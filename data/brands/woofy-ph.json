@@ -1,7 +1,7 @@
 {
-  "name": "Woofy",
-  "zh": "Woofy",
-  "zhHant": "Woofy",
+  "names": {
+    "en": "Woofy"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

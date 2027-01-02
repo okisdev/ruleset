@@ -1,7 +1,9 @@
 {
-  "name": "Zheliban",
-  "zh": "浙里办",
-  "zhHant": "浙裏辦",
+  "names": {
+    "en": "Zheliban",
+    "zh-Hans": "浙里办",
+    "zh-Hant": "浙裏辦"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "浙江的政务",

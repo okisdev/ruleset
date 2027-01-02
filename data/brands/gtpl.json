@@ -1,7 +1,7 @@
 {
-  "name": "GTPL",
-  "zh": "GTPL",
-  "zhHant": "GTPL",
+  "names": {
+    "en": "GTPL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Seamless",
-  "zh": "Seamless",
-  "zhHant": "Seamless",
+  "names": {
+    "en": "Seamless"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "美国的外卖",

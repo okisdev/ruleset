@@ -1,7 +1,9 @@
 {
-  "name": "USANA",
-  "zh": "葆婴",
-  "zhHant": "葆嬰",
+  "names": {
+    "en": "USANA",
+    "zh-Hans": "葆婴",
+    "zh-Hant": "葆嬰"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "直销",

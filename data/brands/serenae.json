@@ -1,7 +1,7 @@
 {
-  "name": "Serenae",
-  "zh": "Serenae",
-  "zhHant": "Serenae",
+  "names": {
+    "en": "Serenae"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的卫星通信",

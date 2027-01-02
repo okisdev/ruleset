@@ -1,7 +1,7 @@
 {
-  "name": "Island Air Express",
-  "zh": "Island Air Express",
-  "zhHant": "Island Air Express",
+  "names": {
+    "en": "Island Air Express"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

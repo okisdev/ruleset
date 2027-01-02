@@ -1,7 +1,7 @@
 {
-  "name": "Urban Revivo",
-  "zh": "Urban Revivo",
-  "zhHant": "Urban Revivo",
+  "names": {
+    "en": "Urban Revivo"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

@@ -1,7 +1,7 @@
 {
-  "name": "Cable Onda Oriental",
-  "zh": "Cable Onda Oriental",
-  "zhHant": "Cable Onda Oriental",
+  "names": {
+    "en": "Cable Onda Oriental"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Fujikyu Railway",
-  "zh": "富士急行",
-  "zhHant": "富士急行",
+  "names": {
+    "en": "Fujikyu Railway",
+    "zh-Hans": "富士急行",
+    "zh-Hant": "富士急行"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

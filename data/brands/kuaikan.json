@@ -1,7 +1,9 @@
 {
-  "name": "Kuaikan",
-  "zh": "快看漫画",
-  "zhHant": "快看漫畫",
+  "names": {
+    "en": "Kuaikan",
+    "zh-Hans": "快看漫画",
+    "zh-Hant": "快看漫畫"
+  },
   "category": "shopping",
   "type": "books",
   "about": "漫画",

@@ -1,7 +1,9 @@
 {
-  "name": "DJI",
-  "zh": "大疆",
-  "zhHant": "大疆",
+  "names": {
+    "en": "DJI",
+    "zh-Hans": "大疆",
+    "zh-Hant": "大疆"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "无人机和相机",

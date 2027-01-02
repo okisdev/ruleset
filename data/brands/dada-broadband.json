@@ -1,7 +1,9 @@
 {
-  "name": "DaDa Broadband",
-  "zh": "大大宽频",
-  "zhHant": "大大寬頻",
+  "names": {
+    "en": "DaDa Broadband",
+    "zh-Hans": "大大宽频",
+    "zh-Hant": "大大寬頻"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的宽带",

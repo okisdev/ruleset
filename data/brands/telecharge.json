@@ -1,7 +1,7 @@
 {
-  "name": "Telecharge",
-  "zh": "Telecharge",
-  "zhHant": "Telecharge",
+  "names": {
+    "en": "Telecharge"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "百老汇票",

@@ -1,7 +1,9 @@
 {
-  "name": "Ever Rich",
-  "zh": "升恒昌",
-  "zhHant": "昇恆昌",
+  "names": {
+    "en": "Ever Rich",
+    "zh-Hans": "升恒昌",
+    "zh-Hant": "昇恆昌"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "台湾的免税店",

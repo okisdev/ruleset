@@ -1,7 +1,7 @@
 {
-  "name": "DIRECTV",
-  "zh": "DIRECTV",
-  "zhHant": "DIRECTV",
+  "names": {
+    "en": "DIRECTV"
+  },
   "category": "video",
   "type": "streaming",
   "about": "卫星电视",

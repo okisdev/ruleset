@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Airlines",
-  "zh": "上海航空",
-  "zhHant": "上海航空",
+  "names": {
+    "en": "Shanghai Airlines",
+    "zh-Hans": "上海航空",
+    "zh-Hant": "上海航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

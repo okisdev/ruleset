@@ -1,7 +1,9 @@
 {
-  "name": "Sony Bank",
-  "zh": "索尼银行",
-  "zhHant": "索尼銀行",
+  "names": {
+    "en": "Sony Bank",
+    "zh-Hans": "索尼银行",
+    "zh-Hant": "索尼銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "日本的网络银行",

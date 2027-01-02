@@ -1,7 +1,9 @@
 {
-  "name": "Sunshine Chuxing",
-  "zh": "阳光出行",
-  "zhHant": "陽光出行",
+  "names": {
+    "en": "Sunshine Chuxing",
+    "zh-Hans": "阳光出行",
+    "zh-Hant": "陽光出行"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "网约车",

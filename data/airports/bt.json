@@ -1,5 +1,5 @@
 {
-  "bathpalathang-airport": {"iata":"BUT","icao":"VQBT","type":"small","name":"Bathpalathang Airport","zh":"贾卡尔机场","zhHant":"賈卡爾機場","city":"bt-jakar","timezone":"Asia/Thimphu","position":[90.7471,27.5622]},
-  "paro-international-airport": {"iata":"PBH","icao":"VQPR","type":"large","name":"Paro International Airport","zh":"帕罗机场","zhHant":"帕羅機場","city":"bt-paro","timezone":"Asia/Thimphu","position":[89.4246,27.4032]},
-  "yongphulla-airport": {"iata":"YON","icao":"VQTY","type":"small","name":"Yongphulla Airport","zh":"塔希冈机场","zhHant":"塔希岡機場","city":"bt-trashigang","timezone":"Asia/Thimphu","position":[91.5146,27.2563]}
+  "bathpalathang-airport": {"iata":"BUT","icao":"VQBT","type":"small","names":{"en":"Bathpalathang Airport","zh-Hans":"贾卡尔机场","zh-Hant":"賈卡爾機場"},"city":"bt-jakar","timezone":"Asia/Thimphu","position":[90.7471,27.5622]},
+  "paro-international-airport": {"iata":"PBH","icao":"VQPR","type":"large","names":{"en":"Paro International Airport","zh-Hans":"帕罗机场","zh-Hant":"帕羅機場"},"city":"bt-paro","timezone":"Asia/Thimphu","position":[89.4246,27.4032]},
+  "yongphulla-airport": {"iata":"YON","icao":"VQTY","type":"small","names":{"en":"Yongphulla Airport","zh-Hans":"塔希冈机场","zh-Hant":"塔希岡機場"},"city":"bt-trashigang","timezone":"Asia/Thimphu","position":[91.5146,27.2563]}
 }

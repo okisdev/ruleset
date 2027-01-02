@@ -1,20 +1,20 @@
 {
   "places": [
-    {"name":"Danilovgad/Kolasin/Podgorica"},
-    {"name":"Bar/Ulcinj"},
-    {"name":"Herceg Novi"},
-    {"name":"Kotor/Tivat"},
-    {"name":"Budva"},
-    {"name":"Niksic/Pluzine/Savnik"},
-    {"name":"Cetinje"},
-    {"name":"Bijelo Polje/Mojkovac"},
-    {"name":"Andrijevica/Berane/Blue/Gusinje/Petnitsa/Rožaje"},
-    {"name":"Pljevlja/Zabljak"}
+    {"names":{"en":"Danilovgad/Kolasin/Podgorica"}},
+    {"names":{"en":"Bar/Ulcinj"}},
+    {"names":{"en":"Herceg Novi"}},
+    {"names":{"en":"Kotor/Tivat"}},
+    {"names":{"en":"Budva"}},
+    {"names":{"en":"Niksic/Pluzine/Savnik"}},
+    {"names":{"en":"Cetinje"}},
+    {"names":{"en":"Bijelo Polje/Mojkovac"}},
+    {"names":{"en":"Andrijevica/Berane/Blue/Gusinje/Petnitsa/Rožaje"}},
+    {"names":{"en":"Pljevlja/Zabljak"}}
   ],
   "carriers": [
-    {"name":"m:tel"},
-    {"name":"Telenor"},
-    {"name":"Telekom"}
+    {"names":{"en":"m:tel"}},
+    {"names":{"en":"Telenor"}},
+    {"names":{"en":"Telekom"}}
   ],
   "prefixes": {
     "3822": [0,null],

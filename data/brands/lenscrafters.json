@@ -1,7 +1,9 @@
 {
-  "name": "LensCrafters",
-  "zh": "亮视点",
-  "zhHant": "亮視點",
+  "names": {
+    "en": "LensCrafters",
+    "zh-Hans": "亮视点",
+    "zh-Hant": "亮視點"
+  },
   "owner": "luxottica",
   "category": "shopping",
   "type": "eyewear",

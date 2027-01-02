@@ -1,7 +1,9 @@
 {
-  "name": "Migu",
-  "zh": "咪咕",
-  "zhHant": "咪咕",
+  "names": {
+    "en": "Migu",
+    "zh-Hans": "咪咕",
+    "zh-Hant": "咪咕"
+  },
   "category": "video",
   "type": "streaming",
   "about": "中国移动的影音",

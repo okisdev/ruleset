@@ -1,7 +1,9 @@
 {
-  "name": "Centara Hotels",
-  "zh": "盛泰乐酒店",
-  "zhHant": "盛泰樂酒店",
+  "names": {
+    "en": "Centara Hotels",
+    "zh-Hans": "盛泰乐酒店",
+    "zh-Hant": "盛泰樂酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "泰国的酒店",

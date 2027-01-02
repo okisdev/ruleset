@@ -1,7 +1,7 @@
 {
-  "name": "Sun-Air",
-  "zh": "Sun-Air",
-  "zhHant": "Sun-Air",
+  "names": {
+    "en": "Sun-Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "丹麦的航空公司",

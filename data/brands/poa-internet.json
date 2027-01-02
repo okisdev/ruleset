@@ -1,7 +1,7 @@
 {
-  "name": "poa! Internet",
-  "zh": "poa! Internet",
-  "zhHant": "poa! Internet",
+  "names": {
+    "en": "poa! Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的宽带",

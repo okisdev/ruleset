@@ -1,7 +1,7 @@
 {
-  "name": "LOFT",
-  "zh": "LOFT",
-  "zhHant": "LOFT",
+  "names": {
+    "en": "LOFT"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日本的杂货",

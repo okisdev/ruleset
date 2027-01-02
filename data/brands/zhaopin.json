@@ -1,7 +1,9 @@
 {
-  "name": "Zhaopin",
-  "zh": "智联招聘",
-  "zhHant": "智聯招聘",
+  "names": {
+    "en": "Zhaopin",
+    "zh-Hans": "智联招聘",
+    "zh-Hant": "智聯招聘"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "招聘",

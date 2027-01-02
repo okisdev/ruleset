@@ -1,7 +1,9 @@
 {
-  "name": "Shenzhen Water",
-  "zh": "深圳水务",
-  "zhHant": "深圳水務",
+  "names": {
+    "en": "Shenzhen Water",
+    "zh-Hans": "深圳水务",
+    "zh-Hant": "深圳水務"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "自来水",

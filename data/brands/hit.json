@@ -1,7 +1,9 @@
 {
-  "name": "Harbin Institute of Technology",
-  "zh": "哈尔滨工业大学",
-  "zhHant": "哈爾濱工業大學",
+  "names": {
+    "en": "Harbin Institute of Technology",
+    "zh-Hans": "哈尔滨工业大学",
+    "zh-Hant": "哈爾濱工業大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

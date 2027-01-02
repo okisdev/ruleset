@@ -1,7 +1,9 @@
 {
-  "name": "Mitsukoshi",
-  "zh": "三越",
-  "zhHant": "三越",
+  "names": {
+    "en": "Mitsukoshi",
+    "zh-Hans": "三越",
+    "zh-Hant": "三越"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "日本的百货",

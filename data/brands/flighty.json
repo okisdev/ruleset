@@ -1,7 +1,7 @@
 {
-  "name": "Flighty",
-  "zh": "Flighty",
-  "zhHant": "Flighty",
+  "names": {
+    "en": "Flighty"
+  },
   "category": "lifestyle",
   "type": "software",
   "domains": [

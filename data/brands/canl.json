@@ -1,7 +1,7 @@
 {
-  "name": "Can'L",
-  "zh": "Can'L",
-  "zhHant": "Can'L",
+  "names": {
+    "en": "Can'L"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新喀里多尼亚的宽带",

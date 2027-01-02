@@ -1,7 +1,9 @@
 {
-  "name": "Izukyu",
-  "zh": "伊豆急行",
-  "zhHant": "伊豆急行",
+  "names": {
+    "en": "Izukyu",
+    "zh-Hans": "伊豆急行",
+    "zh-Hant": "伊豆急行"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

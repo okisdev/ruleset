@@ -1,7 +1,9 @@
 {
-  "name": "Surf Internet US",
-  "zh": "Surf Internet 美国",
-  "zhHant": "Surf Internet 美國",
+  "names": {
+    "en": "Surf Internet US",
+    "zh-Hans": "Surf Internet 美国",
+    "zh-Hant": "Surf Internet 美國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

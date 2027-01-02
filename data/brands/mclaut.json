@@ -1,7 +1,7 @@
 {
-  "name": "McLaut",
-  "zh": "McLaut",
-  "zhHant": "McLaut",
+  "names": {
+    "en": "McLaut"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

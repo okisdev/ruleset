@@ -1,7 +1,9 @@
 {
-  "name": "WIRED",
-  "zh": "连线",
-  "zhHant": "連線",
+  "names": {
+    "en": "WIRED",
+    "zh-Hans": "连线",
+    "zh-Hant": "連線"
+  },
   "owner": "conde-nast",
   "category": "news",
   "type": "news",

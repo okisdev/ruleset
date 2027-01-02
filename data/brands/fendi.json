@@ -1,7 +1,9 @@
 {
-  "name": "Fendi",
-  "zh": "芬迪",
-  "zhHant": "芬迪",
+  "names": {
+    "en": "Fendi",
+    "zh-Hans": "芬迪",
+    "zh-Hant": "芬迪"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

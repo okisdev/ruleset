@@ -1,7 +1,9 @@
 {
-  "name": "SalamAir",
-  "zh": "萨拉姆航空",
-  "zhHant": "薩拉姆航空",
+  "names": {
+    "en": "SalamAir",
+    "zh-Hans": "萨拉姆航空",
+    "zh-Hant": "薩拉姆航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿曼的航空公司",

@@ -1,8 +1,10 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { isTerritory, readTerritories } from './directory/territories.ts';
-import { type Checks, domain, isDate, isOfficialSource, isText } from './directory/validation.ts';
+import { type Checks, domain, isDate, isOfficialSource, isText, pairError } from './directory/validation.ts';
 import type { Brand, City, Organization, OrganizationKind } from './formats.ts';
+import { titleOf } from './languages.ts';
+import { localTo } from './spelling.ts';
 import { cityReader } from './networks/places.ts';
 import { positionError } from './subjects/subject.ts';
 
@@ -45,31 +47,18 @@ const common = new Set([
 ]);
 
 /** Whether one of the names says no more than the brand does. `Mayo Clinic in Florida` is only a part of Mayo Clinic. */
-export function isCalledLike(brand: Pick<Brand, 'name' | 'aliases'>, names: string[]) {
+export function isCalledLike(brand: Pick<Brand, 'names' | 'aliases'>, names: string[]) {
   const words = (text: string) => (text.toLowerCase().match(/\p{L}{3,}/gu) ?? []).filter((word) => !common.has(word));
-  const own = new Set([brand.name, ...(brand.aliases ?? [])].flatMap(words));
+  const own = new Set([titleOf(brand, 'en'), ...(brand.aliases ?? [])].flatMap(words));
   return names.map(words).some((parts) => parts.length > 0 && parts.every((word) => own.has(word)));
 }
 
-const fields = [
-  'name',
-  'zh',
-  'zhHant',
-  'local',
-  'aliases',
-  'place',
-  'position',
-  'near',
-  'domains',
-  'url',
-  'established',
-  'links',
-];
+const fields = ['names', 'aliases', 'place', 'position', 'near', 'domains', 'url', 'established', 'links'];
 
 export function loadOrganizations(
   directory: string,
   name: string,
-  { brands, cities }: { brands: Pick<Brand, 'id' | 'name' | 'aliases' | 'type' | 'domains'>[]; cities: City[] },
+  { brands, cities }: { brands: Pick<Brand, 'id' | 'names' | 'aliases' | 'type' | 'domains'>[]; cities: City[] },
   type: string,
   checks: Checks,
 ): Organizations {
@@ -94,25 +83,24 @@ export function loadOrganizations(
     if (!/^0[a-z0-9]{8}$/.test(id)) fail(`${where}: is not an ID of the registry`);
     if (seen.has(id)) fail(`${where}: stands in two territories`);
     seen.add(id);
-    const texts = [rest.name, rest.place, rest.local, rest.zh, rest.zhHant, ...aliases];
-    if (!texts.every((text) => text === undefined || isText(text)) || !rest.name)
-      fail(`${where}: needs names in one line`);
-    if (!rest.zh !== !rest.zhHant) fail(`${where}: zh and zhHant come together`);
+    if (![rest.place, ...aliases].every(isText)) fail(`${where}: needs its place and aliases in one line`);
     if (!domains.every((own) => domain.test(own))) fail(`${where}: ${domains.join(', ')} are not all domains`);
     if (url !== undefined && !isOfficialSource(url)) fail(`${where}: url is an https address`);
-    const error = positionError(position);
+    const error = pairError(rest.names) ?? positionError(position);
     if (error) fail(`${where}: ${error}`);
     const city = cityAt(region, rest.place, position);
     const brand = domains
       .map((own) => brandOf.get(own))
-      .find((brand) => brand && isCalledLike(brand, [rest.name, ...aliases]))?.id;
-    const { established, ...names } = rest;
+      .find((brand) => brand && isCalledLike(brand, [titleOf(rest, 'en'), ...aliases]))?.id;
+    const { established, names, place } = rest;
     found.push({
       links,
       entry: {
         id,
         region,
-        ...names,
+        names,
+        ...localTo(region),
+        place,
         ...(aliases.length ? { aliases } : {}),
         ...(city ? { city } : {}),
         position,
@@ -135,7 +123,8 @@ export function loadOrganizations(
     main.set(brand, more);
   }
   const all = found
-    .sort((a, b) => b.links - a.links || (a.entry.name < b.entry.name ? -1 : 1))
+    .map((own) => ({ ...own, title: titleOf(own.entry, 'en') }))
+    .sort((a, b) => b.links - a.links || (a.title < b.title ? -1 : 1))
     .map(({ entry }) => entry);
   return { places: Map.groupBy(all, ({ region }) => region), all };
 }
@@ -149,12 +138,10 @@ export function organizationFiles(name: string, { places, all }: Organizations) 
     files.set(
       `catalog/${name}/names.json`,
       JSON.stringify({
-        [name]: all.map(({ id, region, name, zh, zhHant, local, aliases, domains, brand }) => ({
+        [name]: all.map(({ id, region, names, local, aliases, domains, brand }) => ({
           id,
           region,
-          name,
-          zh,
-          zhHant,
+          names,
           local,
           aliases,
           domains,

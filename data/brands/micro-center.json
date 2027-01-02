@@ -1,7 +1,7 @@
 {
-  "name": "Micro Center",
-  "zh": "Micro Center",
-  "zhHant": "Micro Center",
+  "names": {
+    "en": "Micro Center"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "美国的电脑配件店",

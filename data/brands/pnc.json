@@ -1,7 +1,7 @@
 {
-  "name": "PNC Bank",
-  "zh": "PNC Bank",
-  "zhHant": "PNC Bank",
+  "names": {
+    "en": "PNC Bank"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

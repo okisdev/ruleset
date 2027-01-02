@@ -1,7 +1,9 @@
 {
-  "name": "Optix Pakistan",
-  "zh": "Optix 巴基斯坦",
-  "zhHant": "Optix 巴基斯坦",
+  "names": {
+    "en": "Optix Pakistan",
+    "zh-Hans": "Optix 巴基斯坦",
+    "zh-Hant": "Optix 巴基斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

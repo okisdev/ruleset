@@ -1,7 +1,9 @@
 {
-  "name": "Sofitel",
-  "zh": "索菲特酒店",
-  "zhHant": "索菲特酒店",
+  "names": {
+    "en": "Sofitel",
+    "zh-Hans": "索菲特酒店",
+    "zh-Hant": "索菲特酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

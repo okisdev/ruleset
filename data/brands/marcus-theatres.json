@@ -1,7 +1,7 @@
 {
-  "name": "Marcus Theatres",
-  "zh": "Marcus Theatres",
-  "zhHant": "Marcus Theatres",
+  "names": {
+    "en": "Marcus Theatres"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "美国的影院",

@@ -1,7 +1,7 @@
 {
-  "name": "KKV",
-  "zh": "KKV",
-  "zhHant": "KKV",
+  "names": {
+    "en": "KKV"
+  },
   "category": "shopping",
   "type": "household",
   "about": "生活用品集合店",

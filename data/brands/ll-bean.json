@@ -1,7 +1,7 @@
 {
-  "name": "L.L.Bean",
-  "zh": "L.L.Bean",
-  "zhHant": "L.L.Bean",
+  "names": {
+    "en": "L.L.Bean"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的户外服装",

@@ -1,7 +1,7 @@
 {
-  "name": "ARSAT",
-  "zh": "ARSAT",
-  "zhHant": "ARSAT",
+  "names": {
+    "en": "ARSAT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿根廷的卫星宽带",

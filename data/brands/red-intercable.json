@@ -1,7 +1,7 @@
 {
-  "name": "Red Intercable",
-  "zh": "Red Intercable",
-  "zhHant": "Red Intercable",
+  "names": {
+    "en": "Red Intercable"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿根廷的宽带",

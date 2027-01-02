@@ -1,7 +1,7 @@
 {
-  "name": "Tojiktelecom",
-  "zh": "Tojiktelecom",
-  "zhHant": "Tojiktelecom",
+  "names": {
+    "en": "Tojiktelecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塔吉克斯坦的宽带",

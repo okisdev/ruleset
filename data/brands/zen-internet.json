@@ -1,7 +1,7 @@
 {
-  "name": "Zen Internet",
-  "zh": "Zen Internet",
-  "zhHant": "Zen Internet",
+  "names": {
+    "en": "Zen Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

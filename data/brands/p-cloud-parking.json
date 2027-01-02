@@ -1,7 +1,9 @@
 {
-  "name": "P Cloud",
-  "zh": "P云停车",
-  "zhHant": "P雲停車",
+  "names": {
+    "en": "P Cloud",
+    "zh-Hans": "P云停车",
+    "zh-Hant": "P雲停車"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "停车缴费",

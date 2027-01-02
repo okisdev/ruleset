@@ -1,7 +1,9 @@
 {
-  "name": "Hotels.com",
-  "zh": "好订",
-  "zhHant": "好訂",
+  "names": {
+    "en": "Hotels.com",
+    "zh-Hans": "好订",
+    "zh-Hant": "好訂"
+  },
   "owner": "expedia-group",
   "category": "lifestyle",
   "type": "travel",

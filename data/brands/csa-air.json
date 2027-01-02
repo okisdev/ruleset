@@ -1,7 +1,7 @@
 {
-  "name": "CSA Air",
-  "zh": "CSA Air",
-  "zhHant": "CSA Air",
+  "names": {
+    "en": "CSA Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司"

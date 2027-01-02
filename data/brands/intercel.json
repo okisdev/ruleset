@@ -1,7 +1,7 @@
 {
-  "name": "Inter Cel",
-  "zh": "Inter Cel",
-  "zhHant": "Inter Cel",
+  "names": {
+    "en": "Inter Cel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的虚拟运营商",

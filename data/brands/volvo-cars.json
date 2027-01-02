@@ -1,7 +1,9 @@
 {
-  "name": "Volvo Cars",
-  "zh": "沃尔沃汽车",
-  "zhHant": "富豪汽車",
+  "names": {
+    "en": "Volvo Cars",
+    "zh-Hans": "沃尔沃汽车",
+    "zh-Hant": "富豪汽車"
+  },
   "owner": "geely",
   "category": "lifestyle",
   "type": "automaker",

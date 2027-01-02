@@ -1,7 +1,7 @@
 {
-  "name": "Ananda",
-  "zh": "Ananda",
-  "zhHant": "Ananda",
+  "names": {
+    "en": "Ananda"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的运营商",

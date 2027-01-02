@@ -1,7 +1,7 @@
 {
-  "name": "Commufa Hikari",
-  "zh": "Commufa Hikari",
-  "zhHant": "Commufa Hikari",
+  "names": {
+    "en": "Commufa Hikari"
+  },
   "owner": "kddi",
   "category": "lifestyle",
   "type": "telecom",

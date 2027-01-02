@@ -1,7 +1,9 @@
 {
-  "name": "Green Tea Restaurant",
-  "zh": "绿茶餐厅",
-  "zhHant": "綠茶餐廳",
+  "names": {
+    "en": "Green Tea Restaurant",
+    "zh-Hans": "绿茶餐厅",
+    "zh-Hant": "綠茶餐廳"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "江浙菜",

@@ -8,7 +8,7 @@ import { type OrganizationSet, PUBLIC } from './kinds.ts';
 import { useWords } from './language.ts';
 import { Sign } from './mark.tsx';
 import { None } from './none.tsx';
-import { writtenName } from './number.tsx';
+import { signOf, titleOf } from 'atlas-pipeline/languages';
 import { useMore } from './stores.tsx';
 import { BrandRow, CityRow, Fact, FEW, Go, Head, type Shared } from './panel.tsx';
 
@@ -46,7 +46,7 @@ export function OrganizationRows({
             <i aria-hidden>
               <OrganizationIcon kind={kind} />
             </i>
-            <b>{writtenName(organization, words)}</b>
+            <b>{titleOf(organization, words.tag)}</b>
             <small>{organization.place}</small>
           </Go>
         </li>
@@ -83,7 +83,7 @@ export function OrganizationCard({
 }) {
   const words = useWords();
   const found = asked.value?.find((organization) => organization.id === id);
-  const title = found ? writtenName(found, words) : words.organization[kind];
+  const title = titleOf(found, words.tag) ?? words.organization[kind];
   const city = directory.cities.find((city) => city.id === found?.city);
   const brand = directory.brands.find((brand) => brand.id === found?.brand);
   return (
@@ -95,7 +95,7 @@ export function OrganizationCard({
             <OrganizationIcon kind={kind} />
           </Sign>
         }
-        note={[found?.name, found?.local, placeName(place, words)]
+        note={[found?.names.en, found && signOf(found, words.tag), placeName(place, words)]
           .filter((part, index, all) => part && part !== title && all.indexOf(part) === index)
           .join(' · ')}
         back={{ place, kind: PUBLIC.id, type }}

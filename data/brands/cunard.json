@@ -1,7 +1,9 @@
 {
-  "name": "Cunard",
-  "zh": "冠达邮轮",
-  "zhHant": "冠達郵輪",
+  "names": {
+    "en": "Cunard",
+    "zh-Hans": "冠达邮轮",
+    "zh-Hant": "冠達郵輪"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

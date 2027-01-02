@@ -1,7 +1,7 @@
 {
-  "name": "Clubhouse",
-  "zh": "Clubhouse",
-  "zhHant": "Clubhouse",
+  "names": {
+    "en": "Clubhouse"
+  },
   "category": "social",
   "type": "social",
   "about": "语音社交",

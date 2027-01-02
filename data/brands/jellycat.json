@@ -1,7 +1,9 @@
 {
-  "name": "Jellycat",
-  "zh": "吉利猫",
-  "zhHant": "吉利貓",
+  "names": {
+    "en": "Jellycat",
+    "zh-Hans": "吉利猫",
+    "zh-Hant": "吉利貓"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "毛绒玩具",

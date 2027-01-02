@@ -1,7 +1,7 @@
 {
-  "name": "Ollama",
-  "zh": "Ollama",
-  "zhHant": "Ollama",
+  "names": {
+    "en": "Ollama"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

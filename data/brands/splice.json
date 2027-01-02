@@ -1,7 +1,7 @@
 {
-  "name": "Splice",
-  "zh": "Splice",
-  "zhHant": "Splice",
+  "names": {
+    "en": "Splice"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "音乐素材",

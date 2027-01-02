@@ -1,7 +1,9 @@
 {
-  "name": "CR Vanguard",
-  "zh": "华润万家",
-  "zhHant": "華潤萬家",
+  "names": {
+    "en": "CR Vanguard",
+    "zh-Hans": "华润万家",
+    "zh-Hant": "華潤萬家"
+  },
   "owner": "china-resources",
   "category": "shopping",
   "type": "supermarket",

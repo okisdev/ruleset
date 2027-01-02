@@ -1,7 +1,7 @@
 {
-  "name": "Homeplus",
-  "zh": "Homeplus",
-  "zhHant": "Homeplus",
+  "names": {
+    "en": "Homeplus"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "韩国的大卖场",

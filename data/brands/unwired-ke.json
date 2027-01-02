@@ -1,7 +1,7 @@
 {
-  "name": "Unwired Communications",
-  "zh": "Unwired Communications",
-  "zhHant": "Unwired Communications",
+  "names": {
+    "en": "Unwired Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的宽带",

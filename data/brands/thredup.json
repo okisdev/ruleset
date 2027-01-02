@@ -1,7 +1,7 @@
 {
-  "name": "ThredUp",
-  "zh": "ThredUp",
-  "zhHant": "ThredUp",
+  "names": {
+    "en": "ThredUp"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "二手服装",

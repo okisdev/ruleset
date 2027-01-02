@@ -1,7 +1,7 @@
 {
-  "name": "GMO Tokutoku BB",
-  "zh": "GMO Tokutoku BB",
-  "zhHant": "GMO Tokutoku BB",
+  "names": {
+    "en": "GMO Tokutoku BB"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的宽带",

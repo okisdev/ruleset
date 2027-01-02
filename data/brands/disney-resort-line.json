@@ -1,7 +1,9 @@
 {
-  "name": "Disney Resort Line",
-  "zh": "迪士尼度假区线",
-  "zhHant": "迪士尼度假區線",
+  "names": {
+    "en": "Disney Resort Line",
+    "zh-Hans": "迪士尼度假区线",
+    "zh-Hant": "迪士尼度假區線"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的单轨电车",

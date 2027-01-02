@@ -1,7 +1,7 @@
 {
-  "name": "Unifon",
-  "zh": "Unifon",
-  "zhHant": "Unifon",
+  "names": {
+    "en": "Unifon"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "挪威的虚拟运营商",

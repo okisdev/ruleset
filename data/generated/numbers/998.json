@@ -1,12 +1,12 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Beeline"},
-    {"name":"HUMANS"},
-    {"name":"Ucell"},
-    {"name":"MobiUZ"},
-    {"name":"Uzbektelecom"},
-    {"name":"Perfectum"}
+    {"names":{"en":"Beeline"}},
+    {"names":{"en":"HUMANS"}},
+    {"names":{"en":"Ucell"}},
+    {"names":{"en":"MobiUZ"}},
+    {"names":{"en":"Uzbektelecom"}},
+    {"names":{"en":"Perfectum"}}
   ],
   "prefixes": {
     "9982": [null,0],

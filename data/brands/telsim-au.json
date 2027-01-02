@@ -1,7 +1,9 @@
 {
-  "name": "Telsim Australia",
-  "zh": "Telsim 澳大利亚",
-  "zhHant": "Telsim 澳洲",
+  "names": {
+    "en": "Telsim Australia",
+    "zh-Hans": "Telsim 澳大利亚",
+    "zh-Hant": "Telsim 澳洲"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

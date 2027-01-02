@@ -1,7 +1,7 @@
 {
-  "name": "Reddit",
-  "zh": "Reddit",
-  "zhHant": "Reddit",
+  "names": {
+    "en": "Reddit"
+  },
   "category": "social",
   "type": "social",
   "domains": [

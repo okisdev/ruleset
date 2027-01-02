@@ -1,7 +1,9 @@
 {
-  "name": "Haidilao",
-  "zh": "海底捞",
-  "zhHant": "海底撈",
+  "names": {
+    "en": "Haidilao",
+    "zh-Hans": "海底捞",
+    "zh-Hant": "海底撈"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "火锅",

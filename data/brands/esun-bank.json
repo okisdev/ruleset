@@ -1,7 +1,9 @@
 {
-  "name": "E.SUN Bank",
-  "zh": "玉山银行",
-  "zhHant": "玉山銀行",
+  "names": {
+    "en": "E.SUN Bank",
+    "zh-Hans": "玉山银行",
+    "zh-Hant": "玉山銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "台湾的银行",

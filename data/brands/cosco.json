@@ -1,7 +1,9 @@
 {
-  "name": "COSCO Shipping",
-  "zh": "中远海运",
-  "zhHant": "中遠海運",
+  "names": {
+    "en": "COSCO Shipping",
+    "zh-Hans": "中远海运",
+    "zh-Hant": "中遠海運"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "海运",

@@ -1,7 +1,7 @@
 {
-  "name": "T-Mobile",
-  "zh": "T-Mobile",
-  "zhHant": "T-Mobile",
+  "names": {
+    "en": "T-Mobile"
+  },
   "owner": "t-mobile",
   "category": "lifestyle",
   "type": "telecom",

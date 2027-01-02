@@ -1,7 +1,7 @@
 {
-  "name": "Akko",
-  "zh": "Akko",
-  "zhHant": "Akko",
+  "names": {
+    "en": "Akko"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "键盘",

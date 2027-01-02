@@ -1,7 +1,7 @@
 {
-  "name": "Total Wireless",
-  "zh": "Total Wireless",
-  "zhHant": "Total Wireless",
+  "names": {
+    "en": "Total Wireless"
+  },
   "owner": "verizon",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Coriolis Télécom",
-  "zh": "Coriolis Télécom",
-  "zhHant": "Coriolis Télécom",
+  "names": {
+    "en": "Coriolis Télécom"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

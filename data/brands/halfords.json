@@ -1,7 +1,7 @@
 {
-  "name": "Halfords",
-  "zh": "Halfords",
-  "zhHant": "Halfords",
+  "names": {
+    "en": "Halfords"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "英国的汽配",

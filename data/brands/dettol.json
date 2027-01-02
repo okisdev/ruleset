@@ -1,7 +1,9 @@
 {
-  "name": "Dettol",
-  "zh": "滴露",
-  "zhHant": "滴露",
+  "names": {
+    "en": "Dettol",
+    "zh-Hans": "滴露",
+    "zh-Hant": "滴露"
+  },
   "owner": "reckitt",
   "category": "shopping",
   "type": "household",

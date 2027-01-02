@@ -1,7 +1,9 @@
 {
-  "name": "Rongchain",
-  "zh": "荣昌 e 袋洗",
-  "zhHant": "榮昌 e 袋洗",
+  "names": {
+    "en": "Rongchain",
+    "zh-Hans": "荣昌 e 袋洗",
+    "zh-Hant": "榮昌 e 袋洗"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "洗衣",

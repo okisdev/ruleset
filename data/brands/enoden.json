@@ -1,7 +1,9 @@
 {
-  "name": "Enoden",
-  "zh": "江之岛电铁",
-  "zhHant": "江之島電鐵",
+  "names": {
+    "en": "Enoden",
+    "zh-Hans": "江之岛电铁",
+    "zh-Hant": "江之島電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

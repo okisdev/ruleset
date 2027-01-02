@@ -1,7 +1,7 @@
 {
-  "name": "BBN Airlines Indonesia",
-  "zh": "BBN Airlines Indonesia",
-  "zhHant": "BBN Airlines Indonesia",
+  "names": {
+    "en": "BBN Airlines Indonesia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的航空公司"

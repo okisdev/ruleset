@@ -1,7 +1,7 @@
 {
-  "name": "Atlassian",
-  "zh": "Atlassian",
-  "zhHant": "Atlassian",
+  "names": {
+    "en": "Atlassian"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

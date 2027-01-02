@@ -1,7 +1,9 @@
 {
-  "name": "UTour",
-  "zh": "众信旅游",
-  "zhHant": "眾信旅遊",
+  "names": {
+    "en": "UTour",
+    "zh-Hans": "众信旅游",
+    "zh-Hant": "眾信旅遊"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "旅行社",

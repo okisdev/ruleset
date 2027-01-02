@@ -1,7 +1,9 @@
 {
-  "name": "MGallery",
-  "zh": "美憬阁酒店",
-  "zhHant": "美憬閣酒店",
+  "names": {
+    "en": "MGallery",
+    "zh-Hans": "美憬阁酒店",
+    "zh-Hant": "美憬閣酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

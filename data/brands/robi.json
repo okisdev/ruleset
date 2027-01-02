@@ -1,7 +1,7 @@
 {
-  "name": "Robi",
-  "zh": "Robi",
-  "zhHant": "Robi",
+  "names": {
+    "en": "Robi"
+  },
   "owner": "axiata",
   "category": "lifestyle",
   "type": "telecom",

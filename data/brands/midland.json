@@ -1,7 +1,9 @@
 {
-  "name": "Midland Realty",
-  "zh": "美联物业",
-  "zhHant": "美聯物業",
+  "names": {
+    "en": "Midland Realty",
+    "zh-Hans": "美联物业",
+    "zh-Hant": "美聯物業"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的地产代理",

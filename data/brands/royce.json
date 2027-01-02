@@ -1,7 +1,9 @@
 {
-  "name": "ROYCE'",
-  "zh": "若翼族",
-  "zhHant": "若翼族",
+  "names": {
+    "en": "ROYCE'",
+    "zh-Hans": "若翼族",
+    "zh-Hant": "若翼族"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "日本的巧克力",

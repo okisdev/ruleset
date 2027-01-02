@@ -1,7 +1,9 @@
 {
-  "name": "Cable Color Honduras",
-  "zh": "Cable Color 洪都拉斯",
-  "zhHant": "Cable Color 洪都拉斯",
+  "names": {
+    "en": "Cable Color Honduras",
+    "zh-Hans": "Cable Color 洪都拉斯",
+    "zh-Hant": "Cable Color 洪都拉斯"
+  },
   "owner": "cable-color",
   "category": "lifestyle",
   "type": "telecom",

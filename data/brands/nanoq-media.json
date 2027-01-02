@@ -1,7 +1,7 @@
 {
-  "name": "Nanoq Media",
-  "zh": "Nanoq Media",
-  "zhHant": "Nanoq Media",
+  "names": {
+    "en": "Nanoq Media"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格陵兰的宽带",

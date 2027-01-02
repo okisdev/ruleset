@@ -1,7 +1,9 @@
 {
-  "name": "DoubleTree by Hilton",
-  "zh": "希尔顿逸林酒店",
-  "zhHant": "希爾頓逸林酒店",
+  "names": {
+    "en": "DoubleTree by Hilton",
+    "zh-Hans": "希尔顿逸林酒店",
+    "zh-Hant": "希爾頓逸林酒店"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

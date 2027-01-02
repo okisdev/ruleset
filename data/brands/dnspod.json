@@ -1,7 +1,7 @@
 {
-  "name": "DNSPod",
-  "zh": "DNSPod",
-  "zhHant": "DNSPod",
+  "names": {
+    "en": "DNSPod"
+  },
   "owner": "tencent",
   "category": "cloud",
   "type": "software",

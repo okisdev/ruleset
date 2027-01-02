@@ -1,7 +1,9 @@
 {
-  "name": "Gulf Air",
-  "zh": "海湾航空",
-  "zhHant": "海灣航空",
+  "names": {
+    "en": "Gulf Air",
+    "zh-Hans": "海湾航空",
+    "zh-Hant": "海灣航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴林的航空公司",

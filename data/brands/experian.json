@@ -1,7 +1,9 @@
 {
-  "name": "Experian",
-  "zh": "益博睿",
-  "zhHant": "益博睿",
+  "names": {
+    "en": "Experian",
+    "zh-Hans": "益博睿",
+    "zh-Hant": "益博睿"
+  },
   "category": "finance",
   "type": "credit",
   "about": "征信",

@@ -1,7 +1,9 @@
 {
-  "name": "Taopiaopiao",
-  "zh": "淘票票",
-  "zhHant": "淘票票",
+  "names": {
+    "en": "Taopiaopiao",
+    "zh-Hans": "淘票票",
+    "zh-Hant": "淘票票"
+  },
   "owner": "alibaba",
   "category": "lifestyle",
   "type": "ticketing",

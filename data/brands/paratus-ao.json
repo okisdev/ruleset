@@ -1,7 +1,9 @@
 {
-  "name": "Paratus Angola",
-  "zh": "Paratus 安哥拉",
-  "zhHant": "Paratus 安哥拉",
+  "names": {
+    "en": "Paratus Angola",
+    "zh-Hans": "Paratus 安哥拉",
+    "zh-Hant": "Paratus 安哥拉"
+  },
   "owner": "paratus-group",
   "category": "lifestyle",
   "type": "telecom",

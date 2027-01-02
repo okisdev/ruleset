@@ -1,7 +1,9 @@
 {
-  "name": "Škoda",
-  "zh": "斯柯达",
-  "zhHant": "斯柯達",
+  "names": {
+    "en": "Škoda",
+    "zh-Hans": "斯柯达",
+    "zh-Hant": "斯柯達"
+  },
   "owner": "volkswagen-group",
   "category": "lifestyle",
   "type": "automaker",

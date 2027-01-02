@@ -1,7 +1,9 @@
 {
-  "name": "Shouqianba",
-  "zh": "收钱吧",
-  "zhHant": "收錢吧",
+  "names": {
+    "en": "Shouqianba",
+    "zh-Hans": "收钱吧",
+    "zh-Hant": "收錢吧"
+  },
   "category": "finance",
   "type": "payment",
   "about": "商户收单",

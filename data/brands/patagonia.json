@@ -1,7 +1,9 @@
 {
-  "name": "Patagonia",
-  "zh": "巴塔哥尼亚",
-  "zhHant": "巴塔哥尼亞",
+  "names": {
+    "en": "Patagonia",
+    "zh-Hans": "巴塔哥尼亚",
+    "zh-Hant": "巴塔哥尼亞"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "户外服饰",

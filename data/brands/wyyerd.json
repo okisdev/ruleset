@@ -1,7 +1,7 @@
 {
-  "name": "Wyyerd Fiber",
-  "zh": "Wyyerd Fiber",
-  "zhHant": "Wyyerd Fiber",
+  "names": {
+    "en": "Wyyerd Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

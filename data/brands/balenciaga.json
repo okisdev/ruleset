@@ -1,7 +1,9 @@
 {
-  "name": "Balenciaga",
-  "zh": "巴黎世家",
-  "zhHant": "巴黎世家",
+  "names": {
+    "en": "Balenciaga",
+    "zh-Hans": "巴黎世家",
+    "zh-Hant": "巴黎世家"
+  },
   "owner": "kering",
   "category": "shopping",
   "type": "clothing",

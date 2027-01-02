@@ -1,7 +1,9 @@
 {
-  "name": "PTCL",
-  "zh": "巴基斯坦电信",
-  "zhHant": "巴基斯坦電信",
+  "names": {
+    "en": "PTCL",
+    "zh-Hans": "巴基斯坦电信",
+    "zh-Hant": "巴基斯坦電信"
+  },
   "owner": "ptcl-group",
   "category": "lifestyle",
   "type": "telecom",

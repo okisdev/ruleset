@@ -1,7 +1,7 @@
 {
-  "name": "SuperNet Infocomm",
-  "zh": "SuperNet Infocomm",
-  "zhHant": "SuperNet Infocomm",
+  "names": {
+    "en": "SuperNet Infocomm"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "不丹的宽带"

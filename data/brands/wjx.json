@@ -1,7 +1,9 @@
 {
-  "name": "Wenjuanxing",
-  "zh": "问卷星",
-  "zhHant": "問卷星",
+  "names": {
+    "en": "Wenjuanxing",
+    "zh-Hans": "问卷星",
+    "zh-Hant": "問卷星"
+  },
   "category": "productivity",
   "type": "software",
   "about": "问卷",

@@ -1,7 +1,9 @@
 {
-  "name": "MÁSMÓVIL Spain",
-  "zh": "MÁSMÓVIL 西班牙",
-  "zhHant": "MÁSMÓVIL 西班牙",
+  "names": {
+    "en": "MÁSMÓVIL Spain",
+    "zh-Hans": "MÁSMÓVIL 西班牙",
+    "zh-Hant": "MÁSMÓVIL 西班牙"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

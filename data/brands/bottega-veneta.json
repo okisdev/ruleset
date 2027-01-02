@@ -1,7 +1,9 @@
 {
-  "name": "Bottega Veneta",
-  "zh": "葆蝶家",
-  "zhHant": "葆蝶家",
+  "names": {
+    "en": "Bottega Veneta",
+    "zh-Hans": "葆蝶家",
+    "zh-Hant": "葆蝶家"
+  },
   "owner": "kering",
   "category": "shopping",
   "type": "clothing",

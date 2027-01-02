@@ -1,7 +1,7 @@
 {
-  "name": "Telet",
-  "zh": "Telet",
-  "zhHant": "Telet",
+  "names": {
+    "en": "Telet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的运营商",

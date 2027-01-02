@@ -1,7 +1,9 @@
 {
-  "name": "Schindler",
-  "zh": "迅达电梯",
-  "zhHant": "迅達電梯",
+  "names": {
+    "en": "Schindler",
+    "zh-Hans": "迅达电梯",
+    "zh-Hant": "迅達電梯"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电梯",

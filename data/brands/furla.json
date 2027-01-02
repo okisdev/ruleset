@@ -1,7 +1,9 @@
 {
-  "name": "Furla",
-  "zh": "芙拉",
-  "zhHant": "芙拉",
+  "names": {
+    "en": "Furla",
+    "zh-Hans": "芙拉",
+    "zh-Hant": "芙拉"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "箱包",

@@ -1,7 +1,7 @@
 {
-  "name": "MOHELA",
-  "zh": "MOHELA",
-  "zhHant": "MOHELA",
+  "names": {
+    "en": "MOHELA"
+  },
   "category": "finance",
   "type": "credit",
   "about": "美国的学生贷款",

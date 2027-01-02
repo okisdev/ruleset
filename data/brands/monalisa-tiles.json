@@ -1,7 +1,9 @@
 {
-  "name": "Monalisa Tiles",
-  "zh": "蒙娜丽莎瓷砖",
-  "zhHant": "蒙娜麗莎瓷磚",
+  "names": {
+    "en": "Monalisa Tiles",
+    "zh-Hans": "蒙娜丽莎瓷砖",
+    "zh-Hant": "蒙娜麗莎瓷磚"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "瓷砖",

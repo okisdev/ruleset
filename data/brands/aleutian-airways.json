@@ -1,7 +1,7 @@
 {
-  "name": "Aleutian Airways",
-  "zh": "Aleutian Airways",
-  "zhHant": "Aleutian Airways",
+  "names": {
+    "en": "Aleutian Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

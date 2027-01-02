@@ -1,7 +1,9 @@
 {
-  "name": "Midea",
-  "zh": "美的",
-  "zhHant": "美的",
+  "names": {
+    "en": "Midea",
+    "zh-Hans": "美的",
+    "zh-Hant": "美的"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家电",

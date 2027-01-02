@@ -1,7 +1,7 @@
 {
-  "name": "Shutterstock",
-  "zh": "Shutterstock",
-  "zhHant": "Shutterstock",
+  "names": {
+    "en": "Shutterstock"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "图片素材",

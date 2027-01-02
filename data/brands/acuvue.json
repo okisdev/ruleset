@@ -1,7 +1,9 @@
 {
-  "name": "Acuvue",
-  "zh": "安视优",
-  "zhHant": "安視優",
+  "names": {
+    "en": "Acuvue",
+    "zh-Hans": "安视优",
+    "zh-Hant": "安視優"
+  },
   "owner": "johnson-johnson",
   "category": "shopping",
   "type": "eyewear",

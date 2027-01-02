@@ -1,7 +1,9 @@
 {
-  "name": "Youzan",
-  "zh": "有赞",
-  "zhHant": "有贊",
+  "names": {
+    "en": "Youzan",
+    "zh-Hans": "有赞",
+    "zh-Hant": "有贊"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "商家开店工具",

@@ -1,7 +1,7 @@
 {
-  "name": "Conexxia",
-  "zh": "Conexxia",
-  "zhHant": "Conexxia",
+  "names": {
+    "en": "Conexxia"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "赤道几内亚的宽带",

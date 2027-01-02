@@ -1,7 +1,9 @@
 {
-  "name": "Tateyama Kurobe Alpine Route",
-  "zh": "立山黑部贯光",
-  "zhHant": "立山黑部貫光",
+  "names": {
+    "en": "Tateyama Kurobe Alpine Route",
+    "zh-Hans": "立山黑部贯光",
+    "zh-Hant": "立山黑部貫光"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

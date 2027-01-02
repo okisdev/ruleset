@@ -1,7 +1,9 @@
 {
-  "name": "Virgin Mobile Kuwait",
-  "zh": "Virgin Mobile 科威特",
-  "zhHant": "Virgin Mobile 科威特",
+  "names": {
+    "en": "Virgin Mobile Kuwait",
+    "zh-Hans": "Virgin Mobile 科威特",
+    "zh-Hant": "Virgin Mobile 科威特"
+  },
   "owner": "beyond-one",
   "category": "lifestyle",
   "type": "telecom",

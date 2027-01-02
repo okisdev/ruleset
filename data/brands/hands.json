@@ -1,7 +1,9 @@
 {
-  "name": "Hands",
-  "zh": "东急手创",
-  "zhHant": "東急手創",
+  "names": {
+    "en": "Hands",
+    "zh-Hans": "东急手创",
+    "zh-Hant": "東急手創"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日本的杂货",

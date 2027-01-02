@@ -1,7 +1,7 @@
 {
-  "name": "Myanmar Payment Union",
-  "zh": "Myanmar Payment Union",
-  "zhHant": "Myanmar Payment Union",
+  "names": {
+    "en": "Myanmar Payment Union"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

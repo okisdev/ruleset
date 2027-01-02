@@ -1,7 +1,7 @@
 {
-  "name": "Convergenze",
-  "zh": "Convergenze",
-  "zhHant": "Convergenze",
+  "names": {
+    "en": "Convergenze"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的宽带",

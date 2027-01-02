@@ -1,7 +1,7 @@
 {
-  "name": "Helia",
-  "zh": "Helia",
-  "zhHant": "Helia",
+  "names": {
+    "en": "Helia"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新喀里多尼亚的运营商",

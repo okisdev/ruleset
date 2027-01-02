@@ -1,7 +1,7 @@
 {
-  "name": "Hims & Hers",
-  "zh": "Hims & Hers",
-  "zhHant": "Hims & Hers",
+  "names": {
+    "en": "Hims & Hers"
+  },
   "category": "shopping",
   "type": "healthcare",
   "about": "线上问诊",

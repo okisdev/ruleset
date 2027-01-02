@@ -1,7 +1,9 @@
 {
-  "name": "Qieman",
-  "zh": "且慢",
-  "zhHant": "且慢",
+  "names": {
+    "en": "Qieman",
+    "zh-Hans": "且慢",
+    "zh-Hant": "且慢"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金投顾",

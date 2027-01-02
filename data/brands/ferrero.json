@@ -1,7 +1,9 @@
 {
-  "name": "Ferrero",
-  "zh": "费列罗",
-  "zhHant": "費列羅",
+  "names": {
+    "en": "Ferrero",
+    "zh-Hans": "费列罗",
+    "zh-Hant": "費列羅"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "巧克力",

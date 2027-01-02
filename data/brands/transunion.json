@@ -1,7 +1,9 @@
 {
-  "name": "TransUnion",
-  "zh": "环联",
-  "zhHant": "環聯",
+  "names": {
+    "en": "TransUnion",
+    "zh-Hans": "环联",
+    "zh-Hant": "環聯"
+  },
   "category": "finance",
   "type": "credit",
   "about": "征信",

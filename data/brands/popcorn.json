@@ -1,7 +1,7 @@
 {
-  "name": "Popcorn",
-  "zh": "Popcorn",
-  "zhHant": "Popcorn",
+  "names": {
+    "en": "Popcorn"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

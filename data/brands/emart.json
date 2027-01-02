@@ -1,7 +1,9 @@
 {
-  "name": "Emart",
-  "zh": "易买得",
-  "zhHant": "易買得",
+  "names": {
+    "en": "Emart",
+    "zh-Hans": "易买得",
+    "zh-Hant": "易買得"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "韩国的大卖场",

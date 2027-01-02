@@ -1,7 +1,9 @@
 {
-  "name": "EDITION Hotels",
-  "zh": "艾迪逊酒店",
-  "zhHant": "艾迪遜酒店",
+  "names": {
+    "en": "EDITION Hotels",
+    "zh-Hans": "艾迪逊酒店",
+    "zh-Hant": "艾迪遜酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

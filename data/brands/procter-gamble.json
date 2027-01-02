@@ -1,7 +1,9 @@
 {
-  "name": "Procter & Gamble",
-  "zh": "宝洁",
-  "zhHant": "寶潔",
+  "names": {
+    "en": "Procter & Gamble",
+    "zh-Hans": "宝洁",
+    "zh-Hant": "寶潔"
+  },
   "owner": "procter-gamble",
   "category": "shopping",
   "type": "household",

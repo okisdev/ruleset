@@ -1,7 +1,9 @@
 {
-  "name": "Kogan Mobile New Zealand",
-  "zh": "Kogan Mobile 新西兰",
-  "zhHant": "Kogan Mobile 紐西蘭",
+  "names": {
+    "en": "Kogan Mobile New Zealand",
+    "zh-Hans": "Kogan Mobile 新西兰",
+    "zh-Hant": "Kogan Mobile 紐西蘭"
+  },
   "owner": "kogan",
   "category": "lifestyle",
   "type": "telecom",

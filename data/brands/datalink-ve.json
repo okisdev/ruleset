@@ -1,7 +1,7 @@
 {
-  "name": "Datalink",
-  "zh": "Datalink",
-  "zhHant": "Datalink",
+  "names": {
+    "en": "Datalink"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

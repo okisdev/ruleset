@@ -1,7 +1,7 @@
 {
-  "name": "1-800-Flowers",
-  "zh": "1-800-Flowers",
-  "zhHant": "1-800-Flowers",
+  "names": {
+    "en": "1-800-Flowers"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "美国的鲜花",

@@ -1,7 +1,9 @@
 {
-  "name": "Faster Payment System",
-  "zh": "转数快",
-  "zhHant": "轉數快",
+  "names": {
+    "en": "Faster Payment System",
+    "zh-Hans": "转数快",
+    "zh-Hant": "轉數快"
+  },
   "category": "finance",
   "type": "payment",
   "about": "香港的即时转账",

@@ -1,7 +1,9 @@
 {
-  "name": "Chilimobil Sweden",
-  "zh": "Chilimobil 瑞典",
-  "zhHant": "Chilimobil 瑞典",
+  "names": {
+    "en": "Chilimobil Sweden",
+    "zh-Hans": "Chilimobil 瑞典",
+    "zh-Hant": "Chilimobil 瑞典"
+  },
   "owner": "chilimobil",
   "category": "lifestyle",
   "type": "telecom",

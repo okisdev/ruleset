@@ -1,7 +1,7 @@
 {
-  "name": "Public Mobile",
-  "zh": "Public Mobile",
-  "zhHant": "Public Mobile",
+  "names": {
+    "en": "Public Mobile"
+  },
   "owner": "telus",
   "category": "lifestyle",
   "type": "telecom",

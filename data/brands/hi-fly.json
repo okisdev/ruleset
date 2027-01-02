@@ -1,7 +1,7 @@
 {
-  "name": "Hi Fly",
-  "zh": "Hi Fly",
-  "zhHant": "Hi Fly",
+  "names": {
+    "en": "Hi Fly"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "葡萄牙的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "YATA",
-  "zh": "一田",
-  "zhHant": "一田",
+  "names": {
+    "en": "YATA",
+    "zh-Hans": "一田",
+    "zh-Hant": "一田"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "香港的百货超市",

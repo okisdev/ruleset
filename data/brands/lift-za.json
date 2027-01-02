@@ -1,7 +1,7 @@
 {
-  "name": "Lift",
-  "zh": "Lift",
-  "zhHant": "Lift",
+  "names": {
+    "en": "Lift"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "南非的航空公司",

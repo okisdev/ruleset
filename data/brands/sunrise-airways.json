@@ -1,7 +1,7 @@
 {
-  "name": "Sunrise Airways",
-  "zh": "Sunrise Airways",
-  "zhHant": "Sunrise Airways",
+  "names": {
+    "en": "Sunrise Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "海地的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Renegade Air",
-  "zh": "Renegade Air",
-  "zhHant": "Renegade Air",
+  "names": {
+    "en": "Renegade Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "肯尼亚的航空公司"

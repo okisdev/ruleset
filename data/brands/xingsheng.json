@@ -1,7 +1,9 @@
 {
-  "name": "Xingsheng Youxuan",
-  "zh": "兴盛优选",
-  "zhHant": "興盛優選",
+  "names": {
+    "en": "Xingsheng Youxuan",
+    "zh-Hans": "兴盛优选",
+    "zh-Hant": "興盛優選"
+  },
   "category": "shopping",
   "type": "fresh-food",
   "about": "社区团购",

@@ -1,7 +1,9 @@
 {
-  "name": "BEST Express",
-  "zh": "百世快递",
-  "zhHant": "百世快遞",
+  "names": {
+    "en": "BEST Express",
+    "zh-Hans": "百世快递",
+    "zh-Hant": "百世快遞"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递",

@@ -1,9 +1,9 @@
 {
-  "ABDISDKH": {"name":"Abu Dhabi Islamic Bank","lei":"5493006DOLY8O98XHD74"},
-  "AGBNSDKH": {"name":"Africa & Gulf Bank CO.LTD","lei":"254900DI2IJ2MZY24774"},
-  "CBSKSDKH": {"name":"United Capital Bank Co. LTD","lei":"2549007EDCA3WF0HP490"},
-  "NBEKSDKH": {"name":"NATIONAL BANK OF EGYPT","lei":"2138001QZGOK42KGQM03"},
-  "NILESDKH": {"name":"Al Nile Bank for Commerce & Development CO.","lei":"549300I6K3WGNOSQZB08"},
-  "QIBSSDKH": {"name":"QATAR ISLAMIC BANK (Q.P.S.C.)","lei":"254900CFGPXJI71OHT95"},
-  "QNBASDKH": {"name":"QATAR NATIONAL BANK (Q.P.S.C.)","lei":"549300FFSRVBS0SQXY75"}
+  "ABDISDKH": {"names":{"en":"Abu Dhabi Islamic Bank"},"lei":"5493006DOLY8O98XHD74"},
+  "AGBNSDKH": {"names":{"en":"Africa & Gulf Bank CO.LTD"},"lei":"254900DI2IJ2MZY24774"},
+  "CBSKSDKH": {"names":{"en":"United Capital Bank Co. LTD"},"lei":"2549007EDCA3WF0HP490"},
+  "NBEKSDKH": {"names":{"en":"NATIONAL BANK OF EGYPT"},"lei":"2138001QZGOK42KGQM03"},
+  "NILESDKH": {"names":{"en":"Al Nile Bank for Commerce & Development CO."},"lei":"549300I6K3WGNOSQZB08"},
+  "QIBSSDKH": {"names":{"en":"QATAR ISLAMIC BANK (Q.P.S.C.)"},"lei":"254900CFGPXJI71OHT95"},
+  "QNBASDKH": {"names":{"en":"QATAR NATIONAL BANK (Q.P.S.C.)"},"lei":"549300FFSRVBS0SQXY75"}
 }

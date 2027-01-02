@@ -1,7 +1,9 @@
 {
-  "name": "Nagaragawa Railway",
-  "zh": "长良川铁道",
-  "zhHant": "長良川鐵道",
+  "names": {
+    "en": "Nagaragawa Railway",
+    "zh-Hans": "长良川铁道",
+    "zh-Hant": "長良川鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

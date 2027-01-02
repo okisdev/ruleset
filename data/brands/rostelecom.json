@@ -1,7 +1,9 @@
 {
-  "name": "Rostelecom",
-  "zh": "俄罗斯电信",
-  "zhHant": "俄羅斯電信",
+  "names": {
+    "en": "Rostelecom",
+    "zh-Hans": "俄罗斯电信",
+    "zh-Hant": "俄羅斯電信"
+  },
   "owner": "rostelecom",
   "category": "lifestyle",
   "type": "telecom",

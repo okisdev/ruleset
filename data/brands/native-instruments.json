@@ -1,7 +1,7 @@
 {
-  "name": "Native Instruments",
-  "zh": "Native Instruments",
-  "zhHant": "Native Instruments",
+  "names": {
+    "en": "Native Instruments"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "音乐制作软件",

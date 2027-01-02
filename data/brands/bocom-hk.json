@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Communications Hong Kong",
-  "zh": "交通银行（香港）",
-  "zhHant": "交通銀行（香港）",
+  "names": {
+    "en": "Bank of Communications Hong Kong",
+    "zh-Hans": "交通银行（香港）",
+    "zh-Hant": "交通銀行（香港）"
+  },
   "owner": "bocom",
   "category": "finance",
   "type": "bank",

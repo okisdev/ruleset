@@ -1,7 +1,7 @@
 {
-  "name": "Polsat Box",
-  "zh": "Polsat Box",
-  "zhHant": "Polsat Box",
+  "names": {
+    "en": "Polsat Box"
+  },
   "owner": "polsat-plus",
   "category": "lifestyle",
   "type": "telecom",

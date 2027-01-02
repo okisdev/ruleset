@@ -1,7 +1,9 @@
 {
-  "name": "Agoda",
-  "zh": "安可达",
-  "zhHant": "安可達",
+  "names": {
+    "en": "Agoda",
+    "zh-Hans": "安可达",
+    "zh-Hant": "安可達"
+  },
   "owner": "booking-holdings",
   "category": "lifestyle",
   "type": "travel",

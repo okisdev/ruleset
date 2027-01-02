@@ -1,7 +1,9 @@
 {
-  "name": "Oatly",
-  "zh": "噢麦力",
-  "zhHant": "噢麥力",
+  "names": {
+    "en": "Oatly",
+    "zh-Hans": "噢麦力",
+    "zh-Hant": "噢麥力"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "燕麦奶",

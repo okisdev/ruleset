@@ -1,7 +1,7 @@
 {
-  "name": "One Medical",
-  "zh": "One Medical",
-  "zhHant": "One Medical",
+  "names": {
+    "en": "One Medical"
+  },
   "owner": "amazon",
   "category": "lifestyle",
   "type": "healthcare",

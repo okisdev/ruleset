@@ -1,6 +1,6 @@
 {
-  "kosice-international-airport": {"iata":"KSC","icao":"LZKZ","type":"medium","name":"Košice International Airport","zh":"科希策国际机场","zhHant":"科希策","city":"sk-kosice","timezone":"Europe/Bratislava","position":[21.2411,48.6631]},
-  "m-r-stefanik-airport": {"iata":"BTS","icao":"LZIB","type":"large","name":"M. R. Štefánik Airport","zh":"布拉迪斯拉发机场","zhHant":"布拉迪斯拉發機場","city":"sk-bratislava","timezone":"Europe/Bratislava","position":[17.2127,48.1702]},
-  "poprad-tatry-airport": {"iata":"TAT","icao":"LZTT","type":"medium","name":"Poprad-Tatry Airport","zh":"波普拉德机场","zhHant":"波普拉德機場","city":"sk-poprad","timezone":"Europe/Bratislava","position":[20.2414,49.071]},
-  "sliac-airport": {"iata":"SLD","icao":"LZSL","type":"medium","name":"Sliač Airport","zh":"斯利亚奇机场","zhHant":"斯利亞奇機場","city":"sk-sliac","timezone":"Europe/Bratislava","position":[19.1341,48.6378]}
+  "kosice-international-airport": {"iata":"KSC","icao":"LZKZ","type":"medium","names":{"en":"Košice International Airport","zh-Hans":"科希策国际机场","zh-Hant":"科希策"},"city":"sk-kosice","timezone":"Europe/Bratislava","position":[21.2411,48.6631]},
+  "m-r-stefanik-airport": {"iata":"BTS","icao":"LZIB","type":"large","names":{"en":"M. R. Štefánik Airport","zh-Hans":"布拉迪斯拉发机场","zh-Hant":"布拉迪斯拉發機場"},"city":"sk-bratislava","timezone":"Europe/Bratislava","position":[17.2127,48.1702]},
+  "poprad-tatry-airport": {"iata":"TAT","icao":"LZTT","type":"medium","names":{"en":"Poprad-Tatry Airport","zh-Hans":"波普拉德机场","zh-Hant":"波普拉德機場"},"city":"sk-poprad","timezone":"Europe/Bratislava","position":[20.2414,49.071]},
+  "sliac-airport": {"iata":"SLD","icao":"LZSL","type":"medium","names":{"en":"Sliač Airport","zh-Hans":"斯利亚奇机场","zh-Hant":"斯利亞奇機場"},"city":"sk-sliac","timezone":"Europe/Bratislava","position":[19.1341,48.6378]}
 }

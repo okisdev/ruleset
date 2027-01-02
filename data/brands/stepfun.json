@@ -1,7 +1,9 @@
 {
-  "name": "StepFun",
-  "zh": "阶跃星辰",
-  "zhHant": "階躍星辰",
+  "names": {
+    "en": "StepFun",
+    "zh-Hans": "阶跃星辰",
+    "zh-Hant": "階躍星辰"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

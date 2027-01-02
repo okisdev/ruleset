@@ -1,7 +1,9 @@
 {
-  "name": "Easy Joy",
-  "zh": "易捷",
-  "zhHant": "易捷",
+  "names": {
+    "en": "Easy Joy",
+    "zh-Hans": "易捷",
+    "zh-Hant": "易捷"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "中石化的便利店",

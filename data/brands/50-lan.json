@@ -1,7 +1,9 @@
 {
-  "name": "50 Lan",
-  "zh": "50 岚",
-  "zhHant": "50 嵐",
+  "names": {
+    "en": "50 Lan",
+    "zh-Hans": "50 岚",
+    "zh-Hant": "50 嵐"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "奶茶",

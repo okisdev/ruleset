@@ -1,7 +1,9 @@
 {
-  "name": "Bull",
-  "zh": "公牛",
-  "zhHant": "公牛",
+  "names": {
+    "en": "Bull",
+    "zh-Hans": "公牛",
+    "zh-Hant": "公牛"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "插座",

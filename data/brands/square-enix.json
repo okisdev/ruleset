@@ -1,7 +1,9 @@
 {
-  "name": "Square Enix",
-  "zh": "史克威尔艾尼克斯",
-  "zhHant": "史克威爾艾尼克斯",
+  "names": {
+    "en": "Square Enix",
+    "zh-Hans": "史克威尔艾尼克斯",
+    "zh-Hant": "史克威爾艾尼克斯"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "最终幻想",

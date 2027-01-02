@@ -1,7 +1,9 @@
 {
-  "name": "RED Intelfon Guatemala",
-  "zh": "RED Intelfon 危地马拉",
-  "zhHant": "RED Intelfon 危地馬拉",
+  "names": {
+    "en": "RED Intelfon Guatemala",
+    "zh-Hans": "RED Intelfon 危地马拉",
+    "zh-Hant": "RED Intelfon 危地馬拉"
+  },
   "owner": "intelfon",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Vanward",
-  "zh": "万和电气",
-  "zhHant": "萬和電氣",
+  "names": {
+    "en": "Vanward",
+    "zh-Hans": "万和电气",
+    "zh-Hant": "萬和電氣"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "热水器",

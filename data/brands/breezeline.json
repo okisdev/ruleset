@@ -1,7 +1,7 @@
 {
-  "name": "Breezeline",
-  "zh": "Breezeline",
-  "zhHant": "Breezeline",
+  "names": {
+    "en": "Breezeline"
+  },
   "owner": "cogeco",
   "category": "lifestyle",
   "type": "telecom",

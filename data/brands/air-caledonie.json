@@ -1,7 +1,9 @@
 {
-  "name": "Air Calédonie",
-  "zh": "喀里多尼亚航空",
-  "zhHant": "喀里多尼亞航空",
+  "names": {
+    "en": "Air Calédonie",
+    "zh-Hans": "喀里多尼亚航空",
+    "zh-Hant": "喀里多尼亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "新喀里多尼亚的航空公司",

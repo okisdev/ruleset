@@ -1,7 +1,7 @@
 {
-  "name": "Kintetsu Cable Network",
-  "zh": "Kintetsu Cable Network",
-  "zhHant": "Kintetsu Cable Network",
+  "names": {
+    "en": "Kintetsu Cable Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

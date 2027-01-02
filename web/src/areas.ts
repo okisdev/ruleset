@@ -1,15 +1,13 @@
 import type { Feature, FeatureCollection, MultiPolygon, Polygon } from 'geojson';
+import type { Named } from 'atlas-pipeline/formats';
 import regions from './area-regions.json' with { type: 'json' };
 
 export const areaRegions = new Set<string>(regions);
 
-export interface Area {
+export interface Area extends Named {
   id: string;
   region: string;
   level: 'region' | 'district';
-  name: string;
-  zh: string;
-  zhHant: string;
   subdivision?: string;
   city?: string;
   center: [number, number];

@@ -1,7 +1,9 @@
 {
-  "name": "Samsonite",
-  "zh": "新秀丽",
-  "zhHant": "新秀麗",
+  "names": {
+    "en": "Samsonite",
+    "zh-Hans": "新秀丽",
+    "zh-Hant": "新秀麗"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "行李箱",

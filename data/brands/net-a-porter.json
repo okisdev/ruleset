@@ -1,7 +1,9 @@
 {
-  "name": "Net-a-Porter",
-  "zh": "颇特女士",
-  "zhHant": "頗特女士",
+  "names": {
+    "en": "Net-a-Porter",
+    "zh-Hans": "颇特女士",
+    "zh-Hant": "頗特女士"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品电商",

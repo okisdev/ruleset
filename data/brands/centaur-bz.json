@@ -1,7 +1,7 @@
 {
-  "name": "Centaur Communications",
-  "zh": "Centaur Communications",
-  "zhHant": "Centaur Communications",
+  "names": {
+    "en": "Centaur Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伯利兹的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Plintron",
-  "zh": "Plintron",
-  "zhHant": "Plintron",
+  "names": {
+    "en": "Plintron"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的虚拟运营商",

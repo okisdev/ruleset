@@ -1,7 +1,7 @@
 {
-  "name": "SpinTel",
-  "zh": "SpinTel",
-  "zhHant": "SpinTel",
+  "names": {
+    "en": "SpinTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Disney Cruise Line",
-  "zh": "迪士尼邮轮",
-  "zhHant": "迪士尼郵輪",
+  "names": {
+    "en": "Disney Cruise Line",
+    "zh-Hans": "迪士尼邮轮",
+    "zh-Hant": "迪士尼郵輪"
+  },
   "owner": "disney",
   "category": "lifestyle",
   "type": "cruise",

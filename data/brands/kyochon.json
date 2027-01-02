@@ -1,7 +1,9 @@
 {
-  "name": "Kyochon",
-  "zh": "校村炸鸡",
-  "zhHant": "校村炸雞",
+  "names": {
+    "en": "Kyochon",
+    "zh-Hans": "校村炸鸡",
+    "zh-Hant": "校村炸雞"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "韩式炸鸡",

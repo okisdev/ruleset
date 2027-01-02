@@ -1,7 +1,7 @@
 {
-  "name": "Quantum Fiber",
-  "zh": "Quantum Fiber",
-  "zhHant": "Quantum Fiber",
+  "names": {
+    "en": "Quantum Fiber"
+  },
   "owner": "att",
   "category": "lifestyle",
   "type": "telecom",

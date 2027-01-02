@@ -1,7 +1,9 @@
 {
-  "name": "Birkenstock",
-  "zh": "勃肯",
-  "zhHant": "勃肯",
+  "names": {
+    "en": "Birkenstock",
+    "zh-Hans": "勃肯",
+    "zh-Hant": "勃肯"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "凉鞋",

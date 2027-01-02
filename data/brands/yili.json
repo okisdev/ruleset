@@ -1,7 +1,9 @@
 {
-  "name": "Yili",
-  "zh": "伊利",
-  "zhHant": "伊利",
+  "names": {
+    "en": "Yili",
+    "zh-Hans": "伊利",
+    "zh-Hant": "伊利"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "乳品",

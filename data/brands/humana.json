@@ -1,7 +1,7 @@
 {
-  "name": "Humana",
-  "zh": "Humana",
-  "zhHant": "Humana",
+  "names": {
+    "en": "Humana"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的医疗保险",

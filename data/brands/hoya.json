@@ -1,7 +1,9 @@
 {
-  "name": "HOYA",
-  "zh": "豪雅镜片",
-  "zhHant": "豪雅鏡片",
+  "names": {
+    "en": "HOYA",
+    "zh-Hans": "豪雅镜片",
+    "zh-Hant": "豪雅鏡片"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "镜片",

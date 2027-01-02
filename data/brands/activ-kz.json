@@ -1,7 +1,9 @@
 {
-  "name": "activ Kazakhstan",
-  "zh": "activ 哈萨克斯坦",
-  "zhHant": "activ 哈薩克",
+  "names": {
+    "en": "activ Kazakhstan",
+    "zh-Hans": "activ 哈萨克斯坦",
+    "zh-Hant": "activ 哈薩克"
+  },
   "owner": "kazakhtelecom",
   "category": "lifestyle",
   "type": "telecom",

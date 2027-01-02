@@ -1,6 +1,7 @@
 import { isTerritory, readTerritories } from '../directory/territories.ts';
 import { isId, isTimezone, nameError } from '../directory/validation.ts';
 import type { City } from '../formats.ts';
+import { localTo } from '../spelling.ts';
 import { positionError, type Subject } from './subject.ts';
 
 export const cities: Subject<City> = {
@@ -15,11 +16,8 @@ export const cities: Subject<City> = {
       checks,
       isTerritory,
     )) {
-      if (
-        !keys(entry, ['name', 'zh', 'zhHant', 'subdivision', 'position', 'timezone', 'population', 'wikidata'], where)
-      )
-        continue;
-      const { name, zh, zhHant, subdivision, position, timezone, population, wikidata } = entry;
+      if (!keys(entry, ['names', 'subdivision', 'position', 'timezone', 'population', 'wikidata'], where)) continue;
+      const { names, subdivision, position, timezone, population, wikidata } = entry;
       const id = `${region}-${key}`;
       if (!isId(key)) fail(`${where}: an id has lowercase letters, digits and single hyphens`);
       const error = nameError(entry) ?? positionError(position);
@@ -37,9 +35,8 @@ export const cities: Subject<City> = {
       cities.push({
         id,
         region,
-        name,
-        zh,
-        zhHant,
+        names,
+        ...localTo(region),
         ...(subdivision ? { subdivision } : {}),
         position,
         ...(timezone ? { timezone } : {}),

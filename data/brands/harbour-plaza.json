@@ -1,7 +1,9 @@
 {
-  "name": "Harbour Plaza Hotels",
-  "zh": "海逸酒店",
-  "zhHant": "海逸酒店",
+  "names": {
+    "en": "Harbour Plaza Hotels",
+    "zh-Hans": "海逸酒店",
+    "zh-Hant": "海逸酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "香港的酒店",

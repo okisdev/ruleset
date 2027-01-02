@@ -1,7 +1,9 @@
 {
-  "name": "Bausch + Lomb",
-  "zh": "博士伦",
-  "zhHant": "博士倫",
+  "names": {
+    "en": "Bausch + Lomb",
+    "zh-Hans": "博士伦",
+    "zh-Hant": "博士倫"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "隐形眼镜",

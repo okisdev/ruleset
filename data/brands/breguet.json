@@ -1,7 +1,9 @@
 {
-  "name": "Breguet",
-  "zh": "宝玑",
-  "zhHant": "寶璣",
+  "names": {
+    "en": "Breguet",
+    "zh-Hans": "宝玑",
+    "zh-Hant": "寶璣"
+  },
   "owner": "swatch-group",
   "category": "shopping",
   "type": "jewelry",

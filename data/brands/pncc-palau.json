@@ -1,7 +1,7 @@
 {
-  "name": "PNCC",
-  "zh": "PNCC",
-  "zhHant": "PNCC",
+  "names": {
+    "en": "PNCC"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "帕劳的运营商",

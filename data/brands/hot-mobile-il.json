@@ -1,7 +1,7 @@
 {
-  "name": "HOT Mobile",
-  "zh": "HOT Mobile",
-  "zhHant": "HOT Mobile",
+  "names": {
+    "en": "HOT Mobile"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

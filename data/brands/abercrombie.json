@@ -1,7 +1,7 @@
 {
-  "name": "Abercrombie & Fitch",
-  "zh": "Abercrombie & Fitch",
-  "zhHant": "Abercrombie & Fitch",
+  "names": {
+    "en": "Abercrombie & Fitch"
+  },
   "owner": "abercrombie",
   "category": "shopping",
   "type": "clothing",

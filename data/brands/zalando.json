@@ -1,7 +1,7 @@
 {
-  "name": "Zalando",
-  "zh": "Zalando",
-  "zhHant": "Zalando",
+  "names": {
+    "en": "Zalando"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "欧洲的网售服装",

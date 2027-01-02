@@ -1,7 +1,7 @@
 {
-  "name": "QVC",
-  "zh": "QVC",
-  "zhHant": "QVC",
+  "names": {
+    "en": "QVC"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "电视购物",

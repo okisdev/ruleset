@@ -1,7 +1,7 @@
 {
-  "name": "Microsoft 365",
-  "zh": "Microsoft 365",
-  "zhHant": "Microsoft 365",
+  "names": {
+    "en": "Microsoft 365"
+  },
   "owner": "microsoft",
   "category": "productivity",
   "type": "software",

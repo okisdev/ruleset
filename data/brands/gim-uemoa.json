@@ -1,7 +1,7 @@
 {
-  "name": "GIM-UEMOA",
-  "zh": "GIM-UEMOA",
-  "zhHant": "GIM-UEMOA",
+  "names": {
+    "en": "GIM-UEMOA"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

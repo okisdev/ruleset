@@ -1,3 +1,3 @@
 {
-  "norfolk-island-international-airport": {"iata":"NLK","icao":"YSNF","type":"medium","name":"Norfolk Island International Airport","zh":"诺福克岛机场","zhHant":"諾福克島機場","city":"nf-norfolk-island","timezone":"Pacific/Norfolk","position":[167.9395,-29.0418]}
+  "norfolk-island-international-airport": {"iata":"NLK","icao":"YSNF","type":"medium","names":{"en":"Norfolk Island International Airport","zh-Hans":"诺福克岛机场","zh-Hant":"諾福克島機場"},"city":"nf-norfolk-island","timezone":"Pacific/Norfolk","position":[167.9395,-29.0418]}
 }

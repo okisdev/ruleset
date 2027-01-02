@@ -1,7 +1,7 @@
 {
-  "name": "cyberSIM",
-  "zh": "cyberSIM",
-  "zhHant": "cyberSIM",
+  "names": {
+    "en": "cyberSIM"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

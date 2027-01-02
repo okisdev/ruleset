@@ -1,7 +1,7 @@
 {
-  "name": "Info Rainbow",
-  "zh": "Info Rainbow",
-  "zhHant": "Info Rainbow",
+  "names": {
+    "en": "Info Rainbow"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

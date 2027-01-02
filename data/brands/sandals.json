@@ -1,7 +1,7 @@
 {
-  "name": "Sandals Resorts",
-  "zh": "Sandals Resorts",
-  "zhHant": "Sandals Resorts",
+  "names": {
+    "en": "Sandals Resorts"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "加勒比的度假村",

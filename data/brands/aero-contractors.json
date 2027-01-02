@@ -1,7 +1,7 @@
 {
-  "name": "Aero Contractors",
-  "zh": "Aero Contractors",
-  "zhHant": "Aero Contractors",
+  "names": {
+    "en": "Aero Contractors"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "尼日利亚的航空公司",

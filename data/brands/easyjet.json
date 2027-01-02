@@ -1,7 +1,9 @@
 {
-  "name": "easyJet",
-  "zh": "易捷航空",
-  "zhHant": "易捷航空",
+  "names": {
+    "en": "easyJet",
+    "zh-Hans": "易捷航空",
+    "zh-Hant": "易捷航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

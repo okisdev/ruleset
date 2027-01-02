@@ -1,7 +1,7 @@
 {
-  "name": "Avior Airlines",
-  "zh": "Avior Airlines",
-  "zhHant": "Avior Airlines",
+  "names": {
+    "en": "Avior Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "委内瑞拉的航空公司",

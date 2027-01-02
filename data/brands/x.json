@@ -1,7 +1,7 @@
 {
-  "name": "X",
-  "zh": "X",
-  "zhHant": "X",
+  "names": {
+    "en": "X"
+  },
   "category": "social",
   "type": "social",
   "about": "社交平台会员",

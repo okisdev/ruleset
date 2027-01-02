@@ -1,7 +1,7 @@
 {
-  "name": "Hooshmand Amin Mobile",
-  "zh": "Hooshmand Amin Mobile",
-  "zhHant": "Hooshmand Amin Mobile",
+  "names": {
+    "en": "Hooshmand Amin Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的虚拟运营商"

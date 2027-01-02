@@ -1,7 +1,7 @@
 {
-  "name": "Broadsat",
-  "zh": "Broadsat",
-  "zhHant": "Broadsat",
+  "names": {
+    "en": "Broadsat"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的卫星通信",

@@ -1,7 +1,7 @@
 {
-  "name": "STP Airways",
-  "zh": "STP Airways",
-  "zhHant": "STP Airways",
+  "names": {
+    "en": "STP Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "圣多美和普林西比的航空公司"

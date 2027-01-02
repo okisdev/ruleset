@@ -1,7 +1,7 @@
 {
-  "name": "NetNam",
-  "zh": "NetNam",
-  "zhHant": "NetNam",
+  "names": {
+    "en": "NetNam"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的宽带",

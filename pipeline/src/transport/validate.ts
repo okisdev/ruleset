@@ -1,4 +1,5 @@
-import { isDate, isList, isText, isTimezone, isTravelUrl } from '../directory/validation.ts';
+import { isDate, isList, isText, isTimezone, isTravelUrl, nameError, pairError } from '../directory/validation.ts';
+import type { Named, Names } from '../formats.ts';
 import { detour, inside } from './geometry.ts';
 import {
   type Layer,
@@ -13,7 +14,6 @@ import {
   type Network,
   type Place,
   type Timetable,
-  type Titles,
 } from './model.ts';
 import type { Stored } from './store.ts';
 
@@ -29,11 +29,13 @@ export interface Known {
 
 const foreign = /(?!\p{Script=Latin})\p{L}/u;
 const unreadable = /(?![\p{Script=Latin}\p{Script=Han}])\p{L}/u;
-export function titlesError({ name, zh, zhHant, local }: Partial<Titles>) {
-  if (![name, zh, zhHant].every(isText)) return 'needs name, zh and zhHant in one line each';
-  if (foreign.test(name!)) return `has an English name in another script: ${name}`;
-  if (unreadable.test(zh!) || unreadable.test(zhHant!)) return `has a Chinese name in another script: ${zh}`;
-  if (local !== undefined && !isText(local)) return 'has a local name that is not one line';
+/** A place or a line has an English name, and no name is in the letters of another language. */
+export const titlesError = ({ names }: Partial<Named>) => nameError({ names }) ?? scriptError(names!);
+function scriptError(names: Names) {
+  const { en = '', 'zh-Hans': simplified = '', 'zh-Hant': traditional = '' } = names;
+  if (foreign.test(en)) return `has an English name in another script: ${en}`;
+  if (unreadable.test(simplified) || unreadable.test(traditional))
+    return `has a Chinese name in another script: ${simplified}`;
 }
 const isColor = (value: unknown) => typeof value === 'string' && /^#[0-9a-f]{6}$/i.test(value);
 const isCode = ({ scheme, value, from, to }: Code) =>
@@ -240,8 +242,7 @@ export function validate(network: Stored, known: Known): string[] {
       if (seen.has(pattern.id)) fail(`${id} is listed twice`);
       seen.add(pattern.id);
       if (pattern.lines.some((line) => lines.get(line)?.role !== 'service')) fail(`${id} is no service`);
-      const { name = 'x', zh = name, zhHant = zh, local } = pattern;
-      const error = titlesError({ name, zh, zhHant, local });
+      const error = pattern.names && (pairError(pattern.names) ?? scriptError(pattern.names));
       if (error) fail(`${id} ${error}`);
       if (pattern.trains && !areTrains(pattern.trains)) fail(`${id} has trains that are not valid`);
       if (pattern.calls.length < 2) fail(`${id} has fewer than two calls`);
@@ -344,7 +345,7 @@ function manifestErrors(network: Stored, fail: (what: string) => void) {
     if (!asked.length || !asked.every((scheme) => schemes.has(scheme)))
       fail(`has a guide for codes that no place has: ${asked.join(', ')}`);
     for (const url of Object.values(address))
-      if (!isTravelUrl(url.replace('{code}', '1'))) fail(`has no valid guide ${url}`);
+      if (!url || !isTravelUrl(url.replace('{code}', '1'))) fail(`has no valid guide ${url}`);
   }
   for (const [kind, feed] of Object.entries(manifest.live ?? {}))
     if (!sources.has(feed.source)) fail(`has live ${kind} from ${feed.source}, which is no source`);
@@ -366,11 +367,11 @@ function timetableErrors(
     fail(`${id} has no valid dates`);
   for (const [i, calendar] of calendars.entries()) {
     if (!isCalendar(calendar)) fail(`${id} has no valid calendar ${i}`);
-    const error = calendar.name === undefined ? undefined : titlesError(calendar);
+    const error = calendar.names && titlesError(calendar);
     if (error) fail(`the calendar ${i} of ${id} ${error}`);
   }
   for (const kind of new Set(trips.flatMap(([, , , , , , kind]) => (kind ? [kind] : [])))) {
-    const error = timetable.kinds ? titlesError(timetable.kinds[kind] ?? {}) : undefined;
+    const error = timetable.kinds ? titlesError({ names: timetable.kinds[kind] }) : undefined;
     if (error) fail(`the kind ${kind} of ${id} ${error}`);
   }
   for (const [i, profile] of profiles.entries())

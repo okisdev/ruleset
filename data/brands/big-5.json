@@ -1,7 +1,7 @@
 {
-  "name": "Big 5 Sporting Goods",
-  "zh": "Big 5 Sporting Goods",
-  "zhHant": "Big 5 Sporting Goods",
+  "names": {
+    "en": "Big 5 Sporting Goods"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "美国的运动用品",

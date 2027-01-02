@@ -1,7 +1,7 @@
 import { request } from '@okisdev/foundation';
-import type { Names } from 'atlas-pipeline/formats';
+import type { Named } from 'atlas-pipeline/formats';
 
-export interface AccessPoint extends Names {
+export interface AccessPoint extends Named {
   id: string;
   position: [number, number];
   kind: 'entrance' | 'gate' | 'facility';
@@ -43,9 +43,7 @@ export async function readAccess(region: string): Promise<AccessFile> {
         !p?.id ||
         !/^osm-\d+$/.test(p.id) ||
         p.source !== 'https://www.openstreetmap.org/node/' + p.id.slice(4) ||
-        !p.name ||
-        !p.zh ||
-        !p.zhHant ||
+        !p.names?.en ||
         !['gate', 'entrance', 'facility'].includes(p.kind) ||
         !Array.isArray(p.position) ||
         p.position.length !== 2 ||

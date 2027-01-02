@@ -1,7 +1,9 @@
 {
-  "name": "Air Caraïbes",
-  "zh": "加勒比航空",
-  "zhHant": "加勒比航空",
+  "names": {
+    "en": "Air Caraïbes",
+    "zh-Hans": "加勒比航空",
+    "zh-Hant": "加勒比航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "瓜德罗普的航空公司",

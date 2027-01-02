@@ -1,7 +1,9 @@
 {
-  "name": "South Hokkaido Railway",
-  "zh": "道南渔火铁道",
-  "zhHant": "道南漁火鐵道",
+  "names": {
+    "en": "South Hokkaido Railway",
+    "zh-Hans": "道南渔火铁道",
+    "zh-Hant": "道南漁火鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

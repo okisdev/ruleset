@@ -1,7 +1,7 @@
 {
-  "name": "Angi",
-  "zh": "Angi",
-  "zhHant": "Angi",
+  "names": {
+    "en": "Angi"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "找装修师傅",

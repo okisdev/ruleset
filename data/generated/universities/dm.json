@@ -1,5 +1,5 @@
 {
-  "0472sp635": {"name":"Ballsbridge University","place":"Roseau","position":[-61.3881,15.3017],"near":true,"domains":["acedu.org"],"url":"https://www.acedu.org/","links":0},
-  "04knez035": {"name":"Dominica State College","place":"Roseau","position":[-61.3794,15.3103],"domains":["dsc.dm"],"url":"https://dsc.dm/dscdm/","established":2002,"links":2},
-  "05qgm9a33": {"name":"New World University","place":"Roseau","position":[-61.3881,15.3017],"near":true,"established":2010,"links":0}
+  "0472sp635": {"names":{"en":"Ballsbridge University"},"place":"Roseau","position":[-61.3881,15.3017],"near":true,"domains":["acedu.org"],"url":"https://www.acedu.org/","links":0},
+  "04knez035": {"names":{"en":"Dominica State College"},"place":"Roseau","position":[-61.3794,15.3103],"domains":["dsc.dm"],"url":"https://dsc.dm/dscdm/","established":2002,"links":2},
+  "05qgm9a33": {"names":{"en":"New World University"},"place":"Roseau","position":[-61.3881,15.3017],"near":true,"established":2010,"links":0}
 }

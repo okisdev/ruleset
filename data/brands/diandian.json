@@ -1,7 +1,9 @@
 {
-  "name": "Diandian",
-  "zh": "点点",
-  "zhHant": "點點",
+  "names": {
+    "en": "Diandian",
+    "zh-Hans": "点点",
+    "zh-Hant": "點點"
+  },
   "owner": "xiaohongshu",
   "category": "ai",
   "type": "software",

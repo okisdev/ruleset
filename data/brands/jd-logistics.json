@@ -1,7 +1,9 @@
 {
-  "name": "JD Logistics",
-  "zh": "京东物流",
-  "zhHant": "京東物流",
+  "names": {
+    "en": "JD Logistics",
+    "zh-Hans": "京东物流",
+    "zh-Hant": "京東物流"
+  },
   "owner": "jd",
   "category": "lifestyle",
   "type": "courier",

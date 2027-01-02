@@ -1,7 +1,7 @@
 {
-  "name": "GasBuddy",
-  "zh": "GasBuddy",
-  "zhHant": "GasBuddy",
+  "names": {
+    "en": "GasBuddy"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "美国的油价",

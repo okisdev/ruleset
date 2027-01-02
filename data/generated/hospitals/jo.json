@@ -1,10 +1,10 @@
 {
-  "01ezqqb21": {"name":"Akilah Hospital","local":"مستشفى عاقله","place":"Amman","position":[35.9098,31.9519],"domains":["akilahhospital.business.site"],"url":"https://akilahhospital.business.site/","established":1960,"links":3},
-  "01fafm680": {"name":"Specialty Hospital, Jordan","place":"Amman","position":[35.9005,31.9787],"domains":["specialty-hospital.com"],"url":"https://specialty-hospital.com/ar/","established":1993,"links":2},
-  "02f6hdc06": {"name":"King Abdullah University Hospital","local":"مستشفى الملك المؤسس عبد الله الجامعي","aliases":["KAUH"],"place":"Ar Ramtha","position":[35.9942,32.5017],"domains":["kauh.jo"],"url":"https://www.kauh.jo/","established":2002,"links":8},
-  "02qnzpb65": {"name":"The Farah Hospital","place":"Amman","position":[35.945,31.9552],"near":true,"domains":["farah-hospital.org"],"url":"https://www.farah-hospital.org/","established":1978,"links":0},
-  "02r4khx44": {"name":"King Hussein Medical Center","local":"مدينة الحسين الطبية","place":"Amman","position":[35.945,31.9552],"near":true,"domains":["jrms.mil.jo"],"url":"https://www.jrms.mil.jo/Default.aspx?tabid=141&language=en-US","established":1973,"links":5},
-  "036eyqz05": {"name":"Islamic Hospital","local":"المستشفى الإسلامي","place":"Amman","position":[35.945,31.9552],"near":true,"domains":["islamic-hospital.org"],"url":"https://islamic-hospital.org","established":1982,"links":0},
-  "036wxg427": {"name":"Jordan Hospital","local":"مستشفى الأردن","place":"Amman","position":[35.9,31.9607],"domains":["jordan-hospital.com"],"url":"https://www.jordan-hospital.com/","established":1993,"links":5},
-  "05fr27x71": {"name":"Jordan University Hospital","local":"مستشفى الجامعة الأردنية","place":"Amman","position":[35.945,31.9552],"near":true,"links":3}
+  "01ezqqb21": {"names":{"en":"Akilah Hospital","ar":"مستشفى عاقله"},"place":"Amman","position":[35.9098,31.9519],"domains":["akilahhospital.business.site"],"url":"https://akilahhospital.business.site/","established":1960,"links":3},
+  "01fafm680": {"names":{"en":"Specialty Hospital, Jordan"},"place":"Amman","position":[35.9005,31.9787],"domains":["specialty-hospital.com"],"url":"https://specialty-hospital.com/ar/","established":1993,"links":2},
+  "02f6hdc06": {"names":{"en":"King Abdullah University Hospital","ar":"مستشفى الملك المؤسس عبد الله الجامعي"},"aliases":["KAUH"],"place":"Ar Ramtha","position":[35.9942,32.5017],"domains":["kauh.jo"],"url":"https://www.kauh.jo/","established":2002,"links":8},
+  "02qnzpb65": {"names":{"en":"The Farah Hospital"},"place":"Amman","position":[35.945,31.9552],"near":true,"domains":["farah-hospital.org"],"url":"https://www.farah-hospital.org/","established":1978,"links":0},
+  "02r4khx44": {"names":{"en":"King Hussein Medical Center","ar":"مدينة الحسين الطبية"},"place":"Amman","position":[35.945,31.9552],"near":true,"domains":["jrms.mil.jo"],"url":"https://www.jrms.mil.jo/Default.aspx?tabid=141&language=en-US","established":1973,"links":5},
+  "036eyqz05": {"names":{"en":"Islamic Hospital","ar":"المستشفى الإسلامي"},"place":"Amman","position":[35.945,31.9552],"near":true,"domains":["islamic-hospital.org"],"url":"https://islamic-hospital.org","established":1982,"links":0},
+  "036wxg427": {"names":{"en":"Jordan Hospital","ar":"مستشفى الأردن"},"place":"Amman","position":[35.9,31.9607],"domains":["jordan-hospital.com"],"url":"https://www.jordan-hospital.com/","established":1993,"links":5},
+  "05fr27x71": {"names":{"en":"Jordan University Hospital","ar":"مستشفى الجامعة الأردنية"},"place":"Amman","position":[35.945,31.9552],"near":true,"links":3}
 }

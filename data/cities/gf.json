@@ -1,10 +1,10 @@
 {
-  "cayenne": {"name":"Cayenne","zh":"卡宴","zhHant":"皆因","position":[-52.33,4.933],"timezone":"America/Cayenne","population":62000,"wikidata":"Q44401"},
-  "iracoubo": {"name":"Iracoubo","zh":"伊拉库博","zhHant":"伊拉庫博","position":[-53.22,5.4804],"timezone":"America/Cayenne","population":1500,"wikidata":"Q432072"},
-  "kourou": {"name":"Kourou","zh":"库鲁","zhHant":"庫魯","position":[-52.6499,5.16],"timezone":"America/Cayenne","population":24000,"wikidata":"Q273312"},
-  "maripasoula": {"name":"Maripasoula","zh":"马里帕苏拉","zhHant":"馬里帕蘇拉","position":[-54.0278,3.6411],"timezone":"America/Cayenne","wikidata":"Q846239"},
-  "roura": {"name":"Roura","zh":"鲁拉","zhHant":"魯拉","position":[-52.33,4.73],"timezone":"America/Cayenne","population":2200,"wikidata":"Q996422"},
-  "saint-georges": {"name":"Saint-Georges","zh":"圣乔治","zhHant":"聖喬治","position":[-51.81,3.9105],"timezone":"America/Cayenne","population":2700,"wikidata":"Q731606"},
-  "saint-laurent-du-maroni": {"name":"Saint-Laurent-du-Maroni","zh":"马罗尼河畔圣洛朗","zhHant":"馬羅尼河畔聖洛朗","position":[-54.0325,5.4976],"timezone":"America/Cayenne","population":24000,"wikidata":"Q319959"},
-  "sinnamary": {"name":"Sinnamary","zh":"锡纳马里","zhHant":"錫納馬里","position":[-52.96,5.38],"timezone":"America/Cayenne","population":3200,"wikidata":"Q948333"}
+  "cayenne": {"names":{"en":"Cayenne","zh-Hans":"卡宴","zh-Hant":"皆因"},"position":[-52.33,4.933],"timezone":"America/Cayenne","population":62000,"wikidata":"Q44401"},
+  "iracoubo": {"names":{"en":"Iracoubo","zh-Hans":"伊拉库博","zh-Hant":"伊拉庫博"},"position":[-53.22,5.4804],"timezone":"America/Cayenne","population":1500,"wikidata":"Q432072"},
+  "kourou": {"names":{"en":"Kourou","zh-Hans":"库鲁","zh-Hant":"庫魯"},"position":[-52.6499,5.16],"timezone":"America/Cayenne","population":24000,"wikidata":"Q273312"},
+  "maripasoula": {"names":{"en":"Maripasoula","zh-Hans":"马里帕苏拉","zh-Hant":"馬里帕蘇拉"},"position":[-54.0278,3.6411],"timezone":"America/Cayenne","wikidata":"Q846239"},
+  "roura": {"names":{"en":"Roura","zh-Hans":"鲁拉","zh-Hant":"魯拉"},"position":[-52.33,4.73],"timezone":"America/Cayenne","population":2200,"wikidata":"Q996422"},
+  "saint-georges": {"names":{"en":"Saint-Georges","zh-Hans":"圣乔治","zh-Hant":"聖喬治"},"position":[-51.81,3.9105],"timezone":"America/Cayenne","population":2700,"wikidata":"Q731606"},
+  "saint-laurent-du-maroni": {"names":{"en":"Saint-Laurent-du-Maroni","zh-Hans":"马罗尼河畔圣洛朗","zh-Hant":"馬羅尼河畔聖洛朗"},"position":[-54.0325,5.4976],"timezone":"America/Cayenne","population":24000,"wikidata":"Q319959"},
+  "sinnamary": {"names":{"en":"Sinnamary","zh-Hans":"锡纳马里","zh-Hant":"錫納馬里"},"position":[-52.96,5.38],"timezone":"America/Cayenne","population":3200,"wikidata":"Q948333"}
 }

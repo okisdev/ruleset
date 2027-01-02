@@ -1,7 +1,7 @@
 {
-  "name": "Luma Events",
-  "zh": "Luma Events",
-  "zhHant": "Luma Events",
+  "names": {
+    "en": "Luma Events"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "活动报名",

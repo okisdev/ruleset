@@ -1,7 +1,7 @@
 {
-  "name": "initial",
-  "zh": "initial",
-  "zhHant": "initial",
+  "names": {
+    "en": "initial"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "香港的服装",

@@ -1,7 +1,9 @@
 {
-  "name": "Free Réunion",
-  "zh": "Free 留尼汪",
-  "zhHant": "Free 留尼旺",
+  "names": {
+    "en": "Free Réunion",
+    "zh-Hans": "Free 留尼汪",
+    "zh-Hant": "Free 留尼旺"
+  },
   "owner": "iliad-group",
   "category": "lifestyle",
   "type": "telecom",

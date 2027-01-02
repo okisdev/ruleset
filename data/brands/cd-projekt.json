@@ -1,7 +1,7 @@
 {
-  "name": "CD Projekt",
-  "zh": "CD Projekt",
-  "zhHant": "CD Projekt",
+  "names": {
+    "en": "CD Projekt"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "巫师与赛博朋克",

@@ -1,7 +1,7 @@
 {
-  "name": "OfferUp",
-  "zh": "OfferUp",
-  "zhHant": "OfferUp",
+  "names": {
+    "en": "OfferUp"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "美国的二手交易",

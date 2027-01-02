@@ -1,7 +1,9 @@
 {
-  "name": "S7 Airlines",
-  "zh": "西伯利亚航空",
-  "zhHant": "西伯利亞航空",
+  "names": {
+    "en": "S7 Airlines",
+    "zh-Hans": "西伯利亚航空",
+    "zh-Hant": "西伯利亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司",

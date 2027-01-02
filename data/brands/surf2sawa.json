@@ -1,7 +1,7 @@
 {
-  "name": "Surf2Sawa",
-  "zh": "Surf2Sawa",
-  "zhHant": "Surf2Sawa",
+  "names": {
+    "en": "Surf2Sawa"
+  },
   "owner": "converge-ict",
   "category": "lifestyle",
   "type": "telecom",

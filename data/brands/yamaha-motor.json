@@ -1,7 +1,9 @@
 {
-  "name": "Yamaha Motor",
-  "zh": "雅马哈发动机",
-  "zhHant": "雅馬哈發動機",
+  "names": {
+    "en": "Yamaha Motor",
+    "zh-Hans": "雅马哈发动机",
+    "zh-Hant": "雅馬哈發動機"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "摩托车",

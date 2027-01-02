@@ -1,7 +1,9 @@
 {
-  "name": "TOYA Poland",
-  "zh": "TOYA 波兰",
-  "zhHant": "TOYA 波蘭",
+  "names": {
+    "en": "TOYA Poland",
+    "zh-Hans": "TOYA 波兰",
+    "zh-Hant": "TOYA 波蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的虚拟运营商",

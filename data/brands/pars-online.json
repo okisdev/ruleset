@@ -1,7 +1,7 @@
 {
-  "name": "Pars Online",
-  "zh": "Pars Online",
-  "zhHant": "Pars Online",
+  "names": {
+    "en": "Pars Online"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的宽带",

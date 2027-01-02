@@ -1,7 +1,7 @@
 {
-  "name": "Google AI",
-  "zh": "Google AI",
-  "zhHant": "Google AI",
+  "names": {
+    "en": "Google AI"
+  },
   "owner": "google",
   "category": "ai",
   "type": "ai",

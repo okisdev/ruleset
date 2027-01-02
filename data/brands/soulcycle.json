@@ -1,7 +1,7 @@
 {
-  "name": "SoulCycle",
-  "zh": "SoulCycle",
-  "zhHant": "SoulCycle",
+  "names": {
+    "en": "SoulCycle"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "动感单车",

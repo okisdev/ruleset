@@ -1,7 +1,9 @@
 {
-  "name": "Marvel",
-  "zh": "漫威",
-  "zhHant": "漫威",
+  "names": {
+    "en": "Marvel",
+    "zh-Hans": "漫威",
+    "zh-Hant": "漫威"
+  },
   "owner": "disney",
   "category": "shopping",
   "type": "books",

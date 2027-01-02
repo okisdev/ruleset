@@ -1,7 +1,7 @@
 {
-  "name": "Rami Levy Communications",
-  "zh": "Rami Levy Communications",
-  "zhHant": "Rami Levy Communications",
+  "names": {
+    "en": "Rami Levy Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "以色列的虚拟运营商",

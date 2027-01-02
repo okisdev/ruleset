@@ -1,7 +1,7 @@
 {
-  "name": "Rock Island Communications",
-  "zh": "Rock Island Communications",
-  "zhHant": "Rock Island Communications",
+  "names": {
+    "en": "Rock Island Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Reformation",
-  "zh": "Reformation",
-  "zhHant": "Reformation",
+  "names": {
+    "en": "Reformation"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的服装",

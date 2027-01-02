@@ -1,7 +1,7 @@
 {
-  "name": "RealNet Crimea",
-  "zh": "RealNet Crimea",
-  "zhHant": "RealNet Crimea",
+  "names": {
+    "en": "RealNet Crimea"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

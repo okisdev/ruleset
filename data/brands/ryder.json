@@ -1,7 +1,7 @@
 {
-  "name": "Ryder",
-  "zh": "Ryder",
-  "zhHant": "Ryder",
+  "names": {
+    "en": "Ryder"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "美国的卡车租赁",

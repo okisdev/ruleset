@@ -1,7 +1,9 @@
 {
-  "name": "Zhongyuan Bank",
-  "zh": "中原银行",
-  "zhHant": "中原銀行",
+  "names": {
+    "en": "Zhongyuan Bank",
+    "zh-Hans": "中原银行",
+    "zh-Hant": "中原銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

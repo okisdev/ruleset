@@ -1,7 +1,9 @@
 {
-  "name": "Bain & Company",
-  "zh": "贝恩",
-  "zhHant": "貝恩",
+  "names": {
+    "en": "Bain & Company",
+    "zh-Hans": "贝恩",
+    "zh-Hant": "貝恩"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "咨询",

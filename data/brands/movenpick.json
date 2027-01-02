@@ -1,7 +1,9 @@
 {
-  "name": "Mövenpick",
-  "zh": "瑞享酒店",
-  "zhHant": "瑞享酒店",
+  "names": {
+    "en": "Mövenpick",
+    "zh-Hans": "瑞享酒店",
+    "zh-Hant": "瑞享酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

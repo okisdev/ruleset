@@ -1,7 +1,7 @@
 {
-  "name": "Dominican Telecom Prime",
-  "zh": "Dominican Telecom Prime",
-  "zhHant": "Dominican Telecom Prime",
+  "names": {
+    "en": "Dominican Telecom Prime"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

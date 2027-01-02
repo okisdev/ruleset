@@ -1,11 +1,11 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Orange"},
-    {"name":"Telco OI"},
-    {"name":"SFR"},
-    {"name":"BJT"},
-    {"name":"ZEOP Mobile"}
+    {"names":{"en":"Orange"}},
+    {"names":{"en":"Telco OI"}},
+    {"names":{"en":"SFR"}},
+    {"names":{"en":"BJT"}},
+    {"names":{"en":"ZEOP Mobile"}}
   ],
   "prefixes": {
     "26263900": [null,0],

@@ -1,6 +1,6 @@
 {
-  "augusto-c-sandino-international-airport": {"iata":"MGA","icao":"MNMG","type":"large","name":"Augusto C. Sandino International Airport","zh":"奥古斯托·C·桑地诺国际机场","zhHant":"奧古斯托·C·桑地諾國際機場","city":"ni-managua","timezone":"America/Managua","position":[-86.1682,12.1415]},
-  "bluefields-airport": {"iata":"BEF","icao":"MNBL","type":"medium","name":"Bluefields Airport","zh":"布卢菲尔兹机场","zhHant":"布盧菲爾茲機場","city":"ni-bluefields","timezone":"America/Managua","position":[-83.7741,11.991]},
-  "corn-island-airport": {"iata":"RNI","icao":"MNCI","type":"small","name":"Corn Island Airport","zh":"科恩岛机场","zhHant":"科恩島機場","city":"ni-corn-island","timezone":"America/Managua","position":[-83.0594,12.1748]},
-  "puerto-cabezas-airport": {"iata":"PUZ","icao":"MNPC","type":"medium","name":"Puerto Cabezas Airport","zh":"卡贝萨斯港机场","zhHant":"卡貝薩斯港機場","city":"ni-puerto-cabezas","timezone":"America/Managua","position":[-83.3867,14.0472]}
+  "augusto-c-sandino-international-airport": {"iata":"MGA","icao":"MNMG","type":"large","names":{"en":"Augusto C. Sandino International Airport","zh-Hans":"奥古斯托·C·桑地诺国际机场","zh-Hant":"奧古斯托·C·桑地諾國際機場"},"city":"ni-managua","timezone":"America/Managua","position":[-86.1682,12.1415]},
+  "bluefields-airport": {"iata":"BEF","icao":"MNBL","type":"medium","names":{"en":"Bluefields Airport","zh-Hans":"布卢菲尔兹机场","zh-Hant":"布盧菲爾茲機場"},"city":"ni-bluefields","timezone":"America/Managua","position":[-83.7741,11.991]},
+  "corn-island-airport": {"iata":"RNI","icao":"MNCI","type":"small","names":{"en":"Corn Island Airport","zh-Hans":"科恩岛机场","zh-Hant":"科恩島機場"},"city":"ni-corn-island","timezone":"America/Managua","position":[-83.0594,12.1748]},
+  "puerto-cabezas-airport": {"iata":"PUZ","icao":"MNPC","type":"medium","names":{"en":"Puerto Cabezas Airport","zh-Hans":"卡贝萨斯港机场","zh-Hant":"卡貝薩斯港機場"},"city":"ni-puerto-cabezas","timezone":"America/Managua","position":[-83.3867,14.0472]}
 }

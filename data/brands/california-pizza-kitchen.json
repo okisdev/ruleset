@@ -1,7 +1,7 @@
 {
-  "name": "California Pizza Kitchen",
-  "zh": "California Pizza Kitchen",
-  "zhHant": "California Pizza Kitchen",
+  "names": {
+    "en": "California Pizza Kitchen"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "披萨",

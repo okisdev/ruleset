@@ -1,7 +1,9 @@
 {
-  "name": "Want Want",
-  "zh": "旺旺",
-  "zhHant": "旺旺",
+  "names": {
+    "en": "Want Want",
+    "zh-Hans": "旺旺",
+    "zh-Hant": "旺旺"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "零食",

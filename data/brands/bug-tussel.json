@@ -1,7 +1,7 @@
 {
-  "name": "Bug Tussel",
-  "zh": "Bug Tussel",
-  "zhHant": "Bug Tussel",
+  "names": {
+    "en": "Bug Tussel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Noodles & Company",
-  "zh": "Noodles & Company",
-  "zhHant": "Noodles & Company",
+  "names": {
+    "en": "Noodles & Company"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的面",

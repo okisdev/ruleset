@@ -1,7 +1,7 @@
 {
-  "name": "Magnetukas",
-  "zh": "Magnetukas",
-  "zhHant": "Magnetukas",
+  "names": {
+    "en": "Magnetukas"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的虚拟运营商",

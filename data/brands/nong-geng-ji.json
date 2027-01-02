@@ -1,7 +1,9 @@
 {
-  "name": "Nonggengji",
-  "zh": "农耕记",
-  "zhHant": "農耕記",
+  "names": {
+    "en": "Nonggengji",
+    "zh-Hans": "农耕记",
+    "zh-Hant": "農耕記"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "湖南菜",

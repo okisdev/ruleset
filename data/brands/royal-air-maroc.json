@@ -1,7 +1,9 @@
 {
-  "name": "Royal Air Maroc",
-  "zh": "摩洛哥皇家航空",
-  "zhHant": "摩洛哥皇家航空",
+  "names": {
+    "en": "Royal Air Maroc",
+    "zh-Hans": "摩洛哥皇家航空",
+    "zh-Hant": "摩洛哥皇家航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "摩洛哥的航空公司",

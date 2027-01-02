@@ -1,7 +1,7 @@
 {
-  "name": "West Elm",
-  "zh": "West Elm",
-  "zhHant": "West Elm",
+  "names": {
+    "en": "West Elm"
+  },
   "owner": "williams-sonoma",
   "category": "shopping",
   "type": "furniture",

@@ -1,7 +1,7 @@
 {
-  "name": "Speakup",
-  "zh": "Speakup",
-  "zhHant": "Speakup",
+  "names": {
+    "en": "Speakup"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "荷兰的虚拟运营商",

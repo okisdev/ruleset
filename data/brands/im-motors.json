@@ -1,7 +1,9 @@
 {
-  "name": "IM Motors",
-  "zh": "智己汽车",
-  "zhHant": "智己汽車",
+  "names": {
+    "en": "IM Motors",
+    "zh-Hans": "智己汽车",
+    "zh-Hant": "智己汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

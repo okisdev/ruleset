@@ -1,7 +1,7 @@
 {
-  "name": "Agile Networks",
-  "zh": "Agile Networks",
-  "zhHant": "Agile Networks",
+  "names": {
+    "en": "Agile Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

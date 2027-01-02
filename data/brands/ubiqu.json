@@ -1,7 +1,7 @@
 {
-  "name": "UBIQU",
-  "zh": "UBIQU",
-  "zhHant": "UBIQU",
+  "names": {
+    "en": "UBIQU"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的卫星通信",

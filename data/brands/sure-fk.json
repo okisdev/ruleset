@@ -1,7 +1,9 @@
 {
-  "name": "Sure Falkland Islands",
-  "zh": "Sure 福克兰群岛",
-  "zhHant": "Sure 福克蘭群島",
+  "names": {
+    "en": "Sure Falkland Islands",
+    "zh-Hans": "Sure 福克兰群岛",
+    "zh-Hant": "Sure 福克蘭群島"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "福克兰群岛的运营商",

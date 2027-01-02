@@ -1,7 +1,7 @@
 {
-  "name": "Dream Hotels",
-  "zh": "Dream Hotels",
-  "zhHant": "Dream Hotels",
+  "names": {
+    "en": "Dream Hotels"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "Everhome Suites",
-  "zh": "Everhome Suites",
-  "zhHant": "Everhome Suites",
+  "names": {
+    "en": "Everhome Suites"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

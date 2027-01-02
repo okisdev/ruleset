@@ -1,7 +1,7 @@
 {
-  "name": "Dodo",
-  "zh": "Dodo",
-  "zhHant": "Dodo",
+  "names": {
+    "en": "Dodo"
+  },
   "owner": "vocus",
   "category": "lifestyle",
   "type": "telecom",

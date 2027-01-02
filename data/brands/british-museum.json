@@ -1,7 +1,9 @@
 {
-  "name": "British Museum",
-  "zh": "大英博物馆",
-  "zhHant": "大英博物館",
+  "names": {
+    "en": "British Museum",
+    "zh-Hans": "大英博物馆",
+    "zh-Hant": "大英博物館"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "伦敦的博物馆",

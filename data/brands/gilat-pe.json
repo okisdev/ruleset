@@ -1,7 +1,9 @@
 {
-  "name": "Gilat Networks Peru",
-  "zh": "Gilat Networks 秘鲁",
-  "zhHant": "Gilat Networks 秘魯",
+  "names": {
+    "en": "Gilat Networks Peru",
+    "zh-Hans": "Gilat Networks 秘鲁",
+    "zh-Hant": "Gilat Networks 秘魯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的卫星宽带",

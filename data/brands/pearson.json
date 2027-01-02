@@ -1,7 +1,9 @@
 {
-  "name": "Pearson",
-  "zh": "培生",
-  "zhHant": "培生",
+  "names": {
+    "en": "Pearson",
+    "zh-Hans": "培生",
+    "zh-Hant": "培生"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "教材与考试",

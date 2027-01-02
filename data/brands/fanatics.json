@@ -1,7 +1,7 @@
 {
-  "name": "Fanatics",
-  "zh": "Fanatics",
-  "zhHant": "Fanatics",
+  "names": {
+    "en": "Fanatics"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "球队周边",

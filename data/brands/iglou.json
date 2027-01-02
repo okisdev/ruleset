@@ -1,7 +1,7 @@
 {
-  "name": "IgLou Internet Services",
-  "zh": "IgLou Internet Services",
-  "zhHant": "IgLou Internet Services",
+  "names": {
+    "en": "IgLou Internet Services"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

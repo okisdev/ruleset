@@ -1,7 +1,7 @@
 {
-  "name": "TAR",
-  "zh": "TAR",
-  "zhHant": "TAR",
+  "names": {
+    "en": "TAR"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "墨西哥的航空公司",

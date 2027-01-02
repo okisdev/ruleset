@@ -1,7 +1,9 @@
 {
-  "name": "Ladurée",
-  "zh": "拉杜丽",
-  "zhHant": "拉杜麗",
+  "names": {
+    "en": "Ladurée",
+    "zh-Hans": "拉杜丽",
+    "zh-Hant": "拉杜麗"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "马卡龙",

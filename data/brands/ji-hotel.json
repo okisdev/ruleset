@@ -1,7 +1,9 @@
 {
-  "name": "JI Hotel",
-  "zh": "全季酒店",
-  "zhHant": "全季酒店",
+  "names": {
+    "en": "JI Hotel",
+    "zh-Hans": "全季酒店",
+    "zh-Hant": "全季酒店"
+  },
   "owner": "huazhu",
   "category": "lifestyle",
   "type": "lodging",

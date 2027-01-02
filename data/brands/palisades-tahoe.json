@@ -1,7 +1,7 @@
 {
-  "name": "Palisades Tahoe",
-  "zh": "Palisades Tahoe",
-  "zhHant": "Palisades Tahoe",
+  "names": {
+    "en": "Palisades Tahoe"
+  },
   "owner": "alterra",
   "category": "lifestyle",
   "type": "fitness",

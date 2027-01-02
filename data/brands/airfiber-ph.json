@@ -1,7 +1,9 @@
 {
-  "name": "AirFiber Philippines",
-  "zh": "AirFiber 菲律宾",
-  "zhHant": "AirFiber 菲律賓",
+  "names": {
+    "en": "AirFiber Philippines",
+    "zh-Hans": "AirFiber 菲律宾",
+    "zh-Hant": "AirFiber 菲律賓"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

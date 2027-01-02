@@ -1,7 +1,9 @@
 {
-  "name": "Intertelecom Ukraine",
-  "zh": "Intertelecom 乌克兰",
-  "zhHant": "Intertelecom 烏克蘭",
+  "names": {
+    "en": "Intertelecom Ukraine",
+    "zh-Hans": "Intertelecom 乌克兰",
+    "zh-Hant": "Intertelecom 烏克蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的运营商",

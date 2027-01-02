@@ -1,7 +1,9 @@
 {
-  "name": "Fullgoal Fund",
-  "zh": "富国基金",
-  "zhHant": "富國基金",
+  "names": {
+    "en": "Fullgoal Fund",
+    "zh-Hans": "富国基金",
+    "zh-Hant": "富國基金"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金公司",

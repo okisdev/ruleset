@@ -1,7 +1,9 @@
 {
-  "name": "Barnes & Noble",
-  "zh": "巴诺书店",
-  "zhHant": "巴諾書店",
+  "names": {
+    "en": "Barnes & Noble",
+    "zh-Hans": "巴诺书店",
+    "zh-Hant": "巴諾書店"
+  },
   "category": "shopping",
   "type": "books",
   "about": "美国的连锁书店",

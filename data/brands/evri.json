@@ -1,7 +1,7 @@
 {
-  "name": "Evri",
-  "zh": "Evri",
-  "zhHant": "Evri",
+  "names": {
+    "en": "Evri"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "英国的快递",

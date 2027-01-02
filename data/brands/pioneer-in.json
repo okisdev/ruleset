@@ -1,7 +1,7 @@
 {
-  "name": "Pioneer Online",
-  "zh": "Pioneer Online",
-  "zhHant": "Pioneer Online",
+  "names": {
+    "en": "Pioneer Online"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

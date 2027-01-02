@@ -1,7 +1,7 @@
 {
-  "name": "RusLine",
-  "zh": "RusLine",
-  "zhHant": "RusLine",
+  "names": {
+    "en": "RusLine"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司",

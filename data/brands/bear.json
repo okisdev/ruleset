@@ -1,7 +1,7 @@
 {
-  "name": "Bear",
-  "zh": "Bear",
-  "zhHant": "Bear",
+  "names": {
+    "en": "Bear"
+  },
   "category": "productivity",
   "type": "software",
   "about": "笔记",

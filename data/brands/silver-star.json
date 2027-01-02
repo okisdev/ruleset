@@ -1,7 +1,7 @@
 {
-  "name": "Silver Star Communications",
-  "zh": "Silver Star Communications",
-  "zhHant": "Silver Star Communications",
+  "names": {
+    "en": "Silver Star Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

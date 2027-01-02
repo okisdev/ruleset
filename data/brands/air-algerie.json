@@ -1,7 +1,9 @@
 {
-  "name": "Air Algérie",
-  "zh": "阿尔及利亚航空",
-  "zhHant": "阿爾及利亞航空",
+  "names": {
+    "en": "Air Algérie",
+    "zh-Hans": "阿尔及利亚航空",
+    "zh-Hant": "阿爾及利亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿尔及利亚的航空公司",

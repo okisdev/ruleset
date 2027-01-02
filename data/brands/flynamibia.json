@@ -1,7 +1,7 @@
 {
-  "name": "FlyNamibia",
-  "zh": "FlyNamibia",
-  "zhHant": "FlyNamibia",
+  "names": {
+    "en": "FlyNamibia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "纳米比亚的航空公司",

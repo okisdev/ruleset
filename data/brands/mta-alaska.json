@@ -1,7 +1,7 @@
 {
-  "name": "MTA Alaska",
-  "zh": "MTA Alaska",
-  "zhHant": "MTA Alaska",
+  "names": {
+    "en": "MTA Alaska"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

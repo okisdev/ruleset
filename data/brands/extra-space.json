@@ -1,7 +1,7 @@
 {
-  "name": "Extra Space Storage",
-  "zh": "Extra Space Storage",
-  "zhHant": "Extra Space Storage",
+  "names": {
+    "en": "Extra Space Storage"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "美国的迷你仓",

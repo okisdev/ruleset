@@ -1,7 +1,9 @@
 {
-  "name": "Dish Mexico",
-  "zh": "Dish 墨西哥",
-  "zhHant": "Dish 墨西哥",
+  "names": {
+    "en": "Dish Mexico",
+    "zh-Hans": "Dish 墨西哥",
+    "zh-Hant": "Dish 墨西哥"
+  },
   "owner": "dish-mexico",
   "category": "lifestyle",
   "type": "telecom",

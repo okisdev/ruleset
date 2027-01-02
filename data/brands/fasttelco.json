@@ -1,7 +1,7 @@
 {
-  "name": "FASTtelco",
-  "zh": "FASTtelco",
-  "zhHant": "FASTtelco",
+  "names": {
+    "en": "FASTtelco"
+  },
   "owner": "ooredoo-group",
   "category": "lifestyle",
   "type": "telecom",

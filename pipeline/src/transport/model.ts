@@ -1,4 +1,4 @@
-import type { Names } from '../formats.ts';
+import type { Named, Names } from '../formats.ts';
 
 export const modes = [
   'high-speed',
@@ -45,12 +45,7 @@ export interface Code {
   to?: string;
 }
 
-/** The names of an entity, with the one on its signs when that is in another language. */
-export interface Titles extends Names {
-  local?: string;
-}
-
-export interface Place extends Titles {
+export interface Place extends Named {
   id: string;
   kind: PlaceKind;
   /** The place it is part of: a platform of a station, a station of a complex, a terminal of an airport. */
@@ -89,7 +84,7 @@ export interface Place extends Titles {
 export const roles = ['infrastructure', 'service', 'corridor'] as const;
 export type Role = (typeof roles)[number];
 
-export interface Line extends Titles {
+export interface Line extends Named {
   id: string;
   role: Role;
   mode: Mode;
@@ -127,7 +122,7 @@ export interface ListedTrains {
 }
 
 /** One ordered list of calls. Through running names more than one line. */
-export interface Pattern extends Partial<Titles> {
+export interface Pattern extends Partial<Named> {
   id: string;
   lines: string[];
   calls: string[];
@@ -151,7 +146,7 @@ export interface Pattern extends Partial<Titles> {
 }
 
 /** The days a service runs, Monday first. */
-export interface Calendar extends Partial<Titles> {
+export interface Calendar extends Partial<Named> {
   days: boolean[];
   from: string;
   to: string;
@@ -189,7 +184,7 @@ export interface Timetable {
   headways?: Record<string, Headway[]>;
   /** The first and last departure at each call. */
   windows?: Record<string, Hours[]>;
-  kinds?: Record<string, Titles>;
+  kinds?: Record<string, Names>;
 }
 
 /** The track between two calls. Inferred means that no source names it. */
@@ -222,7 +217,7 @@ export interface Track {
 export const spotKinds = ['station', 'halt', 'junction', 'yard', 'depot'] as const;
 export type SpotKind = (typeof spotKinds)[number];
 /** A yard, a junction or another point of the track that no passenger train calls at. */
-export interface Spot extends Titles {
+export interface Spot extends Named {
   id: number;
   kind: SpotKind;
   code?: string;
@@ -257,8 +252,7 @@ export interface Exit {
   place: string;
   ref?: string;
   position: Point;
-  name?: string;
-  local?: string;
+  names?: Names;
   stepFree?: boolean;
   lift?: boolean;
 }
@@ -298,8 +292,8 @@ export interface Demand {
   places: Record<string, number[]>;
 }
 export interface Facilities {
-  kinds: Record<string, [name: string, zh: string]>;
-  places: Record<string, [kind: string, where: string, zh: string][]>;
+  kinds: Record<string, Names>;
+  places: Record<string, [kind: string, where: Names][]>;
 }
 
 export const capabilities = [
@@ -348,7 +342,8 @@ export const layerNames = [
 ] as const;
 export type Layer = (typeof layerNames)[number];
 /** A page of an operator about one place. Its address has the code of the place for `{code}`. */
-export interface Guide extends Names {
+export interface Guide extends Named {
+  /** By the tag of the language, as the names are. */
   address: Names;
   schemes: string[];
 }
@@ -356,14 +351,14 @@ export interface Guide extends Names {
 export type Labels = Record<string, { reading?: string; codes?: Code[] }>;
 
 /** One signposted system or one national railway. A country can have many and one can cross borders. */
-export interface Manifest extends Names {
+export interface Manifest extends Named {
   id: string;
   regions: string[];
   /** `UTC` for one without timetables that spans several zones. */
   timezone: string;
   /** What people call it besides its names. */
   aliases?: string[];
-  /** The language of local names. */
+  /** The language that the names of its source are in, which tells two of its entities apart. */
   language?: string;
   currency?: string;
   frame: Frame;
@@ -431,7 +426,7 @@ export interface Network {
 }
 
 /** What `catalog/transport/index.json` says about a network. */
-export interface NetworkEntry extends Names {
+export interface NetworkEntry extends Named {
   id: string;
   aliases?: string[];
   regions: string[];
@@ -462,7 +457,7 @@ export interface TransportIndex {
   subdivisions: Record<string, Names>;
 }
 /** An operator with the names of its brand. */
-export type NamedOperator = Operator & Names;
+export type NamedOperator = Operator & Named;
 export interface TimetableEntry {
   id: string;
   source: string;
@@ -505,11 +500,10 @@ export interface Numbers {
   numbers: Record<string, [place: number, trip: string][]>;
 }
 /** A line or a place as a search knows it. */
-export interface TransportName extends Partial<Titles> {
+export interface TransportName extends Named {
   network: string;
   kind: 'line' | PlaceKind;
   id: string;
-  name: string;
   /** What its signs show first. */
   code?: string;
   /** Readings, other codes and other names. */

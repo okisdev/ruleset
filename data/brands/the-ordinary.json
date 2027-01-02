@@ -1,7 +1,7 @@
 {
-  "name": "The Ordinary",
-  "zh": "The Ordinary",
-  "zhHant": "The Ordinary",
+  "names": {
+    "en": "The Ordinary"
+  },
   "owner": "estee-lauder-companies",
   "category": "shopping",
   "type": "health-beauty",

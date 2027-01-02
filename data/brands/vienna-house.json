@@ -1,7 +1,7 @@
 {
-  "name": "Vienna House",
-  "zh": "Vienna House",
-  "zhHant": "Vienna House",
+  "names": {
+    "en": "Vienna House"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

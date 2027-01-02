@@ -1,7 +1,9 @@
 {
-  "name": "China Literature",
-  "zh": "阅文集团",
-  "zhHant": "閲文集團",
+  "names": {
+    "en": "China Literature",
+    "zh-Hans": "阅文集团",
+    "zh-Hant": "閲文集團"
+  },
   "owner": "tencent",
   "category": "shopping",
   "type": "books",

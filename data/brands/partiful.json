@@ -1,7 +1,7 @@
 {
-  "name": "Partiful",
-  "zh": "Partiful",
-  "zhHant": "Partiful",
+  "names": {
+    "en": "Partiful"
+  },
   "category": "social",
   "type": "social",
   "about": "活动邀请",

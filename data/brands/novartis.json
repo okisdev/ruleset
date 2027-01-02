@@ -1,7 +1,9 @@
 {
-  "name": "Novartis",
-  "zh": "诺华",
-  "zhHant": "諾華",
+  "names": {
+    "en": "Novartis",
+    "zh-Hans": "诺华",
+    "zh-Hant": "諾華"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药",

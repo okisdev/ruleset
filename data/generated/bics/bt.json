@@ -1,6 +1,6 @@
 {
-  "BHUBBTBT": {"name":"Bank of Bhutan Limited","lei":"254900PIJ954Z37WWK34"},
-  "DIKIBTBB": {"name":"DK Limited","lei":"2549001XH9Q08SKAAG03"},
-  "PUNBBTBT": {"name":"Druk Pnb Bank Limited","lei":"254900UZWM7GJ6K19341"},
-  "RMABBTBT": {"name":"Royal Monetary Authority of Bhutan","lei":"2549005KPF9L8IKKB306"}
+  "BHUBBTBT": {"names":{"en":"Bank of Bhutan Limited"},"lei":"254900PIJ954Z37WWK34"},
+  "DIKIBTBB": {"names":{"en":"DK Limited"},"lei":"2549001XH9Q08SKAAG03"},
+  "PUNBBTBT": {"names":{"en":"Druk Pnb Bank Limited"},"lei":"254900UZWM7GJ6K19341"},
+  "RMABBTBT": {"names":{"en":"Royal Monetary Authority of Bhutan"},"lei":"2549005KPF9L8IKKB306"}
 }

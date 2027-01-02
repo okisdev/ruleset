@@ -1,7 +1,7 @@
 {
-  "name": "StreetEasy",
-  "zh": "StreetEasy",
-  "zhHant": "StreetEasy",
+  "names": {
+    "en": "StreetEasy"
+  },
   "owner": "zillow-group",
   "category": "lifestyle",
   "type": "rental",

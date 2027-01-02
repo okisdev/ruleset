@@ -1,7 +1,7 @@
 {
-  "name": "KATCH Network",
-  "zh": "KATCH Network",
-  "zhHant": "KATCH Network",
+  "names": {
+    "en": "KATCH Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的运营商",

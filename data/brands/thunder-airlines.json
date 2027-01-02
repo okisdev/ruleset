@@ -1,7 +1,7 @@
 {
-  "name": "Thunder Airlines",
-  "zh": "Thunder Airlines",
-  "zhHant": "Thunder Airlines",
+  "names": {
+    "en": "Thunder Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

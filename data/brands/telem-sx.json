@@ -1,7 +1,7 @@
 {
-  "name": "TelEm",
-  "zh": "TelEm",
-  "zhHant": "TelEm",
+  "names": {
+    "en": "TelEm"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "荷属圣马丁的运营商",

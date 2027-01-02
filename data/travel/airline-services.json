@@ -11,7 +11,9 @@
     },
     "loyalty": {
       "id": "aeroplan",
-      "name": "Aeroplan",
+      "names": {
+        "en": "Aeroplan"
+      },
       "currency": "Aeroplan points",
       "url": "https://www.aircanada.com/ca/en/aco/home/aeroplan.html"
     },
@@ -36,9 +38,11 @@
     },
     "loyalty": {
       "id": "phoenixmiles",
-      "name": "PhoenixMiles",
-      "zh": "凤凰知音",
-      "zhHant": "鳳凰知音",
+      "names": {
+        "en": "PhoenixMiles",
+        "zh-Hans": "凤凰知音",
+        "zh-Hant": "鳳凰知音"
+      },
       "currency": "Kilometers",
       "url": "https://ffp.airchina.com.cn/"
     },
@@ -91,7 +95,9 @@
     },
     "loyalty": {
       "id": "koru",
-      "name": "Koru",
+      "names": {
+        "en": "Koru"
+      },
       "currency": "Airpoints",
       "url": "https://www.airnewzealand.com/en-nz/koru"
     },
@@ -119,7 +125,9 @@
     },
     "loyalty": {
       "id": "airasia-rewards",
-      "name": "airasia rewards",
+      "names": {
+        "en": "airasia rewards"
+      },
       "currency": "airasia points",
       "url": "https://www.airasiarewards.com/"
     },
@@ -145,7 +153,9 @@
     },
     "loyalty": {
       "id": "atmos-rewards",
-      "name": "Atmos Rewards",
+      "names": {
+        "en": "Atmos Rewards"
+      },
       "currency": "Points",
       "url": "https://www.alaskaair.com/atmosrewards"
     },
@@ -170,7 +180,9 @@
     },
     "loyalty": {
       "id": "aadvantage",
-      "name": "AAdvantage",
+      "names": {
+        "en": "AAdvantage"
+      },
       "currency": "AAdvantage miles",
       "url": "https://www.aa.com/web/i18n/aadvantage/aadvantage-program.html"
     },
@@ -223,9 +235,11 @@
     },
     "loyalty": {
       "id": "cathay",
-      "name": "Cathay",
-      "zh": "国泰",
-      "zhHant": "國泰",
+      "names": {
+        "en": "Cathay",
+        "zh-Hans": "国泰",
+        "zh-Hant": "國泰"
+      },
       "currency": "Asia Miles",
       "url": "https://www.cathaypacific.com/cx/en_HK/membership.html"
     },
@@ -253,9 +267,11 @@
     },
     "loyalty": {
       "id": "dynasty-flyer",
-      "name": "Dynasty Flyer",
-      "zh": "华夏会员",
-      "zhHant": "華夏會員",
+      "names": {
+        "en": "Dynasty Flyer",
+        "zh-Hans": "华夏会员",
+        "zh-Hant": "華夏會員"
+      },
       "currency": "Miles",
       "url": "https://www.china-airlines.com/us/en/member/planning/introduction"
     },
@@ -281,9 +297,11 @@
     },
     "loyalty": {
       "id": "eastern-miles",
-      "name": "Eastern Miles",
-      "zh": "东方万里行",
-      "zhHant": "東方萬里行",
+      "names": {
+        "en": "Eastern Miles",
+        "zh-Hans": "东方万里行",
+        "zh-Hant": "東方萬里行"
+      },
       "currency": "Points",
       "url": "https://www.ceair.com/easternmiles/zh/index.html"
     },
@@ -306,9 +324,11 @@
     },
     "loyalty": {
       "id": "sky-pearl-club",
-      "name": "Sky Pearl Club",
-      "zh": "明珠俱乐部",
-      "zhHant": "明珠俱樂部",
+      "names": {
+        "en": "Sky Pearl Club",
+        "zh-Hans": "明珠俱乐部",
+        "zh-Hant": "明珠俱樂部"
+      },
       "currency": "Kilometers",
       "url": "https://skypearl.csair.com/skypearl/home.html"
     },
@@ -333,7 +353,9 @@
     },
     "loyalty": {
       "id": "skymiles",
-      "name": "SkyMiles",
+      "names": {
+        "en": "SkyMiles"
+      },
       "currency": "Miles",
       "url": "https://www.delta.com/myskymiles/overview"
     },
@@ -387,9 +409,11 @@
     },
     "loyalty": {
       "id": "infinity-mileagelands",
-      "name": "Infinity MileageLands",
-      "zh": "无限万哩游",
-      "zhHant": "無限萬哩遊",
+      "names": {
+        "en": "Infinity MileageLands",
+        "zh-Hans": "无限万哩游",
+        "zh-Hant": "無限萬哩遊"
+      },
       "currency": "Miles",
       "url": "https://www.evaair.com/en-global/infinity-mileagelands/about-infinity-mileagelands/"
     },
@@ -419,7 +443,9 @@
     },
     "loyalty": {
       "id": "finnair-plus",
-      "name": "Finnair Plus",
+      "names": {
+        "en": "Finnair Plus"
+      },
       "currency": "Avios",
       "url": "https://www.finnair.com/en/finnair-plus"
     },
@@ -447,9 +473,11 @@
     },
     "loyalty": {
       "id": "fortune-wings-club",
-      "name": "Fortune Wings Club",
-      "zh": "金鹏俱乐部",
-      "zhHant": "金鵬俱樂部",
+      "names": {
+        "en": "Fortune Wings Club",
+        "zh-Hans": "金鹏俱乐部",
+        "zh-Hant": "金鵬俱樂部"
+      },
       "currency": "Points",
       "url": "https://ffp.hnair.com/FFPClub/cn/home/index.html"
     },
@@ -473,9 +501,11 @@
     },
     "loyalty": {
       "id": "cathay",
-      "name": "Cathay",
-      "zh": "国泰",
-      "zhHant": "國泰",
+      "names": {
+        "en": "Cathay",
+        "zh-Hans": "国泰",
+        "zh-Hant": "國泰"
+      },
       "currency": "Asia Miles",
       "url": "https://www.cathaypacific.com/cx/en_HK/membership.html"
     },
@@ -494,9 +524,11 @@
     },
     "loyalty": {
       "id": "fortune-wings-club",
-      "name": "Fortune Wings Club",
-      "zh": "金鹏俱乐部",
-      "zhHant": "金鵬俱樂部",
+      "names": {
+        "en": "Fortune Wings Club",
+        "zh-Hans": "金鹏俱乐部",
+        "zh-Hant": "金鵬俱樂部"
+      },
       "currency": "Points",
       "url": "https://ffp.hnair.com/FFPClub/cn/home/index.html"
     },
@@ -622,7 +654,9 @@
     },
     "loyalty": {
       "id": "enrich",
-      "name": "Enrich",
+      "names": {
+        "en": "Enrich"
+      },
       "currency": "Enrich Points",
       "url": "https://enrich.malaysiaairlines.com/en/enrich.html"
     },
@@ -676,7 +710,9 @@
     },
     "loyalty": {
       "id": "qantas-frequent-flyer",
-      "name": "Qantas Frequent Flyer",
+      "names": {
+        "en": "Qantas Frequent Flyer"
+      },
       "currency": "Qantas Points",
       "url": "https://www.qantas.com/en-au/frequent-flyer"
     },
@@ -746,9 +782,11 @@
     },
     "loyalty": {
       "id": "phoenixmiles",
-      "name": "PhoenixMiles",
-      "zh": "凤凰知音",
-      "zhHant": "鳳凰知音",
+      "names": {
+        "en": "PhoenixMiles",
+        "zh-Hans": "凤凰知音",
+        "zh-Hant": "鳳凰知音"
+      },
       "currency": "Kilometers",
       "url": "https://ffp.airchina.com.cn/"
     },
@@ -774,7 +812,9 @@
     },
     "loyalty": {
       "id": "krisflyer",
-      "name": "KrisFlyer",
+      "names": {
+        "en": "KrisFlyer"
+      },
       "currency": "KrisFlyer miles",
       "url": "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/"
     },
@@ -801,7 +841,9 @@
     },
     "loyalty": {
       "id": "rapid-rewards",
-      "name": "Rapid Rewards",
+      "names": {
+        "en": "Rapid Rewards"
+      },
       "currency": "Points",
       "url": "https://www.southwest.com/rapid-rewards/"
     },
@@ -827,9 +869,11 @@
     },
     "loyalty": {
       "id": "springpass",
-      "name": "SpringPass",
-      "zh": "春秋绿翼会员",
-      "zhHant": "春秋綠翼會員",
+      "names": {
+        "en": "SpringPass",
+        "zh-Hans": "春秋绿翼会员",
+        "zh-Hant": "春秋綠翼會員"
+      },
       "currency": "Points",
       "url": "https://account.ch.com/en/springPass-management"
     },
@@ -856,9 +900,9 @@
     },
     "loyalty": {
       "id": "cosmile",
-      "name": "COSMILE",
-      "zh": "COSMILE",
-      "zhHant": "COSMILE",
+      "names": {
+        "en": "COSMILE"
+      },
       "currency": "Miles",
       "url": "https://www.starlux-airlines.com/en-US/cosmile/about-cosmile"
     },
@@ -913,9 +957,9 @@
     },
     "loyalty": {
       "id": "tigerclub",
-      "name": "tigerclub",
-      "zh": "tigerclub",
-      "zhHant": "tigerclub",
+      "names": {
+        "en": "tigerclub"
+      },
       "currency": "Points",
       "url": "https://www.tigerairtw.com/en/support/tigerclub"
     },
@@ -967,7 +1011,9 @@
     },
     "loyalty": {
       "id": "lotusmiles",
-      "name": "Lotusmiles",
+      "names": {
+        "en": "Lotusmiles"
+      },
       "currency": "Miles",
       "url": "https://www.vietnamairlines.com/hk/en/lotusmiles"
     },
@@ -1004,9 +1050,11 @@
     },
     "loyalty": {
       "id": "egret-miles",
-      "name": "Egret Miles",
-      "zh": "白鹭俱乐部",
-      "zhHant": "白鷺俱樂部",
+      "names": {
+        "en": "Egret Miles",
+        "zh-Hans": "白鹭俱乐部",
+        "zh-Hant": "白鷺俱樂部"
+      },
       "currency": "Points",
       "url": "https://ffp.xiamenair.com/en-US/"
     },

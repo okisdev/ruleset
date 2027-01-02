@@ -1,7 +1,9 @@
 {
-  "name": "RwandAir",
-  "zh": "卢旺达航空",
-  "zhHant": "盧旺達航空",
+  "names": {
+    "en": "RwandAir",
+    "zh-Hans": "卢旺达航空",
+    "zh-Hant": "盧旺達航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "卢旺达的航空公司",

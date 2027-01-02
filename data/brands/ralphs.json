@@ -1,7 +1,7 @@
 {
-  "name": "Ralphs",
-  "zh": "Ralphs",
-  "zhHant": "Ralphs",
+  "names": {
+    "en": "Ralphs"
+  },
   "owner": "kroger",
   "category": "shopping",
   "type": "supermarket",

@@ -1,7 +1,9 @@
 {
-  "name": "IT Home",
-  "zh": "IT 之家",
-  "zhHant": "IT 之家",
+  "names": {
+    "en": "IT Home",
+    "zh-Hans": "IT 之家",
+    "zh-Hant": "IT 之家"
+  },
   "category": "news",
   "type": "news",
   "about": "科技新闻",

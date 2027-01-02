@@ -1,7 +1,7 @@
 {
-  "name": "Mullvad",
-  "zh": "Mullvad",
-  "zhHant": "Mullvad",
+  "names": {
+    "en": "Mullvad"
+  },
   "category": "productivity",
   "type": "software",
   "about": "网络加密",

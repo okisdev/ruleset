@@ -1,7 +1,9 @@
 {
-  "name": "CITIC Securities",
-  "zh": "中信证券",
-  "zhHant": "中信證券",
+  "names": {
+    "en": "CITIC Securities",
+    "zh-Hans": "中信证券",
+    "zh-Hant": "中信證券"
+  },
   "owner": "citic",
   "category": "finance",
   "type": "broker",

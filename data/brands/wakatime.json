@@ -1,7 +1,7 @@
 {
-  "name": "WakaTime",
-  "zh": "WakaTime",
-  "zhHant": "WakaTime",
+  "names": {
+    "en": "WakaTime"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

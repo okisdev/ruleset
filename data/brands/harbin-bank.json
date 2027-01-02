@@ -1,7 +1,9 @@
 {
-  "name": "Harbin Bank",
-  "zh": "哈尔滨银行",
-  "zhHant": "哈爾濱銀行",
+  "names": {
+    "en": "Harbin Bank",
+    "zh-Hans": "哈尔滨银行",
+    "zh-Hant": "哈爾濱銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

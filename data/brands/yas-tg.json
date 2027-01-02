@@ -1,7 +1,9 @@
 {
-  "name": "Yas Togo",
-  "zh": "Yas 多哥",
-  "zhHant": "Yas 多哥",
+  "names": {
+    "en": "Yas Togo",
+    "zh-Hans": "Yas 多哥",
+    "zh-Hant": "Yas 多哥"
+  },
   "owner": "axian",
   "category": "lifestyle",
   "type": "telecom",

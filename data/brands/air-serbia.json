@@ -1,7 +1,9 @@
 {
-  "name": "Air Serbia",
-  "zh": "塞尔维亚航空",
-  "zhHant": "塞爾維亞航空",
+  "names": {
+    "en": "Air Serbia",
+    "zh-Hans": "塞尔维亚航空",
+    "zh-Hant": "塞爾維亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "塞尔维亚的航空公司",

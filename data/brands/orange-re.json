@@ -1,7 +1,9 @@
 {
-  "name": "Orange Réunion",
-  "zh": "Orange 留尼汪",
-  "zhHant": "Orange 留尼旺",
+  "names": {
+    "en": "Orange Réunion",
+    "zh-Hans": "Orange 留尼汪",
+    "zh-Hant": "Orange 留尼旺"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

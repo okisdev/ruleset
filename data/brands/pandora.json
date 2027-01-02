@@ -1,7 +1,9 @@
 {
-  "name": "Pandora",
-  "zh": "潘多拉",
-  "zhHant": "潘多拉",
+  "names": {
+    "en": "Pandora",
+    "zh-Hans": "潘多拉",
+    "zh-Hant": "潘多拉"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "丹麦的饰品",

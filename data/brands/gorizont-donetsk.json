@@ -1,7 +1,7 @@
 {
-  "name": "Gorizont Donetsk",
-  "zh": "Gorizont Donetsk",
-  "zhHant": "Gorizont Donetsk",
+  "names": {
+    "en": "Gorizont Donetsk"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

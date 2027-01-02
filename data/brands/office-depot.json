@@ -1,7 +1,9 @@
 {
-  "name": "Office Depot",
-  "zh": "欧迪办公",
-  "zhHant": "歐迪辦公",
+  "names": {
+    "en": "Office Depot",
+    "zh-Hans": "欧迪办公",
+    "zh-Hant": "歐迪辦公"
+  },
   "category": "shopping",
   "type": "books",
   "about": "美国的办公用品",

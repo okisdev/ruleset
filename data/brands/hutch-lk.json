@@ -1,7 +1,9 @@
 {
-  "name": "Hutch Sri Lanka",
-  "zh": "Hutch 斯里兰卡",
-  "zhHant": "Hutch 斯里蘭卡",
+  "names": {
+    "en": "Hutch Sri Lanka",
+    "zh-Hans": "Hutch 斯里兰卡",
+    "zh-Hant": "Hutch 斯里蘭卡"
+  },
   "owner": "ck-hutchison",
   "category": "lifestyle",
   "type": "telecom",

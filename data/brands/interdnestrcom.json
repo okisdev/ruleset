@@ -1,7 +1,7 @@
 {
-  "name": "Interdnestrcom",
-  "zh": "Interdnestrcom",
-  "zhHant": "Interdnestrcom",
+  "names": {
+    "en": "Interdnestrcom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "摩尔多瓦的运营商",

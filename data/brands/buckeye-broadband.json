@@ -1,7 +1,7 @@
 {
-  "name": "Buckeye Broadband",
-  "zh": "Buckeye Broadband",
-  "zhHant": "Buckeye Broadband",
+  "names": {
+    "en": "Buckeye Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

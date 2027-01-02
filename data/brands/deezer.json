@@ -1,7 +1,7 @@
 {
-  "name": "Deezer",
-  "zh": "Deezer",
-  "zhHant": "Deezer",
+  "names": {
+    "en": "Deezer"
+  },
   "category": "music",
   "type": "streaming",
   "about": "音乐",

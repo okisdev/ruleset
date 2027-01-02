@@ -1,7 +1,7 @@
 {
-  "name": "Instapaper",
-  "zh": "Instapaper",
-  "zhHant": "Instapaper",
+  "names": {
+    "en": "Instapaper"
+  },
   "category": "news",
   "type": "news",
   "about": "稍后阅读",

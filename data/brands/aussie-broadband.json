@@ -1,7 +1,7 @@
 {
-  "name": "Aussie Broadband",
-  "zh": "Aussie Broadband",
-  "zhHant": "Aussie Broadband",
+  "names": {
+    "en": "Aussie Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

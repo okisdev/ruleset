@@ -1,7 +1,7 @@
 {
-  "name": "ISP Broadcast",
-  "zh": "ISP Broadcast",
-  "zhHant": "ISP Broadcast",
+  "names": {
+    "en": "ISP Broadcast"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "科索沃的宽带",

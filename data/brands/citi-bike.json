@@ -1,7 +1,7 @@
 {
-  "name": "Citi Bike",
-  "zh": "Citi Bike",
-  "zhHant": "Citi Bike",
+  "names": {
+    "en": "Citi Bike"
+  },
   "owner": "lyft",
   "category": "lifestyle",
   "type": "bike-sharing",

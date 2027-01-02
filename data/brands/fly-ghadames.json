@@ -1,7 +1,7 @@
 {
-  "name": "Fly Ghadames",
-  "zh": "Fly Ghadames",
-  "zhHant": "Fly Ghadames",
+  "names": {
+    "en": "Fly Ghadames"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "利比亚的航空公司"

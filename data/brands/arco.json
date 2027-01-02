@@ -1,7 +1,7 @@
 {
-  "name": "ARCO",
-  "zh": "ARCO",
-  "zhHant": "ARCO",
+  "names": {
+    "en": "ARCO"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "西岸的加油站",

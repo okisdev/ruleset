@@ -1,7 +1,9 @@
 {
-  "name": "Caribou Coffee",
-  "zh": "驯鹿咖啡",
-  "zhHant": "馴鹿咖啡",
+  "names": {
+    "en": "Caribou Coffee",
+    "zh-Hans": "驯鹿咖啡",
+    "zh-Hant": "馴鹿咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "咖啡",

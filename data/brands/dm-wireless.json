@@ -1,7 +1,7 @@
 {
-  "name": "DM Wireless",
-  "zh": "DM Wireless",
-  "zhHant": "DM Wireless",
+  "names": {
+    "en": "DM Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波多黎各的宽带",

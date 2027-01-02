@@ -1,7 +1,7 @@
 {
-  "name": "Ryan Air Services",
-  "zh": "Ryan Air Services",
-  "zhHant": "Ryan Air Services",
+  "names": {
+    "en": "Ryan Air Services"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

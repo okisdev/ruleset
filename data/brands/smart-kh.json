@@ -1,7 +1,9 @@
 {
-  "name": "Smart Cambodia",
-  "zh": "Smart 柬埔寨",
-  "zhHant": "Smart 柬埔寨",
+  "names": {
+    "en": "Smart Cambodia",
+    "zh-Hans": "Smart 柬埔寨",
+    "zh-Hant": "Smart 柬埔寨"
+  },
   "owner": "axiata",
   "category": "lifestyle",
   "type": "telecom",

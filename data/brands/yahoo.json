@@ -1,7 +1,9 @@
 {
-  "name": "Yahoo",
-  "zh": "雅虎",
-  "zhHant": "雅虎",
+  "names": {
+    "en": "Yahoo",
+    "zh-Hans": "雅虎",
+    "zh-Hant": "雅虎"
+  },
   "category": "news",
   "type": "news",
   "about": "门户",

@@ -1,7 +1,7 @@
 {
-  "name": "Travelodge by Wyndham",
-  "zh": "Travelodge by Wyndham",
-  "zhHant": "Travelodge by Wyndham",
+  "names": {
+    "en": "Travelodge by Wyndham"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

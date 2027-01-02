@@ -1,7 +1,9 @@
 {
-  "name": "Anytime Fitness",
-  "zh": "即健身",
-  "zhHant": "即健身",
+  "names": {
+    "en": "Anytime Fitness",
+    "zh-Hans": "即健身",
+    "zh-Hant": "即健身"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "健身房",

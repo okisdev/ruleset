@@ -1,7 +1,7 @@
 {
-  "name": "Wawa",
-  "zh": "Wawa",
-  "zhHant": "Wawa",
+  "names": {
+    "en": "Wawa"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "东部的便利店和加油站",

@@ -1,7 +1,7 @@
 {
-  "name": "Landmark Theatres",
-  "zh": "Landmark Theatres",
-  "zhHant": "Landmark Theatres",
+  "names": {
+    "en": "Landmark Theatres"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "美国的影院",

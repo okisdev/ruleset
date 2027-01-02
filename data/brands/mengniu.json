@@ -1,7 +1,9 @@
 {
-  "name": "Mengniu",
-  "zh": "蒙牛",
-  "zhHant": "蒙牛",
+  "names": {
+    "en": "Mengniu",
+    "zh-Hans": "蒙牛",
+    "zh-Hant": "蒙牛"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "乳品",

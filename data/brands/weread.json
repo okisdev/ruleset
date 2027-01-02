@@ -1,7 +1,9 @@
 {
-  "name": "WeRead",
-  "zh": "微信读书",
-  "zhHant": "微信讀書",
+  "names": {
+    "en": "WeRead",
+    "zh-Hans": "微信读书",
+    "zh-Hant": "微信讀書"
+  },
   "owner": "tencent",
   "category": "shopping",
   "type": "books",

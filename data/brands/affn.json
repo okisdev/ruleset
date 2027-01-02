@@ -1,7 +1,7 @@
 {
-  "name": "AFFN",
-  "zh": "AFFN",
-  "zhHant": "AFFN",
+  "names": {
+    "en": "AFFN"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

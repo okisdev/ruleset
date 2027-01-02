@@ -1,7 +1,7 @@
 {
-  "name": "Toast",
-  "zh": "Toast",
-  "zhHant": "Toast",
+  "names": {
+    "en": "Toast"
+  },
   "category": "finance",
   "type": "payment",
   "about": "美国的餐厅收款系统",

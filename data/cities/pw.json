@@ -1,4 +1,4 @@
 {
-  "koror": {"name":"Koror","zh":"科罗尔","zhHant":"科羅爾","subdivision":"150","position":[134.4695,7.3452],"timezone":"Pacific/Palau","population":11000,"wikidata":"Q527748"},
-  "melekeok": {"name":"Melekeok","zh":"梅莱凯奥克","zhHant":"梅萊凱奧克","subdivision":"226","position":[134.6265,7.4874],"timezone":"Pacific/Palau","population":7000,"wikidata":"Q154002"}
+  "koror": {"names":{"en":"Koror","zh-Hans":"科罗尔","zh-Hant":"科羅爾"},"subdivision":"150","position":[134.4695,7.3452],"timezone":"Pacific/Palau","population":11000,"wikidata":"Q527748"},
+  "melekeok": {"names":{"en":"Melekeok","zh-Hans":"梅莱凯奥克","zh-Hant":"梅萊凱奧克"},"subdivision":"226","position":[134.6265,7.4874],"timezone":"Pacific/Palau","population":7000,"wikidata":"Q154002"}
 }

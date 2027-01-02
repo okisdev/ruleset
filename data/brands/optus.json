@@ -1,7 +1,7 @@
 {
-  "name": "Optus",
-  "zh": "Optus",
-  "zhHant": "Optus",
+  "names": {
+    "en": "Optus"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的运营商",

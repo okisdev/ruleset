@@ -1,7 +1,9 @@
 {
-  "name": "The Unbound Collection",
-  "zh": "凯悦臻选酒店",
-  "zhHant": "凱悅臻選酒店",
+  "names": {
+    "en": "The Unbound Collection",
+    "zh-Hans": "凯悦臻选酒店",
+    "zh-Hant": "凱悅臻選酒店"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

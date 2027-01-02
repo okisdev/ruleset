@@ -1,7 +1,7 @@
 {
-  "name": "Air Transport International",
-  "zh": "Air Transport International",
-  "zhHant": "Air Transport International",
+  "names": {
+    "en": "Air Transport International"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

@@ -56,8 +56,10 @@ traditional = OpenCC("s2hk").convert
 def named(name, chinese):
     if not name:
         raise ValueError("Missing area name")
-    zh = simplify(chinese) if chinese else name
-    return {"name": name, "zh": zh, "zhHant": traditional(zh)}
+    if not chinese:
+        return {"names": {"en": name}}
+    zh = simplify(chinese)
+    return {"names": {"en": name, "zh-Hans": zh, "zh-Hant": traditional(zh)}}
 
 
 def regions():

@@ -1,7 +1,7 @@
 {
-  "name": "Air Anka",
-  "zh": "Air Anka",
-  "zhHant": "Air Anka",
+  "names": {
+    "en": "Air Anka"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "土耳其的航空公司",

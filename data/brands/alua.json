@@ -1,7 +1,7 @@
 {
-  "name": "Alua Hotels & Resorts",
-  "zh": "Alua Hotels & Resorts",
-  "zhHant": "Alua Hotels & Resorts",
+  "names": {
+    "en": "Alua Hotels & Resorts"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

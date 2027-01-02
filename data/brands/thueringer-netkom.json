@@ -1,7 +1,7 @@
 {
-  "name": "Thüringer Netkom",
-  "zh": "Thüringer Netkom",
-  "zhHant": "Thüringer Netkom",
+  "names": {
+    "en": "Thüringer Netkom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的宽带",

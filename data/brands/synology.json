@@ -1,7 +1,9 @@
 {
-  "name": "Synology",
-  "zh": "群晖",
-  "zhHant": "群暉",
+  "names": {
+    "en": "Synology",
+    "zh-Hans": "群晖",
+    "zh-Hant": "群暉"
+  },
   "category": "storage",
   "type": "electronics",
   "domains": [

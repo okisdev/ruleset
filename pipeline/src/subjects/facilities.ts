@@ -1,5 +1,5 @@
 import { isDate, isId, isList, isTravelUrl, isText, nameError, validation } from '../directory/validation.ts';
-import type { Names } from '../formats.ts';
+import type { Named } from '../formats.ts';
 import { terminal } from './flights.ts';
 
 const kinds = [
@@ -15,7 +15,7 @@ const kinds = [
 ] as const;
 const sides = ['airside', 'landside', 'both'] as const;
 
-export interface Facility extends Names {
+export interface Facility extends Named {
   id: string;
   airport: string;
   terminal?: string;
@@ -32,9 +32,7 @@ export interface Facility extends Names {
 
 const fields = [
   'id',
-  'name',
-  'zh',
-  'zhHant',
+  'names',
   'airport',
   'terminal',
   'kind',

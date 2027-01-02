@@ -1,7 +1,7 @@
 {
-  "name": "Budget",
-  "zh": "Budget",
-  "zhHant": "Budget",
+  "names": {
+    "en": "Budget"
+  },
   "owner": "avis-budget",
   "category": "lifestyle",
   "type": "car-rental",

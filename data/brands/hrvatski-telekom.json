@@ -1,7 +1,7 @@
 {
-  "name": "Hrvatski Telekom",
-  "zh": "Hrvatski Telekom",
-  "zhHant": "Hrvatski Telekom",
+  "names": {
+    "en": "Hrvatski Telekom"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

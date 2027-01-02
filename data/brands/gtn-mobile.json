@@ -1,7 +1,7 @@
 {
-  "name": "GTN Mobile",
-  "zh": "GTN Mobile",
-  "zhHant": "GTN Mobile",
+  "names": {
+    "en": "GTN Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

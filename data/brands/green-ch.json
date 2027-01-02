@@ -1,7 +1,9 @@
 {
-  "name": "Green Switzerland",
-  "zh": "Green 瑞士",
-  "zhHant": "Green 瑞士",
+  "names": {
+    "en": "Green Switzerland",
+    "zh-Hans": "Green 瑞士",
+    "zh-Hant": "Green 瑞士"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Everyday Mobile",
-  "zh": "Everyday Mobile",
-  "zhHant": "Everyday Mobile",
+  "names": {
+    "en": "Everyday Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

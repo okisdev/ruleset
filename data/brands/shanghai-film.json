@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Film",
-  "zh": "上海影城",
-  "zhHant": "上海影城",
+  "names": {
+    "en": "Shanghai Film",
+    "zh-Hans": "上海影城",
+    "zh-Hant": "上海影城"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "影院",

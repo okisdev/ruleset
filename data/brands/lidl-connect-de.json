@@ -1,7 +1,9 @@
 {
-  "name": "Lidl Connect Germany",
-  "zh": "Lidl Connect 德国",
-  "zhHant": "Lidl Connect 德國",
+  "names": {
+    "en": "Lidl Connect Germany",
+    "zh-Hans": "Lidl Connect 德国",
+    "zh-Hant": "Lidl Connect 德國"
+  },
   "owner": "schwarz-group",
   "category": "lifestyle",
   "type": "telecom",

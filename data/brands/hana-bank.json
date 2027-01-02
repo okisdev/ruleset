@@ -1,7 +1,9 @@
 {
-  "name": "Hana Bank",
-  "zh": "韩亚银行",
-  "zhHant": "韓亞銀行",
+  "names": {
+    "en": "Hana Bank",
+    "zh-Hans": "韩亚银行",
+    "zh-Hant": "韓亞銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "韩国的银行",

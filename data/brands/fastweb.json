@@ -1,7 +1,7 @@
 {
-  "name": "Fastweb",
-  "zh": "Fastweb",
-  "zhHant": "Fastweb",
+  "names": {
+    "en": "Fastweb"
+  },
   "owner": "swisscom-group",
   "category": "lifestyle",
   "type": "telecom",

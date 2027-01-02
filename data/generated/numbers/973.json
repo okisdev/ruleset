@@ -1,11 +1,11 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Telecommunications Regulatory Authority"},
-    {"name":"Royal Court"},
-    {"name":"Batelco"},
-    {"name":"STC"},
-    {"name":"zain BH"}
+    {"names":{"en":"Telecommunications Regulatory Authority"}},
+    {"names":{"en":"Royal Court"}},
+    {"names":{"en":"Batelco"}},
+    {"names":{"en":"STC"}},
+    {"names":{"en":"zain BH"}}
   ],
   "prefixes": {
     "97330": [null,0],

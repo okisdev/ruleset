@@ -1,7 +1,7 @@
 {
-  "name": "IENTC Telecom",
-  "zh": "IENTC Telecom",
-  "zhHant": "IENTC Telecom",
+  "names": {
+    "en": "IENTC Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的虚拟运营商",

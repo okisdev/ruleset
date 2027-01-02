@@ -1,7 +1,9 @@
 {
-  "name": "BP",
-  "zh": "英国石油",
-  "zhHant": "英國石油",
+  "names": {
+    "en": "BP",
+    "zh-Hans": "英国石油",
+    "zh-Hant": "英國石油"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

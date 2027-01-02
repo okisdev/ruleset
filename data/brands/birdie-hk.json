@@ -1,7 +1,9 @@
 {
-  "name": "Birdie",
-  "zh": "自由鸟",
-  "zhHant": "自由鳥",
+  "names": {
+    "en": "Birdie",
+    "zh-Hans": "自由鸟",
+    "zh-Hant": "自由鳥"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

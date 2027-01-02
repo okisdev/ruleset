@@ -1,7 +1,7 @@
 {
-  "name": "Philips Hue",
-  "zh": "Philips Hue",
-  "zhHant": "Philips Hue",
+  "names": {
+    "en": "Philips Hue"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "智能灯",

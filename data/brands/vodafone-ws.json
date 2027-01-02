@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Samoa",
-  "zh": "Vodafone 萨摩亚",
-  "zhHant": "Vodafone 薩摩亞",
+  "names": {
+    "en": "Vodafone Samoa",
+    "zh-Hans": "Vodafone 萨摩亚",
+    "zh-Hant": "Vodafone 薩摩亞"
+  },
   "owner": "ath",
   "category": "lifestyle",
   "type": "telecom",

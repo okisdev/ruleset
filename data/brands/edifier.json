@@ -1,7 +1,9 @@
 {
-  "name": "Edifier",
-  "zh": "漫步者",
-  "zhHant": "漫步者",
+  "names": {
+    "en": "Edifier",
+    "zh-Hans": "漫步者",
+    "zh-Hant": "漫步者"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "音箱",

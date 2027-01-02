@@ -1,7 +1,7 @@
 {
-  "name": "Round1",
-  "zh": "Round1",
-  "zhHant": "Round1",
+  "names": {
+    "en": "Round1"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "保龄球与街机",

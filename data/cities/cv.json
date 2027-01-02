@@ -1,8 +1,8 @@
 {
-  "boa-vista-island": {"name":"Boa Vista Island","zh":"博阿维斯塔岛","zhHant":"博阿維斯塔島","subdivision":"BV","position":[-22.9171,16.176],"timezone":"Atlantic/Cape_Verde","wikidata":"Q2721025"},
-  "maio-island": {"name":"Maio Island","zh":"马尤岛","zhHant":"馬尤島","subdivision":"MA","position":[-23.22,15.14],"timezone":"Atlantic/Cape_Verde","wikidata":"Q2551133"},
-  "mindelo": {"name":"Mindelo","zh":"明德卢","zhHant":"明德盧","subdivision":"SV","position":[-25,16.8838],"timezone":"Atlantic/Cape_Verde","population":71000,"wikidata":"Q495547"},
-  "praia": {"name":"Praia","zh":"普拉亚","zhHant":"普拉亞","subdivision":"PR","position":[-23.5167,14.9167],"timezone":"Atlantic/Cape_Verde","population":110000,"wikidata":"Q3751"},
-  "sal": {"name":"Sal","zh":"萨尔岛","zhHant":"薩爾島","subdivision":"SL","position":[-22.9361,16.7372],"timezone":"Atlantic/Cape_Verde","wikidata":"Q111989"},
-  "sao-filipe": {"name":"São Filipe","zh":"圣菲利佩","zhHant":"聖菲利佩","subdivision":"SF","position":[-24.4955,14.8966],"timezone":"Atlantic/Cape_Verde","wikidata":"Q13957085"}
+  "boa-vista-island": {"names":{"en":"Boa Vista Island","zh-Hans":"博阿维斯塔岛","zh-Hant":"博阿維斯塔島"},"subdivision":"BV","position":[-22.9171,16.176],"timezone":"Atlantic/Cape_Verde","wikidata":"Q2721025"},
+  "maio-island": {"names":{"en":"Maio Island","zh-Hans":"马尤岛","zh-Hant":"馬尤島"},"subdivision":"MA","position":[-23.22,15.14],"timezone":"Atlantic/Cape_Verde","wikidata":"Q2551133"},
+  "mindelo": {"names":{"en":"Mindelo","zh-Hans":"明德卢","zh-Hant":"明德盧"},"subdivision":"SV","position":[-25,16.8838],"timezone":"Atlantic/Cape_Verde","population":71000,"wikidata":"Q495547"},
+  "praia": {"names":{"en":"Praia","zh-Hans":"普拉亚","zh-Hant":"普拉亞"},"subdivision":"PR","position":[-23.5167,14.9167],"timezone":"Atlantic/Cape_Verde","population":110000,"wikidata":"Q3751"},
+  "sal": {"names":{"en":"Sal","zh-Hans":"萨尔岛","zh-Hant":"薩爾島"},"subdivision":"SL","position":[-22.9361,16.7372],"timezone":"Atlantic/Cape_Verde","wikidata":"Q111989"},
+  "sao-filipe": {"names":{"en":"São Filipe","zh-Hans":"圣菲利佩","zh-Hant":"聖菲利佩"},"subdivision":"SF","position":[-24.4955,14.8966],"timezone":"Atlantic/Cape_Verde","wikidata":"Q13957085"}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Giesecke+Devrient",
-  "zh": "捷德",
-  "zhHant": "捷德",
+  "names": {
+    "en": "Giesecke+Devrient",
+    "zh-Hans": "捷德",
+    "zh-Hant": "捷德"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

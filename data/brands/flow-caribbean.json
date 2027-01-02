@@ -1,7 +1,7 @@
 {
-  "name": "Flow",
-  "zh": "Flow",
-  "zhHant": "Flow",
+  "names": {
+    "en": "Flow"
+  },
   "owner": "liberty-latin-america",
   "category": "lifestyle",
   "type": "telecom",

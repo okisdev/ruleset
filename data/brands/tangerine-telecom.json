@@ -1,7 +1,7 @@
 {
-  "name": "Tangerine Telecom",
-  "zh": "Tangerine Telecom",
-  "zhHant": "Tangerine Telecom",
+  "names": {
+    "en": "Tangerine Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

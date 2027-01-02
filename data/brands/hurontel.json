@@ -1,7 +1,7 @@
 {
-  "name": "HuronTel",
-  "zh": "HuronTel",
-  "zhHant": "HuronTel",
+  "names": {
+    "en": "HuronTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

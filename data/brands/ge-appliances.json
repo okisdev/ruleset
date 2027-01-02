@@ -1,7 +1,9 @@
 {
-  "name": "GE Appliances",
-  "zh": "GE 家电",
-  "zhHant": "GE 家電",
+  "names": {
+    "en": "GE Appliances",
+    "zh-Hans": "GE 家电",
+    "zh-Hant": "GE 家電"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "海尔旗下的美国家电",

@@ -1,7 +1,7 @@
 {
-  "name": "Roto-Rooter",
-  "zh": "Roto-Rooter",
-  "zhHant": "Roto-Rooter",
+  "names": {
+    "en": "Roto-Rooter"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "美国的管道疏通",

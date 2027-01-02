@@ -1,7 +1,9 @@
 {
-  "name": "QMobile Kazakhstan",
-  "zh": "QMobile 哈萨克斯坦",
-  "zhHant": "QMobile 哈薩克",
+  "names": {
+    "en": "QMobile Kazakhstan",
+    "zh-Hans": "QMobile 哈萨克斯坦",
+    "zh-Hant": "QMobile 哈薩克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哈萨克斯坦的宽带",

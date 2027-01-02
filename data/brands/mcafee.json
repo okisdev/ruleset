@@ -1,7 +1,9 @@
 {
-  "name": "McAfee",
-  "zh": "迈克菲",
-  "zhHant": "邁克菲",
+  "names": {
+    "en": "McAfee",
+    "zh-Hans": "迈克菲",
+    "zh-Hant": "邁克菲"
+  },
   "category": "productivity",
   "type": "software",
   "about": "杀毒",

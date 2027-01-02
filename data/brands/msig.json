@@ -1,7 +1,9 @@
 {
-  "name": "MSIG",
-  "zh": "三井住友保险",
-  "zhHant": "三井住友保險",
+  "names": {
+    "en": "MSIG",
+    "zh-Hans": "三井住友保险",
+    "zh-Hant": "三井住友保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "旅行险与汽车险",

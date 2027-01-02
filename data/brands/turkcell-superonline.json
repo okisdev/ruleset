@@ -1,7 +1,7 @@
 {
-  "name": "Turkcell Superonline",
-  "zh": "Turkcell Superonline",
-  "zhHant": "Turkcell Superonline",
+  "names": {
+    "en": "Turkcell Superonline"
+  },
   "owner": "turkcell",
   "category": "lifestyle",
   "type": "telecom",

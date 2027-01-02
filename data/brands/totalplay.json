@@ -1,7 +1,7 @@
 {
-  "name": "Totalplay",
-  "zh": "Totalplay",
-  "zhHant": "Totalplay",
+  "names": {
+    "en": "Totalplay"
+  },
   "owner": "grupo-salinas",
   "category": "lifestyle",
   "type": "telecom",

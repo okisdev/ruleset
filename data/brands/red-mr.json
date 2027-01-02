@@ -1,7 +1,7 @@
 {
-  "name": "Red MR",
-  "zh": "Red MR",
-  "zhHant": "Red MR",
+  "names": {
+    "en": "Red MR"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "香港的 KTV",

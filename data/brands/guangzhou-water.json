@@ -1,7 +1,9 @@
 {
-  "name": "Guangzhou Water",
-  "zh": "广州自来水",
-  "zhHant": "廣州自來水",
+  "names": {
+    "en": "Guangzhou Water",
+    "zh-Hans": "广州自来水",
+    "zh-Hant": "廣州自來水"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "广州的水务",

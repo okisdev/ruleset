@@ -1,7 +1,7 @@
 {
-  "name": "RentCafe",
-  "zh": "RentCafe",
-  "zhHant": "RentCafe",
+  "names": {
+    "en": "RentCafe"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "美国的交租平台",

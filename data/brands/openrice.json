@@ -1,7 +1,9 @@
 {
-  "name": "OpenRice",
-  "zh": "开饭喇",
-  "zhHant": "開飯喇",
+  "names": {
+    "en": "OpenRice",
+    "zh-Hans": "开饭喇",
+    "zh-Hant": "開飯喇"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "香港的餐厅点评",

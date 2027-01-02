@@ -1,7 +1,9 @@
 {
-  "name": "Scoot",
-  "zh": "酷航",
-  "zhHant": "酷航",
+  "names": {
+    "en": "Scoot",
+    "zh-Hans": "酷航",
+    "zh-Hant": "酷航"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "新加坡的廉价航空",

@@ -1,7 +1,9 @@
 {
-  "name": "New White Deer",
-  "zh": "新白鹿",
-  "zhHant": "新白鹿",
+  "names": {
+    "en": "New White Deer",
+    "zh-Hans": "新白鹿",
+    "zh-Hant": "新白鹿"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "杭帮菜",

@@ -1,7 +1,7 @@
 {
-  "name": "Hotwire",
-  "zh": "Hotwire",
-  "zhHant": "Hotwire",
+  "names": {
+    "en": "Hotwire"
+  },
   "owner": "expedia-group",
   "category": "lifestyle",
   "type": "travel",

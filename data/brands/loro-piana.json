@@ -1,7 +1,9 @@
 {
-  "name": "Loro Piana",
-  "zh": "诺悠翩雅",
-  "zhHant": "諾悠翩雅",
+  "names": {
+    "en": "Loro Piana",
+    "zh-Hans": "诺悠翩雅",
+    "zh-Hant": "諾悠翩雅"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

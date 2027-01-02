@@ -1,7 +1,7 @@
 {
-  "name": "Fly.io",
-  "zh": "Fly.io",
-  "zhHant": "Fly.io",
+  "names": {
+    "en": "Fly.io"
+  },
   "category": "cloud",
   "type": "software",
   "about": "应用托管",

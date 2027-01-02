@@ -1,7 +1,9 @@
 {
-  "name": "Jenny Internet Zambia",
-  "zh": "Jenny Internet 赞比亚",
-  "zhHant": "Jenny Internet 贊比亞",
+  "names": {
+    "en": "Jenny Internet Zambia",
+    "zh-Hans": "Jenny Internet 赞比亚",
+    "zh-Hant": "Jenny Internet 贊比亞"
+  },
   "owner": "jenny-internet",
   "category": "lifestyle",
   "type": "telecom",

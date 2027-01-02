@@ -1,7 +1,9 @@
 {
-  "name": "Youdao",
-  "zh": "有道",
-  "zhHant": "有道",
+  "names": {
+    "en": "Youdao",
+    "zh-Hans": "有道",
+    "zh-Hant": "有道"
+  },
   "owner": "netease",
   "category": "productivity",
   "type": "education",

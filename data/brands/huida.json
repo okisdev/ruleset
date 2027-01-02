@@ -1,7 +1,9 @@
 {
-  "name": "Huida",
-  "zh": "惠达卫浴",
-  "zhHant": "惠達衞浴",
+  "names": {
+    "en": "Huida",
+    "zh-Hans": "惠达卫浴",
+    "zh-Hant": "惠達衞浴"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

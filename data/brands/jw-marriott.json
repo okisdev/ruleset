@@ -1,7 +1,9 @@
 {
-  "name": "JW Marriott",
-  "zh": "JW 万豪酒店",
-  "zhHant": "JW 萬豪酒店",
+  "names": {
+    "en": "JW Marriott",
+    "zh-Hans": "JW 万豪酒店",
+    "zh-Hant": "JW 萬豪酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

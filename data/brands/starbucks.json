@@ -1,7 +1,9 @@
 {
-  "name": "Starbucks",
-  "zh": "星巴克",
-  "zhHant": "星巴克",
+  "names": {
+    "en": "Starbucks",
+    "zh-Hans": "星巴克",
+    "zh-Hant": "星巴克"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "连锁咖啡",

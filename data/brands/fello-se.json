@@ -1,7 +1,7 @@
 {
-  "name": "Fello",
-  "zh": "Fello",
-  "zhHant": "Fello",
+  "names": {
+    "en": "Fello"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

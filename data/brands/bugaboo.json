@@ -1,7 +1,9 @@
 {
-  "name": "Bugaboo",
-  "zh": "博格步",
-  "zhHant": "博格步",
+  "names": {
+    "en": "Bugaboo",
+    "zh-Hans": "博格步",
+    "zh-Hant": "博格步"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "婴儿车",

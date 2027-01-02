@@ -1,7 +1,7 @@
 {
-  "name": "Primo",
-  "zh": "Primo",
-  "zhHant": "Primo",
+  "names": {
+    "en": "Primo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的虚拟运营商",

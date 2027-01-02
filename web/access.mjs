@@ -65,14 +65,12 @@ async function extract(code, box) {
 
 function point(node, kind, names, ref) {
   const { id, lon, lat, tags } = node;
-  const [name, zh, zhHant] = names;
+  const [english, simplified, traditional] = names;
   return {
     id: 'osm-' + id,
+    names: { en: english, 'zh-Hans': simplified, 'zh-Hant': traditional },
     position: [lon, lat],
     kind,
-    name,
-    zh,
-    zhHant,
     ref,
     level: tags.level,
     source: 'https://www.openstreetmap.org/node/' + id,
@@ -92,13 +90,13 @@ function hkStation(point, exits) {
   if (!point.ref) return;
   const [x, y] = point.position;
   const close = exits.filter(
-    ([, ref, [lng, lat]]) => ref === point.ref && Math.hypot((lng - x) * 103000, (lat - y) * 111000) < 14,
+    ({ ref, position: [lng, lat] }) => ref === point.ref && Math.hypot((lng - x) * 103000, (lat - y) * 111000) < 14,
   );
-  if (close.length === 1) return close[0][0];
+  if (close.length === 1) return close[0].place;
 }
 function entrances(region, rows) {
   const exits =
-    region === 'hk' ? JSON.parse(readFileSync(join(root, 'dist/latest/catalog/transit/hk/exits.json'), 'utf8')) : [];
+    region === 'hk' ? JSON.parse(readFileSync(join(root, 'dist/latest/catalog/transport/hk-transit/exits.json'), 'utf8')) : [];
   const { stations } = JSON.parse(readFileSync(join(root, 'dist/latest/catalog/stations', region + '.json'), 'utf8'));
   const byQid = Map.groupBy(
     stations.filter((s) => s.wikidata),

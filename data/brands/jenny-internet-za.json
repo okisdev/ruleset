@@ -1,7 +1,9 @@
 {
-  "name": "Jenny Internet South Africa",
-  "zh": "Jenny Internet 南非",
-  "zhHant": "Jenny Internet 南非",
+  "names": {
+    "en": "Jenny Internet South Africa",
+    "zh-Hans": "Jenny Internet 南非",
+    "zh-Hant": "Jenny Internet 南非"
+  },
   "owner": "jenny-internet",
   "category": "lifestyle",
   "type": "telecom",

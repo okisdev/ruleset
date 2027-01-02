@@ -1,7 +1,9 @@
 {
-  "name": "Aier Eye Hospital",
-  "zh": "爱尔眼科",
-  "zhHant": "愛爾眼科",
+  "names": {
+    "en": "Aier Eye Hospital",
+    "zh-Hans": "爱尔眼科",
+    "zh-Hant": "愛爾眼科"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "眼科医院",

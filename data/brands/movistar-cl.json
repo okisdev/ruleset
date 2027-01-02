@@ -1,7 +1,9 @@
 {
-  "name": "Movistar Chile",
-  "zh": "Movistar 智利",
-  "zhHant": "Movistar 智利",
+  "names": {
+    "en": "Movistar Chile",
+    "zh-Hans": "Movistar 智利",
+    "zh-Hant": "Movistar 智利"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "智利的运营商",

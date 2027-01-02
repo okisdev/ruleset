@@ -1,7 +1,9 @@
 {
-  "name": "WMF",
-  "zh": "福腾宝",
-  "zhHant": "福騰寶",
+  "names": {
+    "en": "WMF",
+    "zh-Hans": "福腾宝",
+    "zh-Hant": "福騰寶"
+  },
   "category": "shopping",
   "type": "household",
   "about": "厨具",

@@ -1,7 +1,7 @@
 {
-  "name": "Kay Jewelers",
-  "zh": "Kay Jewelers",
-  "zhHant": "Kay Jewelers",
+  "names": {
+    "en": "Kay Jewelers"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "美国的珠宝店",

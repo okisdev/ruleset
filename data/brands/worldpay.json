@@ -1,7 +1,7 @@
 {
-  "name": "Worldpay",
-  "zh": "Worldpay",
-  "zhHant": "Worldpay",
+  "names": {
+    "en": "Worldpay"
+  },
   "category": "finance",
   "type": "payment",
   "about": "收单",

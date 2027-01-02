@@ -1,7 +1,9 @@
 {
-  "name": "Orange Communication Bangladesh",
-  "zh": "Orange Communication 孟加拉国",
-  "zhHant": "Orange Communication 孟加拉",
+  "names": {
+    "en": "Orange Communication Bangladesh",
+    "zh-Hans": "Orange Communication 孟加拉国",
+    "zh-Hant": "Orange Communication 孟加拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Alô Social",
-  "zh": "Alô Social",
-  "zhHant": "Alô Social",
+  "names": {
+    "en": "Alô Social"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

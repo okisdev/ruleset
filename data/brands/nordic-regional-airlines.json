@@ -1,7 +1,9 @@
 {
-  "name": "Nordic Regional Airlines",
-  "zh": "北欧区域航空",
-  "zhHant": "北歐區域航空",
+  "names": {
+    "en": "Nordic Regional Airlines",
+    "zh-Hans": "北欧区域航空",
+    "zh-Hant": "北歐區域航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "芬兰的航空公司",

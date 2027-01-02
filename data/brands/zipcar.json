@@ -1,7 +1,7 @@
 {
-  "name": "Zipcar",
-  "zh": "Zipcar",
-  "zhHant": "Zipcar",
+  "names": {
+    "en": "Zipcar"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "美国的分时租车",

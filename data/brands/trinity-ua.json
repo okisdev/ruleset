@@ -1,7 +1,9 @@
 {
-  "name": "Trinity Ukraine",
-  "zh": "Trinity 乌克兰",
-  "zhHant": "Trinity 烏克蘭",
+  "names": {
+    "en": "Trinity Ukraine",
+    "zh-Hans": "Trinity 乌克兰",
+    "zh-Hant": "Trinity 烏克蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

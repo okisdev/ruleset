@@ -1,7 +1,9 @@
 {
-  "name": "Air Austral",
-  "zh": "留尼汪南方航空",
-  "zhHant": "留尼汪南方航空",
+  "names": {
+    "en": "Air Austral",
+    "zh-Hans": "留尼汪南方航空",
+    "zh-Hant": "留尼汪南方航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "留尼汪的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "HALLO Denmark",
-  "zh": "HALLO 丹麦",
-  "zhHant": "HALLO 丹麥",
+  "names": {
+    "en": "HALLO Denmark",
+    "zh-Hans": "HALLO 丹麦",
+    "zh-Hant": "HALLO 丹麥"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的虚拟运营商",

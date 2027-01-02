@@ -1,7 +1,7 @@
 {
-  "name": "BENEFIT",
-  "zh": "BENEFIT",
-  "zhHant": "BENEFIT",
+  "names": {
+    "en": "BENEFIT"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

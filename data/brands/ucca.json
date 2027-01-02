@@ -1,7 +1,9 @@
 {
-  "name": "UCCA",
-  "zh": "尤伦斯当代艺术中心",
-  "zhHant": "尤倫斯當代藝術中心",
+  "names": {
+    "en": "UCCA",
+    "zh-Hans": "尤伦斯当代艺术中心",
+    "zh-Hant": "尤倫斯當代藝術中心"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "美术馆",

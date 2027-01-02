@@ -1,7 +1,7 @@
 {
-  "name": "Celsia Internet",
-  "zh": "Celsia Internet",
-  "zhHant": "Celsia Internet",
+  "names": {
+    "en": "Celsia Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的宽带",

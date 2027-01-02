@@ -1,7 +1,7 @@
 {
-  "name": "Community Fibre",
-  "zh": "Community Fibre",
-  "zhHant": "Community Fibre",
+  "names": {
+    "en": "Community Fibre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

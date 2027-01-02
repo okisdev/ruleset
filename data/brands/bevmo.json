@@ -1,7 +1,7 @@
 {
-  "name": "BevMo!",
-  "zh": "BevMo!",
-  "zhHant": "BevMo!",
+  "names": {
+    "en": "BevMo!"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "美国的酒类超市",

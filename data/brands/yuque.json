@@ -1,7 +1,9 @@
 {
-  "name": "Yuque",
-  "zh": "语雀",
-  "zhHant": "語雀",
+  "names": {
+    "en": "Yuque",
+    "zh-Hans": "语雀",
+    "zh-Hant": "語雀"
+  },
   "owner": "alibaba",
   "category": "productivity",
   "type": "software",

@@ -1,7 +1,7 @@
 {
-  "name": "Carnival Internet",
-  "zh": "Carnival Internet",
-  "zhHant": "Carnival Internet",
+  "names": {
+    "en": "Carnival Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

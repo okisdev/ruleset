@@ -1,7 +1,7 @@
 {
-  "name": "Skytrans",
-  "zh": "Skytrans",
-  "zhHant": "Skytrans",
+  "names": {
+    "en": "Skytrans"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "澳大利亚的航空公司",

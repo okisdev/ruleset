@@ -1,7 +1,9 @@
 {
-  "name": "WeChat Pay HK",
-  "zh": "微信支付香港",
-  "zhHant": "微信支付香港",
+  "names": {
+    "en": "WeChat Pay HK",
+    "zh-Hans": "微信支付香港",
+    "zh-Hant": "微信支付香港"
+  },
   "owner": "tencent",
   "category": "finance",
   "type": "payment",

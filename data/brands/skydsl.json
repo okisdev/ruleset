@@ -1,7 +1,7 @@
 {
-  "name": "skyDSL",
-  "zh": "skyDSL",
-  "zhHant": "skyDSL",
+  "names": {
+    "en": "skyDSL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多国的卫星通信",

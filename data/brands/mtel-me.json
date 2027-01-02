@@ -1,7 +1,9 @@
 {
-  "name": "m:tel Montenegro",
-  "zh": "m:tel 黑山",
-  "zhHant": "m:tel 黑山",
+  "names": {
+    "en": "m:tel Montenegro",
+    "zh-Hans": "m:tel 黑山",
+    "zh-Hant": "m:tel 黑山"
+  },
   "owner": "telekom-srbija",
   "category": "lifestyle",
   "type": "telecom",

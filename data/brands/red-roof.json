@@ -1,7 +1,7 @@
 {
-  "name": "Red Roof",
-  "zh": "Red Roof",
-  "zhHant": "Red Roof",
+  "names": {
+    "en": "Red Roof"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "美国的经济酒店",

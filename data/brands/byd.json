@@ -1,7 +1,9 @@
 {
-  "name": "BYD",
-  "zh": "比亚迪",
-  "zhHant": "比亞迪",
+  "names": {
+    "en": "BYD",
+    "zh-Hans": "比亚迪",
+    "zh-Hant": "比亞迪"
+  },
   "owner": "byd-group",
   "category": "lifestyle",
   "type": "automaker",

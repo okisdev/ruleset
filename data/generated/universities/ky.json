@@ -1,5 +1,5 @@
 {
-  "00wtwp073": {"name":"St. Matthew's University","zh":"圣马太大学","zhHant":"聖馬太大學","aliases":["SMU"],"place":"West Bay","position":[-81.3789,19.3397],"domains":["stmatthews.edu"],"url":"https://www.stmatthews.edu","established":1997,"links":7},
-  "02pz3nt69": {"name":"Truman Bodden Law School","aliases":["Cayman Islands Law School","TBLS"],"place":"George Town","position":[-81.3813,19.296],"domains":["lawschool.gov.ky"],"url":"https://www.lawschool.gov.ky/portal/page/portal/lawhome","established":1982,"links":1},
-  "03ebv4744": {"name":"University College of the Cayman Islands","zh":"开曼群岛大学学院","zhHant":"開曼羣島大學學院","aliases":["UCCI"],"place":"George Town","position":[-81.3838,19.2792],"domains":["ucci.edu.ky"],"url":"https://www.ucci.edu.ky/","established":1975,"links":5}
+  "00wtwp073": {"names":{"en":"St. Matthew's University","zh-Hans":"圣马太大学","zh-Hant":"聖馬太大學"},"aliases":["SMU"],"place":"West Bay","position":[-81.3789,19.3397],"domains":["stmatthews.edu"],"url":"https://www.stmatthews.edu","established":1997,"links":7},
+  "02pz3nt69": {"names":{"en":"Truman Bodden Law School"},"aliases":["Cayman Islands Law School","TBLS"],"place":"George Town","position":[-81.3813,19.296],"domains":["lawschool.gov.ky"],"url":"https://www.lawschool.gov.ky/portal/page/portal/lawhome","established":1982,"links":1},
+  "03ebv4744": {"names":{"en":"University College of the Cayman Islands","zh-Hans":"开曼群岛大学学院","zh-Hant":"開曼羣島大學學院"},"aliases":["UCCI"],"place":"George Town","position":[-81.3838,19.2792],"domains":["ucci.edu.ky"],"url":"https://www.ucci.edu.ky/","established":1975,"links":5}
 }

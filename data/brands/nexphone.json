@@ -1,7 +1,7 @@
 {
-  "name": "Nexphone",
-  "zh": "Nexphone",
-  "zhHant": "Nexphone",
+  "names": {
+    "en": "Nexphone"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

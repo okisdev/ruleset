@@ -1,7 +1,9 @@
 {
-  "name": "Microtel",
-  "zh": "麦客达温德姆酒店",
-  "zhHant": "麥客達溫德姆酒店",
+  "names": {
+    "en": "Microtel",
+    "zh-Hans": "麦客达温德姆酒店",
+    "zh-Hant": "麥客達溫德姆酒店"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

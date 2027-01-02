@@ -1,7 +1,7 @@
 {
-  "name": "Philo",
-  "zh": "Philo",
-  "zhHant": "Philo",
+  "names": {
+    "en": "Philo"
+  },
   "category": "video",
   "type": "streaming",
   "about": "网络电视",

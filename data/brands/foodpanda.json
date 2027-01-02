@@ -1,7 +1,7 @@
 {
-  "name": "foodpanda",
-  "zh": "foodpanda",
-  "zhHant": "foodpanda",
+  "names": {
+    "en": "foodpanda"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "外卖平台",

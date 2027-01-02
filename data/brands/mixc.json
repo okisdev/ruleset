@@ -1,7 +1,9 @@
 {
-  "name": "MixC",
-  "zh": "万象城",
-  "zhHant": "萬象城",
+  "names": {
+    "en": "MixC",
+    "zh-Hans": "万象城",
+    "zh-Hant": "萬象城"
+  },
   "owner": "china-resources",
   "category": "shopping",
   "type": "mall",

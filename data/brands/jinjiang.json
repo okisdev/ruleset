@@ -1,7 +1,9 @@
 {
-  "name": "Jin Jiang",
-  "zh": "锦江酒店",
-  "zhHant": "錦江酒店",
+  "names": {
+    "en": "Jin Jiang",
+    "zh-Hans": "锦江酒店",
+    "zh-Hant": "錦江酒店"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

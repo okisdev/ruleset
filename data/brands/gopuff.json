@@ -1,7 +1,7 @@
 {
-  "name": "Gopuff",
-  "zh": "Gopuff",
-  "zhHant": "Gopuff",
+  "names": {
+    "en": "Gopuff"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "美国的即时配送",

@@ -1,7 +1,9 @@
 {
-  "name": "Jeep",
-  "zh": "吉普",
-  "zhHant": "吉普",
+  "names": {
+    "en": "Jeep",
+    "zh-Hans": "吉普",
+    "zh-Hant": "吉普"
+  },
   "owner": "stellantis",
   "category": "lifestyle",
   "type": "automaker",

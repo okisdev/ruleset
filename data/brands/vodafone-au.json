@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Australia",
-  "zh": "澳大利亚沃达丰",
-  "zhHant": "澳洲沃達豐",
+  "names": {
+    "en": "Vodafone Australia",
+    "zh-Hans": "澳大利亚沃达丰",
+    "zh-Hant": "澳洲沃達豐"
+  },
   "owner": "tpg-telecom",
   "category": "lifestyle",
   "type": "telecom",

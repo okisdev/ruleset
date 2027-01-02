@@ -1,7 +1,7 @@
 {
-  "name": "Ozon Aljadid",
-  "zh": "Ozon Aljadid",
-  "zhHant": "Ozon Aljadid",
+  "names": {
+    "en": "Ozon Aljadid"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "利比亚的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Trade Air",
-  "zh": "Trade Air",
-  "zhHant": "Trade Air",
+  "names": {
+    "en": "Trade Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "克罗地亚的航空公司",

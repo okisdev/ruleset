@@ -1,7 +1,9 @@
 {
-  "name": "Tajik Air",
-  "zh": "塔吉克航空",
-  "zhHant": "塔吉克航空",
+  "names": {
+    "en": "Tajik Air",
+    "zh-Hans": "塔吉克航空",
+    "zh-Hant": "塔吉克航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "塔吉克斯坦的航空公司",

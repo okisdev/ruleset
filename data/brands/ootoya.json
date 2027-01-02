@@ -1,7 +1,9 @@
 {
-  "name": "Ootoya",
-  "zh": "大户屋",
-  "zhHant": "大户屋",
+  "names": {
+    "en": "Ootoya",
+    "zh-Hans": "大户屋",
+    "zh-Hant": "大户屋"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "日式定食",

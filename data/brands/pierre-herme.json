@@ -1,7 +1,7 @@
 {
-  "name": "Pierre Hermé",
-  "zh": "Pierre Hermé",
-  "zhHant": "Pierre Hermé",
+  "names": {
+    "en": "Pierre Hermé"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "马卡龙",

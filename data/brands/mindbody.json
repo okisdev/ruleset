@@ -1,7 +1,7 @@
 {
-  "name": "Mindbody",
-  "zh": "Mindbody",
-  "zhHant": "Mindbody",
+  "names": {
+    "en": "Mindbody"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "健身美容预约",

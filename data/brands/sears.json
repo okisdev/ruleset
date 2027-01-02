@@ -1,7 +1,9 @@
 {
-  "name": "Sears",
-  "zh": "西尔斯",
-  "zhHant": "西爾斯",
+  "names": {
+    "en": "Sears",
+    "zh-Hans": "西尔斯",
+    "zh-Hant": "西爾斯"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "美国的百货",

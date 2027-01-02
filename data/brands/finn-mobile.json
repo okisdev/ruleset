@@ -1,7 +1,7 @@
 {
-  "name": "FINN Mobile",
-  "zh": "FINN Mobile",
-  "zhHant": "FINN Mobile",
+  "names": {
+    "en": "FINN Mobile"
+  },
   "owner": "true-th",
   "category": "lifestyle",
   "type": "telecom",

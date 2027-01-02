@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Chengtou Water",
-  "zh": "上海城投水务",
-  "zhHant": "上海城投水務",
+  "names": {
+    "en": "Shanghai Chengtou Water",
+    "zh-Hans": "上海城投水务",
+    "zh-Hant": "上海城投水務"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "上海的水务",

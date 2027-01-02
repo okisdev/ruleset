@@ -1,7 +1,7 @@
 {
-  "name": "Native Union",
-  "zh": "Native Union",
-  "zhHant": "Native Union",
+  "names": {
+    "en": "Native Union"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "充电配件",

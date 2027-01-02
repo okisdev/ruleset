@@ -1,7 +1,7 @@
 {
-  "name": "Mercury",
-  "zh": "Mercury",
-  "zhHant": "Mercury",
+  "names": {
+    "en": "Mercury"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

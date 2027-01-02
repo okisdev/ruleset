@@ -1,7 +1,9 @@
 {
-  "name": "Asda",
-  "zh": "阿斯达",
-  "zhHant": "阿斯達",
+  "names": {
+    "en": "Asda",
+    "zh-Hans": "阿斯达",
+    "zh-Hant": "阿斯達"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "英国的超市",

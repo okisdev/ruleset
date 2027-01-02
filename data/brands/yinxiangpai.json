@@ -1,7 +1,9 @@
 {
-  "name": "Yinxiang Pai",
-  "zh": "网易印像派",
-  "zhHant": "網易印像派",
+  "names": {
+    "en": "Yinxiang Pai",
+    "zh-Hans": "网易印像派",
+    "zh-Hant": "網易印像派"
+  },
   "owner": "netease",
   "category": "lifestyle",
   "type": "photography",

@@ -1,7 +1,9 @@
 {
-  "name": "Proya",
-  "zh": "珀莱雅",
-  "zhHant": "珀萊雅",
+  "names": {
+    "en": "Proya",
+    "zh-Hans": "珀莱雅",
+    "zh-Hant": "珀萊雅"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

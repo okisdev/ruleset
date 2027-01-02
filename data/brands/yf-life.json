@@ -1,7 +1,9 @@
 {
-  "name": "YF Life",
-  "zh": "万通保险",
-  "zhHant": "萬通保險",
+  "names": {
+    "en": "YF Life",
+    "zh-Hans": "万通保险",
+    "zh-Hant": "萬通保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "香港的人寿保险",

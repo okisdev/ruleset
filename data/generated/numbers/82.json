@@ -1,27 +1,27 @@
 {
   "places": [
-    {"name":"Seoul"},
-    {"name":"Gyeonggi"},
-    {"name":"Incheon"},
-    {"name":"Gangwon"},
-    {"name":"Chungnam"},
-    {"name":"Daejeon"},
-    {"name":"Chungbuk"},
-    {"name":"Sejong City"},
-    {"name":"Busan"},
-    {"name":"Ulsan"},
-    {"name":"Daegu"},
-    {"name":"Gyeongbuk"},
-    {"name":"Gyeongnam"},
-    {"name":"Jeonnam"},
-    {"name":"Gwangju"},
-    {"name":"Jeonbuk"},
-    {"name":"Jeju"}
+    {"names":{"en":"Seoul"}},
+    {"names":{"en":"Gyeonggi"}},
+    {"names":{"en":"Incheon"}},
+    {"names":{"en":"Gangwon"}},
+    {"names":{"en":"Chungnam"}},
+    {"names":{"en":"Daejeon"}},
+    {"names":{"en":"Chungbuk"}},
+    {"names":{"en":"Sejong City"}},
+    {"names":{"en":"Busan"}},
+    {"names":{"en":"Ulsan"}},
+    {"names":{"en":"Daegu"}},
+    {"names":{"en":"Gyeongbuk"}},
+    {"names":{"en":"Gyeongnam"}},
+    {"names":{"en":"Jeonnam"}},
+    {"names":{"en":"Gwangju"}},
+    {"names":{"en":"Jeonbuk"}},
+    {"names":{"en":"Jeju"}}
   ],
   "carriers": [
-    {"name":"LG U+"},
-    {"name":"SKTellink"},
-    {"name":"KT"}
+    {"names":{"en":"LG U+"}},
+    {"names":{"en":"SKTellink"}},
+    {"names":{"en":"KT"}}
   ],
   "prefixes": {
     "82100": [null,0],

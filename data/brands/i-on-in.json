@@ -1,7 +1,9 @@
 {
-  "name": "I-ON India",
-  "zh": "I-ON 印度",
-  "zhHant": "I-ON 印度",
+  "names": {
+    "en": "I-ON India",
+    "zh-Hans": "I-ON 印度",
+    "zh-Hant": "I-ON 印度"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

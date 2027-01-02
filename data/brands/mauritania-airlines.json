@@ -1,7 +1,7 @@
 {
-  "name": "Mauritania Airlines",
-  "zh": "Mauritania Airlines",
-  "zhHant": "Mauritania Airlines",
+  "names": {
+    "en": "Mauritania Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "毛里塔尼亚的航空公司",

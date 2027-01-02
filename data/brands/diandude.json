@@ -1,7 +1,9 @@
 {
-  "name": "Dian Dou De",
-  "zh": "点都德",
-  "zhHant": "點都德",
+  "names": {
+    "en": "Dian Dou De",
+    "zh-Hans": "点都德",
+    "zh-Hant": "點都德"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "早茶",

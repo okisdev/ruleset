@@ -1,7 +1,9 @@
 {
-  "name": "Curio Collection",
-  "zh": "希尔顿格芮精选酒店",
-  "zhHant": "希爾頓格芮精選酒店",
+  "names": {
+    "en": "Curio Collection",
+    "zh-Hans": "希尔顿格芮精选酒店",
+    "zh-Hant": "希爾頓格芮精選酒店"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

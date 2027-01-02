@@ -1,7 +1,9 @@
 {
-  "name": "Viva Dominican Republic",
-  "zh": "Viva 多米尼加共和国",
-  "zhHant": "Viva 多米尼加共和國",
+  "names": {
+    "en": "Viva Dominican Republic",
+    "zh-Hans": "Viva 多米尼加共和国",
+    "zh-Hant": "Viva 多米尼加共和國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的运营商",

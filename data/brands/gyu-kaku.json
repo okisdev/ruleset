@@ -1,7 +1,9 @@
 {
-  "name": "Gyu-Kaku",
-  "zh": "牛角",
-  "zhHant": "牛角",
+  "names": {
+    "en": "Gyu-Kaku",
+    "zh-Hans": "牛角",
+    "zh-Hant": "牛角"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "日式烤肉",

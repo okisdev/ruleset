@@ -1,7 +1,7 @@
 {
-  "name": "Mega MGC Coffee",
-  "zh": "Mega MGC Coffee",
-  "zhHant": "Mega MGC Coffee",
+  "names": {
+    "en": "Mega MGC Coffee"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "韩国的咖啡",

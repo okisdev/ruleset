@@ -1,7 +1,7 @@
 {
-  "name": "NEAS",
-  "zh": "NEAS",
-  "zhHant": "NEAS",
+  "names": {
+    "en": "NEAS"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "挪威的宽带",

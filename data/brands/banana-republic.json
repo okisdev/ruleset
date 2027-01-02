@@ -1,7 +1,7 @@
 {
-  "name": "Banana Republic",
-  "zh": "Banana Republic",
-  "zhHant": "Banana Republic",
+  "names": {
+    "en": "Banana Republic"
+  },
   "owner": "gap",
   "category": "shopping",
   "type": "clothing",

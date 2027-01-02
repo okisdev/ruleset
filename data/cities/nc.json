@@ -1,11 +1,11 @@
 {
-  "ile-des-pins": {"name":"Île des Pins","zh":"松树岛","zhHant":"松樹島","position":[167.4667,-22.6167],"timezone":"Pacific/Noumea","wikidata":"Q292500"},
-  "kone": {"name":"Koné","zh":"科内","zhHant":"科內","position":[164.8667,-21.0667],"timezone":"Pacific/Noumea","wikidata":"Q9721"},
-  "koumac": {"name":"Koumac","zh":"库马克","zhHant":"庫馬克","position":[164.2833,-20.5667],"timezone":"Pacific/Noumea","wikidata":"Q9725"},
-  "lifou": {"name":"Lifou","zh":"利富","zhHant":"利富","position":[167.2667,-20.9],"timezone":"Pacific/Noumea","wikidata":"Q9728"},
-  "mare": {"name":"Maré","zh":"马雷岛","zhHant":"馬雷島","position":[167.983,-21.5167],"timezone":"Pacific/Noumea","wikidata":"Q11771004"},
-  "noumea": {"name":"Nouméa","zh":"努美阿","zhHant":"諾美亞","position":[166.4443,-22.2625],"timezone":"Pacific/Noumea","population":93000,"wikidata":"Q9733"},
-  "ouvea": {"name":"Ouvéa","zh":"乌韦阿","zhHant":"烏韋阿","position":[166.6,-20.45],"timezone":"Pacific/Noumea","wikidata":"Q9736"},
-  "tiga": {"name":"Tiga","zh":"Tiga","zhHant":"Tiga","position":[167.8147,-21.1069],"timezone":"Pacific/Noumea","wikidata":"Q2094900"},
-  "touho": {"name":"Touho","zh":"图奥","zhHant":"圖奧","position":[165.2333,-20.7833],"timezone":"Pacific/Noumea","wikidata":"Q9756"}
+  "ile-des-pins": {"names":{"en":"Île des Pins","zh-Hans":"松树岛","zh-Hant":"松樹島"},"position":[167.4667,-22.6167],"timezone":"Pacific/Noumea","wikidata":"Q292500"},
+  "kone": {"names":{"en":"Koné","zh-Hans":"科内","zh-Hant":"科內"},"position":[164.8667,-21.0667],"timezone":"Pacific/Noumea","wikidata":"Q9721"},
+  "koumac": {"names":{"en":"Koumac","zh-Hans":"库马克","zh-Hant":"庫馬克"},"position":[164.2833,-20.5667],"timezone":"Pacific/Noumea","wikidata":"Q9725"},
+  "lifou": {"names":{"en":"Lifou","zh-Hans":"利富","zh-Hant":"利富"},"position":[167.2667,-20.9],"timezone":"Pacific/Noumea","wikidata":"Q9728"},
+  "mare": {"names":{"en":"Maré","zh-Hans":"马雷岛","zh-Hant":"馬雷島"},"position":[167.983,-21.5167],"timezone":"Pacific/Noumea","wikidata":"Q11771004"},
+  "noumea": {"names":{"en":"Nouméa","zh-Hans":"努美阿","zh-Hant":"諾美亞"},"position":[166.4443,-22.2625],"timezone":"Pacific/Noumea","population":93000,"wikidata":"Q9733"},
+  "ouvea": {"names":{"en":"Ouvéa","zh-Hans":"乌韦阿","zh-Hant":"烏韋阿"},"position":[166.6,-20.45],"timezone":"Pacific/Noumea","wikidata":"Q9736"},
+  "tiga": {"names":{"en":"Tiga"},"position":[167.8147,-21.1069],"timezone":"Pacific/Noumea","wikidata":"Q2094900"},
+  "touho": {"names":{"en":"Touho","zh-Hans":"图奥","zh-Hant":"圖奧"},"position":[165.2333,-20.7833],"timezone":"Pacific/Noumea","wikidata":"Q9756"}
 }

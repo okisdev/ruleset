@@ -1,7 +1,7 @@
 {
-  "name": "Meraj Airlines",
-  "zh": "Meraj Airlines",
-  "zhHant": "Meraj Airlines",
+  "names": {
+    "en": "Meraj Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司"

@@ -1,7 +1,7 @@
 {
-  "name": "Sunwire",
-  "zh": "Sunwire",
-  "zhHant": "Sunwire",
+  "names": {
+    "en": "Sunwire"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

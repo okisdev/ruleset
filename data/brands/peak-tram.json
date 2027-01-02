@@ -1,7 +1,9 @@
 {
-  "name": "The Peak Tram",
-  "zh": "山顶缆车",
-  "zhHant": "山頂纜車",
+  "names": {
+    "en": "The Peak Tram",
+    "zh-Hans": "山顶缆车",
+    "zh-Hant": "山頂纜車"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "香港的缆车",

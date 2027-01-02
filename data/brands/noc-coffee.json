@@ -1,7 +1,7 @@
 {
-  "name": "NOC Coffee",
-  "zh": "NOC Coffee",
-  "zhHant": "NOC Coffee",
+  "names": {
+    "en": "NOC Coffee"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "香港的咖啡",

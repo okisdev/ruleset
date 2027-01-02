@@ -1,7 +1,7 @@
 {
-  "name": "Cedar Point",
-  "zh": "Cedar Point",
-  "zhHant": "Cedar Point",
+  "names": {
+    "en": "Cedar Point"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "俄亥俄的乐园",

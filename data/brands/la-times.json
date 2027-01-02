@@ -1,7 +1,9 @@
 {
-  "name": "Los Angeles Times",
-  "zh": "洛杉矶时报",
-  "zhHant": "洛杉磯時報",
+  "names": {
+    "en": "Los Angeles Times",
+    "zh-Hans": "洛杉矶时报",
+    "zh-Hant": "洛杉磯時報"
+  },
   "category": "news",
   "type": "news",
   "about": "报纸",

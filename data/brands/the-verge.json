@@ -1,7 +1,7 @@
 {
-  "name": "The Verge",
-  "zh": "The Verge",
-  "zhHant": "The Verge",
+  "names": {
+    "en": "The Verge"
+  },
   "category": "news",
   "type": "news",
   "about": "科技新闻",

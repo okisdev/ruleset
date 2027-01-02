@@ -1,7 +1,7 @@
 {
-  "name": "REV",
-  "zh": "REV",
-  "zhHant": "REV",
+  "names": {
+    "en": "REV"
+  },
   "owner": "cable-bahamas",
   "category": "lifestyle",
   "type": "telecom",

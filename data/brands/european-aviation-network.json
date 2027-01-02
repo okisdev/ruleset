@@ -1,7 +1,7 @@
 {
-  "name": "European Aviation Network",
-  "zh": "European Aviation Network",
-  "zhHant": "European Aviation Network",
+  "names": {
+    "en": "European Aviation Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的运营商",

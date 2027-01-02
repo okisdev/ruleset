@@ -1,7 +1,7 @@
 {
-  "name": "RED by SFR",
-  "zh": "RED by SFR",
-  "zhHant": "RED by SFR",
+  "names": {
+    "en": "RED by SFR"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

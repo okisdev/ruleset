@@ -1,7 +1,7 @@
 {
-  "name": "Redzone Wireless",
-  "zh": "Redzone Wireless",
-  "zhHant": "Redzone Wireless",
+  "names": {
+    "en": "Redzone Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

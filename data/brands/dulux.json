@@ -1,7 +1,9 @@
 {
-  "name": "Dulux",
-  "zh": "多乐士",
-  "zhHant": "多樂士",
+  "names": {
+    "en": "Dulux",
+    "zh-Hans": "多乐士",
+    "zh-Hant": "多樂士"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "涂料",

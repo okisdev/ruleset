@@ -1,7 +1,7 @@
 {
-  "name": "Guitar Center",
-  "zh": "Guitar Center",
-  "zhHant": "Guitar Center",
+  "names": {
+    "en": "Guitar Center"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "美国的乐器店",

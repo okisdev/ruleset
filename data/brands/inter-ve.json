@@ -1,7 +1,9 @@
 {
-  "name": "Inter Venezuela",
-  "zh": "Inter 委内瑞拉",
-  "zhHant": "Inter 委內瑞拉",
+  "names": {
+    "en": "Inter Venezuela",
+    "zh-Hans": "Inter 委内瑞拉",
+    "zh-Hant": "Inter 委內瑞拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的卫星宽带",

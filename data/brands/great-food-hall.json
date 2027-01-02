@@ -1,7 +1,7 @@
 {
-  "name": "Great Food Hall",
-  "zh": "Great Food Hall",
-  "zhHant": "Great Food Hall",
+  "names": {
+    "en": "Great Food Hall"
+  },
   "owner": "as-watson",
   "category": "shopping",
   "type": "supermarket",

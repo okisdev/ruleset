@@ -1,7 +1,7 @@
 {
-  "name": "OurCoop",
-  "zh": "OurCoop",
-  "zhHant": "OurCoop",
+  "names": {
+    "en": "OurCoop"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的虚拟运营商",

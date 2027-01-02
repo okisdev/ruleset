@@ -1,7 +1,9 @@
 {
-  "name": "Pivotel New Zealand",
-  "zh": "Pivotel 新西兰",
-  "zhHant": "Pivotel 紐西蘭",
+  "names": {
+    "en": "Pivotel New Zealand",
+    "zh-Hans": "Pivotel 新西兰",
+    "zh-Hant": "Pivotel 紐西蘭"
+  },
   "owner": "pivotel-group",
   "category": "lifestyle",
   "type": "telecom",

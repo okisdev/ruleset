@@ -1,7 +1,7 @@
 {
-  "name": "Premier Inn",
-  "zh": "Premier Inn",
-  "zhHant": "Premier Inn",
+  "names": {
+    "en": "Premier Inn"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "英国的经济酒店",

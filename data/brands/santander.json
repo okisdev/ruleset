@@ -1,7 +1,9 @@
 {
-  "name": "Santander",
-  "zh": "桑坦德银行",
-  "zhHant": "桑坦德銀行",
+  "names": {
+    "en": "Santander",
+    "zh-Hans": "桑坦德银行",
+    "zh-Hant": "桑坦德銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "西班牙的银行",

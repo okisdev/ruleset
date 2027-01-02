@@ -1,7 +1,7 @@
 {
-  "name": "Helium Mobile",
-  "zh": "Helium Mobile",
-  "zhHant": "Helium Mobile",
+  "names": {
+    "en": "Helium Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Ricoh",
-  "zh": "理光",
-  "zhHant": "理光",
+  "names": {
+    "en": "Ricoh",
+    "zh-Hans": "理光",
+    "zh-Hant": "理光"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "打印机与相机",

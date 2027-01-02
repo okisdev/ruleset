@@ -1,23 +1,23 @@
 {
   "places": [
-    {"name":"Nuku'alofa"},
-    {"name":"Pea"},
-    {"name":"Muʻa"},
-    {"name":"Kolonga"},
-    {"name":"Nakolo"},
-    {"name":"Vaini"},
-    {"name":"Kolovai"},
-    {"name":"Masilamea"},
-    {"name":"Matangiake"},
-    {"name":"‘Eua"},
-    {"name":"Ha’apai"},
-    {"name":"Vava’u"},
-    {"name":"Niuas"}
+    {"names":{"en":"Nuku'alofa"}},
+    {"names":{"en":"Pea"}},
+    {"names":{"en":"Muʻa"}},
+    {"names":{"en":"Kolonga"}},
+    {"names":{"en":"Nakolo"}},
+    {"names":{"en":"Vaini"}},
+    {"names":{"en":"Kolovai"}},
+    {"names":{"en":"Masilamea"}},
+    {"names":{"en":"Matangiake"}},
+    {"names":{"en":"‘Eua"}},
+    {"names":{"en":"Ha’apai"}},
+    {"names":{"en":"Vava’u"}},
+    {"names":{"en":"Niuas"}}
   ],
   "carriers": [
-    {"name":"Toko Wireless"},
-    {"name":"Digicel"},
-    {"name":"U-Call Tonga"}
+    {"names":{"en":"Toko Wireless"}},
+    {"names":{"en":"Digicel"}},
+    {"names":{"en":"U-Call Tonga"}}
   ],
   "prefixes": {
     "6762": [0,null],

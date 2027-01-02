@@ -1,9 +1,9 @@
 {
-  "battambang-airport": {"iata":"BBM","icao":"VDBG","type":"medium","name":"Battambang Airport","zh":"马德望机场","zhHant":"馬德望機場","city":"kh-battambang","timezone":"Asia/Phnom_Penh","position":[103.224,13.0956]},
-  "dara-sakor-international-airport": {"iata":"DSY","icao":"VDDS","type":"large","name":"Dara Sakor International Airport","zh":"七星海国际机场","zhHant":"七星海國際機場","city":"kh-koh-kong","timezone":"Asia/Phnom_Penh","position":[103.2267,10.9142]},
-  "phnom-penh-international-airport": {"type":"large","status":"closed","name":"Phnom Penh International Airport","zh":"金边国际机场","zhHant":"金邊國際機場","city":"kh-phnom-penh","timezone":"Asia/Phnom_Penh","position":[104.8447,11.5472]},
-  "siem-reap-angkor-international-airport": {"iata":"SAI","icao":"VDSA","type":"large","name":"Siem Reap-Angkor International Airport","zh":"暹粒吴哥国际机场","zhHant":"暹粒吳哥國際機場","city":"kh-siem-reap","timezone":"Asia/Phnom_Penh","position":[104.2238,13.3697]},
-  "siem-reap-international-airport": {"type":"large","status":"closed","name":"Siem Reap International Airport","zh":"暹粒国际机场","zhHant":"暹粒國際機場","city":"kh-siem-reap","timezone":"Asia/Phnom_Penh","position":[103.8128,13.4107]},
-  "sihanouk-international-airport": {"iata":"KOS","icao":"VDSV","type":"large","name":"Sihanouk International Airport","zh":"西哈努克国际机场","zhHant":"西哈努克國際機場","city":"kh-sihanoukville","timezone":"Asia/Phnom_Penh","position":[103.6321,10.5706]},
-  "techo-international-airport": {"iata":"KTI","icao":"VDTI","type":"large","name":"Techo International Airport","zh":"德崇国际机场","zhHant":"德崇國際機場","city":"kh-phnom-penh","timezone":"Asia/Phnom_Penh","position":[104.9213,11.36]}
+  "battambang-airport": {"iata":"BBM","icao":"VDBG","type":"medium","names":{"en":"Battambang Airport","zh-Hans":"马德望机场","zh-Hant":"馬德望機場"},"city":"kh-battambang","timezone":"Asia/Phnom_Penh","position":[103.224,13.0956]},
+  "dara-sakor-international-airport": {"iata":"DSY","icao":"VDDS","type":"large","names":{"en":"Dara Sakor International Airport","zh-Hans":"七星海国际机场","zh-Hant":"七星海國際機場"},"city":"kh-koh-kong","timezone":"Asia/Phnom_Penh","position":[103.2267,10.9142]},
+  "phnom-penh-international-airport": {"type":"large","status":"closed","names":{"en":"Phnom Penh International Airport","zh-Hans":"金边国际机场","zh-Hant":"金邊國際機場"},"city":"kh-phnom-penh","timezone":"Asia/Phnom_Penh","position":[104.8447,11.5472]},
+  "siem-reap-angkor-international-airport": {"iata":"SAI","icao":"VDSA","type":"large","names":{"en":"Siem Reap-Angkor International Airport","zh-Hans":"暹粒吴哥国际机场","zh-Hant":"暹粒吳哥國際機場"},"city":"kh-siem-reap","timezone":"Asia/Phnom_Penh","position":[104.2238,13.3697]},
+  "siem-reap-international-airport": {"type":"large","status":"closed","names":{"en":"Siem Reap International Airport","zh-Hans":"暹粒国际机场","zh-Hant":"暹粒國際機場"},"city":"kh-siem-reap","timezone":"Asia/Phnom_Penh","position":[103.8128,13.4107]},
+  "sihanouk-international-airport": {"iata":"KOS","icao":"VDSV","type":"large","names":{"en":"Sihanouk International Airport","zh-Hans":"西哈努克国际机场","zh-Hant":"西哈努克國際機場"},"city":"kh-sihanoukville","timezone":"Asia/Phnom_Penh","position":[103.6321,10.5706]},
+  "techo-international-airport": {"iata":"KTI","icao":"VDTI","type":"large","names":{"en":"Techo International Airport","zh-Hans":"德崇国际机场","zh-Hant":"德崇國際機場"},"city":"kh-phnom-penh","timezone":"Asia/Phnom_Penh","position":[104.9213,11.36]}
 }

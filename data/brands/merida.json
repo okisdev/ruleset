@@ -1,7 +1,9 @@
 {
-  "name": "Merida",
-  "zh": "美利达",
-  "zhHant": "美利達",
+  "names": {
+    "en": "Merida",
+    "zh-Hans": "美利达",
+    "zh-Hant": "美利達"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "自行车",

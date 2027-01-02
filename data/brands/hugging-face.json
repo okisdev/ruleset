@@ -1,7 +1,7 @@
 {
-  "name": "Hugging Face",
-  "zh": "Hugging Face",
-  "zhHant": "Hugging Face",
+  "names": {
+    "en": "Hugging Face"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

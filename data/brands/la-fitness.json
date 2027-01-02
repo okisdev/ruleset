@@ -1,7 +1,7 @@
 {
-  "name": "LA Fitness",
-  "zh": "LA Fitness",
-  "zhHant": "LA Fitness",
+  "names": {
+    "en": "LA Fitness"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "美国的健身房",

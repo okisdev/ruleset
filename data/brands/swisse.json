@@ -1,7 +1,9 @@
 {
-  "name": "Swisse",
-  "zh": "斯维诗",
-  "zhHant": "斯維詩",
+  "names": {
+    "en": "Swisse",
+    "zh-Hans": "斯维诗",
+    "zh-Hant": "斯維詩"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "保健品",

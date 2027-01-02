@@ -1,7 +1,7 @@
 {
-  "name": "Elveo",
-  "zh": "Elveo",
-  "zhHant": "Elveo",
+  "names": {
+    "en": "Elveo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的卫星通信",

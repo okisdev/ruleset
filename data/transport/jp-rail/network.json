@@ -1,8 +1,10 @@
 {
   "id": "jp-rail",
-  "name": "Japan railways",
-  "zh": "日本铁道",
-  "zhHant": "日本鐵道",
+  "names": {
+    "en": "Japan railways",
+    "zh-Hans": "日本铁道",
+    "zh-Hant": "日本鐵道"
+  },
   "aliases": [
     "Japan rail",
     "JP rail",

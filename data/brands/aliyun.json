@@ -1,7 +1,9 @@
 {
-  "name": "Alibaba Cloud",
-  "zh": "阿里云",
-  "zhHant": "阿里雲",
+  "names": {
+    "en": "Alibaba Cloud",
+    "zh-Hans": "阿里云",
+    "zh-Hant": "阿里雲"
+  },
   "owner": "alibaba",
   "category": "cloud",
   "type": "software",

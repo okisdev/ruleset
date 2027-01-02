@@ -1,7 +1,7 @@
 {
-  "name": "Handy",
-  "zh": "Handy",
-  "zhHant": "Handy",
+  "names": {
+    "en": "Handy"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "美国的家政",

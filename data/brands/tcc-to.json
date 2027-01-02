@@ -1,7 +1,7 @@
 {
-  "name": "Tonga Communications Corporation",
-  "zh": "Tonga Communications Corporation",
-  "zhHant": "Tonga Communications Corporation",
+  "names": {
+    "en": "Tonga Communications Corporation"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "汤加的运营商",

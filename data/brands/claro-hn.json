@@ -1,7 +1,9 @@
 {
-  "name": "Claro Honduras",
-  "zh": "Claro 洪都拉斯",
-  "zhHant": "Claro 洪都拉斯",
+  "names": {
+    "en": "Claro Honduras",
+    "zh-Hans": "Claro 洪都拉斯",
+    "zh-Hant": "Claro 洪都拉斯"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

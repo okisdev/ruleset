@@ -1,7 +1,9 @@
 {
-  "name": "Make Up For Ever",
-  "zh": "玫珂菲",
-  "zhHant": "玫珂菲",
+  "names": {
+    "en": "Make Up For Ever",
+    "zh-Hans": "玫珂菲",
+    "zh-Hant": "玫珂菲"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "health-beauty",

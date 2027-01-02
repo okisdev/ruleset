@@ -1,7 +1,9 @@
 {
-  "name": "Thai Lion Air",
-  "zh": "泰国狮航",
-  "zhHant": "泰國獅航",
+  "names": {
+    "en": "Thai Lion Air",
+    "zh-Hans": "泰国狮航",
+    "zh-Hant": "泰國獅航"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "泰国的航空公司",

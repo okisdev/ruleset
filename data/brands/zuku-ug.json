@@ -1,7 +1,9 @@
 {
-  "name": "Zuku Uganda",
-  "zh": "Zuku 乌干达",
-  "zhHant": "Zuku 烏干達",
+  "names": {
+    "en": "Zuku Uganda",
+    "zh-Hans": "Zuku 乌干达",
+    "zh-Hant": "Zuku 烏干達"
+  },
   "owner": "wananchi-group",
   "category": "lifestyle",
   "type": "telecom",

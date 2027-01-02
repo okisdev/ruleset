@@ -1,5 +1,5 @@
 {
-  "blaise-diagne-international-airport": {"iata":"DSS","icao":"GOBD","type":"large","name":"Blaise Diagne International Airport","zh":"达喀尔机场","zhHant":"達喀爾機場","city":"sn-dakar","timezone":"Africa/Dakar","position":[-17.0728,14.6709]},
-  "cap-skirring-airport": {"iata":"CSK","icao":"GOGS","type":"medium","name":"Cap Skirring Airport","zh":"开普斯科灵机场","zhHant":"開普斯科靈機場","city":"sn-cap-skirring","timezone":"Africa/Dakar","position":[-16.748,12.3953]},
-  "ziguinchor-airport": {"iata":"ZIG","icao":"GOGG","type":"medium","name":"Ziguinchor Airport","zh":"济金绍尔机场","zhHant":"濟金紹爾機場","city":"sn-ziguinchor","timezone":"Africa/Dakar","position":[-16.2833,12.5556]}
+  "blaise-diagne-international-airport": {"iata":"DSS","icao":"GOBD","type":"large","names":{"en":"Blaise Diagne International Airport","zh-Hans":"达喀尔机场","zh-Hant":"達喀爾機場"},"city":"sn-dakar","timezone":"Africa/Dakar","position":[-17.0728,14.6709]},
+  "cap-skirring-airport": {"iata":"CSK","icao":"GOGS","type":"medium","names":{"en":"Cap Skirring Airport","zh-Hans":"开普斯科灵机场","zh-Hant":"開普斯科靈機場"},"city":"sn-cap-skirring","timezone":"Africa/Dakar","position":[-16.748,12.3953]},
+  "ziguinchor-airport": {"iata":"ZIG","icao":"GOGG","type":"medium","names":{"en":"Ziguinchor Airport","zh-Hans":"济金绍尔机场","zh-Hant":"濟金紹爾機場"},"city":"sn-ziguinchor","timezone":"Africa/Dakar","position":[-16.2833,12.5556]}
 }

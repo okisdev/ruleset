@@ -1,7 +1,9 @@
 {
-  "name": "Xi'an Jiaotong University",
-  "zh": "西安交通大学",
-  "zhHant": "西安交通大學",
+  "names": {
+    "en": "Xi'an Jiaotong University",
+    "zh-Hans": "西安交通大学",
+    "zh-Hant": "西安交通大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

@@ -1,7 +1,9 @@
 {
-  "name": "Anantara",
-  "zh": "安纳塔拉酒店",
-  "zhHant": "安納塔拉酒店",
+  "names": {
+    "en": "Anantara",
+    "zh-Hans": "安纳塔拉酒店",
+    "zh-Hant": "安納塔拉酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "度假酒店",

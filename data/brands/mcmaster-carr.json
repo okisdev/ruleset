@@ -1,7 +1,7 @@
 {
-  "name": "McMaster-Carr",
-  "zh": "McMaster-Carr",
-  "zhHant": "McMaster-Carr",
+  "names": {
+    "en": "McMaster-Carr"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "工业品",

@@ -1,7 +1,7 @@
 {
-  "name": "Uniswap",
-  "zh": "Uniswap",
-  "zhHant": "Uniswap",
+  "names": {
+    "en": "Uniswap"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "去中心化交易所",

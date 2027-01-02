@@ -1,7 +1,9 @@
 {
-  "name": "Social Security Administration",
-  "zh": "美国社会保障局",
-  "zhHant": "美國社會保障局",
+  "names": {
+    "en": "Social Security Administration",
+    "zh-Hans": "美国社会保障局",
+    "zh-Hant": "美國社會保障局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "美国的社保",

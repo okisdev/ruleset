@@ -1,7 +1,7 @@
 {
-  "name": "AIS",
-  "zh": "AIS",
-  "zhHant": "AIS",
+  "names": {
+    "en": "AIS"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "泰国的运营商",

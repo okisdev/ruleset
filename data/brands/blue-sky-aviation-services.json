@@ -1,7 +1,7 @@
 {
-  "name": "Blue Sky Aviation Services",
-  "zh": "Blue Sky Aviation Services",
-  "zhHant": "Blue Sky Aviation Services",
+  "names": {
+    "en": "Blue Sky Aviation Services"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "肯尼亚的航空公司",

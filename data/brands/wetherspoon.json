@@ -1,7 +1,7 @@
 {
-  "name": "Wetherspoon",
-  "zh": "Wetherspoon",
-  "zhHant": "Wetherspoon",
+  "names": {
+    "en": "Wetherspoon"
+  },
   "category": "lifestyle",
   "type": "bar",
   "about": "英国的酒吧",

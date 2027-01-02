@@ -1,7 +1,9 @@
 {
-  "name": "uhomes",
-  "zh": "异乡好居",
-  "zhHant": "異鄉好居",
+  "names": {
+    "en": "uhomes",
+    "zh-Hans": "异乡好居",
+    "zh-Hant": "異鄉好居"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "留学生公寓",

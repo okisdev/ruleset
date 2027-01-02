@@ -1,7 +1,7 @@
 {
-  "name": "ATSA",
-  "zh": "ATSA",
-  "zhHant": "ATSA",
+  "names": {
+    "en": "ATSA"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "秘鲁的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Tus Airways",
-  "zh": "图斯航空",
-  "zhHant": "圖斯航空",
+  "names": {
+    "en": "Tus Airways",
+    "zh-Hans": "图斯航空",
+    "zh-Hant": "圖斯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "塞浦路斯的航空公司",

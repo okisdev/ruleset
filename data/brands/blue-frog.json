@@ -1,7 +1,9 @@
 {
-  "name": "Blue Frog",
-  "zh": "蓝蛙",
-  "zhHant": "藍蛙",
+  "names": {
+    "en": "Blue Frog",
+    "zh-Hans": "蓝蛙",
+    "zh-Hant": "藍蛙"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "西餐",

@@ -1,7 +1,9 @@
 {
-  "name": "Huodongxing",
-  "zh": "活动行",
-  "zhHant": "活動行",
+  "names": {
+    "en": "Huodongxing",
+    "zh-Hans": "活动行",
+    "zh-Hant": "活動行"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "活动报名",

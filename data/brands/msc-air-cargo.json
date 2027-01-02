@@ -1,7 +1,9 @@
 {
-  "name": "MSC Air Cargo",
-  "zh": "地中海航运航空",
-  "zhHant": "地中海航運航空",
+  "names": {
+    "en": "MSC Air Cargo",
+    "zh-Hans": "地中海航运航空",
+    "zh-Hant": "地中海航運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "意大利的货运航空公司",

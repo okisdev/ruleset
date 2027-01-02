@@ -1,7 +1,7 @@
 {
-  "name": "Gmail",
-  "zh": "Gmail",
-  "zhHant": "Gmail",
+  "names": {
+    "en": "Gmail"
+  },
   "owner": "google",
   "category": "productivity",
   "type": "software",

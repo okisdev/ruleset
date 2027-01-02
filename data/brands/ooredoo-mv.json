@@ -1,7 +1,9 @@
 {
-  "name": "Ooredoo Maldives",
-  "zh": "Ooredoo 马尔代夫",
-  "zhHant": "Ooredoo 馬爾代夫",
+  "names": {
+    "en": "Ooredoo Maldives",
+    "zh-Hans": "Ooredoo 马尔代夫",
+    "zh-Hant": "Ooredoo 馬爾代夫"
+  },
   "owner": "ooredoo-group",
   "category": "lifestyle",
   "type": "telecom",

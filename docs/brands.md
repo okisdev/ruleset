@@ -12,7 +12,15 @@ Append each path to the published base URL. [Published files](../README.md#publi
 
 An `icon` is a path relative to the base URL. A path ending in `.mono.svg` is a single color mark to draw in the text color. A path ending in `.png` is a bitmap, usually an app icon with its own background. Use the path as it is, because the extension varies. When a brand has no icon, show a generic one for its `type`.
 
-`name` is English, `zh` is Simplified Chinese and `zhHant` is Traditional Chinese. All three are always present. They repeat the name a brand uses when it has no Chinese one.
+### Names
+
+`names` maps the [tag of a language](https://www.rfc-editor.org/rfc/rfc5646) to the name in it, such as `en`, `zh-Hans`, `zh-Hant`, `ja` or `ko`. Everything in the catalog that has a name has this map. A language without a name of its own is absent, and nothing is repeated to fill it. Expect more languages over time.
+
+```json
+{"names": {"en": "Ochanomizu Station", "zh-Hans": "御茶之水站", "zh-Hant": "御茶之水站", "ja": "御茶ノ水駅"}, "local": ["ja"]}
+```
+
+`local` lists the languages of the signs there, the main one first. It is absent where they are in English alone. Show the name in the language of the reader first, then the English one, then the first one of `local`. Show the name in `local` beside it, because that is what the signs say.
 
 `statements` holds regular expressions for how bank and card statements write the brand. Match each with the `i` and `u` flags against the merchant on the statement. When none matches, compare the merchant with the names and aliases.
 
@@ -35,11 +43,11 @@ Territories that share a code follow each other, with the one the code is named 
 `numbers/` tells where a phone number was issued and to which carrier. Write the number with its calling code and without signs, such as `8613016681234`. `files` in `numbers/index.json` lists the first digits that each file covers. Read the one that the number starts with, such as `numbers/861301.json`, and look for its longest start in `prefixes`.
 
 ```json
-{"places": [{"region": "cn", "name": "Shantou, Guangdong", "zh": "广东省汕头市", "zhHant": "廣東省汕頭市", "city": "cn-shantou"}], "carriers": [{"region": "cn", "name": "China Unicom", "zh": "中国联通", "zhHant": "中國聯通", "brand": "china-unicom"}], "prefixes": {"861301668": [0, 0]}}
+{"places": [{"region": "cn", "names": {"en": "Shantou, Guangdong", "zh-Hans": "广东省汕头市", "zh-Hant": "廣東省汕頭市"}, "city": "cn-shantou"}], "carriers": [{"region": "cn", "names": {"en": "China Unicom", "zh-Hans": "中国联通", "zh-Hant": "中國聯通"}, "brand": "china-unicom"}], "prefixes": {"861301668": [0, 0]}}
 ```
 
 - Each start holds the position of its place in `places` and of its carrier in `carriers`, or `null` when that is unknown.
-- `region` is absent when several territories share the start. `city` is an ID in [`cities.json`](#cities), and `brand` one in `brands.json`. A name in Chinese is absent when none is known.
+- `region` is absent when several territories share the start. `city` is an ID in [`cities.json`](#cities), and `brand` one in `brands.json`.
 - A number keeps its digits when it moves to another carrier, so `carriers` says who it was issued to and not who runs it now.
 - Every file has the `version` of the index that it belongs to. Read the index again when the two differ.
 - `notice` names the source and its license. Keep it with every copy.
@@ -141,7 +149,7 @@ Stations, lines and ferries of an airport are in the [transport networks](transp
 - `icao` is the code of four characters that pilots and flight trackers use, `VHHH`. It is absent when the airport has none.
 - `region` is the lowercase code of the territory it stands in.
 - `type` is `hub`, `large`, `medium`, `small`, `heliport` or `seaplane`. A hub has had more than ten million passengers in a year.
-- `name`, `zh` and `zhHant` name the airport. `city` holds the same three names for the city it serves, which can lie in another municipality or a neighboring country, and its `id` when `catalog/cities.json` lists it. A Chinese name that is not known repeats the English one.
+- [`names`](#names) and `local` name the airport. `city` holds the `names` of the city it serves, which can lie in another municipality or a neighboring country, and its `id` when `catalog/cities.json` lists it.
 - `position` is a longitude and a latitude.
 - `brand` is the `id` of the operator in the brand directory, when it has an entry there.
 
@@ -170,7 +178,7 @@ The currencies come from the CLDR of Unicode, the numbers from Wikidata and the 
 - `id` is unique and permanent. It is the `region` and the code, `cn-vnp`, the name where there is no code, `jp-tokyo`, or the item in Wikidata, `kr-q20415`.
 - `code` is the telegraph code of China Railway, which its tickets are booked by, or the code of the MTR. Other stations have none.
 - `type` is `railway`, `metro` or `light-rail`.
-- `name`, `zh` and `zhHant` name the station and `local` is its name where it stands, when that is neither English nor Chinese. A Chinese name that is not known repeats the English one.
+- [`names`](#names) and `local` name the station. A few stations have no English name.
 - `city` is the `id` in `catalog/cities.json` of the city it is in or next to, when that file lists it.
 - `position` is a longitude and a latitude, and `wikidata` its item in Wikidata.
 
@@ -181,7 +189,7 @@ The stations come from Wikidata, which is free of copyright. A railway station o
 `catalog/cities.json` lists under `cities` the larger cities of every territory and those that an airport serves.
 
 - `id` is unique in the file and permanent, `cn-yulin-shaanxi`. It starts with the `region`.
-- `name`, `zh` and `zhHant` name the city. A Chinese name that is not known repeats the English one.
+- [`names`](#names) and `local` name the city.
 - `subdivision` is the part of its ISO 3166-2 code after the country, `SN` of `CN-SN`. It is absent when none is known.
 - `position` is a longitude and a latitude in the city. An airport can be far from it.
 - `timezone` is its name in the IANA time zone database, `Asia/Shanghai`. All of mainland China keeps Beijing time. It is absent where the zone is not certain.
@@ -205,7 +213,7 @@ For example, a bank can issue a card that works on both a domestic network and V
 A SWIFT code, or BIC, names a bank or another institution in a transfer. `catalog/bics/<region>.json` lists under `bics` the codes of one territory, which characters 5 and 6 of a code name: `HSBCHKHH` is in `hk.json`.
 
 - `bic` holds the eight characters that name the institution. A code of eleven adds a branch, and `XXX` stands for the head office. Look up the first eight.
-- `name` is the legal name in Latin letters. `local` is the registered name when it is in another script.
+- [`names`](#names) holds the legal name, under `en` in Latin letters and under its own language when it is registered in another script.
 - `lei` is the legal entity identifier of the holder. The branches of one company abroad share it.
 
 The codes and identifiers come from the BIC to LEI table that SWIFT and GLEIF publish every month, and the names from the LEI records of GLEIF, which are in the public domain. The table covers institutions that have an LEI, so a code that is absent is unknown, not invalid. Its license lets anyone reuse it for any purpose as long as every copy carries the text in `notice`, which `catalog/banks.json` holds too. Keep that text when you pass the data on.
@@ -246,7 +254,7 @@ The country and AS tables are in the public domain. The files follow them weekly
 
 - `id` is the code that the group gives the hotel, `tperg` for Regent Taipei, or its name when the code is not known. Two groups may use the same code.
 - `region` is the lowercase code of the territory it stands in, `city` the city as the hotel states it.
-- `name` is English, or Japanese for Super Hotel, which gives no English names. The `city` of a Japanese address is in Japanese. `zh` and `zhHant` are present when the hotel or its group states them.
+- [`names`](#names) is in English, or in Japanese for Super Hotel, which gives no English names. The `city` of a Japanese address is in Japanese. A Chinese name is there when the hotel or its group states it.
 - `position` is a longitude and a latitude.
 - `address`, `phone` and `url`, its own page, may be absent.
 
@@ -257,7 +265,7 @@ The lists come from weekly crawls and hold some hotels that take bookings before
 `catalog/universities/<region>.json` lists under `universities` the universities and other schools of higher education in a territory, the best known first. `catalog/universities/names.json` holds the names and domains of all of them in one file. `catalog/hospitals/` holds the hospitals in the same form, under `hospitals`.
 
 - `id` is the last part of its ID in the [Research Organization Registry](https://ror.org), so `02zhqgq86` stands for `https://ror.org/02zhqgq86`.
-- `name` is English where the registry has an English name. `zh` and `zhHant` are present when a Chinese name is known, and `local` is its name in the main language of the territory when that is neither.
+- [`names`](#names) and `local` name it, with the name in the main language of the territory where the registry has it.
 - `aliases` lists short and former names, such as `HKU`.
 - `place` is its city as the registry names it, and `city` the ID of that city in [`cities.json`](#cities).
 - `position` is where it stands. When `near` is `true` it is the position of its city.
@@ -269,7 +277,7 @@ The lists come from weekly crawls and hold some hotels that take bookings before
 `catalog/stores/<id>/<region>.json` lists under `stores` the stores, stations or restaurants that a chain has in a territory. `<id>` is the brand in `catalog/brands.json`, and a file exists only where the chain has a store.
 
 - `id` is the code that the chain gives the store, or its position when it gives none. It is unique in its file.
-- `name` is what tells the store from the others, in the language of the chain. It is absent when the store is called like its brand.
+- [`names`](#names) is what tells the store from the others, in the one language that the chain writes it in. It is absent when the store is called like its brand.
 - `city`, `address` and `phone` are as the chain states them, and absent when it does not.
 - `position` is its longitude and latitude.
 

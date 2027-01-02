@@ -1,7 +1,7 @@
 {
-  "name": "ETAPA EP",
-  "zh": "ETAPA EP",
-  "zhHant": "ETAPA EP",
+  "names": {
+    "en": "ETAPA EP"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "厄瓜多尔的宽带",

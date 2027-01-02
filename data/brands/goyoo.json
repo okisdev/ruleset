@@ -1,7 +1,9 @@
 {
-  "name": "Longfor Goyoo",
-  "zh": "冠寓",
-  "zhHant": "冠寓",
+  "names": {
+    "en": "Longfor Goyoo",
+    "zh-Hans": "冠寓",
+    "zh-Hant": "冠寓"
+  },
   "owner": "longfor",
   "category": "lifestyle",
   "type": "rental",

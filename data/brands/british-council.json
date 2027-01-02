@@ -1,7 +1,9 @@
 {
-  "name": "British Council",
-  "zh": "英国文化教育协会",
-  "zhHant": "英國文化教育協會",
+  "names": {
+    "en": "British Council",
+    "zh-Hans": "英国文化教育协会",
+    "zh-Hant": "英國文化教育協會"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "雅思考试与课程",

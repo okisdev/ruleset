@@ -1,7 +1,9 @@
 {
-  "name": "Millennium Hotels",
-  "zh": "千禧酒店",
-  "zhHant": "千禧酒店",
+  "names": {
+    "en": "Millennium Hotels",
+    "zh-Hans": "千禧酒店",
+    "zh-Hant": "千禧酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "酒店集团",

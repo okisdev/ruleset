@@ -1,7 +1,7 @@
 {
-  "name": "Wings Air",
-  "zh": "Wings Air",
-  "zhHant": "Wings Air",
+  "names": {
+    "en": "Wings Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的航空公司"

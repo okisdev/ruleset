@@ -1,7 +1,9 @@
 {
-  "name": "China Minsheng Bank",
-  "zh": "民生银行",
-  "zhHant": "民生銀行",
+  "names": {
+    "en": "China Minsheng Bank",
+    "zh-Hans": "民生银行",
+    "zh-Hant": "民生銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

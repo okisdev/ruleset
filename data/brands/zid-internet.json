@@ -1,7 +1,7 @@
 {
-  "name": "ZiD Internet",
-  "zh": "ZiD Internet",
-  "zhHant": "ZiD Internet",
+  "names": {
+    "en": "ZiD Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

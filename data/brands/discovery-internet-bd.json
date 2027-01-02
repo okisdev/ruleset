@@ -1,7 +1,7 @@
 {
-  "name": "Discovery Internet",
-  "zh": "Discovery Internet",
-  "zhHant": "Discovery Internet",
+  "names": {
+    "en": "Discovery Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

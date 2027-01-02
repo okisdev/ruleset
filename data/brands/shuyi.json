@@ -1,7 +1,9 @@
 {
-  "name": "Shuyi",
-  "zh": "书亦烧仙草",
-  "zhHant": "書亦燒仙草",
+  "names": {
+    "en": "Shuyi",
+    "zh-Hans": "书亦烧仙草",
+    "zh-Hant": "書亦燒仙草"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "烧仙草",

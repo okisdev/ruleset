@@ -1,7 +1,9 @@
 {
-  "name": "UFC",
-  "zh": "终极格斗冠军赛",
-  "zhHant": "終極格鬥冠軍賽",
+  "names": {
+    "en": "UFC",
+    "zh-Hans": "终极格斗冠军赛",
+    "zh-Hant": "終極格鬥冠軍賽"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "格斗",

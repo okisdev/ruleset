@@ -1,7 +1,9 @@
 {
-  "name": "Lufthansa City Airlines",
-  "zh": "汉莎城市航空",
-  "zhHant": "漢莎城市航空",
+  "names": {
+    "en": "Lufthansa City Airlines",
+    "zh-Hans": "汉莎城市航空",
+    "zh-Hant": "漢莎城市航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "德国的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Youfone Netherlands",
-  "zh": "Youfone 荷兰",
-  "zhHant": "Youfone 荷蘭",
+  "names": {
+    "en": "Youfone Netherlands",
+    "zh-Hans": "Youfone 荷兰",
+    "zh-Hant": "Youfone 荷蘭"
+  },
   "owner": "kpn",
   "category": "lifestyle",
   "type": "telecom",

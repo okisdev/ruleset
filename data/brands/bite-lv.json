@@ -1,7 +1,9 @@
 {
-  "name": "Bite Latvia",
-  "zh": "Bite 拉脱维亚",
-  "zhHant": "Bite 拉脫維亞",
+  "names": {
+    "en": "Bite Latvia",
+    "zh-Hans": "Bite 拉脱维亚",
+    "zh-Hant": "Bite 拉脫維亞"
+  },
   "owner": "bite-group",
   "category": "lifestyle",
   "type": "telecom",

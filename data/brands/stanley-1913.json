@@ -1,7 +1,7 @@
 {
-  "name": "Stanley 1913",
-  "zh": "Stanley 1913",
-  "zhHant": "Stanley 1913",
+  "names": {
+    "en": "Stanley 1913"
+  },
   "category": "shopping",
   "type": "household",
   "about": "保温杯",

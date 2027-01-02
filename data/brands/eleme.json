@@ -1,7 +1,9 @@
 {
-  "name": "Ele.me",
-  "zh": "饿了么",
-  "zhHant": "餓了麼",
+  "names": {
+    "en": "Ele.me",
+    "zh-Hans": "饿了么",
+    "zh-Hant": "餓了麼"
+  },
   "owner": "alibaba",
   "category": "lifestyle",
   "type": "food-delivery",

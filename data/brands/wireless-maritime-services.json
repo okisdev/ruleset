@@ -1,7 +1,7 @@
 {
-  "name": "Wireless Maritime Services",
-  "zh": "Wireless Maritime Services",
-  "zhHant": "Wireless Maritime Services",
+  "names": {
+    "en": "Wireless Maritime Services"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的运营商",

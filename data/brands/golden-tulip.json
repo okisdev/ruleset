@@ -1,7 +1,9 @@
 {
-  "name": "Golden Tulip",
-  "zh": "郁锦香酒店",
-  "zhHant": "鬱錦香酒店",
+  "names": {
+    "en": "Golden Tulip",
+    "zh-Hans": "郁锦香酒店",
+    "zh-Hant": "鬱錦香酒店"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

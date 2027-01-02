@@ -1,7 +1,9 @@
 {
-  "name": "Tao Tao Ju",
-  "zh": "陶陶居",
-  "zhHant": "陶陶居",
+  "names": {
+    "en": "Tao Tao Ju",
+    "zh-Hans": "陶陶居",
+    "zh-Hant": "陶陶居"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "早茶",

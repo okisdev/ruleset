@@ -1,7 +1,9 @@
 {
-  "name": "Singtel",
-  "zh": "新加坡电信",
-  "zhHant": "新加坡電信",
+  "names": {
+    "en": "Singtel",
+    "zh-Hans": "新加坡电信",
+    "zh-Hant": "新加坡電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新加坡的运营商",

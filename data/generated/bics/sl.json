@@ -1,4 +1,4 @@
 {
-  "ABSFSLFR": {"name":"Access Bank (SL) Limited","lei":"254900S9RUZCQQBOY679"},
-  "ECOCSLFR": {"name":"Ecobank Sierra Leone Limited","lei":"254900TR3TYJYAR82U03"}
+  "ABSFSLFR": {"names":{"en":"Access Bank (SL) Limited"},"lei":"254900S9RUZCQQBOY679"},
+  "ECOCSLFR": {"names":{"en":"Ecobank Sierra Leone Limited"},"lei":"254900TR3TYJYAR82U03"}
 }

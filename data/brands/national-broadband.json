@@ -1,7 +1,7 @@
 {
-  "name": "National Broadband",
-  "zh": "National Broadband",
-  "zhHant": "National Broadband",
+  "names": {
+    "en": "National Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

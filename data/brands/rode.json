@@ -1,7 +1,9 @@
 {
-  "name": "RØDE",
-  "zh": "罗德",
-  "zhHant": "羅德",
+  "names": {
+    "en": "RØDE",
+    "zh-Hans": "罗德",
+    "zh-Hant": "羅德"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "麦克风",

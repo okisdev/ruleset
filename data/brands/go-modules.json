@@ -1,7 +1,7 @@
 {
-  "name": "Go modules",
-  "zh": "Go modules",
-  "zhHant": "Go modules",
+  "names": {
+    "en": "Go modules"
+  },
   "owner": "google",
   "category": "developer",
   "type": "software",

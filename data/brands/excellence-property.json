@@ -1,7 +1,9 @@
 {
-  "name": "Excellence CM",
-  "zh": "卓越商企服务",
-  "zhHant": "卓越商企服務",
+  "names": {
+    "en": "Excellence CM",
+    "zh-Hans": "卓越商企服务",
+    "zh-Hant": "卓越商企服務"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业服务",

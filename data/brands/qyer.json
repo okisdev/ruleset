@@ -1,7 +1,9 @@
 {
-  "name": "Qyer",
-  "zh": "穷游",
-  "zhHant": "窮遊",
+  "names": {
+    "en": "Qyer",
+    "zh-Hans": "穷游",
+    "zh-Hant": "窮遊"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "旅行社区",

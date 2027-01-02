@@ -1,7 +1,9 @@
 {
-  "name": "Ooredoo Oman",
-  "zh": "Ooredoo 阿曼",
-  "zhHant": "Ooredoo 阿曼",
+  "names": {
+    "en": "Ooredoo Oman",
+    "zh-Hans": "Ooredoo 阿曼",
+    "zh-Hant": "Ooredoo 阿曼"
+  },
   "owner": "ooredoo-group",
   "category": "lifestyle",
   "type": "telecom",

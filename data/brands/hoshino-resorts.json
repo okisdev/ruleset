@@ -1,7 +1,9 @@
 {
-  "name": "Hoshino Resorts",
-  "zh": "星野集团",
-  "zhHant": "星野集團",
+  "names": {
+    "en": "Hoshino Resorts",
+    "zh-Hans": "星野集团",
+    "zh-Hant": "星野集團"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "日本的度假酒店",

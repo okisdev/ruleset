@@ -1,7 +1,9 @@
 {
-  "name": "Liquid Home Tanzania",
-  "zh": "Liquid Home 坦桑尼亚",
-  "zhHant": "Liquid Home 坦桑尼亞",
+  "names": {
+    "en": "Liquid Home Tanzania",
+    "zh-Hans": "Liquid Home 坦桑尼亚",
+    "zh-Hant": "Liquid Home 坦桑尼亞"
+  },
   "owner": "cassava-technologies",
   "category": "lifestyle",
   "type": "telecom",

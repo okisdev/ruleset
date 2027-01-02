@@ -1,7 +1,7 @@
 {
-  "name": "me&you mobile",
-  "zh": "me&you mobile",
-  "zhHant": "me&you mobile",
+  "names": {
+    "en": "me&you mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的虚拟运营商",

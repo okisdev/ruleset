@@ -1,7 +1,7 @@
 {
-  "name": "Avianca Cargo",
-  "zh": "Avianca Cargo",
-  "zhHant": "Avianca Cargo",
+  "names": {
+    "en": "Avianca Cargo"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "哥伦比亚的货运航空公司",

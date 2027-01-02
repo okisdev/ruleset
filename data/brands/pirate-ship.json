@@ -1,7 +1,7 @@
 {
-  "name": "Pirate Ship",
-  "zh": "Pirate Ship",
-  "zhHant": "Pirate Ship",
+  "names": {
+    "en": "Pirate Ship"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "美国的运单打折",

@@ -1,7 +1,9 @@
 {
-  "name": "Lexus",
-  "zh": "雷克萨斯",
-  "zhHant": "凌志",
+  "names": {
+    "en": "Lexus",
+    "zh-Hans": "雷克萨斯",
+    "zh-Hant": "凌志"
+  },
   "owner": "toyota",
   "category": "lifestyle",
   "type": "automaker",

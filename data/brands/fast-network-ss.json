@@ -1,7 +1,9 @@
 {
-  "name": "Fast Network South Sudan",
-  "zh": "Fast Network 南苏丹",
-  "zhHant": "Fast Network 南蘇丹",
+  "names": {
+    "en": "Fast Network South Sudan",
+    "zh-Hans": "Fast Network 南苏丹",
+    "zh-Hant": "Fast Network 南蘇丹"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南苏丹的宽带",

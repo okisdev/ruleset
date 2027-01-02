@@ -1,7 +1,9 @@
 {
-  "name": "Regus",
-  "zh": "雷格斯",
-  "zhHant": "雷格斯",
+  "names": {
+    "en": "Regus",
+    "zh-Hans": "雷格斯",
+    "zh-Hant": "雷格斯"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "共享办公",

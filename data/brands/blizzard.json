@@ -1,7 +1,9 @@
 {
-  "name": "Blizzard",
-  "zh": "暴雪",
-  "zhHant": "暴雪",
+  "names": {
+    "en": "Blizzard",
+    "zh-Hans": "暴雪",
+    "zh-Hant": "暴雪"
+  },
   "owner": "microsoft",
   "category": "gaming",
   "type": "gaming",

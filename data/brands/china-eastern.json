@@ -1,7 +1,9 @@
 {
-  "name": "China Eastern",
-  "zh": "中国东方航空",
-  "zhHant": "中國東方航空",
+  "names": {
+    "en": "China Eastern",
+    "zh-Hans": "中国东方航空",
+    "zh-Hant": "中國東方航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

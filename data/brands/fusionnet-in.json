@@ -1,7 +1,7 @@
 {
-  "name": "Fusionnet",
-  "zh": "Fusionnet",
-  "zhHant": "Fusionnet",
+  "names": {
+    "en": "Fusionnet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

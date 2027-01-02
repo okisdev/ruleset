@@ -1,7 +1,7 @@
 {
-  "name": "Qeshm Fars Air",
-  "zh": "Qeshm Fars Air",
-  "zhHant": "Qeshm Fars Air",
+  "names": {
+    "en": "Qeshm Fars Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的货运航空公司"

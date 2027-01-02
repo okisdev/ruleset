@@ -1,7 +1,7 @@
 {
-  "name": "K2 Telecom",
-  "zh": "K2 Telecom",
-  "zhHant": "K2 Telecom",
+  "names": {
+    "en": "K2 Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌干达的虚拟运营商",

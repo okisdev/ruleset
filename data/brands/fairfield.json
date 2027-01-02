@@ -1,7 +1,9 @@
 {
-  "name": "Fairfield by Marriott",
-  "zh": "万枫酒店",
-  "zhHant": "萬楓酒店",
+  "names": {
+    "en": "Fairfield by Marriott",
+    "zh-Hans": "万枫酒店",
+    "zh-Hant": "萬楓酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "Cal.com",
-  "zh": "Cal.com",
-  "zhHant": "Cal.com",
+  "names": {
+    "en": "Cal.com"
+  },
   "category": "productivity",
   "type": "software",
   "about": "日程预约",

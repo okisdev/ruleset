@@ -1,7 +1,7 @@
 {
-  "name": "Udemy",
-  "zh": "Udemy",
-  "zhHant": "Udemy",
+  "names": {
+    "en": "Udemy"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "在线课程",

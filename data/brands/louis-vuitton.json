@@ -1,7 +1,9 @@
 {
-  "name": "Louis Vuitton",
-  "zh": "路易威登",
-  "zhHant": "路易威登",
+  "names": {
+    "en": "Louis Vuitton",
+    "zh-Hans": "路易威登",
+    "zh-Hant": "路易威登"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

@@ -1,7 +1,7 @@
 {
-  "name": "DICE",
-  "zh": "DICE",
-  "zhHant": "DICE",
+  "names": {
+    "en": "DICE"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "演出票",

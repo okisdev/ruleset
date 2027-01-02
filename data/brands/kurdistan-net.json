@@ -1,7 +1,7 @@
 {
-  "name": "Kurdistan Net",
-  "zh": "Kurdistan Net",
-  "zhHant": "Kurdistan Net",
+  "names": {
+    "en": "Kurdistan Net"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的宽带",

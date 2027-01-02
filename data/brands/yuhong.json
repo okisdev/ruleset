@@ -1,7 +1,9 @@
 {
-  "name": "Oriental Yuhong",
-  "zh": "东方雨虹",
-  "zhHant": "東方雨虹",
+  "names": {
+    "en": "Oriental Yuhong",
+    "zh-Hans": "东方雨虹",
+    "zh-Hant": "東方雨虹"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "防水材料",

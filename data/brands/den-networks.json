@@ -1,7 +1,7 @@
 {
-  "name": "DEN Networks",
-  "zh": "DEN Networks",
-  "zhHant": "DEN Networks",
+  "names": {
+    "en": "DEN Networks"
+  },
   "owner": "reliance-industries",
   "category": "lifestyle",
   "type": "telecom",

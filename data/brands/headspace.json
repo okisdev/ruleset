@@ -1,7 +1,7 @@
 {
-  "name": "Headspace",
-  "zh": "Headspace",
-  "zhHant": "Headspace",
+  "names": {
+    "en": "Headspace"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "冥想",

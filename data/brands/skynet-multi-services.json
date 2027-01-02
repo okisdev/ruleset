@@ -1,7 +1,7 @@
 {
-  "name": "SkyNet Multi Services",
-  "zh": "SkyNet Multi Services",
-  "zhHant": "SkyNet Multi Services",
+  "names": {
+    "en": "SkyNet Multi Services"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

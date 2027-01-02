@@ -1,7 +1,7 @@
 {
-  "name": "SK 7mobile",
-  "zh": "SK 7mobile",
-  "zhHant": "SK 7mobile",
+  "names": {
+    "en": "SK 7mobile"
+  },
   "owner": "sk-telecom",
   "category": "lifestyle",
   "type": "telecom",

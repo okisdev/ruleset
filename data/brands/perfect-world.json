@@ -1,7 +1,9 @@
 {
-  "name": "Perfect World",
-  "zh": "完美世界",
-  "zhHant": "完美世界",
+  "names": {
+    "en": "Perfect World",
+    "zh-Hans": "完美世界",
+    "zh-Hant": "完美世界"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏",

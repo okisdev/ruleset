@@ -1,7 +1,7 @@
 {
-  "name": "Sacomtel",
-  "zh": "Sacomtel",
-  "zhHant": "Sacomtel",
+  "names": {
+    "en": "Sacomtel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "东帝汶的宽带",

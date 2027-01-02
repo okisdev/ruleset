@@ -1,7 +1,7 @@
 {
-  "name": "@nifty",
-  "zh": "@nifty",
-  "zhHant": "@nifty",
+  "names": {
+    "en": "@nifty"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "White Castle",
-  "zh": "白色城堡",
-  "zhHant": "白色城堡",
+  "names": {
+    "en": "White Castle",
+    "zh-Hans": "白色城堡",
+    "zh-Hant": "白色城堡"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的汉堡",

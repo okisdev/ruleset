@@ -1,7 +1,7 @@
 {
-  "name": "ESPN",
-  "zh": "ESPN",
-  "zhHant": "ESPN",
+  "names": {
+    "en": "ESPN"
+  },
   "category": "video",
   "type": "streaming",
   "about": "美国的体育频道",

@@ -1,7 +1,7 @@
 {
-  "name": "Suomen Yhteisverkko",
-  "zh": "Suomen Yhteisverkko",
-  "zhHant": "Suomen Yhteisverkko",
+  "names": {
+    "en": "Suomen Yhteisverkko"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "芬兰的运营商",

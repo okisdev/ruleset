@@ -1,7 +1,7 @@
 {
-  "name": "Habari Node",
-  "zh": "Habari Node",
-  "zhHant": "Habari Node",
+  "names": {
+    "en": "Habari Node"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "坦桑尼亚的宽带",

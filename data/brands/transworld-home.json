@@ -1,7 +1,7 @@
 {
-  "name": "Transworld Home",
-  "zh": "Transworld Home",
-  "zhHant": "Transworld Home",
+  "names": {
+    "en": "Transworld Home"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

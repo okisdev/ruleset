@@ -1,7 +1,9 @@
 {
-  "name": "Dongguan Rural Commercial Bank",
-  "zh": "东莞农商银行",
-  "zhHant": "東莞農商銀行",
+  "names": {
+    "en": "Dongguan Rural Commercial Bank",
+    "zh-Hans": "东莞农商银行",
+    "zh-Hant": "東莞農商銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

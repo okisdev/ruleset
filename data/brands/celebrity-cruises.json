@@ -1,7 +1,9 @@
 {
-  "name": "Celebrity Cruises",
-  "zh": "精致邮轮",
-  "zhHant": "精緻郵輪",
+  "names": {
+    "en": "Celebrity Cruises",
+    "zh-Hans": "精致邮轮",
+    "zh-Hant": "精緻郵輪"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

@@ -1,7 +1,9 @@
 {
-  "name": "UPS",
-  "zh": "联合包裹",
-  "zhHant": "聯合包裹",
+  "names": {
+    "en": "UPS",
+    "zh-Hans": "联合包裹",
+    "zh-Hant": "聯合包裹"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "国际快递",

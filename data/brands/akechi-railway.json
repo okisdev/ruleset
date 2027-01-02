@@ -1,7 +1,9 @@
 {
-  "name": "Akechi Railway",
-  "zh": "明知铁道",
-  "zhHant": "明知鐵道",
+  "names": {
+    "en": "Akechi Railway",
+    "zh-Hans": "明知铁道",
+    "zh-Hant": "明知鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

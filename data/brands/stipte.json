@@ -1,7 +1,7 @@
 {
-  "name": "Stipte",
-  "zh": "Stipte",
-  "zhHant": "Stipte",
+  "names": {
+    "en": "Stipte"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "荷兰的宽带",

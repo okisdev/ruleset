@@ -1,7 +1,7 @@
 {
-  "name": "lululemon",
-  "zh": "lululemon",
-  "zhHant": "lululemon",
+  "names": {
+    "en": "lululemon"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "瑜伽和运动服饰",

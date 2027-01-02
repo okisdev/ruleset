@@ -1,7 +1,7 @@
 {
-  "name": "Atom Tickets",
-  "zh": "Atom Tickets",
-  "zhHant": "Atom Tickets",
+  "names": {
+    "en": "Atom Tickets"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "电影票",

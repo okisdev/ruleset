@@ -1,7 +1,9 @@
 {
-  "name": "simyo Germany",
-  "zh": "simyo 德国",
-  "zhHant": "simyo 德國",
+  "names": {
+    "en": "simyo Germany",
+    "zh-Hans": "simyo 德国",
+    "zh-Hant": "simyo 德國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的虚拟运营商",

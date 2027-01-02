@@ -1,7 +1,7 @@
 {
-  "name": "Vivacom",
-  "zh": "Vivacom",
-  "zhHant": "Vivacom",
+  "names": {
+    "en": "Vivacom"
+  },
   "owner": "united-group",
   "category": "lifestyle",
   "type": "telecom",

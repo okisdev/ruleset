@@ -1,7 +1,7 @@
 {
-  "name": "Datec PNG",
-  "zh": "Datec PNG",
-  "zhHant": "Datec PNG",
+  "names": {
+    "en": "Datec PNG"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴布亚新几内亚的宽带",

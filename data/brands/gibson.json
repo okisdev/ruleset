@@ -1,7 +1,9 @@
 {
-  "name": "Gibson",
-  "zh": "吉普森",
-  "zhHant": "吉普森",
+  "names": {
+    "en": "Gibson",
+    "zh-Hans": "吉普森",
+    "zh-Hant": "吉普森"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "吉他",

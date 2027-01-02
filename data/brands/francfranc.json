@@ -1,7 +1,7 @@
 {
-  "name": "Francfranc",
-  "zh": "Francfranc",
-  "zhHant": "Francfranc",
+  "names": {
+    "en": "Francfranc"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "日本的家居",

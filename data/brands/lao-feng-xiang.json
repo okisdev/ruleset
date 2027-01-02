@@ -1,7 +1,9 @@
 {
-  "name": "Lao Feng Xiang",
-  "zh": "老凤祥",
-  "zhHant": "老鳳祥",
+  "names": {
+    "en": "Lao Feng Xiang",
+    "zh-Hans": "老凤祥",
+    "zh-Hant": "老鳳祥"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "珠宝和黄金",

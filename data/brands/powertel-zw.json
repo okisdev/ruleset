@@ -1,7 +1,9 @@
 {
-  "name": "PowerTel Zimbabwe",
-  "zh": "PowerTel 津巴布韦",
-  "zhHant": "PowerTel 津巴布韋",
+  "names": {
+    "en": "PowerTel Zimbabwe",
+    "zh-Hans": "PowerTel 津巴布韦",
+    "zh-Hant": "PowerTel 津巴布韋"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "津巴布韦的宽带",

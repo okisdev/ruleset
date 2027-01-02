@@ -1,7 +1,9 @@
 {
-  "name": "Toys\"R\"Us",
-  "zh": "玩具反斗城",
-  "zhHant": "玩具「反」斗城",
+  "names": {
+    "en": "Toys\"R\"Us",
+    "zh-Hans": "玩具反斗城",
+    "zh-Hant": "玩具「反」斗城"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "玩具",

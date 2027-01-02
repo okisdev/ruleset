@@ -1,7 +1,7 @@
 {
-  "name": "Air1Air",
-  "zh": "Air1Air",
-  "zhHant": "Air1Air",
+  "names": {
+    "en": "Air1Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司",

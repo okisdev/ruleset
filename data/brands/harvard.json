@@ -1,7 +1,9 @@
 {
-  "name": "Harvard University",
-  "zh": "哈佛大学",
-  "zhHant": "哈佛大學",
+  "names": {
+    "en": "Harvard University",
+    "zh-Hans": "哈佛大学",
+    "zh-Hant": "哈佛大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

@@ -1,7 +1,7 @@
 {
-  "name": "Acne Studios",
-  "zh": "Acne Studios",
-  "zhHant": "Acne Studios",
+  "names": {
+    "en": "Acne Studios"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

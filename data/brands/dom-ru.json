@@ -1,7 +1,7 @@
 {
-  "name": "Dom.ru",
-  "zh": "Dom.ru",
-  "zhHant": "Dom.ru",
+  "names": {
+    "en": "Dom.ru"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

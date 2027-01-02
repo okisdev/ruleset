@@ -1,7 +1,7 @@
 {
-  "name": "Precision Air",
-  "zh": "Precision Air",
-  "zhHant": "Precision Air",
+  "names": {
+    "en": "Precision Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "坦桑尼亚的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Nothing Bundt Cakes",
-  "zh": "Nothing Bundt Cakes",
-  "zhHant": "Nothing Bundt Cakes",
+  "names": {
+    "en": "Nothing Bundt Cakes"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "蛋糕",

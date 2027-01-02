@@ -1,7 +1,9 @@
 {
-  "name": "Puma",
-  "zh": "彪马",
-  "zhHant": "彪馬",
+  "names": {
+    "en": "Puma",
+    "zh-Hans": "彪马",
+    "zh-Hant": "彪馬"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋服",

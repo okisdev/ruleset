@@ -1,7 +1,9 @@
 {
-  "name": "Siji Minfu",
-  "zh": "四季民福",
-  "zhHant": "四季民福",
+  "names": {
+    "en": "Siji Minfu",
+    "zh-Hans": "四季民福",
+    "zh-Hant": "四季民福"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "烤鸭",

@@ -1,7 +1,7 @@
 {
-  "name": "Taquan Air",
-  "zh": "Taquan Air",
-  "zhHant": "Taquan Air",
+  "names": {
+    "en": "Taquan Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

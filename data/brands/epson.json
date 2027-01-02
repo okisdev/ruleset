@@ -1,7 +1,9 @@
 {
-  "name": "Epson",
-  "zh": "爱普生",
-  "zhHant": "愛普生",
+  "names": {
+    "en": "Epson",
+    "zh-Hans": "爱普生",
+    "zh-Hant": "愛普生"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "打印机与投影",

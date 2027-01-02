@@ -1,7 +1,9 @@
 {
-  "name": "1919",
-  "zh": "1919 酒类直供",
-  "zhHant": "1919 酒類直供",
+  "names": {
+    "en": "1919",
+    "zh-Hans": "1919 酒类直供",
+    "zh-Hant": "1919 酒類直供"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "酒类连锁",

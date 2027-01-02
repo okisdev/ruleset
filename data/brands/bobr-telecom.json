@@ -1,7 +1,7 @@
 {
-  "name": "Bobr Telecom",
-  "zh": "Bobr Telecom",
-  "zhHant": "Bobr Telecom",
+  "names": {
+    "en": "Bobr Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

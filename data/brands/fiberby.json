@@ -1,7 +1,7 @@
 {
-  "name": "Fiberby",
-  "zh": "Fiberby",
-  "zhHant": "Fiberby",
+  "names": {
+    "en": "Fiberby"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

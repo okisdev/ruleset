@@ -1,7 +1,9 @@
 {
-  "name": "Maoye",
-  "zh": "茂业百货",
-  "zhHant": "茂業百貨",
+  "names": {
+    "en": "Maoye",
+    "zh-Hans": "茂业百货",
+    "zh-Hant": "茂業百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "百货",

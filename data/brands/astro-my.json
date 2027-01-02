@@ -1,7 +1,9 @@
 {
-  "name": "Astro Malaysia",
-  "zh": "Astro 马来西亚",
-  "zhHant": "Astro 馬來西亞",
+  "names": {
+    "en": "Astro Malaysia",
+    "zh-Hans": "Astro 马来西亚",
+    "zh-Hant": "Astro 馬來西亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的卫星宽带",

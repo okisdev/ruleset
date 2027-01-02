@@ -1,7 +1,9 @@
 {
-  "name": "Daoxiangcun",
-  "zh": "稻香村",
-  "zhHant": "稻香村",
+  "names": {
+    "en": "Daoxiangcun",
+    "zh-Hans": "稻香村",
+    "zh-Hant": "稻香村"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "糕点",

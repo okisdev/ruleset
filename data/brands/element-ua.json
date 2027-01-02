@@ -1,7 +1,9 @@
 {
-  "name": "Element Ukraine",
-  "zh": "Element 乌克兰",
-  "zhHant": "Element 烏克蘭",
+  "names": {
+    "en": "Element Ukraine",
+    "zh-Hans": "Element 乌克兰",
+    "zh-Hant": "Element 烏克蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

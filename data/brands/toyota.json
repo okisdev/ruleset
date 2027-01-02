@@ -1,7 +1,9 @@
 {
-  "name": "Toyota",
-  "zh": "丰田",
-  "zhHant": "豐田",
+  "names": {
+    "en": "Toyota",
+    "zh-Hans": "丰田",
+    "zh-Hant": "豐田"
+  },
   "owner": "toyota",
   "category": "lifestyle",
   "type": "automaker",

@@ -1,7 +1,9 @@
 {
-  "name": "Douyin",
-  "zh": "抖音",
-  "zhHant": "抖音",
+  "names": {
+    "en": "Douyin",
+    "zh-Hans": "抖音",
+    "zh-Hant": "抖音"
+  },
   "owner": "bytedance",
   "category": "video",
   "type": "streaming",

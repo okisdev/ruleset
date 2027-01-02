@@ -1,7 +1,9 @@
 {
-  "name": "Libyan Airlines",
-  "zh": "利比亚航空",
-  "zhHant": "利比亞航空",
+  "names": {
+    "en": "Libyan Airlines",
+    "zh-Hans": "利比亚航空",
+    "zh-Hant": "利比亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "利比亚的航空公司",

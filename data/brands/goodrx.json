@@ -1,7 +1,7 @@
 {
-  "name": "GoodRx",
-  "zh": "GoodRx",
-  "zhHant": "GoodRx",
+  "names": {
+    "en": "GoodRx"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "美国的处方药折扣",

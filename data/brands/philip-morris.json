@@ -1,7 +1,9 @@
 {
-  "name": "Philip Morris",
-  "zh": "菲利普莫里斯",
-  "zhHant": "菲利普莫里斯",
+  "names": {
+    "en": "Philip Morris",
+    "zh-Hans": "菲利普莫里斯",
+    "zh-Hant": "菲利普莫里斯"
+  },
   "category": "shopping",
   "type": "tobacco",
   "about": "烟草",

@@ -1,7 +1,9 @@
 {
-  "name": "Sky Angkor Airlines",
-  "zh": "天翼亚洲航空",
-  "zhHant": "天翼亞洲航空",
+  "names": {
+    "en": "Sky Angkor Airlines",
+    "zh-Hans": "天翼亚洲航空",
+    "zh-Hant": "天翼亞洲航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "柬埔寨的航空公司"

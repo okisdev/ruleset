@@ -1,7 +1,7 @@
 {
-  "name": "Stumptown Coffee",
-  "zh": "Stumptown Coffee",
-  "zhHant": "Stumptown Coffee",
+  "names": {
+    "en": "Stumptown Coffee"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "咖啡",

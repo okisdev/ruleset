@@ -1,7 +1,7 @@
 {
-  "name": "1pMobile",
-  "zh": "1pMobile",
-  "zhHant": "1pMobile",
+  "names": {
+    "en": "1pMobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的虚拟运营商",

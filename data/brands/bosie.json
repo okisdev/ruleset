@@ -1,7 +1,9 @@
 {
-  "name": "bosie",
-  "zh": "伯喜",
-  "zhHant": "伯喜",
+  "names": {
+    "en": "bosie",
+    "zh-Hans": "伯喜",
+    "zh-Hant": "伯喜"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装"

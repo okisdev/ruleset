@@ -1,7 +1,9 @@
 {
-  "name": "Team Telecom Armenia",
-  "zh": "Team Telecom 亚美尼亚",
-  "zhHant": "Team Telecom 亞美尼亞",
+  "names": {
+    "en": "Team Telecom Armenia",
+    "zh-Hans": "Team Telecom 亚美尼亚",
+    "zh-Hant": "Team Telecom 亞美尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的运营商",

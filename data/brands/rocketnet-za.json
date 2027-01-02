@@ -1,7 +1,7 @@
 {
-  "name": "RocketNet",
-  "zh": "RocketNet",
-  "zhHant": "RocketNet",
+  "names": {
+    "en": "RocketNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

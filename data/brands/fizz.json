@@ -1,7 +1,7 @@
 {
-  "name": "Fizz",
-  "zh": "Fizz",
-  "zhHant": "Fizz",
+  "names": {
+    "en": "Fizz"
+  },
   "owner": "quebecor",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Yas Tanzania",
-  "zh": "Yas 坦桑尼亚",
-  "zhHant": "Yas 坦桑尼亞",
+  "names": {
+    "en": "Yas Tanzania",
+    "zh-Hans": "Yas 坦桑尼亚",
+    "zh-Hant": "Yas 坦桑尼亞"
+  },
   "owner": "axian",
   "category": "lifestyle",
   "type": "telecom",

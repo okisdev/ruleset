@@ -1,7 +1,9 @@
 {
-  "name": "China Travel Service",
-  "zh": "香港中国旅行社",
-  "zhHant": "香港中國旅行社",
+  "names": {
+    "en": "China Travel Service",
+    "zh-Hans": "香港中国旅行社",
+    "zh-Hant": "香港中國旅行社"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "回乡证与旅行团",

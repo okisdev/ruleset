@@ -1,7 +1,9 @@
 {
-  "name": "Telecel Central African Republic",
-  "zh": "Telecel 中非共和国",
-  "zhHant": "Telecel 中非共和國",
+  "names": {
+    "en": "Telecel Central African Republic",
+    "zh-Hans": "Telecel 中非共和国",
+    "zh-Hant": "Telecel 中非共和國"
+  },
   "owner": "telecel-group",
   "category": "lifestyle",
   "type": "telecom",

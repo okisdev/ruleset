@@ -1,7 +1,9 @@
 {
-  "name": "EgyptAir",
-  "zh": "埃及航空",
-  "zhHant": "埃及航空",
+  "names": {
+    "en": "EgyptAir",
+    "zh-Hans": "埃及航空",
+    "zh-Hant": "埃及航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

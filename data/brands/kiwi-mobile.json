@@ -1,7 +1,7 @@
 {
-  "name": "Kiwi Mobile",
-  "zh": "Kiwi Mobile",
-  "zhHant": "Kiwi Mobile",
+  "names": {
+    "en": "Kiwi Mobile"
+  },
   "owner": "electric-kiwi",
   "category": "lifestyle",
   "type": "telecom",

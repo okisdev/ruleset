@@ -1,7 +1,9 @@
 {
-  "name": "Hilton Garden Inn",
-  "zh": "希尔顿花园酒店",
-  "zhHant": "希爾頓花園酒店",
+  "names": {
+    "en": "Hilton Garden Inn",
+    "zh-Hans": "希尔顿花园酒店",
+    "zh-Hant": "希爾頓花園酒店"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

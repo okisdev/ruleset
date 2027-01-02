@@ -1,5 +1,5 @@
 {
-  "bonaire": {"name":"Bonaire","zh":"博奈尔","zhHant":"博奈爾","position":[-68.25,12.2],"timezone":"America/Kralendijk","wikidata":"Q25396"},
-  "saba": {"name":"Saba","zh":"萨巴","zhHant":"薩巴","position":[-63.2375,17.6325],"timezone":"America/Kralendijk","wikidata":"Q25528"},
-  "sint-eustatius": {"name":"Sint Eustatius","zh":"圣尤斯特歇斯","zhHant":"聖尤斯特歇斯","position":[-62.975,17.495],"timezone":"America/Kralendijk","wikidata":"Q26180"}
+  "bonaire": {"names":{"en":"Bonaire","zh-Hans":"博奈尔","zh-Hant":"博奈爾"},"position":[-68.25,12.2],"timezone":"America/Kralendijk","wikidata":"Q25396"},
+  "saba": {"names":{"en":"Saba","zh-Hans":"萨巴","zh-Hant":"薩巴"},"position":[-63.2375,17.6325],"timezone":"America/Kralendijk","wikidata":"Q25528"},
+  "sint-eustatius": {"names":{"en":"Sint Eustatius","zh-Hans":"圣尤斯特歇斯","zh-Hant":"聖尤斯特歇斯"},"position":[-62.975,17.495],"timezone":"America/Kralendijk","wikidata":"Q26180"}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "5i5j",
-  "zh": "我爱我家",
-  "zhHant": "我愛我家",
+  "names": {
+    "en": "5i5j",
+    "zh-Hans": "我爱我家",
+    "zh-Hant": "我愛我家"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "地产代理",

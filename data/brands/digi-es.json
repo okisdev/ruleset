@@ -1,7 +1,9 @@
 {
-  "name": "DIGI Spain",
-  "zh": "DIGI 西班牙",
-  "zhHant": "DIGI 西班牙",
+  "names": {
+    "en": "DIGI Spain",
+    "zh-Hans": "DIGI 西班牙",
+    "zh-Hant": "DIGI 西班牙"
+  },
   "owner": "digi-group",
   "category": "lifestyle",
   "type": "telecom",

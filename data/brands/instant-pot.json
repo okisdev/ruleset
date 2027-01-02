@@ -1,7 +1,7 @@
 {
-  "name": "Instant Pot",
-  "zh": "Instant Pot",
-  "zhHant": "Instant Pot",
+  "names": {
+    "en": "Instant Pot"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "电压力锅",

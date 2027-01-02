@@ -1,7 +1,7 @@
 {
-  "name": "Andrews & Arnold",
-  "zh": "Andrews & Arnold",
-  "zhHant": "Andrews & Arnold",
+  "names": {
+    "en": "Andrews & Arnold"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

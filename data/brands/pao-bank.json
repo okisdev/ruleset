@@ -1,7 +1,9 @@
 {
-  "name": "PAObank",
-  "zh": "平安壹账通银行",
-  "zhHant": "平安壹賬通銀行",
+  "names": {
+    "en": "PAObank",
+    "zh-Hans": "平安壹账通银行",
+    "zh-Hant": "平安壹賬通銀行"
+  },
   "owner": "ping-an",
   "category": "finance",
   "type": "bank",

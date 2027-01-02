@@ -1,7 +1,9 @@
 {
-  "name": "Yangshipin",
-  "zh": "央视频",
-  "zhHant": "央視頻",
+  "names": {
+    "en": "Yangshipin",
+    "zh-Hans": "央视频",
+    "zh-Hant": "央視頻"
+  },
   "category": "video",
   "type": "streaming",
   "about": "央视的视频",

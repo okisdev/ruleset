@@ -1,7 +1,7 @@
 {
-  "name": "King",
-  "zh": "King",
-  "zhHant": "King",
+  "names": {
+    "en": "King"
+  },
   "owner": "microsoft",
   "category": "gaming",
   "type": "gaming",

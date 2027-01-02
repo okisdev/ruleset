@@ -1,7 +1,7 @@
 {
-  "name": "Stour",
-  "zh": "Stour",
-  "zhHant": "Stour",
+  "names": {
+    "en": "Stour"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的运营商",

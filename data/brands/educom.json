@@ -1,7 +1,7 @@
 {
-  "name": "educom",
-  "zh": "educom",
-  "zhHant": "educom",
+  "names": {
+    "en": "educom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "奥地利的虚拟运营商",

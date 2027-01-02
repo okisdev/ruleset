@@ -1,7 +1,9 @@
 {
-  "name": "Tigo Nicaragua",
-  "zh": "Tigo 尼加拉瓜",
-  "zhHant": "Tigo 尼加拉瓜",
+  "names": {
+    "en": "Tigo Nicaragua",
+    "zh-Hans": "Tigo 尼加拉瓜",
+    "zh-Hant": "Tigo 尼加拉瓜"
+  },
   "owner": "millicom",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Play Broadband Pakistan",
-  "zh": "Play Broadband 巴基斯坦",
-  "zhHant": "Play Broadband 巴基斯坦",
+  "names": {
+    "en": "Play Broadband Pakistan",
+    "zh-Hans": "Play Broadband 巴基斯坦",
+    "zh-Hant": "Play Broadband 巴基斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

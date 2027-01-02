@@ -1,7 +1,9 @@
 {
-  "name": "JD",
-  "zh": "京东",
-  "zhHant": "京東",
+  "names": {
+    "en": "JD",
+    "zh-Hans": "京东",
+    "zh-Hant": "京東"
+  },
   "owner": "jd",
   "category": "shopping",
   "type": "online-shopping",

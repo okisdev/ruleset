@@ -1,7 +1,9 @@
 {
-  "name": "HKeMeter",
-  "zh": "入表易",
-  "zhHant": "入表易",
+  "names": {
+    "en": "HKeMeter",
+    "zh-Hans": "入表易",
+    "zh-Hant": "入表易"
+  },
   "owner": "hk-government-group",
   "category": "lifestyle",
   "type": "parking",

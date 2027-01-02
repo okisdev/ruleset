@@ -1,7 +1,7 @@
 {
-  "name": "Unsplash",
-  "zh": "Unsplash",
-  "zhHant": "Unsplash",
+  "names": {
+    "en": "Unsplash"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "图片素材",

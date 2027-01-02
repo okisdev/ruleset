@@ -1,7 +1,7 @@
 {
-  "name": "Nayatel",
-  "zh": "Nayatel",
-  "zhHant": "Nayatel",
+  "names": {
+    "en": "Nayatel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

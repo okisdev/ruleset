@@ -1,7 +1,9 @@
 {
-  "name": "Cathay Bank",
-  "zh": "国泰银行",
-  "zhHant": "國泰銀行",
+  "names": {
+    "en": "Cathay Bank",
+    "zh-Hans": "国泰银行",
+    "zh-Hant": "國泰銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的华资银行",

@@ -1,7 +1,9 @@
 {
-  "name": "Jumei",
-  "zh": "聚美优品",
-  "zhHant": "聚美優品",
+  "names": {
+    "en": "Jumei",
+    "zh-Hans": "聚美优品",
+    "zh-Hant": "聚美優品"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "美妆电商",

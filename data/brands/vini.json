@@ -1,7 +1,7 @@
 {
-  "name": "Vini",
-  "zh": "Vini",
-  "zhHant": "Vini",
+  "names": {
+    "en": "Vini"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "法属波利尼西亚的运营商",

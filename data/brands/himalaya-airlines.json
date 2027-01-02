@@ -1,7 +1,9 @@
 {
-  "name": "Himalaya Airlines",
-  "zh": "喜马拉雅航空",
-  "zhHant": "喜馬拉雅航空",
+  "names": {
+    "en": "Himalaya Airlines",
+    "zh-Hans": "喜马拉雅航空",
+    "zh-Hant": "喜馬拉雅航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "尼泊尔的航空公司",

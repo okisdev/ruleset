@@ -1,7 +1,9 @@
 {
-  "name": "Fang Suo",
-  "zh": "方所",
-  "zhHant": "方所",
+  "names": {
+    "en": "Fang Suo",
+    "zh-Hans": "方所",
+    "zh-Hant": "方所"
+  },
   "category": "shopping",
   "type": "books",
   "about": "书店",

@@ -1,7 +1,7 @@
 {
-  "name": "Wish Net",
-  "zh": "Wish Net",
-  "zhHant": "Wish Net",
+  "names": {
+    "en": "Wish Net"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

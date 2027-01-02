@@ -1,7 +1,7 @@
 {
-  "name": "MPT",
-  "zh": "MPT",
-  "zhHant": "MPT",
+  "names": {
+    "en": "MPT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的运营商",

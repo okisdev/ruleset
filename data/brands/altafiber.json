@@ -1,7 +1,7 @@
 {
-  "name": "altafiber",
-  "zh": "altafiber",
-  "zhHant": "altafiber",
+  "names": {
+    "en": "altafiber"
+  },
   "owner": "altafiber",
   "category": "lifestyle",
   "type": "telecom",

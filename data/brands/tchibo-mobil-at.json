@@ -1,7 +1,9 @@
 {
-  "name": "Tchibo mobil Austria",
-  "zh": "Tchibo mobil 奥地利",
-  "zhHant": "Tchibo mobil 奧地利",
+  "names": {
+    "en": "Tchibo mobil Austria",
+    "zh-Hans": "Tchibo mobil 奥地利",
+    "zh-Hant": "Tchibo mobil 奧地利"
+  },
   "owner": "tchibo",
   "category": "lifestyle",
   "type": "telecom",

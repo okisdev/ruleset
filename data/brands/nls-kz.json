@@ -1,7 +1,9 @@
 {
-  "name": "NLS Kazakhstan",
-  "zh": "NLS 哈萨克斯坦",
-  "zhHant": "NLS 哈薩克",
+  "names": {
+    "en": "NLS Kazakhstan",
+    "zh-Hans": "NLS 哈萨克斯坦",
+    "zh-Hant": "NLS 哈薩克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哈萨克斯坦的宽带",

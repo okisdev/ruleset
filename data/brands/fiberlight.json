@@ -1,7 +1,7 @@
 {
-  "name": "FiberLight",
-  "zh": "FiberLight",
-  "zhHant": "FiberLight",
+  "names": {
+    "en": "FiberLight"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

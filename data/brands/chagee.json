@@ -1,7 +1,9 @@
 {
-  "name": "CHAGEE",
-  "zh": "霸王茶姬",
-  "zhHant": "霸王茶姬",
+  "names": {
+    "en": "CHAGEE",
+    "zh-Hans": "霸王茶姬",
+    "zh-Hant": "霸王茶姬"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "新式茶饮",

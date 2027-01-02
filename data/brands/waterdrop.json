@@ -1,7 +1,9 @@
 {
-  "name": "Waterdrop",
-  "zh": "水滴保",
-  "zhHant": "水滴保",
+  "names": {
+    "en": "Waterdrop",
+    "zh-Hans": "水滴保",
+    "zh-Hant": "水滴保"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "网络保险",

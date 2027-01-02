@@ -1,7 +1,9 @@
 {
-  "name": "Exception",
-  "zh": "例外",
-  "zhHant": "例外",
+  "names": {
+    "en": "Exception",
+    "zh-Hans": "例外",
+    "zh-Hant": "例外"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

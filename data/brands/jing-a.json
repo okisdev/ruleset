@@ -1,7 +1,9 @@
 {
-  "name": "Jing-A",
-  "zh": "京 A",
-  "zhHant": "京 A",
+  "names": {
+    "en": "Jing-A",
+    "zh-Hans": "京 A",
+    "zh-Hant": "京 A"
+  },
   "category": "lifestyle",
   "type": "bar",
   "about": "北京的精酿啤酒",

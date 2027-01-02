@@ -1,7 +1,7 @@
 {
-  "name": "MOTIV",
-  "zh": "MOTIV",
-  "zhHant": "MOTIV",
+  "names": {
+    "en": "MOTIV"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的运营商",

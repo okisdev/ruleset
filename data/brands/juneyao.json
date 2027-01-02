@@ -1,7 +1,9 @@
 {
-  "name": "Juneyao Air",
-  "zh": "吉祥航空",
-  "zhHant": "吉祥航空",
+  "names": {
+    "en": "Juneyao Air",
+    "zh-Hans": "吉祥航空",
+    "zh-Hant": "吉祥航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "上海的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Winona",
-  "zh": "薇诺娜",
-  "zhHant": "薇諾娜",
+  "names": {
+    "en": "Winona",
+    "zh-Hans": "薇诺娜",
+    "zh-Hant": "薇諾娜"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

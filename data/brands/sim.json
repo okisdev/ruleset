@@ -1,7 +1,7 @@
 {
-  "name": "sim",
-  "zh": "sim",
-  "zhHant": "sim",
+  "names": {
+    "en": "sim"
+  },
   "category": "finance",
   "type": "credit",
   "about": "香港信用卡",

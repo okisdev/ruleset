@@ -1,7 +1,9 @@
 {
-  "name": "SNCF",
-  "zh": "法国国铁",
-  "zhHant": "法國國鐵",
+  "names": {
+    "en": "SNCF",
+    "zh-Hans": "法国国铁",
+    "zh-Hant": "法國國鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "法国的铁路",

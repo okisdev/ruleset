@@ -1,7 +1,7 @@
 {
-  "name": "Todoist",
-  "zh": "Todoist",
-  "zhHant": "Todoist",
+  "names": {
+    "en": "Todoist"
+  },
   "category": "productivity",
   "type": "software",
   "about": "待办",

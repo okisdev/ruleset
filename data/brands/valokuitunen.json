@@ -1,7 +1,7 @@
 {
-  "name": "Valokuitunen",
-  "zh": "Valokuitunen",
-  "zhHant": "Valokuitunen",
+  "names": {
+    "en": "Valokuitunen"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "芬兰的宽带",

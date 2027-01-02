@@ -1,7 +1,7 @@
 {
-  "name": "Bancard Check",
-  "zh": "Bancard Check",
-  "zhHant": "Bancard Check",
+  "names": {
+    "en": "Bancard Check"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

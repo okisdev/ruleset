@@ -1,7 +1,7 @@
 {
-  "name": "lajt mobile",
-  "zh": "lajt mobile",
-  "zhHant": "lajt mobile",
+  "names": {
+    "en": "lajt mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的虚拟运营商",

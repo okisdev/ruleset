@@ -1,7 +1,9 @@
 {
-  "name": "WeCom",
-  "zh": "企业微信",
-  "zhHant": "企業微信",
+  "names": {
+    "en": "WeCom",
+    "zh-Hans": "企业微信",
+    "zh-Hant": "企業微信"
+  },
   "owner": "tencent",
   "category": "productivity",
   "type": "software",

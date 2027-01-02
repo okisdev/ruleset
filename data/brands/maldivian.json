@@ -1,7 +1,9 @@
 {
-  "name": "Maldivian",
-  "zh": "马尔代夫航空",
-  "zhHant": "馬爾代夫航空",
+  "names": {
+    "en": "Maldivian",
+    "zh-Hans": "马尔代夫航空",
+    "zh-Hant": "馬爾代夫航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马尔代夫的航空公司",

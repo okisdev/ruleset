@@ -1,7 +1,9 @@
 {
-  "name": "INIT Lithuania",
-  "zh": "INIT 立陶宛",
-  "zhHant": "INIT 立陶宛",
+  "names": {
+    "en": "INIT Lithuania",
+    "zh-Hans": "INIT 立陶宛",
+    "zh-Hant": "INIT 立陶宛"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的宽带",

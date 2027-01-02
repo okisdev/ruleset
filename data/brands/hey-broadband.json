@@ -1,7 +1,7 @@
 {
-  "name": "Hey!Broadband",
-  "zh": "Hey!Broadband",
-  "zhHant": "Hey!Broadband",
+  "names": {
+    "en": "Hey!Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

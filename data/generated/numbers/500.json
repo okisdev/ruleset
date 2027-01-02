@@ -1,7 +1,7 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Sure South Atlantic Limited"}
+    {"names":{"en":"Sure South Atlantic Limited"}}
   ],
   "prefixes": {
     "5005": [null,0],

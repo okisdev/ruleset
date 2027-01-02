@@ -1,7 +1,7 @@
 {
-  "name": "Party City",
-  "zh": "Party City",
-  "zhHant": "Party City",
+  "names": {
+    "en": "Party City"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "美国的派对用品",

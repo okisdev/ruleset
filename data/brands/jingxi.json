@@ -1,7 +1,9 @@
 {
-  "name": "JD Jingxi",
-  "zh": "京喜",
-  "zhHant": "京喜",
+  "names": {
+    "en": "JD Jingxi",
+    "zh-Hans": "京喜",
+    "zh-Hant": "京喜"
+  },
   "owner": "jd",
   "category": "shopping",
   "type": "online-shopping",

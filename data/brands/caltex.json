@@ -1,7 +1,9 @@
 {
-  "name": "Caltex",
-  "zh": "加德士",
-  "zhHant": "加德士",
+  "names": {
+    "en": "Caltex",
+    "zh-Hans": "加德士",
+    "zh-Hant": "加德士"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

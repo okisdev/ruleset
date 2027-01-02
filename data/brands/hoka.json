@@ -1,7 +1,7 @@
 {
-  "name": "HOKA",
-  "zh": "HOKA",
-  "zhHant": "HOKA",
+  "names": {
+    "en": "HOKA"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "跑鞋",

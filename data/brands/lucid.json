@@ -1,7 +1,7 @@
 {
-  "name": "Lucid",
-  "zh": "Lucid",
-  "zhHant": "Lucid",
+  "names": {
+    "en": "Lucid"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "美国的电动车",

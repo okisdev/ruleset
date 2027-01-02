@@ -1,7 +1,7 @@
 {
-  "name": "RubyGems",
-  "zh": "RubyGems",
-  "zhHant": "RubyGems",
+  "names": {
+    "en": "RubyGems"
+  },
   "category": "developer",
   "type": "software",
   "about": "软件源",

@@ -1,7 +1,9 @@
 {
-  "name": "Rakuten",
-  "zh": "乐天市场",
-  "zhHant": "樂天市場",
+  "names": {
+    "en": "Rakuten",
+    "zh-Hans": "乐天市场",
+    "zh-Hant": "樂天市場"
+  },
   "owner": "rakuten",
   "category": "shopping",
   "type": "online-shopping",

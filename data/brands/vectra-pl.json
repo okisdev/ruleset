@@ -1,7 +1,9 @@
 {
-  "name": "Vectra Poland",
-  "zh": "Vectra 波兰",
-  "zhHant": "Vectra 波蘭",
+  "names": {
+    "en": "Vectra Poland",
+    "zh-Hans": "Vectra 波兰",
+    "zh-Hant": "Vectra 波蘭"
+  },
   "owner": "vectra-group",
   "category": "lifestyle",
   "type": "telecom",

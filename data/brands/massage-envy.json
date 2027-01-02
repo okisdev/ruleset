@@ -1,7 +1,7 @@
 {
-  "name": "Massage Envy",
-  "zh": "Massage Envy",
-  "zhHant": "Massage Envy",
+  "names": {
+    "en": "Massage Envy"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美国的按摩",

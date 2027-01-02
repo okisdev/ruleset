@@ -1,7 +1,9 @@
 {
-  "name": "Laomiao Gold",
-  "zh": "老庙黄金",
-  "zhHant": "老廟黃金",
+  "names": {
+    "en": "Laomiao Gold",
+    "zh-Hans": "老庙黄金",
+    "zh-Hant": "老廟黃金"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "金饰",

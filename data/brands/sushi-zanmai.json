@@ -1,7 +1,9 @@
 {
-  "name": "Sushi Zanmai",
-  "zh": "寿司三昧",
-  "zhHant": "壽司三昧",
+  "names": {
+    "en": "Sushi Zanmai",
+    "zh-Hans": "寿司三昧",
+    "zh-Hant": "壽司三昧"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "寿司",

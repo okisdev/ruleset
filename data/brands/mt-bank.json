@@ -1,7 +1,7 @@
 {
-  "name": "M&T Bank",
-  "zh": "M&T Bank",
-  "zhHant": "M&T Bank",
+  "names": {
+    "en": "M&T Bank"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的银行",

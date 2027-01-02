@@ -1,7 +1,9 @@
 {
-  "name": "SSPAI",
-  "zh": "少数派",
-  "zhHant": "少數派",
+  "names": {
+    "en": "SSPAI",
+    "zh-Hans": "少数派",
+    "zh-Hant": "少數派"
+  },
   "category": "news",
   "type": "news",
   "about": "数字生活媒体",

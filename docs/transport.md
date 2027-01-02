@@ -65,7 +65,7 @@ The Worker answers `/live/<network>/boards/<key>`, `/live/<network>/trains/<key>
 ## Add a network
 
 1. Create `data/transport/<network>/network.json` with the territories, time zone, frame, sources and terms, and the adapter that reads its source. The adapters are `gtfs`, `cr`, `lta`, `mtr`, `mlit`, and `list` for lines that are kept by hand in `lines.json`.
-2. Create `operators.json` beside it, which maps the brands that run the lines to their codes in the source. Names in other languages go into `names.json`.
+2. Create `operators.json` beside it, which maps the brands that run the lines to their codes in the source. Names in other languages go into `names.json`, by the tag of the language.
 3. Put the extract into `.cache/transport/<network>/`. For `gtfs` these are the text files of the feed.
 4. Run `pnpm refresh:transport <network>`. It lists everything new in `review.tsv`. Read the list, then run it again with `--accept`.
 5. Publish the geometry and the extract with the command that it prints, before the commit that names them.
@@ -261,7 +261,7 @@ pnpm refresh:transport jp-rail
 - Give `tracks.py` and `access.py` the same file. Only `tracks.py` compares its digest.
 - With a new edition of N02 or S12, change the names of the files in `directory.py` and the versions in `pipeline/src/transport/adapters/mlit.ts`.
 - Keep the operators in `data/travel/jp-operators.json` and the through services in `data/travel/jp-through-running.json`, and run all four generators after a change to either.
-- Write a name that the sources have in Japanese only into `data/transport/jp-rail/names.json`.
+- Write a name that the sources have in Japanese only into `data/transport/jp-rail/names.json`, by the tag of each language.
 - Extend `data/transport/jp-rail/holidays.json` from the [list of the Cabinet Office](https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv) before its last day. A timetable without an end runs until then.
 - Take nothing from ODPT that is under its Basic License or its Challenge License.
 

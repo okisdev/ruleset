@@ -1,7 +1,7 @@
 {
-  "name": "Cable Yojoa TV",
-  "zh": "Cable Yojoa TV",
-  "zhHant": "Cable Yojoa TV",
+  "names": {
+    "en": "Cable Yojoa TV"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

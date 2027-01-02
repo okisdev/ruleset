@@ -1,7 +1,9 @@
 {
-  "name": "Yuanfudao",
-  "zh": "猿辅导",
-  "zhHant": "猿輔導",
+  "names": {
+    "en": "Yuanfudao",
+    "zh-Hans": "猿辅导",
+    "zh-Hant": "猿輔導"
+  },
   "category": "lifestyle",
   "type": "education",
   "domains": [

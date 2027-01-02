@@ -1,7 +1,7 @@
 {
-  "name": "Mandarake",
-  "zh": "Mandarake",
-  "zhHant": "Mandarake",
+  "names": {
+    "en": "Mandarake"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "日本的二手动漫",

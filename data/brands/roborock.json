@@ -1,7 +1,9 @@
 {
-  "name": "Roborock",
-  "zh": "石头科技",
-  "zhHant": "石頭科技",
+  "names": {
+    "en": "Roborock",
+    "zh-Hans": "石头科技",
+    "zh-Hant": "石頭科技"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "扫地机器人",

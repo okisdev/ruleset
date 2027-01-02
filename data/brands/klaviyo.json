@@ -1,7 +1,7 @@
 {
-  "name": "Klaviyo",
-  "zh": "Klaviyo",
-  "zhHant": "Klaviyo",
+  "names": {
+    "en": "Klaviyo"
+  },
   "category": "productivity",
   "type": "software",
   "about": "邮件营销",

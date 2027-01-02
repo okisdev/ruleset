@@ -1,7 +1,9 @@
 {
-  "name": "TechNet Russia",
-  "zh": "TechNet 俄罗斯",
-  "zhHant": "TechNet 俄羅斯",
+  "names": {
+    "en": "TechNet Russia",
+    "zh-Hans": "TechNet 俄罗斯",
+    "zh-Hant": "TechNet 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

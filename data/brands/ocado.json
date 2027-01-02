@@ -1,7 +1,7 @@
 {
-  "name": "Ocado",
-  "zh": "Ocado",
-  "zhHant": "Ocado",
+  "names": {
+    "en": "Ocado"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "英国的网上超市",

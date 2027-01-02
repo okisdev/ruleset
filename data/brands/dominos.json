@@ -1,7 +1,9 @@
 {
-  "name": "Domino's",
-  "zh": "达美乐",
-  "zhHant": "達美樂",
+  "names": {
+    "en": "Domino's",
+    "zh-Hans": "达美乐",
+    "zh-Hant": "達美樂"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "比萨",

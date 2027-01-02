@@ -1,7 +1,9 @@
 {
-  "name": "CRCare",
-  "zh": "华润堂",
-  "zhHant": "華潤堂",
+  "names": {
+    "en": "CRCare",
+    "zh-Hans": "华润堂",
+    "zh-Hant": "華潤堂"
+  },
   "owner": "china-resources",
   "category": "shopping",
   "type": "medicine",

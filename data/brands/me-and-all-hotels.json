@@ -1,7 +1,7 @@
 {
-  "name": "me and all hotels",
-  "zh": "me and all hotels",
-  "zhHant": "me and all hotels",
+  "names": {
+    "en": "me and all hotels"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

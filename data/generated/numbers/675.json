@@ -1,17 +1,17 @@
 {
   "places": [
-    {"name":"NCD"},
-    {"name":"Madang"},
-    {"name":"Sepik"},
-    {"name":"Morobe"},
-    {"name":"Highlands"},
-    {"name":"MP/Gulf/Tabubil/Kiunga"},
-    {"name":"Islands"}
+    {"names":{"en":"NCD"}},
+    {"names":{"en":"Madang"}},
+    {"names":{"en":"Sepik"}},
+    {"names":{"en":"Morobe"}},
+    {"names":{"en":"Highlands"}},
+    {"names":{"en":"MP/Gulf/Tabubil/Kiunga"}},
+    {"names":{"en":"Islands"}}
   ],
   "carriers": [
-    {"name":"Digicel"},
-    {"name":"bmobile"},
-    {"name":"Vodafone"}
+    {"names":{"en":"Digicel"}},
+    {"names":{"en":"bmobile"}},
+    {"names":{"en":"Vodafone"}}
   ],
   "prefixes": {
     "6753": [0,null],

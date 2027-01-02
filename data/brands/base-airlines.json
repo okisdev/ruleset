@@ -1,7 +1,7 @@
 {
-  "name": "BASe Airlines",
-  "zh": "BASe Airlines",
-  "zhHant": "BASe Airlines",
+  "names": {
+    "en": "BASe Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "匈牙利的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Perplexity",
-  "zh": "Perplexity",
-  "zhHant": "Perplexity",
+  "names": {
+    "en": "Perplexity"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

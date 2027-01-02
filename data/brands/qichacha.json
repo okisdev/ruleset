@@ -1,7 +1,9 @@
 {
-  "name": "Qichacha",
-  "zh": "企查查",
-  "zhHant": "企查查",
+  "names": {
+    "en": "Qichacha",
+    "zh-Hans": "企查查",
+    "zh-Hant": "企查查"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "企业信息查询",

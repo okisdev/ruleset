@@ -1,7 +1,7 @@
 {
-  "name": "Bass Pro Shops",
-  "zh": "Bass Pro Shops",
-  "zhHant": "Bass Pro Shops",
+  "names": {
+    "en": "Bass Pro Shops"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "美国的户外店",

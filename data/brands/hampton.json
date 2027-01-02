@@ -1,7 +1,9 @@
 {
-  "name": "Hampton by Hilton",
-  "zh": "希尔顿欢朋酒店",
-  "zhHant": "希爾頓歡朋酒店",
+  "names": {
+    "en": "Hampton by Hilton",
+    "zh-Hans": "希尔顿欢朋酒店",
+    "zh-Hant": "希爾頓歡朋酒店"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

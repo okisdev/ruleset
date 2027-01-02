@@ -5,6 +5,8 @@ import { isTerritory, readTerritories } from '../directory/territories.ts';
 import { validation } from '../directory/validation.ts';
 import type { City, Station } from '../formats.ts';
 import { kilometers } from '../distance.ts';
+import { signsOf, titleOf } from '../languages.ts';
+import { namesOf } from '../spelling.ts';
 import { plainName } from '../networks/places.ts';
 import { data } from '../paths.ts';
 import type { RawStation } from '../stations.ts';
@@ -95,23 +97,31 @@ export function entryOf(known: Known, region: string, classes: Classes, today: s
   if (!name) return;
   /* A platform by a kilometer stone, which only a list of codes knows. */
   if (!links && !/\p{Script=Latin}/u.test(name)) return;
-  const names = chineseOf({ names: [] }, labels, region);
-  const local = spoken && ![tidy(name), names?.zh, names?.zhHant].includes(tidy(spoken)) ? tidy(spoken) : undefined;
   return {
     type: is('metro') ? 'metro' : is('tram') ? 'light-rail' : 'railway',
-    name: tidy(name),
-    ...(names ? { zh: tidy(names.zh), zhHant: tidy(names.zhHant) } : {}),
-    ...(local ? { local } : {}),
+    names: {
+      ...namesOf({ name: tidy(name) }, region),
+      ...Object.fromEntries(
+        Object.entries(chineseOf({ names: [] }, labels, region)).map(([tag, text]) => [tag, tidy(text!)]),
+      ),
+      ...(spoken ? { [language]: tidy(spoken) } : {}),
+    },
     position,
     links,
   };
 }
 
-type Named = Pick<RawStation, 'name' | 'zh' | 'local' | 'position'>;
+type Called = Pick<RawStation, 'names' | 'position'>;
 /** Leaves one of those that Wikidata splits by company or line, the best known, and none that `data/stations/` lists. */
-export function merged(found: [item: string, entry: RawStation][], listed: Named[] = []) {
-  const called = ({ local, zh, name }: Named) =>
-    plainName((local ?? zh ?? name).replace(/\b(railway|metro|train|station)\b/gi, ''));
+export function merged(found: [item: string, entry: RawStation][], region: string, listed: Called[] = []) {
+  const [spoken] = signsOf(region);
+  const called = ({ names }: Called) =>
+    plainName(
+      (names[spoken] ?? names['zh-Hans'] ?? titleOf({ names }, 'en')).replace(
+        /\b(railway|metro|train|station)\b/gi,
+        '',
+      ),
+    );
   const kept = Map.groupBy(listed, called);
   return found
     .toSorted(([, a], [, b]) => b.links - a.links)
@@ -267,6 +277,7 @@ if (import.meta.main) {
         const entry = others.has(item) || !isIn(region, about) ? undefined : entryOf(about, region, classes, today);
         return entry && !complete[region]?.includes(entry.type) && fits(region, entry.position) ? [[item, entry]] : [];
       }),
+      region,
       listed.filter((own) => own.region === region).map(({ entry }) => entry),
     );
     const unsure = known.flatMap(([, about]) =>

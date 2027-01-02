@@ -1,7 +1,7 @@
 {
-  "name": "Everlane",
-  "zh": "Everlane",
-  "zhHant": "Everlane",
+  "names": {
+    "en": "Everlane"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的服装",

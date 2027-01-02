@@ -1,7 +1,9 @@
 {
-  "name": "China Overseas Property",
-  "zh": "中海物业",
-  "zhHant": "中海物業",
+  "names": {
+    "en": "China Overseas Property",
+    "zh-Hans": "中海物业",
+    "zh-Hant": "中海物業"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业服务",

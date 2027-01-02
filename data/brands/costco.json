@@ -1,7 +1,9 @@
 {
-  "name": "Costco",
-  "zh": "开市客",
-  "zhHant": "好市多",
+  "names": {
+    "en": "Costco",
+    "zh-Hans": "开市客",
+    "zh-Hant": "好市多"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "会员制仓储店",

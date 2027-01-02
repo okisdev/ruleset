@@ -1,7 +1,9 @@
 {
-  "name": "SoCalGas",
-  "zh": "南加州煤气公司",
-  "zhHant": "南加州煤氣公司",
+  "names": {
+    "en": "SoCalGas",
+    "zh-Hans": "南加州煤气公司",
+    "zh-Hant": "南加州煤氣公司"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "加州的燃气",

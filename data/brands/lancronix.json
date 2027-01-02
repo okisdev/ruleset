@@ -1,7 +1,7 @@
 {
-  "name": "Lancronix",
-  "zh": "Lancronix",
-  "zhHant": "Lancronix",
+  "names": {
+    "en": "Lancronix"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Meters/bonwe",
-  "zh": "美特斯邦威",
-  "zhHant": "美特斯邦威",
+  "names": {
+    "en": "Meters/bonwe",
+    "zh-Hans": "美特斯邦威",
+    "zh-Hant": "美特斯邦威"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

@@ -1,7 +1,9 @@
 {
-  "name": "YooMee Cameroon",
-  "zh": "YooMee 喀麦隆",
-  "zhHant": "YooMee 喀麥隆",
+  "names": {
+    "en": "YooMee Cameroon",
+    "zh-Hans": "YooMee 喀麦隆",
+    "zh-Hant": "YooMee 喀麥隆"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "喀麦隆的虚拟运营商",

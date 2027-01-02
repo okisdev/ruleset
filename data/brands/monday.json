@@ -1,7 +1,7 @@
 {
-  "name": "monday.com",
-  "zh": "monday.com",
-  "zhHant": "monday.com",
+  "names": {
+    "en": "monday.com"
+  },
   "category": "productivity",
   "type": "software",
   "about": "项目管理",

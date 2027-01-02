@@ -1,7 +1,7 @@
 {
-  "name": "PTCI",
-  "zh": "PTCI",
-  "zhHant": "PTCI",
+  "names": {
+    "en": "PTCI"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "MongoDB",
-  "zh": "MongoDB",
-  "zhHant": "MongoDB",
+  "names": {
+    "en": "MongoDB"
+  },
   "category": "developer",
   "type": "software",
   "about": "数据库",

@@ -1,7 +1,7 @@
 {
-  "name": "LastPass",
-  "zh": "LastPass",
-  "zhHant": "LastPass",
+  "names": {
+    "en": "LastPass"
+  },
   "category": "productivity",
   "type": "software",
   "about": "密码管理",

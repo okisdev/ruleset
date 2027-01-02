@@ -1,7 +1,9 @@
 {
-  "name": "Giant Bicycles",
-  "zh": "捷安特",
-  "zhHant": "捷安特",
+  "names": {
+    "en": "Giant Bicycles",
+    "zh-Hans": "捷安特",
+    "zh-Hant": "捷安特"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "自行车",

@@ -1,7 +1,9 @@
 {
-  "name": "Haitian",
-  "zh": "海天味业",
-  "zhHant": "海天味業",
+  "names": {
+    "en": "Haitian",
+    "zh-Hans": "海天味业",
+    "zh-Hant": "海天味業"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "调味品",

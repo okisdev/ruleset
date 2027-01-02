@@ -1,7 +1,9 @@
 {
-  "name": "Tian Wai Tian Digital Cable TV",
-  "zh": "天外天数位有线电视",
-  "zhHant": "天外天數位有線電視",
+  "names": {
+    "en": "Tian Wai Tian Digital Cable TV",
+    "zh-Hans": "天外天数位有线电视",
+    "zh-Hant": "天外天數位有線電視"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的宽带",

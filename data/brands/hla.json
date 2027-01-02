@@ -1,7 +1,9 @@
 {
-  "name": "HLA",
-  "zh": "海澜之家",
-  "zhHant": "海瀾之家",
+  "names": {
+    "en": "HLA",
+    "zh-Hans": "海澜之家",
+    "zh-Hant": "海瀾之家"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "男装",

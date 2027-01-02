@@ -1,4 +1,4 @@
 {
-  "BIYIKNN1": {"name":"BIRDIE YAS INSURANCE LTD","lei":"63540074IUMPLH51H760"},
-  "ECCBKNSK": {"name":"Eastern Caribbean Central Bank","lei":"549300JQ26UYYI7I7C72"}
+  "BIYIKNN1": {"names":{"en":"BIRDIE YAS INSURANCE LTD"},"lei":"63540074IUMPLH51H760"},
+  "ECCBKNSK": {"names":{"en":"Eastern Caribbean Central Bank"},"lei":"549300JQ26UYYI7I7C72"}
 }

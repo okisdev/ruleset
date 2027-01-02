@@ -1,7 +1,9 @@
 {
-  "name": "Shake Shack",
-  "zh": "昔客堡",
-  "zhHant": "昔客堡",
+  "names": {
+    "en": "Shake Shack",
+    "zh-Hans": "昔客堡",
+    "zh-Hant": "昔客堡"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的汉堡",

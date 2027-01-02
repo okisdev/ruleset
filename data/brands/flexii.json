@@ -1,7 +1,7 @@
 {
-  "name": "Flexii",
-  "zh": "Flexii",
-  "zhHant": "Flexii",
+  "names": {
+    "en": "Flexii"
+  },
   "owner": "ck-hutchison",
   "category": "lifestyle",
   "type": "telecom",

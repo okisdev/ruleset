@@ -1,7 +1,9 @@
 {
-  "name": "Baiyunshan",
-  "zh": "白云山",
-  "zhHant": "白雲山",
+  "names": {
+    "en": "Baiyunshan",
+    "zh-Hans": "白云山",
+    "zh-Hant": "白雲山"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "药品",

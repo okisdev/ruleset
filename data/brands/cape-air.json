@@ -1,7 +1,7 @@
 {
-  "name": "Cape Air",
-  "zh": "Cape Air",
-  "zhHant": "Cape Air",
+  "names": {
+    "en": "Cape Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

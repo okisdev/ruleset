@@ -1,7 +1,9 @@
 {
-  "name": "95fen",
-  "zh": "95分",
-  "zhHant": "95分",
+  "names": {
+    "en": "95fen",
+    "zh-Hans": "95分",
+    "zh-Hant": "95分"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "二手潮流商品",

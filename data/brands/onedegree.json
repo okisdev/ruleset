@@ -1,7 +1,7 @@
 {
-  "name": "OneDegree",
-  "zh": "OneDegree",
-  "zhHant": "OneDegree",
+  "names": {
+    "en": "OneDegree"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "香港的网络保险",

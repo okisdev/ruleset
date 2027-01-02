@@ -1,7 +1,7 @@
 {
-  "name": "TIC Fiber",
-  "zh": "TIC Fiber",
-  "zhHant": "TIC Fiber",
+  "names": {
+    "en": "TIC Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

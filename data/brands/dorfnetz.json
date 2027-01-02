@@ -1,7 +1,7 @@
 {
-  "name": "Dorfnetz",
-  "zh": "Dorfnetz",
-  "zhHant": "Dorfnetz",
+  "names": {
+    "en": "Dorfnetz"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "列支敦士登的虚拟运营商",

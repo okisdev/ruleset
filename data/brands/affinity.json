@@ -1,7 +1,7 @@
 {
-  "name": "Affinity",
-  "zh": "Affinity",
-  "zhHant": "Affinity",
+  "names": {
+    "en": "Affinity"
+  },
   "owner": "canva-group",
   "category": "productivity",
   "type": "software",

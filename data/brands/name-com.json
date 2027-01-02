@@ -1,7 +1,7 @@
 {
-  "name": "Name.com",
-  "zh": "Name.com",
-  "zhHant": "Name.com",
+  "names": {
+    "en": "Name.com"
+  },
   "category": "cloud",
   "type": "software",
   "about": "域名",

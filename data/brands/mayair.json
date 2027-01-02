@@ -1,7 +1,7 @@
 {
-  "name": "MAYAir",
-  "zh": "MAYAir",
-  "zhHant": "MAYAir",
+  "names": {
+    "en": "MAYAir"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "墨西哥的航空公司",

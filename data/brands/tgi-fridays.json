@@ -1,7 +1,9 @@
 {
-  "name": "TGI Fridays",
-  "zh": "星期五餐厅",
-  "zhHant": "星期五餐廳",
+  "names": {
+    "en": "TGI Fridays",
+    "zh-Hans": "星期五餐厅",
+    "zh-Hant": "星期五餐廳"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的餐厅",

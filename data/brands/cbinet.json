@@ -1,7 +1,7 @@
 {
-  "name": "CBINET",
-  "zh": "CBINET",
-  "zhHant": "CBINET",
+  "names": {
+    "en": "CBINET"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "布隆迪的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Link Net",
-  "zh": "Link Net",
-  "zhHant": "Link Net",
+  "names": {
+    "en": "Link Net"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

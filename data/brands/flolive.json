@@ -1,7 +1,7 @@
 {
-  "name": "floLIVE",
-  "zh": "floLIVE",
-  "zhHant": "floLIVE",
+  "names": {
+    "en": "floLIVE"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

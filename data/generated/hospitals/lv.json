@@ -1,5 +1,5 @@
 {
-  "00h1aq868": {"name":"Pauls Stradiņš Clinical University Hospital","local":"Paula Stradiņa Klīniskā universitātes slimnīca","place":"Riga","position":[24.065,56.9317],"domains":["stradini.lv"],"url":"https://www.stradini.lv","established":1910,"links":11},
-  "00ss42h10": {"name":"Riga East University Hospital","local":"Rīgas Austrumu klīniskā universitātes slimnīca","aliases":["Riga East Clinical University"],"place":"Riga","position":[24.1059,56.946],"near":true,"domains":["aslimnica.lv"],"url":"https://www.aslimnica.lv/","established":2005,"links":0},
-  "01js8h045": {"name":"Children's Clinical University Hospital","local":"Bērnu klīniskā universitātes slimnīca","aliases":["University Children’s Hospital"],"place":"Riga","position":[24.0881,56.9216],"domains":["bkus.lv"],"url":"https://www.bkus.lv/lv","established":1899,"links":5}
+  "00h1aq868": {"names":{"en":"Pauls Stradiņš Clinical University Hospital","lv":"Paula Stradiņa Klīniskā universitātes slimnīca"},"place":"Riga","position":[24.065,56.9317],"domains":["stradini.lv"],"url":"https://www.stradini.lv","established":1910,"links":11},
+  "00ss42h10": {"names":{"en":"Riga East University Hospital","lv":"Rīgas Austrumu klīniskā universitātes slimnīca"},"aliases":["Riga East Clinical University"],"place":"Riga","position":[24.1059,56.946],"near":true,"domains":["aslimnica.lv"],"url":"https://www.aslimnica.lv/","established":2005,"links":0},
+  "01js8h045": {"names":{"en":"Children's Clinical University Hospital","lv":"Bērnu klīniskā universitātes slimnīca"},"aliases":["University Children’s Hospital"],"place":"Riga","position":[24.0881,56.9216],"domains":["bkus.lv"],"url":"https://www.bkus.lv/lv","established":1899,"links":5}
 }

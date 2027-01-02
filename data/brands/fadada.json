@@ -1,7 +1,9 @@
 {
-  "name": "Fadada",
-  "zh": "法大大",
-  "zhHant": "法大大",
+  "names": {
+    "en": "Fadada",
+    "zh-Hans": "法大大",
+    "zh-Hant": "法大大"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "电子签名",

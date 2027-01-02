@@ -1,7 +1,7 @@
 {
-  "name": "Granola",
-  "zh": "Granola",
-  "zhHant": "Granola",
+  "names": {
+    "en": "Granola"
+  },
   "category": "productivity",
   "type": "software",
   "about": "会议记录",

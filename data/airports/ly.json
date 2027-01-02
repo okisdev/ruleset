@@ -1,9 +1,9 @@
 {
-  "al-abraq-international-airport": {"iata":"LAQ","icao":"HLLQ","type":"large","name":"Al Abraq International Airport","zh":"贝达国际机场","zhHant":"貝達國際機場","city":"ly-al-bayda","timezone":"Africa/Tripoli","position":[21.9549,32.789]},
-  "benina-international-airport": {"iata":"BEN","icao":"HLLB","type":"large","name":"Benina International Airport","zh":"贝尼纳国际机场","zhHant":"貝尼納國際機場","city":"ly-benghazi","timezone":"Africa/Tripoli","position":[20.2695,32.0968]},
-  "ghadames-airport": {"iata":"LTD","icao":"HLTD","type":"medium","name":"Ghadames Airport","zh":"古达米斯机场","zhHant":"古達米斯機場","city":"ly-ghadames","timezone":"Africa/Tripoli","position":[9.7021,30.1455]},
-  "kufra-airport": {"iata":"AKF","icao":"HLKF","type":"medium","name":"Kufra Airport","zh":"库夫拉机场","zhHant":"庫夫拉機場","city":"ly-kufra","timezone":"Africa/Tripoli","position":[23.314,24.1787]},
-  "misrata-international-airport": {"iata":"MRA","icao":"HLMS","type":"small","name":"Misrata International Airport","zh":"米苏拉塔国际机场","zhHant":"米蘇拉塔國際機場","city":"ly-misrata","timezone":"Africa/Tripoli","position":[15.061,32.325]},
-  "mitiga-international-airport": {"iata":"MJI","icao":"HLLM","type":"large","name":"Mitiga International Airport","zh":"的黎波里-米提加机场","zhHant":"的黎波里-米提加機場","city":"ly-tripoli","timezone":"Africa/Tripoli","position":[13.2879,32.8918]},
-  "sabha-airport": {"iata":"SEB","icao":"HLLS","type":"medium","name":"Sabha Airport","zh":"塞卜哈机场","zhHant":"塞卜哈機場","city":"ly-sabha","timezone":"Africa/Tripoli","position":[14.4662,26.9925]}
+  "al-abraq-international-airport": {"iata":"LAQ","icao":"HLLQ","type":"large","names":{"en":"Al Abraq International Airport","zh-Hans":"贝达国际机场","zh-Hant":"貝達國際機場"},"city":"ly-al-bayda","timezone":"Africa/Tripoli","position":[21.9549,32.789]},
+  "benina-international-airport": {"iata":"BEN","icao":"HLLB","type":"large","names":{"en":"Benina International Airport","zh-Hans":"贝尼纳国际机场","zh-Hant":"貝尼納國際機場"},"city":"ly-benghazi","timezone":"Africa/Tripoli","position":[20.2695,32.0968]},
+  "ghadames-airport": {"iata":"LTD","icao":"HLTD","type":"medium","names":{"en":"Ghadames Airport","zh-Hans":"古达米斯机场","zh-Hant":"古達米斯機場"},"city":"ly-ghadames","timezone":"Africa/Tripoli","position":[9.7021,30.1455]},
+  "kufra-airport": {"iata":"AKF","icao":"HLKF","type":"medium","names":{"en":"Kufra Airport","zh-Hans":"库夫拉机场","zh-Hant":"庫夫拉機場"},"city":"ly-kufra","timezone":"Africa/Tripoli","position":[23.314,24.1787]},
+  "misrata-international-airport": {"iata":"MRA","icao":"HLMS","type":"small","names":{"en":"Misrata International Airport","zh-Hans":"米苏拉塔国际机场","zh-Hant":"米蘇拉塔國際機場"},"city":"ly-misrata","timezone":"Africa/Tripoli","position":[15.061,32.325]},
+  "mitiga-international-airport": {"iata":"MJI","icao":"HLLM","type":"large","names":{"en":"Mitiga International Airport","zh-Hans":"的黎波里-米提加机场","zh-Hant":"的黎波里-米提加機場"},"city":"ly-tripoli","timezone":"Africa/Tripoli","position":[13.2879,32.8918]},
+  "sabha-airport": {"iata":"SEB","icao":"HLLS","type":"medium","names":{"en":"Sabha Airport","zh-Hans":"塞卜哈机场","zh-Hant":"塞卜哈機場"},"city":"ly-sabha","timezone":"Africa/Tripoli","position":[14.4662,26.9925]}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "Surge",
-  "zh": "Surge",
-  "zhHant": "Surge",
+  "names": {
+    "en": "Surge"
+  },
   "category": "platform",
   "type": "software",
   "about": "网络调试和代理工具",

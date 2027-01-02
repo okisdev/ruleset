@@ -1,7 +1,9 @@
 {
-  "name": "Hua Xiaozhu",
-  "zh": "花小猪打车",
-  "zhHant": "花小豬打車",
+  "names": {
+    "en": "Hua Xiaozhu",
+    "zh-Hans": "花小猪打车",
+    "zh-Hant": "花小豬打車"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "滴滴的平价网约车",

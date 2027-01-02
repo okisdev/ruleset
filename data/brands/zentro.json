@@ -1,7 +1,7 @@
 {
-  "name": "Zentro",
-  "zh": "Zentro",
-  "zhHant": "Zentro",
+  "names": {
+    "en": "Zentro"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Gaoding",
-  "zh": "稿定设计",
-  "zhHant": "稿定設計",
+  "names": {
+    "en": "Gaoding",
+    "zh-Hans": "稿定设计",
+    "zh-Hant": "稿定設計"
+  },
   "category": "productivity",
   "type": "software",
   "about": "设计",

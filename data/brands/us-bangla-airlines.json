@@ -1,7 +1,7 @@
 {
-  "name": "US-Bangla Airlines",
-  "zh": "US-Bangla Airlines",
-  "zhHant": "US-Bangla Airlines",
+  "names": {
+    "en": "US-Bangla Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "孟加拉国的航空公司",

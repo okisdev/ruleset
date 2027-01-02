@@ -1,7 +1,7 @@
 {
-  "name": "IBC Telecom",
-  "zh": "IBC Telecom",
-  "zhHant": "IBC Telecom",
+  "names": {
+    "en": "IBC Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿尔巴尼亚的宽带",

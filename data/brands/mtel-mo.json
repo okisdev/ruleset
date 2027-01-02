@@ -1,7 +1,9 @@
 {
-  "name": "MTel Macau",
-  "zh": "MTel电信",
-  "zhHant": "MTel電信",
+  "names": {
+    "en": "MTel Macau",
+    "zh-Hans": "MTel电信",
+    "zh-Hant": "MTel電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳门的宽带",

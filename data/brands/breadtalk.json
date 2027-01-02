@@ -1,7 +1,9 @@
 {
-  "name": "BreadTalk",
-  "zh": "面包新语",
-  "zhHant": "麵包新語",
+  "names": {
+    "en": "BreadTalk",
+    "zh-Hans": "面包新语",
+    "zh-Hant": "麵包新語"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "新加坡的面包店",

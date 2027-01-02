@@ -1,7 +1,9 @@
 {
-  "name": "Air Macau",
-  "zh": "澳门航空",
-  "zhHant": "澳門航空",
+  "names": {
+    "en": "Air Macau",
+    "zh-Hans": "澳门航空",
+    "zh-Hant": "澳門航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

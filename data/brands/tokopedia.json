@@ -1,7 +1,7 @@
 {
-  "name": "Tokopedia",
-  "zh": "Tokopedia",
-  "zhHant": "Tokopedia",
+  "names": {
+    "en": "Tokopedia"
+  },
   "owner": "bytedance",
   "category": "shopping",
   "type": "online-shopping",

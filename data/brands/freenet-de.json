@@ -1,7 +1,7 @@
 {
-  "name": "freenet",
-  "zh": "freenet",
-  "zhHant": "freenet",
+  "names": {
+    "en": "freenet"
+  },
   "owner": "freenet-group",
   "category": "lifestyle",
   "type": "telecom",

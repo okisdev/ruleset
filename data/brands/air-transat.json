@@ -1,7 +1,9 @@
 {
-  "name": "Air Transat",
-  "zh": "越洋航空",
-  "zhHant": "越洋航空",
+  "names": {
+    "en": "Air Transat",
+    "zh-Hans": "越洋航空",
+    "zh-Hant": "越洋航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

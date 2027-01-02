@@ -1,7 +1,9 @@
 {
-  "name": "Dialog Sri Lanka",
-  "zh": "Dialog 斯里兰卡",
-  "zhHant": "Dialog 斯里蘭卡",
+  "names": {
+    "en": "Dialog Sri Lanka",
+    "zh-Hans": "Dialog 斯里兰卡",
+    "zh-Hant": "Dialog 斯里蘭卡"
+  },
   "owner": "axiata",
   "category": "lifestyle",
   "type": "telecom",

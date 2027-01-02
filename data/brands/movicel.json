@@ -1,7 +1,7 @@
 {
-  "name": "Movicel",
-  "zh": "Movicel",
-  "zhHant": "Movicel",
+  "names": {
+    "en": "Movicel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "安哥拉的运营商",

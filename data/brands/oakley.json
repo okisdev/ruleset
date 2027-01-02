@@ -1,7 +1,9 @@
 {
-  "name": "Oakley",
-  "zh": "欧克利",
-  "zhHant": "歐克利",
+  "names": {
+    "en": "Oakley",
+    "zh-Hans": "欧克利",
+    "zh-Hant": "歐克利"
+  },
   "owner": "luxottica",
   "category": "shopping",
   "type": "eyewear",

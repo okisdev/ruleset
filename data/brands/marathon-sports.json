@@ -1,7 +1,9 @@
 {
-  "name": "Marathon Sports",
-  "zh": "马拉松",
-  "zhHant": "馬拉松",
+  "names": {
+    "en": "Marathon Sports",
+    "zh-Hans": "马拉松",
+    "zh-Hant": "馬拉松"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "香港的运动用品",

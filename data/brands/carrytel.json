@@ -1,7 +1,7 @@
 {
-  "name": "CarryTel",
-  "zh": "CarryTel",
-  "zhHant": "CarryTel",
+  "names": {
+    "en": "CarryTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

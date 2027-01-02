@@ -1,7 +1,9 @@
 {
-  "name": "Weixing",
-  "zh": "伟星新材",
-  "zhHant": "偉星新材",
+  "names": {
+    "en": "Weixing",
+    "zh-Hans": "伟星新材",
+    "zh-Hant": "偉星新材"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "管道",

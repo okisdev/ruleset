@@ -1,4 +1,5 @@
 import type { Brand } from '../formats.ts';
+import { textsOf } from '../languages.ts';
 import type { Checks } from './validation.ts';
 
 function patternError(pattern: unknown) {
@@ -11,12 +12,9 @@ function patternError(pattern: unknown) {
 }
 
 /** A pattern of one brand must not match a name of another. */
-export function checkStatements(
-  brands: Pick<Brand, 'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'statements'>[],
-  { fail }: Checks,
-) {
-  const written = brands.flatMap(({ id, name, zh, zhHant, aliases = [] }) =>
-    [...new Set([name, zh, zhHant, ...aliases])].map((value) => ({ id, value })),
+export function checkStatements(brands: Pick<Brand, 'id' | 'names' | 'aliases' | 'statements'>[], { fail }: Checks) {
+  const written = brands.flatMap(({ id, names, aliases = [] }) =>
+    [...new Set([...textsOf({ names }), ...aliases])].map((value) => ({ id, value })),
   );
   for (const { id, statements } of brands) {
     if (statements === undefined) continue;

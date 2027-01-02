@@ -1,7 +1,7 @@
 {
-  "name": "Elastic",
-  "zh": "Elastic",
-  "zhHant": "Elastic",
+  "names": {
+    "en": "Elastic"
+  },
   "category": "developer",
   "type": "software",
   "about": "搜索",

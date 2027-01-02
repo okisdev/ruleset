@@ -1,7 +1,9 @@
 {
-  "name": "Marriott Executive Apartments",
-  "zh": "万豪行政公寓",
-  "zhHant": "萬豪行政公寓",
+  "names": {
+    "en": "Marriott Executive Apartments",
+    "zh-Hans": "万豪行政公寓",
+    "zh-Hant": "萬豪行政公寓"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

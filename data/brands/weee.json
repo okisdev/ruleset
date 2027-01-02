@@ -1,7 +1,7 @@
 {
-  "name": "Weee!",
-  "zh": "Weee!",
-  "zhHant": "Weee!",
+  "names": {
+    "en": "Weee!"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的亚洲生鲜电商",

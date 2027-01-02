@@ -1,7 +1,7 @@
 {
-  "name": "Konnect Africa",
-  "zh": "Konnect Africa",
-  "zhHant": "Konnect Africa",
+  "names": {
+    "en": "Konnect Africa"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多国的卫星通信",

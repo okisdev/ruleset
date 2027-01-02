@@ -1,7 +1,7 @@
 {
-  "name": "Regional Broadband",
-  "zh": "Regional Broadband",
-  "zhHant": "Regional Broadband",
+  "names": {
+    "en": "Regional Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱尔兰的宽带",

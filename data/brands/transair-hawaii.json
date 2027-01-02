@@ -1,7 +1,7 @@
 {
-  "name": "Transair",
-  "zh": "Transair",
-  "zhHant": "Transair",
+  "names": {
+    "en": "Transair"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

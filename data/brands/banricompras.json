@@ -1,7 +1,7 @@
 {
-  "name": "Banricompras",
-  "zh": "Banricompras",
-  "zhHant": "Banricompras",
+  "names": {
+    "en": "Banricompras"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

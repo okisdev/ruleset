@@ -1,7 +1,9 @@
 {
-  "name": "Gucci",
-  "zh": "古驰",
-  "zhHant": "古馳",
+  "names": {
+    "en": "Gucci",
+    "zh-Hans": "古驰",
+    "zh-Hant": "古馳"
+  },
   "owner": "kering",
   "category": "shopping",
   "type": "clothing",

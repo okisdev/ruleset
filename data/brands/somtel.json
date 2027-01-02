@@ -1,7 +1,7 @@
 {
-  "name": "Somtel",
-  "zh": "Somtel",
-  "zhHant": "Somtel",
+  "names": {
+    "en": "Somtel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "索马里的运营商",

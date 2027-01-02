@@ -1,7 +1,9 @@
 {
-  "name": "Skymark Airlines",
-  "zh": "天马航空",
-  "zhHant": "天馬航空",
+  "names": {
+    "en": "Skymark Airlines",
+    "zh-Hans": "天马航空",
+    "zh-Hant": "天馬航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

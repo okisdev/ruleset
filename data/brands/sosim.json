@@ -1,7 +1,7 @@
 {
-  "name": "SoSIM",
-  "zh": "SoSIM",
-  "zhHant": "SoSIM",
+  "names": {
+    "en": "SoSIM"
+  },
   "owner": "ck-hutchison",
   "category": "lifestyle",
   "type": "telecom",

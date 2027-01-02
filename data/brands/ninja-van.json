@@ -1,7 +1,7 @@
 {
-  "name": "Ninja Van",
-  "zh": "Ninja Van",
-  "zhHant": "Ninja Van",
+  "names": {
+    "en": "Ninja Van"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "东南亚的快递",

@@ -1,7 +1,7 @@
 {
-  "name": "Camtel",
-  "zh": "Camtel",
-  "zhHant": "Camtel",
+  "names": {
+    "en": "Camtel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "喀麦隆的运营商",

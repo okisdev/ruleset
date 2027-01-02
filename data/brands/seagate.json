@@ -1,7 +1,9 @@
 {
-  "name": "Seagate",
-  "zh": "希捷",
-  "zhHant": "希捷",
+  "names": {
+    "en": "Seagate",
+    "zh-Hans": "希捷",
+    "zh-Hant": "希捷"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "硬盘",

@@ -1,7 +1,9 @@
 {
-  "name": "De Rucci",
-  "zh": "慕思",
-  "zhHant": "慕思",
+  "names": {
+    "en": "De Rucci",
+    "zh-Hans": "慕思",
+    "zh-Hant": "慕思"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "床垫",

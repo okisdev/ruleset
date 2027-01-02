@@ -1,7 +1,9 @@
 {
-  "name": "Skytel Mongolia",
-  "zh": "Skytel 蒙古",
-  "zhHant": "Skytel 蒙古",
+  "names": {
+    "en": "Skytel Mongolia",
+    "zh-Hans": "Skytel 蒙古",
+    "zh-Hant": "Skytel 蒙古"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "蒙古的运营商",

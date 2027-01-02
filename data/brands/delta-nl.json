@@ -1,7 +1,9 @@
 {
-  "name": "DELTA Netherlands",
-  "zh": "DELTA 荷兰",
-  "zhHant": "DELTA 荷蘭",
+  "names": {
+    "en": "DELTA Netherlands",
+    "zh-Hans": "DELTA 荷兰",
+    "zh-Hant": "DELTA 荷蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "荷兰的虚拟运营商",

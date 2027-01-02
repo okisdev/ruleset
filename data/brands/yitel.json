@@ -1,7 +1,9 @@
 {
-  "name": "YITEL",
-  "zh": "和颐酒店",
-  "zhHant": "和頤酒店",
+  "names": {
+    "en": "YITEL",
+    "zh-Hans": "和颐酒店",
+    "zh-Hant": "和頤酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "如家旗下的中端酒店",

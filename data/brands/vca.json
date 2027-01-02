@@ -1,7 +1,7 @@
 {
-  "name": "VCA Animal Hospitals",
-  "zh": "VCA Animal Hospitals",
-  "zhHant": "VCA Animal Hospitals",
+  "names": {
+    "en": "VCA Animal Hospitals"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "美国的宠物医院",

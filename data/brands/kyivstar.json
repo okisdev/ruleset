@@ -1,7 +1,7 @@
 {
-  "name": "Kyivstar",
-  "zh": "Kyivstar",
-  "zhHant": "Kyivstar",
+  "names": {
+    "en": "Kyivstar"
+  },
   "owner": "veon",
   "category": "lifestyle",
   "type": "telecom",

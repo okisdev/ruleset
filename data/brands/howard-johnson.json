@@ -1,7 +1,9 @@
 {
-  "name": "Howard Johnson",
-  "zh": "豪生酒店",
-  "zhHant": "豪生酒店",
+  "names": {
+    "en": "Howard Johnson",
+    "zh-Hans": "豪生酒店",
+    "zh-Hant": "豪生酒店"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

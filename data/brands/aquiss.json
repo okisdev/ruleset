@@ -1,7 +1,7 @@
 {
-  "name": "Aquiss",
-  "zh": "Aquiss",
-  "zhHant": "Aquiss",
+  "names": {
+    "en": "Aquiss"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

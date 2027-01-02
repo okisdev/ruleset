@@ -1,7 +1,7 @@
 {
-  "name": "Prixtel",
-  "zh": "Prixtel",
-  "zhHant": "Prixtel",
+  "names": {
+    "en": "Prixtel"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

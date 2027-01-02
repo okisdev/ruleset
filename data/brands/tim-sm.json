@@ -1,7 +1,9 @@
 {
-  "name": "TIM San Marino",
-  "zh": "TIM 圣马力诺",
-  "zhHant": "TIM 聖馬力諾",
+  "names": {
+    "en": "TIM San Marino",
+    "zh-Hans": "TIM 圣马力诺",
+    "zh-Hant": "TIM 聖馬力諾"
+  },
   "owner": "tim-group",
   "category": "lifestyle",
   "type": "telecom",

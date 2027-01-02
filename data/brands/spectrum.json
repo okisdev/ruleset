@@ -1,7 +1,7 @@
 {
-  "name": "Spectrum",
-  "zh": "Spectrum",
-  "zhHant": "Spectrum",
+  "names": {
+    "en": "Spectrum"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带和手机",

@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import { MapIcon } from '@mokiea/react/icon';
 import { areaRegions, type AreaFile } from '../areas.ts';
 import { type Asked, useAsked, Waiting } from './address.tsx';
@@ -32,7 +33,7 @@ function Places({ title, points, go }: Pick<Shared, 'go'> & { title: string; poi
                 <i aria-hidden>
                   <Icon />
                 </i>
-                <b>{p[words.field] ?? p.name}</b>
+                <b>{titleOf(p, words.tag)}</b>
               </Go>
             </li>
           );
@@ -60,7 +61,9 @@ export function AreaCard({
   const cities = current ? citiesIn(current, directory.cities) : [];
   const parent = current?.level === 'district' ? cities[0] : center;
   const district = Boolean(route.city) || list[0]?.level === 'district';
-  const rows = [...list, ...cities].sort((a, b) => a[words.field].localeCompare(b[words.field], words.tag));
+  const rows = [...list, ...cities].sort((a, b) =>
+    titleOf(a, words.tag).localeCompare(titleOf(b, words.tag), words.tag),
+  );
   const { shown, more } = useMore(rows.length);
   const supported = place && areaRegions.has(place);
   const groups =
@@ -79,7 +82,8 @@ export function AreaCard({
           return words.station;
       }
     });
-  const title = current?.[words.field] ?? (all && value ? (district ? words.districts : words.divisions) : words.areas);
+  const title =
+    titleOf(current, words.tag) ?? (all && value ? (district ? words.districts : words.divisions) : words.areas);
   return (
     <>
       <Head
@@ -89,7 +93,7 @@ export function AreaCard({
             <MapIcon />
           </Sign>
         }
-        note={parent?.[words.field] ?? (supported && placeName(place, words))}
+        note={titleOf(parent, words.tag) ?? (supported && placeName(place, words))}
         wide
         back={parent ? { place, city: parent.id } : { place, area: current ? 'all' : undefined }}
         go={go}

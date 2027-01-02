@@ -1,7 +1,9 @@
 {
-  "name": "Inmarsat",
-  "zh": "国际海事卫星公司",
-  "zhHant": "國際海事衛星公司",
+  "names": {
+    "en": "Inmarsat",
+    "zh-Hans": "国际海事卫星公司",
+    "zh-Hant": "國際海事衛星公司"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的卫星通信",

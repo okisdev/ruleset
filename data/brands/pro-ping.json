@@ -1,7 +1,7 @@
 {
-  "name": "Pro-Ping Telekom",
-  "zh": "Pro-Ping Telekom",
-  "zhHant": "Pro-Ping Telekom",
+  "names": {
+    "en": "Pro-Ping Telekom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "克罗地亚的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Kaola",
-  "zh": "考拉海购",
-  "zhHant": "考拉海購",
+  "names": {
+    "en": "Kaola",
+    "zh-Hans": "考拉海购",
+    "zh-Hant": "考拉海購"
+  },
   "owner": "alibaba",
   "category": "shopping",
   "type": "online-shopping",

@@ -1,7 +1,7 @@
 {
-  "name": "Poundland",
-  "zh": "Poundland",
-  "zhHant": "Poundland",
+  "names": {
+    "en": "Poundland"
+  },
   "category": "shopping",
   "type": "household",
   "about": "英国的折扣店",

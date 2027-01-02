@@ -1,4 +1,4 @@
 {
-  "raf-ascension-island": {"iata":"ASI","icao":"FHAW","type":"medium","name":"RAF Ascension Island","zh":"阿森松岛机场","zhHant":"阿森松島機場","city":"sh-ascension-island","timezone":"Atlantic/St_Helena","position":[-14.3927,-7.9702]},
-  "saint-helena-international-airport": {"iata":"HLE","icao":"FHSH","type":"medium","name":"Saint Helena International Airport","zh":"圣赫勒拿岛机场","zhHant":"聖赫勒拿島機場","city":"sh-jamestown","timezone":"Atlantic/St_Helena","position":[-5.6461,-15.9589]}
+  "raf-ascension-island": {"iata":"ASI","icao":"FHAW","type":"medium","names":{"en":"RAF Ascension Island","zh-Hans":"阿森松岛机场","zh-Hant":"阿森松島機場"},"city":"sh-ascension-island","timezone":"Atlantic/St_Helena","position":[-14.3927,-7.9702]},
+  "saint-helena-international-airport": {"iata":"HLE","icao":"FHSH","type":"medium","names":{"en":"Saint Helena International Airport","zh-Hans":"圣赫勒拿岛机场","zh-Hant":"聖赫勒拿島機場"},"city":"sh-jamestown","timezone":"Atlantic/St_Helena","position":[-5.6461,-15.9589]}
 }

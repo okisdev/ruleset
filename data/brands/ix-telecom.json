@@ -1,7 +1,7 @@
 {
-  "name": "IX Telecom",
-  "zh": "IX Telecom",
-  "zhHant": "IX Telecom",
+  "names": {
+    "en": "IX Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的宽带",

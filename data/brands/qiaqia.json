@@ -1,7 +1,9 @@
 {
-  "name": "ChaCha",
-  "zh": "洽洽食品",
-  "zhHant": "洽洽食品",
+  "names": {
+    "en": "ChaCha",
+    "zh-Hans": "洽洽食品",
+    "zh-Hant": "洽洽食品"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "瓜子",

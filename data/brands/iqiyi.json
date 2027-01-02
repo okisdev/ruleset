@@ -1,7 +1,9 @@
 {
-  "name": "iQIYI",
-  "zh": "爱奇艺",
-  "zhHant": "愛奇藝",
+  "names": {
+    "en": "iQIYI",
+    "zh-Hans": "爱奇艺",
+    "zh-Hant": "愛奇藝"
+  },
   "owner": "baidu",
   "category": "video",
   "type": "streaming",

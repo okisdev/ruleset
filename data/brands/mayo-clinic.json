@@ -1,7 +1,9 @@
 {
-  "name": "Mayo Clinic",
-  "zh": "梅奥诊所",
-  "zhHant": "梅奧診所",
+  "names": {
+    "en": "Mayo Clinic",
+    "zh-Hans": "梅奥诊所",
+    "zh-Hant": "梅奧診所"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的医院",

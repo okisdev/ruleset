@@ -1,7 +1,7 @@
 {
-  "name": "TRIBE",
-  "zh": "TRIBE",
-  "zhHant": "TRIBE",
+  "names": {
+    "en": "TRIBE"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

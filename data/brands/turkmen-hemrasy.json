@@ -1,7 +1,7 @@
 {
-  "name": "Turkmen Hemrasy",
-  "zh": "Turkmen Hemrasy",
-  "zhHant": "Turkmen Hemrasy",
+  "names": {
+    "en": "Turkmen Hemrasy"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土库曼斯坦的卫星通信",

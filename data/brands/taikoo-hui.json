@@ -1,7 +1,9 @@
 {
-  "name": "Taikoo Hui",
-  "zh": "太古汇",
-  "zhHant": "太古匯",
+  "names": {
+    "en": "Taikoo Hui",
+    "zh-Hans": "太古汇",
+    "zh-Hant": "太古匯"
+  },
   "owner": "swire",
   "category": "shopping",
   "type": "mall",

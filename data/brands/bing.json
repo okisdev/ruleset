@@ -1,7 +1,9 @@
 {
-  "name": "Bing",
-  "zh": "必应",
-  "zhHant": "必應",
+  "names": {
+    "en": "Bing",
+    "zh-Hans": "必应",
+    "zh-Hant": "必應"
+  },
   "owner": "microsoft",
   "category": "platform",
   "type": "software",

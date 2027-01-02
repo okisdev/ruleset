@@ -1,7 +1,7 @@
 {
-  "name": "OSNET",
-  "zh": "OSNET",
-  "zhHant": "OSNET",
+  "names": {
+    "en": "OSNET"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波多黎各的宽带",

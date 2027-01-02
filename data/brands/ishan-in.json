@@ -1,7 +1,7 @@
 {
-  "name": "Ishan",
-  "zh": "Ishan",
-  "zhHant": "Ishan",
+  "names": {
+    "en": "Ishan"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

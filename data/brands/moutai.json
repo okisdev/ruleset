@@ -1,7 +1,9 @@
 {
-  "name": "Kweichow Moutai",
-  "zh": "贵州茅台",
-  "zhHant": "貴州茅台",
+  "names": {
+    "en": "Kweichow Moutai",
+    "zh-Hans": "贵州茅台",
+    "zh-Hant": "貴州茅台"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "白酒",

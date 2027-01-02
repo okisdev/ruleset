@@ -1,7 +1,9 @@
 {
-  "name": "KEX",
-  "zh": "嘉里快递",
-  "zhHant": "嘉里快遞",
+  "names": {
+    "en": "KEX",
+    "zh-Hans": "嘉里快递",
+    "zh-Hant": "嘉里快遞"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递",

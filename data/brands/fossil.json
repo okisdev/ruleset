@@ -1,7 +1,7 @@
 {
-  "name": "Fossil",
-  "zh": "Fossil",
-  "zhHant": "Fossil",
+  "names": {
+    "en": "Fossil"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "腕表",

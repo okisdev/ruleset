@@ -1,7 +1,7 @@
 {
-  "name": "SpeedTalk Mobile",
-  "zh": "SpeedTalk Mobile",
-  "zhHant": "SpeedTalk Mobile",
+  "names": {
+    "en": "SpeedTalk Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

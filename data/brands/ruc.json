@@ -1,7 +1,9 @@
 {
-  "name": "Renmin University of China",
-  "zh": "中国人民大学",
-  "zhHant": "中國人民大學",
+  "names": {
+    "en": "Renmin University of China",
+    "zh-Hans": "中国人民大学",
+    "zh-Hant": "中國人民大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

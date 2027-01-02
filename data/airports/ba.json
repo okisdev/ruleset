@@ -1,6 +1,6 @@
 {
-  "banja-luka-international-airport": {"iata":"BNX","icao":"LQBK","type":"large","name":"Banja Luka International Airport","zh":"巴尼亚卢卡国际机场","zhHant":"巴尼亞盧卡國際機場","city":"ba-banja-luka","timezone":"Europe/Sarajevo","position":[17.2975,44.9414]},
-  "mostar-international-airport": {"iata":"OMO","icao":"LQMO","type":"large","name":"Mostar International Airport","zh":"莫斯塔尔机场","zhHant":"莫斯塔爾機場","city":"ba-mostar","timezone":"Europe/Sarajevo","position":[17.8461,43.2825]},
-  "sarajevo-international-airport": {"iata":"SJJ","icao":"LQSA","type":"large","name":"Sarajevo International Airport","zh":"萨拉热窝国际机场","zhHant":"薩拉熱窩國際機場","city":"ba-sarajevo","timezone":"Europe/Sarajevo","position":[18.3315,43.8246]},
-  "tuzla-international-airport": {"iata":"TZL","icao":"LQTZ","type":"large","name":"Tuzla International Airport","zh":"图兹拉国际机场","zhHant":"圖茲拉國際機場","city":"ba-tuzla","timezone":"Europe/Sarajevo","position":[18.7236,44.4599]}
+  "banja-luka-international-airport": {"iata":"BNX","icao":"LQBK","type":"large","names":{"en":"Banja Luka International Airport","zh-Hans":"巴尼亚卢卡国际机场","zh-Hant":"巴尼亞盧卡國際機場"},"city":"ba-banja-luka","timezone":"Europe/Sarajevo","position":[17.2975,44.9414]},
+  "mostar-international-airport": {"iata":"OMO","icao":"LQMO","type":"large","names":{"en":"Mostar International Airport","zh-Hans":"莫斯塔尔机场","zh-Hant":"莫斯塔爾機場"},"city":"ba-mostar","timezone":"Europe/Sarajevo","position":[17.8461,43.2825]},
+  "sarajevo-international-airport": {"iata":"SJJ","icao":"LQSA","type":"large","names":{"en":"Sarajevo International Airport","zh-Hans":"萨拉热窝国际机场","zh-Hant":"薩拉熱窩國際機場"},"city":"ba-sarajevo","timezone":"Europe/Sarajevo","position":[18.3315,43.8246]},
+  "tuzla-international-airport": {"iata":"TZL","icao":"LQTZ","type":"large","names":{"en":"Tuzla International Airport","zh-Hans":"图兹拉国际机场","zh-Hant":"圖茲拉國際機場"},"city":"ba-tuzla","timezone":"Europe/Sarajevo","position":[18.7236,44.4599]}
 }

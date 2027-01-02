@@ -1,7 +1,9 @@
 {
-  "name": "Avatr",
-  "zh": "阿维塔",
-  "zhHant": "阿維塔",
+  "names": {
+    "en": "Avatr",
+    "zh-Hans": "阿维塔",
+    "zh-Hant": "阿維塔"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

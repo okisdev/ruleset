@@ -1,7 +1,7 @@
 {
-  "name": "Straight Talk",
-  "zh": "Straight Talk",
-  "zhHant": "Straight Talk",
+  "names": {
+    "en": "Straight Talk"
+  },
   "owner": "verizon",
   "category": "lifestyle",
   "type": "telecom",

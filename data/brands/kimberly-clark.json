@@ -1,7 +1,9 @@
 {
-  "name": "Kimberly-Clark",
-  "zh": "金佰利",
-  "zhHant": "金佰利",
+  "names": {
+    "en": "Kimberly-Clark",
+    "zh-Hans": "金佰利",
+    "zh-Hant": "金佰利"
+  },
   "owner": "kimberly-clark",
   "category": "shopping",
   "type": "household",

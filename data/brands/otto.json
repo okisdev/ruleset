@@ -1,7 +1,7 @@
 {
-  "name": "OTTO",
-  "zh": "OTTO",
-  "zhHant": "OTTO",
+  "names": {
+    "en": "OTTO"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "德国的网购",

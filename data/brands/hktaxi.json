@@ -1,7 +1,7 @@
 {
-  "name": "HKTaxi",
-  "zh": "HKTaxi",
-  "zhHant": "HKTaxi",
+  "names": {
+    "en": "HKTaxi"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "香港的的士预约",

@@ -1,7 +1,9 @@
 {
-  "name": "Air Travel",
-  "zh": "湖南航空",
-  "zhHant": "湖南航空",
+  "names": {
+    "en": "Air Travel",
+    "zh-Hans": "湖南航空",
+    "zh-Hant": "湖南航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

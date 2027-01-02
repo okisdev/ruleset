@@ -1,7 +1,7 @@
 {
-  "name": "Namecheap",
-  "zh": "Namecheap",
-  "zhHant": "Namecheap",
+  "names": {
+    "en": "Namecheap"
+  },
   "category": "cloud",
   "type": "software",
   "about": "域名",

@@ -1,7 +1,7 @@
 {
-  "name": "sim24",
-  "zh": "sim24",
-  "zhHant": "sim24",
+  "names": {
+    "en": "sim24"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

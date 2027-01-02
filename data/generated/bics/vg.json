@@ -1,11 +1,11 @@
 {
-  "ABVIVGVG": {"name":"Bank of Asia (BVI) Limited","lei":"254900UWGLHORAFXLK14"},
-  "CHNIVGV1": {"name":"Chemium International Corp","lei":"549300U916G5U3VC5279"},
-  "GOAIVGV1": {"name":"Goldman Sachs Services Limited","lei":"549300LXKIU23ZDMYR50"},
-  "GOAJVGV1": {"name":"GOLDMAN SACHS (JAPAN) LTD.","lei":"5493002ICG7N85SG7116"},
-  "LAMFVGV1": {"name":"LIM GLOBAL OPPORTUNITIES FUND INC.","lei":"213800CFVO15RD8JO257"},
-  "LAPTVGV1": {"name":"LIM ASIA SPECIAL SITUATIONS MASTER FUND LIMITED","lei":"2138003R8H9EWXIWMJ77"},
-  "PPMFVGV2": {"name":"Parsec Plus Master Fund, Ltd.","lei":"254900IEE72YGGQQKO86"},
-  "RBNKVGVG": {"name":"Scotiabank (British Virgin Islands) Ltd.","lei":"549300VH1UQNCZSVGI82"},
-  "VPBVVGV1": {"name":"VP Bank (BVI) Limited","lei":"5493006RC8WBL0CUBE87"}
+  "ABVIVGVG": {"names":{"en":"Bank of Asia (BVI) Limited"},"lei":"254900UWGLHORAFXLK14"},
+  "CHNIVGV1": {"names":{"en":"Chemium International Corp"},"lei":"549300U916G5U3VC5279"},
+  "GOAIVGV1": {"names":{"en":"Goldman Sachs Services Limited"},"lei":"549300LXKIU23ZDMYR50"},
+  "GOAJVGV1": {"names":{"en":"GOLDMAN SACHS (JAPAN) LTD."},"lei":"5493002ICG7N85SG7116"},
+  "LAMFVGV1": {"names":{"en":"LIM GLOBAL OPPORTUNITIES FUND INC."},"lei":"213800CFVO15RD8JO257"},
+  "LAPTVGV1": {"names":{"en":"LIM ASIA SPECIAL SITUATIONS MASTER FUND LIMITED"},"lei":"2138003R8H9EWXIWMJ77"},
+  "PPMFVGV2": {"names":{"en":"Parsec Plus Master Fund, Ltd."},"lei":"254900IEE72YGGQQKO86"},
+  "RBNKVGVG": {"names":{"en":"Scotiabank (British Virgin Islands) Ltd."},"lei":"549300VH1UQNCZSVGI82"},
+  "VPBVVGV1": {"names":{"en":"VP Bank (BVI) Limited"},"lei":"5493006RC8WBL0CUBE87"}
 }

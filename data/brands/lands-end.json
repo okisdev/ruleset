@@ -1,7 +1,7 @@
 {
-  "name": "Lands' End",
-  "zh": "Lands' End",
-  "zhHant": "Lands' End",
+  "names": {
+    "en": "Lands' End"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的服装",

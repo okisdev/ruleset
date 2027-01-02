@@ -1,7 +1,9 @@
 {
-  "name": "livi bank",
-  "zh": "理慧银行",
-  "zhHant": "理慧銀行",
+  "names": {
+    "en": "livi bank",
+    "zh-Hans": "理慧银行",
+    "zh-Hant": "理慧銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

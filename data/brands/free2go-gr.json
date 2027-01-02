@@ -1,7 +1,9 @@
 {
-  "name": "Free2Go Greece",
-  "zh": "Free2Go 希腊",
-  "zhHant": "Free2Go 希臘",
+  "names": {
+    "en": "Free2Go Greece",
+    "zh-Hans": "Free2Go 希腊",
+    "zh-Hant": "Free2Go 希臘"
+  },
   "owner": "united-group",
   "category": "lifestyle",
   "type": "telecom",

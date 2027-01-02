@@ -1,7 +1,7 @@
 {
-  "name": "Mobilis",
-  "zh": "Mobilis",
-  "zhHant": "Mobilis",
+  "names": {
+    "en": "Mobilis"
+  },
   "owner": "algerie-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

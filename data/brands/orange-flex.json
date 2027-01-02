@@ -1,7 +1,7 @@
 {
-  "name": "Orange Flex",
-  "zh": "Orange Flex",
-  "zhHant": "Orange Flex",
+  "names": {
+    "en": "Orange Flex"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

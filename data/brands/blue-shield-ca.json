@@ -1,7 +1,7 @@
 {
-  "name": "Blue Shield of California",
-  "zh": "Blue Shield of California",
-  "zhHant": "Blue Shield of California",
+  "names": {
+    "en": "Blue Shield of California"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的医疗保险",

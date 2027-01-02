@@ -1,7 +1,9 @@
 {
-  "name": "LATAM Cargo",
-  "zh": "南美航空货运",
-  "zhHant": "南美航空貨運",
+  "names": {
+    "en": "LATAM Cargo",
+    "zh-Hans": "南美航空货运",
+    "zh-Hant": "南美航空貨運"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "智利的货运航空公司",

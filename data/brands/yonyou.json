@@ -1,7 +1,9 @@
 {
-  "name": "Yonyou",
-  "zh": "用友",
-  "zhHant": "用友",
+  "names": {
+    "en": "Yonyou",
+    "zh-Hans": "用友",
+    "zh-Hant": "用友"
+  },
   "category": "productivity",
   "type": "software",
   "about": "财务软件",

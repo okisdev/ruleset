@@ -1,6 +1,6 @@
 {
-  "charlotte-amalie-harbor-seaplane-base": {"iata":"SPB","type":"seaplane","name":"Charlotte Amalie Harbor Seaplane Base","zh":"圣托马斯岛水上飞机基地","zhHant":"聖托馬斯島水上飛機基地","city":"vi-st-thomas-island","timezone":"America/St_Thomas","position":[-64.9397,18.3382]},
-  "christiansted-harbor-seaplane-base": {"iata":"SSB","type":"seaplane","name":"Christiansted Harbor Seaplane Base","zh":"克里斯琴斯特德水上飞机基地","zhHant":"克里斯琴斯特德水上飛機基地","city":"vi-christiansted","timezone":"America/St_Thomas","position":[-64.7079,17.7479]},
-  "cyril-e-king-airport": {"iata":"STT","icao":"TIST","type":"large","name":"Cyril E. King Airport","zh":"西里尔·E·金机场","zhHant":"西里爾·E·金機場","city":"vi-charlotte-amalie","timezone":"America/St_Thomas","position":[-64.9733,18.3372]},
-  "henry-e-rohlsen-airport": {"iata":"STX","icao":"TISX","type":"medium","name":"Henry E. Rohlsen Airport","zh":"圣克罗伊岛机场","zhHant":"聖克羅伊島機場","city":"vi-st-croix-island","timezone":"America/St_Thomas","position":[-64.8026,17.7014]}
+  "charlotte-amalie-harbor-seaplane-base": {"iata":"SPB","type":"seaplane","names":{"en":"Charlotte Amalie Harbor Seaplane Base","zh-Hans":"圣托马斯岛水上飞机基地","zh-Hant":"聖托馬斯島水上飛機基地"},"city":"vi-st-thomas-island","timezone":"America/St_Thomas","position":[-64.9397,18.3382]},
+  "christiansted-harbor-seaplane-base": {"iata":"SSB","type":"seaplane","names":{"en":"Christiansted Harbor Seaplane Base","zh-Hans":"克里斯琴斯特德水上飞机基地","zh-Hant":"克里斯琴斯特德水上飛機基地"},"city":"vi-christiansted","timezone":"America/St_Thomas","position":[-64.7079,17.7479]},
+  "cyril-e-king-airport": {"iata":"STT","icao":"TIST","type":"large","names":{"en":"Cyril E. King Airport","zh-Hans":"西里尔·E·金机场","zh-Hant":"西里爾·E·金機場"},"city":"vi-charlotte-amalie","timezone":"America/St_Thomas","position":[-64.9733,18.3372]},
+  "henry-e-rohlsen-airport": {"iata":"STX","icao":"TISX","type":"medium","names":{"en":"Henry E. Rohlsen Airport","zh-Hans":"圣克罗伊岛机场","zh-Hant":"聖克羅伊島機場"},"city":"vi-st-croix-island","timezone":"America/St_Thomas","position":[-64.8026,17.7014]}
 }

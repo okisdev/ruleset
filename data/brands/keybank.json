@@ -1,7 +1,7 @@
 {
-  "name": "KeyBank",
-  "zh": "KeyBank",
-  "zhHant": "KeyBank",
+  "names": {
+    "en": "KeyBank"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的银行",

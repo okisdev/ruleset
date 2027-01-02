@@ -1,7 +1,9 @@
 {
-  "name": "Garner",
-  "zh": "佳阁酒店",
-  "zhHant": "佳閣酒店",
+  "names": {
+    "en": "Garner",
+    "zh-Hans": "佳阁酒店",
+    "zh-Hant": "佳閣酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

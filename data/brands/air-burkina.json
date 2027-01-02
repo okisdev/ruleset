@@ -1,7 +1,9 @@
 {
-  "name": "Air Burkina",
-  "zh": "布基纳航空",
-  "zhHant": "布基納航空",
+  "names": {
+    "en": "Air Burkina",
+    "zh-Hans": "布基纳航空",
+    "zh-Hant": "布基納航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "布基纳法索的航空公司",

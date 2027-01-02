@@ -1,7 +1,9 @@
 {
-  "name": "Wowprime",
-  "zh": "王品",
-  "zhHant": "王品",
+  "names": {
+    "en": "Wowprime",
+    "zh-Hans": "王品",
+    "zh-Hant": "王品"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "牛排等餐厅",

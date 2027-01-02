@@ -1,7 +1,7 @@
 {
-  "name": "Ecotalk",
-  "zh": "Ecotalk",
-  "zhHant": "Ecotalk",
+  "names": {
+    "en": "Ecotalk"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的虚拟运营商",

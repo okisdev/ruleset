@@ -1,9 +1,9 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Airtel"},
-    {"name":"KtRN"},
-    {"name":"MTN"}
+    {"names":{"en":"Airtel"}},
+    {"names":{"en":"KtRN"}},
+    {"names":{"en":"MTN"}}
   ],
   "prefixes": {
     "25072": [null,0],

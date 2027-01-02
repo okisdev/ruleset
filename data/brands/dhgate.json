@@ -1,7 +1,9 @@
 {
-  "name": "DHgate",
-  "zh": "敦煌网",
-  "zhHant": "敦煌網",
+  "names": {
+    "en": "DHgate",
+    "zh-Hans": "敦煌网",
+    "zh-Hant": "敦煌網"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "跨境批发",

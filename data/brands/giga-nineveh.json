@@ -1,7 +1,7 @@
 {
-  "name": "Giga Nineveh",
-  "zh": "Giga Nineveh",
-  "zhHant": "Giga Nineveh",
+  "names": {
+    "en": "Giga Nineveh"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的宽带"

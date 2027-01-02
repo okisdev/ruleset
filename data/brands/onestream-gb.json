@@ -1,7 +1,7 @@
 {
-  "name": "Onestream",
-  "zh": "Onestream",
-  "zhHant": "Onestream",
+  "names": {
+    "en": "Onestream"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Molly Maid",
-  "zh": "Molly Maid",
-  "zhHant": "Molly Maid",
+  "names": {
+    "en": "Molly Maid"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "美国的家政",

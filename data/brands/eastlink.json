@@ -1,7 +1,7 @@
 {
-  "name": "Eastlink",
-  "zh": "Eastlink",
-  "zhHant": "Eastlink",
+  "names": {
+    "en": "Eastlink"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的运营商",

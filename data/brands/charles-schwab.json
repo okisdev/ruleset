@@ -1,7 +1,9 @@
 {
-  "name": "Charles Schwab",
-  "zh": "嘉信理财",
-  "zhHant": "嘉信理財",
+  "names": {
+    "en": "Charles Schwab",
+    "zh-Hans": "嘉信理财",
+    "zh-Hant": "嘉信理財"
+  },
   "category": "finance",
   "type": "broker",
   "aliases": [

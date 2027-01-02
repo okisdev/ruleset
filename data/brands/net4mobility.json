@@ -1,7 +1,7 @@
 {
-  "name": "Net4Mobility",
-  "zh": "Net4Mobility",
-  "zhHant": "Net4Mobility",
+  "names": {
+    "en": "Net4Mobility"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞典的运营商",

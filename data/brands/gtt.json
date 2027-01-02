@@ -1,7 +1,7 @@
 {
-  "name": "GTT Communications",
-  "zh": "GTT Communications",
-  "zhHant": "GTT Communications",
+  "names": {
+    "en": "GTT Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国、加拿大的宽带",

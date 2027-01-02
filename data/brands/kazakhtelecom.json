@@ -1,7 +1,9 @@
 {
-  "name": "Kazakhtelecom",
-  "zh": "哈萨克电信",
-  "zhHant": "哈薩克電信",
+  "names": {
+    "en": "Kazakhtelecom",
+    "zh-Hans": "哈萨克电信",
+    "zh-Hant": "哈薩克電信"
+  },
   "owner": "kazakhtelecom",
   "category": "lifestyle",
   "type": "telecom",

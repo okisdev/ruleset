@@ -1,7 +1,7 @@
 {
-  "name": "Weebly",
-  "zh": "Weebly",
-  "zhHant": "Weebly",
+  "names": {
+    "en": "Weebly"
+  },
   "owner": "block",
   "category": "productivity",
   "type": "software",

@@ -1,7 +1,7 @@
 {
-  "name": "Upstart",
-  "zh": "Upstart",
-  "zhHant": "Upstart",
+  "names": {
+    "en": "Upstart"
+  },
   "category": "finance",
   "type": "credit",
   "about": "美国的个人贷款",

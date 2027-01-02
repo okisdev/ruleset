@@ -1,7 +1,7 @@
 {
-  "name": "Texel Air Australasia",
-  "zh": "Texel Air Australasia",
-  "zhHant": "Texel Air Australasia",
+  "names": {
+    "en": "Texel Air Australasia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "新西兰的货运航空公司",

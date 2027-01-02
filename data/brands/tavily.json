@@ -1,7 +1,7 @@
 {
-  "name": "Tavily",
-  "zh": "Tavily",
-  "zhHant": "Tavily",
+  "names": {
+    "en": "Tavily"
+  },
   "category": "ai",
   "type": "ai",
   "about": "搜索接口",

@@ -1,7 +1,7 @@
 {
-  "name": "Flytec Telecom",
-  "zh": "Flytec Telecom",
-  "zhHant": "Flytec Telecom",
+  "names": {
+    "en": "Flytec Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴拉圭的宽带",

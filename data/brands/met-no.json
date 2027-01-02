@@ -1,7 +1,9 @@
 {
-  "name": "MET Norway",
-  "zh": "挪威气象研究所",
-  "zhHant": "挪威氣象研究所",
+  "names": {
+    "en": "MET Norway",
+    "zh-Hans": "挪威气象研究所",
+    "zh-Hant": "挪威氣象研究所"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "天气",

@@ -1,4 +1,4 @@
 {
-  "ohrid-st-paul-the-apostle-airport": {"iata":"OHD","icao":"LWOH","type":"medium","name":"Ohrid St. Paul the Apostle Airport","zh":"奥赫里德圣使徒保罗机场","zhHant":"奧赫里德聖使徒保羅機場","city":"mk-ohrid","timezone":"Europe/Skopje","position":[20.7423,41.18]},
-  "skopje-international-airport": {"iata":"SKP","icao":"LWSK","type":"large","name":"Skopje International Airport","zh":"斯科普里国际机场","zhHant":"斯科普里國際機場","city":"mk-skopje","timezone":"Europe/Skopje","position":[21.6226,41.9581]}
+  "ohrid-st-paul-the-apostle-airport": {"iata":"OHD","icao":"LWOH","type":"medium","names":{"en":"Ohrid St. Paul the Apostle Airport","zh-Hans":"奥赫里德圣使徒保罗机场","zh-Hant":"奧赫里德聖使徒保羅機場"},"city":"mk-ohrid","timezone":"Europe/Skopje","position":[20.7423,41.18]},
+  "skopje-international-airport": {"iata":"SKP","icao":"LWSK","type":"large","names":{"en":"Skopje International Airport","zh-Hans":"斯科普里国际机场","zh-Hant":"斯科普里國際機場"},"city":"mk-skopje","timezone":"Europe/Skopje","position":[21.6226,41.9581]}
 }

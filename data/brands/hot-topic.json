@@ -1,7 +1,7 @@
 {
-  "name": "Hot Topic",
-  "zh": "Hot Topic",
-  "zhHant": "Hot Topic",
+  "names": {
+    "en": "Hot Topic"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的服装",

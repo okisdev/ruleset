@@ -1,7 +1,7 @@
 {
-  "name": "KKTIX",
-  "zh": "KKTIX",
-  "zhHant": "KKTIX",
+  "names": {
+    "en": "KKTIX"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "台湾的演出票",

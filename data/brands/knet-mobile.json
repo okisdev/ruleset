@@ -1,7 +1,7 @@
 {
-  "name": "KNET Mobile",
-  "zh": "KNET Mobile",
-  "zhHant": "KNET Mobile",
+  "names": {
+    "en": "KNET Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的运营商",

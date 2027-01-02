@@ -1,7 +1,7 @@
 {
-  "name": "Imagine Broadband",
-  "zh": "Imagine Broadband",
-  "zhHant": "Imagine Broadband",
+  "names": {
+    "en": "Imagine Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱尔兰的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Perimeter Aviation",
-  "zh": "Perimeter Aviation",
-  "zhHant": "Perimeter Aviation",
+  "names": {
+    "en": "Perimeter Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

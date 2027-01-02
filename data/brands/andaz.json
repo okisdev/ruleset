@@ -1,7 +1,9 @@
 {
-  "name": "Andaz",
-  "zh": "安达仕酒店",
-  "zhHant": "安達仕酒店",
+  "names": {
+    "en": "Andaz",
+    "zh-Hans": "安达仕酒店",
+    "zh-Hant": "安達仕酒店"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

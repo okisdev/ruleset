@@ -1,7 +1,7 @@
 {
-  "name": "Together Communication",
-  "zh": "Together Communication",
-  "zhHant": "Together Communication",
+  "names": {
+    "en": "Together Communication"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴勒斯坦的宽带",

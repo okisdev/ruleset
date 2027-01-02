@@ -1,7 +1,9 @@
 {
-  "name": "Baskin-Robbins",
-  "zh": "芭斯罗缤",
-  "zhHant": "芭斯羅繽",
+  "names": {
+    "en": "Baskin-Robbins",
+    "zh-Hans": "芭斯罗缤",
+    "zh-Hant": "芭斯羅繽"
+  },
   "owner": "inspire-brands",
   "category": "lifestyle",
   "type": "bakery",

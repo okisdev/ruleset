@@ -1,7 +1,7 @@
 {
-  "name": "HSPnet",
-  "zh": "HSPnet",
-  "zhHant": "HSPnet",
+  "names": {
+    "en": "HSPnet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

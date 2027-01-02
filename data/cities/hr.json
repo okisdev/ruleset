@@ -1,13 +1,13 @@
 {
-  "brac": {"name":"Brac","zh":"布拉奇岛","zhHant":"布拉奇島","subdivision":"17","position":[16.6656,43.3111],"timezone":"Europe/Zagreb","wikidata":"Q922"},
-  "dubrovnik": {"name":"Dubrovnik","zh":"杜布罗夫尼克","zhHant":"杜布羅夫尼克","subdivision":"19","position":[18.0914,42.6609],"timezone":"Europe/Zagreb","population":37000,"wikidata":"Q1722"},
-  "karlovac": {"name":"Karlovac","zh":"卡尔洛瓦茨","zhHant":"卡爾洛瓦茨","subdivision":"04","position":[15.5478,45.4872],"timezone":"Europe/Zagreb","population":55000,"wikidata":"Q3617"},
-  "osijek": {"name":"Osijek","zh":"奥西耶克","zhHant":"奧西耶克","subdivision":"14","position":[18.68,45.5504],"timezone":"Europe/Zagreb","population":95000,"wikidata":"Q1640"},
-  "pula": {"name":"Pula","zh":"普拉","zhHant":"普拉","subdivision":"18","position":[13.8481,44.8687],"timezone":"Europe/Zagreb","population":62000,"wikidata":"Q4656"},
-  "rijeka": {"name":"Rijeka","zh":"里耶卡","zhHant":"里耶卡","subdivision":"08","position":[14.45,45.33],"timezone":"Europe/Zagreb","population":170000,"wikidata":"Q1647"},
-  "sibenik": {"name":"Šibenik","zh":"希贝尼克","zhHant":"史賓尼克","subdivision":"15","position":[15.9058,43.7272],"timezone":"Europe/Zagreb","population":37000,"wikidata":"Q3549"},
-  "slavonski-brod": {"name":"Slavonski Brod","zh":"斯拉沃尼亚布罗德","zhHant":"斯拉沃斯基布羅德","subdivision":"12","position":[18.0156,45.1603],"timezone":"Europe/Zagreb","population":98000,"wikidata":"Q4686"},
-  "split": {"name":"Split","zh":"斯普利特","zhHant":"施普利特","subdivision":"17","position":[16.47,43.5204],"timezone":"Europe/Zagreb","population":210000,"wikidata":"Q1663"},
-  "zadar": {"name":"Zadar","zh":"扎达尔","zhHant":"札達爾","subdivision":"13","position":[15.2623,44.1201],"timezone":"Europe/Zagreb","population":71000,"wikidata":"Q3370"},
-  "zagreb": {"name":"Zagreb","zh":"萨格勒布","zhHant":"薩格勒布","subdivision":"21","position":[16,45.8],"timezone":"Europe/Zagreb","population":720000,"wikidata":"Q1435"}
+  "brac": {"names":{"en":"Brac","zh-Hans":"布拉奇岛","zh-Hant":"布拉奇島"},"subdivision":"17","position":[16.6656,43.3111],"timezone":"Europe/Zagreb","wikidata":"Q922"},
+  "dubrovnik": {"names":{"en":"Dubrovnik","zh-Hans":"杜布罗夫尼克","zh-Hant":"杜布羅夫尼克"},"subdivision":"19","position":[18.0914,42.6609],"timezone":"Europe/Zagreb","population":37000,"wikidata":"Q1722"},
+  "karlovac": {"names":{"en":"Karlovac","zh-Hans":"卡尔洛瓦茨","zh-Hant":"卡爾洛瓦茨"},"subdivision":"04","position":[15.5478,45.4872],"timezone":"Europe/Zagreb","population":55000,"wikidata":"Q3617"},
+  "osijek": {"names":{"en":"Osijek","zh-Hans":"奥西耶克","zh-Hant":"奧西耶克"},"subdivision":"14","position":[18.68,45.5504],"timezone":"Europe/Zagreb","population":95000,"wikidata":"Q1640"},
+  "pula": {"names":{"en":"Pula","zh-Hans":"普拉","zh-Hant":"普拉"},"subdivision":"18","position":[13.8481,44.8687],"timezone":"Europe/Zagreb","population":62000,"wikidata":"Q4656"},
+  "rijeka": {"names":{"en":"Rijeka","zh-Hans":"里耶卡","zh-Hant":"里耶卡"},"subdivision":"08","position":[14.45,45.33],"timezone":"Europe/Zagreb","population":170000,"wikidata":"Q1647"},
+  "sibenik": {"names":{"en":"Šibenik","zh-Hans":"希贝尼克","zh-Hant":"史賓尼克"},"subdivision":"15","position":[15.9058,43.7272],"timezone":"Europe/Zagreb","population":37000,"wikidata":"Q3549"},
+  "slavonski-brod": {"names":{"en":"Slavonski Brod","zh-Hans":"斯拉沃尼亚布罗德","zh-Hant":"斯拉沃斯基布羅德"},"subdivision":"12","position":[18.0156,45.1603],"timezone":"Europe/Zagreb","population":98000,"wikidata":"Q4686"},
+  "split": {"names":{"en":"Split","zh-Hans":"斯普利特","zh-Hant":"施普利特"},"subdivision":"17","position":[16.47,43.5204],"timezone":"Europe/Zagreb","population":210000,"wikidata":"Q1663"},
+  "zadar": {"names":{"en":"Zadar","zh-Hans":"扎达尔","zh-Hant":"札達爾"},"subdivision":"13","position":[15.2623,44.1201],"timezone":"Europe/Zagreb","population":71000,"wikidata":"Q3370"},
+  "zagreb": {"names":{"en":"Zagreb","zh-Hans":"萨格勒布","zh-Hant":"薩格勒布"},"subdivision":"21","position":[16,45.8],"timezone":"Europe/Zagreb","population":720000,"wikidata":"Q1435"}
 }

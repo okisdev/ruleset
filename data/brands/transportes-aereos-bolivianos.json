@@ -1,7 +1,7 @@
 {
-  "name": "Transportes Aéreos Bolivianos",
-  "zh": "Transportes Aéreos Bolivianos",
-  "zhHant": "Transportes Aéreos Bolivianos",
+  "names": {
+    "en": "Transportes Aéreos Bolivianos"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "玻利维亚的货运航空公司",

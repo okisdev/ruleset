@@ -1,7 +1,7 @@
 {
-  "name": "T.J. Maxx",
-  "zh": "T.J. Maxx",
-  "zhHant": "T.J. Maxx",
+  "names": {
+    "en": "T.J. Maxx"
+  },
   "owner": "tjx",
   "category": "shopping",
   "type": "mall",

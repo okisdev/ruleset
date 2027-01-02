@@ -1,7 +1,9 @@
 {
-  "name": "Capital Airlines",
-  "zh": "首都航空",
-  "zhHant": "首都航空",
+  "names": {
+    "en": "Capital Airlines",
+    "zh-Hans": "首都航空",
+    "zh-Hant": "首都航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

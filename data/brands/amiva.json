@@ -1,7 +1,7 @@
 {
-  "name": "Amiva",
-  "zh": "Amiva",
-  "zhHant": "Amiva",
+  "names": {
+    "en": "Amiva"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的虚拟运营商",

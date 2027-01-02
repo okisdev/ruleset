@@ -1,7 +1,9 @@
 {
-  "name": "ADP",
-  "zh": "安德普翰",
-  "zhHant": "安德普翰",
+  "names": {
+    "en": "ADP",
+    "zh-Hans": "安德普翰",
+    "zh-Hant": "安德普翰"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "发薪",

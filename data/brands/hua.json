@@ -1,7 +1,9 @@
 {
-  "name": "Hua.com",
-  "zh": "花礼网",
-  "zhHant": "花禮網",
+  "names": {
+    "en": "Hua.com",
+    "zh-Hans": "花礼网",
+    "zh-Hant": "花禮網"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "鲜花",

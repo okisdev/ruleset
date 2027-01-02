@@ -1,7 +1,9 @@
 {
-  "name": "Swisscom",
-  "zh": "瑞士电信",
-  "zhHant": "瑞士電信",
+  "names": {
+    "en": "Swisscom",
+    "zh-Hans": "瑞士电信",
+    "zh-Hant": "瑞士電信"
+  },
   "owner": "swisscom-group",
   "category": "lifestyle",
   "type": "telecom",

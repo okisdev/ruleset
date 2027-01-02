@@ -1,7 +1,9 @@
 {
-  "name": "Versace",
-  "zh": "范思哲",
-  "zhHant": "范思哲",
+  "names": {
+    "en": "Versace",
+    "zh-Hans": "范思哲",
+    "zh-Hant": "范思哲"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

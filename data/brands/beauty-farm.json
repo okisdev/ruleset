@@ -1,7 +1,9 @@
 {
-  "name": "Beauty Farm",
-  "zh": "美丽田园",
-  "zhHant": "美麗田園",
+  "names": {
+    "en": "Beauty Farm",
+    "zh-Hans": "美丽田园",
+    "zh-Hant": "美麗田園"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美容连锁",

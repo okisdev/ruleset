@@ -1,7 +1,7 @@
 {
-  "name": "Asahi Net",
-  "zh": "Asahi Net",
-  "zhHant": "Asahi Net",
+  "names": {
+    "en": "Asahi Net"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

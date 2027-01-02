@@ -1,7 +1,7 @@
 {
-  "name": "SPANX",
-  "zh": "SPANX",
-  "zhHant": "SPANX",
+  "names": {
+    "en": "SPANX"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "塑身衣",

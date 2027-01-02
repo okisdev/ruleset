@@ -1,7 +1,7 @@
 {
-  "name": "Mantis",
-  "zh": "Mantis",
-  "zhHant": "Mantis",
+  "names": {
+    "en": "Mantis"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

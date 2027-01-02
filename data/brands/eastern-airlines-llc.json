@@ -1,7 +1,7 @@
 {
-  "name": "Eastern Airlines, LLC",
-  "zh": "Eastern Airlines, LLC",
-  "zhHant": "Eastern Airlines, LLC",
+  "names": {
+    "en": "Eastern Airlines, LLC"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Molly Tea",
-  "zh": "茉莉奶白",
-  "zhHant": "茉莉奶白",
+  "names": {
+    "en": "Molly Tea",
+    "zh-Hans": "茉莉奶白",
+    "zh-Hant": "茉莉奶白"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "茶饮",

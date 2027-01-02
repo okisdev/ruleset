@@ -1,7 +1,7 @@
 {
-  "name": "ParkMobile",
-  "zh": "ParkMobile",
-  "zhHant": "ParkMobile",
+  "names": {
+    "en": "ParkMobile"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "美国的停车缴费",

@@ -1,7 +1,7 @@
 {
-  "name": "Tlapnet",
-  "zh": "Tlapnet",
-  "zhHant": "Tlapnet",
+  "names": {
+    "en": "Tlapnet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

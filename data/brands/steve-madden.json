@@ -1,7 +1,9 @@
 {
-  "name": "Steve Madden",
-  "zh": "思美登",
-  "zhHant": "思美登",
+  "names": {
+    "en": "Steve Madden",
+    "zh-Hans": "思美登",
+    "zh-Hant": "思美登"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "鞋履",

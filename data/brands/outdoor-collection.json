@@ -1,7 +1,7 @@
 {
-  "name": "Outdoor Collection by Marriott Bonvoy",
-  "zh": "Outdoor Collection by Marriott Bonvoy",
-  "zhHant": "Outdoor Collection by Marriott Bonvoy",
+  "names": {
+    "en": "Outdoor Collection by Marriott Bonvoy"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

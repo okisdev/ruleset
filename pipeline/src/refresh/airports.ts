@@ -12,7 +12,7 @@ const near = 0.05;
 
 /** What the listing says about the airports of the directory, and the ones it has that the directory does not. */
 export function compare(
-  airports: Pick<Airport, 'id' | 'iata' | 'icao' | 'status' | 'region' | 'name' | 'position'>[],
+  airports: Pick<Airport, 'id' | 'iata' | 'icao' | 'status' | 'region' | 'names' | 'position'>[],
   rows: Row[],
 ) {
   const byIata = new Map(rows.filter((row) => row.iata_code).map((row) => [row.iata_code, row]));
@@ -20,8 +20,9 @@ export function compare(
   const listed = new Set(airports.flatMap(({ iata, icao }) => [iata, icao]));
   const gone = [];
   const moved = [];
-  for (const { id, iata, icao, status, region, name, position } of airports) {
+  for (const { id, iata, icao, status, region, names, position } of airports) {
     if (status) continue;
+    const name = names.en;
     const row = byIata.get(iata ?? '') ?? byIcao.get(icao ?? '');
     if (row?.scheduled_service !== 'yes' || row.type === 'closed')
       gone.push({

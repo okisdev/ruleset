@@ -1,7 +1,9 @@
 {
-  "name": "Ricacorp",
-  "zh": "利嘉阁地产",
-  "zhHant": "利嘉閣地產",
+  "names": {
+    "en": "Ricacorp",
+    "zh-Hans": "利嘉阁地产",
+    "zh-Hant": "利嘉閣地產"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的地产代理",

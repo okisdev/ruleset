@@ -1,7 +1,9 @@
 {
-  "name": "Brooks Running",
-  "zh": "布鲁克斯",
-  "zhHant": "布魯克斯",
+  "names": {
+    "en": "Brooks Running",
+    "zh-Hans": "布鲁克斯",
+    "zh-Hant": "布魯克斯"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "跑鞋",

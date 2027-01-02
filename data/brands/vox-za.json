@@ -1,7 +1,9 @@
 {
-  "name": "Vox South Africa",
-  "zh": "Vox 南非",
-  "zhHant": "Vox 南非",
+  "names": {
+    "en": "Vox South Africa",
+    "zh-Hans": "Vox 南非",
+    "zh-Hant": "Vox 南非"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的卫星宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "N26",
-  "zh": "N26",
-  "zhHant": "N26",
+  "names": {
+    "en": "N26"
+  },
   "category": "finance",
   "type": "bank",
   "about": "欧洲的数字银行",

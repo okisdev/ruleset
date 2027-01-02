@@ -1,7 +1,7 @@
 {
-  "name": "Premium Outlets",
-  "zh": "Premium Outlets",
-  "zhHant": "Premium Outlets",
+  "names": {
+    "en": "Premium Outlets"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "奥特莱斯",

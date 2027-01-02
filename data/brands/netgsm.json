@@ -1,7 +1,7 @@
 {
-  "name": "Netgsm",
-  "zh": "Netgsm",
-  "zhHant": "Netgsm",
+  "names": {
+    "en": "Netgsm"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "IPTEC",
-  "zh": "IPTEC",
-  "zhHant": "IPTEC",
+  "names": {
+    "en": "IPTEC"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南苏丹的卫星宽带",

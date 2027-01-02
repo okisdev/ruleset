@@ -1,7 +1,9 @@
 {
-  "name": "Ascott",
-  "zh": "雅诗阁",
-  "zhHant": "雅詩閣",
+  "names": {
+    "en": "Ascott",
+    "zh-Hans": "雅诗阁",
+    "zh-Hant": "雅詩閣"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "服务公寓，旗下有盛捷",

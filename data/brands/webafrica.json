@@ -1,7 +1,7 @@
 {
-  "name": "Webafrica",
-  "zh": "Webafrica",
-  "zhHant": "Webafrica",
+  "names": {
+    "en": "Webafrica"
+  },
   "owner": "webafrica",
   "category": "lifestyle",
   "type": "telecom",

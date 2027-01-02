@@ -1,7 +1,7 @@
 {
-  "name": "Belmond",
-  "zh": "Belmond",
-  "zhHant": "Belmond",
+  "names": {
+    "en": "Belmond"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "LVMH 旗下的酒店和列车",

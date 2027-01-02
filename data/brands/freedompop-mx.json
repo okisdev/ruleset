@@ -1,7 +1,9 @@
 {
-  "name": "FreedomPop Mexico",
-  "zh": "FreedomPop 墨西哥",
-  "zhHant": "FreedomPop 墨西哥",
+  "names": {
+    "en": "FreedomPop Mexico",
+    "zh-Hans": "FreedomPop 墨西哥",
+    "zh-Hant": "FreedomPop 墨西哥"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Substack",
-  "zh": "Substack",
-  "zhHant": "Substack",
+  "names": {
+    "en": "Substack"
+  },
   "category": "news",
   "type": "news",
   "about": "付费邮件订阅",

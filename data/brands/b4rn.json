@@ -1,7 +1,7 @@
 {
-  "name": "B4RN",
-  "zh": "B4RN",
-  "zhHant": "B4RN",
+  "names": {
+    "en": "B4RN"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

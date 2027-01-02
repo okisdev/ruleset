@@ -1,7 +1,9 @@
 {
-  "name": "HK Express",
-  "zh": "香港快运",
-  "zhHant": "香港快運",
+  "names": {
+    "en": "HK Express",
+    "zh-Hans": "香港快运",
+    "zh-Hant": "香港快運"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "香港的廉价航空",

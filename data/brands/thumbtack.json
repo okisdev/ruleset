@@ -1,7 +1,7 @@
 {
-  "name": "Thumbtack",
-  "zh": "Thumbtack",
-  "zhHant": "Thumbtack",
+  "names": {
+    "en": "Thumbtack"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "美国的上门服务",

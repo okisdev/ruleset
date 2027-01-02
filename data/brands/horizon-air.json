@@ -1,7 +1,7 @@
 {
-  "name": "Horizon Air",
-  "zh": "Horizon Air",
-  "zhHant": "Horizon Air",
+  "names": {
+    "en": "Horizon Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

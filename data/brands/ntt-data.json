@@ -1,7 +1,7 @@
 {
-  "name": "NTT DATA",
-  "zh": "NTT DATA",
-  "zhHant": "NTT DATA",
+  "names": {
+    "en": "NTT DATA"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚、南非的宽带",

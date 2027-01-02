@@ -1,7 +1,7 @@
 {
-  "name": "Madewell",
-  "zh": "Madewell",
-  "zhHant": "Madewell",
+  "names": {
+    "en": "Madewell"
+  },
   "owner": "j-crew",
   "category": "shopping",
   "type": "clothing",

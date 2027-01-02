@@ -1,8 +1,8 @@
 {
-  "aitutaki": {"name":"Aitutaki","zh":"阿伊图塔基岛","zhHant":"阿伊圖塔基島","position":[-159.79,-18.85],"timezone":"Pacific/Rarotonga","wikidata":"Q223379"},
-  "atiu-island": {"name":"Atiu Island","zh":"阿蒂乌岛","zhHant":"阿蒂烏島","position":[-158.1167,-19.9833],"timezone":"Pacific/Rarotonga","wikidata":"Q755982"},
-  "avarua": {"name":"Avarua","zh":"阿瓦鲁阿","zhHant":"阿瓦魯阿","position":[-159.7854,-21.1962],"timezone":"Pacific/Rarotonga","population":5400,"wikidata":"Q170482"},
-  "mauke-island": {"name":"Mauke Island","zh":"毛凯岛","zhHant":"毛凱島","position":[-157.3417,-20.1583],"timezone":"Pacific/Rarotonga","wikidata":"Q511978"},
-  "mitiaro-island": {"name":"Mitiaro Island","zh":"米蒂亚罗岛","zhHant":"米蒂亞羅島","position":[-157.7167,-19.85],"timezone":"Pacific/Rarotonga","wikidata":"Q596542"},
-  "rarotonga": {"name":"Rarotonga","zh":"拉罗汤加","zhHant":"拉羅湯加","position":[-159.7833,-21.2333],"timezone":"Pacific/Rarotonga","wikidata":"Q471793"}
+  "aitutaki": {"names":{"en":"Aitutaki","zh-Hans":"阿伊图塔基岛","zh-Hant":"阿伊圖塔基島"},"position":[-159.79,-18.85],"timezone":"Pacific/Rarotonga","wikidata":"Q223379"},
+  "atiu-island": {"names":{"en":"Atiu Island","zh-Hans":"阿蒂乌岛","zh-Hant":"阿蒂烏島"},"position":[-158.1167,-19.9833],"timezone":"Pacific/Rarotonga","wikidata":"Q755982"},
+  "avarua": {"names":{"en":"Avarua","zh-Hans":"阿瓦鲁阿","zh-Hant":"阿瓦魯阿"},"position":[-159.7854,-21.1962],"timezone":"Pacific/Rarotonga","population":5400,"wikidata":"Q170482"},
+  "mauke-island": {"names":{"en":"Mauke Island","zh-Hans":"毛凯岛","zh-Hant":"毛凱島"},"position":[-157.3417,-20.1583],"timezone":"Pacific/Rarotonga","wikidata":"Q511978"},
+  "mitiaro-island": {"names":{"en":"Mitiaro Island","zh-Hans":"米蒂亚罗岛","zh-Hant":"米蒂亞羅島"},"position":[-157.7167,-19.85],"timezone":"Pacific/Rarotonga","wikidata":"Q596542"},
+  "rarotonga": {"names":{"en":"Rarotonga","zh-Hans":"拉罗汤加","zh-Hant":"拉羅湯加"},"position":[-159.7833,-21.2333],"timezone":"Pacific/Rarotonga","wikidata":"Q471793"}
 }

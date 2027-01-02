@@ -1,7 +1,9 @@
 {
-  "name": "East Money",
-  "zh": "东方财富",
-  "zhHant": "東方財富",
+  "names": {
+    "en": "East Money",
+    "zh-Hans": "东方财富",
+    "zh-Hant": "東方財富"
+  },
   "category": "finance",
   "type": "broker",
   "about": "行情与基金",

@@ -1,12 +1,12 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Smart"},
-    {"name":"Cellcard"},
-    {"name":"qbmore/Cadcomms"},
-    {"name":"Seatel"},
-    {"name":"Metfone"},
-    {"name":"Telecom Cambodia"}
+    {"names":{"en":"Smart"}},
+    {"names":{"en":"Cellcard"}},
+    {"names":{"en":"qbmore/Cadcomms"}},
+    {"names":{"en":"Seatel"}},
+    {"names":{"en":"Metfone"}},
+    {"names":{"en":"Telecom Cambodia"}}
   ],
   "prefixes": {
     "85510": [null,0],

@@ -1,7 +1,9 @@
 {
-  "name": "Greenpeace",
-  "zh": "绿色和平",
-  "zhHant": "綠色和平",
+  "names": {
+    "en": "Greenpeace",
+    "zh-Hans": "绿色和平",
+    "zh-Hant": "綠色和平"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "环保",

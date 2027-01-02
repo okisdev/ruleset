@@ -1,7 +1,9 @@
 {
-  "name": "CITIC Telecom CPC",
-  "zh": "中信国际电讯集团信息科技",
-  "zhHant": "中信國際電訊集團信息科技",
+  "names": {
+    "en": "CITIC Telecom CPC",
+    "zh-Hans": "中信国际电讯集团信息科技",
+    "zh-Hant": "中信國際電訊集團信息科技"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的宽带",

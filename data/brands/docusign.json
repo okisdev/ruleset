@@ -1,7 +1,7 @@
 {
-  "name": "DocuSign",
-  "zh": "DocuSign",
-  "zhHant": "DocuSign",
+  "names": {
+    "en": "DocuSign"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "电子签名",

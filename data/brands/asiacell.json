@@ -1,7 +1,7 @@
 {
-  "name": "Asiacell",
-  "zh": "Asiacell",
-  "zhHant": "Asiacell",
+  "names": {
+    "en": "Asiacell"
+  },
   "owner": "ooredoo-group",
   "category": "lifestyle",
   "type": "telecom",

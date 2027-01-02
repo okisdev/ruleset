@@ -1,7 +1,7 @@
 {
-  "name": "Banese Card",
-  "zh": "Banese Card",
-  "zhHant": "Banese Card",
+  "names": {
+    "en": "Banese Card"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

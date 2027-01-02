@@ -1,7 +1,7 @@
 {
-  "name": "Bluebird Aviation",
-  "zh": "Bluebird Aviation",
-  "zhHant": "Bluebird Aviation",
+  "names": {
+    "en": "Bluebird Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "肯尼亚的航空公司",

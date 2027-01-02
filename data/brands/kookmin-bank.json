@@ -1,7 +1,9 @@
 {
-  "name": "KB Kookmin Bank",
-  "zh": "国民银行",
-  "zhHant": "國民銀行",
+  "names": {
+    "en": "KB Kookmin Bank",
+    "zh-Hans": "国民银行",
+    "zh-Hant": "國民銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "韩国的银行",

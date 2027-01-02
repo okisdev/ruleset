@@ -1,7 +1,7 @@
 {
-  "name": "Savage X Fenty",
-  "zh": "Savage X Fenty",
-  "zhHant": "Savage X Fenty",
+  "names": {
+    "en": "Savage X Fenty"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "内衣",

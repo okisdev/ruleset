@@ -1,7 +1,9 @@
 {
-  "name": "Qualcomm",
-  "zh": "高通",
-  "zhHant": "高通",
+  "names": {
+    "en": "Qualcomm",
+    "zh-Hans": "高通",
+    "zh-Hant": "高通"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "芯片",

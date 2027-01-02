@@ -1,7 +1,9 @@
 {
-  "name": "Air Rarotonga",
-  "zh": "拉罗汤加航空",
-  "zhHant": "拉羅湯加航空",
+  "names": {
+    "en": "Air Rarotonga",
+    "zh-Hans": "拉罗汤加航空",
+    "zh-Hant": "拉羅湯加航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "库克群岛的航空公司",

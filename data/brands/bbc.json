@@ -1,7 +1,9 @@
 {
-  "name": "BBC",
-  "zh": "英国广播公司",
-  "zhHant": "英國廣播公司",
+  "names": {
+    "en": "BBC",
+    "zh-Hans": "英国广播公司",
+    "zh-Hant": "英國廣播公司"
+  },
   "category": "news",
   "type": "news",
   "about": "广播",

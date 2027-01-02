@@ -1,7 +1,7 @@
 {
-  "name": "Surfshark",
-  "zh": "Surfshark",
-  "zhHant": "Surfshark",
+  "names": {
+    "en": "Surfshark"
+  },
   "category": "productivity",
   "type": "software",
   "about": "网络加密",

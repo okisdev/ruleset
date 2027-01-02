@@ -1,7 +1,7 @@
 {
-  "name": "Oricom Internet",
-  "zh": "Oricom Internet",
-  "zhHant": "Oricom Internet",
+  "names": {
+    "en": "Oricom Internet"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

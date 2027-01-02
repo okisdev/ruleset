@@ -1,7 +1,9 @@
 {
-  "name": "Huishang Bank",
-  "zh": "徽商银行",
-  "zhHant": "徽商銀行",
+  "names": {
+    "en": "Huishang Bank",
+    "zh-Hans": "徽商银行",
+    "zh-Hant": "徽商銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

@@ -1,7 +1,7 @@
 {
-  "name": "Zip",
-  "zh": "Zip",
-  "zhHant": "Zip",
+  "names": {
+    "en": "Zip"
+  },
   "category": "finance",
   "type": "payment",
   "about": "先买后付",

@@ -1,7 +1,9 @@
 {
-  "name": "Spirit Airlines",
-  "zh": "精神航空",
-  "zhHant": "精神航空",
+  "names": {
+    "en": "Spirit Airlines",
+    "zh-Hans": "精神航空",
+    "zh-Hant": "精神航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

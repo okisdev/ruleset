@@ -1,7 +1,7 @@
 {
-  "00vpxhq27": {"name":"University Hospital of Caracas","local":"Hospital Clínico Universitario de Caracas","aliases":["El Clínico","HUC"],"place":"Caracas","position":[-66.8939,10.4903],"domains":["huc.gob.ve"],"url":"https://www.huc.gob.ve/","established":1954,"links":4},
-  "0166mge61": {"name":"Hospital San Juan de Dios","place":"Caracas","position":[-66.8792,10.488],"near":true,"domains":["hospitalsanjuandedios.org.ve"],"url":"https://www.hospitalsanjuandedios.org.ve/","established":1943,"links":0},
-  "016qd7r37": {"name":"Hospital Universitario de Maracaibo","place":"Maracaibo","position":[-71.6109,10.6423],"near":true,"domains":["sahum.gob.ve"],"url":"https://www.sahum.gob.ve/el-hospital/","established":1960,"links":0},
-  "03b705z14": {"name":"Hospital Vargas","aliases":["Escuela de Medicina José María Vargas"],"place":"Caracas","position":[-66.9111,10.5161],"established":1888,"links":1},
-  "03n85hy63": {"name":"Hospital Militar Dr. Carlos Arvelo","aliases":["Hospital Militar de Caracas"],"place":"Caracas","position":[-66.8792,10.488],"near":true,"domains":["hmcarlosarvelo.mil.ve"],"url":"https://hmcarlosarvelo.mil.ve/","established":1962,"links":0}
+  "00vpxhq27": {"names":{"en":"University Hospital of Caracas","es":"Hospital Clínico Universitario de Caracas"},"aliases":["El Clínico","HUC"],"place":"Caracas","position":[-66.8939,10.4903],"domains":["huc.gob.ve"],"url":"https://www.huc.gob.ve/","established":1954,"links":4},
+  "0166mge61": {"names":{"en":"Hospital San Juan de Dios"},"place":"Caracas","position":[-66.8792,10.488],"near":true,"domains":["hospitalsanjuandedios.org.ve"],"url":"https://www.hospitalsanjuandedios.org.ve/","established":1943,"links":0},
+  "016qd7r37": {"names":{"en":"Hospital Universitario de Maracaibo"},"place":"Maracaibo","position":[-71.6109,10.6423],"near":true,"domains":["sahum.gob.ve"],"url":"https://www.sahum.gob.ve/el-hospital/","established":1960,"links":0},
+  "03b705z14": {"names":{"en":"Hospital Vargas"},"aliases":["Escuela de Medicina José María Vargas"],"place":"Caracas","position":[-66.9111,10.5161],"established":1888,"links":1},
+  "03n85hy63": {"names":{"en":"Hospital Militar Dr. Carlos Arvelo"},"aliases":["Hospital Militar de Caracas"],"place":"Caracas","position":[-66.8792,10.488],"near":true,"domains":["hmcarlosarvelo.mil.ve"],"url":"https://hmcarlosarvelo.mil.ve/","established":1962,"links":0}
 }

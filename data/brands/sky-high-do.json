@@ -1,7 +1,7 @@
 {
-  "name": "Sky High",
-  "zh": "Sky High",
-  "zhHant": "Sky High",
+  "names": {
+    "en": "Sky High"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "多米尼加共和国的航空公司",

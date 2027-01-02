@@ -1,7 +1,7 @@
 {
-  "name": "Akamai",
-  "zh": "Akamai",
-  "zhHant": "Akamai",
+  "names": {
+    "en": "Akamai"
+  },
   "category": "cloud",
   "type": "software",
   "domains": [

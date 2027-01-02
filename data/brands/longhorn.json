@@ -1,7 +1,7 @@
 {
-  "name": "LongHorn Steakhouse",
-  "zh": "LongHorn Steakhouse",
-  "zhHant": "LongHorn Steakhouse",
+  "names": {
+    "en": "LongHorn Steakhouse"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "牛排",

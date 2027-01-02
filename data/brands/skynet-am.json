@@ -1,7 +1,9 @@
 {
-  "name": "SkyNet Armenia",
-  "zh": "SkyNet 亚美尼亚",
-  "zhHant": "SkyNet 亞美尼亞",
+  "names": {
+    "en": "SkyNet Armenia",
+    "zh-Hans": "SkyNet 亚美尼亚",
+    "zh-Hant": "SkyNet 亞美尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的宽带",

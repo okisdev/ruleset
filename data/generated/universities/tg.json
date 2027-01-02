@@ -1,7 +1,7 @@
 {
-  "001pma463": {"name":"University of Kara","local":"Université de Kara","aliases":["UK"],"place":"Kara","position":[1.2083,9.5306],"domains":["univkara.tg"],"url":"https://univkara.tg","established":1999,"links":5},
-  "00v11es25": {"name":"École Nationale d'Administration","aliases":["ENA"],"place":"Lomé","position":[1.2229,6.1332],"domains":["ena.tg"],"url":"https://ena.tg/","established":1958,"links":3},
-  "00wc07928": {"name":"University of Lomé","zh":"洛美大学","zhHant":"洛美大學","local":"Université de Lomé","aliases":["UL","University of Benin"],"place":"Lomé","position":[1.2159,6.1737],"domains":["univ-lome.tg"],"url":"https://univ-lome.tg/","established":1970,"links":14},
-  "021nfjw88": {"name":"Global Wealth University","aliases":["College Universitaire Global Wealth","GWU","Global Wealth University College"],"place":"Lomé","position":[1.2215,6.1287],"near":true,"domains":["cugw.tg"],"url":"https://cugw.tg","established":2015,"links":0},
-  "0454rb348": {"name":"University of Science and Technology of Togo","local":"Université des Sciences et Technologies du Togo","aliases":["UST-TG"],"place":"Lomé","position":[1.1726,6.1814],"domains":["iaec-university.tg"],"url":"https://iaec-university.tg/","established":2012,"links":10}
+  "001pma463": {"names":{"en":"University of Kara","fr":"Université de Kara"},"aliases":["UK"],"place":"Kara","position":[1.2083,9.5306],"domains":["univkara.tg"],"url":"https://univkara.tg","established":1999,"links":5},
+  "00v11es25": {"names":{"en":"École Nationale d'Administration"},"aliases":["ENA"],"place":"Lomé","position":[1.2229,6.1332],"domains":["ena.tg"],"url":"https://ena.tg/","established":1958,"links":3},
+  "00wc07928": {"names":{"en":"University of Lomé","zh-Hans":"洛美大学","zh-Hant":"洛美大學","fr":"Université de Lomé"},"aliases":["UL","University of Benin"],"place":"Lomé","position":[1.2159,6.1737],"domains":["univ-lome.tg"],"url":"https://univ-lome.tg/","established":1970,"links":14},
+  "021nfjw88": {"names":{"en":"Global Wealth University"},"aliases":["College Universitaire Global Wealth","GWU","Global Wealth University College"],"place":"Lomé","position":[1.2215,6.1287],"near":true,"domains":["cugw.tg"],"url":"https://cugw.tg","established":2015,"links":0},
+  "0454rb348": {"names":{"en":"University of Science and Technology of Togo","fr":"Université des Sciences et Technologies du Togo"},"aliases":["UST-TG"],"place":"Lomé","position":[1.1726,6.1814],"domains":["iaec-university.tg"],"url":"https://iaec-university.tg/","established":2012,"links":10}
 }

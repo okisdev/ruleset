@@ -1,7 +1,9 @@
 {
-  "name": "Moov Africa Central African Republic",
-  "zh": "Moov Africa 中非共和国",
-  "zhHant": "Moov Africa 中非共和國",
+  "names": {
+    "en": "Moov Africa Central African Republic",
+    "zh-Hans": "Moov Africa 中非共和国",
+    "zh-Hant": "Moov Africa 中非共和國"
+  },
   "owner": "maroc-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

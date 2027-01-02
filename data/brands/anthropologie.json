@@ -1,7 +1,7 @@
 {
-  "name": "Anthropologie",
-  "zh": "Anthropologie",
-  "zhHant": "Anthropologie",
+  "names": {
+    "en": "Anthropologie"
+  },
   "owner": "urbn",
   "category": "shopping",
   "type": "clothing",

@@ -1,7 +1,9 @@
 {
-  "name": "Walt Disney World",
-  "zh": "华特迪士尼世界",
-  "zhHant": "華特迪士尼世界",
+  "names": {
+    "en": "Walt Disney World",
+    "zh-Hans": "华特迪士尼世界",
+    "zh-Hant": "華特迪士尼世界"
+  },
   "owner": "disney",
   "category": "lifestyle",
   "type": "attraction",

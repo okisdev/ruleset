@@ -1,19 +1,19 @@
 {
   "places": [
-    {"name":"Lusaka Province"},
-    {"name":"Ndola/Copperbelt and Luapula Provinces"},
-    {"name":"Livingstone/Southern Province"},
-    {"name":"Kasama/Northern Province"},
-    {"name":"Kabwe/Central Province"},
-    {"name":"Chipata/Eastern Province"},
-    {"name":"Solwezi/Western Province"},
-    {"name":"Mongu/North-Western Province"}
+    {"names":{"en":"Lusaka Province"}},
+    {"names":{"en":"Ndola/Copperbelt and Luapula Provinces"}},
+    {"names":{"en":"Livingstone/Southern Province"}},
+    {"names":{"en":"Kasama/Northern Province"}},
+    {"names":{"en":"Kabwe/Central Province"}},
+    {"names":{"en":"Chipata/Eastern Province"}},
+    {"names":{"en":"Solwezi/Western Province"}},
+    {"names":{"en":"Mongu/North-Western Province"}}
   ],
   "carriers": [
-    {"name":"ZAMTEL"},
-    {"name":"MTN"},
-    {"name":"Airtel"},
-    {"name":"Beeline Telecoms"}
+    {"names":{"en":"ZAMTEL"}},
+    {"names":{"en":"MTN"}},
+    {"names":{"en":"Airtel"}},
+    {"names":{"en":"Beeline Telecoms"}}
   ],
   "prefixes": {
     "260211": [0,null],

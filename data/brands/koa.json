@@ -1,7 +1,7 @@
 {
-  "name": "KOA",
-  "zh": "KOA",
-  "zhHant": "KOA",
+  "names": {
+    "en": "KOA"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "美国的露营地",

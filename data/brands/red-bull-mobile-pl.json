@@ -1,7 +1,9 @@
 {
-  "name": "Red Bull Mobile Poland",
-  "zh": "Red Bull Mobile 波兰",
-  "zhHant": "Red Bull Mobile 波蘭",
+  "names": {
+    "en": "Red Bull Mobile Poland",
+    "zh-Hans": "Red Bull Mobile 波兰",
+    "zh-Hant": "Red Bull Mobile 波蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Sennheiser",
-  "zh": "森海塞尔",
-  "zhHant": "森海塞爾",
+  "names": {
+    "en": "Sennheiser",
+    "zh-Hans": "森海塞尔",
+    "zh-Hant": "森海塞爾"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "耳机",

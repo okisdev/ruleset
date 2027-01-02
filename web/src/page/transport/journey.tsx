@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import { IconButton } from '@mokiea/react/button';
 import { ArrowLeftRightIcon } from '@mokiea/react/icon';
 import { distancePrice, pricesBetween } from 'atlas-pipeline/transport/fare';
@@ -117,12 +118,12 @@ function Fares({ view, journey, from, to }: Props & { journey?: Journey; from: P
 /** One leg as a block along the journey, as long as it takes. */
 function RideStep({ view, route, go, ride }: Props & { ride: Ride }) {
   const words = useWords();
-  const { transport: l, field } = words;
+  const { transport: l, tag } = words;
   const { net } = view;
   const line = net.line(ride.line);
   const pattern = net.pattern(ride.pattern);
-  const [from, to] = [ride.calls[0], ride.calls.at(-1)!].map((id) => net.place(id)?.[field] ?? id);
-  const towards = pattern && headed(net, pattern, field);
+  const [from, to] = [ride.calls[0], ride.calls.at(-1)!].map((id) => titleOf(net.place(id), tag) ?? id);
+  const towards = pattern && headed(net, pattern, tag);
   const timed = ride.board !== undefined && ride.alight !== undefined;
   return (
     <Go go={go} to={lineRoute(route, ride.line, ride.pattern)}>
@@ -152,7 +153,7 @@ function RideStep({ view, route, go, ride }: Props & { ride: Ride }) {
 }
 
 function WalkStep({ view, route, go, walk }: Props & { walk: Walk }) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const { from, to, metres, seconds, exit, entry, stepFree, indoor, paid, kind } = walk;
   const { net } = view;
   return (
@@ -161,8 +162,8 @@ function WalkStep({ view, route, go, walk }: Props & { walk: Walk }) {
       <span>
         {l.walk} {l.metres(metres)}
       </span>
-      <b>{[net.place(from)?.[field], exit].filter(Boolean).join(' ')}</b>
-      <b>{[net.place(to)?.[field], entry].filter(Boolean).join(' ')}</b>
+      <b>{[titleOf(net.place(from), tag), exit].filter(Boolean).join(' ')}</b>
+      <b>{[titleOf(net.place(to), tag), entry].filter(Boolean).join(' ')}</b>
       <small>
         {[
           l.about(minutes(seconds)),
@@ -179,7 +180,7 @@ function WalkStep({ view, route, go, walk }: Props & { walk: Walk }) {
 
 /** The ways from one place to another, or the trains between them where nothing tells how to change. */
 export function JourneyPage(props: Props & { from: Place; to: Place }) {
-  const { transport: l } = useWords();
+  const { transport: l, tag } = useWords();
   const { view, route, go, from, to } = props;
   const { net, journeys, journey, sort } = view;
   if (isDirectOnly(net.entry)) return <Timetable key={`${from.id} ${to.id}`} {...props} />;
@@ -187,7 +188,7 @@ export function JourneyPage(props: Props & { from: Place; to: Place }) {
   const names = ({ legs }: Journey) =>
     legs
       .filter(isRide)
-      .map(({ line }) => net.line(line)?.sign ?? net.line(line)?.name ?? '')
+      .map(({ line }) => net.line(line)?.sign ?? titleOf(net.line(line), tag) ?? '')
       .join(' → ') || l.walk;
   const length = ({ end, seconds }: Journey) =>
     end === undefined ? l.about(minutes(seconds)) : l.minutes(minutes(seconds));

@@ -1,5 +1,5 @@
 {
-  "carriacou": {"name":"Carriacou","zh":"卡里亚库岛","zhHant":"卡里亞庫島","subdivision":"10","position":[-61.45,12.4667],"timezone":"America/Grenada","wikidata":"Q795647"},
-  "grenada": {"name":"Grenada","zh":"格林纳达","zhHant":"格林納達","subdivision":"03","position":[-61.7,12.1],"timezone":"America/Grenada","wikidata":"Q769"},
-  "saint-georges": {"name":"Saint George's","zh":"圣乔治","zhHant":"聖喬治","subdivision":"03","position":[-61.7416,12.0526],"timezone":"America/Grenada","population":34000,"wikidata":"Q41547"}
+  "carriacou": {"names":{"en":"Carriacou","zh-Hans":"卡里亚库岛","zh-Hant":"卡里亞庫島"},"subdivision":"10","position":[-61.45,12.4667],"timezone":"America/Grenada","wikidata":"Q795647"},
+  "grenada": {"names":{"en":"Grenada","zh-Hans":"格林纳达","zh-Hant":"格林納達"},"subdivision":"03","position":[-61.7,12.1],"timezone":"America/Grenada","wikidata":"Q769"},
+  "saint-georges": {"names":{"en":"Saint George's","zh-Hans":"圣乔治","zh-Hant":"聖喬治"},"subdivision":"03","position":[-61.7416,12.0526],"timezone":"America/Grenada","population":34000,"wikidata":"Q41547"}
 }

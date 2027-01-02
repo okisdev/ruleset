@@ -1,7 +1,9 @@
 {
-  "name": "Crucial",
-  "zh": "英睿达",
-  "zhHant": "英睿達",
+  "names": {
+    "en": "Crucial",
+    "zh-Hans": "英睿达",
+    "zh-Hant": "英睿達"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "内存",

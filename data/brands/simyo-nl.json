@@ -1,7 +1,9 @@
 {
-  "name": "Simyo Netherlands",
-  "zh": "Simyo 荷兰",
-  "zhHant": "Simyo 荷蘭",
+  "names": {
+    "en": "Simyo Netherlands",
+    "zh-Hans": "Simyo 荷兰",
+    "zh-Hant": "Simyo 荷蘭"
+  },
   "owner": "kpn",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Sprintax",
-  "zh": "Sprintax",
-  "zhHant": "Sprintax",
+  "names": {
+    "en": "Sprintax"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "留学生报税",

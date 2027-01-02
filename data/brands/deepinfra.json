@@ -1,7 +1,7 @@
 {
-  "name": "DeepInfra",
-  "zh": "DeepInfra",
-  "zhHant": "DeepInfra",
+  "names": {
+    "en": "DeepInfra"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

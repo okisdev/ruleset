@@ -1,7 +1,9 @@
 {
-  "name": "Q Greece",
-  "zh": "Q 希腊",
-  "zhHant": "Q 希臘",
+  "names": {
+    "en": "Q Greece",
+    "zh-Hans": "Q 希腊",
+    "zh-Hant": "Q 希臘"
+  },
   "owner": "united-group",
   "category": "lifestyle",
   "type": "telecom",

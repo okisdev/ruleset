@@ -1,7 +1,9 @@
 {
-  "name": "The Salvation Army",
-  "zh": "救世军",
-  "zhHant": "救世軍",
+  "names": {
+    "en": "The Salvation Army",
+    "zh-Hans": "救世军",
+    "zh-Hant": "救世軍"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "慈善与旧货店",

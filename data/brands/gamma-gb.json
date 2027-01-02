@@ -1,7 +1,9 @@
 {
-  "name": "Gamma UK",
-  "zh": "Gamma 英国",
-  "zhHant": "Gamma 英國",
+  "names": {
+    "en": "Gamma UK",
+    "zh-Hans": "Gamma 英国",
+    "zh-Hant": "Gamma 英國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的虚拟运营商",

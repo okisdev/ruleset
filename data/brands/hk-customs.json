@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Customs",
-  "zh": "香港海关",
-  "zhHant": "香港海關",
+  "names": {
+    "en": "Hong Kong Customs",
+    "zh-Hans": "香港海关",
+    "zh-Hant": "香港海關"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "海关",

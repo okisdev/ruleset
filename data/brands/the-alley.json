@@ -1,7 +1,9 @@
 {
-  "name": "The Alley",
-  "zh": "鹿角巷",
-  "zhHant": "鹿角巷",
+  "names": {
+    "en": "The Alley",
+    "zh-Hans": "鹿角巷",
+    "zh-Hant": "鹿角巷"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "奶茶",

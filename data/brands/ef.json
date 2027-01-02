@@ -1,7 +1,9 @@
 {
-  "name": "EF Education First",
-  "zh": "英孚教育",
-  "zhHant": "英孚教育",
+  "names": {
+    "en": "EF Education First",
+    "zh-Hans": "英孚教育",
+    "zh-Hant": "英孚教育"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "英语培训",

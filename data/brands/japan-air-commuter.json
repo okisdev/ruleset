@@ -1,7 +1,9 @@
 {
-  "name": "Japan Air Commuter",
-  "zh": "日本空中通勤",
-  "zhHant": "日本空中通勤",
+  "names": {
+    "en": "Japan Air Commuter",
+    "zh-Hans": "日本空中通勤",
+    "zh-Hant": "日本空中通勤"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

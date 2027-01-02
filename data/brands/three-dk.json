@@ -1,7 +1,9 @@
 {
-  "name": "3 Denmark",
-  "zh": "3 丹麦",
-  "zhHant": "3 丹麥",
+  "names": {
+    "en": "3 Denmark",
+    "zh-Hans": "3 丹麦",
+    "zh-Hant": "3 丹麥"
+  },
   "owner": "ck-hutchison",
   "category": "lifestyle",
   "type": "telecom",

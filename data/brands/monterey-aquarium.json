@@ -1,7 +1,9 @@
 {
-  "name": "Monterey Bay Aquarium",
-  "zh": "蒙特雷湾水族馆",
-  "zhHant": "蒙特雷灣水族館",
+  "names": {
+    "en": "Monterey Bay Aquarium",
+    "zh-Hans": "蒙特雷湾水族馆",
+    "zh-Hant": "蒙特雷灣水族館"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "加州的水族馆",

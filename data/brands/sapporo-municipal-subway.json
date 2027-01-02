@@ -1,7 +1,9 @@
 {
-  "name": "Sapporo Municipal Subway",
-  "zh": "札幌市营地铁",
-  "zhHant": "札幌市營地鐵",
+  "names": {
+    "en": "Sapporo Municipal Subway",
+    "zh-Hans": "札幌市营地铁",
+    "zh-Hant": "札幌市營地鐵"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的地铁",

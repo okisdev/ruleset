@@ -1,7 +1,7 @@
 {
-  "name": "Telenor IoT",
-  "zh": "Telenor IoT",
-  "zhHant": "Telenor IoT",
+  "names": {
+    "en": "Telenor IoT"
+  },
   "owner": "telenor-group",
   "category": "lifestyle",
   "type": "telecom",

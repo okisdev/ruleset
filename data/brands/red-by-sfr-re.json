@@ -1,7 +1,9 @@
 {
-  "name": "RED by SFR Réunion",
-  "zh": "RED by SFR 留尼汪",
-  "zhHant": "RED by SFR 留尼旺",
+  "names": {
+    "en": "RED by SFR Réunion",
+    "zh-Hans": "RED by SFR 留尼汪",
+    "zh-Hant": "RED by SFR 留尼旺"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

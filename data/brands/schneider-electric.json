@@ -1,7 +1,9 @@
 {
-  "name": "Schneider Electric",
-  "zh": "施耐德电气",
-  "zhHant": "施耐德電氣",
+  "names": {
+    "en": "Schneider Electric",
+    "zh-Hans": "施耐德电气",
+    "zh-Hant": "施耐德電氣"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电气与自动化",

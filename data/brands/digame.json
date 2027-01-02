@@ -1,7 +1,7 @@
 {
-  "name": "Dígame",
-  "zh": "Dígame",
-  "zhHant": "Dígame",
+  "names": {
+    "en": "Dígame"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的虚拟运营商",

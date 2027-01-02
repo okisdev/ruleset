@@ -1,7 +1,9 @@
 {
-  "name": "Toly Bread",
-  "zh": "桃李面包",
-  "zhHant": "桃李麪包",
+  "names": {
+    "en": "Toly Bread",
+    "zh-Hans": "桃李面包",
+    "zh-Hant": "桃李麪包"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "面包",

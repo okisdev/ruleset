@@ -1,7 +1,7 @@
 {
-  "name": "Ownit",
-  "zh": "Ownit",
-  "zhHant": "Ownit",
+  "names": {
+    "en": "Ownit"
+  },
   "owner": "telenor-group",
   "category": "lifestyle",
   "type": "telecom",

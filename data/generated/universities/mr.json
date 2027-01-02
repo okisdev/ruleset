@@ -1,5 +1,5 @@
 {
-  "00pt67k84": {"name":"University of Nouakchott","zh":"努瓦克肖特大学","zhHant":"努瓦克肖特大學","local":"جامعة نواكشوط","aliases":["University of Nouakchott Al Aasriya","Université de Nouakchott Al Aasriya"],"place":"Nouakchott","position":[-15.9929,18.1611],"domains":["univ-nkc.mr"],"url":"https://www.univ-nkc.mr","established":1981,"links":17},
-  "01ef2d351": {"name":"Lebanese International University of Mauritania","zh":"毛里塔尼亚黎巴嫩国际大学","zhHant":"毛里塔尼亞黎巴嫩國際大學","place":"Nouakchott","position":[-15.9669,18.0917],"links":6},
-  "0594j9961": {"name":"Université des Sciences, de Technologie et de Médecine","aliases":["USTM"],"place":"Nouakchott","position":[-15.9785,18.0858],"near":true,"domains":["ustm.mr"],"url":"https://www.ustm.mr/","links":0}
+  "00pt67k84": {"names":{"en":"University of Nouakchott","zh-Hans":"努瓦克肖特大学","zh-Hant":"努瓦克肖特大學","ar":"جامعة نواكشوط"},"aliases":["University of Nouakchott Al Aasriya","Université de Nouakchott Al Aasriya"],"place":"Nouakchott","position":[-15.9929,18.1611],"domains":["univ-nkc.mr"],"url":"https://www.univ-nkc.mr","established":1981,"links":17},
+  "01ef2d351": {"names":{"en":"Lebanese International University of Mauritania","zh-Hans":"毛里塔尼亚黎巴嫩国际大学","zh-Hant":"毛里塔尼亞黎巴嫩國際大學"},"place":"Nouakchott","position":[-15.9669,18.0917],"links":6},
+  "0594j9961": {"names":{"en":"Université des Sciences, de Technologie et de Médecine"},"aliases":["USTM"],"place":"Nouakchott","position":[-15.9785,18.0858],"near":true,"domains":["ustm.mr"],"url":"https://www.ustm.mr/","links":0}
 }

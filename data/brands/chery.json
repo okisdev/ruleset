@@ -1,7 +1,9 @@
 {
-  "name": "Chery",
-  "zh": "奇瑞汽车",
-  "zhHant": "奇瑞汽車",
+  "names": {
+    "en": "Chery",
+    "zh-Hans": "奇瑞汽车",
+    "zh-Hant": "奇瑞汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

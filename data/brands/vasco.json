@@ -1,7 +1,9 @@
 {
-  "name": "VASCO",
-  "zh": "越南航空服务公司",
-  "zhHant": "越南航空服務公司",
+  "names": {
+    "en": "VASCO",
+    "zh-Hans": "越南航空服务公司",
+    "zh-Hant": "越南航空服務公司"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "越南的航空公司",

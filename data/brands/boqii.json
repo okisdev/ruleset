@@ -1,7 +1,9 @@
 {
-  "name": "Boqii",
-  "zh": "波奇宠物",
-  "zhHant": "波奇寵物",
+  "names": {
+    "en": "Boqii",
+    "zh-Hans": "波奇宠物",
+    "zh-Hant": "波奇寵物"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "宠物用品",

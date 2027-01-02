@@ -1,7 +1,9 @@
 {
-  "name": "Hebei Airlines",
-  "zh": "河北航空",
-  "zhHant": "河北航空",
+  "names": {
+    "en": "Hebei Airlines",
+    "zh-Hans": "河北航空",
+    "zh-Hant": "河北航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

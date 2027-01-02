@@ -1,7 +1,7 @@
 {
-  "name": "Tuta",
-  "zh": "Tuta",
-  "zhHant": "Tuta",
+  "names": {
+    "en": "Tuta"
+  },
   "category": "productivity",
   "type": "software",
   "about": "加密邮箱",

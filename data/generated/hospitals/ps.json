@@ -1,6 +1,6 @@
 {
-  "00w52p532": {"name":"Specialized Arab Hospital","local":"مستشفى عربي متخصص","place":"Nablus","position":[35.2544,32.2211],"near":true,"domains":["sah.ps"],"url":"https://www.sah.ps/","established":1997,"links":0},
-  "02fr1yz38": {"name":"Hebron Governmental Hospital","local":"مستشفى الخليل الحكومي (عالية)","aliases":["Alia Hospital","Hebron Governmental Hospital (Alia)","Princess Alia Governmental Hospital"],"place":"Hebron","position":[35.1006,31.5301],"established":1957,"links":4},
-  "044xemj90": {"name":"Dar Al-Shifa Hospital","zh":"希法医院","zhHant":"希法醫院","local":"مستشفى دار الشفاء‎","aliases":["Al-Shifa Hospital"],"place":"Gaza","position":[34.4442,31.5242],"domains":["daralshifa.com"],"url":"https://www.daralshifa.com/","established":1920,"links":31},
-  "050yjfb75": {"name":"Ahli Hospital","aliases":["Al Ahli Hospital","مستشفى_الأهلي"],"place":"Hebron","position":[35.083,31.5565],"domains":["ahli.org"],"url":"https://ahli.org","established":1988,"links":3}
+  "00w52p532": {"names":{"en":"Specialized Arab Hospital","ar":"مستشفى عربي متخصص"},"place":"Nablus","position":[35.2544,32.2211],"near":true,"domains":["sah.ps"],"url":"https://www.sah.ps/","established":1997,"links":0},
+  "02fr1yz38": {"names":{"en":"Hebron Governmental Hospital","ar":"مستشفى الخليل الحكومي (عالية)"},"aliases":["Alia Hospital","Hebron Governmental Hospital (Alia)","Princess Alia Governmental Hospital"],"place":"Hebron","position":[35.1006,31.5301],"established":1957,"links":4},
+  "044xemj90": {"names":{"en":"Dar Al-Shifa Hospital","zh-Hans":"希法医院","zh-Hant":"希法醫院","ar":"مستشفى دار الشفاء‎"},"aliases":["Al-Shifa Hospital"],"place":"Gaza","position":[34.4442,31.5242],"domains":["daralshifa.com"],"url":"https://www.daralshifa.com/","established":1920,"links":31},
+  "050yjfb75": {"names":{"en":"Ahli Hospital"},"aliases":["Al Ahli Hospital","مستشفى_الأهلي"],"place":"Hebron","position":[35.083,31.5565],"domains":["ahli.org"],"url":"https://ahli.org","established":1988,"links":3}
 }

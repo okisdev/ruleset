@@ -1,7 +1,7 @@
 {
-  "name": "GRID Communications",
-  "zh": "GRID Communications",
-  "zhHant": "GRID Communications",
+  "names": {
+    "en": "GRID Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新加坡的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Jetstar",
-  "zh": "捷星航空",
-  "zhHant": "捷星航空",
+  "names": {
+    "en": "Jetstar",
+    "zh-Hans": "捷星航空",
+    "zh-Hant": "捷星航空"
+  },
   "owner": "qantas-group",
   "category": "lifestyle",
   "type": "airline",

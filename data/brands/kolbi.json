@@ -1,7 +1,7 @@
 {
-  "name": "Kölbi",
-  "zh": "Kölbi",
-  "zhHant": "Kölbi",
+  "names": {
+    "en": "Kölbi"
+  },
   "owner": "grupo-ice",
   "category": "lifestyle",
   "type": "telecom",

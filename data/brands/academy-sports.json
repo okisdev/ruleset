@@ -1,7 +1,7 @@
 {
-  "name": "Academy Sports + Outdoors",
-  "zh": "Academy Sports + Outdoors",
-  "zhHant": "Academy Sports + Outdoors",
+  "names": {
+    "en": "Academy Sports + Outdoors"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "美国的运动用品",

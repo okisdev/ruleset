@@ -1,7 +1,9 @@
 {
-  "name": "Econet Telecom Lesotho",
-  "zh": "Econet Telecom 莱索托",
-  "zhHant": "Econet Telecom 萊索托",
+  "names": {
+    "en": "Econet Telecom Lesotho",
+    "zh-Hans": "Econet Telecom 莱索托",
+    "zh-Hant": "Econet Telecom 萊索托"
+  },
   "owner": "econet-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,5 +1,5 @@
 {
-  "001shqf12": {"name":"American University of Antigua","aliases":["AUA"],"place":"St John's","position":[-61.7974,17.1588],"domains":["auamed.org"],"url":"https://www.auamed.org/","established":2004,"links":8},
-  "01wdhap14": {"name":"University of Health Sciences Antigua","aliases":["UHSA"],"place":"Falmouth","position":[-61.7525,17.0158],"domains":["uhsa.ag"],"url":"https://www.uhsa.ag","established":1982,"links":2},
-  "05ar6z982": {"name":"Antigua State College","place":"St John's","position":[-61.8394,17.1],"domains":["asc.edu.ag"],"url":"https://www.asc.edu.ag","established":1977,"links":4}
+  "001shqf12": {"names":{"en":"American University of Antigua"},"aliases":["AUA"],"place":"St John's","position":[-61.7974,17.1588],"domains":["auamed.org"],"url":"https://www.auamed.org/","established":2004,"links":8},
+  "01wdhap14": {"names":{"en":"University of Health Sciences Antigua"},"aliases":["UHSA"],"place":"Falmouth","position":[-61.7525,17.0158],"domains":["uhsa.ag"],"url":"https://www.uhsa.ag","established":1982,"links":2},
+  "05ar6z982": {"names":{"en":"Antigua State College"},"place":"St John's","position":[-61.8394,17.1],"domains":["asc.edu.ag"],"url":"https://www.asc.edu.ag","established":1977,"links":4}
 }

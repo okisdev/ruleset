@@ -1,7 +1,7 @@
 {
-  "name": "FairlawnGig",
-  "zh": "FairlawnGig",
-  "zhHant": "FairlawnGig",
+  "names": {
+    "en": "FairlawnGig"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

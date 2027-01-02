@@ -1,7 +1,9 @@
 {
-  "name": "Delta Air Lines",
-  "zh": "达美航空",
-  "zhHant": "達美航空",
+  "names": {
+    "en": "Delta Air Lines",
+    "zh-Hans": "达美航空",
+    "zh-Hant": "達美航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

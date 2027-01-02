@@ -1,7 +1,9 @@
 {
-  "name": "Hershey's",
-  "zh": "好时",
-  "zhHant": "好時",
+  "names": {
+    "en": "Hershey's",
+    "zh-Hans": "好时",
+    "zh-Hant": "好時"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "巧克力",

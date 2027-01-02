@@ -1,7 +1,7 @@
 {
-  "name": "Dott",
-  "zh": "Dott",
-  "zhHant": "Dott",
+  "names": {
+    "en": "Dott"
+  },
   "category": "lifestyle",
   "type": "bike-sharing",
   "about": "欧洲的滑板车",

@@ -1,7 +1,7 @@
 {
-  "name": "TasmaNet",
-  "zh": "TasmaNet",
-  "zhHant": "TasmaNet",
+  "names": {
+    "en": "TasmaNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Vodacom DR Congo",
-  "zh": "Vodacom 刚果（金）",
-  "zhHant": "Vodacom 剛果（金）",
+  "names": {
+    "en": "Vodacom DR Congo",
+    "zh-Hans": "Vodacom 刚果（金）",
+    "zh-Hant": "Vodacom 剛果（金）"
+  },
   "owner": "vodacom-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Onewo",
-  "zh": "万物云",
-  "zhHant": "萬物雲",
+  "names": {
+    "en": "Onewo",
+    "zh-Hans": "万物云",
+    "zh-Hant": "萬物雲"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "万科的物业",

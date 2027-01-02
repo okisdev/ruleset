@@ -1,7 +1,9 @@
 {
-  "name": "Kaisa Prosperity",
-  "zh": "佳兆业美好",
-  "zhHant": "佳兆業美好",
+  "names": {
+    "en": "Kaisa Prosperity",
+    "zh-Hans": "佳兆业美好",
+    "zh-Hant": "佳兆業美好"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业服务",

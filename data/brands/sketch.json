@@ -1,7 +1,7 @@
 {
-  "name": "Sketch",
-  "zh": "Sketch",
-  "zhHant": "Sketch",
+  "names": {
+    "en": "Sketch"
+  },
   "category": "productivity",
   "type": "software",
   "about": "设计",

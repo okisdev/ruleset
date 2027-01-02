@@ -1,7 +1,7 @@
 {
-  "name": "Pelephone",
-  "zh": "Pelephone",
-  "zhHant": "Pelephone",
+  "names": {
+    "en": "Pelephone"
+  },
   "owner": "bezeq",
   "category": "lifestyle",
   "type": "telecom",

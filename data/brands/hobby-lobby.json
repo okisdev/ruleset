@@ -1,7 +1,7 @@
 {
-  "name": "Hobby Lobby",
-  "zh": "Hobby Lobby",
-  "zhHant": "Hobby Lobby",
+  "names": {
+    "en": "Hobby Lobby"
+  },
   "category": "shopping",
   "type": "household",
   "about": "美国的手工店",

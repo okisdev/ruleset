@@ -1,7 +1,7 @@
 {
-  "name": "Telemor",
-  "zh": "Telemor",
-  "zhHant": "Telemor",
+  "names": {
+    "en": "Telemor"
+  },
   "owner": "viettel",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Krea",
-  "zh": "Krea",
-  "zhHant": "Krea",
+  "names": {
+    "en": "Krea"
+  },
   "category": "ai",
   "type": "ai",
   "about": "图像生成",

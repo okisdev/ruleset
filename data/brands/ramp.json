@@ -1,7 +1,7 @@
 {
-  "name": "Ramp",
-  "zh": "Ramp",
-  "zhHant": "Ramp",
+  "names": {
+    "en": "Ramp"
+  },
   "category": "finance",
   "type": "bank",
   "about": "企业卡",

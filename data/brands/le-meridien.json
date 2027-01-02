@@ -1,7 +1,9 @@
 {
-  "name": "Le Méridien",
-  "zh": "艾美酒店",
-  "zhHant": "艾美酒店",
+  "names": {
+    "en": "Le Méridien",
+    "zh-Hans": "艾美酒店",
+    "zh-Hant": "艾美酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

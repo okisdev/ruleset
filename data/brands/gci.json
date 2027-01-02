@@ -1,7 +1,7 @@
 {
-  "name": "GCI",
-  "zh": "GCI",
-  "zhHant": "GCI",
+  "names": {
+    "en": "GCI"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

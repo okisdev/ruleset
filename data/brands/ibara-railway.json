@@ -1,7 +1,9 @@
 {
-  "name": "Ibara Railway",
-  "zh": "井原铁道",
-  "zhHant": "井原鐵道",
+  "names": {
+    "en": "Ibara Railway",
+    "zh-Hans": "井原铁道",
+    "zh-Hant": "井原鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

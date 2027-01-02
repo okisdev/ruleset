@@ -1,7 +1,7 @@
 {
-  "name": "Cogetel",
-  "zh": "Cogetel",
-  "zhHant": "Cogetel",
+  "names": {
+    "en": "Cogetel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "柬埔寨的宽带",

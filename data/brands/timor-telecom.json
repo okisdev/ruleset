@@ -1,7 +1,7 @@
 {
-  "name": "Timor Telecom",
-  "zh": "Timor Telecom",
-  "zhHant": "Timor Telecom",
+  "names": {
+    "en": "Timor Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "东帝汶的运营商",

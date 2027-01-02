@@ -1,7 +1,9 @@
 {
-  "name": "Clip Studio Paint",
-  "zh": "优动漫",
-  "zhHant": "優動漫",
+  "names": {
+    "en": "Clip Studio Paint",
+    "zh-Hans": "优动漫",
+    "zh-Hant": "優動漫"
+  },
   "category": "productivity",
   "type": "software",
   "about": "绘画",

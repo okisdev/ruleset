@@ -1,7 +1,9 @@
 {
-  "name": "So-net Taiwan",
-  "zh": "台湾硕网",
-  "zhHant": "台灣碩網",
+  "names": {
+    "en": "So-net Taiwan",
+    "zh-Hans": "台湾硕网",
+    "zh-Hant": "台灣碩網"
+  },
   "owner": "sony-network-communications",
   "category": "lifestyle",
   "type": "telecom",

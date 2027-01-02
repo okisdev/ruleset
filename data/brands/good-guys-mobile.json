@@ -1,7 +1,7 @@
 {
-  "name": "The Good Guys Mobile",
-  "zh": "The Good Guys Mobile",
-  "zhHant": "The Good Guys Mobile",
+  "names": {
+    "en": "The Good Guys Mobile"
+  },
   "owner": "jb-hi-fi",
   "category": "lifestyle",
   "type": "telecom",

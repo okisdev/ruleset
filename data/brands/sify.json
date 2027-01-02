@@ -1,7 +1,7 @@
 {
-  "name": "Sify Technologies",
-  "zh": "Sify Technologies",
-  "zhHant": "Sify Technologies",
+  "names": {
+    "en": "Sify Technologies"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

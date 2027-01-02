@@ -1,7 +1,7 @@
 {
-  "name": "M-SOFT",
-  "zh": "M-SOFT",
-  "zhHant": "M-SOFT",
+  "names": {
+    "en": "M-SOFT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

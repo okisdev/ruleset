@@ -1,7 +1,9 @@
 {
-  "name": "Fukui Railway",
-  "zh": "福井铁道",
-  "zhHant": "福井鐵道",
+  "names": {
+    "en": "Fukui Railway",
+    "zh-Hans": "福井铁道",
+    "zh-Hant": "福井鐵道"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的电车",

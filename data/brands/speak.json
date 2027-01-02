@@ -1,7 +1,7 @@
 {
-  "name": "Speak",
-  "zh": "Speak",
-  "zhHant": "Speak",
+  "names": {
+    "en": "Speak"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "英语口语",

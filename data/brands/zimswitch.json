@@ -1,7 +1,7 @@
 {
-  "name": "Zimswitch",
-  "zh": "Zimswitch",
-  "zhHant": "Zimswitch",
+  "names": {
+    "en": "Zimswitch"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

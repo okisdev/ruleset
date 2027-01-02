@@ -1,7 +1,7 @@
 {
-  "name": "gFiber",
-  "zh": "gFiber",
-  "zhHant": "gFiber",
+  "names": {
+    "en": "gFiber"
+  },
   "owner": "google",
   "category": "lifestyle",
   "type": "telecom",

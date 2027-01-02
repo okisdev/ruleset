@@ -1,7 +1,9 @@
 {
-  "name": "Wakayama Electric Railway",
-  "zh": "和歌山电铁",
-  "zhHant": "和歌山電鐵",
+  "names": {
+    "en": "Wakayama Electric Railway",
+    "zh-Hans": "和歌山电铁",
+    "zh-Hant": "和歌山電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

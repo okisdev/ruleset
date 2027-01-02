@@ -1,7 +1,9 @@
 {
-  "name": "TPG Australia",
-  "zh": "TPG 澳大利亚",
-  "zhHant": "TPG 澳洲",
+  "names": {
+    "en": "TPG Australia",
+    "zh-Hans": "TPG 澳大利亚",
+    "zh-Hant": "TPG 澳洲"
+  },
   "owner": "tpg-telecom",
   "category": "lifestyle",
   "type": "telecom",

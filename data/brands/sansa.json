@@ -1,7 +1,7 @@
 {
-  "name": "SANSA",
-  "zh": "SANSA",
-  "zhHant": "SANSA",
+  "names": {
+    "en": "SANSA"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "哥斯达黎加的航空公司",

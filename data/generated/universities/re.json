@@ -1,3 +1,3 @@
 {
-  "005ypkf75": {"name":"University of Reunion Island","zh":"留尼汪大学","zhHant":"留尼汪大學","local":"Université de La Réunion","place":"Saint-Denis","position":[55.4839,-20.9017],"domains":["univ-reunion.fr"],"url":"https://www.univ-reunion.fr/","established":1982,"links":9}
+  "005ypkf75": {"names":{"en":"University of Reunion Island","zh-Hans":"留尼汪大学","zh-Hant":"留尼汪大學","fr":"Université de La Réunion"},"place":"Saint-Denis","position":[55.4839,-20.9017],"domains":["univ-reunion.fr"],"url":"https://www.univ-reunion.fr/","established":1982,"links":9}
 }

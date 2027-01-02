@@ -1,7 +1,9 @@
 {
-  "name": "EDF",
-  "zh": "法国电力",
-  "zhHant": "法國電力",
+  "names": {
+    "en": "EDF",
+    "zh-Hans": "法国电力",
+    "zh-Hant": "法國電力"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "法国的电力",

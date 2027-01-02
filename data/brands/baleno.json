@@ -1,7 +1,9 @@
 {
-  "name": "Baleno",
-  "zh": "班尼路",
-  "zhHant": "班尼路",
+  "names": {
+    "en": "Baleno",
+    "zh-Hans": "班尼路",
+    "zh-Hant": "班尼路"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "香港的服装",

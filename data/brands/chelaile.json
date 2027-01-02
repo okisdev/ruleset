@@ -1,7 +1,9 @@
 {
-  "name": "Chelaile",
-  "zh": "车来了",
-  "zhHant": "車來了",
+  "names": {
+    "en": "Chelaile",
+    "zh-Hans": "车来了",
+    "zh-Hant": "車來了"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "公交查询",

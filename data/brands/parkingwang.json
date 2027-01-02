@@ -1,7 +1,9 @@
 {
-  "name": "Parkingwang",
-  "zh": "停车王",
-  "zhHant": "停車王",
+  "names": {
+    "en": "Parkingwang",
+    "zh-Hans": "停车王",
+    "zh-Hant": "停車王"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "停车",

@@ -1,7 +1,7 @@
 {
-  "name": "Tata Tele Business Services",
-  "zh": "Tata Tele Business Services",
-  "zhHant": "Tata Tele Business Services",
+  "names": {
+    "en": "Tata Tele Business Services"
+  },
   "owner": "tata-group",
   "category": "lifestyle",
   "type": "telecom",

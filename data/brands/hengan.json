@@ -1,7 +1,9 @@
 {
-  "name": "Hengan",
-  "zh": "恒安集团",
-  "zhHant": "恆安集團",
+  "names": {
+    "en": "Hengan",
+    "zh-Hans": "恒安集团",
+    "zh-Hant": "恆安集團"
+  },
   "category": "shopping",
   "type": "household",
   "about": "心相印等纸品",

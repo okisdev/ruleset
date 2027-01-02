@@ -1,7 +1,7 @@
 {
-  "name": "Emcali",
-  "zh": "Emcali",
-  "zhHant": "Emcali",
+  "names": {
+    "en": "Emcali"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的宽带",

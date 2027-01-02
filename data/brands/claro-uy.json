@@ -1,7 +1,9 @@
 {
-  "name": "Claro Uruguay",
-  "zh": "Claro 乌拉圭",
-  "zhHant": "Claro 烏拉圭",
+  "names": {
+    "en": "Claro Uruguay",
+    "zh-Hans": "Claro 乌拉圭",
+    "zh-Hant": "Claro 烏拉圭"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

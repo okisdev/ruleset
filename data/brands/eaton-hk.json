@@ -1,7 +1,9 @@
 {
-  "name": "Eaton HK",
-  "zh": "香港逸东酒店",
-  "zhHant": "香港逸東酒店",
+  "names": {
+    "en": "Eaton HK",
+    "zh-Hans": "香港逸东酒店",
+    "zh-Hant": "香港逸東酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "香港的酒店",

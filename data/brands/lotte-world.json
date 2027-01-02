@@ -1,7 +1,9 @@
 {
-  "name": "Lotte World",
-  "zh": "乐天世界",
-  "zhHant": "樂天世界",
+  "names": {
+    "en": "Lotte World",
+    "zh-Hans": "乐天世界",
+    "zh-Hant": "樂天世界"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "韩国的乐园",

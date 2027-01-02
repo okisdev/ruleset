@@ -1,10 +1,10 @@
 {
   "places": [],
   "carriers": [
-    {"name":"ETL"},
-    {"name":"Lao Telecom"},
-    {"name":"Best Telecom"},
-    {"name":"Unitel"}
+    {"names":{"en":"ETL"}},
+    {"names":{"en":"Lao Telecom"}},
+    {"names":{"en":"Best Telecom"}},
+    {"names":{"en":"Unitel"}}
   ],
   "prefixes": {
     "856202": [null,0],

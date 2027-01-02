@@ -1,7 +1,7 @@
 {
-  "name": "KT M Mobile",
-  "zh": "KT M Mobile",
-  "zhHant": "KT M Mobile",
+  "names": {
+    "en": "KT M Mobile"
+  },
   "owner": "kt",
   "category": "lifestyle",
   "type": "telecom",

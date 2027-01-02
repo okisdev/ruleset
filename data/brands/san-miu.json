@@ -1,7 +1,9 @@
 {
-  "name": "San Miu",
-  "zh": "新苗超市",
-  "zhHant": "新苗超市",
+  "names": {
+    "en": "San Miu",
+    "zh-Hans": "新苗超市",
+    "zh-Hant": "新苗超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "澳门的超市",

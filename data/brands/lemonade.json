@@ -1,7 +1,7 @@
 {
-  "name": "Lemonade",
-  "zh": "Lemonade",
-  "zhHant": "Lemonade",
+  "names": {
+    "en": "Lemonade"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的租客险和宠物险",

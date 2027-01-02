@@ -1,7 +1,9 @@
 {
-  "name": "Dadi Cinema",
-  "zh": "大地影院",
-  "zhHant": "大地影院",
+  "names": {
+    "en": "Dadi Cinema",
+    "zh-Hans": "大地影院",
+    "zh-Hant": "大地影院"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "影院",

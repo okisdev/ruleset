@@ -1,7 +1,9 @@
 {
-  "name": "Taiwan Infrastructure Network Technologies",
-  "zh": "台湾数位光讯科技",
-  "zhHant": "台灣數位光訊科技",
+  "names": {
+    "en": "Taiwan Infrastructure Network Technologies",
+    "zh-Hans": "台湾数位光讯科技",
+    "zh-Hant": "台灣數位光訊科技"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的宽带",

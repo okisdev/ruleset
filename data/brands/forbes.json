@@ -1,7 +1,9 @@
 {
-  "name": "Forbes",
-  "zh": "福布斯",
-  "zhHant": "福布斯",
+  "names": {
+    "en": "Forbes",
+    "zh-Hans": "福布斯",
+    "zh-Hant": "福布斯"
+  },
   "category": "news",
   "type": "news",
   "about": "商业杂志",

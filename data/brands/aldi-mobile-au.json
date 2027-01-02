@@ -1,7 +1,9 @@
 {
-  "name": "ALDI Mobile Australia",
-  "zh": "ALDI Mobile 澳大利亚",
-  "zhHant": "ALDI Mobile 澳洲",
+  "names": {
+    "en": "ALDI Mobile Australia",
+    "zh-Hans": "ALDI Mobile 澳大利亚",
+    "zh-Hant": "ALDI Mobile 澳洲"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

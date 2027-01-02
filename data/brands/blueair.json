@@ -1,7 +1,9 @@
 {
-  "name": "Blueair",
-  "zh": "布鲁雅尔",
-  "zhHant": "布魯雅爾",
+  "names": {
+    "en": "Blueair",
+    "zh-Hans": "布鲁雅尔",
+    "zh-Hant": "布魯雅爾"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "空气净化器",

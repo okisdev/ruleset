@@ -1,7 +1,9 @@
 {
-  "name": "Yicai",
-  "zh": "第一财经",
-  "zhHant": "第一財經",
+  "names": {
+    "en": "Yicai",
+    "zh-Hans": "第一财经",
+    "zh-Hant": "第一財經"
+  },
   "category": "news",
   "type": "news",
   "about": "财经新闻",

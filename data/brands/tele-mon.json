@@ -1,7 +1,7 @@
 {
-  "name": "Tele Mon",
-  "zh": "Tele Mon",
-  "zhHant": "Tele Mon",
+  "names": {
+    "en": "Tele Mon"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

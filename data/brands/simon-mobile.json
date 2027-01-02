@@ -1,7 +1,7 @@
 {
-  "name": "SIMon mobile",
-  "zh": "SIMon mobile",
-  "zhHant": "SIMon mobile",
+  "names": {
+    "en": "SIMon mobile"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

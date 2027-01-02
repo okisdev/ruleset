@@ -1,7 +1,9 @@
 {
-  "name": "AiBank",
-  "zh": "百信银行",
-  "zhHant": "百信銀行",
+  "names": {
+    "en": "AiBank",
+    "zh-Hans": "百信银行",
+    "zh-Hant": "百信銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

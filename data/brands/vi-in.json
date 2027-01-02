@@ -1,7 +1,9 @@
 {
-  "name": "Vi India",
-  "zh": "Vi 印度",
-  "zhHant": "Vi 印度",
+  "names": {
+    "en": "Vi India",
+    "zh-Hans": "Vi 印度",
+    "zh-Hant": "Vi 印度"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的运营商",

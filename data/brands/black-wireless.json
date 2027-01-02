@@ -1,7 +1,7 @@
 {
-  "name": "Black Wireless",
-  "zh": "Black Wireless",
-  "zhHant": "Black Wireless",
+  "names": {
+    "en": "Black Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

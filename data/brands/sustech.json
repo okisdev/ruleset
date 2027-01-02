@@ -1,7 +1,9 @@
 {
-  "name": "Southern University of Science and Technology",
-  "zh": "南方科技大学",
-  "zhHant": "南方科技大學",
+  "names": {
+    "en": "Southern University of Science and Technology",
+    "zh-Hans": "南方科技大学",
+    "zh-Hant": "南方科技大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

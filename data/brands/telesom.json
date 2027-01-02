@@ -1,7 +1,7 @@
 {
-  "name": "Telesom",
-  "zh": "Telesom",
-  "zhHant": "Telesom",
+  "names": {
+    "en": "Telesom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "索马里的运营商",

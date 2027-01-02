@@ -1,7 +1,9 @@
 {
-  "name": "Tencent Charity",
-  "zh": "腾讯公益",
-  "zhHant": "騰訊公益",
+  "names": {
+    "en": "Tencent Charity",
+    "zh-Hans": "腾讯公益",
+    "zh-Hant": "騰訊公益"
+  },
   "owner": "tencent",
   "category": "lifestyle",
   "type": "charity",

@@ -1,7 +1,7 @@
 {
-  "name": "Infuse",
-  "zh": "Infuse",
-  "zhHant": "Infuse",
+  "names": {
+    "en": "Infuse"
+  },
   "category": "video",
   "type": "streaming",
   "about": "播放器",

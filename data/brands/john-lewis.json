@@ -1,7 +1,7 @@
 {
-  "name": "John Lewis",
-  "zh": "John Lewis",
-  "zhHant": "John Lewis",
+  "names": {
+    "en": "John Lewis"
+  },
   "owner": "john-lewis",
   "category": "shopping",
   "type": "mall",

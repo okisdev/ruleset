@@ -1,7 +1,9 @@
 {
-  "name": "Tencent App Store",
-  "zh": "应用宝",
-  "zhHant": "應用寶",
+  "names": {
+    "en": "Tencent App Store",
+    "zh-Hans": "应用宝",
+    "zh-Hant": "應用寶"
+  },
   "owner": "tencent",
   "category": "platform",
   "type": "software",

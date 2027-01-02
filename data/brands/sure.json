@@ -1,7 +1,7 @@
 {
-  "name": "Sure",
-  "zh": "Sure",
-  "zhHant": "Sure",
+  "names": {
+    "en": "Sure"
+  },
   "owner": "beyon",
   "category": "lifestyle",
   "type": "telecom",

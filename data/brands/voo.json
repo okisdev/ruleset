@@ -1,7 +1,7 @@
 {
-  "name": "VOO",
-  "zh": "VOO",
-  "zhHant": "VOO",
+  "names": {
+    "en": "VOO"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,11 +1,11 @@
 {
-  "ATTDHNTE": {"name":"Banco Atlantida, S.A.","lei":"2549009CPNKKWPFS1K25"},
-  "BCCEHNTE": {"name":"BANCO LAFISE (HONDURAS) SOCIEDAD ANONIMA","lei":"9845008811AC5561D935"},
-  "BCEHHNTE": {"name":"Banco Central De Honduras","lei":"254900QMCI6LEQBEQO09"},
-  "BCIEHNTE": {"name":"Banco Centroamericano de Integración Económica","lei":"549300OLDAMXBPSHIC05"},
-  "BCVOHNT2": {"name":"BOLSA CENTROAMERICANA DE VALORES SOCIEDAD ANONIMA","lei":"894500N62P5L0WYZYL90"},
-  "BGAHHNTE": {"name":"BANCO DAVIVIENDA HONDURAS SOCIEDAD ANONIMA","lei":"9845005E48F9DD5GBB20"},
-  "FCOHHNTE": {"name":"Banco Financiera Comercial Hondureña S.A.","lei":"54930047X6CM2K865O26"},
-  "HONAHNT2": {"name":"BANCO DE HONDURAS S.A.","lei":"549300AWRXSFSCNDQZ04"},
-  "PISAHNTE": {"name":"BANCO DEL PAIS, SOCIEDAD ANONIMA","lei":"98450077F43687DF1G79"}
+  "ATTDHNTE": {"names":{"en":"Banco Atlantida, S.A."},"lei":"2549009CPNKKWPFS1K25"},
+  "BCCEHNTE": {"names":{"en":"BANCO LAFISE (HONDURAS) SOCIEDAD ANONIMA"},"lei":"9845008811AC5561D935"},
+  "BCEHHNTE": {"names":{"en":"Banco Central De Honduras"},"lei":"254900QMCI6LEQBEQO09"},
+  "BCIEHNTE": {"names":{"en":"Banco Centroamericano de Integración Económica"},"lei":"549300OLDAMXBPSHIC05"},
+  "BCVOHNT2": {"names":{"en":"BOLSA CENTROAMERICANA DE VALORES SOCIEDAD ANONIMA"},"lei":"894500N62P5L0WYZYL90"},
+  "BGAHHNTE": {"names":{"en":"BANCO DAVIVIENDA HONDURAS SOCIEDAD ANONIMA"},"lei":"9845005E48F9DD5GBB20"},
+  "FCOHHNTE": {"names":{"en":"Banco Financiera Comercial Hondureña S.A."},"lei":"54930047X6CM2K865O26"},
+  "HONAHNT2": {"names":{"en":"BANCO DE HONDURAS S.A."},"lei":"549300AWRXSFSCNDQZ04"},
+  "PISAHNTE": {"names":{"en":"BANCO DEL PAIS, SOCIEDAD ANONIMA"},"lei":"98450077F43687DF1G79"}
 }

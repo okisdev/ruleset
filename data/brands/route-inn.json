@@ -1,7 +1,9 @@
 {
-  "name": "Route Inn",
-  "zh": "露樱酒店",
-  "zhHant": "露櫻酒店",
+  "names": {
+    "en": "Route Inn",
+    "zh-Hans": "露樱酒店",
+    "zh-Hant": "露櫻酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "日本的商务酒店",

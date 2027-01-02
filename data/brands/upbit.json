@@ -1,7 +1,7 @@
 {
-  "name": "Upbit",
-  "zh": "Upbit",
-  "zhHant": "Upbit",
+  "names": {
+    "en": "Upbit"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "韩国的交易所",

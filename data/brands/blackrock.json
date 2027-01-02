@@ -1,7 +1,9 @@
 {
-  "name": "BlackRock",
-  "zh": "贝莱德",
-  "zhHant": "貝萊德",
+  "names": {
+    "en": "BlackRock",
+    "zh-Hans": "贝莱德",
+    "zh-Hant": "貝萊德"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Diageo",
-  "zh": "帝亚吉欧",
-  "zhHant": "帝亞吉歐",
+  "names": {
+    "en": "Diageo",
+    "zh-Hans": "帝亚吉欧",
+    "zh-Hant": "帝亞吉歐"
+  },
   "owner": "diageo",
   "category": "shopping",
   "type": "alcohol",

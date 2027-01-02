@@ -1,7 +1,9 @@
 {
-  "name": "Li-Ning",
-  "zh": "李宁",
-  "zhHant": "李寧",
+  "names": {
+    "en": "Li-Ning",
+    "zh-Hans": "李宁",
+    "zh-Hant": "李寧"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋服",

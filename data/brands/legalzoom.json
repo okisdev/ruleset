@@ -1,7 +1,7 @@
 {
-  "name": "LegalZoom",
-  "zh": "LegalZoom",
-  "zhHant": "LegalZoom",
+  "names": {
+    "en": "LegalZoom"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "美国的法律服务",

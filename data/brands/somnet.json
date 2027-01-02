@@ -1,7 +1,7 @@
 {
-  "name": "Somnet Telecom",
-  "zh": "Somnet Telecom",
-  "zhHant": "Somnet Telecom",
+  "names": {
+    "en": "Somnet Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "索马里的运营商",

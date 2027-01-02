@@ -1,7 +1,9 @@
 {
-  "name": "WOO Portugal",
-  "zh": "WOO 葡萄牙",
-  "zhHant": "WOO 葡萄牙",
+  "names": {
+    "en": "WOO Portugal",
+    "zh-Hans": "WOO 葡萄牙",
+    "zh-Hant": "WOO 葡萄牙"
+  },
   "owner": "nos-group",
   "category": "lifestyle",
   "type": "telecom",

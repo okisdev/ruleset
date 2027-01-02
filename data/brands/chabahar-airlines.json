@@ -1,7 +1,7 @@
 {
-  "name": "Chabahar Airlines",
-  "zh": "Chabahar Airlines",
-  "zhHant": "Chabahar Airlines",
+  "names": {
+    "en": "Chabahar Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司"

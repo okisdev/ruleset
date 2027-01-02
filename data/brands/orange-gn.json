@@ -1,7 +1,9 @@
 {
-  "name": "Orange Guinea",
-  "zh": "Orange 几内亚",
-  "zhHant": "Orange 幾內亞",
+  "names": {
+    "en": "Orange Guinea",
+    "zh-Hans": "Orange 几内亚",
+    "zh-Hant": "Orange 幾內亞"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

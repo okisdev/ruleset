@@ -1,7 +1,7 @@
 {
-  "name": "New Relic",
-  "zh": "New Relic",
-  "zhHant": "New Relic",
+  "names": {
+    "en": "New Relic"
+  },
   "category": "developer",
   "type": "software",
   "about": "监控",

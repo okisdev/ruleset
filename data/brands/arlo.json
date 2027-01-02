@@ -1,7 +1,7 @@
 {
-  "name": "Arlo",
-  "zh": "Arlo",
-  "zhHant": "Arlo",
+  "names": {
+    "en": "Arlo"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "摄像头",

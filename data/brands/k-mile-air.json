@@ -1,7 +1,7 @@
 {
-  "name": "K-Mile Air",
-  "zh": "K-Mile Air",
-  "zhHant": "K-Mile Air",
+  "names": {
+    "en": "K-Mile Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "泰国的货运航空公司",

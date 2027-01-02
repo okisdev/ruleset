@@ -1,7 +1,7 @@
 {
-  "name": "M-net",
-  "zh": "M-net",
-  "zhHant": "M-net",
+  "names": {
+    "en": "M-net"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Saturnbird",
-  "zh": "三顿半",
-  "zhHant": "三頓半",
+  "names": {
+    "en": "Saturnbird",
+    "zh-Hans": "三顿半",
+    "zh-Hant": "三頓半"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "速溶咖啡",

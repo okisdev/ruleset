@@ -1,7 +1,9 @@
 {
-  "name": "Ciming",
-  "zh": "慈铭体检",
-  "zhHant": "慈銘體檢",
+  "names": {
+    "en": "Ciming",
+    "zh-Hans": "慈铭体检",
+    "zh-Hant": "慈銘體檢"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "体检",

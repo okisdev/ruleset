@@ -1,7 +1,9 @@
 {
-  "name": "Virgin Mobile Chile",
-  "zh": "Virgin Mobile 智利",
-  "zhHant": "Virgin Mobile 智利",
+  "names": {
+    "en": "Virgin Mobile Chile",
+    "zh-Hans": "Virgin Mobile 智利",
+    "zh-Hant": "Virgin Mobile 智利"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "智利的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Ekran Kaliningrad",
-  "zh": "Ekran Kaliningrad",
-  "zhHant": "Ekran Kaliningrad",
+  "names": {
+    "en": "Ekran Kaliningrad"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

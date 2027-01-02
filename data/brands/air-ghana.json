@@ -1,7 +1,7 @@
 {
-  "name": "Air Ghana",
-  "zh": "Air Ghana",
-  "zhHant": "Air Ghana",
+  "names": {
+    "en": "Air Ghana"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加纳的货运航空公司",

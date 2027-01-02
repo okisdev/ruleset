@@ -1,7 +1,9 @@
 {
-  "name": "WM",
-  "zh": "废物管理公司",
-  "zhHant": "廢物管理公司",
+  "names": {
+    "en": "WM",
+    "zh-Hans": "废物管理公司",
+    "zh-Hant": "廢物管理公司"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "美国的垃圾清运",

@@ -1,7 +1,9 @@
 {
-  "name": "GlobalNet Tunisia",
-  "zh": "GlobalNet 突尼斯",
-  "zhHant": "GlobalNet 突尼西亞",
+  "names": {
+    "en": "GlobalNet Tunisia",
+    "zh-Hans": "GlobalNet 突尼斯",
+    "zh-Hant": "GlobalNet 突尼西亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "突尼斯的宽带",

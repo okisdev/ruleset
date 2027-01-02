@@ -1,7 +1,7 @@
 {
-  "name": "% Arabica",
-  "zh": "% Arabica",
-  "zhHant": "% Arabica",
+  "names": {
+    "en": "% Arabica"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "精品咖啡",

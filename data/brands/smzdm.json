@@ -1,7 +1,9 @@
 {
-  "name": "Smzdm",
-  "zh": "什么值得买",
-  "zhHant": "什麼值得買",
+  "names": {
+    "en": "Smzdm",
+    "zh-Hans": "什么值得买",
+    "zh-Hant": "什麼值得買"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "导购",

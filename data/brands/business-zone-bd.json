@@ -1,7 +1,9 @@
 {
-  "name": "Business Zone Bangladesh",
-  "zh": "Business Zone 孟加拉国",
-  "zhHant": "Business Zone 孟加拉",
+  "names": {
+    "en": "Business Zone Bangladesh",
+    "zh-Hans": "Business Zone 孟加拉国",
+    "zh-Hant": "Business Zone 孟加拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

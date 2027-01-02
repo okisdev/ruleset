@@ -1,7 +1,7 @@
 {
-  "name": "Slovanet",
-  "zh": "Slovanet",
-  "zhHant": "Slovanet",
+  "names": {
+    "en": "Slovanet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯洛伐克的宽带",

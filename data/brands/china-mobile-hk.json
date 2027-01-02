@@ -1,7 +1,9 @@
 {
-  "name": "China Mobile Hong Kong",
-  "zh": "中国移动香港",
-  "zhHant": "中國移動香港",
+  "names": {
+    "en": "China Mobile Hong Kong",
+    "zh-Hans": "中国移动香港",
+    "zh-Hant": "中國移動香港"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的运营商",

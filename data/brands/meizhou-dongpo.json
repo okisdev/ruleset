@@ -1,7 +1,9 @@
 {
-  "name": "Meizhou Dongpo",
-  "zh": "眉州东坡",
-  "zhHant": "眉州東坡",
+  "names": {
+    "en": "Meizhou Dongpo",
+    "zh-Hans": "眉州东坡",
+    "zh-Hant": "眉州東坡"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "川菜",

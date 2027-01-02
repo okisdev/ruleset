@@ -1,7 +1,9 @@
 {
-  "name": "Timberland",
-  "zh": "添柏岚",
-  "zhHant": "添柏嵐",
+  "names": {
+    "en": "Timberland",
+    "zh-Hans": "添柏岚",
+    "zh-Hant": "添柏嵐"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "鞋靴",

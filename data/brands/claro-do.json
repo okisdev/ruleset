@@ -1,7 +1,9 @@
 {
-  "name": "Claro Dominican Republic",
-  "zh": "Claro 多米尼加共和国",
-  "zhHant": "Claro 多米尼加共和國",
+  "names": {
+    "en": "Claro Dominican Republic",
+    "zh-Hans": "Claro 多米尼加共和国",
+    "zh-Hant": "Claro 多米尼加共和國"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

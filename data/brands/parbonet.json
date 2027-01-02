@@ -1,7 +1,7 @@
 {
-  "name": "ParboNet",
-  "zh": "ParboNet",
-  "zhHant": "ParboNet",
+  "names": {
+    "en": "ParboNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "苏里南的宽带",

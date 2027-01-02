@@ -1,7 +1,7 @@
 {
-  "name": "PLDT",
-  "zh": "PLDT",
-  "zhHant": "PLDT",
+  "names": {
+    "en": "PLDT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

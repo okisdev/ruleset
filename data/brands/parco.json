@@ -1,7 +1,9 @@
 {
-  "name": "PARCO",
-  "zh": "帕尔可",
-  "zhHant": "帕爾可",
+  "names": {
+    "en": "PARCO",
+    "zh-Hans": "帕尔可",
+    "zh-Hant": "帕爾可"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "日本的商场",

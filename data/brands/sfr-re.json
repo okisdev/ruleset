@@ -1,7 +1,9 @@
 {
-  "name": "SFR Réunion",
-  "zh": "SFR 留尼汪",
-  "zhHant": "SFR 留尼旺",
+  "names": {
+    "en": "SFR Réunion",
+    "zh-Hans": "SFR 留尼汪",
+    "zh-Hant": "SFR 留尼旺"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

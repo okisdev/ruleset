@@ -1,7 +1,9 @@
 {
-  "name": "Chunghwa Telecom",
-  "zh": "中华电信",
-  "zhHant": "中華電信",
+  "names": {
+    "en": "Chunghwa Telecom",
+    "zh-Hans": "中华电信",
+    "zh-Hant": "中華電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的运营商",

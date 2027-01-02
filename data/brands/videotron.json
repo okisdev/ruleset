@@ -1,7 +1,7 @@
 {
-  "name": "Vidéotron",
-  "zh": "Vidéotron",
-  "zhHant": "Vidéotron",
+  "names": {
+    "en": "Vidéotron"
+  },
   "owner": "quebecor",
   "category": "lifestyle",
   "type": "telecom",

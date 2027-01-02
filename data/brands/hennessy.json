@@ -1,7 +1,9 @@
 {
-  "name": "Hennessy",
-  "zh": "轩尼诗",
-  "zhHant": "軒尼詩",
+  "names": {
+    "en": "Hennessy",
+    "zh-Hans": "轩尼诗",
+    "zh-Hant": "軒尼詩"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "alcohol",

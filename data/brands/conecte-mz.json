@@ -1,7 +1,7 @@
 {
-  "name": "Conecte Moçambique",
-  "zh": "Conecte Moçambique",
-  "zhHant": "Conecte Moçambique",
+  "names": {
+    "en": "Conecte Moçambique"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "莫桑比克的宽带",

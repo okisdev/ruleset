@@ -1,7 +1,9 @@
 {
-  "name": "Taikoo Li",
-  "zh": "太古里",
-  "zhHant": "太古里",
+  "names": {
+    "en": "Taikoo Li",
+    "zh-Hans": "太古里",
+    "zh-Hant": "太古里"
+  },
   "owner": "swire",
   "category": "shopping",
   "type": "mall",

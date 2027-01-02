@@ -1,7 +1,9 @@
 {
-  "name": "Jeju Air",
-  "zh": "济州航空",
-  "zhHant": "濟州航空",
+  "names": {
+    "en": "Jeju Air",
+    "zh-Hans": "济州航空",
+    "zh-Hant": "濟州航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

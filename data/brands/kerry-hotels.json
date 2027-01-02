@@ -1,7 +1,9 @@
 {
-  "name": "Kerry Hotels",
-  "zh": "嘉里大酒店",
-  "zhHant": "嘉里大酒店",
+  "names": {
+    "en": "Kerry Hotels",
+    "zh-Hans": "嘉里大酒店",
+    "zh-Hant": "嘉里大酒店"
+  },
   "owner": "shangri-la",
   "category": "lifestyle",
   "type": "lodging",

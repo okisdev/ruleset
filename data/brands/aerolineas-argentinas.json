@@ -1,7 +1,9 @@
 {
-  "name": "Aerolíneas Argentinas",
-  "zh": "阿根廷航空",
-  "zhHant": "阿根廷航空",
+  "names": {
+    "en": "Aerolíneas Argentinas",
+    "zh-Hans": "阿根廷航空",
+    "zh-Hant": "阿根廷航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿根廷的航空公司",

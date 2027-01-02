@@ -1,7 +1,7 @@
 {
-  "name": "Raley's",
-  "zh": "Raley's",
-  "zhHant": "Raley's",
+  "names": {
+    "en": "Raley's"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "加州的超市",

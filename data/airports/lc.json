@@ -1,4 +1,4 @@
 {
-  "george-f-l-charles-airport": {"iata":"SLU","icao":"TLPC","type":"medium","name":"George F. L. Charles Airport","zh":"乔治·查尔斯机场","zhHant":"喬治·查爾斯機場","city":"lc-castries","timezone":"America/St_Lucia","position":[-60.9929,14.0202]},
-  "hewanorra-international-airport": {"iata":"UVF","icao":"TLPL","type":"large","name":"Hewanorra International Airport","zh":"圣卢西亚机场","zhHant":"聖露西亞機場","city":"lc-vieux-fort","timezone":"America/St_Lucia","position":[-60.9526,13.7332]}
+  "george-f-l-charles-airport": {"iata":"SLU","icao":"TLPC","type":"medium","names":{"en":"George F. L. Charles Airport","zh-Hans":"乔治·查尔斯机场","zh-Hant":"喬治·查爾斯機場"},"city":"lc-castries","timezone":"America/St_Lucia","position":[-60.9929,14.0202]},
+  "hewanorra-international-airport": {"iata":"UVF","icao":"TLPL","type":"large","names":{"en":"Hewanorra International Airport","zh-Hans":"圣卢西亚机场","zh-Hant":"聖露西亞機場"},"city":"lc-vieux-fort","timezone":"America/St_Lucia","position":[-60.9526,13.7332]}
 }

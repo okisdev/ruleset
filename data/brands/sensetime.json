@@ -1,7 +1,9 @@
 {
-  "name": "SenseTime",
-  "zh": "商汤",
-  "zhHant": "商湯",
+  "names": {
+    "en": "SenseTime",
+    "zh-Hans": "商汤",
+    "zh-Hant": "商湯"
+  },
   "category": "ai",
   "type": "ai",
   "about": "大模型",

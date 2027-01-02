@@ -1,7 +1,9 @@
 {
-  "name": "FILA",
-  "zh": "斐乐",
-  "zhHant": "斐樂",
+  "names": {
+    "en": "FILA",
+    "zh-Hans": "斐乐",
+    "zh-Hant": "斐樂"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动服",

@@ -1,7 +1,9 @@
 {
-  "name": "Smart Network South Sudan",
-  "zh": "Smart Network 南苏丹",
-  "zhHant": "Smart Network 南蘇丹",
+  "names": {
+    "en": "Smart Network South Sudan",
+    "zh-Hans": "Smart Network 南苏丹",
+    "zh-Hant": "Smart Network 南蘇丹"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南苏丹的宽带",

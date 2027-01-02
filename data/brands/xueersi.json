@@ -1,7 +1,9 @@
 {
-  "name": "Xueersi",
-  "zh": "学而思",
-  "zhHant": "學而思",
+  "names": {
+    "en": "Xueersi",
+    "zh-Hans": "学而思",
+    "zh-Hant": "學而思"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "课外辅导",

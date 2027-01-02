@@ -1,7 +1,9 @@
 {
-  "name": "Beeline Kyrgyzstan",
-  "zh": "Beeline 吉尔吉斯斯坦",
-  "zhHant": "Beeline 吉爾吉斯",
+  "names": {
+    "en": "Beeline Kyrgyzstan",
+    "zh-Hans": "Beeline 吉尔吉斯斯坦",
+    "zh-Hant": "Beeline 吉爾吉斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "吉尔吉斯斯坦的运营商",

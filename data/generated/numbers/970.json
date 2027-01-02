@@ -1,23 +1,23 @@
 {
   "places": [
-    {"name":"Jericho/Hebron"},
-    {"name":"Jerusalem"},
-    {"name":"Bethlehem"},
-    {"name":"Ramallah/Al-Bireh"},
-    {"name":"Jenin"},
-    {"name":"Khan Yunis"},
-    {"name":"Rafah"},
-    {"name":"North Gaza"},
-    {"name":"Deir al-Balah"},
-    {"name":"Gaza"},
-    {"name":"Nablus"},
-    {"name":"Tubas"},
-    {"name":"Tulkarm"},
-    {"name":"Qalqilya/Salfit"}
+    {"names":{"en":"Jericho/Hebron"}},
+    {"names":{"en":"Jerusalem"}},
+    {"names":{"en":"Bethlehem"}},
+    {"names":{"en":"Ramallah/Al-Bireh"}},
+    {"names":{"en":"Jenin"}},
+    {"names":{"en":"Khan Yunis"}},
+    {"names":{"en":"Rafah"}},
+    {"names":{"en":"North Gaza"}},
+    {"names":{"en":"Deir al-Balah"}},
+    {"names":{"en":"Gaza"}},
+    {"names":{"en":"Nablus"}},
+    {"names":{"en":"Tubas"}},
+    {"names":{"en":"Tulkarm"}},
+    {"names":{"en":"Qalqilya/Salfit"}}
   ],
   "carriers": [
-    {"name":"Ooredoo Group"},
-    {"name":"Palestine Cellular Communications"}
+    {"names":{"en":"Ooredoo Group"}},
+    {"names":{"en":"Palestine Cellular Communications"}}
   ],
   "prefixes": {
     "970222": [0,null],

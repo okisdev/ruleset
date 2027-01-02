@@ -1,7 +1,9 @@
 {
-  "name": "Celine",
-  "zh": "思琳",
-  "zhHant": "思琳",
+  "names": {
+    "en": "Celine",
+    "zh-Hans": "思琳",
+    "zh-Hant": "思琳"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

@@ -1,7 +1,7 @@
 {
-  "name": "Nar",
-  "zh": "Nar",
-  "zhHant": "Nar",
+  "names": {
+    "en": "Nar"
+  },
   "owner": "neqsol",
   "category": "lifestyle",
   "type": "telecom",

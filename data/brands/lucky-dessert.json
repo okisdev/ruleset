@@ -1,7 +1,9 @@
 {
-  "name": "Lucky Dessert",
-  "zh": "发记甜品",
-  "zhHant": "發記甜品",
+  "names": {
+    "en": "Lucky Dessert",
+    "zh-Hans": "发记甜品",
+    "zh-Hant": "發記甜品"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "香港的甜品",

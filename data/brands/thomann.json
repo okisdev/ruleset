@@ -1,7 +1,7 @@
 {
-  "name": "Thomann",
-  "zh": "Thomann",
-  "zhHant": "Thomann",
+  "names": {
+    "en": "Thomann"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "德国的乐器店",

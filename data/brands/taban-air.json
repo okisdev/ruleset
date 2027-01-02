@@ -1,7 +1,7 @@
 {
-  "name": "Taban Air",
-  "zh": "Taban Air",
-  "zhHant": "Taban Air",
+  "names": {
+    "en": "Taban Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司"

@@ -1,7 +1,7 @@
 {
-  "BCEYMVMV": {"name":"Bank of Ceylon","lei":"254900QP6R03LS83RQ52"},
-  "HABBMVMV": {"name":"HABIB BANK LIMITED","lei":"549300N63RJKPUYAY631"},
-  "MCBLMVMV": {"name":"THE MAURITIUS COMMERCIAL BANK LIMITED","lei":"13250000000000000204"},
-  "MMAUMVMV": {"name":"Maldives Monetary Authority","lei":"254900N0SX0DAHSOHU20"},
-  "SBINMVMV": {"name":"STATE BANK OF INDIA","lei":"5493001JZ37UBBZF6L49"}
+  "BCEYMVMV": {"names":{"en":"Bank of Ceylon"},"lei":"254900QP6R03LS83RQ52"},
+  "HABBMVMV": {"names":{"en":"HABIB BANK LIMITED"},"lei":"549300N63RJKPUYAY631"},
+  "MCBLMVMV": {"names":{"en":"THE MAURITIUS COMMERCIAL BANK LIMITED"},"lei":"13250000000000000204"},
+  "MMAUMVMV": {"names":{"en":"Maldives Monetary Authority"},"lei":"254900N0SX0DAHSOHU20"},
+  "SBINMVMV": {"names":{"en":"STATE BANK OF INDIA"},"lei":"5493001JZ37UBBZF6L49"}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Air Busan",
-  "zh": "釜山航空",
-  "zhHant": "釜山航空",
+  "names": {
+    "en": "Air Busan",
+    "zh-Hans": "釜山航空",
+    "zh-Hant": "釜山航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

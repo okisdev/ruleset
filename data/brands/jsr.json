@@ -1,7 +1,7 @@
 {
-  "name": "JSR",
-  "zh": "JSR",
-  "zhHant": "JSR",
+  "names": {
+    "en": "JSR"
+  },
   "category": "developer",
   "type": "software",
   "about": "软件源",

@@ -1,12 +1,12 @@
 {
-  "BBOLECEG": {"name":"Banco Bolivariano C.A.","lei":"254900WSPPR3LTYF4B40"},
-  "BCENECEQ": {"name":"BANCO CENTRAL DEL ECUADOR","lei":"984500D2D55A5DAZ8A48"},
-  "BINTECEQ": {"name":"BANCO INTERNACIONAL S.A.","lei":"549300XHJYFMEFOFGN31"},
-  "CITIECE1": {"name":"Citibank, National Association","lei":"E57ODZWZ7FF32TWEFA76"},
-  "CODSECEQ": {"name":"BANCO DESARROLLO DE LOS PUEBLOS S.A. CODESARROLLO","lei":"9845003978B4FA0Z8839"},
-  "GUAYECEG": {"name":"Banco De Guayaquil S.A.","lei":"5493009PK9GPDCGTV888"},
-  "PACIECEG": {"name":"BANCO DEL PACIFICO S.A.","lei":"254900B3KMPSZ5LDBR56"},
-  "PICHECEQ": {"name":"Banco Pichincha C.A.","lei":"549300CO09CR3FNOZ392"},
-  "PRCBECEQ": {"name":"Banco ProCredit S.A.","lei":"529900V7V6PQKM5WSQ15"},
-  "PRODECEQ": {"name":"Banco De La Produccion S.A. Produbanco","lei":"254900ICAWY9ANMSRD19"}
+  "BBOLECEG": {"names":{"en":"Banco Bolivariano C.A."},"lei":"254900WSPPR3LTYF4B40"},
+  "BCENECEQ": {"names":{"en":"BANCO CENTRAL DEL ECUADOR"},"lei":"984500D2D55A5DAZ8A48"},
+  "BINTECEQ": {"names":{"en":"BANCO INTERNACIONAL S.A."},"lei":"549300XHJYFMEFOFGN31"},
+  "CITIECE1": {"names":{"en":"Citibank, National Association"},"lei":"E57ODZWZ7FF32TWEFA76"},
+  "CODSECEQ": {"names":{"en":"BANCO DESARROLLO DE LOS PUEBLOS S.A. CODESARROLLO"},"lei":"9845003978B4FA0Z8839"},
+  "GUAYECEG": {"names":{"en":"Banco De Guayaquil S.A."},"lei":"5493009PK9GPDCGTV888"},
+  "PACIECEG": {"names":{"en":"BANCO DEL PACIFICO S.A."},"lei":"254900B3KMPSZ5LDBR56"},
+  "PICHECEQ": {"names":{"en":"Banco Pichincha C.A."},"lei":"549300CO09CR3FNOZ392"},
+  "PRCBECEQ": {"names":{"en":"Banco ProCredit S.A."},"lei":"529900V7V6PQKM5WSQ15"},
+  "PRODECEQ": {"names":{"en":"Banco De La Produccion S.A. Produbanco"},"lei":"254900ICAWY9ANMSRD19"}
 }

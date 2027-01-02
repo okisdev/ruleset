@@ -1,7 +1,9 @@
 {
-  "name": "Kidsland",
-  "zh": "凯知乐",
-  "zhHant": "凱知樂",
+  "names": {
+    "en": "Kidsland",
+    "zh-Hans": "凯知乐",
+    "zh-Hant": "凱知樂"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "玩具店",

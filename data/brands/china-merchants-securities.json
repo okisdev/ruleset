@@ -1,7 +1,9 @@
 {
-  "name": "China Merchants Securities",
-  "zh": "招商证券",
-  "zhHant": "招商證券",
+  "names": {
+    "en": "China Merchants Securities",
+    "zh-Hans": "招商证券",
+    "zh-Hant": "招商證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "券商",

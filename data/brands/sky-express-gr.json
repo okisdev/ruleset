@@ -1,7 +1,9 @@
 {
-  "name": "Sky Express",
-  "zh": "天空快运航空",
-  "zhHant": "天空快運航空",
+  "names": {
+    "en": "Sky Express",
+    "zh-Hans": "天空快运航空",
+    "zh-Hant": "天空快運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "希腊的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Indonesia Air Transport",
-  "zh": "Indonesia Air Transport",
-  "zhHant": "Indonesia Air Transport",
+  "names": {
+    "en": "Indonesia Air Transport"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Longines",
-  "zh": "浪琴",
-  "zhHant": "浪琴",
+  "names": {
+    "en": "Longines",
+    "zh-Hans": "浪琴",
+    "zh-Hant": "浪琴"
+  },
   "owner": "swatch-group",
   "category": "shopping",
   "type": "jewelry",

@@ -1,7 +1,9 @@
 {
-  "name": "Fenwandao",
-  "zh": "纷玩岛",
-  "zhHant": "紛玩島",
+  "names": {
+    "en": "Fenwandao",
+    "zh-Hans": "纷玩岛",
+    "zh-Hant": "紛玩島"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "演出票",

@@ -1,7 +1,7 @@
 {
-  "name": "Western Global Airlines",
-  "zh": "Western Global Airlines",
-  "zhHant": "Western Global Airlines",
+  "names": {
+    "en": "Western Global Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

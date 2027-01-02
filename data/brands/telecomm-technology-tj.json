@@ -1,7 +1,7 @@
 {
-  "name": "Telecomm Technology",
-  "zh": "Telecomm Technology",
-  "zhHant": "Telecomm Technology",
+  "names": {
+    "en": "Telecomm Technology"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塔吉克斯坦的宽带",

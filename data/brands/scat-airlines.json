@@ -1,7 +1,7 @@
 {
-  "name": "SCAT Airlines",
-  "zh": "SCAT Airlines",
-  "zhHant": "SCAT Airlines",
+  "names": {
+    "en": "SCAT Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "哈萨克斯坦的航空公司",

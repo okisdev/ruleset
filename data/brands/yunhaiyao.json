@@ -1,7 +1,9 @@
 {
-  "name": "Yunhaiyao",
-  "zh": "云海肴",
-  "zhHant": "雲海肴",
+  "names": {
+    "en": "Yunhaiyao",
+    "zh-Hans": "云海肴",
+    "zh-Hant": "雲海肴"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "云南菜",

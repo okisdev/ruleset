@@ -1,7 +1,7 @@
 {
-  "name": "Assurance Wireless",
-  "zh": "Assurance Wireless",
-  "zhHant": "Assurance Wireless",
+  "names": {
+    "en": "Assurance Wireless"
+  },
   "owner": "t-mobile",
   "category": "lifestyle",
   "type": "telecom",

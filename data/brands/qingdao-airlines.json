@@ -1,7 +1,9 @@
 {
-  "name": "Qingdao Airlines",
-  "zh": "青岛航空",
-  "zhHant": "青島航空",
+  "names": {
+    "en": "Qingdao Airlines",
+    "zh-Hans": "青岛航空",
+    "zh-Hant": "青島航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

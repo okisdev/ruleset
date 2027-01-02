@@ -1,7 +1,7 @@
 {
-  "name": "Saga Mobil",
-  "zh": "Saga Mobil",
-  "zhHant": "Saga Mobil",
+  "names": {
+    "en": "Saga Mobil"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "挪威的虚拟运营商",

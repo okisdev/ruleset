@@ -1,7 +1,7 @@
 {
-  "name": "MainStay Suites",
-  "zh": "MainStay Suites",
-  "zhHant": "MainStay Suites",
+  "names": {
+    "en": "MainStay Suites"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

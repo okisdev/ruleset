@@ -1,7 +1,9 @@
 {
-  "name": "FRED",
-  "zh": "斐登",
-  "zhHant": "斐登",
+  "names": {
+    "en": "FRED",
+    "zh-Hans": "斐登",
+    "zh-Hant": "斐登"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "jewelry",

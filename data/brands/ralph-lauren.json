@@ -1,7 +1,9 @@
 {
-  "name": "Ralph Lauren",
-  "zh": "拉夫劳伦",
-  "zhHant": "拉夫勞倫",
+  "names": {
+    "en": "Ralph Lauren",
+    "zh-Hans": "拉夫劳伦",
+    "zh-Hant": "拉夫勞倫"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的服饰",

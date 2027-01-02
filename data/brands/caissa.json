@@ -1,7 +1,9 @@
 {
-  "name": "Caissa",
-  "zh": "凯撒旅游",
-  "zhHant": "凱撒旅遊",
+  "names": {
+    "en": "Caissa",
+    "zh-Hans": "凯撒旅游",
+    "zh-Hant": "凱撒旅遊"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "旅行社",

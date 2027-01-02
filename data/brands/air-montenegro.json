@@ -1,7 +1,9 @@
 {
-  "name": "Air Montenegro",
-  "zh": "黑山航空",
-  "zhHant": "黑山航空",
+  "names": {
+    "en": "Air Montenegro",
+    "zh-Hans": "黑山航空",
+    "zh-Hant": "黑山航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "黑山的航空公司",

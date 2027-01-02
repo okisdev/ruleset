@@ -1,7 +1,7 @@
 {
-  "name": "Correios Celular",
-  "zh": "Correios Celular",
-  "zhHant": "Correios Celular",
+  "names": {
+    "en": "Correios Celular"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的虚拟运营商",

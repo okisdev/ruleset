@@ -1,7 +1,9 @@
 {
-  "name": "Tyson Foods",
-  "zh": "泰森食品",
-  "zhHant": "泰森食品",
+  "names": {
+    "en": "Tyson Foods",
+    "zh-Hans": "泰森食品",
+    "zh-Hant": "泰森食品"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "肉类",

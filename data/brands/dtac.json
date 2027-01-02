@@ -1,7 +1,7 @@
 {
-  "name": "dtac",
-  "zh": "dtac",
-  "zhHant": "dtac",
+  "names": {
+    "en": "dtac"
+  },
   "owner": "true-th",
   "category": "lifestyle",
   "type": "telecom",

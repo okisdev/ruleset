@@ -1,7 +1,9 @@
 {
-  "name": "Wellcome",
-  "zh": "惠康",
-  "zhHant": "惠康",
+  "names": {
+    "en": "Wellcome",
+    "zh-Hans": "惠康",
+    "zh-Hant": "惠康"
+  },
   "owner": "dfi-retail",
   "category": "shopping",
   "type": "supermarket",

@@ -1,7 +1,9 @@
 {
-  "name": "China Railway 12306",
-  "zh": "中国铁路12306",
-  "zhHant": "中國鐵路12306",
+  "names": {
+    "en": "China Railway 12306",
+    "zh-Hans": "中国铁路12306",
+    "zh-Hant": "中國鐵路12306"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "铁路官方购票",

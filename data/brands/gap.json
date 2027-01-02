@@ -1,7 +1,9 @@
 {
-  "name": "Gap",
-  "zh": "盖璞",
-  "zhHant": "蓋璞",
+  "names": {
+    "en": "Gap",
+    "zh-Hans": "盖璞",
+    "zh-Hant": "蓋璞"
+  },
   "owner": "gap",
   "category": "shopping",
   "type": "clothing",

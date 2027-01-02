@@ -1,7 +1,7 @@
 {
-  "name": "Dantser",
-  "zh": "Dantser",
-  "zhHant": "Dantser",
+  "names": {
+    "en": "Dantser"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

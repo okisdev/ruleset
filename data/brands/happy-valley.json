@@ -1,7 +1,9 @@
 {
-  "name": "Happy Valley",
-  "zh": "欢乐谷",
-  "zhHant": "歡樂谷",
+  "names": {
+    "en": "Happy Valley",
+    "zh-Hans": "欢乐谷",
+    "zh-Hant": "歡樂谷"
+  },
   "owner": "oct",
   "category": "lifestyle",
   "type": "attraction",

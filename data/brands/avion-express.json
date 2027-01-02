@@ -1,7 +1,7 @@
 {
-  "name": "Avion Express",
-  "zh": "Avion Express",
-  "zhHant": "Avion Express",
+  "names": {
+    "en": "Avion Express"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "立陶宛的航空公司",

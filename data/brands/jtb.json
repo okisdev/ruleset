@@ -1,7 +1,9 @@
 {
-  "name": "JTB",
-  "zh": "日本交通公社",
-  "zhHant": "日本交通公社",
+  "names": {
+    "en": "JTB",
+    "zh-Hans": "日本交通公社",
+    "zh-Hant": "日本交通公社"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "日本的旅行社",

@@ -1,7 +1,9 @@
 {
-  "name": "Radisson Blu",
-  "zh": "丽笙",
-  "zhHant": "麗笙",
+  "names": {
+    "en": "Radisson Blu",
+    "zh-Hans": "丽笙",
+    "zh-Hant": "麗笙"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

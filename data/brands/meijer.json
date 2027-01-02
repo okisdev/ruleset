@@ -1,7 +1,7 @@
 {
-  "name": "Meijer",
-  "zh": "Meijer",
-  "zhHant": "Meijer",
+  "names": {
+    "en": "Meijer"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "中西部的大卖场",

@@ -1,7 +1,7 @@
 {
-  "name": "Hadhramout Airways",
-  "zh": "Hadhramout Airways",
-  "zhHant": "Hadhramout Airways",
+  "names": {
+    "en": "Hadhramout Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "也门的航空公司"

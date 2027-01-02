@@ -1,7 +1,7 @@
 {
-  "name": "+7Telecom",
-  "zh": "+7Telecom",
-  "zhHant": "+7Telecom",
+  "names": {
+    "en": "+7Telecom"
+  },
   "owner": "k-telecom",
   "category": "lifestyle",
   "type": "telecom",

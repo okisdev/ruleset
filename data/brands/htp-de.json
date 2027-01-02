@@ -1,7 +1,7 @@
 {
-  "name": "htp",
-  "zh": "htp",
-  "zhHant": "htp",
+  "names": {
+    "en": "htp"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的虚拟运营商",

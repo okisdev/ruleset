@@ -1,7 +1,7 @@
 {
-  "name": "QuikTrip",
-  "zh": "QuikTrip",
-  "zhHant": "QuikTrip",
+  "names": {
+    "en": "QuikTrip"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "美国的便利店",

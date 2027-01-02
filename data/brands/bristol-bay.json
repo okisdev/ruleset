@@ -1,7 +1,7 @@
 {
-  "name": "Bristol Bay Communications Group",
-  "zh": "Bristol Bay Communications Group",
-  "zhHant": "Bristol Bay Communications Group",
+  "names": {
+    "en": "Bristol Bay Communications Group"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

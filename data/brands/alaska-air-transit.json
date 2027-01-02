@@ -1,7 +1,7 @@
 {
-  "name": "Alaska Air Transit",
-  "zh": "Alaska Air Transit",
-  "zhHant": "Alaska Air Transit",
+  "names": {
+    "en": "Alaska Air Transit"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

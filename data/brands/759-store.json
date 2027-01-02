@@ -1,7 +1,9 @@
 {
-  "name": "759 STORE",
-  "zh": "759阿信屋",
-  "zhHant": "759阿信屋",
+  "names": {
+    "en": "759 STORE",
+    "zh-Hans": "759阿信屋",
+    "zh-Hant": "759阿信屋"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "香港的零食和杂货店",

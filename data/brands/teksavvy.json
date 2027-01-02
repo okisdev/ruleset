@@ -1,7 +1,7 @@
 {
-  "name": "TekSavvy",
-  "zh": "TekSavvy",
-  "zhHant": "TekSavvy",
+  "names": {
+    "en": "TekSavvy"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

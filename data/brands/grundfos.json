@@ -1,7 +1,9 @@
 {
-  "name": "Grundfos",
-  "zh": "格兰富",
-  "zhHant": "格蘭富",
+  "names": {
+    "en": "Grundfos",
+    "zh-Hans": "格兰富",
+    "zh-Hant": "格蘭富"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "水泵",

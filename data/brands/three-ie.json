@@ -1,7 +1,9 @@
 {
-  "name": "Three Ireland",
-  "zh": "Three 爱尔兰",
-  "zhHant": "Three 愛爾蘭",
+  "names": {
+    "en": "Three Ireland",
+    "zh-Hans": "Three 爱尔兰",
+    "zh-Hant": "Three 愛爾蘭"
+  },
   "owner": "ck-hutchison",
   "category": "lifestyle",
   "type": "telecom",

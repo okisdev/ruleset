@@ -1,7 +1,9 @@
 {
-  "name": "Telecable Spain",
-  "zh": "Telecable 西班牙",
-  "zhHant": "Telecable 西班牙",
+  "names": {
+    "en": "Telecable Spain",
+    "zh-Hans": "Telecable 西班牙",
+    "zh-Hant": "Telecable 西班牙"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

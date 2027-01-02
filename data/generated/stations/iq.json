@@ -1,4 +1,4 @@
 {
-  "q3544831": {"type":"railway","name":"Baghdad railway station","zh":"巴格达中央车站","zhHant":"巴格達中央車站","local":"محطة بغداد المركزية","position":[44.3803,33.3236],"links":10},
-  "q4704382": {"type":"railway","name":"Al Maqal Railway Station","local":"محطة قطارات المعقل","position":[47.7847,30.5599],"links":3}
+  "q3544831": {"type":"railway","names":{"en":"Baghdad railway station","zh-Hans":"巴格达中央车站","zh-Hant":"巴格達中央車站","ar":"محطة بغداد المركزية"},"position":[44.3803,33.3236],"links":10},
+  "q4704382": {"type":"railway","names":{"en":"Al Maqal Railway Station","ar":"محطة قطارات المعقل"},"position":[47.7847,30.5599],"links":3}
 }

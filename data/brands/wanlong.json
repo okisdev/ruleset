@@ -1,7 +1,9 @@
 {
-  "name": "Wanlong",
-  "zh": "万龙滑雪场",
-  "zhHant": "萬龍滑雪場",
+  "names": {
+    "en": "Wanlong",
+    "zh-Hans": "万龙滑雪场",
+    "zh-Hant": "萬龍滑雪場"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "崇礼的滑雪场",

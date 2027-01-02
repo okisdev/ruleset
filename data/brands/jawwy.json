@@ -1,7 +1,7 @@
 {
-  "name": "Jawwy",
-  "zh": "Jawwy",
-  "zhHant": "Jawwy",
+  "names": {
+    "en": "Jawwy"
+  },
   "owner": "stc-group",
   "category": "lifestyle",
   "type": "telecom",

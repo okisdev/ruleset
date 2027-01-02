@@ -1,7 +1,9 @@
 {
-  "name": "Emerson",
-  "zh": "艾默生",
-  "zhHant": "艾默生",
+  "names": {
+    "en": "Emerson",
+    "zh-Hans": "艾默生",
+    "zh-Hant": "艾默生"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "自动化",

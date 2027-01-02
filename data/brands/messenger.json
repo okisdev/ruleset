@@ -1,7 +1,7 @@
 {
-  "name": "Messenger",
-  "zh": "Messenger",
-  "zhHant": "Messenger",
+  "names": {
+    "en": "Messenger"
+  },
   "owner": "meta",
   "category": "social",
   "type": "social",

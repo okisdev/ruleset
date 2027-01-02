@@ -1,7 +1,9 @@
 {
-  "name": "Japan Airlines",
-  "zh": "日本航空",
-  "zhHant": "日本航空",
+  "names": {
+    "en": "Japan Airlines",
+    "zh-Hans": "日本航空",
+    "zh-Hant": "日本航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

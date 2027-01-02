@@ -1,7 +1,9 @@
 {
-  "name": "Saucony",
-  "zh": "索康尼",
-  "zhHant": "索康尼",
+  "names": {
+    "en": "Saucony",
+    "zh-Hans": "索康尼",
+    "zh-Hant": "索康尼"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "跑鞋",

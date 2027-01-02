@@ -1,7 +1,7 @@
 {
-  "name": "OH!SOME",
-  "zh": "OH!SOME",
-  "zhHant": "OH!SOME",
+  "names": {
+    "en": "OH!SOME"
+  },
   "category": "shopping",
   "type": "household",
   "about": "杂货",

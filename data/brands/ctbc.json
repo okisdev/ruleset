@@ -1,7 +1,9 @@
 {
-  "name": "CTBC Bank",
-  "zh": "中国信托银行",
-  "zhHant": "中國信託銀行",
+  "names": {
+    "en": "CTBC Bank",
+    "zh-Hans": "中国信托银行",
+    "zh-Hant": "中國信託銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "台湾的银行",

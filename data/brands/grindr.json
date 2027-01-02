@@ -1,7 +1,7 @@
 {
-  "name": "Grindr",
-  "zh": "Grindr",
-  "zhHant": "Grindr",
+  "names": {
+    "en": "Grindr"
+  },
   "category": "social",
   "type": "dating",
   "about": "交友",

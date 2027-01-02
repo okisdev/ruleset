@@ -1,7 +1,9 @@
 {
-  "name": "Algérie Télécom",
-  "zh": "阿尔及利亚电信",
-  "zhHant": "阿爾及利亞電信",
+  "names": {
+    "en": "Algérie Télécom",
+    "zh-Hans": "阿尔及利亚电信",
+    "zh-Hant": "阿爾及利亞電信"
+  },
   "owner": "algerie-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

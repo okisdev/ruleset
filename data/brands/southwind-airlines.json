@@ -1,7 +1,7 @@
 {
-  "name": "Southwind Airlines",
-  "zh": "Southwind Airlines",
-  "zhHant": "Southwind Airlines",
+  "names": {
+    "en": "Southwind Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "土耳其的航空公司",

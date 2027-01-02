@@ -1,7 +1,9 @@
 {
-  "name": "Africell Gambia",
-  "zh": "Africell 冈比亚",
-  "zhHant": "Africell 岡比亞",
+  "names": {
+    "en": "Africell Gambia",
+    "zh-Hans": "Africell 冈比亚",
+    "zh-Hant": "Africell 岡比亞"
+  },
   "owner": "africell-group",
   "category": "lifestyle",
   "type": "telecom",

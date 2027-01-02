@@ -1,7 +1,9 @@
 {
-  "name": "Asian Express Airline",
-  "zh": "亚洲快运航空",
-  "zhHant": "亞洲快運航空",
+  "names": {
+    "en": "Asian Express Airline",
+    "zh-Hans": "亚洲快运航空",
+    "zh-Hant": "亞洲快運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "塔吉克斯坦的航空公司"

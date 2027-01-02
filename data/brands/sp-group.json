@@ -1,7 +1,9 @@
 {
-  "name": "SP Group",
-  "zh": "新加坡能源集团",
-  "zhHant": "新加坡能源集團",
+  "names": {
+    "en": "SP Group",
+    "zh-Hans": "新加坡能源集团",
+    "zh-Hant": "新加坡能源集團"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "新加坡的水电",

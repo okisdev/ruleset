@@ -1,7 +1,7 @@
 {
-  "name": "Better Stack",
-  "zh": "Better Stack",
-  "zhHant": "Better Stack",
+  "names": {
+    "en": "Better Stack"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

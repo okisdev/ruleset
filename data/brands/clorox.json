@@ -1,7 +1,9 @@
 {
-  "name": "Clorox",
-  "zh": "高乐氏",
-  "zhHant": "高樂氏",
+  "names": {
+    "en": "Clorox",
+    "zh-Hans": "高乐氏",
+    "zh-Hant": "高樂氏"
+  },
   "category": "shopping",
   "type": "household",
   "about": "清洁剂",

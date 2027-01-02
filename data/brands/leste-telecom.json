@@ -1,7 +1,7 @@
 {
-  "name": "Leste Telecom",
-  "zh": "Leste Telecom",
-  "zhHant": "Leste Telecom",
+  "names": {
+    "en": "Leste Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的宽带",

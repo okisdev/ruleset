@@ -1,7 +1,9 @@
 {
-  "name": "Michael Kors",
-  "zh": "迈克高仕",
-  "zhHant": "邁克高仕",
+  "names": {
+    "en": "Michael Kors",
+    "zh-Hans": "迈克高仕",
+    "zh-Hant": "邁克高仕"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "箱包",

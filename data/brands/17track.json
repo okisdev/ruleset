@@ -1,7 +1,7 @@
 {
-  "name": "17TRACK",
-  "zh": "17TRACK",
-  "zhHant": "17TRACK",
+  "names": {
+    "en": "17TRACK"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递查询",

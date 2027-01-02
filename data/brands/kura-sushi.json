@@ -1,7 +1,9 @@
 {
-  "name": "Kura Sushi",
-  "zh": "藏寿司",
-  "zhHant": "藏壽司",
+  "names": {
+    "en": "Kura Sushi",
+    "zh-Hans": "藏寿司",
+    "zh-Hant": "藏壽司"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "回转寿司",

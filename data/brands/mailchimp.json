@@ -1,7 +1,7 @@
 {
-  "name": "Mailchimp",
-  "zh": "Mailchimp",
-  "zhHant": "Mailchimp",
+  "names": {
+    "en": "Mailchimp"
+  },
   "owner": "intuit",
   "category": "productivity",
   "type": "software",

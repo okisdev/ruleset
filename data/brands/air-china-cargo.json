@@ -1,7 +1,9 @@
 {
-  "name": "Air China Cargo",
-  "zh": "中国国际货运航空",
-  "zhHant": "中國國際貨運航空",
+  "names": {
+    "en": "Air China Cargo",
+    "zh-Hans": "中国国际货运航空",
+    "zh-Hant": "中國國際貨運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的货运航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Sentry",
-  "zh": "Sentry",
-  "zhHant": "Sentry",
+  "names": {
+    "en": "Sentry"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

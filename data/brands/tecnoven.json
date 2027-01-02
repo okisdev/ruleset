@@ -1,7 +1,7 @@
 {
-  "name": "Tecnoven",
-  "zh": "Tecnoven",
-  "zhHant": "Tecnoven",
+  "names": {
+    "en": "Tecnoven"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

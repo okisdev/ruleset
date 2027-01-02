@@ -1,7 +1,7 @@
 {
-  "name": "COTEL",
-  "zh": "COTEL",
-  "zhHant": "COTEL",
+  "names": {
+    "en": "COTEL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "玻利维亚的宽带",

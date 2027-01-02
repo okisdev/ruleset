@@ -1,7 +1,7 @@
 {
-  "name": "BarkBox",
-  "zh": "BarkBox",
-  "zhHant": "BarkBox",
+  "names": {
+    "en": "BarkBox"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "宠物订阅盒",

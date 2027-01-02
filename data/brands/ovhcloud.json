@@ -1,7 +1,7 @@
 {
-  "name": "OVHcloud",
-  "zh": "OVHcloud",
-  "zhHant": "OVHcloud",
+  "names": {
+    "en": "OVHcloud"
+  },
   "category": "cloud",
   "type": "software",
   "about": "云主机",

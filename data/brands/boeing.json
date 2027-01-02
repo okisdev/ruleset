@@ -1,7 +1,9 @@
 {
-  "name": "Boeing",
-  "zh": "波音",
-  "zhHant": "波音",
+  "names": {
+    "en": "Boeing",
+    "zh-Hans": "波音",
+    "zh-Hant": "波音"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "飞机",

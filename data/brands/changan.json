@@ -1,7 +1,9 @@
 {
-  "name": "Changan",
-  "zh": "长安汽车",
-  "zhHant": "長安汽車",
+  "names": {
+    "en": "Changan",
+    "zh-Hans": "长安汽车",
+    "zh-Hant": "長安汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

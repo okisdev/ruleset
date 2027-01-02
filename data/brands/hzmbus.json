@@ -1,7 +1,9 @@
 {
-  "name": "HZM Bus",
-  "zh": "港珠澳大桥穿梭巴士",
-  "zhHant": "港珠澳大橋穿梭巴士",
+  "names": {
+    "en": "HZM Bus",
+    "zh-Hans": "港珠澳大桥穿梭巴士",
+    "zh-Hant": "港珠澳大橋穿梭巴士"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "香港、珠海与澳门的巴士",

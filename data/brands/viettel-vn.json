@@ -1,7 +1,9 @@
 {
-  "name": "Viettel Telecom",
-  "zh": "越南军队电信",
-  "zhHant": "越南軍隊電信",
+  "names": {
+    "en": "Viettel Telecom",
+    "zh-Hans": "越南军队电信",
+    "zh-Hant": "越南軍隊電信"
+  },
   "owner": "viettel",
   "category": "lifestyle",
   "type": "telecom",

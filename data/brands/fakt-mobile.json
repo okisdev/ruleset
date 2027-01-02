@@ -1,7 +1,7 @@
 {
-  "name": "Fakt Mobile",
-  "zh": "Fakt Mobile",
-  "zhHant": "Fakt Mobile",
+  "names": {
+    "en": "Fakt Mobile"
+  },
   "owner": "iliad-group",
   "category": "lifestyle",
   "type": "telecom",

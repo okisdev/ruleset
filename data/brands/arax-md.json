@@ -1,7 +1,7 @@
 {
-  "name": "Arax",
-  "zh": "Arax",
-  "zhHant": "Arax",
+  "names": {
+    "en": "Arax"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "摩尔多瓦的宽带",

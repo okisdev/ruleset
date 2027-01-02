@@ -1,7 +1,9 @@
 {
-  "name": "Cityline",
-  "zh": "购票通",
-  "zhHant": "購票通",
+  "names": {
+    "en": "Cityline",
+    "zh-Hans": "购票通",
+    "zh-Hant": "購票通"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "香港的演出票务",

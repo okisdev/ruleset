@@ -1,7 +1,7 @@
 {
-  "name": "Chipeixão",
-  "zh": "Chipeixão",
-  "zhHant": "Chipeixão",
+  "names": {
+    "en": "Chipeixão"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

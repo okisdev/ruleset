@@ -1,7 +1,7 @@
 {
-  "name": "JSX",
-  "zh": "JSX",
-  "zhHant": "JSX",
+  "names": {
+    "en": "JSX"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

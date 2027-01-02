@@ -1,7 +1,9 @@
 {
-  "name": "Qatar Airways",
-  "zh": "卡塔尔航空",
-  "zhHant": "卡塔爾航空",
+  "names": {
+    "en": "Qatar Airways",
+    "zh-Hans": "卡塔尔航空",
+    "zh-Hant": "卡塔爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "多哈的航空公司",

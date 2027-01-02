@@ -1,7 +1,7 @@
 {
-  "name": "Global Aviation",
-  "zh": "Global Aviation",
-  "zhHant": "Global Aviation",
+  "names": {
+    "en": "Global Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "南非的航空公司",

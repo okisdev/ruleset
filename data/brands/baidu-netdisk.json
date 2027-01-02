@@ -1,7 +1,9 @@
 {
-  "name": "Baidu Netdisk",
-  "zh": "百度网盘",
-  "zhHant": "百度網盤",
+  "names": {
+    "en": "Baidu Netdisk",
+    "zh-Hans": "百度网盘",
+    "zh-Hant": "百度網盤"
+  },
   "owner": "baidu",
   "category": "storage",
   "type": "software",

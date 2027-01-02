@@ -1,7 +1,9 @@
 {
-  "name": "Marriott",
-  "zh": "万豪",
-  "zhHant": "萬豪",
+  "names": {
+    "en": "Marriott",
+    "zh-Hans": "万豪",
+    "zh-Hant": "萬豪"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

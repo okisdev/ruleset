@@ -1,7 +1,7 @@
 {
-  "name": "United Information Highway",
-  "zh": "United Information Highway",
-  "zhHant": "United Information Highway",
+  "names": {
+    "en": "United Information Highway"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "泰国的宽带",

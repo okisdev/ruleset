@@ -1,7 +1,7 @@
 {
-  "name": "Squirrel Internet",
-  "zh": "Squirrel Internet",
-  "zhHant": "Squirrel Internet",
+  "names": {
+    "en": "Squirrel Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Grand Lisboa",
-  "zh": "新葡京酒店",
-  "zhHant": "新葡京酒店",
+  "names": {
+    "en": "Grand Lisboa",
+    "zh-Hans": "新葡京酒店",
+    "zh-Hant": "新葡京酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "澳门的酒店",

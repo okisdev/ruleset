@@ -1,7 +1,7 @@
 {
-  "name": "bmobile Trinidad and Tobago",
-  "zh": "bmobile Trinidad and Tobago",
-  "zhHant": "bmobile Trinidad and Tobago",
+  "names": {
+    "en": "bmobile Trinidad and Tobago"
+  },
   "owner": "tstt",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Yettel Hungary",
-  "zh": "Yettel 匈牙利",
-  "zhHant": "Yettel 匈牙利",
+  "names": {
+    "en": "Yettel Hungary",
+    "zh-Hans": "Yettel 匈牙利",
+    "zh-Hant": "Yettel 匈牙利"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

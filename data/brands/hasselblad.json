@@ -1,7 +1,9 @@
 {
-  "name": "Hasselblad",
-  "zh": "哈苏",
-  "zhHant": "哈蘇",
+  "names": {
+    "en": "Hasselblad",
+    "zh-Hans": "哈苏",
+    "zh-Hant": "哈蘇"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "相机",

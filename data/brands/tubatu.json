@@ -1,7 +1,9 @@
 {
-  "name": "Tubatu",
-  "zh": "土巴兔",
-  "zhHant": "土巴兔",
+  "names": {
+    "en": "Tubatu",
+    "zh-Hans": "土巴兔",
+    "zh-Hant": "土巴兔"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "装修平台",

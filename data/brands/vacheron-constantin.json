@@ -1,7 +1,9 @@
 {
-  "name": "Vacheron Constantin",
-  "zh": "江诗丹顿",
-  "zhHant": "江詩丹頓",
+  "names": {
+    "en": "Vacheron Constantin",
+    "zh-Hans": "江诗丹顿",
+    "zh-Hant": "江詩丹頓"
+  },
   "owner": "richemont",
   "category": "shopping",
   "type": "jewelry",

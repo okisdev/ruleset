@@ -1,7 +1,9 @@
 {
-  "name": "Leigod",
-  "zh": "雷神加速器",
-  "zhHant": "雷神加速器",
+  "names": {
+    "en": "Leigod",
+    "zh-Hans": "雷神加速器",
+    "zh-Hant": "雷神加速器"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏加速器",

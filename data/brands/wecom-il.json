@@ -1,7 +1,7 @@
 {
-  "name": "wecom",
-  "zh": "wecom",
-  "zhHant": "wecom",
+  "names": {
+    "en": "wecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "以色列的运营商",

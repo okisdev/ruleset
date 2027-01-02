@@ -1,7 +1,9 @@
 {
-  "name": "LeTV",
-  "zh": "乐视视频",
-  "zhHant": "樂視視頻",
+  "names": {
+    "en": "LeTV",
+    "zh-Hans": "乐视视频",
+    "zh-Hant": "樂視視頻"
+  },
   "category": "video",
   "type": "streaming",
   "domains": [

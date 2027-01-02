@@ -1,7 +1,9 @@
 {
-  "name": "Iga Railway",
-  "zh": "伊贺铁道",
-  "zhHant": "伊賀鐵道",
+  "names": {
+    "en": "Iga Railway",
+    "zh-Hans": "伊贺铁道",
+    "zh-Hant": "伊賀鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

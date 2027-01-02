@@ -1,7 +1,9 @@
 {
-  "name": "Henderson Land",
-  "zh": "恒基兆业地产",
-  "zhHant": "恆基兆業地產",
+  "names": {
+    "en": "Henderson Land",
+    "zh-Hans": "恒基兆业地产",
+    "zh-Hant": "恆基兆業地產"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的开发商",

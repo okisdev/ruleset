@@ -1,7 +1,9 @@
 {
-  "name": "USPS",
-  "zh": "美国邮政",
-  "zhHant": "美國郵政",
+  "names": {
+    "en": "USPS",
+    "zh-Hans": "美国邮政",
+    "zh-Hant": "美國郵政"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "美国的邮政",

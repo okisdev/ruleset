@@ -1,7 +1,7 @@
 {
-  "name": "CodeWeavers",
-  "zh": "CodeWeavers",
-  "zhHant": "CodeWeavers",
+  "names": {
+    "en": "CodeWeavers"
+  },
   "category": "productivity",
   "type": "software",
   "about": "在 Mac 上运行 Windows 软件",

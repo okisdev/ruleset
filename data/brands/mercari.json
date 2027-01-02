@@ -1,7 +1,9 @@
 {
-  "name": "Mercari",
-  "zh": "煤炉",
-  "zhHant": "煤爐",
+  "names": {
+    "en": "Mercari",
+    "zh-Hans": "煤炉",
+    "zh-Hant": "煤爐"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "二手交易",

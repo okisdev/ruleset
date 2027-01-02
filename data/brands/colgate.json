@@ -1,7 +1,9 @@
 {
-  "name": "Colgate",
-  "zh": "高露洁",
-  "zhHant": "高露潔",
+  "names": {
+    "en": "Colgate",
+    "zh-Hans": "高露洁",
+    "zh-Hant": "高露潔"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "牙膏",

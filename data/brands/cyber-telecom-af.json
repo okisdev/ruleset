@@ -1,7 +1,7 @@
 {
-  "name": "Cyber Telecom",
-  "zh": "Cyber Telecom",
-  "zhHant": "Cyber Telecom",
+  "names": {
+    "en": "Cyber Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿富汗的宽带",

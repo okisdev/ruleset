@@ -1,7 +1,9 @@
 {
-  "name": "Games Workshop",
-  "zh": "战锤",
-  "zhHant": "戰錘",
+  "names": {
+    "en": "Games Workshop",
+    "zh-Hans": "战锤",
+    "zh-Hant": "戰錘"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "模型",

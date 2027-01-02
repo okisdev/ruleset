@@ -1,11 +1,11 @@
 {
-  "banska-bystrica": {"name":"Banská Bystrica","zh":"班斯卡-比斯特里察","zhHant":"班斯卡-比斯特里察","subdivision":"BC","position":[19.15,48.7333],"timezone":"Europe/Bratislava","population":82000,"wikidata":"Q144983"},
-  "bratislava": {"name":"Bratislava","zh":"布拉迪斯拉发","zhHant":"布拉迪斯拉發","subdivision":"BL","position":[17.117,48.15],"timezone":"Europe/Bratislava","population":420000,"wikidata":"Q1780"},
-  "kosice": {"name":"Košice","zh":"科希策","zhHant":"科希策","subdivision":"KI","position":[21.25,48.7304],"timezone":"Europe/Bratislava","population":240000,"wikidata":"Q25409"},
-  "poprad": {"name":"Poprad","zh":"波普拉德","zhHant":"波普拉德","subdivision":"PV","position":[20.3,49.05],"timezone":"Europe/Bratislava","wikidata":"Q26393"},
-  "presov": {"name":"Prešov","zh":"普雷绍夫","zhHant":"普雷紹夫","subdivision":"PV","position":[21.2394,48.9997],"timezone":"Europe/Bratislava","population":95000,"wikidata":"Q26119"},
-  "sliac": {"name":"Sliač","zh":"斯利亚奇","zhHant":"斯利亞奇","subdivision":"BC","position":[19.1519,48.6256],"timezone":"Europe/Bratislava","wikidata":"Q258439"},
-  "trnava": {"name":"Trnava","zh":"特尔纳瓦","zhHant":"特爾納瓦","subdivision":"TA","position":[17.6,48.3666],"timezone":"Europe/Bratislava","population":70000,"wikidata":"Q26175"},
-  "zilina": {"name":"Žilina","zh":"日利纳","zhHant":"日利納","subdivision":"ZI","position":[18.7494,49.2198],"timezone":"Europe/Bratislava","population":88000,"wikidata":"Q25797"},
-  "zvolen": {"name":"Zvolen","zh":"兹沃伦","zhHant":"茲沃倫","subdivision":"BC","position":[19.1332,48.5837],"timezone":"Europe/Bratislava","population":45000,"wikidata":"Q11874"}
+  "banska-bystrica": {"names":{"en":"Banská Bystrica","zh-Hans":"班斯卡-比斯特里察","zh-Hant":"班斯卡-比斯特里察"},"subdivision":"BC","position":[19.15,48.7333],"timezone":"Europe/Bratislava","population":82000,"wikidata":"Q144983"},
+  "bratislava": {"names":{"en":"Bratislava","zh-Hans":"布拉迪斯拉发","zh-Hant":"布拉迪斯拉發"},"subdivision":"BL","position":[17.117,48.15],"timezone":"Europe/Bratislava","population":420000,"wikidata":"Q1780"},
+  "kosice": {"names":{"en":"Košice","zh-Hans":"科希策","zh-Hant":"科希策"},"subdivision":"KI","position":[21.25,48.7304],"timezone":"Europe/Bratislava","population":240000,"wikidata":"Q25409"},
+  "poprad": {"names":{"en":"Poprad","zh-Hans":"波普拉德","zh-Hant":"波普拉德"},"subdivision":"PV","position":[20.3,49.05],"timezone":"Europe/Bratislava","wikidata":"Q26393"},
+  "presov": {"names":{"en":"Prešov","zh-Hans":"普雷绍夫","zh-Hant":"普雷紹夫"},"subdivision":"PV","position":[21.2394,48.9997],"timezone":"Europe/Bratislava","population":95000,"wikidata":"Q26119"},
+  "sliac": {"names":{"en":"Sliač","zh-Hans":"斯利亚奇","zh-Hant":"斯利亞奇"},"subdivision":"BC","position":[19.1519,48.6256],"timezone":"Europe/Bratislava","wikidata":"Q258439"},
+  "trnava": {"names":{"en":"Trnava","zh-Hans":"特尔纳瓦","zh-Hant":"特爾納瓦"},"subdivision":"TA","position":[17.6,48.3666],"timezone":"Europe/Bratislava","population":70000,"wikidata":"Q26175"},
+  "zilina": {"names":{"en":"Žilina","zh-Hans":"日利纳","zh-Hant":"日利納"},"subdivision":"ZI","position":[18.7494,49.2198],"timezone":"Europe/Bratislava","population":88000,"wikidata":"Q25797"},
+  "zvolen": {"names":{"en":"Zvolen","zh-Hans":"兹沃伦","zh-Hant":"茲沃倫"},"subdivision":"BC","position":[19.1332,48.5837],"timezone":"Europe/Bratislava","population":45000,"wikidata":"Q11874"}
 }

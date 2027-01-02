@@ -1,7 +1,9 @@
 {
-  "name": "Croatia Airlines",
-  "zh": "克罗地亚航空",
-  "zhHant": "克羅地亞航空",
+  "names": {
+    "en": "Croatia Airlines",
+    "zh-Hans": "克罗地亚航空",
+    "zh-Hant": "克羅地亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "克罗地亚的航空公司",

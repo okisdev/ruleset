@@ -1,7 +1,9 @@
 {
-  "name": "WWF",
-  "zh": "世界自然基金会",
-  "zhHant": "世界自然基金會",
+  "names": {
+    "en": "WWF",
+    "zh-Hans": "世界自然基金会",
+    "zh-Hant": "世界自然基金會"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "环保",

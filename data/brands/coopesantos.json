@@ -1,7 +1,7 @@
 {
-  "name": "Coopesantos",
-  "zh": "Coopesantos",
-  "zhHant": "Coopesantos",
+  "names": {
+    "en": "Coopesantos"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "哥斯达黎加的能源公司，兼营宽带",

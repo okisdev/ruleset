@@ -1,7 +1,9 @@
 {
-  "name": "GoMo Switzerland",
-  "zh": "GoMo 瑞士",
-  "zhHant": "GoMo 瑞士",
+  "names": {
+    "en": "GoMo Switzerland",
+    "zh-Hans": "GoMo 瑞士",
+    "zh-Hant": "GoMo 瑞士"
+  },
   "owner": "salt-mobile",
   "category": "lifestyle",
   "type": "telecom",

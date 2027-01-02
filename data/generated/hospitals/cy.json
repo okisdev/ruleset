@@ -1,6 +1,6 @@
 {
-  "0032cnc36": {"name":"Paphos General Hospital","place":"Paphos","position":[32.446,34.7889],"established":1992,"links":4},
-  "00v7z6m55": {"name":"Limassol General Hospital","place":"Limassol","position":[32.9836,34.7071],"domains":["moh.gov.cy"],"url":"https://www.moh.gov.cy/moh/llgh/llgh.nsf/index_en/index_en?OpenDocument","established":1993,"links":1},
-  "03rhsnv81": {"name":"Hippocrateon Private Hospital","place":"Nicosia","position":[33.3294,35.1658],"domains":["hippocrateon.com"],"url":"https://www.hippocrateon.com/","established":1987,"links":0},
-  "05echw708": {"name":"Archbishop Makarios III Hospital","place":"Nicosia","position":[33.3642,35.1753],"near":true,"domains":["moh.gov.cy"],"url":"https://www.moh.gov.cy/MOH/amh/amh.nsf/index_gr/index_gr?opendocument","established":1984,"links":0}
+  "0032cnc36": {"names":{"en":"Paphos General Hospital"},"place":"Paphos","position":[32.446,34.7889],"established":1992,"links":4},
+  "00v7z6m55": {"names":{"en":"Limassol General Hospital"},"place":"Limassol","position":[32.9836,34.7071],"domains":["moh.gov.cy"],"url":"https://www.moh.gov.cy/moh/llgh/llgh.nsf/index_en/index_en?OpenDocument","established":1993,"links":1},
+  "03rhsnv81": {"names":{"en":"Hippocrateon Private Hospital"},"place":"Nicosia","position":[33.3294,35.1658],"domains":["hippocrateon.com"],"url":"https://www.hippocrateon.com/","established":1987,"links":0},
+  "05echw708": {"names":{"en":"Archbishop Makarios III Hospital"},"place":"Nicosia","position":[33.3642,35.1753],"near":true,"domains":["moh.gov.cy"],"url":"https://www.moh.gov.cy/MOH/amh/amh.nsf/index_gr/index_gr?opendocument","established":1984,"links":0}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "Mobal",
-  "zh": "Mobal",
-  "zhHant": "Mobal",
+  "names": {
+    "en": "Mobal"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

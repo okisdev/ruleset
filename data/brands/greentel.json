@@ -1,7 +1,7 @@
 {
-  "name": "Greentel",
-  "zh": "Greentel",
-  "zhHant": "Greentel",
+  "names": {
+    "en": "Greentel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的虚拟运营商",

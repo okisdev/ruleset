@@ -1,7 +1,7 @@
 {
-  "name": "yooopi!",
-  "zh": "yooopi!",
-  "zhHant": "yooopi!",
+  "names": {
+    "en": "yooopi!"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "奥地利的虚拟运营商",

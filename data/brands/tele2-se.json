@@ -1,7 +1,9 @@
 {
-  "name": "Tele2 Sweden",
-  "zh": "Tele2 瑞典",
-  "zhHant": "Tele2 瑞典",
+  "names": {
+    "en": "Tele2 Sweden",
+    "zh-Hans": "Tele2 瑞典",
+    "zh-Hant": "Tele2 瑞典"
+  },
   "owner": "tele2-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Banco Nacional Ultramarino",
-  "zh": "大西洋银行",
-  "zhHant": "大西洋銀行",
+  "names": {
+    "en": "Banco Nacional Ultramarino",
+    "zh-Hans": "大西洋银行",
+    "zh-Hant": "大西洋銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "澳门的银行",

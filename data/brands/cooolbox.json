@@ -1,7 +1,7 @@
 {
-  "name": "Cooolbox",
-  "zh": "Cooolbox",
-  "zhHant": "Cooolbox",
+  "names": {
+    "en": "Cooolbox"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "保加利亚的宽带",

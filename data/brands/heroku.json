@@ -1,7 +1,7 @@
 {
-  "name": "Heroku",
-  "zh": "Heroku",
-  "zhHant": "Heroku",
+  "names": {
+    "en": "Heroku"
+  },
   "category": "cloud",
   "type": "software",
   "about": "应用托管",

@@ -1,7 +1,7 @@
 {
-  "name": "MTN Côte d'Ivoire",
-  "zh": "MTN Côte d'Ivoire",
-  "zhHant": "MTN Côte d'Ivoire",
+  "names": {
+    "en": "MTN Côte d'Ivoire"
+  },
   "owner": "mtn-group",
   "category": "lifestyle",
   "type": "telecom",

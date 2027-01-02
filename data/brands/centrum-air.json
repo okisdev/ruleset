@@ -1,7 +1,7 @@
 {
-  "name": "Centrum Air",
-  "zh": "Centrum Air",
-  "zhHant": "Centrum Air",
+  "names": {
+    "en": "Centrum Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌兹别克斯坦的航空公司",

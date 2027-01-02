@@ -1,7 +1,9 @@
 {
-  "name": "Wancom Pakistan",
-  "zh": "Wancom 巴基斯坦",
-  "zhHant": "Wancom 巴基斯坦",
+  "names": {
+    "en": "Wancom Pakistan",
+    "zh-Hans": "Wancom 巴基斯坦",
+    "zh-Hant": "Wancom 巴基斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "WWZ",
-  "zh": "WWZ",
-  "zhHant": "WWZ",
+  "names": {
+    "en": "WWZ"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

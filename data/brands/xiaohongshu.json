@@ -1,7 +1,9 @@
 {
-  "name": "Xiaohongshu",
-  "zh": "小红书",
-  "zhHant": "小紅書",
+  "names": {
+    "en": "Xiaohongshu",
+    "zh-Hans": "小红书",
+    "zh-Hant": "小紅書"
+  },
   "owner": "xiaohongshu",
   "category": "social",
   "type": "online-shopping",

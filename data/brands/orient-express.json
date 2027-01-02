@@ -1,7 +1,9 @@
 {
-  "name": "Orient Express",
-  "zh": "东方快车酒店",
-  "zhHant": "東方快車酒店",
+  "names": {
+    "en": "Orient Express",
+    "zh-Hans": "东方快车酒店",
+    "zh-Hant": "東方快車酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

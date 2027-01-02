@@ -1,7 +1,9 @@
 {
-  "name": "Walmart",
-  "zh": "沃尔玛",
-  "zhHant": "沃爾瑪",
+  "names": {
+    "en": "Walmart",
+    "zh-Hans": "沃尔玛",
+    "zh-Hant": "沃爾瑪"
+  },
   "owner": "walmart",
   "category": "shopping",
   "type": "supermarket",

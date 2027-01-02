@@ -1,7 +1,9 @@
 {
-  "name": "Generali",
-  "zh": "忠意保险",
-  "zhHant": "忠意保險",
+  "names": {
+    "en": "Generali",
+    "zh-Hans": "忠意保险",
+    "zh-Hant": "忠意保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险",

@@ -1,7 +1,7 @@
 {
-  "name": "Air Mediterranean",
-  "zh": "Air Mediterranean",
-  "zhHant": "Air Mediterranean",
+  "names": {
+    "en": "Air Mediterranean"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "希腊的航空公司",

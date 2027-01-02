@@ -1,7 +1,7 @@
 {
-  "name": "CU",
-  "zh": "CU",
-  "zhHant": "CU",
+  "names": {
+    "en": "CU"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "韩国连锁便利店",

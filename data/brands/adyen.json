@@ -1,7 +1,7 @@
 {
-  "name": "Adyen",
-  "zh": "Adyen",
-  "zhHant": "Adyen",
+  "names": {
+    "en": "Adyen"
+  },
   "category": "finance",
   "type": "payment",
   "about": "收单",

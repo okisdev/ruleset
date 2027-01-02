@@ -1,7 +1,7 @@
 {
-  "name": "Nationwide",
-  "zh": "Nationwide",
-  "zhHant": "Nationwide",
+  "names": {
+    "en": "Nationwide"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的车险",

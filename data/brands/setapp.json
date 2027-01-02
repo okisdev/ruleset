@@ -1,7 +1,7 @@
 {
-  "name": "Setapp",
-  "zh": "Setapp",
-  "zhHant": "Setapp",
+  "names": {
+    "en": "Setapp"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

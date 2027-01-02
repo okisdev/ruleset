@@ -1,7 +1,7 @@
 {
-  "name": "NetSpeed",
-  "zh": "NetSpeed",
-  "zhHant": "NetSpeed",
+  "names": {
+    "en": "NetSpeed"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

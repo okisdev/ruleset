@@ -1,7 +1,9 @@
 {
-  "name": "The Ritz-Carlton",
-  "zh": "丽思卡尔顿酒店",
-  "zhHant": "麗思卡爾頓酒店",
+  "names": {
+    "en": "The Ritz-Carlton",
+    "zh-Hans": "丽思卡尔顿酒店",
+    "zh-Hant": "麗思卡爾頓酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

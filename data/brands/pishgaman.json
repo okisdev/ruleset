@@ -1,7 +1,7 @@
 {
-  "name": "Pishgaman",
-  "zh": "Pishgaman",
-  "zhHant": "Pishgaman",
+  "names": {
+    "en": "Pishgaman"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的宽带",

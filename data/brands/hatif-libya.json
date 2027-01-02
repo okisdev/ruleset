@@ -1,7 +1,9 @@
 {
-  "name": "Hatif Libya",
-  "zh": "Hatif 利比亚",
-  "zhHant": "Hatif 利比亞",
+  "names": {
+    "en": "Hatif Libya",
+    "zh-Hans": "Hatif 利比亚",
+    "zh-Hant": "Hatif 利比亞"
+  },
   "owner": "lptic",
   "category": "lifestyle",
   "type": "telecom",

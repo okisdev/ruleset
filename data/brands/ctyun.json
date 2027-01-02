@@ -1,7 +1,9 @@
 {
-  "name": "China Telecom Cloud",
-  "zh": "天翼云",
-  "zhHant": "天翼雲",
+  "names": {
+    "en": "China Telecom Cloud",
+    "zh-Hans": "天翼云",
+    "zh-Hant": "天翼雲"
+  },
   "category": "cloud",
   "type": "software",
   "domains": [

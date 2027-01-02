@@ -1,7 +1,9 @@
 {
-  "name": "Supermonkey",
-  "zh": "超级猩猩",
-  "zhHant": "超級猩猩",
+  "names": {
+    "en": "Supermonkey",
+    "zh-Hans": "超级猩猩",
+    "zh-Hant": "超級猩猩"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "按次付费的健身房",

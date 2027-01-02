@@ -1,7 +1,9 @@
 {
-  "name": "Kinokuniya",
-  "zh": "纪伊国屋书店",
-  "zhHant": "紀伊國屋書店",
+  "names": {
+    "en": "Kinokuniya",
+    "zh-Hans": "纪伊国屋书店",
+    "zh-Hant": "紀伊國屋書店"
+  },
   "category": "shopping",
   "type": "books",
   "about": "书店",

@@ -1,7 +1,9 @@
 {
-  "name": "Banu",
-  "zh": "巴奴毛肚火锅",
-  "zhHant": "巴奴毛肚火鍋",
+  "names": {
+    "en": "Banu",
+    "zh-Hans": "巴奴毛肚火锅",
+    "zh-Hant": "巴奴毛肚火鍋"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "火锅",

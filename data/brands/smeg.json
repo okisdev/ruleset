@@ -1,7 +1,9 @@
 {
-  "name": "Smeg",
-  "zh": "斯麦格",
-  "zhHant": "斯麥格",
+  "names": {
+    "en": "Smeg",
+    "zh-Hans": "斯麦格",
+    "zh-Hant": "斯麥格"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "意大利的厨电",

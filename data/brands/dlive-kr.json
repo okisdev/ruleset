@@ -1,7 +1,7 @@
 {
-  "name": "D'LIVE",
-  "zh": "D'LIVE",
-  "zhHant": "D'LIVE",
+  "names": {
+    "en": "D'LIVE"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "韩国的宽带",

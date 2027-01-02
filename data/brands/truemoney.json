@@ -1,7 +1,7 @@
 {
-  "name": "TrueMoney",
-  "zh": "TrueMoney",
-  "zhHant": "TrueMoney",
+  "names": {
+    "en": "TrueMoney"
+  },
   "category": "finance",
   "type": "payment",
   "about": "泰国的支付",

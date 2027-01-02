@@ -1,7 +1,9 @@
 {
-  "name": "CLP Power",
-  "zh": "中电",
-  "zhHant": "中電",
+  "names": {
+    "en": "CLP Power",
+    "zh-Hans": "中电",
+    "zh-Hant": "中電"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "香港的电力公司",

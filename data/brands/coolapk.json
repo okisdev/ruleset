@@ -1,7 +1,9 @@
 {
-  "name": "Coolapk",
-  "zh": "酷安",
-  "zhHant": "酷安",
+  "names": {
+    "en": "Coolapk",
+    "zh-Hans": "酷安",
+    "zh-Hant": "酷安"
+  },
   "category": "social",
   "type": "social",
   "domains": [

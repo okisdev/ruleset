@@ -1,7 +1,9 @@
 {
-  "name": "LinkedIn",
-  "zh": "领英",
-  "zhHant": "領英",
+  "names": {
+    "en": "LinkedIn",
+    "zh-Hans": "领英",
+    "zh-Hant": "領英"
+  },
   "owner": "microsoft",
   "category": "social",
   "type": "social",

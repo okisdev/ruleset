@@ -1,7 +1,7 @@
 {
-  "name": "Lintas Jaringan Nusantara",
-  "zh": "Lintas Jaringan Nusantara",
-  "zhHant": "Lintas Jaringan Nusantara",
+  "names": {
+    "en": "Lintas Jaringan Nusantara"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

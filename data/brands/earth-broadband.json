@@ -1,7 +1,7 @@
 {
-  "name": "Earth Broadband",
-  "zh": "Earth Broadband",
-  "zhHant": "Earth Broadband",
+  "names": {
+    "en": "Earth Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Xiaocaiyuan",
-  "zh": "小菜园",
-  "zhHant": "小菜園",
+  "names": {
+    "en": "Xiaocaiyuan",
+    "zh-Hans": "小菜园",
+    "zh-Hant": "小菜園"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "安徽菜",

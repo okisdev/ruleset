@@ -1,7 +1,7 @@
 {
-  "name": "Bonchon",
-  "zh": "Bonchon",
-  "zhHant": "Bonchon",
+  "names": {
+    "en": "Bonchon"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "韩式炸鸡",

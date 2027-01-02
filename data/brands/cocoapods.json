@@ -1,7 +1,7 @@
 {
-  "name": "CocoaPods",
-  "zh": "CocoaPods",
-  "zhHant": "CocoaPods",
+  "names": {
+    "en": "CocoaPods"
+  },
   "category": "developer",
   "type": "software",
   "about": "软件源",

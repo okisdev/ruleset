@@ -1,7 +1,7 @@
 {
-  "name": "CEMO",
-  "zh": "CEMO",
-  "zhHant": "CEMO",
+  "names": {
+    "en": "CEMO"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

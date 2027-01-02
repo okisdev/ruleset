@@ -1,7 +1,9 @@
 {
-  "name": "Quanjude",
-  "zh": "全聚德",
-  "zhHant": "全聚德",
+  "names": {
+    "en": "Quanjude",
+    "zh-Hans": "全聚德",
+    "zh-Hant": "全聚德"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "烤鸭",

@@ -1,7 +1,7 @@
 {
-  "name": "Viberlink",
-  "zh": "Viberlink",
-  "zhHant": "Viberlink",
+  "names": {
+    "en": "Viberlink"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

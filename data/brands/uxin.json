@@ -1,7 +1,9 @@
 {
-  "name": "Uxin",
-  "zh": "优信",
-  "zhHant": "優信",
+  "names": {
+    "en": "Uxin",
+    "zh-Hans": "优信",
+    "zh-Hant": "優信"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "汽车交易",

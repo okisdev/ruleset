@@ -1,7 +1,9 @@
 {
-  "name": "Ba He Li",
-  "zh": "八合里牛肉火锅",
-  "zhHant": "八合裏牛肉火鍋",
+  "names": {
+    "en": "Ba He Li",
+    "zh-Hans": "八合里牛肉火锅",
+    "zh-Hant": "八合裏牛肉火鍋"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "潮汕牛肉火锅",

@@ -1,7 +1,7 @@
 {
-  "name": "agnès b.",
-  "zh": "agnès b.",
-  "zhHant": "agnès b.",
+  "names": {
+    "en": "agnès b."
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

@@ -1,7 +1,9 @@
 {
-  "name": "Qoo10",
-  "zh": "趣天",
-  "zhHant": "趣天",
+  "names": {
+    "en": "Qoo10",
+    "zh-Hans": "趣天",
+    "zh-Hant": "趣天"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "跨境网购",

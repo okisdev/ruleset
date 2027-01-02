@@ -1,7 +1,9 @@
 {
-  "name": "Xueqiu",
-  "zh": "雪球",
-  "zhHant": "雪球",
+  "names": {
+    "en": "Xueqiu",
+    "zh-Hans": "雪球",
+    "zh-Hant": "雪球"
+  },
   "category": "finance",
   "type": "broker",
   "about": "投资社区",

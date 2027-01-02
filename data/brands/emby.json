@@ -1,7 +1,7 @@
 {
-  "name": "Emby",
-  "zh": "Emby",
-  "zhHant": "Emby",
+  "names": {
+    "en": "Emby"
+  },
   "category": "video",
   "type": "streaming",
   "domains": [

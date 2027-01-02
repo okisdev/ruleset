@@ -1,7 +1,9 @@
 {
-  "name": "Telecel Guinea-Bissau",
-  "zh": "Telecel 几内亚比绍",
-  "zhHant": "Telecel 幾內亞比紹",
+  "names": {
+    "en": "Telecel Guinea-Bissau",
+    "zh-Hans": "Telecel 几内亚比绍",
+    "zh-Hant": "Telecel 幾內亞比紹"
+  },
   "owner": "telecel-group",
   "category": "lifestyle",
   "type": "telecom",

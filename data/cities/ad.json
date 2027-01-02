@@ -1,3 +1,3 @@
 {
-  "andorra": {"name":"Andorra","zh":"安道尔城","zhHant":"老安道爾","subdivision":"07","position":[1.5165,42.5],"timezone":"Europe/Andorra","population":54000,"wikidata":"Q1863"}
+  "andorra": {"names":{"en":"Andorra","zh-Hans":"安道尔城","zh-Hant":"老安道爾"},"subdivision":"07","position":[1.5165,42.5],"timezone":"Europe/Andorra","population":54000,"wikidata":"Q1863"}
 }

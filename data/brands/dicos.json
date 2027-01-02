@@ -1,7 +1,9 @@
 {
-  "name": "Dicos",
-  "zh": "德克士",
-  "zhHant": "德克士",
+  "names": {
+    "en": "Dicos",
+    "zh-Hans": "德克士",
+    "zh-Hant": "德克士"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "炸鸡",

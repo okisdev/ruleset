@@ -1,7 +1,7 @@
 {
-  "name": "1NCE",
-  "zh": "1NCE",
-  "zhHant": "1NCE",
+  "names": {
+    "en": "1NCE"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

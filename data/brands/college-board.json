@@ -1,7 +1,9 @@
 {
-  "name": "College Board",
-  "zh": "美国大学理事会",
-  "zhHant": "美國大學理事會",
+  "names": {
+    "en": "College Board",
+    "zh-Hans": "美国大学理事会",
+    "zh-Hant": "美國大學理事會"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "SAT 和 AP 考试",

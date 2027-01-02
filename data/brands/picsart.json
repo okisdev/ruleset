@@ -1,7 +1,9 @@
 {
-  "name": "Picsart",
-  "zh": "美易",
-  "zhHant": "美易",
+  "names": {
+    "en": "Picsart",
+    "zh-Hans": "美易",
+    "zh-Hant": "美易"
+  },
   "category": "productivity",
   "type": "software",
   "about": "修图",

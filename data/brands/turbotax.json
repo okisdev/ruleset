@@ -1,7 +1,7 @@
 {
-  "name": "TurboTax",
-  "zh": "TurboTax",
-  "zhHant": "TurboTax",
+  "names": {
+    "en": "TurboTax"
+  },
   "owner": "intuit",
   "category": "finance",
   "type": "professional-service",

@@ -1,7 +1,9 @@
 {
-  "name": "Itamae Sushi",
-  "zh": "板前寿司",
-  "zhHant": "板前壽司",
+  "names": {
+    "en": "Itamae Sushi",
+    "zh-Hans": "板前寿司",
+    "zh-Hant": "板前壽司"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "香港的寿司",

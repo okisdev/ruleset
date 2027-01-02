@@ -1,7 +1,9 @@
 {
-  "name": "CEM",
-  "zh": "澳门电力",
-  "zhHant": "澳門電力",
+  "names": {
+    "en": "CEM",
+    "zh-Hans": "澳门电力",
+    "zh-Hant": "澳門電力"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "澳门的电力",

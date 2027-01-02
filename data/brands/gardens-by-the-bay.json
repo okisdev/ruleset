@@ -1,7 +1,9 @@
 {
-  "name": "Gardens by the Bay",
-  "zh": "滨海湾花园",
-  "zhHant": "濱海灣花園",
+  "names": {
+    "en": "Gardens by the Bay",
+    "zh-Hans": "滨海湾花园",
+    "zh-Hant": "濱海灣花園"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "新加坡的花园",

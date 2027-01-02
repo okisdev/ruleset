@@ -1,7 +1,7 @@
 {
-  "name": "VistaPrint",
-  "zh": "VistaPrint",
-  "zhHant": "VistaPrint",
+  "names": {
+    "en": "VistaPrint"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "名片印刷",

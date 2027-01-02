@@ -1,7 +1,7 @@
 {
-  "name": "OneCall",
-  "zh": "OneCall",
-  "zhHant": "OneCall",
+  "names": {
+    "en": "OneCall"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Go City",
-  "zh": "Go City",
-  "zhHant": "Go City",
+  "names": {
+    "en": "Go City"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "景点通票",

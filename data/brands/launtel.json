@@ -1,7 +1,7 @@
 {
-  "name": "Launtel",
-  "zh": "Launtel",
-  "zhHant": "Launtel",
+  "names": {
+    "en": "Launtel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Vultr",
-  "zh": "Vultr",
-  "zhHant": "Vultr",
+  "names": {
+    "en": "Vultr"
+  },
   "category": "cloud",
   "type": "software",
   "about": "云服务器",

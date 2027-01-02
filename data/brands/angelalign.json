@@ -1,7 +1,9 @@
 {
-  "name": "Angelalign",
-  "zh": "时代天使",
-  "zhHant": "時代天使",
+  "names": {
+    "en": "Angelalign",
+    "zh-Hans": "时代天使",
+    "zh-Hant": "時代天使"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "牙齿矫正",

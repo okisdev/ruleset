@@ -1,7 +1,7 @@
 {
-  "name": "Regional Air Services",
-  "zh": "Regional Air Services",
-  "zhHant": "Regional Air Services",
+  "names": {
+    "en": "Regional Air Services"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "坦桑尼亚的航空公司",

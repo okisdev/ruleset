@@ -1,7 +1,9 @@
 {
-  "name": "Master Gao",
-  "zh": "高大师",
-  "zhHant": "高大師",
+  "names": {
+    "en": "Master Gao",
+    "zh-Hans": "高大师",
+    "zh-Hant": "高大師"
+  },
   "category": "lifestyle",
   "type": "bar",
   "about": "酒吧",

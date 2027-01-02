@@ -1,7 +1,9 @@
 {
-  "name": "Globetel Finland",
-  "zh": "Globetel 芬兰",
-  "zhHant": "Globetel 芬蘭",
+  "names": {
+    "en": "Globetel Finland",
+    "zh-Hans": "Globetel 芬兰",
+    "zh-Hant": "Globetel 芬蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "芬兰的虚拟运营商",

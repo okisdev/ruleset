@@ -1,7 +1,7 @@
 {
-  "name": "nju mobile",
-  "zh": "nju mobile",
-  "zhHant": "nju mobile",
+  "names": {
+    "en": "nju mobile"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

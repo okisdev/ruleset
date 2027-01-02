@@ -1,7 +1,9 @@
 {
-  "name": "Segway-Ninebot",
-  "zh": "九号",
-  "zhHant": "九號",
+  "names": {
+    "en": "Segway-Ninebot",
+    "zh-Hans": "九号",
+    "zh-Hant": "九號"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "电动车与滑板车",

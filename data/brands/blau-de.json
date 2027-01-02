@@ -1,7 +1,7 @@
 {
-  "name": "Blau",
-  "zh": "Blau",
-  "zhHant": "Blau",
+  "names": {
+    "en": "Blau"
+  },
   "owner": "telefonica",
   "category": "lifestyle",
   "type": "telecom",

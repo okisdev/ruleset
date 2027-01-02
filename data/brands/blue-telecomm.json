@@ -1,7 +1,7 @@
 {
-  "name": "Blue Telecomm",
-  "zh": "Blue Telecomm",
-  "zhHant": "Blue Telecomm",
+  "names": {
+    "en": "Blue Telecomm"
+  },
   "owner": "grupo-televisa",
   "category": "lifestyle",
   "type": "telecom",

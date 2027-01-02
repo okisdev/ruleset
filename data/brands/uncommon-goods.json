@@ -1,7 +1,7 @@
 {
-  "name": "Uncommon Goods",
-  "zh": "Uncommon Goods",
-  "zhHant": "Uncommon Goods",
+  "names": {
+    "en": "Uncommon Goods"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "美国的礼品",

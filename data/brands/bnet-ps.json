@@ -1,7 +1,9 @@
 {
-  "name": "Bnet Palestine",
-  "zh": "Bnet 巴勒斯坦",
-  "zhHant": "Bnet 巴勒斯坦",
+  "names": {
+    "en": "Bnet Palestine",
+    "zh-Hans": "Bnet 巴勒斯坦",
+    "zh-Hant": "Bnet 巴勒斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴勒斯坦的宽带",

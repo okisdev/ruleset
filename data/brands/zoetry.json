@@ -1,7 +1,7 @@
 {
-  "name": "Zoëtry",
-  "zh": "Zoëtry",
-  "zhHant": "Zoëtry",
+  "names": {
+    "en": "Zoëtry"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

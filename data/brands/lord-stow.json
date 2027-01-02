@@ -1,7 +1,9 @@
 {
-  "name": "Lord Stow's Bakery",
-  "zh": "安德鲁饼店",
-  "zhHant": "安德魯餅店",
+  "names": {
+    "en": "Lord Stow's Bakery",
+    "zh-Hans": "安德鲁饼店",
+    "zh-Hant": "安德魯餅店"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "澳门的葡式蛋挞",

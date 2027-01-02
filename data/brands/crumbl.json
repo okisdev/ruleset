@@ -1,7 +1,7 @@
 {
-  "name": "Crumbl",
-  "zh": "Crumbl",
-  "zhHant": "Crumbl",
+  "names": {
+    "en": "Crumbl"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "美国的曲奇",

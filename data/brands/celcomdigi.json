@@ -1,7 +1,7 @@
 {
-  "name": "CelcomDigi",
-  "zh": "CelcomDigi",
-  "zhHant": "CelcomDigi",
+  "names": {
+    "en": "CelcomDigi"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的运营商",

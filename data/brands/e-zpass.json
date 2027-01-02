@@ -1,7 +1,7 @@
 {
-  "name": "E-ZPass",
-  "zh": "E-ZPass",
-  "zhHant": "E-ZPass",
+  "names": {
+    "en": "E-ZPass"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "东部的公路通行费",

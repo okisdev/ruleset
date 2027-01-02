@@ -1,7 +1,9 @@
 {
-  "name": "Intime",
-  "zh": "银泰百货",
-  "zhHant": "銀泰百貨",
+  "names": {
+    "en": "Intime",
+    "zh-Hans": "银泰百货",
+    "zh-Hant": "銀泰百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "百货",

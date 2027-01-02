@@ -1,7 +1,9 @@
 {
-  "name": "Gaotu",
-  "zh": "高途",
-  "zhHant": "高途",
+  "names": {
+    "en": "Gaotu",
+    "zh-Hans": "高途",
+    "zh-Hant": "高途"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "在线课程",

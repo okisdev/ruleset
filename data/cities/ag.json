@@ -1,5 +1,5 @@
 {
-  "antigua": {"name":"Antigua","zh":"安提瓜岛","zhHant":"安提瓜島","subdivision":"04","position":[-61.8,17.085],"timezone":"America/Antigua","wikidata":"Q316390"},
-  "codrington": {"name":"Codrington","zh":"科德灵顿","zhHant":"科德靈頓","position":[-61.8333,17.6333],"timezone":"America/Antigua","wikidata":"Q1024679"},
-  "saint-johns": {"name":"Saint John's","zh":"圣约翰","zhHant":"聖約翰","subdivision":"04","position":[-61.85,17.118],"timezone":"America/Antigua","population":35000,"wikidata":"Q36262"}
+  "antigua": {"names":{"en":"Antigua","zh-Hans":"安提瓜岛","zh-Hant":"安提瓜島"},"subdivision":"04","position":[-61.8,17.085],"timezone":"America/Antigua","wikidata":"Q316390"},
+  "codrington": {"names":{"en":"Codrington","zh-Hans":"科德灵顿","zh-Hant":"科德靈頓"},"position":[-61.8333,17.6333],"timezone":"America/Antigua","wikidata":"Q1024679"},
+  "saint-johns": {"names":{"en":"Saint John's","zh-Hans":"圣约翰","zh-Hant":"聖約翰"},"subdivision":"04","position":[-61.85,17.118],"timezone":"America/Antigua","population":35000,"wikidata":"Q36262"}
 }

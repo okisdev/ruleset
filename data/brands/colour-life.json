@@ -1,7 +1,9 @@
 {
-  "name": "Colour Life",
-  "zh": "彩生活",
-  "zhHant": "彩生活",
+  "names": {
+    "en": "Colour Life",
+    "zh-Hans": "彩生活",
+    "zh-Hant": "彩生活"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业服务",

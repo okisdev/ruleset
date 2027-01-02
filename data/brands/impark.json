@@ -1,7 +1,7 @@
 {
-  "name": "Impark",
-  "zh": "Impark",
-  "zhHant": "Impark",
+  "names": {
+    "en": "Impark"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "北美的停车场",

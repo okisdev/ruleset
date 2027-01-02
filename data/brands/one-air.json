@@ -1,7 +1,7 @@
 {
-  "name": "One Air",
-  "zh": "One Air",
-  "zhHant": "One Air",
+  "names": {
+    "en": "One Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "英国的货运航空公司"

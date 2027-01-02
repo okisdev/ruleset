@@ -1,7 +1,9 @@
 {
-  "name": "Changyu",
-  "zh": "张裕",
-  "zhHant": "張裕",
+  "names": {
+    "en": "Changyu",
+    "zh-Hans": "张裕",
+    "zh-Hant": "張裕"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "葡萄酒",

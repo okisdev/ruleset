@@ -1,7 +1,9 @@
 {
-  "name": "Tosa Kuroshio Railway",
-  "zh": "土佐黑潮铁道",
-  "zhHant": "土佐黑潮鐵道",
+  "names": {
+    "en": "Tosa Kuroshio Railway",
+    "zh-Hans": "土佐黑潮铁道",
+    "zh-Hant": "土佐黑潮鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

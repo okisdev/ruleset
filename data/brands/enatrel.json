@@ -1,7 +1,7 @@
 {
-  "name": "Enatrel",
-  "zh": "Enatrel",
-  "zhHant": "Enatrel",
+  "names": {
+    "en": "Enatrel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼加拉瓜的宽带",

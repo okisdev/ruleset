@@ -1,7 +1,7 @@
 {
-  "name": "Orange Côte d'Ivoire",
-  "zh": "Orange Côte d'Ivoire",
-  "zhHant": "Orange Côte d'Ivoire",
+  "names": {
+    "en": "Orange Côte d'Ivoire"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

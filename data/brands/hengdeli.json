@@ -1,7 +1,9 @@
 {
-  "name": "Hengdeli",
-  "zh": "亨得利",
-  "zhHant": "亨得利",
+  "names": {
+    "en": "Hengdeli",
+    "zh-Hans": "亨得利",
+    "zh-Hant": "亨得利"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "钟表店",

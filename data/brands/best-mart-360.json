@@ -1,7 +1,9 @@
 {
-  "name": "Best Mart 360",
-  "zh": "优品 360",
-  "zhHant": "優品 360",
+  "names": {
+    "en": "Best Mart 360",
+    "zh-Hans": "优品 360",
+    "zh-Hant": "優品 360"
+  },
   "category": "shopping",
   "type": "bakery",
   "about": "香港的零食店",

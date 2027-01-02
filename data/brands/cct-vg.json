@@ -1,7 +1,7 @@
 {
-  "name": "CCT",
-  "zh": "CCT",
-  "zhHant": "CCT",
+  "names": {
+    "en": "CCT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英属维尔京群岛的运营商",

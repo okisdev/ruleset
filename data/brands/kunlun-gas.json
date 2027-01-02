@@ -1,7 +1,9 @@
 {
-  "name": "Kunlun Energy",
-  "zh": "昆仑燃气",
-  "zhHant": "崑崙燃氣",
+  "names": {
+    "en": "Kunlun Energy",
+    "zh-Hans": "昆仑燃气",
+    "zh-Hant": "崑崙燃氣"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "燃气",

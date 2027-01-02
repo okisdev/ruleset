@@ -1,7 +1,7 @@
 {
-  "name": "TickPick",
-  "zh": "TickPick",
-  "zhHant": "TickPick",
+  "names": {
+    "en": "TickPick"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "二手票",

@@ -1,7 +1,7 @@
 {
-  "name": "Canadian North",
-  "zh": "Canadian North",
-  "zhHant": "Canadian North",
+  "names": {
+    "en": "Canadian North"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

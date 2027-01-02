@@ -1,7 +1,7 @@
 {
-  "name": "Superdrug",
-  "zh": "Superdrug",
-  "zhHant": "Superdrug",
+  "names": {
+    "en": "Superdrug"
+  },
   "owner": "as-watson",
   "category": "shopping",
   "type": "health-beauty",

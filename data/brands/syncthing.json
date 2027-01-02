@@ -1,7 +1,7 @@
 {
-  "name": "Syncthing",
-  "zh": "Syncthing",
-  "zhHant": "Syncthing",
+  "names": {
+    "en": "Syncthing"
+  },
   "category": "storage",
   "type": "software",
   "about": "文件同步",

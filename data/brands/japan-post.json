@@ -1,7 +1,9 @@
 {
-  "name": "Japan Post",
-  "zh": "日本邮政",
-  "zhHant": "日本郵政",
+  "names": {
+    "en": "Japan Post",
+    "zh-Hans": "日本邮政",
+    "zh-Hant": "日本郵政"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "日本的邮政",

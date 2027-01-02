@@ -1,7 +1,9 @@
 {
-  "name": "Telenor Pakistan",
-  "zh": "Telenor 巴基斯坦",
-  "zhHant": "Telenor 巴基斯坦",
+  "names": {
+    "en": "Telenor Pakistan",
+    "zh-Hans": "Telenor 巴基斯坦",
+    "zh-Hant": "Telenor 巴基斯坦"
+  },
   "owner": "ptcl-group",
   "category": "lifestyle",
   "type": "telecom",

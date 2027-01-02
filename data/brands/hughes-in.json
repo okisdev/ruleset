@@ -1,7 +1,9 @@
 {
-  "name": "Hughes India",
-  "zh": "Hughes 印度",
-  "zhHant": "Hughes 印度",
+  "names": {
+    "en": "Hughes India",
+    "zh-Hans": "Hughes 印度",
+    "zh-Hant": "Hughes 印度"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的卫星通信",

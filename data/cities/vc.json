@@ -1,7 +1,7 @@
 {
-  "bequia": {"name":"Bequia","zh":"贝基亚岛","zhHant":"貝基亞島","subdivision":"06","position":[-61.23,13.015],"timezone":"America/St_Vincent","wikidata":"Q257857"},
-  "canouan": {"name":"Canouan","zh":"卡努安岛","zhHant":"卡諾安島","subdivision":"06","position":[-61.3333,12.7167],"timezone":"America/St_Vincent","wikidata":"Q647143"},
-  "kingstown": {"name":"Kingstown","zh":"金斯敦","zhHant":"金斯敦","subdivision":"04","position":[-61.2121,13.1483],"timezone":"America/St_Vincent","population":49000,"wikidata":"Q41474"},
-  "mustique": {"name":"Mustique","zh":"马斯蒂克岛","zhHant":"馬斯蒂克島","subdivision":"06","position":[-61.1833,12.8667],"timezone":"America/St_Vincent","wikidata":"Q607357"},
-  "union-island": {"name":"Union Island","zh":"尤宁岛","zhHant":"尤寧島","subdivision":"06","position":[-61.4333,12.6],"timezone":"America/St_Vincent","wikidata":"Q536311"}
+  "bequia": {"names":{"en":"Bequia","zh-Hans":"贝基亚岛","zh-Hant":"貝基亞島"},"subdivision":"06","position":[-61.23,13.015],"timezone":"America/St_Vincent","wikidata":"Q257857"},
+  "canouan": {"names":{"en":"Canouan","zh-Hans":"卡努安岛","zh-Hant":"卡諾安島"},"subdivision":"06","position":[-61.3333,12.7167],"timezone":"America/St_Vincent","wikidata":"Q647143"},
+  "kingstown": {"names":{"en":"Kingstown","zh-Hans":"金斯敦","zh-Hant":"金斯敦"},"subdivision":"04","position":[-61.2121,13.1483],"timezone":"America/St_Vincent","population":49000,"wikidata":"Q41474"},
+  "mustique": {"names":{"en":"Mustique","zh-Hans":"马斯蒂克岛","zh-Hant":"馬斯蒂克島"},"subdivision":"06","position":[-61.1833,12.8667],"timezone":"America/St_Vincent","wikidata":"Q607357"},
+  "union-island": {"names":{"en":"Union Island","zh-Hans":"尤宁岛","zh-Hant":"尤寧島"},"subdivision":"06","position":[-61.4333,12.6],"timezone":"America/St_Vincent","wikidata":"Q536311"}
 }

@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import { indoorPath, type WalkMode } from '../search/indoor.ts';
 import { useState } from 'react';
 import type { StationPlan } from 'atlas-pipeline/formats';
@@ -16,11 +17,11 @@ type XY = [number, number];
 const walkModes = { short: 'short', stepFree: 'avoidSteps', outsideGates: 'avoidGates' } as const;
 
 function FloorMap({ network, place, exit, plan }: Inside & { plan: StationPlan }) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const source = network.sources.find(({ id }) => id === network.layers.plans);
   const [idx, index] = useState(() => {
     const i = plan.floors.findIndex((f) =>
-      exit ? f.facilities.some((a) => a.ref === exit) : /concourse/i.test(f.name),
+      exit ? f.facilities.some((a) => a.ref === exit) : /concourse/i.test(f.names.en ?? ''),
     );
     return i < 0 ? 0 : i;
   });
@@ -41,10 +42,12 @@ function FloorMap({ network, place, exit, plan }: Inside & { plan: StationPlan }
               key,
               f,
               label:
-                fl[field] +
+                titleOf(fl, tag) +
                 ' · ' +
-                (f[field] || f.kind) +
-                (fl.facilities.filter((item) => item[field] === f[field]).length > 1 ? ' · #' + (j + 1) : ''),
+                (titleOf(f, tag) || f.kind) +
+                (fl.facilities.filter((item) => titleOf(item, tag) === titleOf(f, tag)).length > 1
+                  ? ' · #' + (j + 1)
+                  : ''),
             },
           ]
         : [];
@@ -73,7 +76,7 @@ function FloorMap({ network, place, exit, plan }: Inside & { plan: StationPlan }
   ];
   const path = (rings: XY[][]) =>
     rings.map((r) => 'M' + r.map((point) => xy(point).join(',')).join('L') + 'Z').join(' ');
-  const groups = Map.groupBy(current.facilities, (f) => f[field] || f.kind);
+  const groups = Map.groupBy(current.facilities, (f) => titleOf(f, tag) || f.kind);
   const selected = item ? groups.get(item) : current.facilities.filter((f) => exit && f.ref === exit);
   return (
     <div className="floor">
@@ -88,11 +91,11 @@ function FloorMap({ network, place, exit, plan }: Inside & { plan: StationPlan }
               focus(undefined);
             }}
           >
-            {f[field]}
+            {titleOf(f, tag)}
           </button>
         ))}
       </nav>
-      <svg className="floor-plan" role="img" aria-label={current[field]} viewBox="0 0 320 212">
+      <svg className="floor-plan" role="img" aria-label={titleOf(current, tag)} viewBox="0 0 320 212">
         <path
           d={path(current.rings)}
           fill="currentColor"
@@ -128,9 +131,9 @@ function FloorMap({ network, place, exit, plan }: Inside & { plan: StationPlan }
               cy={cy}
               r={f.ref ? 3.2 : 1.8}
               fill={f.ref ? '#008875' : f.kind === 'elevator' ? '#cb7314' : '#4582c4'}
-              onClick={() => focus(f[field] || f.kind)}
+              onClick={() => focus(titleOf(f, tag) || f.kind)}
             >
-              <title>{f[field]}</title>
+              <title>{titleOf(f, tag)}</title>
             </circle>
           );
         })}

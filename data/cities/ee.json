@@ -1,11 +1,11 @@
 {
-  "haapsalu": {"name":"Haapsalu","zh":"哈普萨卢","zhHant":"哈普薩盧","subdivision":"57","position":[23.5414,58.9431],"timezone":"Europe/Tallinn","population":12000,"wikidata":"Q191106"},
-  "kardla": {"name":"Kärdla","zh":"凯尔德拉","zhHant":"凱爾德拉","subdivision":"39","position":[22.75,58.9944],"timezone":"Europe/Tallinn","wikidata":"Q155066"},
-  "kohtla-jarve": {"name":"Kohtla-Järve","zh":"科赫特拉-耶尔韦","zhHant":"科赫特拉-耶爾韋","subdivision":"44","position":[27.2833,59.4],"timezone":"Europe/Tallinn","population":46000,"wikidata":"Q201391"},
-  "kuressaare": {"name":"Kuressaare","zh":"库雷萨雷","zhHant":"庫雷薩雷","subdivision":"74","position":[22.4861,58.2533],"timezone":"Europe/Tallinn","wikidata":"Q188179"},
-  "narva": {"name":"Narva","zh":"纳尔瓦","zhHant":"納爾瓦","subdivision":"44","position":[28.1603,59.3776],"timezone":"Europe/Tallinn","population":67000,"wikidata":"Q102158"},
-  "parnu": {"name":"Pärnu","zh":"派尔努","zhHant":"派爾努","subdivision":"67","position":[24.5136,58.3747],"timezone":"Europe/Tallinn","population":44000,"wikidata":"Q102365"},
-  "tallinn": {"name":"Tallinn","zh":"塔林","zhHant":"塔林","subdivision":"37","position":[24.728,59.4339],"timezone":"Europe/Tallinn","population":390000,"wikidata":"Q1770"},
-  "tartu": {"name":"Tartu","zh":"塔尔图","zhHant":"塔圖","subdivision":"78","position":[26.7099,58.3839],"timezone":"Europe/Tallinn","population":100000,"wikidata":"Q13972"},
-  "viljandi": {"name":"Viljandi","zh":"维尔扬迪","zhHant":"維爾揚迪","subdivision":"84","position":[25.59,58.3639],"timezone":"Europe/Tallinn","population":20000,"wikidata":"Q44840"}
+  "haapsalu": {"names":{"en":"Haapsalu","zh-Hans":"哈普萨卢","zh-Hant":"哈普薩盧"},"subdivision":"57","position":[23.5414,58.9431],"timezone":"Europe/Tallinn","population":12000,"wikidata":"Q191106"},
+  "kardla": {"names":{"en":"Kärdla","zh-Hans":"凯尔德拉","zh-Hant":"凱爾德拉"},"subdivision":"39","position":[22.75,58.9944],"timezone":"Europe/Tallinn","wikidata":"Q155066"},
+  "kohtla-jarve": {"names":{"en":"Kohtla-Järve","zh-Hans":"科赫特拉-耶尔韦","zh-Hant":"科赫特拉-耶爾韋"},"subdivision":"44","position":[27.2833,59.4],"timezone":"Europe/Tallinn","population":46000,"wikidata":"Q201391"},
+  "kuressaare": {"names":{"en":"Kuressaare","zh-Hans":"库雷萨雷","zh-Hant":"庫雷薩雷"},"subdivision":"74","position":[22.4861,58.2533],"timezone":"Europe/Tallinn","wikidata":"Q188179"},
+  "narva": {"names":{"en":"Narva","zh-Hans":"纳尔瓦","zh-Hant":"納爾瓦"},"subdivision":"44","position":[28.1603,59.3776],"timezone":"Europe/Tallinn","population":67000,"wikidata":"Q102158"},
+  "parnu": {"names":{"en":"Pärnu","zh-Hans":"派尔努","zh-Hant":"派爾努"},"subdivision":"67","position":[24.5136,58.3747],"timezone":"Europe/Tallinn","population":44000,"wikidata":"Q102365"},
+  "tallinn": {"names":{"en":"Tallinn","zh-Hans":"塔林","zh-Hant":"塔林"},"subdivision":"37","position":[24.728,59.4339],"timezone":"Europe/Tallinn","population":390000,"wikidata":"Q1770"},
+  "tartu": {"names":{"en":"Tartu","zh-Hans":"塔尔图","zh-Hant":"塔圖"},"subdivision":"78","position":[26.7099,58.3839],"timezone":"Europe/Tallinn","population":100000,"wikidata":"Q13972"},
+  "viljandi": {"names":{"en":"Viljandi","zh-Hans":"维尔扬迪","zh-Hant":"維爾揚迪"},"subdivision":"84","position":[25.59,58.3639],"timezone":"Europe/Tallinn","population":20000,"wikidata":"Q44840"}
 }

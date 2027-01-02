@@ -1,7 +1,9 @@
 {
-  "name": "Internet Initiative Japan",
-  "zh": "Internet Initiative 日本",
-  "zhHant": "Internet Initiative 日本",
+  "names": {
+    "en": "Internet Initiative Japan",
+    "zh-Hans": "Internet Initiative 日本",
+    "zh-Hant": "Internet Initiative 日本"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

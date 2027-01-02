@@ -1,7 +1,9 @@
 {
-  "name": "Red Lobster",
-  "zh": "红龙虾",
-  "zhHant": "紅龍蝦",
+  "names": {
+    "en": "Red Lobster",
+    "zh-Hans": "红龙虾",
+    "zh-Hant": "紅龍蝦"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "海鲜",

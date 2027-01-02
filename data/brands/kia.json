@@ -1,7 +1,9 @@
 {
-  "name": "Kia",
-  "zh": "起亚",
-  "zhHant": "起亞",
+  "names": {
+    "en": "Kia",
+    "zh-Hans": "起亚",
+    "zh-Hant": "起亞"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

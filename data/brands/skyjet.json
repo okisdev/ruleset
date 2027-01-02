@@ -1,7 +1,7 @@
 {
-  "name": "SkyJet",
-  "zh": "SkyJet",
-  "zhHant": "SkyJet",
+  "names": {
+    "en": "SkyJet"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "菲律宾的航空公司",

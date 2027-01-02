@@ -1,7 +1,9 @@
 {
-  "name": "TalkTalk Switzerland",
-  "zh": "TalkTalk 瑞士",
-  "zhHant": "TalkTalk 瑞士",
+  "names": {
+    "en": "TalkTalk Switzerland",
+    "zh-Hans": "TalkTalk 瑞士",
+    "zh-Hant": "TalkTalk 瑞士"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

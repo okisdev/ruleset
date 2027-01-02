@@ -1,7 +1,7 @@
 {
-  "name": "EagleSIM",
-  "zh": "EagleSIM",
-  "zhHant": "EagleSIM",
+  "names": {
+    "en": "EagleSIM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

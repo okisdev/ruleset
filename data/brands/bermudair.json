@@ -1,7 +1,7 @@
 {
-  "name": "BermudAir",
-  "zh": "BermudAir",
-  "zhHant": "BermudAir",
+  "names": {
+    "en": "BermudAir"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "百慕大的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "New Lantao Bus",
-  "zh": "新大屿山巴士",
-  "zhHant": "新大嶼山巴士",
+  "names": {
+    "en": "New Lantao Bus",
+    "zh-Hans": "新大屿山巴士",
+    "zh-Hant": "新大嶼山巴士"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "香港的巴士",

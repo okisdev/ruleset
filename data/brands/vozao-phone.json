@@ -1,7 +1,7 @@
 {
-  "name": "Vozão Phone",
-  "zh": "Vozão Phone",
-  "zhHant": "Vozão Phone",
+  "names": {
+    "en": "Vozão Phone"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

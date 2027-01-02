@@ -1,7 +1,7 @@
 {
-  "name": "Grocery Outlet",
-  "zh": "Grocery Outlet",
-  "zhHant": "Grocery Outlet",
+  "names": {
+    "en": "Grocery Outlet"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的折扣超市",

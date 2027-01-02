@@ -1,7 +1,9 @@
 {
-  "name": "Mango",
-  "zh": "芒果",
-  "zhHant": "芒果",
+  "names": {
+    "en": "Mango",
+    "zh-Hans": "芒果",
+    "zh-Hant": "芒果"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

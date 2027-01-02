@@ -1,7 +1,9 @@
 {
-  "name": "Burger King",
-  "zh": "汉堡王",
-  "zhHant": "漢堡王",
+  "names": {
+    "en": "Burger King",
+    "zh-Hans": "汉堡王",
+    "zh-Hant": "漢堡王"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "汉堡",

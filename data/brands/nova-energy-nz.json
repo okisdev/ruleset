@@ -1,7 +1,7 @@
 {
-  "name": "Nova Energy",
-  "zh": "Nova Energy",
-  "zhHant": "Nova Energy",
+  "names": {
+    "en": "Nova Energy"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "新西兰的能源公司，兼营手机和宽带",

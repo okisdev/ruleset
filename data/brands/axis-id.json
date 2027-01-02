@@ -1,7 +1,9 @@
 {
-  "name": "AXIS Indonesia",
-  "zh": "AXIS 印度尼西亚",
-  "zhHant": "AXIS 印尼",
+  "names": {
+    "en": "AXIS Indonesia",
+    "zh-Hans": "AXIS 印度尼西亚",
+    "zh-Hant": "AXIS 印尼"
+  },
   "owner": "xlsmart",
   "category": "lifestyle",
   "type": "telecom",

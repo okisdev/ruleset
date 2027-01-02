@@ -1,7 +1,7 @@
 {
-  "name": "Live Nation",
-  "zh": "Live Nation",
-  "zhHant": "Live Nation",
+  "names": {
+    "en": "Live Nation"
+  },
   "owner": "live-nation",
   "category": "lifestyle",
   "type": "ticketing",

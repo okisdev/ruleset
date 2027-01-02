@@ -1,7 +1,7 @@
 {
-  "name": "TOP TOY",
-  "zh": "TOP TOY",
-  "zhHant": "TOP TOY",
+  "names": {
+    "en": "TOP TOY"
+  },
   "owner": "miniso",
   "category": "shopping",
   "type": "toys",

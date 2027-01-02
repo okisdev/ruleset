@@ -1,7 +1,9 @@
 {
-  "name": "Selnet Azerbaijan",
-  "zh": "Selnet 阿塞拜疆",
-  "zhHant": "Selnet 亞塞拜疆",
+  "names": {
+    "en": "Selnet Azerbaijan",
+    "zh-Hans": "Selnet 阿塞拜疆",
+    "zh-Hant": "Selnet 亞塞拜疆"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

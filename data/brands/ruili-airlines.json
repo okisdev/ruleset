@@ -1,7 +1,9 @@
 {
-  "name": "Ruili Airlines",
-  "zh": "瑞丽航空",
-  "zhHant": "瑞麗航空",
+  "names": {
+    "en": "Ruili Airlines",
+    "zh-Hans": "瑞丽航空",
+    "zh-Hant": "瑞麗航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

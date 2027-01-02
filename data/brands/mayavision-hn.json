@@ -1,7 +1,9 @@
 {
-  "name": "MayaVisión Honduras",
-  "zh": "MayaVisión 洪都拉斯",
-  "zhHant": "MayaVisión 洪都拉斯",
+  "names": {
+    "en": "MayaVisión Honduras",
+    "zh-Hans": "MayaVisión 洪都拉斯",
+    "zh-Hant": "MayaVisión 洪都拉斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

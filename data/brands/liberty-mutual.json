@@ -1,7 +1,9 @@
 {
-  "name": "Liberty Mutual",
-  "zh": "利宝互助保险",
-  "zhHant": "利寶互助保險",
+  "names": {
+    "en": "Liberty Mutual",
+    "zh-Hans": "利宝互助保险",
+    "zh-Hant": "利寶互助保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的车险",

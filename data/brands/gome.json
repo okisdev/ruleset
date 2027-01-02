@@ -1,7 +1,9 @@
 {
-  "name": "GOME",
-  "zh": "国美",
-  "zhHant": "國美",
+  "names": {
+    "en": "GOME",
+    "zh-Hans": "国美",
+    "zh-Hant": "國美"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "家电连锁",

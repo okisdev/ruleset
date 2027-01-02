@@ -1,7 +1,7 @@
 {
-  "name": "Pottery Barn",
-  "zh": "Pottery Barn",
-  "zhHant": "Pottery Barn",
+  "names": {
+    "en": "Pottery Barn"
+  },
   "owner": "williams-sonoma",
   "category": "shopping",
   "type": "furniture",

@@ -1,7 +1,9 @@
 {
-  "name": "Digitel South Sudan",
-  "zh": "Digitel 南苏丹",
-  "zhHant": "Digitel 南蘇丹",
+  "names": {
+    "en": "Digitel South Sudan",
+    "zh-Hans": "Digitel 南苏丹",
+    "zh-Hant": "Digitel 南蘇丹"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南苏丹的运营商",

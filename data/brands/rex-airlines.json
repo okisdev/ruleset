@@ -1,7 +1,9 @@
 {
-  "name": "Rex Airlines",
-  "zh": "区域快线航空",
-  "zhHant": "區域快線航空",
+  "names": {
+    "en": "Rex Airlines",
+    "zh-Hans": "区域快线航空",
+    "zh-Hant": "區域快線航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "澳大利亚的航空公司",

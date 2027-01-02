@@ -1,7 +1,7 @@
 {
-  "name": "CommuteAir",
-  "zh": "CommuteAir",
-  "zhHant": "CommuteAir",
+  "names": {
+    "en": "CommuteAir"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

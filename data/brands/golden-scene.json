@@ -1,7 +1,9 @@
 {
-  "name": "Golden Scene Cinema",
-  "zh": "高先电影院",
-  "zhHant": "高先電影院",
+  "names": {
+    "en": "Golden Scene Cinema",
+    "zh-Hans": "高先电影院",
+    "zh-Hant": "高先電影院"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "香港的影院",

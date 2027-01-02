@@ -1,7 +1,7 @@
 {
-  "name": "Hits Mobile",
-  "zh": "Hits Mobile",
-  "zhHant": "Hits Mobile",
+  "names": {
+    "en": "Hits Mobile"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

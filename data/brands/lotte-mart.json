@@ -1,7 +1,9 @@
 {
-  "name": "Lotte Mart",
-  "zh": "乐天玛特",
-  "zhHant": "樂天瑪特",
+  "names": {
+    "en": "Lotte Mart",
+    "zh-Hans": "乐天玛特",
+    "zh-Hant": "樂天瑪特"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "韩国的大卖场",

@@ -1,7 +1,9 @@
 {
-  "name": "Taishin Bank",
-  "zh": "台新银行",
-  "zhHant": "台新銀行",
+  "names": {
+    "en": "Taishin Bank",
+    "zh-Hans": "台新银行",
+    "zh-Hant": "台新銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "台湾的银行",

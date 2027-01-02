@@ -1,7 +1,9 @@
 {
-  "name": "Orange Sierra Leone",
-  "zh": "Orange 塞拉利昂",
-  "zhHant": "Orange 塞拉利昂",
+  "names": {
+    "en": "Orange Sierra Leone",
+    "zh-Hans": "Orange 塞拉利昂",
+    "zh-Hant": "Orange 塞拉利昂"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

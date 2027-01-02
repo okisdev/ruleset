@@ -1,7 +1,9 @@
 {
-  "name": "Nexon",
-  "zh": "纳克森",
-  "zhHant": "納克森",
+  "names": {
+    "en": "Nexon",
+    "zh-Hans": "纳克森",
+    "zh-Hant": "納克森"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏",

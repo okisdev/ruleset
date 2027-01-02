@@ -1,7 +1,7 @@
 {
-  "name": "PC Mobile",
-  "zh": "PC Mobile",
-  "zhHant": "PC Mobile",
+  "names": {
+    "en": "PC Mobile"
+  },
   "owner": "loblaw",
   "category": "lifestyle",
   "type": "telecom",

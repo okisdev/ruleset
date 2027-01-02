@@ -1,7 +1,9 @@
 {
-  "name": "XPeng",
-  "zh": "小鹏汽车",
-  "zhHant": "小鵬汽車",
+  "names": {
+    "en": "XPeng",
+    "zh-Hans": "小鹏汽车",
+    "zh-Hant": "小鵬汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "电动车和充电网络",

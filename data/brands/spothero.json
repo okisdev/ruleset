@@ -1,7 +1,7 @@
 {
-  "name": "SpotHero",
-  "zh": "SpotHero",
-  "zhHant": "SpotHero",
+  "names": {
+    "en": "SpotHero"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "美国的停车预订",

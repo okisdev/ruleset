@@ -1,7 +1,7 @@
 {
-  "name": "ATOMA",
-  "zh": "ATOMA",
-  "zhHant": "ATOMA",
+  "names": {
+    "en": "ATOMA"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿富汗的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Selfridges",
-  "zh": "塞尔福里奇",
-  "zhHant": "塞爾福裏奇",
+  "names": {
+    "en": "Selfridges",
+    "zh-Hans": "塞尔福里奇",
+    "zh-Hant": "塞爾福裏奇"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "英国的百货",

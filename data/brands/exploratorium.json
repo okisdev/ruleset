@@ -1,7 +1,9 @@
 {
-  "name": "Exploratorium",
-  "zh": "旧金山探索馆",
-  "zhHant": "三藩市探索館",
+  "names": {
+    "en": "Exploratorium",
+    "zh-Hans": "旧金山探索馆",
+    "zh-Hant": "三藩市探索館"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "旧金山的科学馆",

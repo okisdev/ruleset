@@ -1,7 +1,7 @@
 {
-  "name": "WhatsApp",
-  "zh": "WhatsApp",
-  "zhHant": "WhatsApp",
+  "names": {
+    "en": "WhatsApp"
+  },
   "owner": "meta",
   "category": "social",
   "type": "social",

@@ -1,7 +1,7 @@
 {
-  "name": "Jet2",
-  "zh": "Jet2",
-  "zhHant": "Jet2",
+  "names": {
+    "en": "Jet2"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "英国的航空公司",

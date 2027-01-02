@@ -1,7 +1,7 @@
 {
-  "name": "Hyde",
-  "zh": "Hyde",
-  "zhHant": "Hyde",
+  "names": {
+    "en": "Hyde"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

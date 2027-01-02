@@ -1,7 +1,7 @@
 {
-  "name": "Blue Stream Fiber",
-  "zh": "Blue Stream Fiber",
-  "zhHant": "Blue Stream Fiber",
+  "names": {
+    "en": "Blue Stream Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "GoMo Ireland",
-  "zh": "GoMo 爱尔兰",
-  "zhHant": "GoMo 愛爾蘭",
+  "names": {
+    "en": "GoMo Ireland",
+    "zh-Hans": "GoMo 爱尔兰",
+    "zh-Hant": "GoMo 愛爾蘭"
+  },
   "owner": "eir-group",
   "category": "lifestyle",
   "type": "telecom",

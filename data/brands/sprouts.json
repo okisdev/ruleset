@@ -1,7 +1,7 @@
 {
-  "name": "Sprouts Farmers Market",
-  "zh": "Sprouts Farmers Market",
-  "zhHant": "Sprouts Farmers Market",
+  "names": {
+    "en": "Sprouts Farmers Market"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的健康食品超市",

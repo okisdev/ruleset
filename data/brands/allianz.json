@@ -1,7 +1,9 @@
 {
-  "name": "Allianz",
-  "zh": "安联",
-  "zhHant": "安聯",
+  "names": {
+    "en": "Allianz",
+    "zh-Hans": "安联",
+    "zh-Hant": "安聯"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险与旅行险",

@@ -1,7 +1,9 @@
 {
-  "name": "Gold's Gym",
-  "zh": "金吉姆",
-  "zhHant": "金吉姆",
+  "names": {
+    "en": "Gold's Gym",
+    "zh-Hans": "金吉姆",
+    "zh-Hant": "金吉姆"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "健身房",

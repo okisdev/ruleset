@@ -1,7 +1,9 @@
 {
-  "name": "Chilimobil Norway",
-  "zh": "Chilimobil 挪威",
-  "zhHant": "Chilimobil 挪威",
+  "names": {
+    "en": "Chilimobil Norway",
+    "zh-Hans": "Chilimobil 挪威",
+    "zh-Hant": "Chilimobil 挪威"
+  },
   "owner": "chilimobil",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Government of Canada",
-  "zh": "加拿大政府",
-  "zhHant": "加拿大政府",
+  "names": {
+    "en": "Government of Canada",
+    "zh-Hans": "加拿大政府",
+    "zh-Hant": "加拿大政府"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "签证与税务",

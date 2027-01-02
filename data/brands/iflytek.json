@@ -1,7 +1,9 @@
 {
-  "name": "iFLYTEK",
-  "zh": "科大讯飞",
-  "zhHant": "科大訊飛",
+  "names": {
+    "en": "iFLYTEK",
+    "zh-Hans": "科大讯飞",
+    "zh-Hant": "科大訊飛"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "语音与学习机",

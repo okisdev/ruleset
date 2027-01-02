@@ -1,4 +1,4 @@
 {
-  "canefield-airport": {"iata":"DCF","icao":"TDCF","type":"medium","name":"Canefield Airport","zh":"坎菲尔德机场","zhHant":"坎菲爾德機場","city":"dm-dominica","timezone":"America/Dominica","position":[-61.3921,15.3367]},
-  "douglas-charles-airport": {"iata":"DOM","icao":"TDPD","type":"medium","name":"Douglas-Charles Airport","zh":"道格拉斯-查尔斯机场","zhHant":"朴茨茅斯","city":"dm-dominica","timezone":"America/Dominica","position":[-61.3011,15.5467]}
+  "canefield-airport": {"iata":"DCF","icao":"TDCF","type":"medium","names":{"en":"Canefield Airport","zh-Hans":"坎菲尔德机场","zh-Hant":"坎菲爾德機場"},"city":"dm-dominica","timezone":"America/Dominica","position":[-61.3921,15.3367]},
+  "douglas-charles-airport": {"iata":"DOM","icao":"TDPD","type":"medium","names":{"en":"Douglas-Charles Airport","zh-Hans":"道格拉斯-查尔斯机场","zh-Hant":"朴茨茅斯"},"city":"dm-dominica","timezone":"America/Dominica","position":[-61.3011,15.5467]}
 }

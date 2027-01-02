@@ -1,7 +1,9 @@
 {
-  "name": "The North Face",
-  "zh": "北面",
-  "zhHant": "北面",
+  "names": {
+    "en": "The North Face",
+    "zh-Hans": "北面",
+    "zh-Hant": "北面"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "户外服饰",

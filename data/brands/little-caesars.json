@@ -1,7 +1,9 @@
 {
-  "name": "Little Caesars",
-  "zh": "小凯撒",
-  "zhHant": "小凱撒",
+  "names": {
+    "en": "Little Caesars",
+    "zh-Hans": "小凯撒",
+    "zh-Hant": "小凱撒"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的比萨",

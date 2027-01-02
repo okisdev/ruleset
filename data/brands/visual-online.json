@@ -1,7 +1,7 @@
 {
-  "name": "Visual Online",
-  "zh": "Visual Online",
-  "zhHant": "Visual Online",
+  "names": {
+    "en": "Visual Online"
+  },
   "owner": "post-lu",
   "category": "lifestyle",
   "type": "telecom",

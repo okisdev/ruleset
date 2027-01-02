@@ -1,7 +1,9 @@
 {
-  "name": "New China Life",
-  "zh": "新华保险",
-  "zhHant": "新華保險",
+  "names": {
+    "en": "New China Life",
+    "zh-Hans": "新华保险",
+    "zh-Hant": "新華保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险",

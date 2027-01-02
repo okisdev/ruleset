@@ -1,7 +1,7 @@
 {
-  "name": "Trading 212",
-  "zh": "Trading 212",
-  "zhHant": "Trading 212",
+  "names": {
+    "en": "Trading 212"
+  },
   "category": "finance",
   "type": "broker",
   "about": "英国的券商",

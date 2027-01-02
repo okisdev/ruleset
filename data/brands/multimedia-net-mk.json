@@ -1,7 +1,7 @@
 {
-  "name": "Multimedia-Net",
-  "zh": "Multimedia-Net",
-  "zhHant": "Multimedia-Net",
+  "names": {
+    "en": "Multimedia-Net"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "北马其顿的宽带",

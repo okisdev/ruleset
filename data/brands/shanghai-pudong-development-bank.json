@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Pudong Development Bank",
-  "zh": "浦发银行",
-  "zhHant": "浦發銀行",
+  "names": {
+    "en": "Shanghai Pudong Development Bank",
+    "zh-Hans": "浦发银行",
+    "zh-Hant": "浦發銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

@@ -1,7 +1,7 @@
 {
-  "name": "Standard Broadband",
-  "zh": "Standard Broadband",
-  "zhHant": "Standard Broadband",
+  "names": {
+    "en": "Standard Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Airtek",
-  "zh": "Airtek",
-  "zhHant": "Airtek",
+  "names": {
+    "en": "Airtek"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

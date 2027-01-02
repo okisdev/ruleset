@@ -1,7 +1,9 @@
 {
-  "name": "Kishu Railway",
-  "zh": "纪州铁道",
-  "zhHant": "紀州鐵道",
+  "names": {
+    "en": "Kishu Railway",
+    "zh-Hans": "纪州铁道",
+    "zh-Hant": "紀州鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

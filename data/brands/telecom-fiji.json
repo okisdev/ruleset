@@ -1,7 +1,9 @@
 {
-  "name": "Telecom Fiji",
-  "zh": "Telecom 斐济",
-  "zhHant": "Telecom 斐濟",
+  "names": {
+    "en": "Telecom Fiji",
+    "zh-Hans": "Telecom 斐济",
+    "zh-Hant": "Telecom 斐濟"
+  },
   "owner": "ath",
   "category": "lifestyle",
   "type": "telecom",

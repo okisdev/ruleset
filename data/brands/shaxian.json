@@ -1,7 +1,9 @@
 {
-  "name": "Shaxian Snacks",
-  "zh": "沙县小吃",
-  "zhHant": "沙縣小吃",
+  "names": {
+    "en": "Shaxian Snacks",
+    "zh-Hans": "沙县小吃",
+    "zh-Hant": "沙縣小吃"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "福建小吃",

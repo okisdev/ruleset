@@ -1,7 +1,9 @@
 {
-  "name": "ZTO Express",
-  "zh": "中通快递",
-  "zhHant": "中通快遞",
+  "names": {
+    "en": "ZTO Express",
+    "zh-Hans": "中通快递",
+    "zh-Hant": "中通快遞"
+  },
   "category": "lifestyle",
   "type": "courier",
   "aliases": [

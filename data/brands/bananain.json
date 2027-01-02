@@ -1,7 +1,9 @@
 {
-  "name": "Bananain",
-  "zh": "蕉内",
-  "zhHant": "蕉內",
+  "names": {
+    "en": "Bananain",
+    "zh-Hans": "蕉内",
+    "zh-Hant": "蕉內"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "内衣和家居服",

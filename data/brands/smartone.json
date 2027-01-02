@@ -1,7 +1,9 @@
 {
-  "name": "SmarTone",
-  "zh": "数码通",
-  "zhHant": "數碼通",
+  "names": {
+    "en": "SmarTone",
+    "zh-Hans": "数码通",
+    "zh-Hant": "數碼通"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的运营商",

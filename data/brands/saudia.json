@@ -1,7 +1,9 @@
 {
-  "name": "Saudia",
-  "zh": "沙特阿拉伯航空",
-  "zhHant": "沙特阿拉伯航空",
+  "names": {
+    "en": "Saudia",
+    "zh-Hans": "沙特阿拉伯航空",
+    "zh-Hant": "沙特阿拉伯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

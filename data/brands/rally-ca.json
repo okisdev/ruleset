@@ -1,7 +1,7 @@
 {
-  "name": "Rally",
-  "zh": "Rally",
-  "zhHant": "Rally",
+  "names": {
+    "en": "Rally"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

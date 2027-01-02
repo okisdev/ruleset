@@ -1,7 +1,7 @@
 {
-  "name": "BSNL",
-  "zh": "BSNL",
-  "zhHant": "BSNL",
+  "names": {
+    "en": "BSNL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的运营商",

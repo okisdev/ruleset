@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Ningbo",
-  "zh": "宁波银行",
-  "zhHant": "寧波銀行",
+  "names": {
+    "en": "Bank of Ningbo",
+    "zh-Hans": "宁波银行",
+    "zh-Hant": "寧波銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

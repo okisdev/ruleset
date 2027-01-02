@@ -1,7 +1,7 @@
 {
-  "name": "AMC Theatres",
-  "zh": "AMC Theatres",
-  "zhHant": "AMC Theatres",
+  "names": {
+    "en": "AMC Theatres"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "美国的影院",

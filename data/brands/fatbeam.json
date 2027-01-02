@@ -1,7 +1,7 @@
 {
-  "name": "Fatbeam",
-  "zh": "Fatbeam",
-  "zhHant": "Fatbeam",
+  "names": {
+    "en": "Fatbeam"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

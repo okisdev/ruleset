@@ -1,7 +1,9 @@
 {
-  "name": "Daniel Wellington",
-  "zh": "丹尼尔惠灵顿",
-  "zhHant": "丹尼爾惠靈頓",
+  "names": {
+    "en": "Daniel Wellington",
+    "zh-Hans": "丹尼尔惠灵顿",
+    "zh-Hant": "丹尼爾惠靈頓"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "腕表",

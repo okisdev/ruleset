@@ -1,7 +1,9 @@
 {
-  "name": "China United Airlines",
-  "zh": "中国联合航空",
-  "zhHant": "中國聯合航空",
+  "names": {
+    "en": "China United Airlines",
+    "zh-Hans": "中国联合航空",
+    "zh-Hant": "中國聯合航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

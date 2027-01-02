@@ -1,7 +1,9 @@
 {
-  "name": "Mobile Vikings Poland",
-  "zh": "Mobile Vikings 波兰",
-  "zhHant": "Mobile Vikings 波蘭",
+  "names": {
+    "en": "Mobile Vikings Poland",
+    "zh-Hans": "Mobile Vikings 波兰",
+    "zh-Hant": "Mobile Vikings 波蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的虚拟运营商",

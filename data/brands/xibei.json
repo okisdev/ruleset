@@ -1,7 +1,9 @@
 {
-  "name": "Xibei",
-  "zh": "西贝莜面村",
-  "zhHant": "西貝莜麵村",
+  "names": {
+    "en": "Xibei",
+    "zh-Hans": "西贝莜面村",
+    "zh-Hant": "西貝莜麵村"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "西北菜",

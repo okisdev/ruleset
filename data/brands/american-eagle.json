@@ -1,7 +1,7 @@
 {
-  "name": "American Eagle",
-  "zh": "American Eagle",
-  "zhHant": "American Eagle",
+  "names": {
+    "en": "American Eagle"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的休闲服饰",

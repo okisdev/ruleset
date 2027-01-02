@@ -1,7 +1,9 @@
 {
-  "name": "TurboJET",
-  "zh": "喷射飞航",
-  "zhHant": "噴射飛航",
+  "names": {
+    "en": "TurboJET",
+    "zh-Hans": "喷射飞航",
+    "zh-Hant": "噴射飛航"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "港澳船票",

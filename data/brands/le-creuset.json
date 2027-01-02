@@ -1,7 +1,9 @@
 {
-  "name": "Le Creuset",
-  "zh": "酷彩",
-  "zhHant": "酷彩",
+  "names": {
+    "en": "Le Creuset",
+    "zh-Hans": "酷彩",
+    "zh-Hant": "酷彩"
+  },
   "category": "shopping",
   "type": "household",
   "about": "锅具",

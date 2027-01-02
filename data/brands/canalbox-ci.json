@@ -1,7 +1,7 @@
 {
-  "name": "CanalBox Côte d'Ivoire",
-  "zh": "CanalBox Côte d'Ivoire",
-  "zhHant": "CanalBox Côte d'Ivoire",
+  "names": {
+    "en": "CanalBox Côte d'Ivoire"
+  },
   "owner": "canal-plus",
   "category": "lifestyle",
   "type": "telecom",

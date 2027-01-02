@@ -1,7 +1,7 @@
 {
-  "name": "StashAway",
-  "zh": "StashAway",
-  "zhHant": "StashAway",
+  "names": {
+    "en": "StashAway"
+  },
   "category": "finance",
   "type": "fund",
   "about": "智能投顾",

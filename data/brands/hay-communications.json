@@ -1,7 +1,7 @@
 {
-  "name": "Hay Communications",
-  "zh": "Hay Communications",
-  "zhHant": "Hay Communications",
+  "names": {
+    "en": "Hay Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

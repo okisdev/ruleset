@@ -1,7 +1,7 @@
 {
-  "name": "SIXT",
-  "zh": "SIXT",
-  "zhHant": "SIXT",
+  "names": {
+    "en": "SIXT"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "自驾租车",

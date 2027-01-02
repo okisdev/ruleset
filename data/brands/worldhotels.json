@@ -1,7 +1,7 @@
 {
-  "name": "WorldHotels",
-  "zh": "WorldHotels",
-  "zhHant": "WorldHotels",
+  "names": {
+    "en": "WorldHotels"
+  },
   "owner": "best-western",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "Sealy",
-  "zh": "丝涟",
-  "zhHant": "絲漣",
+  "names": {
+    "en": "Sealy",
+    "zh-Hans": "丝涟",
+    "zh-Hant": "絲漣"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "床垫",

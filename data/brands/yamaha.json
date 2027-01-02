@@ -1,7 +1,9 @@
 {
-  "name": "Yamaha",
-  "zh": "雅马哈",
-  "zhHant": "雅馬哈",
+  "names": {
+    "en": "Yamaha",
+    "zh-Hans": "雅马哈",
+    "zh-Hant": "雅馬哈"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "钢琴与音响",

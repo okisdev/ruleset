@@ -1,7 +1,7 @@
 {
-  "name": "Proxxima Telecom",
-  "zh": "Proxxima Telecom",
-  "zhHant": "Proxxima Telecom",
+  "names": {
+    "en": "Proxxima Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的虚拟运营商",

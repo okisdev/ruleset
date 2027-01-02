@@ -1,7 +1,9 @@
 {
-  "name": "Dyson",
-  "zh": "戴森",
-  "zhHant": "戴森",
+  "names": {
+    "en": "Dyson",
+    "zh-Hans": "戴森",
+    "zh-Hant": "戴森"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "吸尘器和吹风机",

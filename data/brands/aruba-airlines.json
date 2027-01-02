@@ -1,7 +1,7 @@
 {
-  "name": "Aruba Airlines",
-  "zh": "Aruba Airlines",
-  "zhHant": "Aruba Airlines",
+  "names": {
+    "en": "Aruba Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿鲁巴的航空公司",

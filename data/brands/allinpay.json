@@ -1,7 +1,9 @@
 {
-  "name": "Allinpay",
-  "zh": "通联支付",
-  "zhHant": "通聯支付",
+  "names": {
+    "en": "Allinpay",
+    "zh-Hans": "通联支付",
+    "zh-Hant": "通聯支付"
+  },
   "category": "finance",
   "type": "payment",
   "about": "收单",

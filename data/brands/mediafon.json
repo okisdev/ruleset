@@ -1,7 +1,7 @@
 {
-  "name": "Mediafon",
-  "zh": "Mediafon",
-  "zhHant": "Mediafon",
+  "names": {
+    "en": "Mediafon"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的虚拟运营商",

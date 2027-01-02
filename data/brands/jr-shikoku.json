@@ -1,7 +1,9 @@
 {
-  "name": "JR Shikoku",
-  "zh": "JR四国",
-  "zhHant": "JR四國",
+  "names": {
+    "en": "JR Shikoku",
+    "zh-Hans": "JR四国",
+    "zh-Hant": "JR四國"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的铁路",

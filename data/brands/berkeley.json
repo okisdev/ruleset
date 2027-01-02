@@ -1,7 +1,9 @@
 {
-  "name": "University of California, Berkeley",
-  "zh": "加州大学伯克利分校",
-  "zhHant": "加州大學柏克萊分校",
+  "names": {
+    "en": "University of California, Berkeley",
+    "zh-Hans": "加州大学伯克利分校",
+    "zh-Hant": "加州大學柏克萊分校"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

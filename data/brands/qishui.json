@@ -1,7 +1,9 @@
 {
-  "name": "Qishui Music",
-  "zh": "汽水音乐",
-  "zhHant": "汽水音樂",
+  "names": {
+    "en": "Qishui Music",
+    "zh-Hans": "汽水音乐",
+    "zh-Hant": "汽水音樂"
+  },
   "owner": "bytedance",
   "category": "music",
   "type": "streaming",

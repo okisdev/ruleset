@@ -1,7 +1,7 @@
 {
-  "name": "Buffalo Wild Wings",
-  "zh": "Buffalo Wild Wings",
-  "zhHant": "Buffalo Wild Wings",
+  "names": {
+    "en": "Buffalo Wild Wings"
+  },
   "owner": "inspire-brands",
   "category": "lifestyle",
   "type": "restaurant",

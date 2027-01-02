@@ -1,7 +1,9 @@
 {
-  "name": "Xindiantu",
-  "zh": "新电途",
-  "zhHant": "新電途",
+  "names": {
+    "en": "Xindiantu",
+    "zh-Hans": "新电途",
+    "zh-Hant": "新電途"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "聚合充电",

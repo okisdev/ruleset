@@ -1,7 +1,7 @@
 {
-  "name": "Hayo",
-  "zh": "Hayo",
-  "zhHant": "Hayo",
+  "names": {
+    "en": "Hayo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塞内加尔的运营商",

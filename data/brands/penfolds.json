@@ -1,7 +1,9 @@
 {
-  "name": "Penfolds",
-  "zh": "奔富",
-  "zhHant": "奔富",
+  "names": {
+    "en": "Penfolds",
+    "zh-Hans": "奔富",
+    "zh-Hant": "奔富"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "葡萄酒",

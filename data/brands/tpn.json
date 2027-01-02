@@ -1,7 +1,7 @@
 {
-  "name": "Thai Payment Network",
-  "zh": "Thai Payment Network",
-  "zhHant": "Thai Payment Network",
+  "names": {
+    "en": "Thai Payment Network"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

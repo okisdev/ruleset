@@ -1,7 +1,9 @@
 {
-  "name": "PepsiCo",
-  "zh": "百事",
-  "zhHant": "百事",
+  "names": {
+    "en": "PepsiCo",
+    "zh-Hans": "百事",
+    "zh-Hant": "百事"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "饮料",

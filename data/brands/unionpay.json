@@ -1,7 +1,9 @@
 {
-  "name": "UnionPay",
-  "zh": "银联",
-  "zhHant": "銀聯",
+  "names": {
+    "en": "UnionPay",
+    "zh-Hans": "银联",
+    "zh-Hant": "銀聯"
+  },
   "owner": "unionpay",
   "category": "finance",
   "type": "payment",

@@ -1,7 +1,7 @@
 {
-  "name": "Trust Wallet",
-  "zh": "Trust Wallet",
-  "zhHant": "Trust Wallet",
+  "names": {
+    "en": "Trust Wallet"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "钱包",

@@ -1,7 +1,9 @@
 {
-  "name": "A1 North Macedonia",
-  "zh": "A1 北马其顿",
-  "zhHant": "A1 北馬其頓",
+  "names": {
+    "en": "A1 North Macedonia",
+    "zh-Hans": "A1 北马其顿",
+    "zh-Hant": "A1 北馬其頓"
+  },
   "owner": "a1-group",
   "category": "lifestyle",
   "type": "telecom",

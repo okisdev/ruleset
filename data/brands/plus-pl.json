@@ -1,7 +1,9 @@
 {
-  "name": "Plus Poland",
-  "zh": "Plus 波兰",
-  "zhHant": "Plus 波蘭",
+  "names": {
+    "en": "Plus Poland",
+    "zh-Hans": "Plus 波兰",
+    "zh-Hant": "Plus 波蘭"
+  },
   "owner": "polsat-plus",
   "category": "lifestyle",
   "type": "telecom",

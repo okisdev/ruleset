@@ -1,7 +1,7 @@
 {
-  "name": "HubSpot",
-  "zh": "HubSpot",
-  "zhHant": "HubSpot",
+  "names": {
+    "en": "HubSpot"
+  },
   "category": "productivity",
   "type": "software",
   "about": "客户管理",

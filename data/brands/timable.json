@@ -1,7 +1,7 @@
 {
-  "name": "Timable",
-  "zh": "Timable",
-  "zhHant": "Timable",
+  "names": {
+    "en": "Timable"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "香港的活动",

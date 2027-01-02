@@ -1,7 +1,7 @@
 {
-  "name": "Aviatsa",
-  "zh": "Aviatsa",
-  "zhHant": "Aviatsa",
+  "names": {
+    "en": "Aviatsa"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "洪都拉斯的航空公司"

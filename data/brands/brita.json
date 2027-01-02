@@ -1,7 +1,9 @@
 {
-  "name": "Brita",
-  "zh": "碧然德",
-  "zhHant": "碧然德",
+  "names": {
+    "en": "Brita",
+    "zh-Hans": "碧然德",
+    "zh-Hant": "碧然德"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "滤水壶",

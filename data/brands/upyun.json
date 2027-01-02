@@ -1,7 +1,9 @@
 {
-  "name": "Upyun",
-  "zh": "又拍云",
-  "zhHant": "又拍雲",
+  "names": {
+    "en": "Upyun",
+    "zh-Hans": "又拍云",
+    "zh-Hant": "又拍雲"
+  },
   "category": "cloud",
   "type": "software",
   "domains": [

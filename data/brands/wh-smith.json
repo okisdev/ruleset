@@ -1,7 +1,7 @@
 {
-  "name": "WHSmith",
-  "zh": "WHSmith",
-  "zhHant": "WHSmith",
+  "names": {
+    "en": "WHSmith"
+  },
   "category": "shopping",
   "type": "books",
   "about": "车站与机场的书报店",

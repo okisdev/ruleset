@@ -1,7 +1,7 @@
 {
-  "name": "AutoNation",
-  "zh": "AutoNation",
-  "zhHant": "AutoNation",
+  "names": {
+    "en": "AutoNation"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "美国的经销商",

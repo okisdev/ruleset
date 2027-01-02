@@ -1,7 +1,7 @@
 {
-  "name": "EE",
-  "zh": "EE",
-  "zhHant": "EE",
+  "names": {
+    "en": "EE"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的运营商",

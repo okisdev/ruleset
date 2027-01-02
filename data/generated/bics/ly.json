@@ -1,13 +1,13 @@
 {
-  "AIIILYLT": {"name":"Arab Islamic Investment Bank","local":"مصرف الإستثمار العربي الإسلامي","lei":"2549005PLRIBS05XDH85"},
-  "ATIBLYLT": {"name":"ASSARAY TRADE AND INVESTMENT BANK","lei":"549300R1H520FG7U1Q04"},
-  "CBLJLYLX": {"name":"CENTRAL BANK OF LIBYA","local":"مصرف ليبيا المركزي","lei":"2549006FI2WBTM6W5X94"},
-  "CDBLLYLT": {"name":"Bank Of Commerce & Development","lei":"254900COUK9G8T6ZLL59"},
-  "FGBLLYLT": {"name":"First Gulf Libyan Bank","local":"مصرف الخليج الأول الليبي","lei":"254900389MX726AJTC88"},
-  "LAFBLYLT": {"name":"LIBYAN FOREIGN BANK","lei":"549300WH9RIN045SG770"},
-  "LNCBLYLT": {"name":"NATIONAL COMMERCIAL BANK","lei":"549300HT66F3HW6NWF64"},
-  "LYIBLYLT": {"name":"LIBYAN ISLAMIC BANK JSC","lei":"254900RNI4XU13JUD718"},
-  "NUBKLYLT": {"name":"Nuran Bank","lei":"254900HFWMOTFUJIED19"},
-  "SRILLYLT": {"name":"Al Seraj Islamic Bank","local":"مصرف السِراج الإسلامي","lei":"254900WW3L7L8YLJX146"},
-  "WAHBLYLX": {"name":"WAHDA BANK","local":"مصرف الوحدة للخدمات المصرفية","lei":"254900D2M92VARM9EE44"}
+  "AIIILYLT": {"names":{"en":"Arab Islamic Investment Bank","ar":"مصرف الإستثمار العربي الإسلامي"},"lei":"2549005PLRIBS05XDH85"},
+  "ATIBLYLT": {"names":{"en":"ASSARAY TRADE AND INVESTMENT BANK"},"lei":"549300R1H520FG7U1Q04"},
+  "CBLJLYLX": {"names":{"en":"CENTRAL BANK OF LIBYA","ar":"مصرف ليبيا المركزي"},"lei":"2549006FI2WBTM6W5X94"},
+  "CDBLLYLT": {"names":{"en":"Bank Of Commerce & Development"},"lei":"254900COUK9G8T6ZLL59"},
+  "FGBLLYLT": {"names":{"en":"First Gulf Libyan Bank","ar":"مصرف الخليج الأول الليبي"},"lei":"254900389MX726AJTC88"},
+  "LAFBLYLT": {"names":{"en":"LIBYAN FOREIGN BANK"},"lei":"549300WH9RIN045SG770"},
+  "LNCBLYLT": {"names":{"en":"NATIONAL COMMERCIAL BANK"},"lei":"549300HT66F3HW6NWF64"},
+  "LYIBLYLT": {"names":{"en":"LIBYAN ISLAMIC BANK JSC"},"lei":"254900RNI4XU13JUD718"},
+  "NUBKLYLT": {"names":{"en":"Nuran Bank"},"lei":"254900HFWMOTFUJIED19"},
+  "SRILLYLT": {"names":{"en":"Al Seraj Islamic Bank","ar":"مصرف السِراج الإسلامي"},"lei":"254900WW3L7L8YLJX146"},
+  "WAHBLYLX": {"names":{"en":"WAHDA BANK","ar":"مصرف الوحدة للخدمات المصرفية"},"lei":"254900D2M92VARM9EE44"}
 }

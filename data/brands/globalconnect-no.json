@@ -1,7 +1,9 @@
 {
-  "name": "GlobalConnect Norway",
-  "zh": "GlobalConnect 挪威",
-  "zhHant": "GlobalConnect 挪威",
+  "names": {
+    "en": "GlobalConnect Norway",
+    "zh-Hans": "GlobalConnect 挪威",
+    "zh-Hant": "GlobalConnect 挪威"
+  },
   "owner": "globalconnect",
   "category": "lifestyle",
   "type": "telecom",

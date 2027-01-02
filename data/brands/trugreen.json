@@ -1,7 +1,7 @@
 {
-  "name": "TruGreen",
-  "zh": "TruGreen",
-  "zhHant": "TruGreen",
+  "names": {
+    "en": "TruGreen"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "美国的草坪养护",

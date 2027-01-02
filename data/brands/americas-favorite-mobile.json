@@ -1,7 +1,7 @@
 {
-  "name": "America's Favorite Mobile",
-  "zh": "America's Favorite Mobile",
-  "zhHant": "America's Favorite Mobile",
+  "names": {
+    "en": "America's Favorite Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

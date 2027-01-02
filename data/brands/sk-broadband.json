@@ -1,7 +1,7 @@
 {
-  "name": "SK Broadband",
-  "zh": "SK Broadband",
-  "zhHant": "SK Broadband",
+  "names": {
+    "en": "SK Broadband"
+  },
   "owner": "sk-telecom",
   "category": "lifestyle",
   "type": "telecom",

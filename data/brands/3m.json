@@ -1,7 +1,7 @@
 {
-  "name": "3M",
-  "zh": "3M",
-  "zhHant": "3M",
+  "names": {
+    "en": "3M"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "胶带、口罩与净水",

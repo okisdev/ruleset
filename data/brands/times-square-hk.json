@@ -1,7 +1,9 @@
 {
-  "name": "Times Square Hong Kong",
-  "zh": "时代广场",
-  "zhHant": "時代廣場",
+  "names": {
+    "en": "Times Square Hong Kong",
+    "zh-Hans": "时代广场",
+    "zh-Hant": "時代廣場"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

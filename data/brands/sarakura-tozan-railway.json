@@ -1,7 +1,9 @@
 {
-  "name": "Sarakura Tozan Railway",
-  "zh": "皿仓登山铁道",
-  "zhHant": "皿倉登山鐵道",
+  "names": {
+    "en": "Sarakura Tozan Railway",
+    "zh-Hans": "皿仓登山铁道",
+    "zh-Hant": "皿倉登山鐵道"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

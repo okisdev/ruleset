@@ -1,7 +1,9 @@
 {
-  "name": "MCL Cinemas",
-  "zh": "MCL院线",
-  "zhHant": "MCL院線",
+  "names": {
+    "en": "MCL Cinemas",
+    "zh-Hans": "MCL院线",
+    "zh-Hant": "MCL院線"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "香港的影院",

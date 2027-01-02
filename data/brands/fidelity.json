@@ -1,7 +1,9 @@
 {
-  "name": "Fidelity",
-  "zh": "富达投资",
-  "zhHant": "富達投資",
+  "names": {
+    "en": "Fidelity",
+    "zh-Hans": "富达投资",
+    "zh-Hant": "富達投資"
+  },
   "category": "finance",
   "type": "broker",
   "domains": [

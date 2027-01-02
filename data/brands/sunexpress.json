@@ -1,7 +1,7 @@
 {
-  "name": "SunExpress",
-  "zh": "SunExpress",
-  "zhHant": "SunExpress",
+  "names": {
+    "en": "SunExpress"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "土耳其的航空公司",

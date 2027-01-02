@@ -1,7 +1,7 @@
 {
   "places": [],
   "carriers": [
-    {"name":"National Telecommunications Authority"}
+    {"names":{"en":"National Telecommunications Authority"}}
   ],
   "prefixes": {
     "69223": [null,0],

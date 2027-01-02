@@ -1,7 +1,7 @@
 {
-  "name": "Bluehost",
-  "zh": "Bluehost",
-  "zhHant": "Bluehost",
+  "names": {
+    "en": "Bluehost"
+  },
   "category": "cloud",
   "type": "software",
   "about": "虚拟主机",

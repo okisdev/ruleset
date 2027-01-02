@@ -1,7 +1,9 @@
 {
-  "name": "VNET Venezuela",
-  "zh": "VNET 委内瑞拉",
-  "zhHant": "VNET 委內瑞拉",
+  "names": {
+    "en": "VNET Venezuela",
+    "zh-Hans": "VNET 委内瑞拉",
+    "zh-Hant": "VNET 委內瑞拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

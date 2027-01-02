@@ -1,7 +1,9 @@
 {
-  "name": "La Mer",
-  "zh": "海蓝之谜",
-  "zhHant": "海藍之謎",
+  "names": {
+    "en": "La Mer",
+    "zh-Hans": "海蓝之谜",
+    "zh-Hant": "海藍之謎"
+  },
   "owner": "estee-lauder-companies",
   "category": "shopping",
   "type": "health-beauty",

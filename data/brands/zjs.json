@@ -1,7 +1,9 @@
 {
-  "name": "ZJS Express",
-  "zh": "宅急送",
-  "zhHant": "宅急送",
+  "names": {
+    "en": "ZJS Express",
+    "zh-Hans": "宅急送",
+    "zh-Hant": "宅急送"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递",

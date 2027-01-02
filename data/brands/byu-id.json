@@ -1,7 +1,7 @@
 {
-  "name": "by.U",
-  "zh": "by.U",
-  "zhHant": "by.U",
+  "names": {
+    "en": "by.U"
+  },
   "owner": "telkom-indonesia",
   "category": "lifestyle",
   "type": "telecom",

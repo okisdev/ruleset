@@ -1,7 +1,9 @@
 {
-  "name": "Mesa Airlines",
-  "zh": "梅萨航空",
-  "zhHant": "梅薩航空",
+  "names": {
+    "en": "Mesa Airlines",
+    "zh-Hans": "梅萨航空",
+    "zh-Hant": "梅薩航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

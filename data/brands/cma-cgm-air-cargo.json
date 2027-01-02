@@ -1,7 +1,9 @@
 {
-  "name": "CMA CGM Air Cargo",
-  "zh": "达飞货运航空",
-  "zhHant": "達飛貨運航空",
+  "names": {
+    "en": "CMA CGM Air Cargo",
+    "zh-Hans": "达飞货运航空",
+    "zh-Hant": "達飛貨運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "法国的货运航空公司"

@@ -1,7 +1,7 @@
 {
-  "name": "Rutaca",
-  "zh": "Rutaca",
-  "zhHant": "Rutaca",
+  "names": {
+    "en": "Rutaca"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "委内瑞拉的航空公司",

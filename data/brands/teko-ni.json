@@ -1,7 +1,9 @@
 {
-  "name": "Tecomunica Nicaragua",
-  "zh": "Tecomunica 尼加拉瓜",
-  "zhHant": "Tecomunica 尼加拉瓜",
+  "names": {
+    "en": "Tecomunica Nicaragua",
+    "zh-Hans": "Tecomunica 尼加拉瓜",
+    "zh-Hant": "Tecomunica 尼加拉瓜"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼加拉瓜的宽带",

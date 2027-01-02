@@ -1,7 +1,9 @@
 {
-  "name": "NHK",
-  "zh": "日本广播协会",
-  "zhHant": "日本廣播協會",
+  "names": {
+    "en": "NHK",
+    "zh-Hans": "日本广播协会",
+    "zh-Hant": "日本廣播協會"
+  },
   "category": "news",
   "type": "news",
   "about": "广播",

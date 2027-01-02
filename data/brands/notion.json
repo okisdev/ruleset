@@ -1,7 +1,7 @@
 {
-  "name": "Notion",
-  "zh": "Notion",
-  "zhHant": "Notion",
+  "names": {
+    "en": "Notion"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

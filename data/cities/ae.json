@@ -1,10 +1,10 @@
 {
-  "abu-dhabi": {"name":"Abu Dhabi","zh":"阿布扎比","zhHant":"阿布扎比","subdivision":"AZ","position":[54.3666,24.4667],"timezone":"Asia/Dubai","population":600000,"wikidata":"Q1519"},
-  "al-ain": {"name":"Al Ain","zh":"艾因","zhHant":"艾因","subdivision":"AZ","position":[55.74,24.2305],"timezone":"Asia/Dubai","population":410000,"wikidata":"Q234600"},
-  "dubai": {"name":"Dubai","zh":"迪拜","zhHant":"杜拜","subdivision":"DU","position":[55.278,25.2319],"timezone":"Asia/Dubai","population":1400000,"wikidata":"Q612"},
-  "fujairah": {"name":"Fujairah","zh":"富查伊拉","zhHant":"富查伊拉","subdivision":"FU","position":[56.3375,25.1234],"timezone":"Asia/Dubai","population":94000,"wikidata":"Q4045"},
-  "jabal-ali": {"name":"Jabal Ali","zh":"杰贝阿里","zhHant":"傑貝阿里","subdivision":"DU","position":[55.0107,24.9762],"timezone":"Asia/Dubai","population":80000,"wikidata":"Q665502"},
-  "ras-al-khaimah": {"name":"Ras al Khaimah","zh":"哈伊马角","zhHant":"哈伊馬角","subdivision":"RK","position":[55.9428,25.7915],"timezone":"Asia/Dubai","population":160000,"wikidata":"Q2126436"},
-  "sharjah": {"name":"Sharjah","zh":"沙迦","zhHant":"沙加","subdivision":"SH","position":[55.4065,25.3714],"timezone":"Asia/Dubai","population":1100000,"wikidata":"Q289693"},
-  "umm-al-qaywayn": {"name":"Umm al Qaywayn","zh":"乌姆盖万","zhHant":"烏姆蓋萬","subdivision":"UQ","position":[55.5533,25.5653],"timezone":"Asia/Dubai","population":44000,"wikidata":"Q2788830"}
+  "abu-dhabi": {"names":{"en":"Abu Dhabi","zh-Hans":"阿布扎比","zh-Hant":"阿布扎比"},"subdivision":"AZ","position":[54.3666,24.4667],"timezone":"Asia/Dubai","population":600000,"wikidata":"Q1519"},
+  "al-ain": {"names":{"en":"Al Ain","zh-Hans":"艾因","zh-Hant":"艾因"},"subdivision":"AZ","position":[55.74,24.2305],"timezone":"Asia/Dubai","population":410000,"wikidata":"Q234600"},
+  "dubai": {"names":{"en":"Dubai","zh-Hans":"迪拜","zh-Hant":"杜拜"},"subdivision":"DU","position":[55.278,25.2319],"timezone":"Asia/Dubai","population":1400000,"wikidata":"Q612"},
+  "fujairah": {"names":{"en":"Fujairah","zh-Hans":"富查伊拉","zh-Hant":"富查伊拉"},"subdivision":"FU","position":[56.3375,25.1234],"timezone":"Asia/Dubai","population":94000,"wikidata":"Q4045"},
+  "jabal-ali": {"names":{"en":"Jabal Ali","zh-Hans":"杰贝阿里","zh-Hant":"傑貝阿里"},"subdivision":"DU","position":[55.0107,24.9762],"timezone":"Asia/Dubai","population":80000,"wikidata":"Q665502"},
+  "ras-al-khaimah": {"names":{"en":"Ras al Khaimah","zh-Hans":"哈伊马角","zh-Hant":"哈伊馬角"},"subdivision":"RK","position":[55.9428,25.7915],"timezone":"Asia/Dubai","population":160000,"wikidata":"Q2126436"},
+  "sharjah": {"names":{"en":"Sharjah","zh-Hans":"沙迦","zh-Hant":"沙加"},"subdivision":"SH","position":[55.4065,25.3714],"timezone":"Asia/Dubai","population":1100000,"wikidata":"Q289693"},
+  "umm-al-qaywayn": {"names":{"en":"Umm al Qaywayn","zh-Hans":"乌姆盖万","zh-Hant":"烏姆蓋萬"},"subdivision":"UQ","position":[55.5533,25.5653],"timezone":"Asia/Dubai","population":44000,"wikidata":"Q2788830"}
 }

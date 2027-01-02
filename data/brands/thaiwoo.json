@@ -1,7 +1,9 @@
 {
-  "name": "Thaiwoo",
-  "zh": "太舞滑雪小镇",
-  "zhHant": "太舞滑雪小鎮",
+  "names": {
+    "en": "Thaiwoo",
+    "zh-Hans": "太舞滑雪小镇",
+    "zh-Hant": "太舞滑雪小鎮"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "崇礼的滑雪场",

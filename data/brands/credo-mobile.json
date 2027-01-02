@@ -1,7 +1,7 @@
 {
-  "name": "CREDO Mobile",
-  "zh": "CREDO Mobile",
-  "zhHant": "CREDO Mobile",
+  "names": {
+    "en": "CREDO Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

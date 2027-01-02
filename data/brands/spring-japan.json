@@ -1,7 +1,9 @@
 {
-  "name": "Spring Japan",
-  "zh": "春秋航空日本",
-  "zhHant": "春秋航空日本",
+  "names": {
+    "en": "Spring Japan",
+    "zh-Hans": "春秋航空日本",
+    "zh-Hant": "春秋航空日本"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司"

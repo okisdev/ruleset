@@ -1,7 +1,7 @@
 {
-  "name": "Smoothie King",
-  "zh": "Smoothie King",
-  "zhHant": "Smoothie King",
+  "names": {
+    "en": "Smoothie King"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "果昔",

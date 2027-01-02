@@ -1,7 +1,9 @@
 {
-  "name": "Bandai Namco Entertainment",
-  "zh": "万代南梦宫娱乐",
-  "zhHant": "萬代南夢宮娛樂",
+  "names": {
+    "en": "Bandai Namco Entertainment",
+    "zh-Hans": "万代南梦宫娱乐",
+    "zh-Hant": "萬代南夢宮娛樂"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏",

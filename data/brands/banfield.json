@@ -1,7 +1,7 @@
 {
-  "name": "Banfield Pet Hospital",
-  "zh": "Banfield Pet Hospital",
-  "zhHant": "Banfield Pet Hospital",
+  "names": {
+    "en": "Banfield Pet Hospital"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "美国的宠物医院",

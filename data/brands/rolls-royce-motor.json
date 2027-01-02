@@ -1,7 +1,9 @@
 {
-  "name": "Rolls-Royce Motor Cars",
-  "zh": "劳斯莱斯",
-  "zhHant": "勞斯萊斯",
+  "names": {
+    "en": "Rolls-Royce Motor Cars",
+    "zh-Hans": "劳斯莱斯",
+    "zh-Hant": "勞斯萊斯"
+  },
   "owner": "bmw-group",
   "category": "lifestyle",
   "type": "automaker",

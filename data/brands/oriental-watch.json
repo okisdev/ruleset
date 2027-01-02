@@ -1,7 +1,9 @@
 {
-  "name": "Oriental Watch",
-  "zh": "东方表行",
-  "zhHant": "東方錶行",
+  "names": {
+    "en": "Oriental Watch",
+    "zh-Hans": "东方表行",
+    "zh-Hant": "東方錶行"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "香港的钟表店",

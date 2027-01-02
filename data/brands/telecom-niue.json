@@ -1,7 +1,9 @@
 {
-  "name": "Telecom Niue",
-  "zh": "Telecom 纽埃",
-  "zhHant": "Telecom 紐埃島",
+  "names": {
+    "en": "Telecom Niue",
+    "zh-Hans": "Telecom 纽埃",
+    "zh-Hant": "Telecom 紐埃島"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "纽埃的运营商",

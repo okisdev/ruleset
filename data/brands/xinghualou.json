@@ -1,7 +1,9 @@
 {
-  "name": "Xinghualou",
-  "zh": "杏花楼",
-  "zhHant": "杏花樓",
+  "names": {
+    "en": "Xinghualou",
+    "zh-Hans": "杏花楼",
+    "zh-Hant": "杏花樓"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "月饼",

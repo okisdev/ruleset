@@ -1,7 +1,9 @@
 {
-  "name": "Bhutan Telecom",
-  "zh": "不丹电信",
-  "zhHant": "不丹電信",
+  "names": {
+    "en": "Bhutan Telecom",
+    "zh-Hans": "不丹电信",
+    "zh-Hant": "不丹電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "不丹的运营商",

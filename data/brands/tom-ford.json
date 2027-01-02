@@ -1,7 +1,9 @@
 {
-  "name": "Tom Ford",
-  "zh": "汤姆福特",
-  "zhHant": "湯姆福特",
+  "names": {
+    "en": "Tom Ford",
+    "zh-Hans": "汤姆福特",
+    "zh-Hant": "湯姆福特"
+  },
   "owner": "estee-lauder-companies",
   "category": "shopping",
   "type": "health-beauty",

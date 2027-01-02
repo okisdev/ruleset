@@ -1,7 +1,9 @@
 {
-  "name": "Cinnamon Air",
-  "zh": "肉桂航空",
-  "zhHant": "肉桂航空",
+  "names": {
+    "en": "Cinnamon Air",
+    "zh-Hans": "肉桂航空",
+    "zh-Hant": "肉桂航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "斯里兰卡的航空公司",

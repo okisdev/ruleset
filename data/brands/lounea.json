@@ -1,7 +1,7 @@
 {
-  "name": "Lounea",
-  "zh": "Lounea",
-  "zhHant": "Lounea",
+  "names": {
+    "en": "Lounea"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "芬兰的宽带",

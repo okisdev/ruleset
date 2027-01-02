@@ -1,7 +1,7 @@
 {
-  "name": "Visual Studio",
-  "zh": "Visual Studio",
-  "zhHant": "Visual Studio",
+  "names": {
+    "en": "Visual Studio"
+  },
   "owner": "microsoft",
   "category": "developer",
   "type": "software",

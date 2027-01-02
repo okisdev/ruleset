@@ -1,7 +1,9 @@
 {
-  "name": "Universal Studios Japan",
-  "zh": "日本环球影城",
-  "zhHant": "日本環球影城",
+  "names": {
+    "en": "Universal Studios Japan",
+    "zh-Hans": "日本环球影城",
+    "zh-Hant": "日本環球影城"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "主题乐园",

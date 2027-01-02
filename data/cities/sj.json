@@ -1,3 +1,3 @@
 {
-  "longyearbyen": {"name":"Longyearbyen","zh":"朗伊尔城","zhHant":"朗伊爾城","position":[15.55,78.2167],"timezone":"Arctic/Longyearbyen","population":1200,"wikidata":"Q25923"}
+  "longyearbyen": {"names":{"en":"Longyearbyen","zh-Hans":"朗伊尔城","zh-Hant":"朗伊爾城"},"position":[15.55,78.2167],"timezone":"Arctic/Longyearbyen","population":1200,"wikidata":"Q25923"}
 }

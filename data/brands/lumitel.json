@@ -1,7 +1,7 @@
 {
-  "name": "Lumitel",
-  "zh": "Lumitel",
-  "zhHant": "Lumitel",
+  "names": {
+    "en": "Lumitel"
+  },
   "owner": "viettel",
   "category": "lifestyle",
   "type": "telecom",

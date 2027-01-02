@@ -1,7 +1,7 @@
 {
-  "name": "Fly2Sky",
-  "zh": "Fly2Sky",
-  "zhHant": "Fly2Sky",
+  "names": {
+    "en": "Fly2Sky"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "保加利亚的航空公司",

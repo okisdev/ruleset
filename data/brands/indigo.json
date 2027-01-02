@@ -1,7 +1,9 @@
 {
-  "name": "IndiGo",
-  "zh": "靛蓝航空",
-  "zhHant": "靛藍航空",
+  "names": {
+    "en": "IndiGo",
+    "zh-Hans": "靛蓝航空",
+    "zh-Hant": "靛藍航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

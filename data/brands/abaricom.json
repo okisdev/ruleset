@@ -1,7 +1,7 @@
 {
-  "name": "AbariCom",
-  "zh": "AbariCom",
-  "zhHant": "AbariCom",
+  "names": {
+    "en": "AbariCom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "博茨瓦纳的宽带",

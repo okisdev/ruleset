@@ -1,7 +1,7 @@
 {
-  "name": "RighTel",
-  "zh": "RighTel",
-  "zhHant": "RighTel",
+  "names": {
+    "en": "RighTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的运营商",

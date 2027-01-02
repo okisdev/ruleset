@@ -1,7 +1,9 @@
 {
-  "name": "Park Hyatt",
-  "zh": "柏悦酒店",
-  "zhHant": "柏悦酒店",
+  "names": {
+    "en": "Park Hyatt",
+    "zh-Hans": "柏悦酒店",
+    "zh-Hant": "柏悦酒店"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

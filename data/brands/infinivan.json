@@ -1,7 +1,7 @@
 {
-  "name": "InfiniVAN",
-  "zh": "InfiniVAN",
-  "zhHant": "InfiniVAN",
+  "names": {
+    "en": "InfiniVAN"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

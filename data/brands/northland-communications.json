@@ -1,7 +1,7 @@
 {
-  "name": "Northland Communications",
-  "zh": "Northland Communications",
-  "zhHant": "Northland Communications",
+  "names": {
+    "en": "Northland Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

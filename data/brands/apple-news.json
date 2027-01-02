@@ -1,7 +1,7 @@
 {
-  "name": "Apple News",
-  "zh": "Apple News",
-  "zhHant": "Apple News",
+  "names": {
+    "en": "Apple News"
+  },
   "owner": "apple",
   "category": "news",
   "type": "news",

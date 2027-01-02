@@ -1,7 +1,9 @@
 {
-  "name": "Great Wall Supermarket",
-  "zh": "大中华超市",
-  "zhHant": "大中華超市",
+  "names": {
+    "en": "Great Wall Supermarket",
+    "zh-Hans": "大中华超市",
+    "zh-Hant": "大中華超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的华人超市",

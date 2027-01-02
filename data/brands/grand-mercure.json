@@ -1,7 +1,9 @@
 {
-  "name": "Grand Mercure",
-  "zh": "美爵酒店",
-  "zhHant": "美爵酒店",
+  "names": {
+    "en": "Grand Mercure",
+    "zh-Hans": "美爵酒店",
+    "zh-Hant": "美爵酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

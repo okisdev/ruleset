@@ -1,7 +1,7 @@
 {
-  "name": "Novita AI",
-  "zh": "Novita AI",
-  "zhHant": "Novita AI",
+  "names": {
+    "en": "Novita AI"
+  },
   "category": "ai",
   "type": "ai",
   "about": "模型推理",

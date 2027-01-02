@@ -1,7 +1,7 @@
 {
-  "name": "Orion Telekom",
-  "zh": "Orion Telekom",
-  "zhHant": "Orion Telekom",
+  "names": {
+    "en": "Orion Telekom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塞尔维亚的宽带",

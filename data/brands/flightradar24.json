@@ -1,7 +1,7 @@
 {
-  "name": "Flightradar24",
-  "zh": "Flightradar24",
-  "zhHant": "Flightradar24",
+  "names": {
+    "en": "Flightradar24"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "航班追踪",

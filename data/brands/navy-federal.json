@@ -1,7 +1,7 @@
 {
-  "name": "Navy Federal Credit Union",
-  "zh": "Navy Federal Credit Union",
-  "zhHant": "Navy Federal Credit Union",
+  "names": {
+    "en": "Navy Federal Credit Union"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的信用合作社",

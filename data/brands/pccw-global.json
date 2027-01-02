@@ -1,7 +1,7 @@
 {
-  "name": "PCCW Global",
-  "zh": "PCCW Global",
-  "zhHant": "PCCW Global",
+  "names": {
+    "en": "PCCW Global"
+  },
   "owner": "pccw",
   "category": "lifestyle",
   "type": "telecom",

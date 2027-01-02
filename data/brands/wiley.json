@@ -1,7 +1,9 @@
 {
-  "name": "Wiley",
-  "zh": "威立",
-  "zhHant": "威立",
+  "names": {
+    "en": "Wiley",
+    "zh-Hans": "威立",
+    "zh-Hant": "威立"
+  },
   "category": "shopping",
   "type": "books",
   "about": "学术出版",

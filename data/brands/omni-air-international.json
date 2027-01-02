@@ -1,7 +1,7 @@
 {
-  "name": "Omni Air International",
-  "zh": "Omni Air International",
-  "zhHant": "Omni Air International",
+  "names": {
+    "en": "Omni Air International"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

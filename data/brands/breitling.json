@@ -1,7 +1,9 @@
 {
-  "name": "Breitling",
-  "zh": "百年灵",
-  "zhHant": "百年靈",
+  "names": {
+    "en": "Breitling",
+    "zh-Hans": "百年灵",
+    "zh-Hant": "百年靈"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "腕表",

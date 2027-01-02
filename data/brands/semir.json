@@ -1,7 +1,9 @@
 {
-  "name": "Semir",
-  "zh": "森马",
-  "zhHant": "森馬",
+  "names": {
+    "en": "Semir",
+    "zh-Hans": "森马",
+    "zh-Hant": "森馬"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "休闲服饰",

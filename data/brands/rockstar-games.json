@@ -1,7 +1,7 @@
 {
-  "name": "Rockstar Games",
-  "zh": "Rockstar Games",
-  "zhHant": "Rockstar Games",
+  "names": {
+    "en": "Rockstar Games"
+  },
   "owner": "take-two",
   "category": "gaming",
   "type": "gaming",

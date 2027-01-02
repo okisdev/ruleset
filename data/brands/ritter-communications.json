@@ -1,7 +1,7 @@
 {
-  "name": "Ritter Communications",
-  "zh": "Ritter Communications",
-  "zhHant": "Ritter Communications",
+  "names": {
+    "en": "Ritter Communications"
+  },
   "owner": "ritter",
   "category": "lifestyle",
   "type": "telecom",

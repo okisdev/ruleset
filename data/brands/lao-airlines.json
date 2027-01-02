@@ -1,7 +1,9 @@
 {
-  "name": "Lao Airlines",
-  "zh": "老挝航空",
-  "zhHant": "老撾航空",
+  "names": {
+    "en": "Lao Airlines",
+    "zh-Hans": "老挝航空",
+    "zh-Hant": "老撾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "老挝的航空公司",

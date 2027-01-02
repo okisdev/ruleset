@@ -46,46 +46,21 @@ const wide = (...stops: (number | ExpressionSpecification)[]): ExpressionSpecifi
 const state = (name: string): ExpressionSpecification => ['boolean', ['feature-state', name], false];
 
 /** What the language changes on the map. */
-export function labelsOf({ field, stack }: Words): [layer: string, property: 'text-field' | 'text-font', value: any][] {
-  const name = ['coalesce', ['get', field], ['get', 'name']];
+export function labelsOf({ tag, stack }: Words): [layer: string, property: 'text-field' | 'text-font', value: any][] {
   return [
-    ['region-name', 'text-field', name],
-    ['district-name', 'text-field', name],
     ['region-name', 'text-font', stack],
     ['district-name', 'text-font', stack],
-    ['town', 'text-field', name],
-    ['street-name', 'text-field', localName({ field })],
+    ['street-name', 'text-field', localName({ tag })],
     ['street-name', 'text-font', stack],
-    ['neighbourhood', 'text-field', localName({ field })],
+    ['neighbourhood', 'text-field', localName({ tag })],
     ['neighbourhood', 'text-font', stack],
     ['train-label', 'text-font', stack],
     ['train-direction', 'text-font', stack],
-    ['urban-name', 'text-field', name],
     ['urban-name', 'text-font', stack],
-    ['rail-hub-name', 'text-field', name],
     ['rail-hub-name', 'text-font', stack],
-    ['rail-call-name', 'text-field', name],
     ['rail-call-name', 'text-font', stack],
-    ['point-name', 'text-field', name],
     ['point-name', 'text-font', stack],
     ['point-cluster', 'text-font', stack],
-    [
-      'airport',
-      'text-field',
-      [
-        'step',
-        ['zoom'],
-        ['coalesce', ['get', 'iata'], name],
-        6,
-        [
-          'case',
-          ['has', 'iata'],
-          ['format', ['get', 'iata'], {}, '\n', {}, name, { 'font-scale': 0.85 }],
-          ['format', name, { 'font-scale': 0.85 }],
-        ],
-      ],
-    ],
-    ['airport-open', 'text-field', name],
     ['town', 'text-font', stack],
     ['airport', 'text-font', stack],
     ['airport-open', 'text-font', stack],
@@ -238,6 +213,7 @@ export function styleOf(
       ],
       minzoom: 4,
       layout: {
+        'text-field': ['get', 'title'],
         ...label('town'),
         'text-size': wide(4, 11.5, 10, 14),
         'symbol-sort-key': ['-', 0, ['get', 'population']],
@@ -263,6 +239,18 @@ export function styleOf(
       ],
       layout: {
         visibility: 'none',
+        'text-field': [
+          'step',
+          ['zoom'],
+          ['coalesce', ['get', 'iata'], ['get', 'title']],
+          6,
+          [
+            'case',
+            ['has', 'iata'],
+            ['format', ['get', 'iata'], {}, '\n', {}, ['get', 'title'], { 'font-scale': 0.85 }],
+            ['format', ['get', 'title'], { 'font-scale': 0.85 }],
+          ],
+        ],
         ...label('airport'),
         'text-size': 12,
         'symbol-sort-key': ['get', 'rank'],
@@ -327,6 +315,7 @@ export function styleOf(
       minzoom: 10,
       filter: ['!', ['has', 'point_count']],
       layout: {
+        'text-field': ['get', 'title'],
         ...label('point-name'),
         'icon-image': ['get', 'type'],
         'icon-size': wide(10, 0.75, 13, 1),
@@ -372,6 +361,7 @@ export function styleOf(
       type: 'symbol',
       source: 'open',
       layout: {
+        'text-field': ['get', 'title'],
         ...label('airport-open'),
         'text-size': 13,
         'text-variable-anchor': ['top', 'bottom', 'left', 'right'],

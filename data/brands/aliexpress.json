@@ -1,7 +1,9 @@
 {
-  "name": "AliExpress",
-  "zh": "速卖通",
-  "zhHant": "速賣通",
+  "names": {
+    "en": "AliExpress",
+    "zh-Hans": "速卖通",
+    "zh-Hant": "速賣通"
+  },
   "owner": "alibaba",
   "category": "shopping",
   "type": "online-shopping",

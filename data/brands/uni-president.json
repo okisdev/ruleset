@@ -1,7 +1,9 @@
 {
-  "name": "Uni-President",
-  "zh": "统一企业",
-  "zhHant": "統一企業",
+  "names": {
+    "en": "Uni-President",
+    "zh-Hans": "统一企业",
+    "zh-Hant": "統一企業"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "方便面与饮料",

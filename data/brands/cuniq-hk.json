@@ -1,7 +1,9 @@
 {
-  "name": "CUniq Hong Kong",
-  "zh": "中国联通香港",
-  "zhHant": "中國聯通香港",
+  "names": {
+    "en": "CUniq Hong Kong",
+    "zh-Hans": "中国联通香港",
+    "zh-Hant": "中國聯通香港"
+  },
   "owner": "china-unicom",
   "category": "lifestyle",
   "type": "telecom",

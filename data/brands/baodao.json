@@ -1,7 +1,9 @@
 {
-  "name": "Baodao Optical",
-  "zh": "宝岛眼镜",
-  "zhHant": "寶島眼鏡",
+  "names": {
+    "en": "Baodao Optical",
+    "zh-Hans": "宝岛眼镜",
+    "zh-Hant": "寶島眼鏡"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "眼镜连锁",

@@ -1,10 +1,10 @@
 {
-  "brac-airport": {"iata":"BWK","icao":"LDSB","type":"medium","name":"Brač Airport","zh":"布拉奇机场","zhHant":"布拉奇機場","city":"hr-brac","timezone":"Europe/Zagreb","position":[16.6784,43.2845]},
-  "dubrovnik-ru-er-boskovic-airport": {"iata":"DBV","icao":"LDDU","type":"large","name":"Dubrovnik Ruđer Bošković Airport","zh":"杜布罗夫尼克机场","zhHant":"杜布羅夫尼克機場","city":"hr-dubrovnik","timezone":"Europe/Zagreb","position":[18.2655,42.5622]},
-  "osijek-airport": {"iata":"OSI","icao":"LDOS","type":"medium","name":"Osijek Airport","zh":"奥西耶克机场","zhHant":"奧西耶克機場","city":"hr-osijek","timezone":"Europe/Zagreb","position":[18.8113,45.4624]},
-  "pula-airport": {"iata":"PUY","icao":"LDPL","type":"large","name":"Pula Airport","zh":"普拉机场","zhHant":"普拉機場","city":"hr-pula","timezone":"Europe/Zagreb","position":[13.9222,44.8935]},
-  "rijeka-airport": {"iata":"RJK","icao":"LDRI","type":"large","name":"Rijeka Airport","zh":"里耶卡机场","zhHant":"里耶卡機場","city":"hr-rijeka","timezone":"Europe/Zagreb","position":[14.5709,45.2164]},
-  "split-saint-jerome-airport": {"iata":"SPU","icao":"LDSP","type":"large","name":"Split Saint Jerome Airport","zh":"斯普利特机场","zhHant":"史普利特機場","city":"hr-split","timezone":"Europe/Zagreb","position":[16.298,43.5389]},
-  "zadar-airport": {"iata":"ZAD","icao":"LDZD","type":"large","name":"Zadar Airport","zh":"扎达尔机场","zhHant":"扎達爾機場","city":"hr-zadar","timezone":"Europe/Zagreb","position":[15.3536,44.097]},
-  "zagreb-franjo-tu-man-international-airport": {"iata":"ZAG","icao":"LDZA","type":"large","name":"Zagreb Franjo Tuđman International Airport","zh":"萨格勒布机场","zhHant":"薩格勒布機場","city":"hr-zagreb","timezone":"Europe/Zagreb","position":[16.0688,45.7429]}
+  "brac-airport": {"iata":"BWK","icao":"LDSB","type":"medium","names":{"en":"Brač Airport","zh-Hans":"布拉奇机场","zh-Hant":"布拉奇機場"},"city":"hr-brac","timezone":"Europe/Zagreb","position":[16.6784,43.2845]},
+  "dubrovnik-ru-er-boskovic-airport": {"iata":"DBV","icao":"LDDU","type":"large","names":{"en":"Dubrovnik Ruđer Bošković Airport","zh-Hans":"杜布罗夫尼克机场","zh-Hant":"杜布羅夫尼克機場"},"city":"hr-dubrovnik","timezone":"Europe/Zagreb","position":[18.2655,42.5622]},
+  "osijek-airport": {"iata":"OSI","icao":"LDOS","type":"medium","names":{"en":"Osijek Airport","zh-Hans":"奥西耶克机场","zh-Hant":"奧西耶克機場"},"city":"hr-osijek","timezone":"Europe/Zagreb","position":[18.8113,45.4624]},
+  "pula-airport": {"iata":"PUY","icao":"LDPL","type":"large","names":{"en":"Pula Airport","zh-Hans":"普拉机场","zh-Hant":"普拉機場"},"city":"hr-pula","timezone":"Europe/Zagreb","position":[13.9222,44.8935]},
+  "rijeka-airport": {"iata":"RJK","icao":"LDRI","type":"large","names":{"en":"Rijeka Airport","zh-Hans":"里耶卡机场","zh-Hant":"里耶卡機場"},"city":"hr-rijeka","timezone":"Europe/Zagreb","position":[14.5709,45.2164]},
+  "split-saint-jerome-airport": {"iata":"SPU","icao":"LDSP","type":"large","names":{"en":"Split Saint Jerome Airport","zh-Hans":"斯普利特机场","zh-Hant":"史普利特機場"},"city":"hr-split","timezone":"Europe/Zagreb","position":[16.298,43.5389]},
+  "zadar-airport": {"iata":"ZAD","icao":"LDZD","type":"large","names":{"en":"Zadar Airport","zh-Hans":"扎达尔机场","zh-Hant":"扎達爾機場"},"city":"hr-zadar","timezone":"Europe/Zagreb","position":[15.3536,44.097]},
+  "zagreb-franjo-tu-man-international-airport": {"iata":"ZAG","icao":"LDZA","type":"large","names":{"en":"Zagreb Franjo Tuđman International Airport","zh-Hans":"萨格勒布机场","zh-Hant":"薩格勒布機場"},"city":"hr-zagreb","timezone":"Europe/Zagreb","position":[16.0688,45.7429]}
 }

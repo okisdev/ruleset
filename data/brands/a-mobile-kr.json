@@ -1,7 +1,7 @@
 {
-  "name": "A Mobile Korea",
-  "zh": "A Mobile Korea",
-  "zhHant": "A Mobile Korea",
+  "names": {
+    "en": "A Mobile Korea"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "韩国的虚拟运营商",

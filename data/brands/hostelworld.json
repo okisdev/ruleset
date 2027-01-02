@@ -1,7 +1,7 @@
 {
-  "name": "Hostelworld",
-  "zh": "Hostelworld",
-  "zhHant": "Hostelworld",
+  "names": {
+    "en": "Hostelworld"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "青年旅舍预订",

@@ -1,7 +1,7 @@
 {
-  "name": "CITGO",
-  "zh": "CITGO",
-  "zhHant": "CITGO",
+  "names": {
+    "en": "CITGO"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

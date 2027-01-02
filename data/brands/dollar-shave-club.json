@@ -1,7 +1,7 @@
 {
-  "name": "Dollar Shave Club",
-  "zh": "Dollar Shave Club",
-  "zhHant": "Dollar Shave Club",
+  "names": {
+    "en": "Dollar Shave Club"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "剃须刀",

@@ -1,7 +1,7 @@
 {
-  "name": "Visnetwork",
-  "zh": "Visnetwork",
-  "zhHant": "Visnetwork",
+  "names": {
+    "en": "Visnetwork"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

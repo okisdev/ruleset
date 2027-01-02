@@ -1,8 +1,9 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { isTerritory, readTerritories } from '../directory/territories.ts';
-import { type Checks, isDate, isText } from '../directory/validation.ts';
+import { type Checks, isDate, namesError } from '../directory/validation.ts';
 import type { Institution } from '../formats.ts';
+import { localTo } from '../spelling.ts';
 import type { Institutions } from './subject.ts';
 
 export const bicCode = /^[A-Z0-9]{4}([A-Z]{2})[A-Z0-9]{2}$/;
@@ -30,11 +31,12 @@ export function loadBics(directory: string, checks: Checks): { territories: Inst
     isTerritory,
   )) {
     if (bicCode.exec(bic)?.[1].toLowerCase() !== region) fail(`${where}: is not a code of ${region}`);
-    if (!keys(entry, ['name', 'local', 'lei'], where)) continue;
-    if (![entry.name, entry.local ?? entry.name].every(isText)) fail(`${where}: names are one line of text`);
+    if (!keys(entry, ['names', 'lei'], where)) continue;
+    const error = namesError(entry.names);
+    if (error) fail(`${where}: ${error}`);
     if (!leiCode.test(entry.lei)) fail(`${where}: ${entry.lei} is not an LEI`);
     if (!territories.has(region)) territories.set(region, new Map());
-    territories.get(region)!.set(bic, entry);
+    territories.get(region)!.set(bic, { ...entry, ...localTo(region) });
   }
   return { territories, notice };
 }

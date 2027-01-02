@@ -1,7 +1,7 @@
 {
-  "name": "Resend",
-  "zh": "Resend",
-  "zhHant": "Resend",
+  "names": {
+    "en": "Resend"
+  },
   "category": "developer",
   "type": "software",
   "about": "邮件发送接口",

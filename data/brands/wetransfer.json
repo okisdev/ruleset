@@ -1,7 +1,7 @@
 {
-  "name": "WeTransfer",
-  "zh": "WeTransfer",
-  "zhHant": "WeTransfer",
+  "names": {
+    "en": "WeTransfer"
+  },
   "category": "storage",
   "type": "software",
   "about": "文件传输",

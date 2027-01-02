@@ -1,7 +1,7 @@
 {
-  "name": "LINE Pay",
-  "zh": "LINE Pay",
-  "zhHant": "LINE Pay",
+  "names": {
+    "en": "LINE Pay"
+  },
   "category": "finance",
   "type": "payment",
   "about": "日本和台湾的扫码支付",

@@ -1,7 +1,7 @@
 {
-  "name": "lifecell",
-  "zh": "lifecell",
-  "zhHant": "lifecell",
+  "names": {
+    "en": "lifecell"
+  },
   "owner": "dvl-telecom",
   "category": "lifestyle",
   "type": "telecom",

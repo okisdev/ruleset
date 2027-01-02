@@ -1,7 +1,9 @@
 {
-  "name": "37 Interactive",
-  "zh": "三七互娱",
-  "zhHant": "三七互娛",
+  "names": {
+    "en": "37 Interactive",
+    "zh-Hans": "三七互娱",
+    "zh-Hant": "三七互娛"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏",

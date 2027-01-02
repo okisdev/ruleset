@@ -1,7 +1,9 @@
 {
-  "name": "Telenet North Macedonia",
-  "zh": "Telenet 北马其顿",
-  "zhHant": "Telenet 北馬其頓",
+  "names": {
+    "en": "Telenet North Macedonia",
+    "zh-Hans": "Telenet 北马其顿",
+    "zh-Hant": "Telenet 北馬其頓"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "北马其顿的宽带",

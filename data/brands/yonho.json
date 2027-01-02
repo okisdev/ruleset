@@ -1,7 +1,9 @@
 {
-  "name": "Yonho",
-  "zh": "永和豆浆",
-  "zhHant": "永和豆漿",
+  "names": {
+    "en": "Yonho",
+    "zh-Hans": "永和豆浆",
+    "zh-Hant": "永和豆漿"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "早餐",

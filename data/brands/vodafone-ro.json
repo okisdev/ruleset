@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Romania",
-  "zh": "Vodafone 罗马尼亚",
-  "zhHant": "Vodafone 羅馬尼亞",
+  "names": {
+    "en": "Vodafone Romania",
+    "zh-Hans": "Vodafone 罗马尼亚",
+    "zh-Hant": "Vodafone 羅馬尼亞"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

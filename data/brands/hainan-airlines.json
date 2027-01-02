@@ -1,7 +1,9 @@
 {
-  "name": "Hainan Airlines",
-  "zh": "海南航空",
-  "zhHant": "海南航空",
+  "names": {
+    "en": "Hainan Airlines",
+    "zh-Hans": "海南航空",
+    "zh-Hant": "海南航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

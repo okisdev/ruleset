@@ -1,7 +1,7 @@
 {
-  "name": "Air Wisconsin",
-  "zh": "Air Wisconsin",
-  "zhHant": "Air Wisconsin",
+  "names": {
+    "en": "Air Wisconsin"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

@@ -1,5 +1,5 @@
 {
-  "001wcrf15": {"name":"Oceania University of Medicine","aliases":["OUM"],"place":"Apia","position":[-171.7646,-13.8463],"domains":["oum.edu.ws"],"url":"https://oum.edu.ws","established":2002,"links":1},
-  "006pnw132": {"name":"National University of Samoa","zh":"萨摩亚国立大学","zhHant":"薩摩亞國立大學","local":"Le Iunivesite Aoao o Samoa","place":"Apia","position":[-171.7503,-13.851],"domains":["nus.edu.ws"],"url":"https://www.nus.edu.ws","established":1984,"links":11},
-  "03be9n013": {"name":"University of the South Pacific - Samoa Campus","aliases":["USP Samoa","University of the South Pacific Samoa"],"place":"Apia","position":[-171.7615,-13.8375],"domains":["usp.ac.fj"],"url":"https://www.usp.ac.fj/samoa/","established":1977,"links":0}
+  "001wcrf15": {"names":{"en":"Oceania University of Medicine"},"aliases":["OUM"],"place":"Apia","position":[-171.7646,-13.8463],"domains":["oum.edu.ws"],"url":"https://oum.edu.ws","established":2002,"links":1},
+  "006pnw132": {"names":{"en":"National University of Samoa","zh-Hans":"萨摩亚国立大学","zh-Hant":"薩摩亞國立大學","sm":"Le Iunivesite Aoao o Samoa"},"place":"Apia","position":[-171.7503,-13.851],"domains":["nus.edu.ws"],"url":"https://www.nus.edu.ws","established":1984,"links":11},
+  "03be9n013": {"names":{"en":"University of the South Pacific - Samoa Campus"},"aliases":["USP Samoa","University of the South Pacific Samoa"],"place":"Apia","position":[-171.7615,-13.8375],"domains":["usp.ac.fj"],"url":"https://www.usp.ac.fj/samoa/","established":1977,"links":0}
 }

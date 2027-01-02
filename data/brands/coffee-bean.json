@@ -1,7 +1,9 @@
 {
-  "name": "The Coffee Bean & Tea Leaf",
-  "zh": "香啡缤",
-  "zhHant": "香啡繽",
+  "names": {
+    "en": "The Coffee Bean & Tea Leaf",
+    "zh-Hans": "香啡缤",
+    "zh-Hant": "香啡繽"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "咖啡",

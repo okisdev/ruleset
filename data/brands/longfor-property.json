@@ -1,7 +1,9 @@
 {
-  "name": "Longfor Services",
-  "zh": "龙湖智创生活",
-  "zhHant": "龍湖智創生活",
+  "names": {
+    "en": "Longfor Services",
+    "zh-Hans": "龙湖智创生活",
+    "zh-Hant": "龍湖智創生活"
+  },
   "owner": "longfor",
   "category": "lifestyle",
   "type": "property",

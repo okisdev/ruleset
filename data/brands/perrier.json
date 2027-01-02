@@ -1,7 +1,9 @@
 {
-  "name": "Perrier",
-  "zh": "巴黎水",
-  "zhHant": "巴黎水",
+  "names": {
+    "en": "Perrier",
+    "zh-Hans": "巴黎水",
+    "zh-Hant": "巴黎水"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "气泡水",

@@ -1,7 +1,7 @@
 {
-  "name": "Metroset",
-  "zh": "Metroset",
-  "zhHant": "Metroset",
+  "names": {
+    "en": "Metroset"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

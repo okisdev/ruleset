@@ -1,7 +1,9 @@
 {
-  "name": "Comnet Uzbekistan",
-  "zh": "Comnet 乌兹别克斯坦",
-  "zhHant": "Comnet 烏茲別克",
+  "names": {
+    "en": "Comnet Uzbekistan",
+    "zh-Hans": "Comnet 乌兹别克斯坦",
+    "zh-Hant": "Comnet 烏茲別克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌兹别克斯坦的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Orange Burkina Faso",
-  "zh": "Orange 布基纳法索",
-  "zhHant": "Orange 布基納法索",
+  "names": {
+    "en": "Orange Burkina Faso",
+    "zh-Hans": "Orange 布基纳法索",
+    "zh-Hant": "Orange 布基納法索"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

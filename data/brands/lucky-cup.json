@@ -1,7 +1,9 @@
 {
-  "name": "Lucky Cup",
-  "zh": "幸运咖",
-  "zhHant": "幸運咖",
+  "names": {
+    "en": "Lucky Cup",
+    "zh-Hans": "幸运咖",
+    "zh-Hant": "幸運咖"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "咖啡",

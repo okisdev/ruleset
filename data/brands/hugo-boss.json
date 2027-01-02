@@ -1,7 +1,9 @@
 {
-  "name": "Hugo Boss",
-  "zh": "雨果博斯",
-  "zhHant": "雨果博斯",
+  "names": {
+    "en": "Hugo Boss",
+    "zh-Hans": "雨果博斯",
+    "zh-Hant": "雨果博斯"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "男装",

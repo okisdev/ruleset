@@ -1,7 +1,7 @@
 {
-  "name": "BIGLOBE",
-  "zh": "BIGLOBE",
-  "zhHant": "BIGLOBE",
+  "names": {
+    "en": "BIGLOBE"
+  },
   "owner": "kddi",
   "category": "lifestyle",
   "type": "telecom",

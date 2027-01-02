@@ -1,7 +1,9 @@
 {
-  "name": "Wing On Travel",
-  "zh": "永安旅游",
-  "zhHant": "永安旅遊",
+  "names": {
+    "en": "Wing On Travel",
+    "zh-Hans": "永安旅游",
+    "zh-Hant": "永安旅遊"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "香港的旅行社",

@@ -1,7 +1,9 @@
 {
-  "name": "GF Fund",
-  "zh": "广发基金",
-  "zhHant": "廣發基金",
+  "names": {
+    "en": "GF Fund",
+    "zh-Hans": "广发基金",
+    "zh-Hant": "廣發基金"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金公司",

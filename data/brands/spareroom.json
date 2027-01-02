@@ -1,7 +1,7 @@
 {
-  "name": "SpareRoom",
-  "zh": "SpareRoom",
-  "zhHant": "SpareRoom",
+  "names": {
+    "en": "SpareRoom"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "找室友",

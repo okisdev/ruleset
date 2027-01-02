@@ -1,7 +1,9 @@
 {
-  "name": "Coca-Cola",
-  "zh": "可口可乐",
-  "zhHant": "可口可樂",
+  "names": {
+    "en": "Coca-Cola",
+    "zh-Hans": "可口可乐",
+    "zh-Hant": "可口可樂"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "饮料",

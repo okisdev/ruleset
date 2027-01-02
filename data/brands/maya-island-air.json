@@ -1,7 +1,7 @@
 {
-  "name": "Maya Island Air",
-  "zh": "Maya Island Air",
-  "zhHant": "Maya Island Air",
+  "names": {
+    "en": "Maya Island Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伯利兹的航空公司",

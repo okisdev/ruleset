@@ -1,7 +1,7 @@
 {
-  "name": "Olive Garden",
-  "zh": "Olive Garden",
-  "zhHant": "Olive Garden",
+  "names": {
+    "en": "Olive Garden"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的意大利菜",

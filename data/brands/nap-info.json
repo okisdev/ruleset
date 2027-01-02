@@ -1,7 +1,7 @@
 {
-  "name": "NAP Info",
-  "zh": "NAP Info",
-  "zhHant": "NAP Info",
+  "names": {
+    "en": "NAP Info"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

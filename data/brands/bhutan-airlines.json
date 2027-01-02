@@ -1,7 +1,9 @@
 {
-  "name": "Bhutan Airlines",
-  "zh": "不丹航空",
-  "zhHant": "不丹航空",
+  "names": {
+    "en": "Bhutan Airlines",
+    "zh-Hans": "不丹航空",
+    "zh-Hant": "不丹航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "不丹的航空公司",

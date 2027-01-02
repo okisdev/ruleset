@@ -1,7 +1,7 @@
 {
-  "name": "Chewy",
-  "zh": "Chewy",
-  "zhHant": "Chewy",
+  "names": {
+    "en": "Chewy"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "美国的宠物用品电商",

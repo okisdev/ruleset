@@ -1,7 +1,9 @@
 {
-  "name": "Partner Israel",
-  "zh": "Partner 以色列",
-  "zhHant": "Partner 以色列",
+  "names": {
+    "en": "Partner Israel",
+    "zh-Hans": "Partner 以色列",
+    "zh-Hant": "Partner 以色列"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "以色列的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Tumi",
-  "zh": "途明",
-  "zhHant": "途明",
+  "names": {
+    "en": "Tumi",
+    "zh-Hans": "途明",
+    "zh-Hant": "途明"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "行李箱",

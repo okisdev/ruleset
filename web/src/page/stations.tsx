@@ -1,3 +1,4 @@
+import { signOf, titleOf } from 'atlas-pipeline/languages';
 import type { AccessFile } from '../access.ts';
 import { AccessLinks, accessOf } from './access.tsx';
 import { Guide, isGuided } from './guide.tsx';
@@ -23,7 +24,7 @@ export function StationRow({ station, city, go }: { station: Station; city?: str
         <i aria-hidden>
           <StationIcon station={station} />
         </i>
-        <b>{station[words.field]}</b>
+        <b>{titleOf(station, words.tag)}</b>
         <small>{station.code ?? city}</small>
       </Go>
     </li>
@@ -58,7 +59,7 @@ export function StationRows({
           <StationRow
             key={station.id}
             station={station}
-            city={city && !isTerritoryItself(city) ? city[words.field] : undefined}
+            city={city && !isTerritoryItself(city) ? titleOf(city, words.tag) : undefined}
             go={go}
           />
         );
@@ -100,7 +101,7 @@ export function StationCard({
   ]);
   const open = openView(views, route);
   const station = asked.value?.find((station) => station.id === id);
-  const title = station?.[words.field] ?? words.station;
+  const title = titleOf(station, words.tag) ?? words.station;
   const city = directory.cities.find((city) => city.id === station?.city);
   const networks = directory.transport.filter(({ id }) => station?.networks?.includes(id));
   return (
@@ -108,7 +109,7 @@ export function StationCard({
       <Head
         title={title}
         mark={<Sign>{station && <StationIcon station={station} />}</Sign>}
-        note={[station?.local, station?.name, placeName(place, words)]
+        note={[station && signOf(station, words.tag), station?.names.en, placeName(place, words)]
           .filter((part, index, all) => part && part !== title && all.indexOf(part) === index)
           .join(' · ')}
         back={{ place, kind: TRAVEL.id, type: RAILWAY }}
@@ -138,7 +139,7 @@ export function StationCard({
               {networks.map((network) => (
                 <Go key={network.id} to={{ network: network.id, stop: station.id }} go={go}>
                   <StationIcon station={station} />
-                  {network[words.field]}
+                  {titleOf(network, words.tag)}
                   <ChevronRightIcon />
                 </Go>
               ))}

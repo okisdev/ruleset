@@ -1,7 +1,7 @@
 {
-  "name": "ATA Airlines",
-  "zh": "ATA Airlines",
-  "zhHant": "ATA Airlines",
+  "names": {
+    "en": "ATA Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司",

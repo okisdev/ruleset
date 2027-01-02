@@ -1,7 +1,7 @@
 {
-  "name": "Nijiya Market",
-  "zh": "Nijiya Market",
-  "zhHant": "Nijiya Market",
+  "names": {
+    "en": "Nijiya Market"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的日本超市",

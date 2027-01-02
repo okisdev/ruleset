@@ -1,7 +1,7 @@
 {
-  "name": "Anywheel",
-  "zh": "Anywheel",
-  "zhHant": "Anywheel",
+  "names": {
+    "en": "Anywheel"
+  },
   "category": "lifestyle",
   "type": "bike-sharing",
   "about": "新加坡的共享单车",

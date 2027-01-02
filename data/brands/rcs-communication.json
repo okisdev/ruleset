@@ -1,7 +1,7 @@
 {
-  "name": "RCS Communication",
-  "zh": "RCS Communication",
-  "zhHant": "RCS Communication",
+  "names": {
+    "en": "RCS Communication"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南苏丹的卫星宽带",

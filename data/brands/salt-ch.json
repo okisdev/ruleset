@@ -1,7 +1,9 @@
 {
-  "name": "Salt Switzerland",
-  "zh": "Salt 瑞士",
-  "zhHant": "Salt 瑞士",
+  "names": {
+    "en": "Salt Switzerland",
+    "zh-Hans": "Salt 瑞士",
+    "zh-Hant": "Salt 瑞士"
+  },
   "owner": "salt-mobile",
   "category": "lifestyle",
   "type": "telecom",

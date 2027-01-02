@@ -1,7 +1,9 @@
 {
-  "name": "Qingxi",
-  "zh": "轻喜到家",
-  "zhHant": "輕喜到家",
+  "names": {
+    "en": "Qingxi",
+    "zh-Hans": "轻喜到家",
+    "zh-Hant": "輕喜到家"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "家政",

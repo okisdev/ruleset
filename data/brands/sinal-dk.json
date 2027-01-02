@@ -1,7 +1,7 @@
 {
-  "name": "Sinal",
-  "zh": "Sinal",
-  "zhHant": "Sinal",
+  "names": {
+    "en": "Sinal"
+  },
   "owner": "norlys",
   "category": "lifestyle",
   "type": "telecom",

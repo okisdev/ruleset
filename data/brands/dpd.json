@@ -1,7 +1,7 @@
 {
-  "name": "DPD",
-  "zh": "DPD",
-  "zhHant": "DPD",
+  "names": {
+    "en": "DPD"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "欧洲的快递",

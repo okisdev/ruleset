@@ -1,7 +1,7 @@
 {
-  "name": "Populoos",
-  "zh": "Populoos",
-  "zhHant": "Populoos",
+  "names": {
+    "en": "Populoos"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

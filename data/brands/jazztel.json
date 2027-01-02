@@ -1,7 +1,7 @@
 {
-  "name": "Jazztel",
-  "zh": "Jazztel",
-  "zhHant": "Jazztel",
+  "names": {
+    "en": "Jazztel"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

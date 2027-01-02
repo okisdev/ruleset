@@ -1,7 +1,9 @@
 {
-  "name": "MTN Cameroon",
-  "zh": "MTN 喀麦隆",
-  "zhHant": "MTN 喀麥隆",
+  "names": {
+    "en": "MTN Cameroon",
+    "zh-Hans": "MTN 喀麦隆",
+    "zh-Hant": "MTN 喀麥隆"
+  },
   "owner": "mtn-group",
   "category": "lifestyle",
   "type": "telecom",

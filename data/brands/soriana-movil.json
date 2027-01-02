@@ -1,7 +1,7 @@
 {
-  "name": "Soriana Móvil",
-  "zh": "Soriana Móvil",
-  "zhHant": "Soriana Móvil",
+  "names": {
+    "en": "Soriana Móvil"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的虚拟运营商",

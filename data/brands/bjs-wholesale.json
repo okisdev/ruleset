@@ -1,7 +1,7 @@
 {
-  "name": "BJ's Wholesale Club",
-  "zh": "BJ's Wholesale Club",
-  "zhHant": "BJ's Wholesale Club",
+  "names": {
+    "en": "BJ's Wholesale Club"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的会员制仓储店",

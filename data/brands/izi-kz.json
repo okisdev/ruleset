@@ -1,7 +1,9 @@
 {
-  "name": "IZI Kazakhstan",
-  "zh": "IZI 哈萨克斯坦",
-  "zhHant": "IZI 哈薩克",
+  "names": {
+    "en": "IZI Kazakhstan",
+    "zh-Hans": "IZI 哈萨克斯坦",
+    "zh-Hant": "IZI 哈薩克"
+  },
   "owner": "veon",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "NettoKOM",
-  "zh": "NettoKOM",
-  "zhHant": "NettoKOM",
+  "names": {
+    "en": "NettoKOM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的虚拟运营商",

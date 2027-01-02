@@ -1,7 +1,9 @@
 {
-  "name": "The Shilla",
-  "zh": "新罗酒店",
-  "zhHant": "新羅酒店",
+  "names": {
+    "en": "The Shilla",
+    "zh-Hans": "新罗酒店",
+    "zh-Hant": "新羅酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "韩国的酒店",

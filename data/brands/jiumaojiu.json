@@ -1,7 +1,9 @@
 {
-  "name": "Jiumaojiu",
-  "zh": "九毛九",
-  "zhHant": "九毛九",
+  "names": {
+    "en": "Jiumaojiu",
+    "zh-Hans": "九毛九",
+    "zh-Hant": "九毛九"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "西北菜",

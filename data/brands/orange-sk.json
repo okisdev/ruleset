@@ -1,7 +1,9 @@
 {
-  "name": "Orange Slovakia",
-  "zh": "Orange 斯洛伐克",
-  "zhHant": "Orange 斯洛伐克",
+  "names": {
+    "en": "Orange Slovakia",
+    "zh-Hans": "Orange 斯洛伐克",
+    "zh-Hant": "Orange 斯洛伐克"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Ben",
-  "zh": "Ben",
-  "zhHant": "Ben",
+  "names": {
+    "en": "Ben"
+  },
   "owner": "odido",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Widerøe",
-  "zh": "维德罗航空",
-  "zhHant": "維德羅航空",
+  "names": {
+    "en": "Widerøe",
+    "zh-Hans": "维德罗航空",
+    "zh-Hant": "維德羅航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "挪威的航空公司",

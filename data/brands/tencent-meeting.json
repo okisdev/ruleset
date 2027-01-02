@@ -1,7 +1,9 @@
 {
-  "name": "Tencent Meeting",
-  "zh": "腾讯会议",
-  "zhHant": "騰訊會議",
+  "names": {
+    "en": "Tencent Meeting",
+    "zh-Hans": "腾讯会议",
+    "zh-Hant": "騰訊會議"
+  },
   "owner": "tencent",
   "category": "productivity",
   "type": "software",

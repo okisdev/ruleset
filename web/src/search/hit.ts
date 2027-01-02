@@ -2,7 +2,7 @@ import type {
   Airport,
   PageBrand as Brand,
   PageCity as City,
-  Names,
+  Named,
   OrganizationKind,
   OrganizationNames,
   PageNetwork,
@@ -19,7 +19,7 @@ export type Subject =
   /** A line or a place of a network. */
   | { transport: TransportName }
   /** Who runs lines of a network. */
-  | { operator: Names; network: string }
+  | { operator: Named; network: string }
   /** The number of a train. */
   | { trip: string; network: string }
   | { brand: Brand; place?: string }
@@ -34,7 +34,7 @@ export type Subject =
   /** A phone number with its calling code, or the start of one. */
   | { number: string; region?: string; origin: Origin }
   | { organization: OrganizationNames; kind: OrganizationKind }
-  | { bic: string; name: string; local?: string; place: string };
+  | (Named & { bic: string; place: string });
 
 /** How well the text fits, from the whole of a name or code to a part somewhere inside. */
 export const WHOLE = 0;

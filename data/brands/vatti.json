@@ -1,7 +1,9 @@
 {
-  "name": "Vatti",
-  "zh": "华帝",
-  "zhHant": "華帝",
+  "names": {
+    "en": "Vatti",
+    "zh-Hans": "华帝",
+    "zh-Hant": "華帝"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "厨房电器",

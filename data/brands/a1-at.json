@@ -1,7 +1,9 @@
 {
-  "name": "A1 Austria",
-  "zh": "A1 奥地利",
-  "zhHant": "A1 奧地利",
+  "names": {
+    "en": "A1 Austria",
+    "zh-Hans": "A1 奥地利",
+    "zh-Hant": "A1 奧地利"
+  },
   "owner": "a1-group",
   "category": "lifestyle",
   "type": "telecom",

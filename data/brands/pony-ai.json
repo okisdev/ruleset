@@ -1,7 +1,9 @@
 {
-  "name": "Pony.ai",
-  "zh": "小马智行",
-  "zhHant": "小馬智行",
+  "names": {
+    "en": "Pony.ai",
+    "zh-Hans": "小马智行",
+    "zh-Hant": "小馬智行"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "自动驾驶出租车",

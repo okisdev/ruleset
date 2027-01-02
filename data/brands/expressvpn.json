@@ -1,7 +1,7 @@
 {
-  "name": "ExpressVPN",
-  "zh": "ExpressVPN",
-  "zhHant": "ExpressVPN",
+  "names": {
+    "en": "ExpressVPN"
+  },
   "category": "productivity",
   "type": "software",
   "about": "VPN",

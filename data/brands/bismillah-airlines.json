@@ -1,7 +1,7 @@
 {
-  "name": "Bismillah Airlines",
-  "zh": "Bismillah Airlines",
-  "zhHant": "Bismillah Airlines",
+  "names": {
+    "en": "Bismillah Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "孟加拉国的货运航空公司",

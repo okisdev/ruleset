@@ -1,7 +1,7 @@
 {
-  "name": "Luma AI",
-  "zh": "Luma AI",
-  "zhHant": "Luma AI",
+  "names": {
+    "en": "Luma AI"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

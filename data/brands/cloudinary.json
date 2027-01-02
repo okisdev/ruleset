@@ -1,7 +1,7 @@
 {
-  "name": "Cloudinary",
-  "zh": "Cloudinary",
-  "zhHant": "Cloudinary",
+  "names": {
+    "en": "Cloudinary"
+  },
   "category": "cloud",
   "type": "software",
   "about": "图片处理",

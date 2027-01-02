@@ -1,7 +1,9 @@
 {
-  "name": "Kam Kee Cafe",
-  "zh": "金记冰室",
-  "zhHant": "金記冰室",
+  "names": {
+    "en": "Kam Kee Cafe",
+    "zh-Hans": "金记冰室",
+    "zh-Hant": "金記冰室"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "香港的冰室",

@@ -1,7 +1,7 @@
 {
-  "name": "North-Wright Airways",
-  "zh": "North-Wright Airways",
-  "zhHant": "North-Wright Airways",
+  "names": {
+    "en": "North-Wright Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

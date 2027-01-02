@@ -1,7 +1,9 @@
 {
-  "name": "MTS Russia",
-  "zh": "俄罗斯移动电信系统公司",
-  "zhHant": "俄羅斯移動電信系統公司",
+  "names": {
+    "en": "MTS Russia",
+    "zh-Hans": "俄罗斯移动电信系统公司",
+    "zh-Hant": "俄羅斯移動電信系統公司"
+  },
   "owner": "mts-group",
   "category": "lifestyle",
   "type": "telecom",

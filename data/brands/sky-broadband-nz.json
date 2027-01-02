@@ -1,7 +1,9 @@
 {
-  "name": "Sky Broadband New Zealand",
-  "zh": "Sky Broadband 新西兰",
-  "zhHant": "Sky Broadband 紐西蘭",
+  "names": {
+    "en": "Sky Broadband New Zealand",
+    "zh-Hans": "Sky Broadband 新西兰",
+    "zh-Hant": "Sky Broadband 紐西蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

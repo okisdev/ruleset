@@ -1,7 +1,9 @@
 {
-  "name": "Elsevier",
-  "zh": "爱思唯尔",
-  "zhHant": "愛思唯爾",
+  "names": {
+    "en": "Elsevier",
+    "zh-Hans": "爱思唯尔",
+    "zh-Hant": "愛思唯爾"
+  },
   "category": "shopping",
   "type": "books",
   "about": "学术出版",

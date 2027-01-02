@@ -1,7 +1,9 @@
 {
-  "name": "SBB",
-  "zh": "瑞士联邦铁路",
-  "zhHant": "瑞士聯邦鐵路",
+  "names": {
+    "en": "SBB",
+    "zh-Hans": "瑞士联邦铁路",
+    "zh-Hant": "瑞士聯邦鐵路"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "瑞士的铁路",

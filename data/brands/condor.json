@@ -1,7 +1,9 @@
 {
-  "name": "Condor",
-  "zh": "神鹰航空",
-  "zhHant": "神鷹航空",
+  "names": {
+    "en": "Condor",
+    "zh-Hans": "神鹰航空",
+    "zh-Hant": "神鷹航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "德国的航空公司",

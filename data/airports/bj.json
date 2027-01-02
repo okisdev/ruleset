@@ -1,3 +1,3 @@
 {
-  "cotonou-cadjehoun-international-airport": {"iata":"COO","icao":"DBBB","type":"large","name":"Cotonou Cadjehoun International Airport","zh":"科托努国际机场","zhHant":"科托努國際機場","city":"bj-cotonou","timezone":"Africa/Porto-Novo","position":[2.3844,6.3572]}
+  "cotonou-cadjehoun-international-airport": {"iata":"COO","icao":"DBBB","type":"large","names":{"en":"Cotonou Cadjehoun International Airport","zh-Hans":"科托努国际机场","zh-Hant":"科托努國際機場"},"city":"bj-cotonou","timezone":"Africa/Porto-Novo","position":[2.3844,6.3572]}
 }

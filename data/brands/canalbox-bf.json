@@ -1,7 +1,9 @@
 {
-  "name": "CanalBox Burkina Faso",
-  "zh": "CanalBox 布基纳法索",
-  "zhHant": "CanalBox 布基納法索",
+  "names": {
+    "en": "CanalBox Burkina Faso",
+    "zh-Hans": "CanalBox 布基纳法索",
+    "zh-Hant": "CanalBox 布基納法索"
+  },
   "owner": "canal-plus",
   "category": "lifestyle",
   "type": "telecom",

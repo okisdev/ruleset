@@ -1,7 +1,7 @@
 {
-  "name": "Telegram",
-  "zh": "Telegram",
-  "zhHant": "Telegram",
+  "names": {
+    "en": "Telegram"
+  },
   "category": "social",
   "type": "social",
   "about": "即时通讯会员",

@@ -1,6 +1,6 @@
 {
-  "joshua-mqabuko-nkomo-international-airport": {"iata":"BUQ","icao":"FVJN","type":"large","name":"Joshua Mqabuko Nkomo International Airport","zh":"约书亚·恩科莫国际机场","zhHant":"約書亞·恩科莫國際機場","city":"zw-bulawayo","timezone":"Africa/Harare","position":[28.6229,-20.0163]},
-  "kariba-airport": {"iata":"KAB","icao":"FVKB","type":"medium","name":"Kariba Airport","zh":"卡里巴机场","zhHant":"卡里巴機場","city":"zw-kariba","timezone":"Africa/Harare","position":[28.885,-16.5198]},
-  "robert-gabriel-mugabe-international-airport": {"iata":"HRE","icao":"FVRG","type":"large","name":"Robert Gabriel Mugabe International Airport","zh":"哈拉雷国际机场","zhHant":"哈拉雷國際機場","city":"zw-harare","timezone":"Africa/Harare","position":[31.0928,-17.9318]},
-  "victoria-falls-international-airport": {"iata":"VFA","icao":"FVFA","type":"large","name":"Victoria Falls International Airport","zh":"维多利亚瀑布城机场","zhHant":"維多利亞瀑布城機場","city":"zw-victoria-falls","timezone":"Africa/Harare","position":[25.8369,-18.0974]}
+  "joshua-mqabuko-nkomo-international-airport": {"iata":"BUQ","icao":"FVJN","type":"large","names":{"en":"Joshua Mqabuko Nkomo International Airport","zh-Hans":"约书亚·恩科莫国际机场","zh-Hant":"約書亞·恩科莫國際機場"},"city":"zw-bulawayo","timezone":"Africa/Harare","position":[28.6229,-20.0163]},
+  "kariba-airport": {"iata":"KAB","icao":"FVKB","type":"medium","names":{"en":"Kariba Airport","zh-Hans":"卡里巴机场","zh-Hant":"卡里巴機場"},"city":"zw-kariba","timezone":"Africa/Harare","position":[28.885,-16.5198]},
+  "robert-gabriel-mugabe-international-airport": {"iata":"HRE","icao":"FVRG","type":"large","names":{"en":"Robert Gabriel Mugabe International Airport","zh-Hans":"哈拉雷国际机场","zh-Hant":"哈拉雷國際機場"},"city":"zw-harare","timezone":"Africa/Harare","position":[31.0928,-17.9318]},
+  "victoria-falls-international-airport": {"iata":"VFA","icao":"FVFA","type":"large","names":{"en":"Victoria Falls International Airport","zh-Hans":"维多利亚瀑布城机场","zh-Hant":"維多利亞瀑布城機場"},"city":"zw-victoria-falls","timezone":"Africa/Harare","position":[25.8369,-18.0974]}
 }

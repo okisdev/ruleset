@@ -1,7 +1,9 @@
 {
-  "name": "Bluecom Somalia",
-  "zh": "Bluecom 索马里",
-  "zhHant": "Bluecom 索馬里",
+  "names": {
+    "en": "Bluecom Somalia",
+    "zh-Hans": "Bluecom 索马里",
+    "zh-Hant": "Bluecom 索馬里"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "索马里的宽带",

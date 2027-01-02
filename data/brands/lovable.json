@@ -1,7 +1,7 @@
 {
-  "name": "Lovable",
-  "zh": "Lovable",
-  "zhHant": "Lovable",
+  "names": {
+    "en": "Lovable"
+  },
   "category": "ai",
   "type": "software",
   "domains": [

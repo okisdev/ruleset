@@ -1,7 +1,9 @@
 {
-  "name": "Kenzo",
-  "zh": "凯卓",
-  "zhHant": "凱卓",
+  "names": {
+    "en": "Kenzo",
+    "zh-Hans": "凯卓",
+    "zh-Hant": "凱卓"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

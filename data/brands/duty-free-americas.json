@@ -1,7 +1,7 @@
 {
-  "name": "Duty Free Americas",
-  "zh": "Duty Free Americas",
-  "zhHant": "Duty Free Americas",
+  "names": {
+    "en": "Duty Free Americas"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "美洲的免税店",

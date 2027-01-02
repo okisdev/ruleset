@@ -1,7 +1,9 @@
 {
-  "name": "Baidu AI Cloud",
-  "zh": "百度智能云",
-  "zhHant": "百度智能雲",
+  "names": {
+    "en": "Baidu AI Cloud",
+    "zh-Hans": "百度智能云",
+    "zh-Hant": "百度智能雲"
+  },
   "owner": "baidu",
   "category": "cloud",
   "type": "software",

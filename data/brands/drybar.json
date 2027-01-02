@@ -1,7 +1,7 @@
 {
-  "name": "Drybar",
-  "zh": "Drybar",
-  "zhHant": "Drybar",
+  "names": {
+    "en": "Drybar"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美国的吹发",

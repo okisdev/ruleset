@@ -1,7 +1,9 @@
 {
-  "name": "Eternal East",
-  "zh": "永东巴士",
-  "zhHant": "永東巴士",
+  "names": {
+    "en": "Eternal East",
+    "zh-Hans": "永东巴士",
+    "zh-Hant": "永東巴士"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "香港与内地的跨境巴士",

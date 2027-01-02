@@ -1,7 +1,9 @@
 {
-  "name": "Mandai Wildlife Reserve",
-  "zh": "万态野生动物保护区",
-  "zhHant": "萬態野生動物保護區",
+  "names": {
+    "en": "Mandai Wildlife Reserve",
+    "zh-Hans": "万态野生动物保护区",
+    "zh-Hant": "萬態野生動物保護區"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "新加坡的动物园",

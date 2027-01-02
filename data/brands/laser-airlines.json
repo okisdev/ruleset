@@ -1,7 +1,7 @@
 {
-  "name": "LASER Airlines",
-  "zh": "LASER Airlines",
-  "zhHant": "LASER Airlines",
+  "names": {
+    "en": "LASER Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "委内瑞拉的航空公司",

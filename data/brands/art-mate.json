@@ -1,7 +1,7 @@
 {
-  "name": "art-mate",
-  "zh": "art-mate",
-  "zhHant": "art-mate",
+  "names": {
+    "en": "art-mate"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "香港的演出票",

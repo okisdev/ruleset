@@ -1,7 +1,9 @@
 {
-  "name": "Perfect Diary",
-  "zh": "完美日记",
-  "zhHant": "完美日記",
+  "names": {
+    "en": "Perfect Diary",
+    "zh-Hans": "完美日记",
+    "zh-Hant": "完美日記"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "彩妆",

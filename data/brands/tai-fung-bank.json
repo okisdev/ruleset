@@ -1,7 +1,9 @@
 {
-  "name": "Tai Fung Bank",
-  "zh": "大丰银行",
-  "zhHant": "大豐銀行",
+  "names": {
+    "en": "Tai Fung Bank",
+    "zh-Hans": "大丰银行",
+    "zh-Hant": "大豐銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "澳门的银行",

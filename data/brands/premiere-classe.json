@@ -1,7 +1,7 @@
 {
-  "name": "Première Classe",
-  "zh": "Première Classe",
-  "zhHant": "Première Classe",
+  "names": {
+    "en": "Première Classe"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

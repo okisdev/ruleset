@@ -1,7 +1,7 @@
 {
-  "name": "Good Smile Company",
-  "zh": "Good Smile Company",
-  "zhHant": "Good Smile Company",
+  "names": {
+    "en": "Good Smile Company"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "手办",

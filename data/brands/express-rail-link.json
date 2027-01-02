@@ -1,7 +1,9 @@
 {
-  "name": "Express Rail Link",
-  "zh": "吉隆坡机场快铁",
-  "zhHant": "吉隆坡機場快鐵",
+  "names": {
+    "en": "Express Rail Link",
+    "zh-Hans": "吉隆坡机场快铁",
+    "zh-Hant": "吉隆坡機場快鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "机场铁路",

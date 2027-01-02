@@ -1,7 +1,7 @@
 {
-  "name": "Lumen",
-  "zh": "Lumen",
-  "zhHant": "Lumen",
+  "names": {
+    "en": "Lumen"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国、加拿大的宽带",

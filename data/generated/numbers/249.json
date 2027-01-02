@@ -1,15 +1,15 @@
 {
   "places": [
-    {"name":"Khartoum"},
-    {"name":"Khartoum North"},
-    {"name":"Khartoum Rural"},
-    {"name":"Omdurman"}
+    {"names":{"en":"Khartoum"}},
+    {"names":{"en":"Khartoum North"}},
+    {"names":{"en":"Khartoum Rural"}},
+    {"names":{"en":"Omdurman"}}
   ],
   "carriers": [
-    {"name":"Sudatel"},
-    {"name":"Zain"},
-    {"name":"MTN"},
-    {"name":"Network of The World Ltd"}
+    {"names":{"en":"Sudatel"}},
+    {"names":{"en":"Zain"}},
+    {"names":{"en":"MTN"}},
+    {"names":{"en":"Network of The World Ltd"}}
   ],
   "prefixes": {
     "24910": [null,0],

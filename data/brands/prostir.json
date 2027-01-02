@@ -1,7 +1,7 @@
 {
-  "name": "PROSTIR",
-  "zh": "PROSTIR",
-  "zhHant": "PROSTIR",
+  "names": {
+    "en": "PROSTIR"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

@@ -1,7 +1,9 @@
 {
-  "name": "Adora Cruises",
-  "zh": "爱达邮轮",
-  "zhHant": "愛達郵輪",
+  "names": {
+    "en": "Adora Cruises",
+    "zh-Hans": "爱达邮轮",
+    "zh-Hant": "愛達郵輪"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

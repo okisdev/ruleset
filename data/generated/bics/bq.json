@@ -1,5 +1,5 @@
 {
-  "ALSDBQE2": {"name":"Algemene Spaar-en Kredietcoöperatie ACU","lei":"254900H8TJWKDUKCTM91"},
-  "MCBKBQBN": {"name":"Maduro & Curiel's Bank (Bonaire) N.V.","lei":"254900D9C6WH4TFOTC80"},
-  "RBTTBQBN": {"name":"RBC Royal Bank N.V.","lei":"54930037GWKAHR99K624"}
+  "ALSDBQE2": {"names":{"en":"Algemene Spaar-en Kredietcoöperatie ACU"},"lei":"254900H8TJWKDUKCTM91"},
+  "MCBKBQBN": {"names":{"en":"Maduro & Curiel's Bank (Bonaire) N.V."},"lei":"254900D9C6WH4TFOTC80"},
+  "RBTTBQBN": {"names":{"en":"RBC Royal Bank N.V."},"lei":"54930037GWKAHR99K624"}
 }

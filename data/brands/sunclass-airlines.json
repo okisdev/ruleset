@@ -1,7 +1,7 @@
 {
-  "name": "Sunclass Airlines",
-  "zh": "Sunclass Airlines",
-  "zhHant": "Sunclass Airlines",
+  "names": {
+    "en": "Sunclass Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "丹麦的航空公司",

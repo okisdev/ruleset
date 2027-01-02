@@ -1,7 +1,9 @@
 {
-  "name": "KLM",
-  "zh": "荷兰皇家航空",
-  "zhHant": "荷蘭皇家航空",
+  "names": {
+    "en": "KLM",
+    "zh-Hans": "荷兰皇家航空",
+    "zh-Hant": "荷蘭皇家航空"
+  },
   "owner": "air-france-klm",
   "category": "lifestyle",
   "type": "airline",

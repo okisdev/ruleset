@@ -1,7 +1,9 @@
 {
-  "name": "T-Mobile Poland",
-  "zh": "T-Mobile 波兰",
-  "zhHant": "T-Mobile 波蘭",
+  "names": {
+    "en": "T-Mobile Poland",
+    "zh-Hans": "T-Mobile 波兰",
+    "zh-Hant": "T-Mobile 波蘭"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

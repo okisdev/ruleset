@@ -1,7 +1,9 @@
 {
-  "name": "CRRC",
-  "zh": "中国中车",
-  "zhHant": "中國中車",
+  "names": {
+    "en": "CRRC",
+    "zh-Hans": "中国中车",
+    "zh-Hant": "中國中車"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "轨道车辆",

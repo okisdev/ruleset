@@ -1,7 +1,9 @@
 {
-  "name": "The Guardian",
-  "zh": "卫报",
-  "zhHant": "衞報",
+  "names": {
+    "en": "The Guardian",
+    "zh-Hans": "卫报",
+    "zh-Hant": "衞報"
+  },
   "category": "news",
   "type": "news",
   "about": "报纸",

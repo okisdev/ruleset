@@ -1,7 +1,7 @@
 {
-  "name": "Satel",
-  "zh": "Satel",
-  "zhHant": "Satel",
+  "names": {
+    "en": "Satel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "荷属加勒比区的宽带",

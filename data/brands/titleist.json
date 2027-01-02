@@ -1,7 +1,9 @@
 {
-  "name": "Titleist",
-  "zh": "泰特利斯",
-  "zhHant": "泰特利斯",
+  "names": {
+    "en": "Titleist",
+    "zh-Hans": "泰特利斯",
+    "zh-Hant": "泰特利斯"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "高尔夫",

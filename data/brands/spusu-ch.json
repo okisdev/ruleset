@@ -1,7 +1,9 @@
 {
-  "name": "spusu Switzerland",
-  "zh": "spusu 瑞士",
-  "zhHant": "spusu 瑞士",
+  "names": {
+    "en": "spusu Switzerland",
+    "zh-Hans": "spusu 瑞士",
+    "zh-Hant": "spusu 瑞士"
+  },
   "owner": "mass-response",
   "category": "lifestyle",
   "type": "telecom",

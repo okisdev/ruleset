@@ -1,7 +1,9 @@
 {
-  "name": "Bluesky American Samoa",
-  "zh": "Bluesky 美属萨摩亚",
-  "zhHant": "Bluesky 美屬薩摩亞",
+  "names": {
+    "en": "Bluesky American Samoa",
+    "zh-Hans": "Bluesky 美属萨摩亚",
+    "zh-Hant": "Bluesky 美屬薩摩亞"
+  },
   "owner": "ath",
   "category": "lifestyle",
   "type": "telecom",

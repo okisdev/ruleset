@@ -1,7 +1,7 @@
 {
-  "name": "Tbaytel",
-  "zh": "Tbaytel",
-  "zhHant": "Tbaytel",
+  "names": {
+    "en": "Tbaytel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的运营商",

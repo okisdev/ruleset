@@ -1,7 +1,9 @@
 {
-  "name": "Geely",
-  "zh": "吉利汽车",
-  "zhHant": "吉利汽車",
+  "names": {
+    "en": "Geely",
+    "zh-Hans": "吉利汽车",
+    "zh-Hant": "吉利汽車"
+  },
   "owner": "geely",
   "category": "lifestyle",
   "type": "automaker",

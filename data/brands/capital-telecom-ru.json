@@ -1,7 +1,9 @@
 {
-  "name": "Capital Telecom Russia",
-  "zh": "Capital Telecom 俄罗斯",
-  "zhHant": "Capital Telecom 俄羅斯",
+  "names": {
+    "en": "Capital Telecom Russia",
+    "zh-Hans": "Capital Telecom 俄罗斯",
+    "zh-Hant": "Capital Telecom 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

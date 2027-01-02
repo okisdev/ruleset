@@ -1,7 +1,7 @@
 {
-  "name": "Supermaven",
-  "zh": "Supermaven",
-  "zhHant": "Supermaven",
+  "names": {
+    "en": "Supermaven"
+  },
   "owner": "anysphere",
   "category": "ai",
   "type": "software",

@@ -1,7 +1,9 @@
 {
-  "name": "Zhang Liang",
-  "zh": "张亮麻辣烫",
-  "zhHant": "張亮麻辣燙",
+  "names": {
+    "en": "Zhang Liang",
+    "zh-Hans": "张亮麻辣烫",
+    "zh-Hant": "張亮麻辣燙"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "麻辣烫",

@@ -1,7 +1,9 @@
 {
-  "name": "Ningji",
-  "zh": "柠季",
-  "zhHant": "檸季",
+  "names": {
+    "en": "Ningji",
+    "zh-Hans": "柠季",
+    "zh-Hant": "檸季"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "柠檬茶",

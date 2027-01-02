@@ -1,7 +1,9 @@
 {
-  "name": "Bank of East Asia",
-  "zh": "东亚银行",
-  "zhHant": "東亞銀行",
+  "names": {
+    "en": "Bank of East Asia",
+    "zh-Hans": "东亚银行",
+    "zh-Hant": "東亞銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

@@ -1,4 +1,4 @@
 {
-  "alofi": {"name":"Alofi","zh":"阿洛菲","zhHant":"阿洛菲","position":[-169.9136,-19.066],"timezone":"Pacific/Niue","population":580,"wikidata":"Q30966"},
-  "niue-island": {"name":"Niue Island","zh":"纽埃","zhHant":"紐埃","position":[-169.9167,-19.05],"timezone":"Pacific/Niue","wikidata":"Q34020"}
+  "alofi": {"names":{"en":"Alofi","zh-Hans":"阿洛菲","zh-Hant":"阿洛菲"},"position":[-169.9136,-19.066],"timezone":"Pacific/Niue","population":580,"wikidata":"Q30966"},
+  "niue-island": {"names":{"en":"Niue Island","zh-Hans":"纽埃","zh-Hant":"紐埃"},"position":[-169.9167,-19.05],"timezone":"Pacific/Niue","wikidata":"Q34020"}
 }

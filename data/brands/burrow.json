@@ -1,7 +1,7 @@
 {
-  "name": "Burrow",
-  "zh": "Burrow",
-  "zhHant": "Burrow",
+  "names": {
+    "en": "Burrow"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "网售沙发",

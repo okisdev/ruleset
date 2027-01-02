@@ -1,7 +1,7 @@
 {
-  "name": "Remitly",
-  "zh": "Remitly",
-  "zhHant": "Remitly",
+  "names": {
+    "en": "Remitly"
+  },
   "category": "finance",
   "type": "payment",
   "about": "跨境汇款",

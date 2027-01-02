@@ -1,7 +1,9 @@
 {
-  "name": "Canon",
-  "zh": "佳能",
-  "zhHant": "佳能",
+  "names": {
+    "en": "Canon",
+    "zh-Hans": "佳能",
+    "zh-Hant": "佳能"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "相机与打印机",

@@ -1,7 +1,7 @@
 {
-  "name": "SenSat",
-  "zh": "SenSat",
-  "zhHant": "SenSat",
+  "names": {
+    "en": "SenSat"
+  },
   "owner": "rostelecom",
   "category": "lifestyle",
   "type": "telecom",

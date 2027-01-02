@@ -1,7 +1,7 @@
 {
-  "name": "WanTok",
-  "zh": "WanTok",
-  "zhHant": "WanTok",
+  "names": {
+    "en": "WanTok"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瓦努阿图的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Harbour City",
-  "zh": "海港城",
-  "zhHant": "海港城",
+  "names": {
+    "en": "Harbour City",
+    "zh-Hans": "海港城",
+    "zh-Hant": "海港城"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

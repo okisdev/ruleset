@@ -1,7 +1,7 @@
 {
-  "name": "2K",
-  "zh": "2K",
-  "zhHant": "2K",
+  "names": {
+    "en": "2K"
+  },
   "owner": "take-two",
   "category": "gaming",
   "type": "gaming",

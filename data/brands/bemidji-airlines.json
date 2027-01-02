@@ -1,7 +1,7 @@
 {
-  "name": "Bemidji Airlines",
-  "zh": "Bemidji Airlines",
-  "zhHant": "Bemidji Airlines",
+  "names": {
+    "en": "Bemidji Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

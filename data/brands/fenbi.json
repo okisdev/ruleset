@@ -1,7 +1,9 @@
 {
-  "name": "Fenbi",
-  "zh": "粉笔",
-  "zhHant": "粉筆",
+  "names": {
+    "en": "Fenbi",
+    "zh-Hans": "粉笔",
+    "zh-Hant": "粉筆"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "公考培训",

@@ -1,8 +1,8 @@
 {
-  "kardla-airport": {"iata":"KDL","icao":"EEKA","type":"medium","name":"Kärdla Airport","zh":"凯尔德拉机场","zhHant":"凱爾德拉機場","city":"ee-kardla","timezone":"Europe/Tallinn","position":[22.8307,58.9908]},
-  "kuressaare-airport": {"iata":"URE","icao":"EEKE","type":"medium","name":"Kuressaare Airport","zh":"库雷萨雷机场","zhHant":"庫雷薩雷機場","city":"ee-kuressaare","timezone":"Europe/Tallinn","position":[22.5095,58.2299]},
-  "lennart-meri-tallinn-airport": {"iata":"TLL","icao":"EETN","type":"large","name":"Lennart Meri Tallinn Airport","zh":"塔林机场","zhHant":"塔林機場","city":"ee-tallinn","timezone":"Europe/Tallinn","position":[24.8326,59.4132]},
-  "parnu-airport": {"iata":"EPU","icao":"EEPU","type":"medium","name":"Pärnu Airport","zh":"派尔努机场","zhHant":"派爾努機場","city":"ee-parnu","timezone":"Europe/Tallinn","position":[24.4728,58.419]},
-  "tallinn-linnahall-heliport": {"iata":"CHE","icao":"EECL","type":"heliport","name":"Tallinn Linnahall Heliport","zh":"Tallinn Linnahall Heliport","zhHant":"Tallinn Linnahall Heliport","city":"ee-tallinn","timezone":"Europe/Tallinn","position":[24.7533,59.448]},
-  "tartu-airport": {"iata":"TAY","icao":"EETU","type":"medium","name":"Tartu Airport","zh":"塔尔图机场","zhHant":"塔爾圖機場","city":"ee-tartu","timezone":"Europe/Tallinn","position":[26.6865,58.3074]}
+  "kardla-airport": {"iata":"KDL","icao":"EEKA","type":"medium","names":{"en":"Kärdla Airport","zh-Hans":"凯尔德拉机场","zh-Hant":"凱爾德拉機場"},"city":"ee-kardla","timezone":"Europe/Tallinn","position":[22.8307,58.9908]},
+  "kuressaare-airport": {"iata":"URE","icao":"EEKE","type":"medium","names":{"en":"Kuressaare Airport","zh-Hans":"库雷萨雷机场","zh-Hant":"庫雷薩雷機場"},"city":"ee-kuressaare","timezone":"Europe/Tallinn","position":[22.5095,58.2299]},
+  "lennart-meri-tallinn-airport": {"iata":"TLL","icao":"EETN","type":"large","names":{"en":"Lennart Meri Tallinn Airport","zh-Hans":"塔林机场","zh-Hant":"塔林機場"},"city":"ee-tallinn","timezone":"Europe/Tallinn","position":[24.8326,59.4132]},
+  "parnu-airport": {"iata":"EPU","icao":"EEPU","type":"medium","names":{"en":"Pärnu Airport","zh-Hans":"派尔努机场","zh-Hant":"派爾努機場"},"city":"ee-parnu","timezone":"Europe/Tallinn","position":[24.4728,58.419]},
+  "tallinn-linnahall-heliport": {"iata":"CHE","icao":"EECL","type":"heliport","names":{"en":"Tallinn Linnahall Heliport"},"city":"ee-tallinn","timezone":"Europe/Tallinn","position":[24.7533,59.448]},
+  "tartu-airport": {"iata":"TAY","icao":"EETU","type":"medium","names":{"en":"Tartu Airport","zh-Hans":"塔尔图机场","zh-Hant":"塔爾圖機場"},"city":"ee-tartu","timezone":"Europe/Tallinn","position":[26.6865,58.3074]}
 }

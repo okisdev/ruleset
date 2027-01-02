@@ -1,7 +1,9 @@
 {
-  "name": "ELEMENTS",
-  "zh": "圆方",
-  "zhHant": "圓方",
+  "names": {
+    "en": "ELEMENTS",
+    "zh-Hans": "圆方",
+    "zh-Hant": "圓方"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

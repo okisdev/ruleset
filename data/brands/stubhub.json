@@ -1,7 +1,7 @@
 {
-  "name": "StubHub",
-  "zh": "StubHub",
-  "zhHant": "StubHub",
+  "names": {
+    "en": "StubHub"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "演出赛事票转让",

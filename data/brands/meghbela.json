@@ -1,7 +1,7 @@
 {
-  "name": "Meghbela Broadband",
-  "zh": "Meghbela Broadband",
-  "zhHant": "Meghbela Broadband",
+  "names": {
+    "en": "Meghbela Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

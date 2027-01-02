@@ -1,7 +1,9 @@
 {
-  "name": "Anker",
-  "zh": "安克",
-  "zhHant": "安克",
+  "names": {
+    "en": "Anker",
+    "zh-Hans": "安克",
+    "zh-Hant": "安克"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "充电配件",

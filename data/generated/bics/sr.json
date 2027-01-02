@@ -1,5 +1,5 @@
 {
-  "CBVSSRPA": {"name":"Centrale Bank van Suriname","lei":"2549006S4DE4WEZKWU87"},
-  "RBNKSRPA": {"name":"REPUBLIC BANK LIMITED","lei":"549300VDBAZ9LXIKWZ18"},
-  "SURBSRPA": {"name":"De Surinaamsche Bank N.V.","lei":"5493004GZ132X9VZ3I60"}
+  "CBVSSRPA": {"names":{"en":"Centrale Bank van Suriname"},"lei":"2549006S4DE4WEZKWU87"},
+  "RBNKSRPA": {"names":{"en":"REPUBLIC BANK LIMITED"},"lei":"549300VDBAZ9LXIKWZ18"},
+  "SURBSRPA": {"names":{"en":"De Surinaamsche Bank N.V."},"lei":"5493004GZ132X9VZ3I60"}
 }

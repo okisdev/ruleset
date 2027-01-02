@@ -1,7 +1,9 @@
 {
-  "name": "Kling AI",
-  "zh": "可灵",
-  "zhHant": "可靈",
+  "names": {
+    "en": "Kling AI",
+    "zh-Hans": "可灵",
+    "zh-Hant": "可靈"
+  },
   "category": "ai",
   "type": "ai",
   "about": "视频生成",

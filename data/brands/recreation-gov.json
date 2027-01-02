@@ -1,7 +1,7 @@
 {
-  "name": "Recreation.gov",
-  "zh": "Recreation.gov",
-  "zhHant": "Recreation.gov",
+  "names": {
+    "en": "Recreation.gov"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "美国国家公园和营地预订",

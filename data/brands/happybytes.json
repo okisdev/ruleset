@@ -1,7 +1,7 @@
 {
-  "name": "Happybytes",
-  "zh": "Happybytes",
-  "zhHant": "Happybytes",
+  "names": {
+    "en": "Happybytes"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "挪威的虚拟运营商",

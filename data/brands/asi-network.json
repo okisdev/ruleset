@@ -1,7 +1,7 @@
 {
-  "name": "ASI Network",
-  "zh": "ASI Network",
-  "zhHant": "ASI Network",
+  "names": {
+    "en": "ASI Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Citi Hong Kong",
-  "zh": "花旗银行（香港）",
-  "zhHant": "花旗銀行（香港）",
+  "names": {
+    "en": "Citi Hong Kong",
+    "zh-Hans": "花旗银行（香港）",
+    "zh-Hant": "花旗銀行（香港）"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

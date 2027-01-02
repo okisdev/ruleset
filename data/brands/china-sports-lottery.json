@@ -1,7 +1,9 @@
 {
-  "name": "China Sports Lottery",
-  "zh": "中国体育彩票",
-  "zhHant": "中國體育彩票",
+  "names": {
+    "en": "China Sports Lottery",
+    "zh-Hans": "中国体育彩票",
+    "zh-Hant": "中國體育彩票"
+  },
   "category": "lifestyle",
   "type": "lottery",
   "about": "中国的体育彩票",

@@ -1,7 +1,9 @@
 {
-  "name": "Le Bon Marché",
-  "zh": "乐蓬马歇",
-  "zhHant": "樂蓬馬歇",
+  "names": {
+    "en": "Le Bon Marché",
+    "zh-Hans": "乐蓬马歇",
+    "zh-Hant": "樂蓬馬歇"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "mall",

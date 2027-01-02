@@ -1,7 +1,7 @@
 {
-  "name": "OpenWrt",
-  "zh": "OpenWrt",
-  "zhHant": "OpenWrt",
+  "names": {
+    "en": "OpenWrt"
+  },
   "category": "developer",
   "type": "software",
   "about": "路由器系统",

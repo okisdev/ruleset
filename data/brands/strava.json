@@ -1,7 +1,7 @@
 {
-  "name": "Strava",
-  "zh": "Strava",
-  "zhHant": "Strava",
+  "names": {
+    "en": "Strava"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "跑步和骑行记录",

@@ -1,7 +1,9 @@
 {
-  "name": "Sakamoto Cable",
-  "zh": "坂本缆车",
-  "zhHant": "坂本纜車",
+  "names": {
+    "en": "Sakamoto Cable",
+    "zh-Hans": "坂本缆车",
+    "zh-Hant": "坂本纜車"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

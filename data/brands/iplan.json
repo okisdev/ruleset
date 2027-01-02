@@ -1,7 +1,7 @@
 {
-  "name": "IPLAN",
-  "zh": "IPLAN",
-  "zhHant": "IPLAN",
+  "names": {
+    "en": "IPLAN"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿根廷的宽带",

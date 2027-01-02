@@ -1,7 +1,9 @@
 {
-  "name": "Yiwugo",
-  "zh": "义乌购",
-  "zhHant": "義烏購",
+  "names": {
+    "en": "Yiwugo",
+    "zh-Hans": "义乌购",
+    "zh-Hant": "義烏購"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "批发",

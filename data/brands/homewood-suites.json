@@ -1,7 +1,9 @@
 {
-  "name": "Homewood Suites",
-  "zh": "欣庭酒店",
-  "zhHant": "欣庭酒店",
+  "names": {
+    "en": "Homewood Suites",
+    "zh-Hans": "欣庭酒店",
+    "zh-Hant": "欣庭酒店"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

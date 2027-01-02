@@ -1,7 +1,9 @@
 {
-  "name": "Super Hotel",
-  "zh": "超级酒店",
-  "zhHant": "超級酒店",
+  "names": {
+    "en": "Super Hotel",
+    "zh-Hans": "超级酒店",
+    "zh-Hant": "超級酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "日本的商务酒店",

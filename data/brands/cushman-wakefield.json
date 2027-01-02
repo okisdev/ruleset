@@ -1,7 +1,9 @@
 {
-  "name": "Cushman & Wakefield",
-  "zh": "戴德梁行",
-  "zhHant": "戴德梁行",
+  "names": {
+    "en": "Cushman & Wakefield",
+    "zh-Hans": "戴德梁行",
+    "zh-Hant": "戴德梁行"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业与地产代理",

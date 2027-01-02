@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Spain",
-  "zh": "Vodafone 西班牙",
-  "zhHant": "Vodafone 西班牙",
+  "names": {
+    "en": "Vodafone Spain",
+    "zh-Hans": "Vodafone 西班牙",
+    "zh-Hant": "Vodafone 西班牙"
+  },
   "owner": "zegona",
   "category": "lifestyle",
   "type": "telecom",

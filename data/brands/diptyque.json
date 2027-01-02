@@ -1,7 +1,9 @@
 {
-  "name": "Diptyque",
-  "zh": "蒂普提克",
-  "zhHant": "蒂普提克",
+  "names": {
+    "en": "Diptyque",
+    "zh-Hans": "蒂普提克",
+    "zh-Hant": "蒂普提克"
+  },
   "category": "shopping",
   "type": "household",
   "about": "香氛",

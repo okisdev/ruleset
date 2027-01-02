@@ -1,7 +1,9 @@
 {
-  "name": "1Mobile Italy",
-  "zh": "1Mobile 意大利",
-  "zhHant": "1Mobile 意大利",
+  "names": {
+    "en": "1Mobile Italy",
+    "zh-Hans": "1Mobile 意大利",
+    "zh-Hant": "1Mobile 意大利"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的虚拟运营商",

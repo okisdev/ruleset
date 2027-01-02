@@ -1,7 +1,7 @@
 {
-  "name": "Super",
-  "zh": "Super",
-  "zhHant": "Super",
+  "names": {
+    "en": "Super"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿根廷的宽带",

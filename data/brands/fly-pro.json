@@ -1,7 +1,7 @@
 {
-  "name": "Fly Pro",
-  "zh": "Fly Pro",
-  "zhHant": "Fly Pro",
+  "names": {
+    "en": "Fly Pro"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "摩尔多瓦的航空公司",

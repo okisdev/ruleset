@@ -1,3 +1,3 @@
 {
-  "q801683": {"type":"railway","name":"Vatican City railway station","local":"stazione di Città del Vaticano","position":[12.4512,41.901],"links":14}
+  "q801683": {"type":"railway","names":{"en":"Vatican City railway station","it":"stazione di Città del Vaticano"},"position":[12.4512,41.901],"links":14}
 }

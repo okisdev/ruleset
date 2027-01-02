@@ -1,7 +1,7 @@
 {
-  "name": "LeFrenchMobile",
-  "zh": "LeFrenchMobile",
-  "zhHant": "LeFrenchMobile",
+  "names": {
+    "en": "LeFrenchMobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "法国的虚拟运营商",

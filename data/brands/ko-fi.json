@@ -1,7 +1,7 @@
 {
-  "name": "Ko-fi",
-  "zh": "Ko-fi",
-  "zhHant": "Ko-fi",
+  "names": {
+    "en": "Ko-fi"
+  },
   "category": "social",
   "type": "social",
   "about": "创作者赞助",

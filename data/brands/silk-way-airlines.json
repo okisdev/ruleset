@@ -1,7 +1,9 @@
 {
-  "name": "Silk Way Airlines",
-  "zh": "丝绸之路航空",
-  "zhHant": "絲綢之路航空",
+  "names": {
+    "en": "Silk Way Airlines",
+    "zh-Hans": "丝绸之路航空",
+    "zh-Hant": "絲綢之路航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿塞拜疆的货运航空公司",

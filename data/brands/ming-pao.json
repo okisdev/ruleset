@@ -1,7 +1,9 @@
 {
-  "name": "Ming Pao",
-  "zh": "明报",
-  "zhHant": "明報",
+  "names": {
+    "en": "Ming Pao",
+    "zh-Hans": "明报",
+    "zh-Hant": "明報"
+  },
   "category": "news",
   "type": "news",
   "about": "香港的报纸",

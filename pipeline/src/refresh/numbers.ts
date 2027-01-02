@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { Converter } from 'opencc-js/cn2t';
 import { download, downloadTo } from '../download.ts';
-import type { Names } from '../formats.ts';
+import { type Columns, namesOf } from '../spelling.ts';
 import type { RawNumbers } from '../numbers/load.ts';
 import { data } from '../paths.ts';
 
@@ -37,7 +37,7 @@ export function longest(prefixes: Prefixes, digits: string) {
 }
 
 const convert = Converter({ from: 'cn', to: 'hk' });
-type Written = Partial<Record<keyof Names, Prefixes>>;
+type Written = Partial<Record<keyof Columns, Prefixes>>;
 
 /** Joins the places and the carriers of one calling code, without the starts that say the same as a shorter one. */
 export function numbersOf(places: Written, carriers: Written): RawNumbers {
@@ -49,7 +49,7 @@ export function numbersOf(places: Written, carriers: Written): RawNumbers {
       if (!name) return null;
       const zh = written.zh && longest(written.zh, digits);
       const zhHant = (written.zhHant && longest(written.zhHant, digits)) || (zh && convert(zh));
-      const entry = { name, ...(zh && zhHant ? { zh, zhHant } : {}) };
+      const entry = { names: namesOf({ name, ...(zh && zhHant ? { zh, zhHant } : {}) }) };
       const key = JSON.stringify(entry);
       if (!known.has(key)) known.set(key, entries.push(entry) - 1);
       return known.get(key)!;

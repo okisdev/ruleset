@@ -1,7 +1,9 @@
 {
-  "name": "Yongqi",
-  "zh": "永琪",
-  "zhHant": "永琪",
+  "names": {
+    "en": "Yongqi",
+    "zh-Hans": "永琪",
+    "zh-Hant": "永琪"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美容美发",

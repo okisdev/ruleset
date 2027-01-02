@@ -1,8 +1,8 @@
 {
-  "ANZBVUVX": {"name":"ANZ BANK (VANUATU) LIMITED","lei":"549300JMNZL6MTGJFW72"},
-  "BOSPVUVX": {"name":"BSP FINANCIAL GROUP LIMITED","lei":"549300000S0LQCY5B370"},
-  "MGCBVUVV": {"name":"MG Commercial Bank Limited","lei":"894500MRFLH3MK4M7M83"},
-  "PPBLVUVU": {"name":"Pacific Private Bank Limited","lei":"789000O8ECT10W21OO36"},
-  "RBVAVUVU": {"name":"Reserve Bank of Vanuatu","lei":"894500EBC3ZTUBF0XE83"},
-  "WEMTVUVU": {"name":"WESTMINSTER BANK LIMITED","lei":"549300L0NC8SF6OQIR89"}
+  "ANZBVUVX": {"names":{"en":"ANZ BANK (VANUATU) LIMITED"},"lei":"549300JMNZL6MTGJFW72"},
+  "BOSPVUVX": {"names":{"en":"BSP FINANCIAL GROUP LIMITED"},"lei":"549300000S0LQCY5B370"},
+  "MGCBVUVV": {"names":{"en":"MG Commercial Bank Limited"},"lei":"894500MRFLH3MK4M7M83"},
+  "PPBLVUVU": {"names":{"en":"Pacific Private Bank Limited"},"lei":"789000O8ECT10W21OO36"},
+  "RBVAVUVU": {"names":{"en":"Reserve Bank of Vanuatu"},"lei":"894500EBC3ZTUBF0XE83"},
+  "WEMTVUVU": {"names":{"en":"WESTMINSTER BANK LIMITED"},"lei":"549300L0NC8SF6OQIR89"}
 }

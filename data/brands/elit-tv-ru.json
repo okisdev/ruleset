@@ -1,7 +1,7 @@
 {
-  "name": "Elit-TV",
-  "zh": "Elit-TV",
-  "zhHant": "Elit-TV",
+  "names": {
+    "en": "Elit-TV"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

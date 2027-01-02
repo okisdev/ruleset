@@ -1,7 +1,9 @@
 {
-  "name": "Orange Romania",
-  "zh": "Orange 罗马尼亚",
-  "zhHant": "Orange 羅馬尼亞",
+  "names": {
+    "en": "Orange Romania",
+    "zh-Hans": "Orange 罗马尼亚",
+    "zh-Hant": "Orange 羅馬尼亞"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

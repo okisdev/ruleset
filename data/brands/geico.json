@@ -1,7 +1,7 @@
 {
-  "name": "GEICO",
-  "zh": "GEICO",
-  "zhHant": "GEICO",
+  "names": {
+    "en": "GEICO"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的车险",

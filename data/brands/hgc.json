@@ -1,7 +1,9 @@
 {
-  "name": "HGC",
-  "zh": "环球全域电讯",
-  "zhHant": "環球全域電訊",
+  "names": {
+    "en": "HGC",
+    "zh-Hans": "环球全域电讯",
+    "zh-Hant": "環球全域電訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的宽带",

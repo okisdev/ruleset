@@ -1,9 +1,9 @@
 {
-  "dongola-airport": {"iata":"DOG","icao":"HSDN","type":"medium","name":"Dongola Airport","zh":"栋古拉机场","zhHant":"棟古拉機場","city":"sd-dongola","timezone":"Africa/Khartoum","position":[30.4301,19.1537]},
-  "el-fasher-airport": {"iata":"ELF","icao":"HSFS","type":"medium","name":"El Fasher Airport","zh":"法希尔机场","zhHant":"法希爾機場","city":"sd-el-fasher","timezone":"Africa/Khartoum","position":[25.3246,13.6149]},
-  "el-obeid-airport": {"iata":"EBD","icao":"HSOB","type":"medium","name":"El-Obeid Airport","zh":"欧拜伊德机场","zhHant":"歐拜伊德機場","city":"sd-el-obeid","timezone":"Africa/Khartoum","position":[30.2327,13.1532]},
-  "kassala-airport": {"iata":"KSL","icao":"HSKA","type":"medium","name":"Kassala Airport","zh":"卡萨拉机场","zhHant":"卡薩拉機場","city":"sd-kassala","timezone":"Africa/Khartoum","position":[36.3288,15.3875]},
-  "khartoum-international-airport": {"iata":"KRT","icao":"HSSK","type":"large","name":"Khartoum International Airport","zh":"喀土穆国际机场","zhHant":"喀土穆國際機場","city":"sd-khartoum","timezone":"Africa/Khartoum","position":[32.5532,15.5895]},
-  "nyala-airport": {"iata":"UYL","icao":"HSNN","type":"medium","name":"Nyala Airport","zh":"尼亚拉机场","zhHant":"尼亞拉機場","city":"sd-nyala","timezone":"Africa/Khartoum","position":[24.9562,12.0535]},
-  "port-sudan-new-international-airport": {"iata":"PZU","icao":"HSPN","type":"large","name":"Port Sudan New International Airport","zh":"苏丹港机场","zhHant":"蘇丹港機場","city":"sd-port-sudan","timezone":"Africa/Khartoum","position":[37.2341,19.4346]}
+  "dongola-airport": {"iata":"DOG","icao":"HSDN","type":"medium","names":{"en":"Dongola Airport","zh-Hans":"栋古拉机场","zh-Hant":"棟古拉機場"},"city":"sd-dongola","timezone":"Africa/Khartoum","position":[30.4301,19.1537]},
+  "el-fasher-airport": {"iata":"ELF","icao":"HSFS","type":"medium","names":{"en":"El Fasher Airport","zh-Hans":"法希尔机场","zh-Hant":"法希爾機場"},"city":"sd-el-fasher","timezone":"Africa/Khartoum","position":[25.3246,13.6149]},
+  "el-obeid-airport": {"iata":"EBD","icao":"HSOB","type":"medium","names":{"en":"El-Obeid Airport","zh-Hans":"欧拜伊德机场","zh-Hant":"歐拜伊德機場"},"city":"sd-el-obeid","timezone":"Africa/Khartoum","position":[30.2327,13.1532]},
+  "kassala-airport": {"iata":"KSL","icao":"HSKA","type":"medium","names":{"en":"Kassala Airport","zh-Hans":"卡萨拉机场","zh-Hant":"卡薩拉機場"},"city":"sd-kassala","timezone":"Africa/Khartoum","position":[36.3288,15.3875]},
+  "khartoum-international-airport": {"iata":"KRT","icao":"HSSK","type":"large","names":{"en":"Khartoum International Airport","zh-Hans":"喀土穆国际机场","zh-Hant":"喀土穆國際機場"},"city":"sd-khartoum","timezone":"Africa/Khartoum","position":[32.5532,15.5895]},
+  "nyala-airport": {"iata":"UYL","icao":"HSNN","type":"medium","names":{"en":"Nyala Airport","zh-Hans":"尼亚拉机场","zh-Hant":"尼亞拉機場"},"city":"sd-nyala","timezone":"Africa/Khartoum","position":[24.9562,12.0535]},
+  "port-sudan-new-international-airport": {"iata":"PZU","icao":"HSPN","type":"large","names":{"en":"Port Sudan New International Airport","zh-Hans":"苏丹港机场","zh-Hant":"蘇丹港機場"},"city":"sd-port-sudan","timezone":"Africa/Khartoum","position":[37.2341,19.4346]}
 }

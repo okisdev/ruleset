@@ -1,7 +1,7 @@
 {
-  "name": "Bluemercury",
-  "zh": "Bluemercury",
-  "zhHant": "Bluemercury",
+  "names": {
+    "en": "Bluemercury"
+  },
   "owner": "macys",
   "category": "shopping",
   "type": "health-beauty",

@@ -1,7 +1,9 @@
 {
-  "name": "Rentokil",
-  "zh": "能多洁",
-  "zhHant": "能多潔",
+  "names": {
+    "en": "Rentokil",
+    "zh-Hans": "能多洁",
+    "zh-Hant": "能多潔"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "除虫",

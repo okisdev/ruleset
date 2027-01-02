@@ -1,7 +1,9 @@
 {
-  "name": "Durex",
-  "zh": "杜蕾斯",
-  "zhHant": "杜蕾斯",
+  "names": {
+    "en": "Durex",
+    "zh-Hans": "杜蕾斯",
+    "zh-Hant": "杜蕾斯"
+  },
   "owner": "reckitt",
   "category": "shopping",
   "type": "medicine",

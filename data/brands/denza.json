@@ -1,7 +1,9 @@
 {
-  "name": "Denza",
-  "zh": "腾势",
-  "zhHant": "騰勢",
+  "names": {
+    "en": "Denza",
+    "zh-Hans": "腾势",
+    "zh-Hant": "騰勢"
+  },
   "owner": "byd-group",
   "category": "lifestyle",
   "type": "automaker",

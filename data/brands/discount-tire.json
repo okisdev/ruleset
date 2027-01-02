@@ -1,7 +1,7 @@
 {
-  "name": "Discount Tire",
-  "zh": "Discount Tire",
-  "zhHant": "Discount Tire",
+  "names": {
+    "en": "Discount Tire"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "美国的轮胎店",

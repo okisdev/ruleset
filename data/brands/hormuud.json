@@ -1,7 +1,7 @@
 {
-  "name": "Hormuud Telecom",
-  "zh": "Hormuud Telecom",
-  "zhHant": "Hormuud Telecom",
+  "names": {
+    "en": "Hormuud Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "索马里的运营商",

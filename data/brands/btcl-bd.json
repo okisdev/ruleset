@@ -1,7 +1,7 @@
 {
-  "name": "BTCL",
-  "zh": "BTCL",
-  "zhHant": "BTCL",
+  "names": {
+    "en": "BTCL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

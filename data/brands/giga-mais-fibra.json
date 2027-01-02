@@ -1,7 +1,7 @@
 {
-  "name": "Giga+ Fibra",
-  "zh": "Giga+ Fibra",
-  "zhHant": "Giga+ Fibra",
+  "names": {
+    "en": "Giga+ Fibra"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的宽带",

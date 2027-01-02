@@ -1,7 +1,9 @@
 {
-  "name": "Yuwell",
-  "zh": "鱼跃医疗",
-  "zhHant": "魚躍醫療",
+  "names": {
+    "en": "Yuwell",
+    "zh-Hans": "鱼跃医疗",
+    "zh-Hant": "魚躍醫療"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医疗器械",

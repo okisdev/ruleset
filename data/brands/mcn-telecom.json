@@ -1,7 +1,7 @@
 {
-  "name": "MCN Telecom",
-  "zh": "MCN Telecom",
-  "zhHant": "MCN Telecom",
+  "names": {
+    "en": "MCN Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的虚拟运营商",

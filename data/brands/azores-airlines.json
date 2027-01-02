@@ -1,7 +1,9 @@
 {
-  "name": "Azores Airlines",
-  "zh": "亚速尔航空",
-  "zhHant": "亞速爾航空",
+  "names": {
+    "en": "Azores Airlines",
+    "zh-Hans": "亚速尔航空",
+    "zh-Hant": "亞速爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "葡萄牙的航空公司",

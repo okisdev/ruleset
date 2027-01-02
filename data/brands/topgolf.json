@@ -1,7 +1,7 @@
 {
-  "name": "Topgolf",
-  "zh": "Topgolf",
-  "zhHant": "Topgolf",
+  "names": {
+    "en": "Topgolf"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "高尔夫娱乐",

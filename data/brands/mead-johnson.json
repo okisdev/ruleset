@@ -1,7 +1,9 @@
 {
-  "name": "Mead Johnson",
-  "zh": "美赞臣",
-  "zhHant": "美贊臣",
+  "names": {
+    "en": "Mead Johnson",
+    "zh-Hans": "美赞臣",
+    "zh-Hant": "美贊臣"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "奶粉",

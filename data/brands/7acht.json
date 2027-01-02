@@ -1,7 +1,7 @@
 {
-  "name": "7acht",
-  "zh": "7acht",
-  "zhHant": "7acht",
+  "names": {
+    "en": "7acht"
+  },
   "owner": "salt-mobile",
   "category": "lifestyle",
   "type": "telecom",

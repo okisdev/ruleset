@@ -1,7 +1,9 @@
 {
-  "name": "Sangi Railway",
-  "zh": "三岐铁道",
-  "zhHant": "三岐鐵道",
+  "names": {
+    "en": "Sangi Railway",
+    "zh-Hans": "三岐铁道",
+    "zh-Hant": "三岐鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

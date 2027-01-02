@@ -1,7 +1,7 @@
 {
-  "name": "QDOBA",
-  "zh": "QDOBA",
-  "zhHant": "QDOBA",
+  "names": {
+    "en": "QDOBA"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的墨西哥菜",

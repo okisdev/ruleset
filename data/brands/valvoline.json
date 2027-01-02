@@ -1,7 +1,9 @@
 {
-  "name": "Valvoline",
-  "zh": "胜牌",
-  "zhHant": "勝牌",
+  "names": {
+    "en": "Valvoline",
+    "zh-Hans": "胜牌",
+    "zh-Hant": "勝牌"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "机油与换油",

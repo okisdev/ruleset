@@ -1,7 +1,7 @@
 {
-  "name": "WorkOS",
-  "zh": "WorkOS",
-  "zhHant": "WorkOS",
+  "names": {
+    "en": "WorkOS"
+  },
   "category": "developer",
   "type": "software",
   "about": "企业登录",

@@ -1,7 +1,9 @@
 {
-  "name": "PG&E",
-  "zh": "太平洋煤电公司",
-  "zhHant": "太平洋煤電公司",
+  "names": {
+    "en": "PG&E",
+    "zh-Hans": "太平洋煤电公司",
+    "zh-Hant": "太平洋煤電公司"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "加州的电力和燃气",

@@ -1,7 +1,9 @@
 {
-  "name": "GOMO Singapore",
-  "zh": "GOMO 新加坡",
-  "zhHant": "GOMO 新加坡",
+  "names": {
+    "en": "GOMO Singapore",
+    "zh-Hans": "GOMO 新加坡",
+    "zh-Hant": "GOMO 新加坡"
+  },
   "owner": "singtel",
   "category": "lifestyle",
   "type": "telecom",

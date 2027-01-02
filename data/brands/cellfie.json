@@ -1,7 +1,7 @@
 {
-  "name": "Cellfie Mobile",
-  "zh": "Cellfie Mobile",
-  "zhHant": "Cellfie Mobile",
+  "names": {
+    "en": "Cellfie Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Invisalign",
-  "zh": "隐适美",
-  "zhHant": "隱適美",
+  "names": {
+    "en": "Invisalign",
+    "zh-Hans": "隐适美",
+    "zh-Hant": "隱適美"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "牙齿矫正",

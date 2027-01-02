@@ -1,7 +1,7 @@
 {
-  "name": "12.ru",
-  "zh": "12.ru",
-  "zhHant": "12.ru",
+  "names": {
+    "en": "12.ru"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的虚拟运营商",

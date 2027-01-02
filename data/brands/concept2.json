@@ -1,7 +1,7 @@
 {
-  "name": "Concept2",
-  "zh": "Concept2",
-  "zhHant": "Concept2",
+  "names": {
+    "en": "Concept2"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "划船机",

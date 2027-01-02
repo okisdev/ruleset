@@ -1,7 +1,9 @@
 {
-  "name": "China UnionPay Merchant Services",
-  "zh": "银联商务",
-  "zhHant": "銀聯商務",
+  "names": {
+    "en": "China UnionPay Merchant Services",
+    "zh-Hans": "银联商务",
+    "zh-Hant": "銀聯商務"
+  },
   "owner": "unionpay",
   "category": "finance",
   "type": "payment",

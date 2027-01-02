@@ -1,7 +1,7 @@
 {
-  "name": "In-N-Out Burger",
-  "zh": "In-N-Out Burger",
-  "zhHant": "In-N-Out Burger",
+  "names": {
+    "en": "In-N-Out Burger"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "西岸的汉堡",

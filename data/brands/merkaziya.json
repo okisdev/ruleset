@@ -1,7 +1,7 @@
 {
-  "name": "Merkaziya",
-  "zh": "Merkaziya",
-  "zhHant": "Merkaziya",
+  "names": {
+    "en": "Merkaziya"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "以色列的虚拟运营商",

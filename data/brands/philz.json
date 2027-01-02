@@ -1,7 +1,7 @@
 {
-  "name": "Philz Coffee",
-  "zh": "Philz Coffee",
-  "zhHant": "Philz Coffee",
+  "names": {
+    "en": "Philz Coffee"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "西岸的咖啡",

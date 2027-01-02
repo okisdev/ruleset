@@ -1,7 +1,9 @@
 {
-  "name": "Benihana",
-  "zh": "红花铁板烧",
-  "zhHant": "紅花鐵板燒",
+  "names": {
+    "en": "Benihana",
+    "zh-Hans": "红花铁板烧",
+    "zh-Hant": "紅花鐵板燒"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "铁板烧",

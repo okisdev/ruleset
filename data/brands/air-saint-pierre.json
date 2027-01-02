@@ -1,7 +1,9 @@
 {
-  "name": "Air Saint-Pierre",
-  "zh": "圣皮埃尔航空",
-  "zhHant": "聖皮埃爾航空",
+  "names": {
+    "en": "Air Saint-Pierre",
+    "zh-Hans": "圣皮埃尔航空",
+    "zh-Hant": "聖皮埃爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "圣皮埃尔和密克隆群岛的航空公司",

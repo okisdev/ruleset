@@ -1,7 +1,9 @@
 {
-  "name": "Feihe",
-  "zh": "飞鹤",
-  "zhHant": "飛鶴",
+  "names": {
+    "en": "Feihe",
+    "zh-Hans": "飞鹤",
+    "zh-Hant": "飛鶴"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "奶粉",

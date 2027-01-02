@@ -1,7 +1,7 @@
 {
-  "name": "The Farmer's Dog",
-  "zh": "The Farmer's Dog",
-  "zhHant": "The Farmer's Dog",
+  "names": {
+    "en": "The Farmer's Dog"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "宠物鲜粮",

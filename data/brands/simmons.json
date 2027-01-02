@@ -1,7 +1,9 @@
 {
-  "name": "Simmons",
-  "zh": "席梦思",
-  "zhHant": "席夢思",
+  "names": {
+    "en": "Simmons",
+    "zh-Hans": "席梦思",
+    "zh-Hant": "席夢思"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "床垫",

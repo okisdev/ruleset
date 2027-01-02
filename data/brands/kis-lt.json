@@ -1,7 +1,9 @@
 {
-  "name": "KIS Lithuania",
-  "zh": "KIS 立陶宛",
-  "zhHant": "KIS 立陶宛",
+  "names": {
+    "en": "KIS Lithuania",
+    "zh-Hans": "KIS 立陶宛",
+    "zh-Hant": "KIS 立陶宛"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "DuPont",
-  "zh": "杜邦",
-  "zhHant": "杜邦",
+  "names": {
+    "en": "DuPont",
+    "zh-Hans": "杜邦",
+    "zh-Hant": "杜邦"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "化工",

@@ -1,7 +1,9 @@
 {
-  "name": "Medela",
-  "zh": "美德乐",
-  "zhHant": "美德樂",
+  "names": {
+    "en": "Medela",
+    "zh-Hans": "美德乐",
+    "zh-Hant": "美德樂"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "吸奶器",

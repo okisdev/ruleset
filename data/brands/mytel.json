@@ -1,7 +1,7 @@
 {
-  "name": "Mytel",
-  "zh": "Mytel",
-  "zhHant": "Mytel",
+  "names": {
+    "en": "Mytel"
+  },
   "owner": "viettel",
   "category": "lifestyle",
   "type": "telecom",

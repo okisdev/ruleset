@@ -1,7 +1,9 @@
 {
-  "name": "Tri Indonesia",
-  "zh": "Tri 印度尼西亚",
-  "zhHant": "Tri 印尼",
+  "names": {
+    "en": "Tri Indonesia",
+    "zh-Hans": "Tri 印度尼西亚",
+    "zh-Hant": "Tri 印尼"
+  },
   "owner": "indosat",
   "category": "lifestyle",
   "type": "telecom",

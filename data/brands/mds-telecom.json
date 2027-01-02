@@ -1,7 +1,7 @@
 {
-  "name": "MDS Telecom",
-  "zh": "MDS Telecom",
-  "zhHant": "MDS Telecom",
+  "names": {
+    "en": "MDS Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

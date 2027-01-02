@@ -1,7 +1,9 @@
 {
-  "name": "Furong Xingsheng",
-  "zh": "芙蓉兴盛",
-  "zhHant": "芙蓉興盛",
+  "names": {
+    "en": "Furong Xingsheng",
+    "zh-Hans": "芙蓉兴盛",
+    "zh-Hant": "芙蓉興盛"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "便利店",

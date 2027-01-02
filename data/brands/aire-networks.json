@@ -1,7 +1,7 @@
 {
-  "name": "Aire Networks",
-  "zh": "Aire Networks",
-  "zhHant": "Aire Networks",
+  "names": {
+    "en": "Aire Networks"
+  },
   "owner": "grupo-aire",
   "category": "lifestyle",
   "type": "telecom",

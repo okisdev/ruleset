@@ -1,7 +1,7 @@
 {
-  "name": "Euskaltel",
-  "zh": "Euskaltel",
-  "zhHant": "Euskaltel",
+  "names": {
+    "en": "Euskaltel"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Bromovil",
-  "zh": "Bromovil",
-  "zhHant": "Bromovil",
+  "names": {
+    "en": "Bromovil"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的虚拟运营商",

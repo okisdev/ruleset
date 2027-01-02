@@ -1,7 +1,7 @@
 {
-  "name": "OrbStack",
-  "zh": "OrbStack",
-  "zhHant": "OrbStack",
+  "names": {
+    "en": "OrbStack"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

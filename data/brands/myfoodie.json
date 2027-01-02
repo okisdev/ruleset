@@ -1,7 +1,9 @@
 {
-  "name": "Myfoodie",
-  "zh": "麦富迪",
-  "zhHant": "麥富迪",
+  "names": {
+    "en": "Myfoodie",
+    "zh-Hans": "麦富迪",
+    "zh-Hant": "麥富迪"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "宠物粮",

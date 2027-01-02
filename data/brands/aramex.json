@@ -1,7 +1,7 @@
 {
-  "name": "Aramex",
-  "zh": "Aramex",
-  "zhHant": "Aramex",
+  "names": {
+    "en": "Aramex"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递",

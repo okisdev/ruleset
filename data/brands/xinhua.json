@@ -1,7 +1,9 @@
 {
-  "name": "Xinhua",
-  "zh": "新华社",
-  "zhHant": "新華社",
+  "names": {
+    "en": "Xinhua",
+    "zh-Hans": "新华社",
+    "zh-Hant": "新華社"
+  },
   "category": "news",
   "type": "news",
   "about": "通讯社",

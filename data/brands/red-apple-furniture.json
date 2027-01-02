@@ -1,7 +1,9 @@
 {
-  "name": "Red Apple Furniture",
-  "zh": "红苹果家具",
-  "zhHant": "紅蘋果傢俱",
+  "names": {
+    "en": "Red Apple Furniture",
+    "zh-Hans": "红苹果家具",
+    "zh-Hant": "紅蘋果傢俱"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家具",

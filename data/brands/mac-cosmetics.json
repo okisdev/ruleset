@@ -1,7 +1,9 @@
 {
-  "name": "MAC Cosmetics",
-  "zh": "魅可",
-  "zhHant": "魅可",
+  "names": {
+    "en": "MAC Cosmetics",
+    "zh-Hans": "魅可",
+    "zh-Hant": "魅可"
+  },
   "owner": "estee-lauder-companies",
   "category": "shopping",
   "type": "health-beauty",

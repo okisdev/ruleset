@@ -1,7 +1,9 @@
 {
-  "name": "MTEL Austria",
-  "zh": "MTEL 奥地利",
-  "zhHant": "MTEL 奧地利",
+  "names": {
+    "en": "MTEL Austria",
+    "zh-Hans": "MTEL 奥地利",
+    "zh-Hant": "MTEL 奧地利"
+  },
   "owner": "telekom-srbija",
   "category": "lifestyle",
   "type": "telecom",

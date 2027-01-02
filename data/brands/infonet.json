@@ -1,7 +1,7 @@
 {
-  "name": "Infonet",
-  "zh": "Infonet",
-  "zhHant": "Infonet",
+  "names": {
+    "en": "Infonet"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

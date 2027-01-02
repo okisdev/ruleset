@@ -1,7 +1,7 @@
 {
-  "name": "CVS Pharmacy",
-  "zh": "CVS Pharmacy",
-  "zhHant": "CVS Pharmacy",
+  "names": {
+    "en": "CVS Pharmacy"
+  },
   "owner": "cvs-health",
   "category": "shopping",
   "type": "pharmacy",

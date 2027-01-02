@@ -1,7 +1,9 @@
 {
-  "name": "LEGOLAND",
-  "zh": "乐高乐园",
-  "zhHant": "樂高樂園",
+  "names": {
+    "en": "LEGOLAND",
+    "zh-Hans": "乐高乐园",
+    "zh-Hant": "樂高樂園"
+  },
   "owner": "merlin",
   "category": "lifestyle",
   "type": "attraction",

@@ -1,7 +1,7 @@
 {
-  "name": "Optimum",
-  "zh": "Optimum",
-  "zhHant": "Optimum",
+  "names": {
+    "en": "Optimum"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

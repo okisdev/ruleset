@@ -1,7 +1,9 @@
 {
-  "name": "Pret A Manger",
-  "zh": "普雷特",
-  "zhHant": "普雷特",
+  "names": {
+    "en": "Pret A Manger",
+    "zh-Hans": "普雷特",
+    "zh-Hant": "普雷特"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "三明治",

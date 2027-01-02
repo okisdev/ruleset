@@ -1,7 +1,9 @@
 {
-  "name": "Toyoko Inn",
-  "zh": "东横 INN",
-  "zhHant": "東橫 INN",
+  "names": {
+    "en": "Toyoko Inn",
+    "zh-Hans": "东横 INN",
+    "zh-Hant": "東橫 INN"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "日本的商务酒店",

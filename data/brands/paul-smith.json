@@ -1,7 +1,9 @@
 {
-  "name": "Paul Smith",
-  "zh": "保罗·史密斯",
-  "zhHant": "保羅·史密斯",
+  "names": {
+    "en": "Paul Smith",
+    "zh-Hans": "保罗·史密斯",
+    "zh-Hant": "保羅·史密斯"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

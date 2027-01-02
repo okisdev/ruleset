@@ -1,7 +1,7 @@
 {
-  "name": "Media Commerce",
-  "zh": "Media Commerce",
-  "zhHant": "Media Commerce",
+  "names": {
+    "en": "Media Commerce"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的宽带",

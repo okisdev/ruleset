@@ -1,7 +1,9 @@
 {
-  "name": "YeePay",
-  "zh": "易宝支付",
-  "zhHant": "易寶支付",
+  "names": {
+    "en": "YeePay",
+    "zh-Hans": "易宝支付",
+    "zh-Hant": "易寶支付"
+  },
   "category": "finance",
   "type": "payment",
   "about": "收单",

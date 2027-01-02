@@ -1,7 +1,7 @@
 {
-  "name": "Black Forest Labs",
-  "zh": "Black Forest Labs",
-  "zhHant": "Black Forest Labs",
+  "names": {
+    "en": "Black Forest Labs"
+  },
   "category": "ai",
   "type": "ai",
   "about": "图像生成",

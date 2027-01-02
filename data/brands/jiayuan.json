@@ -1,7 +1,9 @@
 {
-  "name": "Jiayuan",
-  "zh": "世纪佳缘",
-  "zhHant": "世紀佳緣",
+  "names": {
+    "en": "Jiayuan",
+    "zh-Hans": "世纪佳缘",
+    "zh-Hant": "世紀佳緣"
+  },
   "category": "social",
   "type": "dating",
   "about": "交友",

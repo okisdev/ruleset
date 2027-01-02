@@ -1,7 +1,9 @@
 {
-  "name": "Tigo Honduras",
-  "zh": "Tigo 洪都拉斯",
-  "zhHant": "Tigo 洪都拉斯",
+  "names": {
+    "en": "Tigo Honduras",
+    "zh-Hans": "Tigo 洪都拉斯",
+    "zh-Hant": "Tigo 洪都拉斯"
+  },
   "owner": "millicom",
   "category": "lifestyle",
   "type": "telecom",

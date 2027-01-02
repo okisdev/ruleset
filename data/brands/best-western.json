@@ -1,7 +1,9 @@
 {
-  "name": "Best Western",
-  "zh": "最佳西方",
-  "zhHant": "最佳西方",
+  "names": {
+    "en": "Best Western",
+    "zh-Hans": "最佳西方",
+    "zh-Hant": "最佳西方"
+  },
   "owner": "best-western",
   "category": "lifestyle",
   "type": "lodging",

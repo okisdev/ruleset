@@ -1,7 +1,9 @@
 {
-  "name": "Hegii",
-  "zh": "恒洁卫浴",
-  "zhHant": "恆潔衞浴",
+  "names": {
+    "en": "Hegii",
+    "zh-Hans": "恒洁卫浴",
+    "zh-Hant": "恆潔衞浴"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

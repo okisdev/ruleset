@@ -1,7 +1,7 @@
 {
-  "name": "Ace Hardware",
-  "zh": "Ace Hardware",
-  "zhHant": "Ace Hardware",
+  "names": {
+    "en": "Ace Hardware"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "美国的五金店",

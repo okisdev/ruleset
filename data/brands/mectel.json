@@ -1,7 +1,7 @@
 {
-  "name": "MECtel",
-  "zh": "MECtel",
-  "zhHant": "MECtel",
+  "names": {
+    "en": "MECtel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Zed",
-  "zh": "Zed",
-  "zhHant": "Zed",
+  "names": {
+    "en": "Zed"
+  },
   "category": "ai",
   "type": "software",
   "domains": [

@@ -1,7 +1,7 @@
 {
-  "name": "Dollar Car Rental",
-  "zh": "Dollar Car Rental",
-  "zhHant": "Dollar Car Rental",
+  "names": {
+    "en": "Dollar Car Rental"
+  },
   "owner": "hertz-global",
   "category": "lifestyle",
   "type": "car-rental",

@@ -1,7 +1,7 @@
 {
-  "name": "Dankort",
-  "zh": "Dankort",
-  "zhHant": "Dankort",
+  "names": {
+    "en": "Dankort"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

@@ -1,7 +1,7 @@
 {
-  "name": "Urban Outfitters",
-  "zh": "Urban Outfitters",
-  "zhHant": "Urban Outfitters",
+  "names": {
+    "en": "Urban Outfitters"
+  },
   "owner": "urbn",
   "category": "shopping",
   "type": "clothing",

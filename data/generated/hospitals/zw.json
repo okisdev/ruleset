@@ -1,10 +1,10 @@
 {
-  "010bpy365": {"name":"Kwekwe General Hospital","place":"Kwekwe","position":[29.8243,-18.9363],"established":1900,"links":4},
-  "01q2gyr74": {"name":"Mbuma Mission Hospital","place":"Bulawayo","position":[28.5833,-20.15],"near":true,"established":1957,"links":3},
-  "02ms6eb12": {"name":"Parirenyatwa Hospital","zh":"帕里雷尼亚图瓦医院","zhHant":"帕裏雷尼亞圖瓦醫院","aliases":["Andrew Fleming Hospital"],"place":"Harare","position":[31.0426,-17.8115],"established":1890,"links":3},
-  "032af5232": {"name":"Gweru Provincial Hospital","aliases":["GPH"],"place":"Gweru","position":[29.7907,-19.4154],"domains":["gweruprovincialhospital.org"],"url":"https://gweruprovincialhospital.org/","established":1934,"links":0},
-  "0436hk567": {"name":"Karanda Mission Hospital","place":"Darwin","position":[31.5838,-16.7725],"near":true,"domains":["karanda.org"],"url":"https://www.karanda.org/","established":1961,"links":2},
-  "05ap64c35": {"name":"Harare Central Hospital","place":"Harare","position":[31.0534,-17.8277],"near":true,"domains":["hararehospital.gov.zw"],"url":"https://www.hararehospital.gov.zw/","links":0},
-  "05d9wmt54": {"name":"Mpilo Central Hospital","aliases":["Mpilo Hospital"],"place":"Bulawayo","position":[28.5667,-20.1333],"domains":["mpilohospital.org"],"url":"https://mpilohospital.org/","established":1958,"links":5},
-  "05gftk240": {"name":"Murambinda Mission Hospital","aliases":["MMH","Murambinda Hospital"],"place":"Murambinda","position":[31.655,-19.2667],"established":1968,"links":1}
+  "010bpy365": {"names":{"en":"Kwekwe General Hospital"},"place":"Kwekwe","position":[29.8243,-18.9363],"established":1900,"links":4},
+  "01q2gyr74": {"names":{"en":"Mbuma Mission Hospital"},"place":"Bulawayo","position":[28.5833,-20.15],"near":true,"established":1957,"links":3},
+  "02ms6eb12": {"names":{"en":"Parirenyatwa Hospital","zh-Hans":"帕里雷尼亚图瓦医院","zh-Hant":"帕裏雷尼亞圖瓦醫院"},"aliases":["Andrew Fleming Hospital"],"place":"Harare","position":[31.0426,-17.8115],"established":1890,"links":3},
+  "032af5232": {"names":{"en":"Gweru Provincial Hospital"},"aliases":["GPH"],"place":"Gweru","position":[29.7907,-19.4154],"domains":["gweruprovincialhospital.org"],"url":"https://gweruprovincialhospital.org/","established":1934,"links":0},
+  "0436hk567": {"names":{"en":"Karanda Mission Hospital"},"place":"Darwin","position":[31.5838,-16.7725],"near":true,"domains":["karanda.org"],"url":"https://www.karanda.org/","established":1961,"links":2},
+  "05ap64c35": {"names":{"en":"Harare Central Hospital"},"place":"Harare","position":[31.0534,-17.8277],"near":true,"domains":["hararehospital.gov.zw"],"url":"https://www.hararehospital.gov.zw/","links":0},
+  "05d9wmt54": {"names":{"en":"Mpilo Central Hospital"},"aliases":["Mpilo Hospital"],"place":"Bulawayo","position":[28.5667,-20.1333],"domains":["mpilohospital.org"],"url":"https://mpilohospital.org/","established":1958,"links":5},
+  "05gftk240": {"names":{"en":"Murambinda Mission Hospital"},"aliases":["MMH","Murambinda Hospital"],"place":"Murambinda","position":[31.655,-19.2667],"established":1968,"links":1}
 }

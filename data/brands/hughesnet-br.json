@@ -1,7 +1,9 @@
 {
-  "name": "Hughesnet Brazil",
-  "zh": "Hughesnet 巴西",
-  "zhHant": "Hughesnet 巴西",
+  "names": {
+    "en": "Hughesnet Brazil",
+    "zh-Hans": "Hughesnet 巴西",
+    "zh-Hant": "Hughesnet 巴西"
+  },
   "owner": "echostar",
   "category": "lifestyle",
   "type": "telecom",

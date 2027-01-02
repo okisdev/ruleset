@@ -1,7 +1,9 @@
 {
-  "name": "Eli Lilly",
-  "zh": "礼来",
-  "zhHant": "禮來",
+  "names": {
+    "en": "Eli Lilly",
+    "zh-Hans": "礼来",
+    "zh-Hant": "禮來"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药",

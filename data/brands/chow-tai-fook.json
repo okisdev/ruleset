@@ -1,7 +1,9 @@
 {
-  "name": "Chow Tai Fook",
-  "zh": "周大福",
-  "zhHant": "周大福",
+  "names": {
+    "en": "Chow Tai Fook",
+    "zh-Hans": "周大福",
+    "zh-Hant": "周大福"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "珠宝和黄金",

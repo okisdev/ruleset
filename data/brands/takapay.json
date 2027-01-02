@@ -1,7 +1,7 @@
 {
-  "name": "TakaPay",
-  "zh": "TakaPay",
-  "zhHant": "TakaPay",
+  "names": {
+    "en": "TakaPay"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

@@ -1,7 +1,9 @@
 {
-  "name": "NBA",
-  "zh": "美国职业篮球联赛",
-  "zhHant": "美國職業籃球聯賽",
+  "names": {
+    "en": "NBA",
+    "zh-Hans": "美国职业篮球联赛",
+    "zh-Hant": "美國職業籃球聯賽"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "篮球",

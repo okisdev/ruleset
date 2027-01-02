@@ -1,7 +1,7 @@
 {
-  "name": "Koodo",
-  "zh": "Koodo",
-  "zhHant": "Koodo",
+  "names": {
+    "en": "Koodo"
+  },
   "owner": "telus",
   "category": "lifestyle",
   "type": "telecom",

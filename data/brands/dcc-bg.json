@@ -1,7 +1,7 @@
 {
-  "name": "Digital Cable Corporation",
-  "zh": "Digital Cable Corporation",
-  "zhHant": "Digital Cable Corporation",
+  "names": {
+    "en": "Digital Cable Corporation"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "保加利亚的宽带",

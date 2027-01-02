@@ -1,7 +1,9 @@
 {
-  "name": "Cetaphil",
-  "zh": "丝塔芙",
-  "zhHant": "絲塔芙",
+  "names": {
+    "en": "Cetaphil",
+    "zh-Hans": "丝塔芙",
+    "zh-Hant": "絲塔芙"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

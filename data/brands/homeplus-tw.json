@@ -1,7 +1,9 @@
 {
-  "name": "Home+ Broadband",
-  "zh": "中嘉宽频",
-  "zhHant": "中嘉寬頻",
+  "names": {
+    "en": "Home+ Broadband",
+    "zh-Hans": "中嘉宽频",
+    "zh-Hant": "中嘉寬頻"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的宽带",

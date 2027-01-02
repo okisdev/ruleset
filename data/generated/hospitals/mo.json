@@ -1,4 +1,4 @@
 {
-  "00e99cv66": {"name":"Hospital Conde S. Januário","zh":"仁伯爵综合医院","zhHant":"仁伯爵綜合醫院","aliases":["CHCSJ","Conde S. Januário Hospital"],"place":"Macao","position":[113.5467,22.1942],"established":1874,"links":7},
-  "03r5za471": {"name":"Kiang Wu Hospital","zh":"镜湖医院","zhHant":"鏡湖醫院","aliases":["KWH"],"place":"Macao","position":[113.5424,22.1986],"domains":["kwh.org.mo"],"url":"https://www.kwh.org.mo/","established":1871,"links":5}
+  "00e99cv66": {"names":{"en":"Hospital Conde S. Januário","zh-Hans":"仁伯爵综合医院","zh-Hant":"仁伯爵綜合醫院"},"aliases":["CHCSJ","Conde S. Januário Hospital"],"place":"Macao","position":[113.5467,22.1942],"established":1874,"links":7},
+  "03r5za471": {"names":{"en":"Kiang Wu Hospital","zh-Hans":"镜湖医院","zh-Hant":"鏡湖醫院"},"aliases":["KWH"],"place":"Macao","position":[113.5424,22.1986],"domains":["kwh.org.mo"],"url":"https://www.kwh.org.mo/","established":1871,"links":5}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "FTC",
-  "zh": "FTC",
-  "zhHant": "FTC",
+  "names": {
+    "en": "FTC"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

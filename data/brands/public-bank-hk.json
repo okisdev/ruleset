@@ -1,7 +1,9 @@
 {
-  "name": "Public Bank (Hong Kong)",
-  "zh": "大众银行（香港）",
-  "zhHant": "大眾銀行（香港）",
+  "names": {
+    "en": "Public Bank (Hong Kong)",
+    "zh-Hans": "大众银行（香港）",
+    "zh-Hant": "大眾銀行（香港）"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

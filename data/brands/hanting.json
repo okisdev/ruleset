@@ -1,7 +1,9 @@
 {
-  "name": "HanTing Hotel",
-  "zh": "汉庭酒店",
-  "zhHant": "漢庭酒店",
+  "names": {
+    "en": "HanTing Hotel",
+    "zh-Hans": "汉庭酒店",
+    "zh-Hant": "漢庭酒店"
+  },
   "owner": "huazhu",
   "category": "lifestyle",
   "type": "lodging",

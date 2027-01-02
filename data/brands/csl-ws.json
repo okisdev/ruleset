@@ -1,7 +1,7 @@
 {
-  "name": "Computer Services Limited",
-  "zh": "Computer Services Limited",
-  "zhHant": "Computer Services Limited",
+  "names": {
+    "en": "Computer Services Limited"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "萨摩亚的宽带",

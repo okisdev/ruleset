@@ -1,3 +1,4 @@
+import { textsOf } from '../languages.ts';
 import { exactShard, plain, shards, shardsOf, wordsOf } from '../names.ts';
 import type { Code, Line, Place, TransportName } from '../transport/model.ts';
 import type { Stored } from '../transport/store.ts';
@@ -28,24 +29,24 @@ export function transportNames(networks: Stored[], directory: ReadonlySet<string
 
     const byId = new Map(places.map((place) => [place.id, place]));
     /* The parts of a station that carry its name say nothing new about it. */
-    const named = ({ id, name, parent }: Place): boolean =>
-      directory.has(id) || (parent !== undefined && byId.get(parent)?.name === name && named(byId.get(parent)!));
+    const named = ({ id, names, parent }: Place): boolean => {
+      const above = parent === undefined ? undefined : byId.get(parent);
+      return directory.has(id) || (above !== undefined && above.names.en === names.en && named(above));
+    };
     const add = (
-      { id, name, zh, zhHant, local }: Place | Line,
+      { id, names, local }: Place | Line,
       entry: Pick<TransportName, 'kind' | 'weight'> & Partial<TransportName>,
       also: string[],
     ) => {
-      const own = [name, zh, zhHant, local].filter((text) => text !== undefined);
+      const own = textsOf({ names });
       const { listed, code } = entry;
       const extra = [...new Set(also)].filter((text) => text !== code && !own.includes(text));
       if (listed && !code && !extra.length) return;
       const row: TransportName = {
         network,
         id,
-        name,
-        ...(zh === name ? {} : { zh }),
-        ...(zhHant === zh ? {} : { zhHant }),
-        ...(local && !own.slice(0, 3).includes(local) ? { local } : {}),
+        names,
+        ...(local ? { local } : {}),
         ...entry,
         ...(extra.length ? { also: extra } : {}),
       };

@@ -1,7 +1,7 @@
 {
-  "name": "BetterHelp",
-  "zh": "BetterHelp",
-  "zhHant": "BetterHelp",
+  "names": {
+    "en": "BetterHelp"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "网上心理咨询",

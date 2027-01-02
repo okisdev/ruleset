@@ -1,7 +1,9 @@
 {
-  "name": "Goldman Sachs",
-  "zh": "高盛",
-  "zhHant": "高盛",
+  "names": {
+    "en": "Goldman Sachs",
+    "zh-Hans": "高盛",
+    "zh-Hant": "高盛"
+  },
   "category": "finance",
   "type": "bank",
   "about": "投资银行",

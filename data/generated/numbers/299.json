@@ -1,27 +1,27 @@
 {
   "places": [
-    {"name":"Nuuk"},
-    {"name":"Nanortalik"},
-    {"name":"Qaqortoq"},
-    {"name":"Narsaq"},
-    {"name":"Paamiut"},
-    {"name":"Ivittuut"},
-    {"name":"Maniitsoq"},
-    {"name":"Kangerlussuaq"},
-    {"name":"Sisimiut"},
-    {"name":"Kangaatsiaq"},
-    {"name":"Aasiaat"},
-    {"name":"Qasigannguit"},
-    {"name":"Qeqertasuaq"},
-    {"name":"Ilulissat"},
-    {"name":"Uummannaq"},
-    {"name":"Upernavik"},
-    {"name":"Qaanaaq"},
-    {"name":"Tasiilaq"},
-    {"name":"Ittoqqortoormiit"}
+    {"names":{"en":"Nuuk"}},
+    {"names":{"en":"Nanortalik"}},
+    {"names":{"en":"Qaqortoq"}},
+    {"names":{"en":"Narsaq"}},
+    {"names":{"en":"Paamiut"}},
+    {"names":{"en":"Ivittuut"}},
+    {"names":{"en":"Maniitsoq"}},
+    {"names":{"en":"Kangerlussuaq"}},
+    {"names":{"en":"Sisimiut"}},
+    {"names":{"en":"Kangaatsiaq"}},
+    {"names":{"en":"Aasiaat"}},
+    {"names":{"en":"Qasigannguit"}},
+    {"names":{"en":"Qeqertasuaq"}},
+    {"names":{"en":"Ilulissat"}},
+    {"names":{"en":"Uummannaq"}},
+    {"names":{"en":"Upernavik"}},
+    {"names":{"en":"Qaanaaq"}},
+    {"names":{"en":"Tasiilaq"}},
+    {"names":{"en":"Ittoqqortoormiit"}}
   ],
   "carriers": [
-    {"name":"TELE Greenland A/S"}
+    {"names":{"en":"TELE Greenland A/S"}}
   ],
   "prefixes": {
     "2992": [null,0],

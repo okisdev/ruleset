@@ -1,7 +1,9 @@
 {
-  "name": "Armenia Airways",
-  "zh": "亚美尼亚航空",
-  "zhHant": "亞美尼亞航空",
+  "names": {
+    "en": "Armenia Airways",
+    "zh-Hans": "亚美尼亚航空",
+    "zh-Hant": "亞美尼亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "亚美尼亚的航空公司",

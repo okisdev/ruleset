@@ -1,7 +1,9 @@
 {
-  "name": "SprintNet Bulgaria",
-  "zh": "SprintNet 保加利亚",
-  "zhHant": "SprintNet 保加利亞",
+  "names": {
+    "en": "SprintNet Bulgaria",
+    "zh-Hans": "SprintNet 保加利亚",
+    "zh-Hant": "SprintNet 保加利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "保加利亚的宽带",

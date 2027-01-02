@@ -1,7 +1,9 @@
 {
-  "name": "Kobe Municipal Subway",
-  "zh": "神户市营地铁",
-  "zhHant": "神户市營地鐵",
+  "names": {
+    "en": "Kobe Municipal Subway",
+    "zh-Hans": "神户市营地铁",
+    "zh-Hant": "神户市營地鐵"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的地铁",

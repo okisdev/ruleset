@@ -1,7 +1,9 @@
 {
-  "name": "Tiger Brokers",
-  "zh": "老虎证券",
-  "zhHant": "老虎證券",
+  "names": {
+    "en": "Tiger Brokers",
+    "zh-Hans": "老虎证券",
+    "zh-Hant": "老虎證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "美股港股券商",

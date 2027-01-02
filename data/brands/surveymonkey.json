@@ -1,7 +1,7 @@
 {
-  "name": "SurveyMonkey",
-  "zh": "SurveyMonkey",
-  "zhHant": "SurveyMonkey",
+  "names": {
+    "en": "SurveyMonkey"
+  },
   "category": "productivity",
   "type": "software",
   "about": "问卷",

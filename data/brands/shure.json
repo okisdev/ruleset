@@ -1,7 +1,9 @@
 {
-  "name": "Shure",
-  "zh": "舒尔",
-  "zhHant": "舒爾",
+  "names": {
+    "en": "Shure",
+    "zh-Hans": "舒尔",
+    "zh-Hant": "舒爾"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "麦克风与耳机",

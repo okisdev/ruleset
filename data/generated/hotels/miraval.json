@@ -1,4 +1,4 @@
 {
-  "albob": {"region":"us","name":"Miraval Berkshires Resort and Spa","city":"Lenox","address":"55 Lee Road, 01240","url":"https://www.hyatt.com/miraval/en-US/albob-miraval-berkshires-resort-and-spa","position":[-73.2667,42.3638]},
-  "rsiob": {"region":"sa","name":"Miraval The Red Sea","city":"Umluj","address":"Shura Island, 48313","url":"https://www.hyatt.com/miraval/en-US/rsiob-miraval-the-red-sea","position":[36.9684,25.5015]}
+  "albob": {"region":"us","names":{"en":"Miraval Berkshires Resort and Spa"},"city":"Lenox","address":"55 Lee Road, 01240","url":"https://www.hyatt.com/miraval/en-US/albob-miraval-berkshires-resort-and-spa","position":[-73.2667,42.3638]},
+  "rsiob": {"region":"sa","names":{"en":"Miraval The Red Sea"},"city":"Umluj","address":"Shura Island, 48313","url":"https://www.hyatt.com/miraval/en-US/rsiob-miraval-the-red-sea","position":[36.9684,25.5015]}
 }

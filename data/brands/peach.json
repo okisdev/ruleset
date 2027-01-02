@@ -1,7 +1,9 @@
 {
-  "name": "Peach Aviation",
-  "zh": "乐桃航空",
-  "zhHant": "樂桃航空",
+  "names": {
+    "en": "Peach Aviation",
+    "zh-Hans": "乐桃航空",
+    "zh-Hant": "樂桃航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的廉价航空",

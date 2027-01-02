@@ -1,7 +1,9 @@
 {
-  "name": "Comix",
-  "zh": "齐心",
-  "zhHant": "齊心",
+  "names": {
+    "en": "Comix",
+    "zh-Hans": "齐心",
+    "zh-Hant": "齊心"
+  },
   "category": "shopping",
   "type": "books",
   "about": "文具",

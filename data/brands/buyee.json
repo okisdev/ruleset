@@ -1,7 +1,7 @@
 {
-  "name": "Buyee",
-  "zh": "Buyee",
-  "zhHant": "Buyee",
+  "names": {
+    "en": "Buyee"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "日本的代购",

@@ -1,7 +1,9 @@
 {
-  "name": "Virgin Media Ireland",
-  "zh": "Virgin Media 爱尔兰",
-  "zhHant": "Virgin Media 愛爾蘭",
+  "names": {
+    "en": "Virgin Media Ireland",
+    "zh-Hans": "Virgin Media 爱尔兰",
+    "zh-Hant": "Virgin Media 愛爾蘭"
+  },
   "owner": "liberty-global",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Liquid Intelligent Technologies",
-  "zh": "Liquid Intelligent Technologies",
-  "zhHant": "Liquid Intelligent Technologies",
+  "names": {
+    "en": "Liquid Intelligent Technologies"
+  },
   "owner": "cassava-technologies",
   "category": "lifestyle",
   "type": "telecom",

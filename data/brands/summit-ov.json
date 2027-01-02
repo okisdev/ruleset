@@ -1,7 +1,7 @@
 {
-  "name": "SUMMIT One Vanderbilt",
-  "zh": "SUMMIT One Vanderbilt",
-  "zhHant": "SUMMIT One Vanderbilt",
+  "names": {
+    "en": "SUMMIT One Vanderbilt"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "纽约的观景台",

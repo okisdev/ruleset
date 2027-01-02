@@ -1,7 +1,7 @@
 {
-  "name": "Keep",
-  "zh": "Keep",
-  "zhHant": "Keep",
+  "names": {
+    "en": "Keep"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "健身课程和用品",

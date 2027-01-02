@@ -1,7 +1,9 @@
 {
-  "name": "Kraft Heinz",
-  "zh": "卡夫亨氏",
-  "zhHant": "卡夫亨氏",
+  "names": {
+    "en": "Kraft Heinz",
+    "zh-Hans": "卡夫亨氏",
+    "zh-Hant": "卡夫亨氏"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "调味品",

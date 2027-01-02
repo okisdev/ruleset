@@ -1,7 +1,9 @@
 {
-  "name": "Graff",
-  "zh": "格拉夫",
-  "zhHant": "格拉夫",
+  "names": {
+    "en": "Graff",
+    "zh-Hans": "格拉夫",
+    "zh-Hant": "格拉夫"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "珠宝",

@@ -1,7 +1,9 @@
 {
-  "name": "SoftNET Slovenia",
-  "zh": "SoftNET 斯洛文尼亚",
-  "zhHant": "SoftNET 斯洛文尼亞",
+  "names": {
+    "en": "SoftNET Slovenia",
+    "zh-Hans": "SoftNET 斯洛文尼亚",
+    "zh-Hant": "SoftNET 斯洛文尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯洛文尼亚的宽带",

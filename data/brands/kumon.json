@@ -1,7 +1,9 @@
 {
-  "name": "Kumon",
-  "zh": "公文教育",
-  "zhHant": "公文教育",
+  "names": {
+    "en": "Kumon",
+    "zh-Hans": "公文教育",
+    "zh-Hant": "公文教育"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "数学辅导",

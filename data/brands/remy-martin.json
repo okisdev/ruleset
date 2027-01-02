@@ -1,7 +1,9 @@
 {
-  "name": "Rémy Martin",
-  "zh": "人头马",
-  "zhHant": "人頭馬",
+  "names": {
+    "en": "Rémy Martin",
+    "zh-Hans": "人头马",
+    "zh-Hant": "人頭馬"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "干邑",

@@ -1,7 +1,7 @@
 {
-  "name": "LUUP",
-  "zh": "LUUP",
-  "zhHant": "LUUP",
+  "names": {
+    "en": "LUUP"
+  },
   "category": "lifestyle",
   "type": "bike-sharing",
   "about": "日本的滑板车",

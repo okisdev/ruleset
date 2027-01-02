@@ -1,6 +1,6 @@
 {
-  "ECOCMWMW": {"name":"ECOBANK MALAWI LIMITED","lei":"2549004QFK5ZBBM34V55"},
-  "FRCGMWMW": {"name":"FIRST CAPITAL BANK PLC","lei":"5493007J1T78NWSULR22"},
-  "RBMAMWMW": {"name":"RESERVE BANK OF MALAWI","lei":"21380037PNZOFQCZY486"},
-  "SBICMWMX": {"name":"Standard Bank Public Limited Company","lei":"254900QSNQ05XHAZ7R36"}
+  "ECOCMWMW": {"names":{"en":"ECOBANK MALAWI LIMITED"},"lei":"2549004QFK5ZBBM34V55"},
+  "FRCGMWMW": {"names":{"en":"FIRST CAPITAL BANK PLC"},"lei":"5493007J1T78NWSULR22"},
+  "RBMAMWMW": {"names":{"en":"RESERVE BANK OF MALAWI"},"lei":"21380037PNZOFQCZY486"},
+  "SBICMWMX": {"names":{"en":"Standard Bank Public Limited Company"},"lei":"254900QSNQ05XHAZ7R36"}
 }

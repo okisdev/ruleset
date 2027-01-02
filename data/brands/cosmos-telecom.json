@@ -1,7 +1,7 @@
 {
-  "name": "Cosmos Telecom",
-  "zh": "Cosmos Telecom",
-  "zhHant": "Cosmos Telecom",
+  "names": {
+    "en": "Cosmos Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "白俄罗斯的宽带",

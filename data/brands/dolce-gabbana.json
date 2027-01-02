@@ -1,7 +1,9 @@
 {
-  "name": "Dolce & Gabbana",
-  "zh": "杜嘉班纳",
-  "zhHant": "杜嘉班納",
+  "names": {
+    "en": "Dolce & Gabbana",
+    "zh-Hans": "杜嘉班纳",
+    "zh-Hant": "杜嘉班納"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

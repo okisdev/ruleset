@@ -1,7 +1,9 @@
 {
-  "name": "Udacity",
-  "zh": "优达学城",
-  "zhHant": "優達學城",
+  "names": {
+    "en": "Udacity",
+    "zh-Hans": "优达学城",
+    "zh-Hant": "優達學城"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "在线课程",

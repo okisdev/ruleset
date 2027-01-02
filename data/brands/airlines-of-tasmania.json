@@ -1,7 +1,9 @@
 {
-  "name": "Airlines of Tasmania",
-  "zh": "塔斯马尼亚航空",
-  "zhHant": "塔斯馬尼亞航空",
+  "names": {
+    "en": "Airlines of Tasmania",
+    "zh-Hans": "塔斯马尼亚航空",
+    "zh-Hant": "塔斯馬尼亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "澳大利亚的航空公司",

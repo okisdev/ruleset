@@ -1,7 +1,7 @@
 {
-  "name": "Arby's",
-  "zh": "Arby's",
-  "zhHant": "Arby's",
+  "names": {
+    "en": "Arby's"
+  },
   "owner": "inspire-brands",
   "category": "lifestyle",
   "type": "fast-food",

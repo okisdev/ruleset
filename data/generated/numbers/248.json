@@ -1,9 +1,9 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Intelvision"},
-    {"name":"CWS"},
-    {"name":"Airtel"}
+    {"names":{"en":"Intelvision"}},
+    {"names":{"en":"CWS"}},
+    {"names":{"en":"Airtel"}}
   ],
   "prefixes": {
     "24821": [null,0],

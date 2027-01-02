@@ -1,7 +1,9 @@
 {
-  "name": "Innisfree",
-  "zh": "悦诗风吟",
-  "zhHant": "悦詩風吟",
+  "names": {
+    "en": "Innisfree",
+    "zh-Hans": "悦诗风吟",
+    "zh-Hant": "悦詩風吟"
+  },
   "owner": "amorepacific",
   "category": "shopping",
   "type": "health-beauty",

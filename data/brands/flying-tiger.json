@@ -1,7 +1,9 @@
 {
-  "name": "Flying Tiger",
-  "zh": "飞虎",
-  "zhHant": "飛虎",
+  "names": {
+    "en": "Flying Tiger",
+    "zh-Hans": "飞虎",
+    "zh-Hant": "飛虎"
+  },
   "category": "shopping",
   "type": "household",
   "about": "丹麦的杂货",

@@ -1,7 +1,7 @@
 {
-  "name": "Berry Aviation",
-  "zh": "Berry Aviation",
-  "zhHant": "Berry Aviation",
+  "names": {
+    "en": "Berry Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

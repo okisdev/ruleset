@@ -1,7 +1,9 @@
 {
-  "name": "Comnet Bulgaria",
-  "zh": "Comnet 保加利亚",
-  "zhHant": "Comnet 保加利亞",
+  "names": {
+    "en": "Comnet Bulgaria",
+    "zh-Hans": "Comnet 保加利亚",
+    "zh-Hant": "Comnet 保加利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "保加利亚的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "SKY Philippines",
-  "zh": "SKY 菲律宾",
-  "zhHant": "SKY 菲律賓",
+  "names": {
+    "en": "SKY Philippines",
+    "zh-Hans": "SKY 菲律宾",
+    "zh-Hant": "SKY 菲律賓"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

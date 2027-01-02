@@ -1,7 +1,9 @@
 {
-  "name": "Traffic Management 12123",
-  "zh": "交管 12123",
-  "zhHant": "交管 12123",
+  "names": {
+    "en": "Traffic Management 12123",
+    "zh-Hans": "交管 12123",
+    "zh-Hant": "交管 12123"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "驾照与违章",

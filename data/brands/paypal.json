@@ -1,7 +1,9 @@
 {
-  "name": "PayPal",
-  "zh": "贝宝",
-  "zhHant": "貝寶",
+  "names": {
+    "en": "PayPal",
+    "zh-Hans": "贝宝",
+    "zh-Hant": "貝寶"
+  },
   "owner": "paypal-holdings",
   "category": "finance",
   "type": "payment",

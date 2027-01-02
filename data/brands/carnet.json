@@ -1,7 +1,7 @@
 {
-  "name": "Carnet",
-  "zh": "Carnet",
-  "zhHant": "Carnet",
+  "names": {
+    "en": "Carnet"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

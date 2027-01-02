@@ -1,7 +1,7 @@
 {
-  "name": "Bryte",
-  "zh": "Bryte",
-  "zhHant": "Bryte",
+  "names": {
+    "en": "Bryte"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

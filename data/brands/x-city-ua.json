@@ -1,7 +1,9 @@
 {
-  "name": "X-City Ukraine",
-  "zh": "X-City 乌克兰",
-  "zhHant": "X-City 烏克蘭",
+  "names": {
+    "en": "X-City Ukraine",
+    "zh-Hans": "X-City 乌克兰",
+    "zh-Hant": "X-City 烏克蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

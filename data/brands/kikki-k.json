@@ -1,7 +1,7 @@
 {
-  "name": "kikki.K",
-  "zh": "kikki.K",
-  "zhHant": "kikki.K",
+  "names": {
+    "en": "kikki.K"
+  },
   "category": "shopping",
   "type": "books",
   "about": "文具",

@@ -1,7 +1,7 @@
 {
-  "name": "Telenor Maritime",
-  "zh": "Telenor Maritime",
-  "zhHant": "Telenor Maritime",
+  "names": {
+    "en": "Telenor Maritime"
+  },
   "owner": "telenor-group",
   "category": "lifestyle",
   "type": "telecom",

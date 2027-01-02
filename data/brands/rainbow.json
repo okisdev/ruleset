@@ -1,7 +1,9 @@
 {
-  "name": "Rainbow",
-  "zh": "天虹",
-  "zhHant": "天虹",
+  "names": {
+    "en": "Rainbow",
+    "zh-Hans": "天虹",
+    "zh-Hant": "天虹"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "百货商场",

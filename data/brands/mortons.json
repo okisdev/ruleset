@@ -1,7 +1,9 @@
 {
-  "name": "Morton's The Steakhouse",
-  "zh": "莫尔顿牛排坊",
-  "zhHant": "莫爾頓牛排坊",
+  "names": {
+    "en": "Morton's The Steakhouse",
+    "zh-Hans": "莫尔顿牛排坊",
+    "zh-Hant": "莫爾頓牛排坊"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "牛排",

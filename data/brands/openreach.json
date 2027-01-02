@@ -1,7 +1,7 @@
 {
-  "name": "Openreach",
-  "zh": "Openreach",
-  "zhHant": "Openreach",
+  "names": {
+    "en": "Openreach"
+  },
   "owner": "bt-group",
   "category": "lifestyle",
   "type": "telecom",

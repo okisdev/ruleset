@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Czech Republic",
-  "zh": "Vodafone 捷克",
-  "zhHant": "Vodafone 捷克",
+  "names": {
+    "en": "Vodafone Czech Republic",
+    "zh-Hans": "Vodafone 捷克",
+    "zh-Hant": "Vodafone 捷克"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

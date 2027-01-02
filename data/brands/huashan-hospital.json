@@ -1,7 +1,9 @@
 {
-  "name": "Huashan Hospital",
-  "zh": "复旦大学附属华山医院",
-  "zhHant": "復旦大學附屬華山醫院",
+  "names": {
+    "en": "Huashan Hospital",
+    "zh-Hans": "复旦大学附属华山医院",
+    "zh-Hant": "復旦大學附屬華山醫院"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "公立医院",

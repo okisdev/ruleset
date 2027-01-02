@@ -1,5 +1,5 @@
 {
-  "022j3nr24": {"name":"Kamuzu Central Hospital","aliases":["KCH"],"place":"Lilongwe","position":[33.7858,-13.9774],"domains":["kch.gov.mw"],"url":"https://www.kch.gov.mw/","links":4},
-  "025sthg37": {"name":"Queen Elizabeth Central Hospital","zh":"伊莉莎白女王中央医院","zhHant":"伊莉莎白女王中央醫院","aliases":["QECH"],"place":"Blantyre","position":[35.0216,-15.803],"established":1964,"links":3},
-  "04wse0k98": {"name":"Bwaila Hospital","aliases":["Bwaila District Hospital","Bwaila Maternity Hospital"],"place":"Lilongwe","position":[33.7744,-13.9919],"links":1}
+  "022j3nr24": {"names":{"en":"Kamuzu Central Hospital"},"aliases":["KCH"],"place":"Lilongwe","position":[33.7858,-13.9774],"domains":["kch.gov.mw"],"url":"https://www.kch.gov.mw/","links":4},
+  "025sthg37": {"names":{"en":"Queen Elizabeth Central Hospital","zh-Hans":"伊莉莎白女王中央医院","zh-Hant":"伊莉莎白女王中央醫院"},"aliases":["QECH"],"place":"Blantyre","position":[35.0216,-15.803],"established":1964,"links":3},
+  "04wse0k98": {"names":{"en":"Bwaila Hospital"},"aliases":["Bwaila District Hospital","Bwaila Maternity Hospital"],"place":"Lilongwe","position":[33.7744,-13.9919],"links":1}
 }

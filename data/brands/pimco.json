@@ -1,7 +1,9 @@
 {
-  "name": "PIMCO",
-  "zh": "品浩",
-  "zhHant": "品浩",
+  "names": {
+    "en": "PIMCO",
+    "zh-Hans": "品浩",
+    "zh-Hant": "品浩"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金公司",

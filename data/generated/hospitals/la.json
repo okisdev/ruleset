@@ -1,3 +1,3 @@
 {
-  "01qcxb695": {"name":"Mahosot Hospital","zh":"马霍索医院","zhHant":"馬霍索醫院","place":"Vientiane","position":[102.6121,17.9599],"established":1903,"links":4}
+  "01qcxb695": {"names":{"en":"Mahosot Hospital","zh-Hans":"马霍索医院","zh-Hant":"馬霍索醫院"},"place":"Vientiane","position":[102.6121,17.9599],"established":1903,"links":4}
 }

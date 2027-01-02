@@ -1,7 +1,7 @@
 {
-  "name": "OCE",
-  "zh": "OCE",
-  "zhHant": "OCE",
+  "names": {
+    "en": "OCE"
+  },
   "category": "shopping",
   "type": "household",
   "about": "生活用品集合店",

@@ -1,7 +1,9 @@
 {
-  "name": "Universal Studios Hollywood",
-  "zh": "好莱坞环球影城",
-  "zhHant": "好萊塢環球影城",
+  "names": {
+    "en": "Universal Studios Hollywood",
+    "zh-Hans": "好莱坞环球影城",
+    "zh-Hant": "好萊塢環球影城"
+  },
   "owner": "comcast",
   "category": "lifestyle",
   "type": "attraction",

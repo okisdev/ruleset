@@ -1,7 +1,9 @@
 {
-  "name": "Raspberry Pi",
-  "zh": "树莓派",
-  "zhHant": "樹莓派",
+  "names": {
+    "en": "Raspberry Pi",
+    "zh-Hans": "树莓派",
+    "zh-Hant": "樹莓派"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "单板电脑",

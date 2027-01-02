@@ -1,7 +1,9 @@
 {
-  "name": "Deppon",
-  "zh": "德邦快递",
-  "zhHant": "德邦快遞",
+  "names": {
+    "en": "Deppon",
+    "zh-Hans": "德邦快递",
+    "zh-Hant": "德邦快遞"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "大件快递",

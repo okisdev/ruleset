@@ -1,7 +1,9 @@
 {
-  "name": "Yangwang",
-  "zh": "仰望",
-  "zhHant": "仰望",
+  "names": {
+    "en": "Yangwang",
+    "zh-Hans": "仰望",
+    "zh-Hant": "仰望"
+  },
   "owner": "byd-group",
   "category": "lifestyle",
   "type": "automaker",

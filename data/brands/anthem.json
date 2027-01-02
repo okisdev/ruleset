@@ -1,7 +1,7 @@
 {
-  "name": "Anthem Blue Cross",
-  "zh": "Anthem Blue Cross",
-  "zhHant": "Anthem Blue Cross",
+  "names": {
+    "en": "Anthem Blue Cross"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的医疗保险",

@@ -1,7 +1,9 @@
 {
-  "name": "Hefu Noodle",
-  "zh": "和府捞面",
-  "zhHant": "和府撈麪",
+  "names": {
+    "en": "Hefu Noodle",
+    "zh-Hans": "和府捞面",
+    "zh-Hant": "和府撈麪"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "面馆",

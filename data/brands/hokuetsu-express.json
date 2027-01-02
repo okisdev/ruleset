@@ -1,7 +1,9 @@
 {
-  "name": "Hokuetsu Express",
-  "zh": "北越急行",
-  "zhHant": "北越急行",
+  "names": {
+    "en": "Hokuetsu Express",
+    "zh-Hans": "北越急行",
+    "zh-Hant": "北越急行"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

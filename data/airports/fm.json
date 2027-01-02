@@ -1,6 +1,6 @@
 {
-  "chuuk-international-airport": {"iata":"TKK","icao":"PTKK","type":"large","name":"Chuuk International Airport","zh":"楚克国际机场","zhHant":"楚克國際機場","city":"fm-weno-island","timezone":"Pacific/Chuuk","position":[151.843,7.4619]},
-  "kosrae-international-airport": {"iata":"KSA","icao":"PTSA","type":"large","name":"Kosrae International Airport","zh":"科斯雷国际机场","zhHant":"科斯雷國際機場","city":"fm-kosrae","timezone":"Pacific/Kosrae","position":[162.958,5.357]},
-  "pohnpei-international-airport": {"iata":"PNI","icao":"PTPN","type":"medium","name":"Pohnpei International Airport","zh":"波纳佩国际机场","zhHant":"波納佩國際機場","city":"fm-pohnpei","timezone":"Pacific/Pohnpei","position":[158.2099,6.9851]},
-  "yap-international-airport": {"iata":"YAP","icao":"PTYA","type":"large","name":"Yap International Airport","zh":"雅蒲岛国际机场","zhHant":"雅蒲島國際機場","city":"fm-yap","timezone":"Pacific/Chuuk","position":[138.083,9.4989]}
+  "chuuk-international-airport": {"iata":"TKK","icao":"PTKK","type":"large","names":{"en":"Chuuk International Airport","zh-Hans":"楚克国际机场","zh-Hant":"楚克國際機場"},"city":"fm-weno-island","timezone":"Pacific/Chuuk","position":[151.843,7.4619]},
+  "kosrae-international-airport": {"iata":"KSA","icao":"PTSA","type":"large","names":{"en":"Kosrae International Airport","zh-Hans":"科斯雷国际机场","zh-Hant":"科斯雷國際機場"},"city":"fm-kosrae","timezone":"Pacific/Kosrae","position":[162.958,5.357]},
+  "pohnpei-international-airport": {"iata":"PNI","icao":"PTPN","type":"medium","names":{"en":"Pohnpei International Airport","zh-Hans":"波纳佩国际机场","zh-Hant":"波納佩國際機場"},"city":"fm-pohnpei","timezone":"Pacific/Pohnpei","position":[158.2099,6.9851]},
+  "yap-international-airport": {"iata":"YAP","icao":"PTYA","type":"large","names":{"en":"Yap International Airport","zh-Hans":"雅蒲岛国际机场","zh-Hant":"雅蒲島國際機場"},"city":"fm-yap","timezone":"Pacific/Chuuk","position":[138.083,9.4989]}
 }

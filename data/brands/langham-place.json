@@ -1,7 +1,9 @@
 {
-  "name": "Langham Place",
-  "zh": "朗豪坊",
-  "zhHant": "朗豪坊",
+  "names": {
+    "en": "Langham Place",
+    "zh-Hans": "朗豪坊",
+    "zh-Hant": "朗豪坊"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

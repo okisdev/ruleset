@@ -1,7 +1,7 @@
 {
-  "name": "GiGO",
-  "zh": "GiGO",
-  "zhHant": "GiGO",
+  "names": {
+    "en": "GiGO"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "日本的街机",

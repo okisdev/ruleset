@@ -1,7 +1,9 @@
 {
-  "name": "One Albania",
-  "zh": "One 阿尔巴尼亚",
-  "zhHant": "One 阿爾巴尼亞",
+  "names": {
+    "en": "One Albania",
+    "zh-Hans": "One 阿尔巴尼亚",
+    "zh-Hant": "One 阿爾巴尼亞"
+  },
   "owner": "4ig",
   "category": "lifestyle",
   "type": "telecom",

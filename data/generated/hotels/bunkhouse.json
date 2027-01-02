@@ -1,11 +1,11 @@
 {
-  "auskd": {"region":"us","name":"Hotel Saint Cecilia","city":"Austin","address":"112 Academy Dr, 78704","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/auskd-hotel-saint-cecilia","position":[-97.7464,30.2521]},
-  "auske": {"region":"us","name":"Hotel San José","city":"Austin","address":"1316 South Congress Ave, 78704","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/auske-hotel-san-jose","position":[-97.7492,30.2508]},
-  "auskr": {"region":"us","name":"Hotel Magdalena","city":"Austin","address":"1101 Music Ln, 78704","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/auskr-hotel-magdalena","position":[-97.7477,30.2527]},
-  "ausky": {"region":"us","name":"Austin Motel","city":"Austin","address":"1220 S Congress Ave, 78704","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/ausky-austin-motel","position":[-97.7493,30.2519]},
-  "auskz": {"region":"us","name":"Carpenter Hotel","city":"Austin","address":"400 Josephine St, 78704","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/auskz-carpenter-hotel","position":[-97.7586,30.2624]},
-  "houkh": {"region":"us","name":"Hotel Daphne","city":"Houston","address":"347 W 20TH ST, 77008","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/houkh-hotel-daphne","position":[-95.4032,29.8042]},
-  "iahkb": {"region":"us","name":"Hotel Saint Augustine","city":"Houston","address":"4110 Loretto Dr, 77006","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/iahkb-hotel-saint-augustine","position":[-95.3981,29.7361]},
-  "mexkm": {"region":"mx","name":"Hotel San Fernando","city":"Mexico City","address":"Iztaccihuatl 54, Hipódromo, Cuauhtémoc, 06100","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/mexkm-hotel-san-fernando","position":[-99.1695,19.4104]},
-  "sjdkp": {"region":"mx","name":"Hotel San Cristóbal","city":"Todos Santos","address":"N° Km 54+ 23300 800, 23300","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/sjdkp-hotel-san-cristobal-baja","position":[-110.2298,23.4156]}
+  "auskd": {"region":"us","names":{"en":"Hotel Saint Cecilia"},"city":"Austin","address":"112 Academy Dr, 78704","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/auskd-hotel-saint-cecilia","position":[-97.7464,30.2521]},
+  "auske": {"region":"us","names":{"en":"Hotel San José"},"city":"Austin","address":"1316 South Congress Ave, 78704","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/auske-hotel-san-jose","position":[-97.7492,30.2508]},
+  "auskr": {"region":"us","names":{"en":"Hotel Magdalena"},"city":"Austin","address":"1101 Music Ln, 78704","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/auskr-hotel-magdalena","position":[-97.7477,30.2527]},
+  "ausky": {"region":"us","names":{"en":"Austin Motel"},"city":"Austin","address":"1220 S Congress Ave, 78704","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/ausky-austin-motel","position":[-97.7493,30.2519]},
+  "auskz": {"region":"us","names":{"en":"Carpenter Hotel"},"city":"Austin","address":"400 Josephine St, 78704","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/auskz-carpenter-hotel","position":[-97.7586,30.2624]},
+  "houkh": {"region":"us","names":{"en":"Hotel Daphne"},"city":"Houston","address":"347 W 20TH ST, 77008","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/houkh-hotel-daphne","position":[-95.4032,29.8042]},
+  "iahkb": {"region":"us","names":{"en":"Hotel Saint Augustine"},"city":"Houston","address":"4110 Loretto Dr, 77006","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/iahkb-hotel-saint-augustine","position":[-95.3981,29.7361]},
+  "mexkm": {"region":"mx","names":{"en":"Hotel San Fernando"},"city":"Mexico City","address":"Iztaccihuatl 54, Hipódromo, Cuauhtémoc, 06100","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/mexkm-hotel-san-fernando","position":[-99.1695,19.4104]},
+  "sjdkp": {"region":"mx","names":{"en":"Hotel San Cristóbal"},"city":"Todos Santos","address":"N° Km 54+ 23300 800, 23300","url":"https://www.hyatt.com/bunkhouse-hotels/en-US/sjdkp-hotel-san-cristobal-baja","position":[-110.2298,23.4156]}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Chaotianmen",
-  "zh": "朝天门火锅",
-  "zhHant": "朝天門火鍋",
+  "names": {
+    "en": "Chaotianmen",
+    "zh-Hans": "朝天门火锅",
+    "zh-Hant": "朝天門火鍋"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "火锅",

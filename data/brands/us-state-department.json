@@ -1,7 +1,9 @@
 {
-  "name": "U.S. Department of State",
-  "zh": "美国国务院",
-  "zhHant": "美國國務院",
+  "names": {
+    "en": "U.S. Department of State",
+    "zh-Hans": "美国国务院",
+    "zh-Hant": "美國國務院"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "美国的签证和护照",

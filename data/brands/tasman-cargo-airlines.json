@@ -1,7 +1,9 @@
 {
-  "name": "Tasman Cargo Airlines",
-  "zh": "塔斯曼货运航空",
-  "zhHant": "塔斯曼貨運航空",
+  "names": {
+    "en": "Tasman Cargo Airlines",
+    "zh-Hans": "塔斯曼货运航空",
+    "zh-Hant": "塔斯曼貨運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "澳大利亚的货运航空公司",

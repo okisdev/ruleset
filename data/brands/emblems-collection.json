@@ -1,7 +1,7 @@
 {
-  "name": "Emblems Collection",
-  "zh": "Emblems Collection",
-  "zhHant": "Emblems Collection",
+  "names": {
+    "en": "Emblems Collection"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

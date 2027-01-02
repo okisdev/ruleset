@@ -1,15 +1,15 @@
 {
   "places": [
-    {"name":"Belize District"},
-    {"name":"Orange Walk District"},
-    {"name":"Corozal District"},
-    {"name":"Stann Creek District"},
-    {"name":"Toledo District"},
-    {"name":"Cayo District"}
+    {"names":{"en":"Belize District"}},
+    {"names":{"en":"Orange Walk District"}},
+    {"names":{"en":"Corozal District"}},
+    {"names":{"en":"Stann Creek District"}},
+    {"names":{"en":"Toledo District"}},
+    {"names":{"en":"Cayo District"}}
   ],
   "carriers": [
-    {"name":"Belize Telemedia Ltd (Digi)"},
-    {"name":"Speednet (Smart)"}
+    {"names":{"en":"Belize Telemedia Ltd (Digi)"}},
+    {"names":{"en":"Speednet (Smart)"}}
   ],
   "prefixes": {
     "5012": [0,null],

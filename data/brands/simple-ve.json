@@ -1,7 +1,9 @@
 {
-  "name": "Simple Venezuela",
-  "zh": "Simple 委内瑞拉",
-  "zhHant": "Simple 委內瑞拉",
+  "names": {
+    "en": "Simple Venezuela",
+    "zh-Hans": "Simple 委内瑞拉",
+    "zh-Hant": "Simple 委內瑞拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的卫星宽带",

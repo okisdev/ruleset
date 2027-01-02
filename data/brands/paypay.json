@@ -1,7 +1,7 @@
 {
-  "name": "PayPay",
-  "zh": "PayPay",
-  "zhHant": "PayPay",
+  "names": {
+    "en": "PayPay"
+  },
   "category": "finance",
   "type": "payment",
   "about": "日本的扫码支付",

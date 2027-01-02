@@ -1,9 +1,9 @@
 {
-  "bnagi": {"region":"us","name":"The Inn at Opryland, A Gaylord Hotel","city":"Nashville","address":"2401 Music Valley Drive, 37214","phone":"+1 615-889-0800","url":"https://www.marriott.com/BNAGI","position":[-86.696,36.2178]},
-  "bnago": {"region":"us","name":"Gaylord Opryland Resort & Convention Center","city":"Nashville","address":"2800 Opryland Drive, 37214","phone":"+1 615-889-1000","url":"https://www.marriott.com/BNAGO","position":[-86.6968,36.2107]},
-  "dalgt": {"region":"us","name":"Gaylord Texan Resort & Convention Center","city":"Grapevine","address":"1501 Gaylord Trail, 76051","phone":"+1 817-778-1000","url":"https://www.marriott.com/DALGT","position":[-97.0642,32.9553]},
-  "dengr": {"region":"us","name":"Gaylord Rockies Resort & Convention Center","city":"Aurora","address":"6700 North Gaylord Rockies Boulevard, 80019","phone":"+1 720-452-6900","url":"https://www.marriott.com/DENGR","position":[-104.751,39.817]},
-  "mcogp": {"region":"us","name":"Gaylord Palms Resort & Convention Center","city":"Kissimmee","address":"6000 West Osceola Parkway, 34746","phone":"+1 407-586-0000","url":"https://www.marriott.com/MCOGP","position":[-81.5253,28.3436]},
-  "sange": {"region":"us","name":"Gaylord Pacific Resort & Convention Center","city":"Chula Vista","address":"1000 H Street, 91910","phone":"+1 619-310-9800","url":"https://www.marriott.com/SANGE","position":[-117.1019,32.6275]},
-  "wasgn": {"region":"us","name":"Gaylord National Resort & Convention Center","city":"National Harbor","address":"201 Waterfront Street, 20745","phone":"+1 301-965-4000","url":"https://www.marriott.com/WASGN","position":[-77.0174,38.7831]}
+  "bnagi": {"region":"us","names":{"en":"The Inn at Opryland, A Gaylord Hotel"},"city":"Nashville","address":"2401 Music Valley Drive, 37214","phone":"+1 615-889-0800","url":"https://www.marriott.com/BNAGI","position":[-86.696,36.2178]},
+  "bnago": {"region":"us","names":{"en":"Gaylord Opryland Resort & Convention Center"},"city":"Nashville","address":"2800 Opryland Drive, 37214","phone":"+1 615-889-1000","url":"https://www.marriott.com/BNAGO","position":[-86.6968,36.2107]},
+  "dalgt": {"region":"us","names":{"en":"Gaylord Texan Resort & Convention Center"},"city":"Grapevine","address":"1501 Gaylord Trail, 76051","phone":"+1 817-778-1000","url":"https://www.marriott.com/DALGT","position":[-97.0642,32.9553]},
+  "dengr": {"region":"us","names":{"en":"Gaylord Rockies Resort & Convention Center"},"city":"Aurora","address":"6700 North Gaylord Rockies Boulevard, 80019","phone":"+1 720-452-6900","url":"https://www.marriott.com/DENGR","position":[-104.751,39.817]},
+  "mcogp": {"region":"us","names":{"en":"Gaylord Palms Resort & Convention Center"},"city":"Kissimmee","address":"6000 West Osceola Parkway, 34746","phone":"+1 407-586-0000","url":"https://www.marriott.com/MCOGP","position":[-81.5253,28.3436]},
+  "sange": {"region":"us","names":{"en":"Gaylord Pacific Resort & Convention Center"},"city":"Chula Vista","address":"1000 H Street, 91910","phone":"+1 619-310-9800","url":"https://www.marriott.com/SANGE","position":[-117.1019,32.6275]},
+  "wasgn": {"region":"us","names":{"en":"Gaylord National Resort & Convention Center"},"city":"National Harbor","address":"201 Waterfront Street, 20745","phone":"+1 301-965-4000","url":"https://www.marriott.com/WASGN","position":[-77.0174,38.7831]}
 }

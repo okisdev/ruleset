@@ -1,7 +1,7 @@
 {
-  "name": "Hyatt Ziva",
-  "zh": "Hyatt Ziva",
-  "zhHant": "Hyatt Ziva",
+  "names": {
+    "en": "Hyatt Ziva"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

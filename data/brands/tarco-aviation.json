@@ -1,7 +1,7 @@
 {
-  "name": "Tarco Aviation",
-  "zh": "Tarco Aviation",
-  "zhHant": "Tarco Aviation",
+  "names": {
+    "en": "Tarco Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "苏丹的航空公司",

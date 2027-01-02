@@ -1,7 +1,9 @@
 {
-  "name": "Lutron",
-  "zh": "路创",
-  "zhHant": "路創",
+  "names": {
+    "en": "Lutron",
+    "zh-Hans": "路创",
+    "zh-Hant": "路創"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "调光与窗帘",

@@ -1,7 +1,7 @@
 {
-  "name": "CorePower Yoga",
-  "zh": "CorePower Yoga",
-  "zhHant": "CorePower Yoga",
+  "names": {
+    "en": "CorePower Yoga"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "瑜伽",

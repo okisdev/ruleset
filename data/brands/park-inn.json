@@ -1,7 +1,9 @@
 {
-  "name": "Park Inn by Radisson",
-  "zh": "丽柏酒店",
-  "zhHant": "麗柏酒店",
+  "names": {
+    "en": "Park Inn by Radisson",
+    "zh-Hans": "丽柏酒店",
+    "zh-Hant": "麗柏酒店"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

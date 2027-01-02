@@ -1,7 +1,9 @@
 {
-  "name": "Herschel Supply",
-  "zh": "Herschel",
-  "zhHant": "Herschel",
+  "names": {
+    "en": "Herschel Supply",
+    "zh-Hans": "Herschel",
+    "zh-Hant": "Herschel"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "背包",

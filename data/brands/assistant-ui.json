@@ -1,7 +1,7 @@
 {
-  "name": "assistant-ui",
-  "zh": "assistant-ui",
-  "zhHant": "assistant-ui",
+  "names": {
+    "en": "assistant-ui"
+  },
   "category": "developer",
   "type": "software",
   "about": "界面组件",

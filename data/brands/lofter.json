@@ -1,7 +1,7 @@
 {
-  "name": "LOFTER",
-  "zh": "LOFTER",
-  "zhHant": "LOFTER",
+  "names": {
+    "en": "LOFTER"
+  },
   "owner": "netease",
   "category": "social",
   "type": "social",

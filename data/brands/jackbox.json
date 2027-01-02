@@ -1,7 +1,7 @@
 {
-  "name": "Jackbox Games",
-  "zh": "Jackbox Games",
-  "zhHant": "Jackbox Games",
+  "names": {
+    "en": "Jackbox Games"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "派对游戏",

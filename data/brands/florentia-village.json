@@ -1,7 +1,9 @@
 {
-  "name": "Florentia Village",
-  "zh": "佛罗伦萨小镇",
-  "zhHant": "佛羅倫薩小鎮",
+  "names": {
+    "en": "Florentia Village",
+    "zh-Hans": "佛罗伦萨小镇",
+    "zh-Hant": "佛羅倫薩小鎮"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "奥特莱斯",

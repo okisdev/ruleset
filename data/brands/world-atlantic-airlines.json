@@ -1,7 +1,7 @@
 {
-  "name": "World Atlantic Airlines",
-  "zh": "World Atlantic Airlines",
-  "zhHant": "World Atlantic Airlines",
+  "names": {
+    "en": "World Atlantic Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

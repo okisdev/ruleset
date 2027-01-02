@@ -1,7 +1,7 @@
 {
-  "name": "HG Telecommunication",
-  "zh": "HG Telecommunication",
-  "zhHant": "HG Telecommunication",
+  "names": {
+    "en": "HG Telecommunication"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

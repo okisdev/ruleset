@@ -1,7 +1,7 @@
 {
-  "name": "SiTSA Telecomunicaciones",
-  "zh": "SiTSA Telecomunicaciones",
-  "zhHant": "SiTSA Telecomunicaciones",
+  "names": {
+    "en": "SiTSA Telecomunicaciones"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿根廷的宽带",

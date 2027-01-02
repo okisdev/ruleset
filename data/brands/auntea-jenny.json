@@ -1,7 +1,9 @@
 {
-  "name": "Auntea Jenny",
-  "zh": "沪上阿姨",
-  "zhHant": "滬上阿姨",
+  "names": {
+    "en": "Auntea Jenny",
+    "zh-Hans": "沪上阿姨",
+    "zh-Hant": "滬上阿姨"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "茶饮",

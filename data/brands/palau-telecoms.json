@@ -1,7 +1,7 @@
 {
-  "name": "Palau Telecoms",
-  "zh": "Palau Telecoms",
-  "zhHant": "Palau Telecoms",
+  "names": {
+    "en": "Palau Telecoms"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "帕劳的运营商",

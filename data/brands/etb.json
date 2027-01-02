@@ -1,7 +1,7 @@
 {
-  "name": "ETB",
-  "zh": "ETB",
-  "zhHant": "ETB",
+  "names": {
+    "en": "ETB"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的虚拟运营商",

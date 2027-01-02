@@ -1,7 +1,9 @@
 {
-  "name": "EVA Air",
-  "zh": "长荣航空",
-  "zhHant": "長榮航空",
+  "names": {
+    "en": "EVA Air",
+    "zh-Hans": "长荣航空",
+    "zh-Hant": "長榮航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "台湾的航空公司",

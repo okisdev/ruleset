@@ -1,7 +1,7 @@
 {
-  "name": "Dinelco",
-  "zh": "Dinelco",
-  "zhHant": "Dinelco",
+  "names": {
+    "en": "Dinelco"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

@@ -1,7 +1,9 @@
 {
-  "name": "Etihad Airways",
-  "zh": "阿提哈德航空",
-  "zhHant": "阿提哈德航空",
+  "names": {
+    "en": "Etihad Airways",
+    "zh-Hans": "阿提哈德航空",
+    "zh-Hant": "阿提哈德航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

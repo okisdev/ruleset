@@ -1,12 +1,13 @@
 import { join } from 'node:path';
 import { kilometers } from '../../distance.ts';
-import type { Names } from '../../formats.ts';
+import type { Named } from '../../formats.ts';
+import { localTo } from '../../spelling.ts';
 import type { Line, Link, ListedTrains, Mode, Pattern, Place, PlaceKind, Point } from '../model.ts';
 import { readJson, readManifest, readOperators } from '../store.ts';
 import { type AdapterContext, codesOf } from './common.ts';
 import type { Draft } from '../import.ts';
 
-interface ListedLine extends Names {
+interface ListedLine extends Named {
   id: string;
   mode: Mode;
   operator: string;
@@ -19,7 +20,7 @@ interface ListedLine extends Names {
   sources: string[];
   checked: string;
 }
-type ListedPlace = Names & { kind: PlaceKind; position?: Point };
+type ListedPlace = Named & { kind: PlaceKind; position?: Point };
 
 /** A network that people keep by hand in `lines.json`, with the places the directory has no station for. */
 export function list(id: string, folder: string, { stations, kept }: AdapterContext): Draft {
@@ -29,7 +30,7 @@ export function list(id: string, folder: string, { stations, kept }: AdapterCont
   const others = read<Record<string, ListedPlace>>('places');
   const known = new Map(stations.map((station) => [station.id, station]));
   const proposals = new Map<string, string>();
-  const named = (key: string) => {
+  const registered = (key: string) => {
     proposals.set(key, `=${key}`);
     return { id: key, codes: codesOf('atlas', [key]) };
   };
@@ -37,25 +38,23 @@ export function list(id: string, folder: string, { stations, kept }: AdapterCont
     const station = known.get(key);
     const place = station ? { ...station, kind: 'station' as const } : others[key];
     if (!place) throw new Error(`${id}: no place is called ${key}`);
-    const { kind, name, zh, zhHant, position } = place;
+    const { kind, names, position } = place;
     return {
-      ...named(key),
+      ...registered(key),
       kind,
-      name,
-      zh,
-      zhHant,
+      names,
+      ...localTo(key.slice(0, 2)),
       ...(position ? { position } : {}),
       ...(station?.city ? { city: station.city } : {}),
     };
   });
   const lines = rows.map(
-    ({ id: key, mode, name, zh, zhHant, operator, color, transitOnly, suspended, sources, checked }): Line => ({
-      ...named(key),
+    ({ id: key, mode, names, operator, color, transitOnly, suspended, sources, checked }): Line => ({
+      ...registered(key),
       role: 'service',
       mode,
-      name,
-      zh,
-      zhHant,
+      names,
+      ...localTo(key.slice(0, 2)),
       operators: [operator],
       ...(color ? { color } : {}),
       ...(transitOnly ? { transitOnly } : {}),

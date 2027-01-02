@@ -1,7 +1,9 @@
 {
-  "name": "JdV by Hyatt",
-  "zh": "凯悦悠选酒店",
-  "zhHant": "凱悅悠選酒店",
+  "names": {
+    "en": "JdV by Hyatt",
+    "zh-Hans": "凯悦悠选酒店",
+    "zh-Hant": "凱悅悠選酒店"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

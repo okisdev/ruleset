@@ -1,7 +1,9 @@
 {
-  "name": "t2 Russia",
-  "zh": "t2 俄罗斯",
-  "zhHant": "t2 俄羅斯",
+  "names": {
+    "en": "t2 Russia",
+    "zh-Hans": "t2 俄罗斯",
+    "zh-Hant": "t2 俄羅斯"
+  },
   "owner": "rostelecom",
   "category": "lifestyle",
   "type": "telecom",

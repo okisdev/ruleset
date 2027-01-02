@@ -1,7 +1,7 @@
 {
-  "name": "Cordova Telecom Cooperative",
-  "zh": "Cordova Telecom Cooperative",
-  "zhHant": "Cordova Telecom Cooperative",
+  "names": {
+    "en": "Cordova Telecom Cooperative"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

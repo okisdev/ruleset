@@ -1,7 +1,9 @@
 {
-  "name": "bob Slovenia",
-  "zh": "bob 斯洛文尼亚",
-  "zhHant": "bob 斯洛文尼亞",
+  "names": {
+    "en": "bob Slovenia",
+    "zh-Hans": "bob 斯洛文尼亚",
+    "zh-Hant": "bob 斯洛文尼亞"
+  },
   "owner": "a1-group",
   "category": "lifestyle",
   "type": "telecom",

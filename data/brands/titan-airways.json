@@ -1,7 +1,9 @@
 {
-  "name": "Titan Airways",
-  "zh": "泰坦航空",
-  "zhHant": "泰坦航空",
+  "names": {
+    "en": "Titan Airways",
+    "zh-Hans": "泰坦航空",
+    "zh-Hant": "泰坦航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "英国的航空公司",

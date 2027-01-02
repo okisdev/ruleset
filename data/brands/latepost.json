@@ -1,7 +1,9 @@
 {
-  "name": "LatePost",
-  "zh": "晚点 LatePost",
-  "zhHant": "晚點 LatePost",
+  "names": {
+    "en": "LatePost",
+    "zh-Hans": "晚点 LatePost",
+    "zh-Hant": "晚點 LatePost"
+  },
   "category": "news",
   "type": "news",
   "about": "商业新闻",

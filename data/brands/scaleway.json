@@ -1,7 +1,7 @@
 {
-  "name": "Scaleway",
-  "zh": "Scaleway",
-  "zhHant": "Scaleway",
+  "names": {
+    "en": "Scaleway"
+  },
   "category": "cloud",
   "type": "software",
   "about": "云主机",

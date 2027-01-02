@@ -51,8 +51,8 @@ export const odptStatus: Format = {
       if (!operators.includes(operator) || !made) return [];
       const status = saidIn(row['odpt:trainInformationStatus']);
       const text = saidIn(row['odpt:trainInformationText']);
-      const [local, name] = languages.map((language) => text[language] || status[language]);
-      if (!local && !name) return [];
+      const [ja, en] = languages.map((language) => text[language] || status[language]);
+      if (!ja && !en) return [];
       updated = Math.max(updated, made);
       const began = timeOf(row['odpt:timeOfOrigin']);
       return [
@@ -60,7 +60,7 @@ export const odptStatus: Format = {
           kind: 'service',
           lines: [line],
           ...(isNormal(status, text) ? { normal: true } : {}),
-          text: { ...(local ? { local } : {}), ...(name ? { name } : {}) },
+          text: { ...(ja ? { ja } : {}), ...(en ? { en } : {}) },
           ...(Number.isFinite(began) ? { published: began } : {}),
         },
       ];

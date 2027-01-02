@@ -1,7 +1,7 @@
 {
-  "name": "ZET-Mobile",
-  "zh": "ZET-Mobile",
-  "zhHant": "ZET-Mobile",
+  "names": {
+    "en": "ZET-Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塔吉克斯坦的运营商",

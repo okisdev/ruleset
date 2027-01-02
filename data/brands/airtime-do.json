@@ -1,7 +1,7 @@
 {
-  "name": "Airtime Technology",
-  "zh": "Airtime Technology",
-  "zhHant": "Airtime Technology",
+  "names": {
+    "en": "Airtime Technology"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

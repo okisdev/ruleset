@@ -1,7 +1,7 @@
 {
-  "name": "Purple",
-  "zh": "Purple",
-  "zhHant": "Purple",
+  "names": {
+    "en": "Purple"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "床垫",

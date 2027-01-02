@@ -1,7 +1,9 @@
 {
-  "name": "China Southern",
-  "zh": "中国南方航空",
-  "zhHant": "中國南方航空",
+  "names": {
+    "en": "China Southern",
+    "zh-Hans": "中国南方航空",
+    "zh-Hant": "中國南方航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Saint Honore",
-  "zh": "圣安娜饼屋",
-  "zhHant": "聖安娜餅屋",
+  "names": {
+    "en": "Saint Honore",
+    "zh-Hans": "圣安娜饼屋",
+    "zh-Hant": "聖安娜餅屋"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "香港的饼店",

@@ -1,7 +1,9 @@
 {
-  "name": "Intuit",
-  "zh": "财捷",
-  "zhHant": "財捷",
+  "names": {
+    "en": "Intuit",
+    "zh-Hans": "财捷",
+    "zh-Hant": "財捷"
+  },
   "owner": "intuit",
   "category": "finance",
   "type": "professional-service",

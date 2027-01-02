@@ -1,7 +1,7 @@
 {
-  "name": "Black Stone Airlines",
-  "zh": "Black Stone Airlines",
-  "zhHant": "Black Stone Airlines",
+  "names": {
+    "en": "Black Stone Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的货运航空公司"

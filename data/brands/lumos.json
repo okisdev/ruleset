@@ -1,7 +1,7 @@
 {
-  "name": "Lumos",
-  "zh": "Lumos",
-  "zhHant": "Lumos",
+  "names": {
+    "en": "Lumos"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

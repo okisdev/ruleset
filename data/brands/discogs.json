@@ -1,7 +1,7 @@
 {
-  "name": "Discogs",
-  "zh": "Discogs",
-  "zhHant": "Discogs",
+  "names": {
+    "en": "Discogs"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "唱片交易",

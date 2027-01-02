@@ -1,7 +1,9 @@
 {
-  "name": "Activision",
-  "zh": "动视",
-  "zhHant": "動視",
+  "names": {
+    "en": "Activision",
+    "zh-Hans": "动视",
+    "zh-Hant": "動視"
+  },
   "owner": "microsoft",
   "category": "gaming",
   "type": "gaming",

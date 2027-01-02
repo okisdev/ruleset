@@ -1,7 +1,7 @@
 {
-  "name": "SimpliSafe",
-  "zh": "SimpliSafe",
-  "zhHant": "SimpliSafe",
+  "names": {
+    "en": "SimpliSafe"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "家庭安防",

@@ -1,17 +1,17 @@
 {
   "places": [
-    {"name":"Keflavík"},
-    {"name":"Akureyri"},
-    {"name":"Reykjavík"},
-    {"name":"Reykjavík/Vesturbær/Miðbærinn"}
+    {"names":{"en":"Keflavík"}},
+    {"names":{"en":"Akureyri"}},
+    {"names":{"en":"Reykjavík"}},
+    {"names":{"en":"Reykjavík/Vesturbær/Miðbærinn"}}
   ],
   "carriers": [
-    {"name":"Síminn"},
-    {"name":"IMC"},
-    {"name":"Vodafone"},
-    {"name":"Tismi"},
-    {"name":"Öryggisfjarskipti"},
-    {"name":"Nova"}
+    {"names":{"en":"Síminn"}},
+    {"names":{"en":"IMC"}},
+    {"names":{"en":"Vodafone"}},
+    {"names":{"en":"Tismi"}},
+    {"names":{"en":"Öryggisfjarskipti"}},
+    {"names":{"en":"Nova"}}
   ],
   "prefixes": {
     "354385": [null,0],

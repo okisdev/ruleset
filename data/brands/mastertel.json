@@ -1,7 +1,7 @@
 {
-  "name": "Mastertel",
-  "zh": "Mastertel",
-  "zhHant": "Mastertel",
+  "names": {
+    "en": "Mastertel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

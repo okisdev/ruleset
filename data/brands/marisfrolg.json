@@ -1,7 +1,9 @@
 {
-  "name": "Marisfrolg",
-  "zh": "玛丝菲尔",
-  "zhHant": "瑪絲菲爾",
+  "names": {
+    "en": "Marisfrolg",
+    "zh-Hans": "玛丝菲尔",
+    "zh-Hant": "瑪絲菲爾"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "女装",

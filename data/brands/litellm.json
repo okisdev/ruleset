@@ -1,7 +1,7 @@
 {
-  "name": "LiteLLM",
-  "zh": "LiteLLM",
-  "zhHant": "LiteLLM",
+  "names": {
+    "en": "LiteLLM"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

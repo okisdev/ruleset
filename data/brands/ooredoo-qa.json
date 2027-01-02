@@ -1,7 +1,9 @@
 {
-  "name": "Ooredoo Qatar",
-  "zh": "Ooredoo 卡塔尔",
-  "zhHant": "Ooredoo 卡塔爾",
+  "names": {
+    "en": "Ooredoo Qatar",
+    "zh-Hans": "Ooredoo 卡塔尔",
+    "zh-Hant": "Ooredoo 卡塔爾"
+  },
   "owner": "ooredoo-group",
   "category": "lifestyle",
   "type": "telecom",

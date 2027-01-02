@@ -1,7 +1,9 @@
 {
-  "name": "STV Estonia",
-  "zh": "STV 爱沙尼亚",
-  "zhHant": "STV 愛沙尼亞",
+  "names": {
+    "en": "STV Estonia",
+    "zh-Hans": "STV 爱沙尼亚",
+    "zh-Hant": "STV 愛沙尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱沙尼亚的宽带",

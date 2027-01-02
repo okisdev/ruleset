@@ -1,7 +1,9 @@
 {
-  "name": "Nowcoder",
-  "zh": "牛客网",
-  "zhHant": "牛客網",
+  "names": {
+    "en": "Nowcoder",
+    "zh-Hans": "牛客网",
+    "zh-Hant": "牛客網"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "校招刷题",

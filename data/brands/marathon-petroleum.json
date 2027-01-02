@@ -1,7 +1,7 @@
 {
-  "name": "Marathon",
-  "zh": "Marathon",
-  "zhHant": "Marathon",
+  "names": {
+    "en": "Marathon"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

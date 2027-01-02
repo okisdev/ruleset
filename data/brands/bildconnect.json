@@ -1,7 +1,7 @@
 {
-  "name": "BILDconnect",
-  "zh": "BILDconnect",
-  "zhHant": "BILDconnect",
+  "names": {
+    "en": "BILDconnect"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

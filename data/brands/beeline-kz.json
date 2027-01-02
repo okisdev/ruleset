@@ -1,7 +1,9 @@
 {
-  "name": "Beeline Kazakhstan",
-  "zh": "Beeline 哈萨克斯坦",
-  "zhHant": "Beeline 哈薩克",
+  "names": {
+    "en": "Beeline Kazakhstan",
+    "zh-Hans": "Beeline 哈萨克斯坦",
+    "zh-Hant": "Beeline 哈薩克"
+  },
   "owner": "veon",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Bobbi Brown",
-  "zh": "芭比波朗",
-  "zhHant": "芭比波朗",
+  "names": {
+    "en": "Bobbi Brown",
+    "zh-Hans": "芭比波朗",
+    "zh-Hant": "芭比波朗"
+  },
   "owner": "estee-lauder-companies",
   "category": "shopping",
   "type": "health-beauty",

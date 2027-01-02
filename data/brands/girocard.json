@@ -1,7 +1,7 @@
 {
-  "name": "girocard",
-  "zh": "girocard",
-  "zhHant": "girocard",
+  "names": {
+    "en": "girocard"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

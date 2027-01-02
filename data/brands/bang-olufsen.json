@@ -1,7 +1,9 @@
 {
-  "name": "Bang & Olufsen",
-  "zh": "铂傲",
-  "zhHant": "鉑傲",
+  "names": {
+    "en": "Bang & Olufsen",
+    "zh-Hans": "铂傲",
+    "zh-Hant": "鉑傲"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "音箱",

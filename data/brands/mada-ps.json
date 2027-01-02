@@ -1,7 +1,9 @@
 {
-  "name": "Mada Palestine",
-  "zh": "Mada 巴勒斯坦",
-  "zhHant": "Mada 巴勒斯坦",
+  "names": {
+    "en": "Mada Palestine",
+    "zh-Hans": "Mada 巴勒斯坦",
+    "zh-Hant": "Mada 巴勒斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴勒斯坦的宽带",

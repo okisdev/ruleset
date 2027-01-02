@@ -1,7 +1,7 @@
 {
-  "name": "APT Cable",
-  "zh": "APT Cable",
-  "zhHant": "APT Cable",
+  "names": {
+    "en": "APT Cable"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿尔巴尼亚的宽带",

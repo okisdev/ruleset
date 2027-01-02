@@ -1,7 +1,9 @@
 {
-  "name": "BGI",
-  "zh": "华大基因",
-  "zhHant": "華大基因",
+  "names": {
+    "en": "BGI",
+    "zh-Hans": "华大基因",
+    "zh-Hant": "華大基因"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "基因检测",

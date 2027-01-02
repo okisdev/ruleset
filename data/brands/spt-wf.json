@@ -1,7 +1,7 @@
 {
-  "name": "SPT Wallis and Futuna",
-  "zh": "SPT Wallis and Futuna",
-  "zhHant": "SPT Wallis and Futuna",
+  "names": {
+    "en": "SPT Wallis and Futuna"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瓦利斯和富图纳的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Casey's",
-  "zh": "Casey's",
-  "zhHant": "Casey's",
+  "names": {
+    "en": "Casey's"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "美国的便利店",

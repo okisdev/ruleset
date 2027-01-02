@@ -1,7 +1,7 @@
 {
-  "name": "otelo",
-  "zh": "otelo",
-  "zhHant": "otelo",
+  "names": {
+    "en": "otelo"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

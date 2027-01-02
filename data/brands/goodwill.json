@@ -1,7 +1,7 @@
 {
-  "name": "Goodwill",
-  "zh": "Goodwill",
-  "zhHant": "Goodwill",
+  "names": {
+    "en": "Goodwill"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "美国的旧货店",

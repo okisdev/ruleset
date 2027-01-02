@@ -1,4 +1,4 @@
 {
-  "QNBASSJB": {"name":"QATAR NATIONAL BANK (Q.P.S.C.)","lei":"549300FFSRVBS0SQXY75"},
-  "SBICSSJB": {"name":"Stanbic Bank Kenya Limited","lei":"549300BEL47N4GGJM871"}
+  "QNBASSJB": {"names":{"en":"QATAR NATIONAL BANK (Q.P.S.C.)"},"lei":"549300FFSRVBS0SQXY75"},
+  "SBICSSJB": {"names":{"en":"Stanbic Bank Kenya Limited"},"lei":"549300BEL47N4GGJM871"}
 }

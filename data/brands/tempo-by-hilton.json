@@ -1,7 +1,7 @@
 {
-  "name": "Tempo by Hilton",
-  "zh": "Tempo by Hilton",
-  "zhHant": "Tempo by Hilton",
+  "names": {
+    "en": "Tempo by Hilton"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

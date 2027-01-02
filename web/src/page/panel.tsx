@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import { areaRegions, type Area, type AreaFile } from '../areas.ts';
 import type { AccessFile } from '../access.ts';
 import { AccessLinks, accessOf } from './access.tsx';
@@ -133,7 +134,7 @@ export function BrandRow({
     <li>
       <Go to={{ id: brand.id, place }} go={go}>
         <Mark brand={brand} size={24} />
-        <b>{brand[words.field]}</b>
+        <b>{titleOf(brand, words.tag)}</b>
         <Note {...aboutOf(brand, directory, words, place)} />
       </Go>
     </li>
@@ -147,7 +148,7 @@ export function AreaRow({ area, go }: { area: Area; go: Shared['go'] }) {
         <i aria-hidden>
           <MapIcon />
         </i>
-        <b>{area[words.field]}</b>
+        <b>{titleOf(area, words.tag)}</b>
         {area.level === 'region' && area.subdivision && <small>{area.subdivision}</small>}
       </Go>
     </li>
@@ -180,7 +181,7 @@ export function CityRow({ city, what, go }: Pick<Shared, 'go'> & { city: City; w
         <i aria-hidden>
           <MapPinIcon />
         </i>
-        <b>{city[words.field]}</b>
+        <b>{titleOf(city, words.tag)}</b>
         <Note what={what ?? words.city} />
       </Go>
     </li>
@@ -338,7 +339,7 @@ export function Kinds({ directory, route, go }: Shared) {
         {networksAt(directory, place).map((network) => (
           <Go key={network.id} to={{ network: network.id }} go={go}>
             <ModeIcon mode={network.modes[0]} />
-            {network[words.field]}
+            {titleOf(network, words.tag)}
           </Go>
         ))}
         {ALL_KINDS.filter((kind) => counts.has(kind)).map((kind, index) => (
@@ -369,7 +370,7 @@ function AirportRow({ airport, go }: { airport: Airport; go: Shared['go'] }) {
         <i aria-hidden>
           <AirportIcon airport={airport} />
         </i>
-        <b>{airport[words.field]}</b>
+        <b>{titleOf(airport, words.tag)}</b>
         <small>{airport.iata ?? (airport.status && words.transport[airport.status])}</small>
       </Go>
     </li>
@@ -398,7 +399,7 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
     () =>
       kind === TRAVEL && (!only || only === AIRPORT)
         ? airportsAt(directory, place).toSorted(
-            (a, b) => sizeOf(a) - sizeOf(b) || a[words.field].localeCompare(b[words.field], words.tag),
+            (a, b) => sizeOf(a) - sizeOf(b) || titleOf(a, words.tag).localeCompare(titleOf(b, words.tag), words.tag),
           )
         : [],
     [directory, kind, place, only, words],
@@ -528,7 +529,7 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
               <li key={brand.id}>
                 <Go to={{ ...route, id: brand.id }} go={go}>
                   <Mark brand={brand} size={24} />
-                  <b>{brand[words.field]}</b>
+                  <b>{titleOf(brand, words.tag)}</b>
                   <small>{brand.domains[0]}</small>
                 </Go>
               </li>
@@ -552,7 +553,7 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
                     <i aria-hidden>
                       <ModeIcon mode={network.modes[0]} />
                     </i>
-                    <b>{network[words.field]}</b>
+                    <b>{titleOf(network, words.tag)}</b>
                     <small>{words.transport.network}</small>
                     <ChevronRightIcon />
                   </Go>
@@ -629,7 +630,7 @@ export function Profile({
 }: Shared & { brand: Brand; hotels: Asked<Stay[]>; shops: Asked<Shop[]>; network?: Routes }) {
   const { place, kind, type } = route;
   const words = useWords();
-  const title = brand[words.field];
+  const title = titleOf(brand, words.tag);
   const { what, where } = aboutOf(brand, directory, words, place);
   const runs = directory.carriers.filter(
     ({ id, region }) => id === brand.id && (!place || (region ?? NOWHERE) === place),
@@ -664,7 +665,7 @@ export function Profile({
         title={title}
         mark={<Mark brand={brand} size={36} />}
         note={[
-          brand.name !== title && brand.name,
+          brand.names.en !== title && brand.names.en,
           staying ? words.hotels(staying) : selling ? words.stores(selling) : what,
           where,
         ]
@@ -691,7 +692,7 @@ export function Profile({
               {serves.map((served) => (
                 <Go key={served.id} to={{ network: served.id, operator: brand.id }} go={go}>
                   <ModeIcon mode={served.modes[0]} />
-                  {served[words.field]}
+                  {titleOf(served, words.tag)}
                 </Go>
               ))}
             </nav>
@@ -794,7 +795,7 @@ export function AirportCard({
   const { id, region, iata, icao, status, city, position } = airport;
   const brand = directory.brands.find(({ id }) => id === airport.brand);
   const listed = directory.cities.find(({ id }) => id === city.id);
-  const title = airport[words.field];
+  const title = titleOf(airport, words.tag);
   const local = useClock(airport.timezone, words.tag);
   const place = placeName(region, words);
   const gates = accessOf(access.value, { airport: id });
@@ -822,7 +823,12 @@ export function AirportCard({
             </Sign>
           )
         }
-        note={[status && words.transport[status], airport.name !== title && airport.name, city[words.field], place]
+        note={[
+          status && words.transport[status],
+          airport.names.en !== title && airport.names.en,
+          titleOf(city, words.tag),
+          place,
+        ]
           .filter((part, index, all) => part && all.indexOf(part) === index)
           .join(' · ')}
         back={{ place: region, kind: TRAVEL.id, type: AIRPORT }}
@@ -910,7 +916,7 @@ export function CityCard({
   const parent = regionOf(city, areas?.value);
   const districts = areas?.value && areasAt(areas.value, city.id);
   const time = useClock(timezone, words.tag);
-  const title = city[words.field];
+  const title = titleOf(city, words.tag);
   const airports = directory.airports
     .filter((airport) => airport.city.id === city.id)
     .sort((a, b) => sizeOf(a) - sizeOf(b));
@@ -925,7 +931,7 @@ export function CityCard({
             <MapPinIcon />
           </Sign>
         }
-        note={[city.name !== title && city.name, cityMark(city, directory, words), placeName(region, words)]
+        note={[city.names.en !== title && city.names.en, cityMark(city, directory, words), placeName(region, words)]
           .filter(Boolean)
           .join(' · ')}
         back={{ place: region, area: parent?.id }}

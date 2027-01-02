@@ -1,7 +1,9 @@
 {
-  "name": "Caribbean Airlines",
-  "zh": "加勒比航空公司",
-  "zhHant": "加勒比航空公司",
+  "names": {
+    "en": "Caribbean Airlines",
+    "zh-Hans": "加勒比航空公司",
+    "zh-Hant": "加勒比航空公司"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "特立尼达和多巴哥的航空公司",

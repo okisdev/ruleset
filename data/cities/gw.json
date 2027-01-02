@@ -1,10 +1,10 @@
 {
-  "bafata": {"name":"Bafatá","zh":"巴法塔","zhHant":"巴法塔","subdivision":"BA","position":[-14.666,12.167],"timezone":"Africa/Bissau","population":30000,"wikidata":"Q799788"},
-  "bissau": {"name":"Bissau","zh":"比绍","zhHant":"比索","subdivision":"BS","position":[-15.5984,11.865],"timezone":"Africa/Bissau","population":400000,"wikidata":"Q3739"},
-  "bolama": {"name":"Bolama","zh":"博拉马","zhHant":"博拉馬","subdivision":"BL","position":[-15.4828,11.583],"timezone":"Africa/Bissau","population":11000,"wikidata":"Q681802"},
-  "cacheu": {"name":"Cacheu","zh":"卡谢乌","zhHant":"卡謝烏","subdivision":"CA","position":[-16.165,12.269],"timezone":"Africa/Bissau","population":10000,"wikidata":"Q1002807"},
-  "catio": {"name":"Catió","zh":"卡提奥","zhHant":"卡提奧","subdivision":"TO","position":[-15.1667,11.2167],"timezone":"Africa/Bissau","population":9900,"wikidata":"Q1190869"},
-  "farim": {"name":"Farim","zh":"法林","zhHant":"法林","subdivision":"OI","position":[-15.227,12.493],"timezone":"Africa/Bissau","population":6800,"wikidata":"Q1022984"},
-  "fulacunda": {"name":"Fulacunda","zh":"富拉孔达","zhHant":"富拉孔達","subdivision":"QU","position":[-15.195,11.773],"timezone":"Africa/Bissau","population":1300,"wikidata":"Q2427704"},
-  "gabu": {"name":"Gabú","zh":"加布","zhHant":"加布","subdivision":"GA","position":[-14.234,12.28],"timezone":"Africa/Bissau","population":14000,"wikidata":"Q1015891"}
+  "bafata": {"names":{"en":"Bafatá","zh-Hans":"巴法塔","zh-Hant":"巴法塔"},"subdivision":"BA","position":[-14.666,12.167],"timezone":"Africa/Bissau","population":30000,"wikidata":"Q799788"},
+  "bissau": {"names":{"en":"Bissau","zh-Hans":"比绍","zh-Hant":"比索"},"subdivision":"BS","position":[-15.5984,11.865],"timezone":"Africa/Bissau","population":400000,"wikidata":"Q3739"},
+  "bolama": {"names":{"en":"Bolama","zh-Hans":"博拉马","zh-Hant":"博拉馬"},"subdivision":"BL","position":[-15.4828,11.583],"timezone":"Africa/Bissau","population":11000,"wikidata":"Q681802"},
+  "cacheu": {"names":{"en":"Cacheu","zh-Hans":"卡谢乌","zh-Hant":"卡謝烏"},"subdivision":"CA","position":[-16.165,12.269],"timezone":"Africa/Bissau","population":10000,"wikidata":"Q1002807"},
+  "catio": {"names":{"en":"Catió","zh-Hans":"卡提奥","zh-Hant":"卡提奧"},"subdivision":"TO","position":[-15.1667,11.2167],"timezone":"Africa/Bissau","population":9900,"wikidata":"Q1190869"},
+  "farim": {"names":{"en":"Farim","zh-Hans":"法林","zh-Hant":"法林"},"subdivision":"OI","position":[-15.227,12.493],"timezone":"Africa/Bissau","population":6800,"wikidata":"Q1022984"},
+  "fulacunda": {"names":{"en":"Fulacunda","zh-Hans":"富拉孔达","zh-Hant":"富拉孔達"},"subdivision":"QU","position":[-15.195,11.773],"timezone":"Africa/Bissau","population":1300,"wikidata":"Q2427704"},
+  "gabu": {"names":{"en":"Gabú","zh-Hans":"加布","zh-Hant":"加布"},"subdivision":"GA","position":[-14.234,12.28],"timezone":"Africa/Bissau","population":14000,"wikidata":"Q1015891"}
 }

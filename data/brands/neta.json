@@ -1,7 +1,9 @@
 {
-  "name": "Neta",
-  "zh": "哪吒汽车",
-  "zhHant": "哪吒汽車",
+  "names": {
+    "en": "Neta",
+    "zh-Hans": "哪吒汽车",
+    "zh-Hant": "哪吒汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

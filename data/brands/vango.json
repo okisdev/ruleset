@@ -1,7 +1,7 @@
 {
-  "name": "VanGO",
-  "zh": "VanGO",
-  "zhHant": "VanGO",
+  "names": {
+    "en": "VanGO"
+  },
   "owner": "china-resources",
   "category": "shopping",
   "type": "convenience-store",

@@ -1,7 +1,7 @@
 {
-  "name": "ICONNET",
-  "zh": "ICONNET",
-  "zhHant": "ICONNET",
+  "names": {
+    "en": "ICONNET"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

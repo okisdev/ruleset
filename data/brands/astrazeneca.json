@@ -1,7 +1,9 @@
 {
-  "name": "AstraZeneca",
-  "zh": "阿斯利康",
-  "zhHant": "阿斯利康",
+  "names": {
+    "en": "AstraZeneca",
+    "zh-Hans": "阿斯利康",
+    "zh-Hant": "阿斯利康"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药",

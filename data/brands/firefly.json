@@ -1,7 +1,9 @@
 {
-  "name": "Firefly",
-  "zh": "飞萤航空",
-  "zhHant": "飛螢航空",
+  "names": {
+    "en": "Firefly",
+    "zh-Hans": "飞萤航空",
+    "zh-Hant": "飛螢航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马来西亚的航空公司",

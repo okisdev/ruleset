@@ -1,7 +1,9 @@
 {
-  "name": "Shandong Airlines",
-  "zh": "山东航空",
-  "zhHant": "山東航空",
+  "names": {
+    "en": "Shandong Airlines",
+    "zh-Hans": "山东航空",
+    "zh-Hant": "山東航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

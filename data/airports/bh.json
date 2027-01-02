@@ -1,3 +1,3 @@
 {
-  "bahrain-international-airport": {"iata":"BAH","icao":"OBBI","type":"large","name":"Bahrain International Airport","zh":"巴林国际机场","zhHant":"巴林國際機場","city":"bh-bahrain","timezone":"Asia/Bahrain","position":[50.6376,26.2673]}
+  "bahrain-international-airport": {"iata":"BAH","icao":"OBBI","type":"large","names":{"en":"Bahrain International Airport","zh-Hans":"巴林国际机场","zh-Hant":"巴林國際機場"},"city":"bh-bahrain","timezone":"Asia/Bahrain","position":[50.6376,26.2673]}
 }

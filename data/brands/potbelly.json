@@ -1,7 +1,7 @@
 {
-  "name": "Potbelly",
-  "zh": "Potbelly",
-  "zhHant": "Potbelly",
+  "names": {
+    "en": "Potbelly"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的三明治",

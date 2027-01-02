@@ -1,7 +1,9 @@
 {
-  "name": "Luxihe",
-  "zh": "泸溪河",
-  "zhHant": "瀘溪河",
+  "names": {
+    "en": "Luxihe",
+    "zh-Hans": "泸溪河",
+    "zh-Hant": "瀘溪河"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "中式糕点",

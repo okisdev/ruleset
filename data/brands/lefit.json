@@ -1,7 +1,9 @@
 {
-  "name": "Lefit",
-  "zh": "乐刻运动",
-  "zhHant": "樂刻運動",
+  "names": {
+    "en": "Lefit",
+    "zh-Hans": "乐刻运动",
+    "zh-Hant": "樂刻運動"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "月付健身房",

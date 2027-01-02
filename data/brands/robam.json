@@ -1,7 +1,9 @@
 {
-  "name": "Robam",
-  "zh": "老板电器",
-  "zhHant": "老闆電器",
+  "names": {
+    "en": "Robam",
+    "zh-Hans": "老板电器",
+    "zh-Hant": "老闆電器"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "厨房电器",

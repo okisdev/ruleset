@@ -1,17 +1,18 @@
 /** The shapes of the published files, for everything that writes or reads them. This file has types alone, so a page and a Worker can use it too. */
 import type { NetworkEntry } from './transport/model.ts';
 
-/** One name in each language of the directory. */
-export interface Names {
-  name: string;
-  zh: string;
-  zhHant: string;
+/** What something is called, by the tag of the language. A language without a name of its own is absent. */
+export type Names = Partial<Record<string, string>>;
+export interface Named {
+  names: Names;
+  /** The languages of the signs there, the main one first. Absent where they are in English alone. */
+  local?: string[];
 }
 
-export interface Owner extends Names {
+export interface Owner extends Named {
   id: string;
 }
-export interface Service extends Names {
+export interface Service extends Named {
   id: string;
   owner?: string;
   category: string;
@@ -19,7 +20,7 @@ export interface Service extends Names {
   region?: string;
   domains: string[];
 }
-export interface BrandType extends Names {
+export interface BrandType extends Named {
   id: string;
 }
 export interface Merchant {
@@ -167,7 +168,7 @@ export interface Territory {
   /** The side of the road. */
   drives?: 'left' | 'right';
 }
-export interface City extends Names {
+export interface City extends Named {
   /** The territory and the key of the city in it. */
   id: string;
   region: string;
@@ -180,14 +181,12 @@ export interface City extends Names {
   population?: number;
   wikidata?: string;
 }
-export interface Station extends Names {
+export interface Station extends Named {
   id: string;
   region: string;
   /** The telegraph code of China Railway, `VNP`, or the code of the MTR, `ADM`. */
   code?: string;
   type: 'railway' | 'metro' | 'light-rail';
-  /** Its name where it stands, when that is neither English nor Chinese. */
-  local?: string;
   /** The ID of its city. */
   city?: string;
   position: [longitude: number, latitude: number];
@@ -195,14 +194,16 @@ export interface Station extends Names {
   /** Published only: the networks whose data has it. */
   networks?: string[];
 }
-/** What a search needs to know of a station. A Chinese name that repeats the English one is absent. */
-export type StationNames = Pick<Station, 'id' | 'region' | 'type' | 'code' | 'name' | 'local' | 'city' | 'networks'> &
-  Partial<Pick<Station, 'zh' | 'zhHant'>> & {
-    /** Its place among all of them, the best known first. */
-    rank: number;
-  };
+/** What a search needs to know of a station. */
+export type StationNames = Pick<
+  Station,
+  'id' | 'region' | 'type' | 'code' | 'names' | 'local' | 'city' | 'networks'
+> & {
+  /** Its place among all of them, the best known first. */
+  rank: number;
+};
 export const airportStatuses = ['planned', 'construction', 'closed'] as const;
-export interface Airport extends Names {
+export interface Airport extends Named {
   /** Its territory and its English name. A code can move to another airport, and this stays. */
   id: string;
   metro?: string;
@@ -215,7 +216,7 @@ export interface Airport extends Names {
   /** Absent while it has scheduled flights. */
   status?: (typeof airportStatuses)[number];
   /** Without an ID when the directory does not list the city. */
-  city: Names & { id?: string };
+  city: Named & { id?: string };
   position: [longitude: number, latitude: number];
   /** The brand that runs it. */
   brand?: string;
@@ -243,15 +244,12 @@ export interface Subjects {
   banks: Bank[];
   cardNetworks: CardNetwork[];
 }
-export interface Institution {
-  name: string;
-  /** The legal name when it is not in Latin letters. */
-  local?: string;
+export interface Institution extends Named {
   lei: string;
 }
 
 /** A hotel under the name of a brand. The published file of the brand lists them. */
-export interface Hotel extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
+export interface Hotel extends Named {
   /** The code of the hotel group where it has one. */
   id: string;
   region: string;
@@ -264,11 +262,9 @@ export interface Hotel extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>>
 }
 
 /** A store of a chain. The published file names the brand and the territory. */
-export interface Store {
-  /** The code that the chain gives it. */
+export interface Store extends Partial<Named> {
+  /** The code that the chain gives it. Its names tell it from the others and are absent when it is called like its brand. */
   id: string;
-  /** What tells it from the others. Absent when it is called like its brand. */
-  name?: string;
   city?: string;
   address?: string;
   phone?: string;
@@ -276,12 +272,10 @@ export interface Store {
 }
 
 /** A university or a hospital of a territory. */
-export interface Organization extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
+export interface Organization extends Named {
   /** The last part of its ID in the Research Organization Registry. */
   id: string;
   region: string;
-  /** Its name where it stands, when that is neither English nor Chinese. */
-  local?: string;
   aliases?: string[];
   /** The city as the registry names it. */
   place: string;
@@ -300,7 +294,7 @@ export interface Organization extends Pick<Names, 'name'>, Partial<Omit<Names, '
 
 export type OrganizationKind = 'universities' | 'hospitals';
 
-export interface MapPoint extends Pick<Hotel, 'id' | 'region' | 'position' | 'name' | 'zh' | 'zhHant'> {
+export interface MapPoint extends Pick<Hotel, 'id' | 'region' | 'position' | 'names' | 'local'> {
   type: Station['type'] | 'hotel' | 'store' | 'hospital' | 'university';
   brand?: string;
   near?: true;
@@ -323,7 +317,7 @@ export interface Viewport extends MapBounds {
 /** What a search needs to know of an organization. */
 export type OrganizationNames = Pick<
   Organization,
-  'id' | 'region' | 'name' | 'zh' | 'zhHant' | 'local' | 'aliases' | 'domains' | 'brand'
+  'id' | 'region' | 'names' | 'local' | 'aliases' | 'domains' | 'brand'
 >;
 
 /** Where a stretch of addresses starts, with its territory, its AS number and its service. */
@@ -364,14 +358,14 @@ export interface PlaceChunk {
 }
 
 /** Where the numbers that start alike were given out. */
-export interface NumberPlace extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
+export interface NumberPlace extends Named {
   /** Absent when the start fits several territories. */
   region?: string;
   /** The city of the directory. */
   city?: string;
 }
 /** Who the numbers that start alike were given to. A number keeps its digits when it moves to another carrier. */
-export interface NumberCarrier extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
+export interface NumberCarrier extends Named {
   region?: string;
   brand?: string;
 }
@@ -435,24 +429,11 @@ export interface PageDirectory extends PageSubjects {
 }
 export type PageNetwork = Pick<
   NetworkEntry,
-  | 'id'
-  | 'name'
-  | 'zh'
-  | 'zhHant'
-  | 'aliases'
-  | 'regions'
-  | 'modes'
-  | 'capabilities'
-  | 'numbers'
-  | 'timezone'
-  | 'airports'
+  'id' | 'names' | 'aliases' | 'regions' | 'modes' | 'capabilities' | 'numbers' | 'timezone' | 'airports'
 > & { operators: string[] };
 export type PageSubjects = { [Name in Exclude<keyof Subjects, 'stations'>]: WithoutEvidence<Subjects[Name][number]>[] };
 export type PageCity = PageSubjects['cities'][number];
-export interface PageBrand extends Pick<
-  Brand,
-  'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'domains' | 'type' | 'icon'
-> {
+export interface PageBrand extends Pick<Brand, 'id' | 'names' | 'aliases' | 'domains' | 'type' | 'icon'> {
   about?: Names;
   /** The icon is dark on nothing, so a dark page puts it on a light plate. */
   plate?: true;
@@ -462,10 +443,7 @@ export interface PageBrand extends Pick<
   networks?: { file: string; total: number }[];
 }
 
-export interface IndoorFeature {
-  name: string;
-  zh: string;
-  zhHant: string;
+export interface IndoorFeature extends Named {
   kind: string;
   point: [number, number, number];
   ref?: string;
@@ -475,9 +453,7 @@ export interface StationPlan {
   station: string;
   asOf: string;
   floors: {
-    name: string;
-    zh: string;
-    zhHant: string;
+    names: Names;
     ordinal: number;
     rings: [number, number][][];
     units: [number, number][][];

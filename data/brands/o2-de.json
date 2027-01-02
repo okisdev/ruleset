@@ -1,7 +1,9 @@
 {
-  "name": "O2 Germany",
-  "zh": "O2 德国",
-  "zhHant": "O2 德國",
+  "names": {
+    "en": "O2 Germany",
+    "zh-Hans": "O2 德国",
+    "zh-Hant": "O2 德國"
+  },
   "owner": "telefonica",
   "category": "lifestyle",
   "type": "telecom",

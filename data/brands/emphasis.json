@@ -1,7 +1,9 @@
 {
-  "name": "EMPHASIS",
-  "zh": "点睛品",
-  "zhHant": "點睛品",
+  "names": {
+    "en": "EMPHASIS",
+    "zh-Hans": "点睛品",
+    "zh-Hant": "點睛品"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "香港的珠宝",

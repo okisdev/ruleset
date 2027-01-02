@@ -1,7 +1,7 @@
 {
-  "name": "Manner Coffee",
-  "zh": "Manner Coffee",
-  "zhHant": "Manner Coffee",
+  "names": {
+    "en": "Manner Coffee"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "平价精品咖啡",

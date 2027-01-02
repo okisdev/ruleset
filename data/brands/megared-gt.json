@@ -1,7 +1,9 @@
 {
-  "name": "MegaRed Guatemala",
-  "zh": "MegaRed 危地马拉",
-  "zhHant": "MegaRed 危地馬拉",
+  "names": {
+    "en": "MegaRed Guatemala",
+    "zh-Hans": "MegaRed 危地马拉",
+    "zh-Hant": "MegaRed 危地馬拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "危地马拉的宽带",

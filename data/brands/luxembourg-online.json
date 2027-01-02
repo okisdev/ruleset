@@ -1,7 +1,7 @@
 {
-  "name": "Luxembourg Online",
-  "zh": "Luxembourg Online",
-  "zhHant": "Luxembourg Online",
+  "names": {
+    "en": "Luxembourg Online"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "卢森堡的虚拟运营商",

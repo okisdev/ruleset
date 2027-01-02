@@ -1,7 +1,9 @@
 {
-  "name": "mts Serbia",
-  "zh": "mts 塞尔维亚",
-  "zhHant": "mts 塞爾維亞",
+  "names": {
+    "en": "mts Serbia",
+    "zh-Hans": "mts 塞尔维亚",
+    "zh-Hant": "mts 塞爾維亞"
+  },
   "owner": "telekom-srbija",
   "category": "lifestyle",
   "type": "telecom",

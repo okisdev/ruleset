@@ -1,7 +1,7 @@
 {
-  "name": "ViuTV",
-  "zh": "ViuTV",
-  "zhHant": "ViuTV",
+  "names": {
+    "en": "ViuTV"
+  },
   "owner": "pccw",
   "category": "video",
   "type": "streaming",

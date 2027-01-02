@@ -1,7 +1,9 @@
 {
-  "name": "Avolta",
-  "zh": "杜福睿",
-  "zhHant": "杜福睿",
+  "names": {
+    "en": "Avolta",
+    "zh-Hans": "杜福睿",
+    "zh-Hant": "杜福睿"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "机场免税店",

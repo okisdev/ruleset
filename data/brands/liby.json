@@ -1,7 +1,9 @@
 {
-  "name": "Liby",
-  "zh": "立白",
-  "zhHant": "立白",
+  "names": {
+    "en": "Liby",
+    "zh-Hans": "立白",
+    "zh-Hant": "立白"
+  },
   "category": "shopping",
   "type": "household",
   "about": "洗衣液",

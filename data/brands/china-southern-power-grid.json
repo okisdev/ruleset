@@ -1,7 +1,9 @@
 {
-  "name": "China Southern Power Grid",
-  "zh": "南方电网",
-  "zhHant": "南方電網",
+  "names": {
+    "en": "China Southern Power Grid",
+    "zh-Hans": "南方电网",
+    "zh-Hant": "南方電網"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "广东等南方五省区的电网",

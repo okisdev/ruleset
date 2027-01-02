@@ -1,7 +1,7 @@
 {
-  "name": "UrbanStems",
-  "zh": "UrbanStems",
-  "zhHant": "UrbanStems",
+  "names": {
+    "en": "UrbanStems"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "美国的鲜花",

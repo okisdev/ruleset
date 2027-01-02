@@ -1,7 +1,7 @@
 {
-  "name": "GIMAC",
-  "zh": "GIMAC",
-  "zhHant": "GIMAC",
+  "names": {
+    "en": "GIMAC"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

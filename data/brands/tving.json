@@ -1,7 +1,7 @@
 {
-  "name": "TVING",
-  "zh": "TVING",
-  "zhHant": "TVING",
+  "names": {
+    "en": "TVING"
+  },
   "category": "video",
   "type": "streaming",
   "about": "韩国的影视会员",

@@ -1,7 +1,9 @@
 {
-  "name": "Canva",
-  "zh": "可画",
-  "zhHant": "可畫",
+  "names": {
+    "en": "Canva",
+    "zh-Hans": "可画",
+    "zh-Hant": "可畫"
+  },
   "owner": "canva-group",
   "category": "productivity",
   "type": "software",

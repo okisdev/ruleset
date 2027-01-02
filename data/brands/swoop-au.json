@@ -1,7 +1,7 @@
 {
-  "name": "Swoop",
-  "zh": "Swoop",
-  "zhHant": "Swoop",
+  "names": {
+    "en": "Swoop"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

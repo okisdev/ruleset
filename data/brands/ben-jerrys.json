@@ -1,7 +1,9 @@
 {
-  "name": "Ben & Jerry's",
-  "zh": "本杰瑞",
-  "zhHant": "本傑瑞",
+  "names": {
+    "en": "Ben & Jerry's",
+    "zh-Hans": "本杰瑞",
+    "zh-Hant": "本傑瑞"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "冰淇淋",

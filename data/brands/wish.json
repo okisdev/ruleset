@@ -1,7 +1,7 @@
 {
-  "name": "Wish",
-  "zh": "Wish",
-  "zhHant": "Wish",
+  "names": {
+    "en": "Wish"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "跨境网购",

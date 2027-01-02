@@ -1,7 +1,9 @@
 {
-  "name": "Yanghe",
-  "zh": "洋河股份",
-  "zhHant": "洋河股份",
+  "names": {
+    "en": "Yanghe",
+    "zh-Hans": "洋河股份",
+    "zh-Hant": "洋河股份"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "白酒",

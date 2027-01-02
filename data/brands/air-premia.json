@@ -1,7 +1,7 @@
 {
-  "name": "Air Premia",
-  "zh": "Air Premia",
-  "zhHant": "Air Premia",
+  "names": {
+    "en": "Air Premia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

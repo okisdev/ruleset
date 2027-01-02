@@ -1,7 +1,9 @@
 {
-  "name": "Jiuxian",
-  "zh": "酒仙网",
-  "zhHant": "酒仙網",
+  "names": {
+    "en": "Jiuxian",
+    "zh-Hans": "酒仙网",
+    "zh-Hant": "酒仙網"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "酒类电商",

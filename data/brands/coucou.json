@@ -1,7 +1,9 @@
 {
-  "name": "Coucou",
-  "zh": "湊湊火锅",
-  "zhHant": "湊湊火鍋",
+  "names": {
+    "en": "Coucou",
+    "zh-Hans": "湊湊火锅",
+    "zh-Hant": "湊湊火鍋"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "台式火锅",

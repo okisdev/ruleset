@@ -1,7 +1,7 @@
 {
-  "name": "swyp",
-  "zh": "swyp",
-  "zhHant": "swyp",
+  "names": {
+    "en": "swyp"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

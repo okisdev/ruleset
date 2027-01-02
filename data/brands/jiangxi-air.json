@@ -1,7 +1,9 @@
 {
-  "name": "Jiangxi Air",
-  "zh": "江西航空",
-  "zhHant": "江西航空",
+  "names": {
+    "en": "Jiangxi Air",
+    "zh-Hans": "江西航空",
+    "zh-Hant": "江西航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

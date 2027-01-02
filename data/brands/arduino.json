@@ -1,7 +1,7 @@
 {
-  "name": "Arduino",
-  "zh": "Arduino",
-  "zhHant": "Arduino",
+  "names": {
+    "en": "Arduino"
+  },
   "category": "developer",
   "type": "electronics",
   "about": "开发板",

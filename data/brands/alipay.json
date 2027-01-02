@@ -1,7 +1,9 @@
 {
-  "name": "Alipay",
-  "zh": "支付宝",
-  "zhHant": "支付寶",
+  "names": {
+    "en": "Alipay",
+    "zh-Hans": "支付宝",
+    "zh-Hant": "支付寶"
+  },
   "owner": "alibaba",
   "category": "finance",
   "type": "payment",

@@ -1,7 +1,7 @@
 {
-  "name": "Telecable Central",
-  "zh": "Telecable Central",
-  "zhHant": "Telecable Central",
+  "names": {
+    "en": "Telecable Central"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

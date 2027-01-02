@@ -1,7 +1,7 @@
 {
-  "name": "Axiom",
-  "zh": "Axiom",
-  "zhHant": "Axiom",
+  "names": {
+    "en": "Axiom"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

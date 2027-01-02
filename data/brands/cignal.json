@@ -1,7 +1,7 @@
 {
-  "name": "Cignal",
-  "zh": "Cignal",
-  "zhHant": "Cignal",
+  "names": {
+    "en": "Cignal"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的卫星通信",

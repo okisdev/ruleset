@@ -1,7 +1,7 @@
 {
-  "name": "Prime Video",
-  "zh": "Prime Video",
-  "zhHant": "Prime Video",
+  "names": {
+    "en": "Prime Video"
+  },
   "owner": "amazon",
   "category": "video",
   "type": "streaming",

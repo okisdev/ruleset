@@ -1,7 +1,7 @@
 {
-  "name": "Fonia",
-  "zh": "Fonia",
-  "zhHant": "Fonia",
+  "names": {
+    "en": "Fonia"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的虚拟运营商",

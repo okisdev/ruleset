@@ -1,7 +1,9 @@
 {
-  "name": "MUJOSH",
-  "zh": "木九十",
-  "zhHant": "木九十",
+  "names": {
+    "en": "MUJOSH",
+    "zh-Hans": "木九十",
+    "zh-Hant": "木九十"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "眼镜",

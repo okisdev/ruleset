@@ -1,7 +1,9 @@
 {
-  "name": "M+",
-  "zh": "M+ 博物馆",
-  "zhHant": "M+ 博物館",
+  "names": {
+    "en": "M+",
+    "zh-Hans": "M+ 博物馆",
+    "zh-Hant": "M+ 博物館"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "香港的博物馆",

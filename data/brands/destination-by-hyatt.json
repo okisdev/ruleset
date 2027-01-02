@@ -1,7 +1,7 @@
 {
-  "name": "Destination by Hyatt",
-  "zh": "Destination by Hyatt",
-  "zhHant": "Destination by Hyatt",
+  "names": {
+    "en": "Destination by Hyatt"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

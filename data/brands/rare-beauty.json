@@ -1,7 +1,7 @@
 {
-  "name": "Rare Beauty",
-  "zh": "Rare Beauty",
-  "zhHant": "Rare Beauty",
+  "names": {
+    "en": "Rare Beauty"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "彩妆",

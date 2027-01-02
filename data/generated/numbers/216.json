@@ -1,21 +1,21 @@
 {
   "places": [
-    {"name":"Ben Arous"},
-    {"name":"Ariana/Ben Arous/Carthage/Tunis"},
-    {"name":"Bizerte/Nabeul/Zaghouan"},
-    {"name":"Chebba/Hamman-Sousse/Khenis/Mahdia/Monastir/Sousse"},
-    {"name":"Agareb/Sfax"},
-    {"name":"Gabes/Kebili/Medenine/Tataouine"},
-    {"name":"Gafsa/Sidi Bouzid/Tozeur"},
-    {"name":"Haffouz/Kairouan/Kasserine"},
-    {"name":"Beja/Jendouba/Kef/La Kef/Siliana/Tabarka"},
-    {"name":"Ariana/Ben Arous/Manouba/Tunis"}
+    {"names":{"en":"Ben Arous"}},
+    {"names":{"en":"Ariana/Ben Arous/Carthage/Tunis"}},
+    {"names":{"en":"Bizerte/Nabeul/Zaghouan"}},
+    {"names":{"en":"Chebba/Hamman-Sousse/Khenis/Mahdia/Monastir/Sousse"}},
+    {"names":{"en":"Agareb/Sfax"}},
+    {"names":{"en":"Gabes/Kebili/Medenine/Tataouine"}},
+    {"names":{"en":"Gafsa/Sidi Bouzid/Tozeur"}},
+    {"names":{"en":"Haffouz/Kairouan/Kasserine"}},
+    {"names":{"en":"Beja/Jendouba/Kef/La Kef/Siliana/Tabarka"}},
+    {"names":{"en":"Ariana/Ben Arous/Manouba/Tunis"}}
   ],
   "carriers": [
-    {"name":"Ooredoo"},
-    {"name":"Tunisie Telecom"},
-    {"name":"Watany Ettisalat"},
-    {"name":"Orange"}
+    {"names":{"en":"Ooredoo"}},
+    {"names":{"en":"Tunisie Telecom"}},
+    {"names":{"en":"Watany Ettisalat"}},
+    {"names":{"en":"Orange"}}
   ],
   "prefixes": {
     "2162": [null,0],

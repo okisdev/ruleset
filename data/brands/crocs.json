@@ -1,7 +1,9 @@
 {
-  "name": "Crocs",
-  "zh": "卡骆驰",
-  "zhHant": "卡駱馳",
+  "names": {
+    "en": "Crocs",
+    "zh-Hans": "卡骆驰",
+    "zh-Hant": "卡駱馳"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "洞洞鞋",

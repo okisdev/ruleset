@@ -1,7 +1,7 @@
 {
-  "name": "Wealthsimple",
-  "zh": "Wealthsimple",
-  "zhHant": "Wealthsimple",
+  "names": {
+    "en": "Wealthsimple"
+  },
   "category": "finance",
   "type": "broker",
   "about": "加拿大的券商",

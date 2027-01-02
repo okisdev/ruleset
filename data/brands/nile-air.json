@@ -1,7 +1,7 @@
 {
-  "name": "Nile Air",
-  "zh": "Nile Air",
-  "zhHant": "Nile Air",
+  "names": {
+    "en": "Nile Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "埃及的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "MKS Luhansk",
-  "zh": "MKS Luhansk",
-  "zhHant": "MKS Luhansk",
+  "names": {
+    "en": "MKS Luhansk"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Yueshengshi",
-  "zh": "粤省事",
-  "zhHant": "粵省事",
+  "names": {
+    "en": "Yueshengshi",
+    "zh-Hans": "粤省事",
+    "zh-Hant": "粵省事"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "广东的政务",

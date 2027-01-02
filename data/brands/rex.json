@@ -1,7 +1,7 @@
 {
-  "name": "Rex",
-  "zh": "Rex",
-  "zhHant": "Rex",
+  "names": {
+    "en": "Rex"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

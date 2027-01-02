@@ -1,3 +1,3 @@
 {
-  "01zra9c68": {"name":"9th City Clinical Hospital","local":"9-я клиника Минска","place":"Minsk","position":[27.5667,53.9],"near":true,"domains":["m9gkb.by"],"url":"https://www.m9gkb.by/","established":1976,"links":0}
+  "01zra9c68": {"names":{"en":"9th City Clinical Hospital","ru":"9-я клиника Минска"},"place":"Minsk","position":[27.5667,53.9],"near":true,"domains":["m9gkb.by"],"url":"https://www.m9gkb.by/","established":1976,"links":0}
 }

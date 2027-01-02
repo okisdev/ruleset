@@ -1,7 +1,7 @@
 {
-  "name": "Manning",
-  "zh": "Manning",
-  "zhHant": "Manning",
+  "names": {
+    "en": "Manning"
+  },
   "category": "shopping",
   "type": "books",
   "about": "技术书",

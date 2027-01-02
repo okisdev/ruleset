@@ -1,7 +1,9 @@
 {
-  "name": "Yas Madagascar",
-  "zh": "Yas 马达加斯加",
-  "zhHant": "Yas 馬達加斯加",
+  "names": {
+    "en": "Yas Madagascar",
+    "zh-Hans": "Yas 马达加斯加",
+    "zh-Hant": "Yas 馬達加斯加"
+  },
   "owner": "axian",
   "category": "lifestyle",
   "type": "telecom",

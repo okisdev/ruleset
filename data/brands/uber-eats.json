@@ -1,7 +1,7 @@
 {
-  "name": "Uber Eats",
-  "zh": "Uber Eats",
-  "zhHant": "Uber Eats",
+  "names": {
+    "en": "Uber Eats"
+  },
   "owner": "uber",
   "category": "lifestyle",
   "type": "food-delivery",

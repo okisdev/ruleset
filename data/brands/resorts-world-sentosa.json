@@ -1,7 +1,9 @@
 {
-  "name": "Resorts World Sentosa",
-  "zh": "圣淘沙名胜世界",
-  "zhHant": "聖淘沙名勝世界",
+  "names": {
+    "en": "Resorts World Sentosa",
+    "zh-Hans": "圣淘沙名胜世界",
+    "zh-Hant": "聖淘沙名勝世界"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "新加坡的度假村",

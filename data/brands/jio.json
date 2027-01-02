@@ -1,7 +1,7 @@
 {
-  "name": "Jio",
-  "zh": "Jio",
-  "zhHant": "Jio",
+  "names": {
+    "en": "Jio"
+  },
   "owner": "reliance-industries",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "UVT Aero",
-  "zh": "UVT航空",
-  "zhHant": "UVT航空",
+  "names": {
+    "en": "UVT Aero",
+    "zh-Hans": "UVT航空",
+    "zh-Hant": "UVT航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司",

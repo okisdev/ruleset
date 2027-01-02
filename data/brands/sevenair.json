@@ -1,7 +1,7 @@
 {
-  "name": "Sevenair",
-  "zh": "Sevenair",
-  "zhHant": "Sevenair",
+  "names": {
+    "en": "Sevenair"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "葡萄牙的航空公司",

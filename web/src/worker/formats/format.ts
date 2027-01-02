@@ -30,6 +30,6 @@ export const hongKongTime = (value: unknown) =>
 
 /** What a source says in English and in traditional Chinese, or nothing when it says nothing. */
 export const titlesOf = (english: unknown, chinese: unknown) => {
-  const [name, zhHant] = [wordsOf(english), wordsOf(chinese)];
-  return name || zhHant ? { ...(name ? { name } : {}), ...(zhHant ? { zhHant } : {}) } : undefined;
+  const [en, traditional] = [wordsOf(english), wordsOf(chinese)];
+  return en || traditional ? { ...(en ? { en } : {}), ...(traditional ? { 'zh-Hant': traditional } : {}) } : undefined;
 };

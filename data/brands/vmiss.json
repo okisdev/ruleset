@@ -1,7 +1,7 @@
 {
-  "name": "VMISS",
-  "zh": "VMISS",
-  "zhHant": "VMISS",
+  "names": {
+    "en": "VMISS"
+  },
   "category": "cloud",
   "type": "software",
   "about": "云服务器",

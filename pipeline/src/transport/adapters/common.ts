@@ -1,5 +1,6 @@
 import { join } from 'node:path';
-import type { Names, PageCity, Station } from '../../formats.ts';
+import type { IndoorFeature, PageCity, Station, StationPlan } from '../../formats.ts';
+import { type Columns, namesOf } from '../../spelling.ts';
 import type { Draft } from '../import.ts';
 import { serviceDay } from '../../service-day.ts';
 import { weekday } from '../calendar.ts';
@@ -17,7 +18,7 @@ export interface AdapterContext {
 export type Adapter = (id: string, folder: string, known: AdapterContext) => Draft;
 
 /** What the extracts of `pipeline/extract/` hold for a city. Times are in minutes and keys belong to the source. */
-export interface CityPoint extends Partial<Names> {
+export interface CityPoint extends Columns {
   name: string;
   road?: string;
   codes: string[];
@@ -28,7 +29,7 @@ export interface CityPoint extends Partial<Names> {
   aliases?: string[];
   position: Point;
 }
-export interface CityPattern extends Partial<Names> {
+export interface CityPattern extends Columns {
   id: string;
   line: string;
   name: string;
@@ -119,6 +120,30 @@ export function walks(rows: WalkRow[]): Link[] {
 }
 export const exitsOf = (rows: [place: string, ref: string, position: Point][]): Exit[] =>
   rows.map(([place, ref, position]) => ({ place, ref, position }));
+
+/** A floor plan as the extract has it, with a column for each name. */
+type Drawn<T> = Omit<T, 'names'> & Columns;
+export interface DrawnPlan extends Omit<StationPlan, 'floors'> {
+  floors: Drawn<Omit<StationPlan['floors'][number], 'facilities'> & { facilities: Drawn<IndoorFeature>[] }>[];
+}
+export const plansOf = (region: string, plans: Record<string, DrawnPlan>): Record<string, StationPlan> => {
+  const named = <T extends Columns>({ name, zh, zhHant, local, ...rest }: T) => ({
+    names: namesOf({ name, zh, zhHant, local }, region),
+    ...rest,
+  });
+  return Object.fromEntries(
+    Object.entries(plans).map(([id, plan]) => [
+      id,
+      {
+        ...plan,
+        floors: plan.floors.map(({ facilities, ...floor }) => ({
+          ...named(floor),
+          facilities: facilities.map((facility) => named(facility)),
+        })),
+      },
+    ]),
+  );
+};
 
 /** Gives every distinct list its number. */
 export class Pool<T> {

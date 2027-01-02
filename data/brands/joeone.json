@@ -1,7 +1,9 @@
 {
-  "name": "Joeone",
-  "zh": "九牧王",
-  "zhHant": "九牧王",
+  "names": {
+    "en": "Joeone",
+    "zh-Hans": "九牧王",
+    "zh-Hant": "九牧王"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "男装",

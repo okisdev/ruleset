@@ -1,7 +1,9 @@
 {
-  "name": "Momax",
-  "zh": "摩米士",
-  "zhHant": "摩米士",
+  "names": {
+    "en": "Momax",
+    "zh-Hans": "摩米士",
+    "zh-Hant": "摩米士"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "香港的充电配件",

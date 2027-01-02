@@ -1,7 +1,7 @@
 {
-  "name": "Indosat HiFi",
-  "zh": "Indosat HiFi",
-  "zhHant": "Indosat HiFi",
+  "names": {
+    "en": "Indosat HiFi"
+  },
   "owner": "indosat",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Niger Telecoms",
-  "zh": "Niger Telecoms",
-  "zhHant": "Niger Telecoms",
+  "names": {
+    "en": "Niger Telecoms"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼日尔的运营商",

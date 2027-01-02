@@ -1,7 +1,7 @@
 {
-  "name": "Alfanet",
-  "zh": "Alfanet",
-  "zhHant": "Alfanet",
+  "names": {
+    "en": "Alfanet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "厄瓜多尔的宽带",

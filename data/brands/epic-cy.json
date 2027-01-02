@@ -1,7 +1,9 @@
 {
-  "name": "Epic Cyprus",
-  "zh": "Epic 塞浦路斯",
-  "zhHant": "Epic 塞浦路斯",
+  "names": {
+    "en": "Epic Cyprus",
+    "zh-Hans": "Epic 塞浦路斯",
+    "zh-Hant": "Epic 塞浦路斯"
+  },
   "owner": "monaco-telecom",
   "category": "lifestyle",
   "type": "telecom",

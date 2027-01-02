@@ -1,7 +1,7 @@
 {
-  "annobon-airport": {"iata":"NBN","icao":"FGAN","type":"small","name":"Annobón Airport","zh":"安诺本机场","zhHant":"安諾本機場","city":"gq-san-antonio-de-pale","timezone":"Africa/Malabo","position":[5.6242,-1.4086]},
-  "bata-international-airport": {"iata":"BSG","icao":"FGBT","type":"large","name":"Bata International Airport","zh":"巴塔机场","zhHant":"巴塔機場","city":"gq-bata","timezone":"Africa/Malabo","position":[9.8057,1.9055]},
-  "corisco-international-airport": {"iata":"OCS","icao":"FGCO","type":"large","name":"Corisco International Airport","zh":"科里斯科国际机场","zhHant":"科里斯科國際機場","city":"gq-corisco-island","timezone":"Africa/Malabo","position":[9.3303,0.9109]},
-  "malabo-international-airport": {"iata":"SSG","icao":"FGSL","type":"large","name":"Malabo International Airport","zh":"马拉博机场","zhHant":"馬拉博機場","city":"gq-malabo","timezone":"Africa/Malabo","position":[8.7087,3.7553]},
-  "president-obiang-nguema-international-airport": {"iata":"GEM","icao":"FGMY","type":"medium","name":"President Obiang Nguema International Airport","zh":"奥比昂·恩圭马总统国际机场","zhHant":"奧比昂·恩圭馬總統國際機場","city":"gq-mongomo","timezone":"Africa/Malabo","position":[11.0249,1.6764]}
+  "annobon-airport": {"iata":"NBN","icao":"FGAN","type":"small","names":{"en":"Annobón Airport","zh-Hans":"安诺本机场","zh-Hant":"安諾本機場"},"city":"gq-san-antonio-de-pale","timezone":"Africa/Malabo","position":[5.6242,-1.4086]},
+  "bata-international-airport": {"iata":"BSG","icao":"FGBT","type":"large","names":{"en":"Bata International Airport","zh-Hans":"巴塔机场","zh-Hant":"巴塔機場"},"city":"gq-bata","timezone":"Africa/Malabo","position":[9.8057,1.9055]},
+  "corisco-international-airport": {"iata":"OCS","icao":"FGCO","type":"large","names":{"en":"Corisco International Airport","zh-Hans":"科里斯科国际机场","zh-Hant":"科里斯科國際機場"},"city":"gq-corisco-island","timezone":"Africa/Malabo","position":[9.3303,0.9109]},
+  "malabo-international-airport": {"iata":"SSG","icao":"FGSL","type":"large","names":{"en":"Malabo International Airport","zh-Hans":"马拉博机场","zh-Hant":"馬拉博機場"},"city":"gq-malabo","timezone":"Africa/Malabo","position":[8.7087,3.7553]},
+  "president-obiang-nguema-international-airport": {"iata":"GEM","icao":"FGMY","type":"medium","names":{"en":"President Obiang Nguema International Airport","zh-Hans":"奥比昂·恩圭马总统国际机场","zh-Hant":"奧比昂·恩圭馬總統國際機場"},"city":"gq-mongomo","timezone":"Africa/Malabo","position":[11.0249,1.6764]}
 }

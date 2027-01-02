@@ -1,7 +1,7 @@
 {
-  "name": "Vercel",
-  "zh": "Vercel",
-  "zhHant": "Vercel",
+  "names": {
+    "en": "Vercel"
+  },
   "owner": "vercel",
   "category": "developer",
   "type": "software",

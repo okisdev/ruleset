@@ -1,7 +1,7 @@
 {
-  "name": "Jawwal",
-  "zh": "Jawwal",
-  "zhHant": "Jawwal",
+  "names": {
+    "en": "Jawwal"
+  },
   "owner": "paltel-group",
   "category": "lifestyle",
   "type": "telecom",

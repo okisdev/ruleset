@@ -1,7 +1,7 @@
 {
-  "name": "Trae",
-  "zh": "Trae",
-  "zhHant": "Trae",
+  "names": {
+    "en": "Trae"
+  },
   "owner": "bytedance",
   "category": "ai",
   "type": "ai",

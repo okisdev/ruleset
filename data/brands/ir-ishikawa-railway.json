@@ -1,7 +1,9 @@
 {
-  "name": "IR Ishikawa Railway",
-  "zh": "IR石川铁道",
-  "zhHant": "IR石川鐵道",
+  "names": {
+    "en": "IR Ishikawa Railway",
+    "zh-Hans": "IR石川铁道",
+    "zh-Hant": "IR石川鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

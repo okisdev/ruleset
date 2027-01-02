@@ -1,7 +1,9 @@
 {
-  "name": "Tudor",
-  "zh": "帝舵",
-  "zhHant": "帝舵",
+  "names": {
+    "en": "Tudor",
+    "zh-Hans": "帝舵",
+    "zh-Hant": "帝舵"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "腕表",

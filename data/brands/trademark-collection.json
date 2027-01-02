@@ -1,7 +1,7 @@
 {
-  "name": "Trademark Collection",
-  "zh": "Trademark Collection",
-  "zhHant": "Trademark Collection",
+  "names": {
+    "en": "Trademark Collection"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

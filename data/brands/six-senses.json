@@ -1,7 +1,9 @@
 {
-  "name": "Six Senses",
-  "zh": "六善酒店",
-  "zhHant": "六善酒店",
+  "names": {
+    "en": "Six Senses",
+    "zh-Hans": "六善酒店",
+    "zh-Hant": "六善酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

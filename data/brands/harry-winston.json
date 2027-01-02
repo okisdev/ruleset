@@ -1,7 +1,9 @@
 {
-  "name": "Harry Winston",
-  "zh": "海瑞温斯顿",
-  "zhHant": "海瑞温斯頓",
+  "names": {
+    "en": "Harry Winston",
+    "zh-Hans": "海瑞温斯顿",
+    "zh-Hant": "海瑞温斯頓"
+  },
   "owner": "swatch-group",
   "category": "shopping",
   "type": "jewelry",

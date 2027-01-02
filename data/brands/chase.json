@@ -1,7 +1,9 @@
 {
-  "name": "Chase",
-  "zh": "大通银行",
-  "zhHant": "大通銀行",
+  "names": {
+    "en": "Chase",
+    "zh-Hans": "大通银行",
+    "zh-Hant": "大通銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "Sunshine Insurance",
-  "zh": "阳光保险",
-  "zhHant": "陽光保險",
+  "names": {
+    "en": "Sunshine Insurance",
+    "zh-Hans": "阳光保险",
+    "zh-Hant": "陽光保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险",

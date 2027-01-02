@@ -1,4 +1,4 @@
 {
-  "00afgv297": {"name":"Hospital General San Juan de Dios","place":"Guatemala City","position":[-90.5133,14.6407],"near":true,"domains":["hospitalsanjuandediosguatemala.com"],"url":"https://www.hospitalsanjuandediosguatemala.com/pages/inicio.php#.V44NYNJ97IU","established":1630,"links":2},
-  "02e3qt588": {"name":"Roosevelt Hospital","place":"Guatemala City","position":[-90.5133,14.6407],"near":true,"domains":["hospitalroosevelt.gob.gt"],"url":"https://www.hospitalroosevelt.gob.gt/hr/","established":2009,"links":0}
+  "00afgv297": {"names":{"en":"Hospital General San Juan de Dios"},"place":"Guatemala City","position":[-90.5133,14.6407],"near":true,"domains":["hospitalsanjuandediosguatemala.com"],"url":"https://www.hospitalsanjuandediosguatemala.com/pages/inicio.php#.V44NYNJ97IU","established":1630,"links":2},
+  "02e3qt588": {"names":{"en":"Roosevelt Hospital"},"place":"Guatemala City","position":[-90.5133,14.6407],"near":true,"domains":["hospitalroosevelt.gob.gt"],"url":"https://www.hospitalroosevelt.gob.gt/hr/","established":2009,"links":0}
 }

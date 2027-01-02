@@ -1,7 +1,9 @@
 {
-  "name": "Movistar Peru",
-  "zh": "Movistar 秘鲁",
-  "zhHant": "Movistar 秘魯",
+  "names": {
+    "en": "Movistar Peru",
+    "zh-Hans": "Movistar 秘鲁",
+    "zh-Hant": "Movistar 秘魯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的运营商",

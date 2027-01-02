@@ -1,7 +1,9 @@
 {
-  "name": "Bloomage",
-  "zh": "华熙生物",
-  "zhHant": "華熙生物",
+  "names": {
+    "en": "Bloomage",
+    "zh-Hans": "华熙生物",
+    "zh-Hant": "華熙生物"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "润百颜等护肤",

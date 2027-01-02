@@ -1,7 +1,9 @@
 {
-  "name": "SK Telecom",
-  "zh": "SK 电讯",
-  "zhHant": "SK 電訊",
+  "names": {
+    "en": "SK Telecom",
+    "zh-Hans": "SK 电讯",
+    "zh-Hant": "SK 電訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "韩国的运营商",

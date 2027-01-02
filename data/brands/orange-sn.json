@@ -1,7 +1,9 @@
 {
-  "name": "Orange Senegal",
-  "zh": "Orange 塞内加尔",
-  "zhHant": "Orange 塞內加爾",
+  "names": {
+    "en": "Orange Senegal",
+    "zh-Hans": "Orange 塞内加尔",
+    "zh-Hant": "Orange 塞內加爾"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

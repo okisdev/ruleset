@@ -1,7 +1,7 @@
 {
-  "name": "GitHub",
-  "zh": "GitHub",
-  "zhHant": "GitHub",
+  "names": {
+    "en": "GitHub"
+  },
   "owner": "microsoft",
   "category": "developer",
   "type": "software",

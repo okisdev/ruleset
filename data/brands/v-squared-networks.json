@@ -1,7 +1,7 @@
 {
-  "name": "V-Squared Networks",
-  "zh": "V-Squared Networks",
-  "zhHant": "V-Squared Networks",
+  "names": {
+    "en": "V-Squared Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的宽带",

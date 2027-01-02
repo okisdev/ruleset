@@ -1,7 +1,9 @@
 {
-  "name": "Eastar Jet",
-  "zh": "易斯达航空",
-  "zhHant": "易斯達航空",
+  "names": {
+    "en": "Eastar Jet",
+    "zh-Hans": "易斯达航空",
+    "zh-Hant": "易斯達航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "韩国的航空公司",

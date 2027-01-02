@@ -1,7 +1,9 @@
 {
-  "name": "Mastercard",
-  "zh": "万事达卡",
-  "zhHant": "萬事達卡",
+  "names": {
+    "en": "Mastercard",
+    "zh-Hans": "万事达卡",
+    "zh-Hant": "萬事達卡"
+  },
   "category": "finance",
   "type": "payment",
   "about": "卡组织",

@@ -1,7 +1,9 @@
 {
-  "name": "Telenet Latvia",
-  "zh": "Telenet 拉脱维亚",
-  "zhHant": "Telenet 拉脫維亞",
+  "names": {
+    "en": "Telenet Latvia",
+    "zh-Hans": "Telenet 拉脱维亚",
+    "zh-Hant": "Telenet 拉脫維亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "拉脱维亚的宽带",

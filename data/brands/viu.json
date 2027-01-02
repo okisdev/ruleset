@@ -1,7 +1,7 @@
 {
-  "name": "Viu",
-  "zh": "Viu",
-  "zhHant": "Viu",
+  "names": {
+    "en": "Viu"
+  },
   "owner": "pccw",
   "category": "video",
   "type": "streaming",

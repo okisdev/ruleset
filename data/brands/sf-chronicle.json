@@ -1,7 +1,9 @@
 {
-  "name": "San Francisco Chronicle",
-  "zh": "旧金山纪事报",
-  "zhHant": "三藩市紀事報",
+  "names": {
+    "en": "San Francisco Chronicle",
+    "zh-Hans": "旧金山纪事报",
+    "zh-Hant": "三藩市紀事報"
+  },
   "category": "news",
   "type": "news",
   "about": "报纸",

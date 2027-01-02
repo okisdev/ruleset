@@ -1,7 +1,9 @@
 {
-  "name": "Maison Margiela",
-  "zh": "梅森马吉拉",
-  "zhHant": "梅森馬吉拉",
+  "names": {
+    "en": "Maison Margiela",
+    "zh-Hans": "梅森马吉拉",
+    "zh-Hant": "梅森馬吉拉"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

@@ -1,7 +1,9 @@
 {
-  "name": "Liberty Costa Rica",
-  "zh": "Liberty 哥斯达黎加",
-  "zhHant": "Liberty 哥斯達黎加",
+  "names": {
+    "en": "Liberty Costa Rica",
+    "zh-Hans": "Liberty 哥斯达黎加",
+    "zh-Hant": "Liberty 哥斯達黎加"
+  },
   "owner": "liberty-latin-america",
   "category": "lifestyle",
   "type": "telecom",

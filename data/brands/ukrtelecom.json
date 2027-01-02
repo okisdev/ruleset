@@ -1,7 +1,7 @@
 {
-  "name": "Ukrtelecom",
-  "zh": "Ukrtelecom",
-  "zhHant": "Ukrtelecom",
+  "names": {
+    "en": "Ukrtelecom"
+  },
   "owner": "ukrtelecom",
   "category": "lifestyle",
   "type": "telecom",

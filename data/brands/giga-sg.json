@@ -1,7 +1,7 @@
 {
-  "name": "giga!",
-  "zh": "giga!",
-  "zhHant": "giga!",
+  "names": {
+    "en": "giga!"
+  },
   "owner": "starhub",
   "category": "lifestyle",
   "type": "telecom",

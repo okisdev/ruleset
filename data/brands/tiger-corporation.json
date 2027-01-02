@@ -1,7 +1,9 @@
 {
-  "name": "Tiger Corporation",
-  "zh": "虎牌",
-  "zhHant": "虎牌",
+  "names": {
+    "en": "Tiger Corporation",
+    "zh-Hans": "虎牌",
+    "zh-Hant": "虎牌"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "保温杯与电饭煲",

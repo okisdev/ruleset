@@ -1,5 +1,5 @@
 {
-  "curepipe": {"name":"Curepipe","zh":"居尔皮普","zhHant":"居爾皮普","subdivision":"CU","position":[57.5166,-20.3162],"timezone":"Indian/Mauritius","population":300000,"wikidata":"Q1002525"},
-  "port-louis": {"name":"Port Louis","zh":"路易港","zhHant":"路易港","subdivision":"PL","position":[57.5,-20.1666],"timezone":"Indian/Mauritius","population":600000,"wikidata":"Q3929"},
-  "rodrigues-island": {"name":"Rodrigues Island","zh":"罗德里格斯岛","zhHant":"羅德里格斯島","subdivision":"RO","position":[63.42,-19.72],"timezone":"Indian/Mauritius","wikidata":"Q208668"}
+  "curepipe": {"names":{"en":"Curepipe","zh-Hans":"居尔皮普","zh-Hant":"居爾皮普"},"subdivision":"CU","position":[57.5166,-20.3162],"timezone":"Indian/Mauritius","population":300000,"wikidata":"Q1002525"},
+  "port-louis": {"names":{"en":"Port Louis","zh-Hans":"路易港","zh-Hant":"路易港"},"subdivision":"PL","position":[57.5,-20.1666],"timezone":"Indian/Mauritius","population":600000,"wikidata":"Q3929"},
+  "rodrigues-island": {"names":{"en":"Rodrigues Island","zh-Hans":"罗德里格斯岛","zh-Hant":"羅德里格斯島"},"subdivision":"RO","position":[63.42,-19.72],"timezone":"Indian/Mauritius","wikidata":"Q208668"}
 }

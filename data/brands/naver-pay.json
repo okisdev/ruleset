@@ -1,7 +1,7 @@
 {
-  "name": "Naver Pay",
-  "zh": "Naver Pay",
-  "zhHant": "Naver Pay",
+  "names": {
+    "en": "Naver Pay"
+  },
   "owner": "naver",
   "category": "finance",
   "type": "payment",

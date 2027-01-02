@@ -1,7 +1,7 @@
 {
-  "name": "UNREAL Mobile",
-  "zh": "UNREAL Mobile",
-  "zhHant": "UNREAL Mobile",
+  "names": {
+    "en": "UNREAL Mobile"
+  },
   "owner": "red-pocket",
   "category": "lifestyle",
   "type": "telecom",

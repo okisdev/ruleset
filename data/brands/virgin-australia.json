@@ -1,7 +1,9 @@
 {
-  "name": "Virgin Australia",
-  "zh": "维珍澳洲航空",
-  "zhHant": "維珍澳洲航空",
+  "names": {
+    "en": "Virgin Australia",
+    "zh-Hans": "维珍澳洲航空",
+    "zh-Hant": "維珍澳洲航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

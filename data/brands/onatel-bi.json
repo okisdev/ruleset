@@ -1,7 +1,9 @@
 {
-  "name": "ONATEL Burundi",
-  "zh": "ONATEL 布隆迪",
-  "zhHant": "ONATEL 布隆迪",
+  "names": {
+    "en": "ONATEL Burundi",
+    "zh-Hans": "ONATEL 布隆迪",
+    "zh-Hant": "ONATEL 布隆迪"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "布隆迪的运营商",

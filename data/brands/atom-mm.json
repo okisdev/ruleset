@@ -1,7 +1,9 @@
 {
-  "name": "ATOM Myanmar",
-  "zh": "ATOM 缅甸",
-  "zhHant": "ATOM 緬甸",
+  "names": {
+    "en": "ATOM Myanmar",
+    "zh-Hans": "ATOM 缅甸",
+    "zh-Hant": "ATOM 緬甸"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的运营商",

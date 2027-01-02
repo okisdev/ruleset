@@ -1,7 +1,7 @@
 {
-  "name": "Wamos Air",
-  "zh": "Wamos Air",
-  "zhHant": "Wamos Air",
+  "names": {
+    "en": "Wamos Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的航空公司",

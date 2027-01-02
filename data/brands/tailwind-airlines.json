@@ -1,7 +1,7 @@
 {
-  "name": "Tailwind Airlines",
-  "zh": "Tailwind Airlines",
-  "zhHant": "Tailwind Airlines",
+  "names": {
+    "en": "Tailwind Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "土耳其的航空公司",

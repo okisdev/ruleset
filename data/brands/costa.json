@@ -1,7 +1,9 @@
 {
-  "name": "Costa Coffee",
-  "zh": "咖世家",
-  "zhHant": "咖世家",
+  "names": {
+    "en": "Costa Coffee",
+    "zh-Hans": "咖世家",
+    "zh-Hant": "咖世家"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "英国的咖啡连锁",

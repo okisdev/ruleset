@@ -1,7 +1,9 @@
 {
-  "name": "Runyuan Four Seasons",
-  "zh": "润园四季",
-  "zhHant": "潤園四季",
+  "names": {
+    "en": "Runyuan Four Seasons",
+    "zh-Hans": "润园四季",
+    "zh-Hant": "潤園四季"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "椰子鸡火锅",

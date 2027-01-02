@@ -1,7 +1,7 @@
 {
-  "name": "Z COM Networks",
-  "zh": "Z COM Networks",
-  "zhHant": "Z COM Networks",
+  "names": {
+    "en": "Z COM Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

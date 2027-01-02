@@ -1,7 +1,7 @@
 {
-  "name": "Suburban Studios",
-  "zh": "Suburban Studios",
-  "zhHant": "Suburban Studios",
+  "names": {
+    "en": "Suburban Studios"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "Delta Software and Communication",
-  "zh": "Delta Software and Communication",
-  "zhHant": "Delta Software and Communication",
+  "names": {
+    "en": "Delta Software and Communication"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

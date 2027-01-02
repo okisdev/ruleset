@@ -1,7 +1,7 @@
 {
-  "name": "Zocdoc",
-  "zh": "Zocdoc",
-  "zhHant": "Zocdoc",
+  "names": {
+    "en": "Zocdoc"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的医生预约",

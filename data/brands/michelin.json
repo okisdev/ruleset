@@ -1,7 +1,9 @@
 {
-  "name": "Michelin",
-  "zh": "米其林",
-  "zhHant": "米芝蓮",
+  "names": {
+    "en": "Michelin",
+    "zh-Hans": "米其林",
+    "zh-Hant": "米芝蓮"
+  },
   "owner": "michelin",
   "category": "lifestyle",
   "type": "car-care",

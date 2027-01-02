@@ -1,7 +1,9 @@
 {
-  "name": "Tissot",
-  "zh": "天梭",
-  "zhHant": "天梭",
+  "names": {
+    "en": "Tissot",
+    "zh-Hans": "天梭",
+    "zh-Hant": "天梭"
+  },
   "owner": "swatch-group",
   "category": "shopping",
   "type": "jewelry",

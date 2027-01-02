@@ -1,7 +1,7 @@
 {
-  "name": "Mixpanel",
-  "zh": "Mixpanel",
-  "zhHant": "Mixpanel",
+  "names": {
+    "en": "Mixpanel"
+  },
   "category": "developer",
   "type": "software",
   "about": "产品分析",

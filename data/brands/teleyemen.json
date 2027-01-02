@@ -1,7 +1,7 @@
 {
-  "name": "TeleYemen",
-  "zh": "TeleYemen",
-  "zhHant": "TeleYemen",
+  "names": {
+    "en": "TeleYemen"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "也门的卫星宽带",

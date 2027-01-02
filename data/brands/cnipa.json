@@ -1,7 +1,9 @@
 {
-  "name": "CNIPA",
-  "zh": "国家知识产权局",
-  "zhHant": "國家知識產權局",
+  "names": {
+    "en": "CNIPA",
+    "zh-Hans": "国家知识产权局",
+    "zh-Hant": "國家知識產權局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "专利商标",

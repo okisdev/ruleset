@@ -1,7 +1,7 @@
 {
-  "name": "Telecall",
-  "zh": "Telecall",
-  "zhHant": "Telecall",
+  "names": {
+    "en": "Telecall"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的虚拟运营商",

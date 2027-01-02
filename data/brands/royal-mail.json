@@ -1,7 +1,9 @@
 {
-  "name": "Royal Mail",
-  "zh": "英国皇家邮政",
-  "zhHant": "英國皇家郵政",
+  "names": {
+    "en": "Royal Mail",
+    "zh-Hans": "英国皇家邮政",
+    "zh-Hant": "英國皇家郵政"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "英国的邮政",

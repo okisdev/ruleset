@@ -1,7 +1,9 @@
 {
-  "name": "Kagoshima City Tram",
-  "zh": "鹿儿岛市电",
-  "zhHant": "鹿兒島市電",
+  "names": {
+    "en": "Kagoshima City Tram",
+    "zh-Hans": "鹿儿岛市电",
+    "zh-Hant": "鹿兒島市電"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的电车",

@@ -1,7 +1,7 @@
 {
-  "name": "Netlife",
-  "zh": "Netlife",
-  "zhHant": "Netlife",
+  "names": {
+    "en": "Netlife"
+  },
   "owner": "grupo-telconet",
   "category": "lifestyle",
   "type": "telecom",

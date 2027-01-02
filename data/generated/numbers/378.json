@@ -1,8 +1,8 @@
 {
   "places": [],
   "carriers": [
-    {"name":"TELENET"},
-    {"name":"Telecom Italia San Marino"}
+    {"names":{"en":"TELENET"}},
+    {"names":{"en":"Telecom Italia San Marino"}}
   ],
   "prefixes": {
     "37861": [null,0],

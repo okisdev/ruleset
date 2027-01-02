@@ -1,7 +1,7 @@
 {
-  "name": "FiberCop",
-  "zh": "FiberCop",
-  "zhHant": "FiberCop",
+  "names": {
+    "en": "FiberCop"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Meguiar's",
-  "zh": "美光",
-  "zhHant": "美光",
+  "names": {
+    "en": "Meguiar's",
+    "zh-Hans": "美光",
+    "zh-Hant": "美光"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "洗车用品",

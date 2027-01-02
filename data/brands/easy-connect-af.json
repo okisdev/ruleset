@@ -1,7 +1,9 @@
 {
-  "name": "Easy Connect Afghanistan",
-  "zh": "Easy Connect 阿富汗",
-  "zhHant": "Easy Connect 阿富汗",
+  "names": {
+    "en": "Easy Connect Afghanistan",
+    "zh-Hans": "Easy Connect 阿富汗",
+    "zh-Hant": "Easy Connect 阿富汗"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿富汗的宽带",

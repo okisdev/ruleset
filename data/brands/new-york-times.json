@@ -1,7 +1,9 @@
 {
-  "name": "The New York Times",
-  "zh": "纽约时报",
-  "zhHant": "紐約時報",
+  "names": {
+    "en": "The New York Times",
+    "zh-Hans": "纽约时报",
+    "zh-Hant": "紐約時報"
+  },
   "category": "news",
   "type": "news",
   "about": "报纸",

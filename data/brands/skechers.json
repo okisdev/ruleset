@@ -1,7 +1,9 @@
 {
-  "name": "Skechers",
-  "zh": "斯凯奇",
-  "zhHant": "斯凱奇",
+  "names": {
+    "en": "Skechers",
+    "zh-Hans": "斯凯奇",
+    "zh-Hant": "斯凱奇"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "鞋履",

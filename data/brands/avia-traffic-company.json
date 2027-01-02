@@ -1,7 +1,7 @@
 {
-  "name": "Avia Traffic Company",
-  "zh": "Avia Traffic Company",
-  "zhHant": "Avia Traffic Company",
+  "names": {
+    "en": "Avia Traffic Company"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "吉尔吉斯斯坦的航空公司",

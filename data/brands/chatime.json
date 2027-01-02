@@ -1,7 +1,9 @@
 {
-  "name": "Chatime",
-  "zh": "日出茶太",
-  "zhHant": "日出茶太",
+  "names": {
+    "en": "Chatime",
+    "zh-Hans": "日出茶太",
+    "zh-Hant": "日出茶太"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "奶茶",

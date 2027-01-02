@@ -1,7 +1,7 @@
 {
-  "name": "Maersk Air Cargo",
-  "zh": "Maersk Air Cargo",
-  "zhHant": "Maersk Air Cargo",
+  "names": {
+    "en": "Maersk Air Cargo"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "丹麦的货运航空公司"

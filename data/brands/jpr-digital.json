@@ -1,7 +1,7 @@
 {
-  "name": "JPR Digital",
-  "zh": "JPR Digital",
-  "zhHant": "JPR Digital",
+  "names": {
+    "en": "JPR Digital"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

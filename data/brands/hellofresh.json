@@ -1,7 +1,7 @@
 {
-  "name": "HelloFresh",
-  "zh": "HelloFresh",
-  "zhHant": "HelloFresh",
+  "names": {
+    "en": "HelloFresh"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "净菜配送",

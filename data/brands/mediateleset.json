@@ -1,7 +1,7 @@
 {
-  "name": "Mediateleset",
-  "zh": "Mediateleset",
-  "zhHant": "Mediateleset",
+  "names": {
+    "en": "Mediateleset"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

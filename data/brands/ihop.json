@@ -1,7 +1,7 @@
 {
-  "name": "IHOP",
-  "zh": "IHOP",
-  "zhHant": "IHOP",
+  "names": {
+    "en": "IHOP"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的松饼早餐",

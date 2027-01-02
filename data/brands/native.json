@@ -1,7 +1,7 @@
 {
-  "name": "Native",
-  "zh": "Native",
-  "zhHant": "Native",
+  "names": {
+    "en": "Native"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "止汗剂",

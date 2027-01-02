@@ -1,7 +1,9 @@
 {
-  "name": "Entel Peru",
-  "zh": "Entel 秘鲁",
-  "zhHant": "Entel 秘魯",
+  "names": {
+    "en": "Entel Peru",
+    "zh-Hans": "Entel 秘鲁",
+    "zh-Hant": "Entel 秘魯"
+  },
   "owner": "entel",
   "category": "lifestyle",
   "type": "telecom",

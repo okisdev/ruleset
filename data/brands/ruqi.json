@@ -1,7 +1,9 @@
 {
-  "name": "Ruqi",
-  "zh": "如祺出行",
-  "zhHant": "如祺出行",
+  "names": {
+    "en": "Ruqi",
+    "zh-Hans": "如祺出行",
+    "zh-Hant": "如祺出行"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "网约车",

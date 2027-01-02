@@ -1,7 +1,7 @@
 {
-  "name": "Amplitude",
-  "zh": "Amplitude",
-  "zhHant": "Amplitude",
+  "names": {
+    "en": "Amplitude"
+  },
   "category": "developer",
   "type": "software",
   "about": "产品分析",

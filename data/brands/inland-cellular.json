@@ -1,7 +1,7 @@
 {
-  "name": "Inland Cellular",
-  "zh": "Inland Cellular",
-  "zhHant": "Inland Cellular",
+  "names": {
+    "en": "Inland Cellular"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

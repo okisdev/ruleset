@@ -1,7 +1,7 @@
 {
-  "name": "ZipRecruiter",
-  "zh": "ZipRecruiter",
-  "zhHant": "ZipRecruiter",
+  "names": {
+    "en": "ZipRecruiter"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "招聘",

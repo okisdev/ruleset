@@ -1,7 +1,9 @@
 {
-  "name": "Tuya",
-  "zh": "涂鸦智能",
-  "zhHant": "塗鴉智能",
+  "names": {
+    "en": "Tuya",
+    "zh-Hans": "涂鸦智能",
+    "zh-Hant": "塗鴉智能"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "智能家居平台",

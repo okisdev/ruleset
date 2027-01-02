@@ -1,7 +1,7 @@
 {
-  "name": "TAG Airlines",
-  "zh": "TAG Airlines",
-  "zhHant": "TAG Airlines",
+  "names": {
+    "en": "TAG Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "危地马拉的航空公司",

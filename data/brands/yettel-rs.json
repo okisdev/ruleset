@@ -1,7 +1,9 @@
 {
-  "name": "Yettel Serbia",
-  "zh": "Yettel 塞尔维亚",
-  "zhHant": "Yettel 塞爾維亞",
+  "names": {
+    "en": "Yettel Serbia",
+    "zh-Hans": "Yettel 塞尔维亚",
+    "zh-Hant": "Yettel 塞爾維亞"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

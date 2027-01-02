@@ -1,7 +1,9 @@
 {
-  "name": "Super Estonia",
-  "zh": "Super 爱沙尼亚",
-  "zhHant": "Super 愛沙尼亞",
+  "names": {
+    "en": "Super Estonia",
+    "zh-Hans": "Super 爱沙尼亚",
+    "zh-Hant": "Super 愛沙尼亞"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

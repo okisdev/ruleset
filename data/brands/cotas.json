@@ -1,7 +1,7 @@
 {
-  "name": "COTAS",
-  "zh": "COTAS",
-  "zhHant": "COTAS",
+  "names": {
+    "en": "COTAS"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "玻利维亚的运营商",

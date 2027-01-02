@@ -1,7 +1,7 @@
 {
-  "name": "Southern Air Charter",
-  "zh": "Southern Air Charter",
-  "zhHant": "Southern Air Charter",
+  "names": {
+    "en": "Southern Air Charter"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴哈马的航空公司",

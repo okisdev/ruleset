@@ -1,7 +1,9 @@
 {
-  "name": "Saxo Bank",
-  "zh": "盛宝银行",
-  "zhHant": "盛寶銀行",
+  "names": {
+    "en": "Saxo Bank",
+    "zh-Hans": "盛宝银行",
+    "zh-Hant": "盛寶銀行"
+  },
   "category": "finance",
   "type": "broker",
   "about": "丹麦的券商",

@@ -1,7 +1,7 @@
 {
-  "name": "Fastspeed",
-  "zh": "Fastspeed",
-  "zhHant": "Fastspeed",
+  "names": {
+    "en": "Fastspeed"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

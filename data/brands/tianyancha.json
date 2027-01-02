@@ -1,7 +1,9 @@
 {
-  "name": "Tianyancha",
-  "zh": "天眼查",
-  "zhHant": "天眼查",
+  "names": {
+    "en": "Tianyancha",
+    "zh-Hans": "天眼查",
+    "zh-Hant": "天眼查"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "企业信息查询",

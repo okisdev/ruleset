@@ -1,7 +1,7 @@
 {
-  "name": "VENTAmobile",
-  "zh": "VENTAmobile",
-  "zhHant": "VENTAmobile",
+  "names": {
+    "en": "VENTAmobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "拉脱维亚的虚拟运营商",

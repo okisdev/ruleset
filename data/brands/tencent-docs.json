@@ -1,7 +1,9 @@
 {
-  "name": "Tencent Docs",
-  "zh": "腾讯文档",
-  "zhHant": "騰訊文檔",
+  "names": {
+    "en": "Tencent Docs",
+    "zh-Hans": "腾讯文档",
+    "zh-Hant": "騰訊文檔"
+  },
   "owner": "tencent",
   "category": "productivity",
   "type": "software",

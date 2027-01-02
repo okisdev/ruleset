@@ -1,7 +1,9 @@
 {
-  "name": "Sharetea",
-  "zh": "歇脚亭",
-  "zhHant": "歇腳亭",
+  "names": {
+    "en": "Sharetea",
+    "zh-Hans": "歇脚亭",
+    "zh-Hant": "歇腳亭"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "奶茶",

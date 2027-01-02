@@ -1,7 +1,9 @@
 {
-  "name": "TM Philippines",
-  "zh": "TM 菲律宾",
-  "zhHant": "TM 菲律賓",
+  "names": {
+    "en": "TM Philippines",
+    "zh-Hans": "TM 菲律宾",
+    "zh-Hant": "TM 菲律賓"
+  },
   "owner": "globe-ph",
   "category": "lifestyle",
   "type": "telecom",

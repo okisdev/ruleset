@@ -1,7 +1,9 @@
 {
-  "name": "Hotel Indigo",
-  "zh": "英迪格酒店",
-  "zhHant": "英迪格酒店",
+  "names": {
+    "en": "Hotel Indigo",
+    "zh-Hans": "英迪格酒店",
+    "zh-Hant": "英迪格酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

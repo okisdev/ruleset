@@ -1,7 +1,7 @@
 {
-  "name": "Maskatel",
-  "zh": "Maskatel",
-  "zhHant": "Maskatel",
+  "names": {
+    "en": "Maskatel"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

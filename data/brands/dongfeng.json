@@ -1,7 +1,9 @@
 {
-  "name": "Dongfeng",
-  "zh": "东风汽车",
-  "zhHant": "東風汽車",
+  "names": {
+    "en": "Dongfeng",
+    "zh-Hans": "东风汽车",
+    "zh-Hant": "東風汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

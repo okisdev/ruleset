@@ -1,7 +1,7 @@
 {
-  "name": "Cellular One",
-  "zh": "Cellular One",
-  "zhHant": "Cellular One",
+  "names": {
+    "en": "Cellular One"
+  },
   "owner": "smith-bagley",
   "category": "lifestyle",
   "type": "telecom",

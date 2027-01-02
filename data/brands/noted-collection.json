@@ -1,7 +1,7 @@
 {
-  "name": "Noted Collection",
-  "zh": "Noted Collection",
-  "zhHant": "Noted Collection",
+  "names": {
+    "en": "Noted Collection"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

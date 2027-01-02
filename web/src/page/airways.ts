@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import type { Airport, FlightCatalog, FlightFeed, PageDirectory } from 'atlas-pipeline/formats';
 import { flightKey, scheduleOf, type Planned } from 'atlas-pipeline/schedule';
 import type { Route } from './route.ts';
@@ -103,7 +104,7 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
     wanted,
     legs: pairs.map(({ from, to }) => ({ from: from.iata, to: to.iata })),
     airlines: directory.brands.filter((b) => carriers.has(b.id)),
-    cities: new Set([...served].map((a) => a.city.id ?? a.region + ' ' + a.city.name)).size,
+    cities: new Set([...served].map((a) => a.city.id ?? a.region + ' ' + titleOf(a.city, 'en'))).size,
     regions: new Set([...served].map((a) => a.region)).size,
     coverage: catalog.feeds
       .filter((f) => sources.has(f.source))

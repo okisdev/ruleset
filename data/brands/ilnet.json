@@ -1,7 +1,7 @@
 {
-  "name": "ILNET Telecom",
-  "zh": "ILNET Telecom",
-  "zhHant": "ILNET Telecom",
+  "names": {
+    "en": "ILNET Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乍得的卫星宽带",

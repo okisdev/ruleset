@@ -1,7 +1,7 @@
 {
-  "name": "Too Good To Go",
-  "zh": "Too Good To Go",
-  "zhHant": "Too Good To Go",
+  "names": {
+    "en": "Too Good To Go"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "剩食盲盒",

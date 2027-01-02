@@ -1,7 +1,7 @@
 {
-  "name": "END.",
-  "zh": "END.",
-  "zhHant": "END.",
+  "names": {
+    "en": "END."
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "潮流服装",

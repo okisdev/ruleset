@@ -1,4 +1,4 @@
 {
-  "b914": {"region":"it","name":"Orient Express La Minerva","city":"Rome","address":"Piazza della Minerva 69, 00186 ROME","phone":"+39 06 844290","url":"https://all.accor.com/hotel/B914/index.en.shtml","position":[12.4776,41.8977]},
-  "c063": {"region":"it","name":"Orient Express Venezia","city":"Venice","address":"Strada Nova 2292, 30121 VENICE","phone":"+39 041 885 8004","url":"https://all.accor.com/hotel/C063/index.en.shtml","position":[12.3328,45.4426]}
+  "b914": {"region":"it","names":{"en":"Orient Express La Minerva"},"city":"Rome","address":"Piazza della Minerva 69, 00186 ROME","phone":"+39 06 844290","url":"https://all.accor.com/hotel/B914/index.en.shtml","position":[12.4776,41.8977]},
+  "c063": {"region":"it","names":{"en":"Orient Express Venezia"},"city":"Venice","address":"Strada Nova 2292, 30121 VENICE","phone":"+39 041 885 8004","url":"https://all.accor.com/hotel/C063/index.en.shtml","position":[12.3328,45.4426]}
 }

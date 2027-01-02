@@ -1,7 +1,9 @@
 {
-  "name": "Tianjin Airlines",
-  "zh": "天津航空",
-  "zhHant": "天津航空",
+  "names": {
+    "en": "Tianjin Airlines",
+    "zh-Hans": "天津航空",
+    "zh-Hant": "天津航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

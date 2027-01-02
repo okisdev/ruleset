@@ -1,7 +1,9 @@
 {
-  "name": "Guotai Haitong",
-  "zh": "国泰海通证券",
-  "zhHant": "國泰海通證券",
+  "names": {
+    "en": "Guotai Haitong",
+    "zh-Hans": "国泰海通证券",
+    "zh-Hant": "國泰海通證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "券商",

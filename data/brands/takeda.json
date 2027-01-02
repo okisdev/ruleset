@@ -1,7 +1,9 @@
 {
-  "name": "Takeda",
-  "zh": "武田制药",
-  "zhHant": "武田製藥",
+  "names": {
+    "en": "Takeda",
+    "zh-Hans": "武田制药",
+    "zh-Hant": "武田製藥"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药",

@@ -1,7 +1,9 @@
 {
-  "name": "Chevrolet",
-  "zh": "雪佛兰",
-  "zhHant": "雪佛蘭",
+  "names": {
+    "en": "Chevrolet",
+    "zh-Hans": "雪佛兰",
+    "zh-Hant": "雪佛蘭"
+  },
   "owner": "general-motors",
   "category": "lifestyle",
   "type": "automaker",

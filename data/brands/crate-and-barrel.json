@@ -1,7 +1,7 @@
 {
-  "name": "Crate & Barrel",
-  "zh": "Crate & Barrel",
-  "zhHant": "Crate & Barrel",
+  "names": {
+    "en": "Crate & Barrel"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "美国的家居用品",

@@ -1,7 +1,9 @@
 {
-  "name": "Omron",
-  "zh": "欧姆龙",
-  "zhHant": "歐姆龍",
+  "names": {
+    "en": "Omron",
+    "zh-Hans": "欧姆龙",
+    "zh-Hant": "歐姆龍"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "自动化与血压计",

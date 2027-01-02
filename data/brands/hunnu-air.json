@@ -1,7 +1,9 @@
 {
-  "name": "Hunnu Air",
-  "zh": "匈奴航空",
-  "zhHant": "匈奴航空",
+  "names": {
+    "en": "Hunnu Air",
+    "zh-Hans": "匈奴航空",
+    "zh-Hant": "匈奴航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "蒙古的航空公司",

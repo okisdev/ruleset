@@ -1,7 +1,9 @@
 {
-  "name": "Mitsubishi Motors",
-  "zh": "三菱汽车",
-  "zhHant": "三菱汽車",
+  "names": {
+    "en": "Mitsubishi Motors",
+    "zh-Hans": "三菱汽车",
+    "zh-Hant": "三菱汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

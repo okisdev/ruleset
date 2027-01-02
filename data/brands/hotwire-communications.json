@@ -1,7 +1,7 @@
 {
-  "name": "Hotwire Communications",
-  "zh": "Hotwire Communications",
-  "zhHant": "Hotwire Communications",
+  "names": {
+    "en": "Hotwire Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

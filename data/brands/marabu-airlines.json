@@ -1,7 +1,7 @@
 {
-  "name": "Marabu Airlines",
-  "zh": "Marabu Airlines",
-  "zhHant": "Marabu Airlines",
+  "names": {
+    "en": "Marabu Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "爱沙尼亚的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Orange Liberia",
-  "zh": "Orange 利比里亚",
-  "zhHant": "Orange 利比里亞",
+  "names": {
+    "en": "Orange Liberia",
+    "zh-Hans": "Orange 利比里亚",
+    "zh-Hant": "Orange 利比里亞"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

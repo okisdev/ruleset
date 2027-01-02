@@ -1,7 +1,9 @@
 {
-  "name": "Africell Angola",
-  "zh": "Africell 安哥拉",
-  "zhHant": "Africell 安哥拉",
+  "names": {
+    "en": "Africell Angola",
+    "zh-Hans": "Africell 安哥拉",
+    "zh-Hant": "Africell 安哥拉"
+  },
   "owner": "africell-group",
   "category": "lifestyle",
   "type": "telecom",

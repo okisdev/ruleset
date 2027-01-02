@@ -1,7 +1,7 @@
 {
-  "name": "Cirion Technologies",
-  "zh": "Cirion Technologies",
-  "zhHant": "Cirion Technologies",
+  "names": {
+    "en": "Cirion Technologies"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多国的宽带",

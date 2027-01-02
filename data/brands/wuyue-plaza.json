@@ -1,7 +1,9 @@
 {
-  "name": "Wuyue Plaza",
-  "zh": "吾悦广场",
-  "zhHant": "吾悦廣場",
+  "names": {
+    "en": "Wuyue Plaza",
+    "zh-Hans": "吾悦广场",
+    "zh-Hant": "吾悦廣場"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "新城的商场",

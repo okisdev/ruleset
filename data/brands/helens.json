@@ -1,7 +1,9 @@
 {
-  "name": "Helen's",
-  "zh": "海伦司",
-  "zhHant": "海倫司",
+  "names": {
+    "en": "Helen's",
+    "zh-Hans": "海伦司",
+    "zh-Hant": "海倫司"
+  },
   "category": "lifestyle",
   "type": "bar",
   "about": "平价小酒馆",

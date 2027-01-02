@@ -1,7 +1,9 @@
 {
-  "name": "Gengmei",
-  "zh": "更美",
-  "zhHant": "更美",
+  "names": {
+    "en": "Gengmei",
+    "zh-Hans": "更美",
+    "zh-Hant": "更美"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "医美平台",

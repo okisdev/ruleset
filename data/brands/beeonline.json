@@ -1,7 +1,7 @@
 {
-  "name": "BeeOnline",
-  "zh": "BeeOnline",
-  "zhHant": "BeeOnline",
+  "names": {
+    "en": "BeeOnline"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

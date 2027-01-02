@@ -1,7 +1,9 @@
 {
-  "name": "Sainsbury's",
-  "zh": "森宝利",
-  "zhHant": "森寶利",
+  "names": {
+    "en": "Sainsbury's",
+    "zh-Hans": "森宝利",
+    "zh-Hant": "森寶利"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "英国的超市",

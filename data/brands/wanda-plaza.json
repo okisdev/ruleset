@@ -1,7 +1,9 @@
 {
-  "name": "Wanda Plaza",
-  "zh": "万达广场",
-  "zhHant": "萬達廣場",
+  "names": {
+    "en": "Wanda Plaza",
+    "zh-Hans": "万达广场",
+    "zh-Hant": "萬達廣場"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "商场",

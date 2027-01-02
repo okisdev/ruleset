@@ -1,7 +1,7 @@
 {
-  "name": "Uniserve",
-  "zh": "Uniserve",
-  "zhHant": "Uniserve",
+  "names": {
+    "en": "Uniserve"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

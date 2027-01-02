@@ -1,6 +1,6 @@
 {
-  "alexander-kartveli-batumi-international-airport": {"iata":"BUS","icao":"UGSB","type":"large","name":"Alexander Kartveli Batumi International Airport","zh":"巴统国际机场","zhHant":"巴統國際機場","city":"ge-batumi","timezone":"Asia/Tbilisi","position":[41.6003,41.6094]},
-  "david-the-builder-kutaisi-international-airport": {"iata":"KUT","icao":"UGKO","type":"large","name":"David the Builder Kutaisi International Airport","zh":"库塔伊西国际机场","zhHant":"庫塔伊西國際機場","city":"ge-kutaisi","timezone":"Asia/Tbilisi","position":[42.4854,42.1774]},
-  "tbilisi-international-airport": {"iata":"TBS","icao":"UGTB","type":"large","name":"Tbilisi International Airport","zh":"第比利斯国际机场","zhHant":"第比利斯國際機場","city":"ge-tbilisi","timezone":"Asia/Tbilisi","position":[44.9547,41.6692]},
-  "vladislav-ardzinba-sukhum-international-airport": {"iata":"SUI","icao":"UGSS","type":"large","name":"Vladislav Ardzinba Sukhum International Airport","zh":"巴布沙拉苏呼米机场","zhHant":"巴布沙拉蘇呼米機場","city":"ge-sukhumi","timezone":"Asia/Tbilisi","position":[41.1281,42.8582]}
+  "alexander-kartveli-batumi-international-airport": {"iata":"BUS","icao":"UGSB","type":"large","names":{"en":"Alexander Kartveli Batumi International Airport","zh-Hans":"巴统国际机场","zh-Hant":"巴統國際機場"},"city":"ge-batumi","timezone":"Asia/Tbilisi","position":[41.6003,41.6094]},
+  "david-the-builder-kutaisi-international-airport": {"iata":"KUT","icao":"UGKO","type":"large","names":{"en":"David the Builder Kutaisi International Airport","zh-Hans":"库塔伊西国际机场","zh-Hant":"庫塔伊西國際機場"},"city":"ge-kutaisi","timezone":"Asia/Tbilisi","position":[42.4854,42.1774]},
+  "tbilisi-international-airport": {"iata":"TBS","icao":"UGTB","type":"large","names":{"en":"Tbilisi International Airport","zh-Hans":"第比利斯国际机场","zh-Hant":"第比利斯國際機場"},"city":"ge-tbilisi","timezone":"Asia/Tbilisi","position":[44.9547,41.6692]},
+  "vladislav-ardzinba-sukhum-international-airport": {"iata":"SUI","icao":"UGSS","type":"large","names":{"en":"Vladislav Ardzinba Sukhum International Airport","zh-Hans":"巴布沙拉苏呼米机场","zh-Hant":"巴布沙拉蘇呼米機場"},"city":"ge-sukhumi","timezone":"Asia/Tbilisi","position":[41.1281,42.8582]}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Cathay United Bank",
-  "zh": "国泰世华银行",
-  "zhHant": "國泰世華銀行",
+  "names": {
+    "en": "Cathay United Bank",
+    "zh-Hans": "国泰世华银行",
+    "zh-Hant": "國泰世華銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "台湾的银行",

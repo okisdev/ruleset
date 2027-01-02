@@ -1,7 +1,9 @@
 {
-  "name": "Suruga-ya",
-  "zh": "骏河屋",
-  "zhHant": "駿河屋",
+  "names": {
+    "en": "Suruga-ya",
+    "zh-Hans": "骏河屋",
+    "zh-Hant": "駿河屋"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "日本的二手动漫",

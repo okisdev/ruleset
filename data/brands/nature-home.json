@@ -1,7 +1,9 @@
 {
-  "name": "Nature Home",
-  "zh": "大自然家居",
-  "zhHant": "大自然家居",
+  "names": {
+    "en": "Nature Home",
+    "zh-Hans": "大自然家居",
+    "zh-Hant": "大自然家居"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "地板",

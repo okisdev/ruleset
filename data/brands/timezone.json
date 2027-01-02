@@ -1,7 +1,7 @@
 {
-  "name": "Timezone",
-  "zh": "Timezone",
-  "zhHant": "Timezone",
+  "names": {
+    "en": "Timezone"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "街机",

@@ -1,7 +1,9 @@
 {
-  "name": "Vail Resorts",
-  "zh": "范尔度假村",
-  "zhHant": "范爾度假村",
+  "names": {
+    "en": "Vail Resorts",
+    "zh-Hans": "范尔度假村",
+    "zh-Hant": "范爾度假村"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "滑雪场",

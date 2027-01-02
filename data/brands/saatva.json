@@ -1,7 +1,7 @@
 {
-  "name": "Saatva",
-  "zh": "Saatva",
-  "zhHant": "Saatva",
+  "names": {
+    "en": "Saatva"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "床垫",

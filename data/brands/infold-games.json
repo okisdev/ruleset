@@ -1,7 +1,7 @@
 {
-  "name": "Infold Games",
-  "zh": "Infold Games",
-  "zhHant": "Infold Games",
+  "names": {
+    "en": "Infold Games"
+  },
   "category": "gaming",
   "type": "gaming",
   "domains": [

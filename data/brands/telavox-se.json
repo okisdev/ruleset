@@ -1,7 +1,9 @@
 {
-  "name": "Telavox Sweden",
-  "zh": "Telavox 瑞典",
-  "zhHant": "Telavox 瑞典",
+  "names": {
+    "en": "Telavox Sweden",
+    "zh-Hans": "Telavox 瑞典",
+    "zh-Hant": "Telavox 瑞典"
+  },
   "owner": "telavox",
   "category": "lifestyle",
   "type": "telecom",

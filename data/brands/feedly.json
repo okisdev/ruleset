@@ -1,7 +1,7 @@
 {
-  "name": "Feedly",
-  "zh": "Feedly",
-  "zhHant": "Feedly",
+  "names": {
+    "en": "Feedly"
+  },
   "category": "news",
   "type": "news",
   "about": "订阅阅读器",

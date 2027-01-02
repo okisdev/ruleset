@@ -1,7 +1,9 @@
 {
-  "name": "LBX Pharmacy",
-  "zh": "老百姓大药房",
-  "zhHant": "老百姓大藥房",
+  "names": {
+    "en": "LBX Pharmacy",
+    "zh-Hans": "老百姓大药房",
+    "zh-Hant": "老百姓大藥房"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "连锁药店",

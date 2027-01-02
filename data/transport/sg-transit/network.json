@@ -1,8 +1,10 @@
 {
   "id": "sg-transit",
-  "name": "Singapore public transport",
-  "zh": "新加坡公共交通",
-  "zhHant": "新加坡公共交通",
+  "names": {
+    "en": "Singapore public transport",
+    "zh-Hans": "新加坡公共交通",
+    "zh-Hant": "新加坡公共交通"
+  },
   "aliases": [
     "Singapore transit",
     "Singapore MRT",

@@ -1,7 +1,9 @@
 {
-  "name": "Hapi-Line Fukui",
-  "zh": "Hapi-Line福井",
-  "zhHant": "Hapi-Line福井",
+  "names": {
+    "en": "Hapi-Line Fukui",
+    "zh-Hans": "Hapi-Line福井",
+    "zh-Hant": "Hapi-Line福井"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

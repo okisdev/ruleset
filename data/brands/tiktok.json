@@ -1,7 +1,7 @@
 {
-  "name": "TikTok",
-  "zh": "TikTok",
-  "zhHant": "TikTok",
+  "names": {
+    "en": "TikTok"
+  },
   "owner": "bytedance",
   "category": "video",
   "type": "streaming",

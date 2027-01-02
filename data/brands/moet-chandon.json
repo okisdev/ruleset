@@ -1,7 +1,9 @@
 {
-  "name": "Moët & Chandon",
-  "zh": "酩悦香槟",
-  "zhHant": "酩悦香檳",
+  "names": {
+    "en": "Moët & Chandon",
+    "zh-Hans": "酩悦香槟",
+    "zh-Hant": "酩悦香檳"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "alcohol",

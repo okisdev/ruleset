@@ -1,7 +1,7 @@
 {
-  "name": "Design Hotels",
-  "zh": "Design Hotels",
-  "zhHant": "Design Hotels",
+  "names": {
+    "en": "Design Hotels"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "Areeba Guinea",
-  "zh": "Areeba 几内亚",
-  "zhHant": "Areeba 幾內亞",
+  "names": {
+    "en": "Areeba Guinea",
+    "zh-Hans": "Areeba 几内亚",
+    "zh-Hant": "Areeba 幾內亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "几内亚的运营商",

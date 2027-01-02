@@ -1,7 +1,7 @@
 {
-  "name": "Linux Containers",
-  "zh": "Linux Containers",
-  "zhHant": "Linux Containers",
+  "names": {
+    "en": "Linux Containers"
+  },
   "category": "developer",
   "type": "software",
   "about": "软件源",

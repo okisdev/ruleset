@@ -1,7 +1,9 @@
 {
-  "name": "Yonex",
-  "zh": "尤尼克斯",
-  "zhHant": "尤尼克斯",
+  "names": {
+    "en": "Yonex",
+    "zh-Hans": "尤尼克斯",
+    "zh-Hant": "尤尼克斯"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "羽毛球",

@@ -1,7 +1,7 @@
 {
-  "name": "M-Budget Mobile",
-  "zh": "M-Budget Mobile",
-  "zhHant": "M-Budget Mobile",
+  "names": {
+    "en": "M-Budget Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

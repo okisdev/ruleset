@@ -1,7 +1,9 @@
 {
-  "name": "Princess Cruises",
-  "zh": "公主邮轮",
-  "zhHant": "公主郵輪",
+  "names": {
+    "en": "Princess Cruises",
+    "zh-Hans": "公主邮轮",
+    "zh-Hant": "公主郵輪"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

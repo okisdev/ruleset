@@ -1,7 +1,7 @@
 {
-  "name": "Suno",
-  "zh": "Suno",
-  "zhHant": "Suno",
+  "names": {
+    "en": "Suno"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

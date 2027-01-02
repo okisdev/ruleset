@@ -1,7 +1,9 @@
 {
-  "name": "Paradise Dynasty",
-  "zh": "乐天皇朝",
-  "zhHant": "樂天皇朝",
+  "names": {
+    "en": "Paradise Dynasty",
+    "zh-Hans": "乐天皇朝",
+    "zh-Hant": "樂天皇朝"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "新加坡的中餐",

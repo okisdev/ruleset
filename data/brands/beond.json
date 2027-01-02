@@ -1,7 +1,7 @@
 {
-  "name": "Beond",
-  "zh": "Beond",
-  "zhHant": "Beond",
+  "names": {
+    "en": "Beond"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马尔代夫的航空公司",

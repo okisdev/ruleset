@@ -1,7 +1,7 @@
 {
-  "name": "Great Plains Communications",
-  "zh": "Great Plains Communications",
-  "zhHant": "Great Plains Communications",
+  "names": {
+    "en": "Great Plains Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

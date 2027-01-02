@@ -1,8 +1,8 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Vodafone"},
-    {"name":"ooredoo"}
+    {"names":{"en":"Vodafone"}},
+    {"names":{"en":"ooredoo"}}
   ],
   "prefixes": {
     "97430": [null,0],

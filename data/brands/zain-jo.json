@@ -1,7 +1,9 @@
 {
-  "name": "Zain Jordan",
-  "zh": "Zain 约旦",
-  "zhHant": "Zain 約旦",
+  "names": {
+    "en": "Zain Jordan",
+    "zh-Hans": "Zain 约旦",
+    "zh-Hant": "Zain 約旦"
+  },
   "owner": "zain-group",
   "category": "lifestyle",
   "type": "telecom",

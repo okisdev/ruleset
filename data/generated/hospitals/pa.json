@@ -1,7 +1,7 @@
 {
-  "01a48y329": {"name":"Hospital Punta Pacifica","place":"Panama City","position":[-79.5101,8.9814],"domains":["hospitalpuntapacifica.com"],"url":"https://www.hospitalpuntapacifica.com/","established":1999,"links":2},
-  "01t69t080": {"name":"National Oncologic Institute","local":"Instituto Oncologico Nacional","aliases":["ION"],"place":"Panama City","position":[-79.5457,8.9602],"domains":["ion.gob.pa"],"url":"https://www.ion.gob.pa/","established":1940,"links":2},
-  "02dxe8s77": {"name":"National Hospital","aliases":["Hospital Nacional"],"place":"Panama City","position":[-79.5338,8.9732],"domains":["hospitalnacional.com"],"url":"https://www.hospitalnacional.com/","established":1973,"links":1},
-  "02pgs0t39": {"name":"Saint Thomas Hospital","zh":"圣托马斯医院","zhHant":"聖托馬斯醫院","local":"Hospital Santo Tomás","aliases":["HST","Hospital Santo Tomas"],"place":"Panama City","position":[-79.5324,8.9708],"domains":["hospitalsantotomas.gob.pa"],"url":"https://www.hospitalsantotomas.gob.pa/","established":1702,"links":3},
-  "05278be16": {"name":"Hospital del Niño","place":"Panama City","position":[-79.5197,8.9936],"near":true,"domains":["hn.sld.pa"],"url":"https://hn.sld.pa/","established":1965,"links":0}
+  "01a48y329": {"names":{"en":"Hospital Punta Pacifica"},"place":"Panama City","position":[-79.5101,8.9814],"domains":["hospitalpuntapacifica.com"],"url":"https://www.hospitalpuntapacifica.com/","established":1999,"links":2},
+  "01t69t080": {"names":{"en":"National Oncologic Institute","es":"Instituto Oncologico Nacional"},"aliases":["ION"],"place":"Panama City","position":[-79.5457,8.9602],"domains":["ion.gob.pa"],"url":"https://www.ion.gob.pa/","established":1940,"links":2},
+  "02dxe8s77": {"names":{"en":"National Hospital"},"aliases":["Hospital Nacional"],"place":"Panama City","position":[-79.5338,8.9732],"domains":["hospitalnacional.com"],"url":"https://www.hospitalnacional.com/","established":1973,"links":1},
+  "02pgs0t39": {"names":{"en":"Saint Thomas Hospital","zh-Hans":"圣托马斯医院","zh-Hant":"聖托馬斯醫院","es":"Hospital Santo Tomás"},"aliases":["HST","Hospital Santo Tomas"],"place":"Panama City","position":[-79.5324,8.9708],"domains":["hospitalsantotomas.gob.pa"],"url":"https://www.hospitalsantotomas.gob.pa/","established":1702,"links":3},
+  "05278be16": {"names":{"en":"Hospital del Niño"},"place":"Panama City","position":[-79.5197,8.9936],"near":true,"domains":["hn.sld.pa"],"url":"https://hn.sld.pa/","established":1965,"links":0}
 }

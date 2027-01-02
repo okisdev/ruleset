@@ -1,7 +1,7 @@
 {
-  "name": "Pegas Fly",
-  "zh": "Pegas Fly",
-  "zhHant": "Pegas Fly",
+  "names": {
+    "en": "Pegas Fly"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Gaoji",
-  "zh": "高济健康",
-  "zhHant": "高濟健康",
+  "names": {
+    "en": "Gaoji",
+    "zh-Hans": "高济健康",
+    "zh-Hant": "高濟健康"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "药店",

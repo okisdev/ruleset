@@ -1,7 +1,7 @@
 {
-  "name": "AURA Fiber",
-  "zh": "AURA Fiber",
-  "zhHant": "AURA Fiber",
+  "names": {
+    "en": "AURA Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

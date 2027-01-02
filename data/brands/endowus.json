@@ -1,7 +1,9 @@
 {
-  "name": "Endowus",
-  "zh": "智安投",
-  "zhHant": "智安投",
+  "names": {
+    "en": "Endowus",
+    "zh-Hans": "智安投",
+    "zh-Hant": "智安投"
+  },
   "category": "finance",
   "type": "fund",
   "about": "智能投顾",

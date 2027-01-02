@@ -1,7 +1,7 @@
 {
-  "name": "DraftKings",
-  "zh": "DraftKings",
-  "zhHant": "DraftKings",
+  "names": {
+    "en": "DraftKings"
+  },
   "category": "lifestyle",
   "type": "lottery",
   "about": "美国的体育竞猜",

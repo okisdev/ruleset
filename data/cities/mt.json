@@ -1,4 +1,4 @@
 {
-  "malta": {"name":"Malta","zh":"马耳他","zhHant":"馬耳他","subdivision":"46","position":[14.4,35.9],"timezone":"Europe/Malta","wikidata":"Q233"},
-  "valletta": {"name":"Valletta","zh":"瓦莱塔","zhHant":"瓦萊塔","subdivision":"60","position":[14.5147,35.8997],"timezone":"Europe/Malta","population":370000,"wikidata":"Q23800"}
+  "malta": {"names":{"en":"Malta","zh-Hans":"马耳他","zh-Hant":"馬耳他"},"subdivision":"46","position":[14.4,35.9],"timezone":"Europe/Malta","wikidata":"Q233"},
+  "valletta": {"names":{"en":"Valletta","zh-Hans":"瓦莱塔","zh-Hant":"瓦萊塔"},"subdivision":"60","position":[14.5147,35.8997],"timezone":"Europe/Malta","population":370000,"wikidata":"Q23800"}
 }

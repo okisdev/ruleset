@@ -1,7 +1,9 @@
 {
-  "name": "Butterfly",
-  "zh": "蝴蝶",
-  "zhHant": "蝴蝶",
+  "names": {
+    "en": "Butterfly",
+    "zh-Hans": "蝴蝶",
+    "zh-Hant": "蝴蝶"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "乒乓球",

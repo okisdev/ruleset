@@ -1,7 +1,7 @@
 {
-  "name": "GOG",
-  "zh": "GOG",
-  "zhHant": "GOG",
+  "names": {
+    "en": "GOG"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏平台",

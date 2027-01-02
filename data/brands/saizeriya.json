@@ -1,7 +1,9 @@
 {
-  "name": "Saizeriya",
-  "zh": "萨莉亚",
-  "zhHant": "薩莉亞",
+  "names": {
+    "en": "Saizeriya",
+    "zh-Hans": "萨莉亚",
+    "zh-Hant": "薩莉亞"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "平价意式餐厅",

@@ -1,15 +1,15 @@
 {
-  "barclayville": {"name":"Barclayville","zh":"巴克利维尔","zhHant":"巴克利維爾","subdivision":"GK","position":[-8.1667,4.8],"timezone":"Africa/Monrovia","population":2700,"wikidata":"Q807963"},
-  "bensonville": {"name":"Bensonville","zh":"本森维尔","zhHant":"本森維爾","subdivision":"MO","position":[-10.6,6.4333],"timezone":"Africa/Monrovia","population":4100,"wikidata":"Q818201"},
-  "buchanan": {"name":"Buchanan","zh":"布坎南","zhHant":"布坎南","subdivision":"GB","position":[-10.0525,5.9161],"timezone":"Africa/Monrovia","population":48000,"wikidata":"Q269222"},
-  "gbarnga": {"name":"Gbarnga","zh":"邦加","zhHant":"邦加","subdivision":"BG","position":[-9.49,7.0104],"timezone":"Africa/Monrovia","population":46000,"wikidata":"Q985291"},
-  "greenville": {"name":"Greenville","zh":"格林维尔","zhHant":"格林維爾","subdivision":"SI","position":[-9.0388,5.0111],"timezone":"Africa/Monrovia","population":10000,"wikidata":"Q1022899"},
-  "harper": {"name":"Harper","zh":"哈珀","zhHant":"哈珀","subdivision":"MY","position":[-7.717,4.3754],"timezone":"Africa/Monrovia","population":33000,"wikidata":"Q1019486"},
-  "kakata": {"name":"Kakata","zh":"卡卡塔","zhHant":"卡卡塔","subdivision":"MG","position":[-10.349,6.526],"timezone":"Africa/Monrovia","population":34000,"wikidata":"Q426891"},
-  "monrovia": {"name":"Monrovia","zh":"蒙罗维亚","zhHant":"蒙羅維亞","subdivision":"MO","position":[-10.7997,6.3146],"timezone":"Africa/Monrovia","population":1000000,"wikidata":"Q3748"},
-  "rivercess": {"name":"Rivercess","zh":"里弗塞斯","zhHant":"里弗塞斯","subdivision":"RI","position":[-9.578,5.465],"timezone":"Africa/Monrovia","population":2600,"wikidata":"Q1057594"},
-  "robertsport": {"name":"Robertsport","zh":"罗伯茨港","zhHant":"羅伯茨港","subdivision":"CM","position":[-11.3686,6.7533],"timezone":"Africa/Monrovia","population":12000,"wikidata":"Q1024892"},
-  "sanniquellie": {"name":"Sanniquellie","zh":"萨尼科莱","zhHant":"薩尼科萊","subdivision":"NI","position":[-8.685,7.371],"timezone":"Africa/Monrovia","population":11000,"wikidata":"Q1968465"},
-  "voinjama": {"name":"Voinjama","zh":"沃因贾马","zhHant":"沃因賈馬","subdivision":"LO","position":[-9.75,8.4167],"timezone":"Africa/Monrovia","population":27000,"wikidata":"Q1024888"},
-  "zwedru": {"name":"Zwedru","zh":"绥德鲁","zhHant":"綏德魯","subdivision":"GG","position":[-8.13,6.0704],"timezone":"Africa/Monrovia","population":26000,"wikidata":"Q231884"}
+  "barclayville": {"names":{"en":"Barclayville","zh-Hans":"巴克利维尔","zh-Hant":"巴克利維爾"},"subdivision":"GK","position":[-8.1667,4.8],"timezone":"Africa/Monrovia","population":2700,"wikidata":"Q807963"},
+  "bensonville": {"names":{"en":"Bensonville","zh-Hans":"本森维尔","zh-Hant":"本森維爾"},"subdivision":"MO","position":[-10.6,6.4333],"timezone":"Africa/Monrovia","population":4100,"wikidata":"Q818201"},
+  "buchanan": {"names":{"en":"Buchanan","zh-Hans":"布坎南","zh-Hant":"布坎南"},"subdivision":"GB","position":[-10.0525,5.9161],"timezone":"Africa/Monrovia","population":48000,"wikidata":"Q269222"},
+  "gbarnga": {"names":{"en":"Gbarnga","zh-Hans":"邦加","zh-Hant":"邦加"},"subdivision":"BG","position":[-9.49,7.0104],"timezone":"Africa/Monrovia","population":46000,"wikidata":"Q985291"},
+  "greenville": {"names":{"en":"Greenville","zh-Hans":"格林维尔","zh-Hant":"格林維爾"},"subdivision":"SI","position":[-9.0388,5.0111],"timezone":"Africa/Monrovia","population":10000,"wikidata":"Q1022899"},
+  "harper": {"names":{"en":"Harper","zh-Hans":"哈珀","zh-Hant":"哈珀"},"subdivision":"MY","position":[-7.717,4.3754],"timezone":"Africa/Monrovia","population":33000,"wikidata":"Q1019486"},
+  "kakata": {"names":{"en":"Kakata","zh-Hans":"卡卡塔","zh-Hant":"卡卡塔"},"subdivision":"MG","position":[-10.349,6.526],"timezone":"Africa/Monrovia","population":34000,"wikidata":"Q426891"},
+  "monrovia": {"names":{"en":"Monrovia","zh-Hans":"蒙罗维亚","zh-Hant":"蒙羅維亞"},"subdivision":"MO","position":[-10.7997,6.3146],"timezone":"Africa/Monrovia","population":1000000,"wikidata":"Q3748"},
+  "rivercess": {"names":{"en":"Rivercess","zh-Hans":"里弗塞斯","zh-Hant":"里弗塞斯"},"subdivision":"RI","position":[-9.578,5.465],"timezone":"Africa/Monrovia","population":2600,"wikidata":"Q1057594"},
+  "robertsport": {"names":{"en":"Robertsport","zh-Hans":"罗伯茨港","zh-Hant":"羅伯茨港"},"subdivision":"CM","position":[-11.3686,6.7533],"timezone":"Africa/Monrovia","population":12000,"wikidata":"Q1024892"},
+  "sanniquellie": {"names":{"en":"Sanniquellie","zh-Hans":"萨尼科莱","zh-Hant":"薩尼科萊"},"subdivision":"NI","position":[-8.685,7.371],"timezone":"Africa/Monrovia","population":11000,"wikidata":"Q1968465"},
+  "voinjama": {"names":{"en":"Voinjama","zh-Hans":"沃因贾马","zh-Hant":"沃因賈馬"},"subdivision":"LO","position":[-9.75,8.4167],"timezone":"Africa/Monrovia","population":27000,"wikidata":"Q1024888"},
+  "zwedru": {"names":{"en":"Zwedru","zh-Hans":"绥德鲁","zh-Hant":"綏德魯"},"subdivision":"GG","position":[-8.13,6.0704],"timezone":"Africa/Monrovia","population":26000,"wikidata":"Q231884"}
 }

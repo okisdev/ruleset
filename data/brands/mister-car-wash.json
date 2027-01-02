@@ -1,7 +1,7 @@
 {
-  "name": "Mister Car Wash",
-  "zh": "Mister Car Wash",
-  "zhHant": "Mister Car Wash",
+  "names": {
+    "en": "Mister Car Wash"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "美国的洗车",

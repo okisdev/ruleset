@@ -1,7 +1,9 @@
 {
-  "name": "Manling Porridge",
-  "zh": "曼玲粥店",
-  "zhHant": "曼玲粥店",
+  "names": {
+    "en": "Manling Porridge",
+    "zh-Hans": "曼玲粥店",
+    "zh-Hant": "曼玲粥店"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "粥",

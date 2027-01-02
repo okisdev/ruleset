@@ -1,7 +1,9 @@
 {
-  "name": "Weibo",
-  "zh": "微博",
-  "zhHant": "微博",
+  "names": {
+    "en": "Weibo",
+    "zh-Hans": "微博",
+    "zh-Hant": "微博"
+  },
   "category": "social",
   "type": "social",
   "domains": [

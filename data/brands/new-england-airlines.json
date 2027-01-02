@@ -1,7 +1,7 @@
 {
-  "name": "New England Airlines",
-  "zh": "New England Airlines",
-  "zhHant": "New England Airlines",
+  "names": {
+    "en": "New England Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

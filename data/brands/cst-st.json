@@ -1,7 +1,7 @@
 {
-  "name": "CST São Tomé and Príncipe",
-  "zh": "CST São Tomé and Príncipe",
-  "zhHant": "CST São Tomé and Príncipe",
+  "names": {
+    "en": "CST São Tomé and Príncipe"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "圣多美和普林西比的运营商",

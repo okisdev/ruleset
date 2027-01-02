@@ -1,7 +1,7 @@
 {
-  "name": "Solcon",
-  "zh": "Solcon",
-  "zhHant": "Solcon",
+  "names": {
+    "en": "Solcon"
+  },
   "owner": "kpn",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Da Dong",
-  "zh": "大董",
-  "zhHant": "大董",
+  "names": {
+    "en": "Da Dong",
+    "zh-Hans": "大董",
+    "zh-Hant": "大董"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "烤鸭",

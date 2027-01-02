@@ -1,7 +1,7 @@
 {
-  "name": "Mavi Gök Airlines",
-  "zh": "Mavi Gök Airlines",
-  "zhHant": "Mavi Gök Airlines",
+  "names": {
+    "en": "Mavi Gök Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "土耳其的货运航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Taoyuan International Airport",
-  "zh": "桃园国际机场",
-  "zhHant": "桃園國際機場",
+  "names": {
+    "en": "Taoyuan International Airport",
+    "zh-Hans": "桃园国际机场",
+    "zh-Hant": "桃園國際機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "台湾的机场",

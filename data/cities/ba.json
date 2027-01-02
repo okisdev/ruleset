@@ -1,8 +1,8 @@
 {
-  "banja-luka": {"name":"Banja Luka","zh":"巴尼亚卢卡","zhHant":"巴尼亞盧卡","position":[17.18,44.7804],"timezone":"Europe/Sarajevo","population":220000,"wikidata":"Q131127"},
-  "mostar": {"name":"Mostar","zh":"莫斯塔尔","zhHant":"莫斯塔爾","subdivision":"BIH","position":[17.82,43.3505],"timezone":"Europe/Sarajevo","population":160000,"wikidata":"Q93347"},
-  "prijedor": {"name":"Prijedor","zh":"普里耶多尔","zhHant":"普里耶多爾","position":[16.7,44.9804],"timezone":"Europe/Sarajevo","population":100000,"wikidata":"Q323986"},
-  "sarajevo": {"name":"Sarajevo","zh":"萨拉热窝","zhHant":"薩拉熱窩","subdivision":"BIH","position":[18.383,43.85],"timezone":"Europe/Sarajevo","population":700000,"wikidata":"Q11194"},
-  "tuzla": {"name":"Tuzla","zh":"图兹拉","zhHant":"圖茲拉","subdivision":"BIH","position":[18.68,44.5505],"timezone":"Europe/Sarajevo","population":140000,"wikidata":"Q174684"},
-  "zenica": {"name":"Zenica","zh":"泽尼察","zhHant":"澤尼察","subdivision":"BIH","position":[17.92,44.22],"timezone":"Europe/Sarajevo","population":160000,"wikidata":"Q184046"}
+  "banja-luka": {"names":{"en":"Banja Luka","zh-Hans":"巴尼亚卢卡","zh-Hant":"巴尼亞盧卡"},"position":[17.18,44.7804],"timezone":"Europe/Sarajevo","population":220000,"wikidata":"Q131127"},
+  "mostar": {"names":{"en":"Mostar","zh-Hans":"莫斯塔尔","zh-Hant":"莫斯塔爾"},"subdivision":"BIH","position":[17.82,43.3505],"timezone":"Europe/Sarajevo","population":160000,"wikidata":"Q93347"},
+  "prijedor": {"names":{"en":"Prijedor","zh-Hans":"普里耶多尔","zh-Hant":"普里耶多爾"},"position":[16.7,44.9804],"timezone":"Europe/Sarajevo","population":100000,"wikidata":"Q323986"},
+  "sarajevo": {"names":{"en":"Sarajevo","zh-Hans":"萨拉热窝","zh-Hant":"薩拉熱窩"},"subdivision":"BIH","position":[18.383,43.85],"timezone":"Europe/Sarajevo","population":700000,"wikidata":"Q11194"},
+  "tuzla": {"names":{"en":"Tuzla","zh-Hans":"图兹拉","zh-Hant":"圖茲拉"},"subdivision":"BIH","position":[18.68,44.5505],"timezone":"Europe/Sarajevo","population":140000,"wikidata":"Q174684"},
+  "zenica": {"names":{"en":"Zenica","zh-Hans":"泽尼察","zh-Hant":"澤尼察"},"subdivision":"BIH","position":[17.92,44.22],"timezone":"Europe/Sarajevo","population":160000,"wikidata":"Q184046"}
 }

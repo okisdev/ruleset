@@ -1,7 +1,7 @@
 {
-  "name": "Apartments.com",
-  "zh": "Apartments.com",
-  "zhHant": "Apartments.com",
+  "names": {
+    "en": "Apartments.com"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "美国的租房",

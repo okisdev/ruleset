@@ -1,7 +1,7 @@
 {
-  "name": "ShopRite",
-  "zh": "ShopRite",
-  "zhHant": "ShopRite",
+  "names": {
+    "en": "ShopRite"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的超市",

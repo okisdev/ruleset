@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Airlines",
-  "zh": "香港航空",
-  "zhHant": "香港航空",
+  "names": {
+    "en": "Hong Kong Airlines",
+    "zh-Hans": "香港航空",
+    "zh-Hant": "香港航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "香港的航空公司",

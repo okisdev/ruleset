@@ -1,7 +1,7 @@
 {
-  "name": "Acorns",
-  "zh": "Acorns",
-  "zhHant": "Acorns",
+  "names": {
+    "en": "Acorns"
+  },
   "category": "finance",
   "type": "fund",
   "about": "零钱投资",

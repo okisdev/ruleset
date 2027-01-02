@@ -4,6 +4,7 @@ import type { Directory, Listing } from '../directory/brands.ts';
 import type { Icon } from '../directory/icons.ts';
 import { callerNumbers } from '../directory/phones.ts';
 import type { Cards } from '../formats.ts';
+import { textsOf, titleOf } from '../languages.ts';
 
 type WithPhones = Listing & Required<Pick<Listing, 'phones'>>;
 
@@ -60,8 +61,10 @@ function fold(line: string) {
 
 /** The UID prefix is frozen: phones match an imported card by it, so another one would duplicate every contact. */
 function card(brand: WithPhones, image?: string) {
-  const name = escape(brand.zh);
-  const others = [...new Set([brand.zhHant, brand.name])].filter((other) => other !== brand.zh);
+  const title = titleOf(brand, 'zh-Hans');
+  const name = escape(title);
+  const { en, 'zh-Hant': traditional } = brand.names;
+  const others = textsOf({ names: { 'zh-Hant': traditional, en } }).filter((other) => other !== title);
   const numbers = brand.phones
     .filter(({ region }) => regions.includes(region))
     .flatMap((phone) =>

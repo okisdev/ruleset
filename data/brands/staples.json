@@ -1,7 +1,9 @@
 {
-  "name": "Staples",
-  "zh": "史泰博",
-  "zhHant": "史泰博",
+  "names": {
+    "en": "Staples",
+    "zh-Hans": "史泰博",
+    "zh-Hant": "史泰博"
+  },
   "category": "shopping",
   "type": "books",
   "about": "美国的办公用品",

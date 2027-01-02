@@ -1,5 +1,5 @@
 {
-  "q9172267": {"type":"railway","name":"Bishkek-2 railway station","zh":"比什凯克2站","zhHant":"比什凱克2站","local":"Бишкек-2","position":[74.6055,42.8634],"links":11},
-  "q47454893": {"type":"railway","name":"Bishkek-1 railway station","local":"Бишкек-1","position":[74.5519,42.8669],"links":7},
-  "q86678697": {"type":"railway","name":"Tokmok","position":[75.3052,42.8186],"links":1}
+  "q9172267": {"type":"railway","names":{"en":"Bishkek-2 railway station","zh-Hans":"比什凯克2站","zh-Hant":"比什凱克2站","ky":"Бишкек-2"},"position":[74.6055,42.8634],"links":11},
+  "q47454893": {"type":"railway","names":{"en":"Bishkek-1 railway station","ky":"Бишкек-1"},"position":[74.5519,42.8669],"links":7},
+  "q86678697": {"type":"railway","names":{"en":"Tokmok"},"position":[75.3052,42.8186],"links":1}
 }

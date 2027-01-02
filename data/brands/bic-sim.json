@@ -1,7 +1,7 @@
 {
-  "name": "BIC SIM",
-  "zh": "BIC SIM",
-  "zhHant": "BIC SIM",
+  "names": {
+    "en": "BIC SIM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

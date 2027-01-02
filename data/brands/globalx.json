@@ -1,7 +1,7 @@
 {
-  "name": "GlobalX",
-  "zh": "GlobalX",
-  "zhHant": "GlobalX",
+  "names": {
+    "en": "GlobalX"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

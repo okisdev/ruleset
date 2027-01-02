@@ -1,7 +1,7 @@
 {
-  "name": "mineo",
-  "zh": "mineo",
-  "zhHant": "mineo",
+  "names": {
+    "en": "mineo"
+  },
   "owner": "optage",
   "category": "lifestyle",
   "type": "telecom",

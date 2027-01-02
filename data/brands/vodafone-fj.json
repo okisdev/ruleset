@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Fiji",
-  "zh": "Vodafone 斐济",
-  "zhHant": "Vodafone 斐濟",
+  "names": {
+    "en": "Vodafone Fiji",
+    "zh-Hans": "Vodafone 斐济",
+    "zh-Hant": "Vodafone 斐濟"
+  },
   "owner": "ath",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Jared",
-  "zh": "Jared",
-  "zhHant": "Jared",
+  "names": {
+    "en": "Jared"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "美国的珠宝店",

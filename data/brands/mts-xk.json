@@ -1,7 +1,9 @@
 {
-  "name": "mts Kosovo",
-  "zh": "mts 科索沃",
-  "zhHant": "mts 科索沃",
+  "names": {
+    "en": "mts Kosovo",
+    "zh-Hans": "mts 科索沃",
+    "zh-Hant": "mts 科索沃"
+  },
   "owner": "telekom-srbija",
   "category": "lifestyle",
   "type": "telecom",

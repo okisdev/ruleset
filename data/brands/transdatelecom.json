@@ -1,7 +1,7 @@
 {
-  "name": "Transdatelecom",
-  "zh": "Transdatelecom",
-  "zhHant": "Transdatelecom",
+  "names": {
+    "en": "Transdatelecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥斯达黎加的宽带",

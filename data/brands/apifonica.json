@@ -1,7 +1,7 @@
 {
-  "name": "Apifonica",
-  "zh": "Apifonica",
-  "zhHant": "Apifonica",
+  "names": {
+    "en": "Apifonica"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱沙尼亚的虚拟运营商",

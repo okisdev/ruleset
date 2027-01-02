@@ -1,7 +1,9 @@
 {
-  "name": "ExxonMobil",
-  "zh": "埃克森美孚",
-  "zhHant": "埃克森美孚",
+  "names": {
+    "en": "ExxonMobil",
+    "zh-Hans": "埃克森美孚",
+    "zh-Hant": "埃克森美孚"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "美国的加油站",

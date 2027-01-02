@@ -1,7 +1,9 @@
 {
-  "name": "Be & Cheery",
-  "zh": "百草味",
-  "zhHant": "百草味",
+  "names": {
+    "en": "Be & Cheery",
+    "zh-Hans": "百草味",
+    "zh-Hant": "百草味"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "零食",

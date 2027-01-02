@@ -1,7 +1,7 @@
 {
-  "name": "Buyandship",
-  "zh": "Buyandship",
-  "zhHant": "Buyandship",
+  "names": {
+    "en": "Buyandship"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "海外转运",

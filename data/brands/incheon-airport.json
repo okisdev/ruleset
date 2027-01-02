@@ -1,7 +1,9 @@
 {
-  "name": "Incheon Airport",
-  "zh": "仁川机场",
-  "zhHant": "仁川機場",
+  "names": {
+    "en": "Incheon Airport",
+    "zh-Hans": "仁川机场",
+    "zh-Hant": "仁川機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "韩国的机场",

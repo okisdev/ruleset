@@ -1,7 +1,7 @@
 {
-  "name": "bunny.net",
-  "zh": "bunny.net",
-  "zhHant": "bunny.net",
+  "names": {
+    "en": "bunny.net"
+  },
   "category": "cloud",
   "type": "software",
   "about": "内容分发",

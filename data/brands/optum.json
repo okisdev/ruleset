@@ -1,7 +1,7 @@
 {
-  "name": "Optum",
-  "zh": "Optum",
-  "zhHant": "Optum",
+  "names": {
+    "en": "Optum"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "美国的邮寄药房",

@@ -1,7 +1,9 @@
 {
-  "name": "Thermos",
-  "zh": "膳魔师",
-  "zhHant": "膳魔師",
+  "names": {
+    "en": "Thermos",
+    "zh-Hans": "膳魔师",
+    "zh-Hant": "膳魔師"
+  },
   "category": "shopping",
   "type": "household",
   "about": "保温杯",

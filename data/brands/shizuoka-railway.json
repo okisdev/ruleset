@@ -1,7 +1,9 @@
 {
-  "name": "Shizuoka Railway",
-  "zh": "静冈铁道",
-  "zhHant": "靜岡鐵道",
+  "names": {
+    "en": "Shizuoka Railway",
+    "zh-Hans": "静冈铁道",
+    "zh-Hant": "靜岡鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

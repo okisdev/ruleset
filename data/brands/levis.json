@@ -1,7 +1,9 @@
 {
-  "name": "Levi's",
-  "zh": "李维斯",
-  "zhHant": "李維斯",
+  "names": {
+    "en": "Levi's",
+    "zh-Hans": "李维斯",
+    "zh-Hant": "李維斯"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "牛仔服饰",

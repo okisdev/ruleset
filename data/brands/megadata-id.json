@@ -1,7 +1,7 @@
 {
-  "name": "Megadata",
-  "zh": "Megadata",
-  "zhHant": "Megadata",
+  "names": {
+    "en": "Megadata"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

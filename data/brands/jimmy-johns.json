@@ -1,7 +1,7 @@
 {
-  "name": "Jimmy John's",
-  "zh": "Jimmy John's",
-  "zhHant": "Jimmy John's",
+  "names": {
+    "en": "Jimmy John's"
+  },
   "owner": "inspire-brands",
   "category": "lifestyle",
   "type": "fast-food",

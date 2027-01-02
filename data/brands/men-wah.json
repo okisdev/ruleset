@@ -1,7 +1,9 @@
 {
-  "name": "Men Wah Bing Teng",
-  "zh": "敏华冰厅",
-  "zhHant": "敏華冰廳",
+  "names": {
+    "en": "Men Wah Bing Teng",
+    "zh-Hans": "敏华冰厅",
+    "zh-Hant": "敏華冰廳"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "香港的冰室",

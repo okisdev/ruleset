@@ -1,7 +1,9 @@
 {
-  "name": "Novo Nordisk",
-  "zh": "诺和诺德",
-  "zhHant": "諾和諾德",
+  "names": {
+    "en": "Novo Nordisk",
+    "zh-Hans": "诺和诺德",
+    "zh-Hant": "諾和諾德"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药",

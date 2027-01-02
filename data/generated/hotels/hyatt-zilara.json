@@ -1,6 +1,6 @@
 {
-  "cania": {"region":"mx","name":"Hyatt Zilara Riviera Maya","city":"Playa del Carmen, Quintana Roo","address":"Carretera Federal 387, KM 299, 77710","url":"https://www.hyatt.com/zilara/en-US/cania-hyatt-zilara-riviera-maya","position":[-87.0165,20.6966]},
-  "cunia": {"region":"mx","name":"Hyatt Zilara Cancun","city":"Cancun","address":"Blvd. Kukulcan KM 11.5, Hotel Zone, 77500","url":"https://www.hyatt.com/zilara/en-US/cunia-hyatt-zilara-cancun","position":[-86.7567,21.1193]},
-  "mbjia": {"region":"jm","name":"Hyatt Zilara Rose Hall","city":"Montego Bay","address":"Rose Hall Road","url":"https://www.hyatt.com/zilara/en-US/mbjia-hyatt-zilara-rose-hall","position":[-77.8331,18.5226]},
-  "pujia": {"region":"do","name":"Hyatt Zilara Cap Cana","city":"Cap Cana","address":"Blvd. Zona Hotelera, Playa Juanillo, 23302","url":"https://www.hyatt.com/zilara/en-US/pujia-hyatt-zilara-cap-cana","position":[-68.3957,18.4786]}
+  "cania": {"region":"mx","names":{"en":"Hyatt Zilara Riviera Maya"},"city":"Playa del Carmen, Quintana Roo","address":"Carretera Federal 387, KM 299, 77710","url":"https://www.hyatt.com/zilara/en-US/cania-hyatt-zilara-riviera-maya","position":[-87.0165,20.6966]},
+  "cunia": {"region":"mx","names":{"en":"Hyatt Zilara Cancun"},"city":"Cancun","address":"Blvd. Kukulcan KM 11.5, Hotel Zone, 77500","url":"https://www.hyatt.com/zilara/en-US/cunia-hyatt-zilara-cancun","position":[-86.7567,21.1193]},
+  "mbjia": {"region":"jm","names":{"en":"Hyatt Zilara Rose Hall"},"city":"Montego Bay","address":"Rose Hall Road","url":"https://www.hyatt.com/zilara/en-US/mbjia-hyatt-zilara-rose-hall","position":[-77.8331,18.5226]},
+  "pujia": {"region":"do","names":{"en":"Hyatt Zilara Cap Cana"},"city":"Cap Cana","address":"Blvd. Zona Hotelera, Playa Juanillo, 23302","url":"https://www.hyatt.com/zilara/en-US/pujia-hyatt-zilara-cap-cana","position":[-68.3957,18.4786]}
 }

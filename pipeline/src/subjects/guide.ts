@@ -20,7 +20,7 @@ export function loadGuide(directory: string, subjects: Subjects, stations: Stati
   const access = new Set(terminals.flatMap((t) => t.stations));
   const names = stations
     .filter((s) => access.has(s.id))
-    .map(({ id, region, name, zh, zhHant }) => ({ id, region, name, zh, zhHant }));
+    .map(({ id, region, names, local }) => ({ id, region, names, local }));
   const notice = [...new Set(terminals.flatMap((t) => (t.notice ? [t.notice] : [])))].join('\n');
   return { notice, terminals, facilities, services, stations: names };
 }

@@ -1,7 +1,7 @@
 {
-  "name": "Travelodge UK",
-  "zh": "Travelodge UK",
-  "zhHant": "Travelodge UK",
+  "names": {
+    "en": "Travelodge UK"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "英国的经济酒店",

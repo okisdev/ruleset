@@ -1,7 +1,7 @@
 {
-  "name": "OZOT",
-  "zh": "OZOT",
-  "zhHant": "OZOT",
+  "names": {
+    "en": "OZOT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的宽带",

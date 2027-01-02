@@ -1,7 +1,7 @@
 {
-  "name": "boohoo",
-  "zh": "boohoo",
-  "zhHant": "boohoo",
+  "names": {
+    "en": "boohoo"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "网售服装",

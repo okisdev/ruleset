@@ -1,7 +1,9 @@
 {
-  "name": "SkyTelecom Greece",
-  "zh": "SkyTelecom 希腊",
-  "zhHant": "SkyTelecom 希臘",
+  "names": {
+    "en": "SkyTelecom Greece",
+    "zh-Hans": "SkyTelecom 希腊",
+    "zh-Hant": "SkyTelecom 希臘"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "希腊的宽带",

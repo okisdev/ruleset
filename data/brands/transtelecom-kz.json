@@ -1,7 +1,9 @@
 {
-  "name": "Transtelecom Kazakhstan",
-  "zh": "Transtelecom 哈萨克斯坦",
-  "zhHant": "Transtelecom 哈薩克",
+  "names": {
+    "en": "Transtelecom Kazakhstan",
+    "zh-Hans": "Transtelecom 哈萨克斯坦",
+    "zh-Hant": "Transtelecom 哈薩克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哈萨克斯坦的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Goofish",
-  "zh": "闲鱼",
-  "zhHant": "閒魚",
+  "names": {
+    "en": "Goofish",
+    "zh-Hans": "闲鱼",
+    "zh-Hant": "閒魚"
+  },
   "owner": "alibaba",
   "category": "shopping",
   "type": "online-shopping",

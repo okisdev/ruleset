@@ -1,7 +1,9 @@
 {
-  "name": "Autohome",
-  "zh": "汽车之家",
-  "zhHant": "汽車之家",
+  "names": {
+    "en": "Autohome",
+    "zh-Hans": "汽车之家",
+    "zh-Hant": "汽車之家"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "domains": [

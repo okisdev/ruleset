@@ -1,7 +1,7 @@
 {
-  "name": "Zazzle",
-  "zh": "Zazzle",
-  "zhHant": "Zazzle",
+  "names": {
+    "en": "Zazzle"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "定制周边",

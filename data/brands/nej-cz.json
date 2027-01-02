@@ -1,7 +1,7 @@
 {
-  "name": "Nej.cz",
-  "zh": "Nej.cz",
-  "zhHant": "Nej.cz",
+  "names": {
+    "en": "Nej.cz"
+  },
   "owner": "ppf-group",
   "category": "lifestyle",
   "type": "telecom",

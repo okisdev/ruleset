@@ -1,7 +1,7 @@
 {
-  "name": "Starry Internet",
-  "zh": "Starry Internet",
-  "zhHant": "Starry Internet",
+  "names": {
+    "en": "Starry Internet"
+  },
   "owner": "verizon",
   "category": "lifestyle",
   "type": "telecom",

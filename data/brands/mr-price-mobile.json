@@ -1,7 +1,7 @@
 {
-  "name": "Mr Price Mobile",
-  "zh": "Mr Price Mobile",
-  "zhHant": "Mr Price Mobile",
+  "names": {
+    "en": "Mr Price Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的虚拟运营商",

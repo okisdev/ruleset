@@ -1,7 +1,7 @@
 {
-  "name": "Econo Lodge",
-  "zh": "Econo Lodge",
-  "zhHant": "Econo Lodge",
+  "names": {
+    "en": "Econo Lodge"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

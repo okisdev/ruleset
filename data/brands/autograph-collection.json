@@ -1,7 +1,9 @@
 {
-  "name": "Autograph Collection",
-  "zh": "傲途格精选酒店",
-  "zhHant": "傲途格精選酒店",
+  "names": {
+    "en": "Autograph Collection",
+    "zh-Hans": "傲途格精选酒店",
+    "zh-Hant": "傲途格精選酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

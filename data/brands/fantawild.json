@@ -1,7 +1,9 @@
 {
-  "name": "Fantawild",
-  "zh": "方特",
-  "zhHant": "方特",
+  "names": {
+    "en": "Fantawild",
+    "zh-Hans": "方特",
+    "zh-Hant": "方特"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "主题乐园",

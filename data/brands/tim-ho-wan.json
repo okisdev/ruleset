@@ -1,7 +1,9 @@
 {
-  "name": "Tim Ho Wan",
-  "zh": "添好运",
-  "zhHant": "添好運",
+  "names": {
+    "en": "Tim Ho Wan",
+    "zh-Hans": "添好运",
+    "zh-Hant": "添好運"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "点心",

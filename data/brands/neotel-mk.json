@@ -1,7 +1,9 @@
 {
-  "name": "Neotel North Macedonia",
-  "zh": "Neotel 北马其顿",
-  "zhHant": "Neotel 北馬其頓",
+  "names": {
+    "en": "Neotel North Macedonia",
+    "zh-Hans": "Neotel 北马其顿",
+    "zh-Hant": "Neotel 北馬其頓"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "北马其顿的宽带",

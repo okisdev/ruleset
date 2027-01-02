@@ -1,7 +1,9 @@
 {
-  "name": "BOSS Zhipin",
-  "zh": "BOSS 直聘",
-  "zhHant": "BOSS 直聘",
+  "names": {
+    "en": "BOSS Zhipin",
+    "zh-Hans": "BOSS 直聘",
+    "zh-Hant": "BOSS 直聘"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "domains": [

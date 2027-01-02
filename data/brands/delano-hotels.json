@@ -1,7 +1,7 @@
 {
-  "name": "Delano",
-  "zh": "Delano",
-  "zhHant": "Delano",
+  "names": {
+    "en": "Delano"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

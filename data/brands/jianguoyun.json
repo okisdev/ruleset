@@ -1,7 +1,9 @@
 {
-  "name": "Nutstore",
-  "zh": "坚果云",
-  "zhHant": "堅果雲",
+  "names": {
+    "en": "Nutstore",
+    "zh-Hans": "坚果云",
+    "zh-Hant": "堅果雲"
+  },
   "category": "storage",
   "type": "software",
   "about": "网盘",

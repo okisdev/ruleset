@@ -1,7 +1,7 @@
 {
-  "name": "Ross Dress for Less",
-  "zh": "Ross Dress for Less",
-  "zhHant": "Ross Dress for Less",
+  "names": {
+    "en": "Ross Dress for Less"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "美国的折扣百货",

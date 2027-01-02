@@ -1,7 +1,9 @@
 {
-  "name": "Ooredoo Kuwait",
-  "zh": "Ooredoo 科威特",
-  "zhHant": "Ooredoo 科威特",
+  "names": {
+    "en": "Ooredoo Kuwait",
+    "zh-Hans": "Ooredoo 科威特",
+    "zh-Hant": "Ooredoo 科威特"
+  },
   "owner": "ooredoo-group",
   "category": "lifestyle",
   "type": "telecom",

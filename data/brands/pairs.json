@@ -1,7 +1,7 @@
 {
-  "name": "Pairs",
-  "zh": "Pairs",
-  "zhHant": "Pairs",
+  "names": {
+    "en": "Pairs"
+  },
   "category": "social",
   "type": "dating",
   "about": "日本的交友",

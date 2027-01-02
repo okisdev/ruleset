@@ -1,7 +1,9 @@
 {
-  "name": "Zain Iraq",
-  "zh": "Zain 伊拉克",
-  "zhHant": "Zain 伊拉克",
+  "names": {
+    "en": "Zain Iraq",
+    "zh-Hans": "Zain 伊拉克",
+    "zh-Hant": "Zain 伊拉克"
+  },
   "owner": "zain-group",
   "category": "lifestyle",
   "type": "telecom",

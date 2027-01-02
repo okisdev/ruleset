@@ -1,7 +1,9 @@
 {
-  "name": "PPTV",
-  "zh": "PP 视频",
-  "zhHant": "PP 視頻",
+  "names": {
+    "en": "PPTV",
+    "zh-Hans": "PP 视频",
+    "zh-Hant": "PP 視頻"
+  },
   "category": "video",
   "type": "streaming",
   "domains": [

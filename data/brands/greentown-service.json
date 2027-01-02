@@ -1,7 +1,9 @@
 {
-  "name": "Greentown Service",
-  "zh": "绿城服务",
-  "zhHant": "綠城服務",
+  "names": {
+    "en": "Greentown Service",
+    "zh-Hans": "绿城服务",
+    "zh-Hant": "綠城服務"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业服务",

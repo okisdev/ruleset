@@ -1,7 +1,9 @@
 {
-  "name": "HotMaxx",
-  "zh": "好特卖",
-  "zhHant": "好特賣",
+  "names": {
+    "en": "HotMaxx",
+    "zh-Hans": "好特卖",
+    "zh-Hant": "好特賣"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "折扣店",

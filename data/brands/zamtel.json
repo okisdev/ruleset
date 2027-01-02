@@ -1,7 +1,7 @@
 {
-  "name": "Zamtel",
-  "zh": "Zamtel",
-  "zhHant": "Zamtel",
+  "names": {
+    "en": "Zamtel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "赞比亚的运营商",

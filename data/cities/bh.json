@@ -1,4 +1,4 @@
 {
-  "bahrain": {"name":"Bahrain","zh":"巴林","zhHant":"巴林","subdivision":"14","position":[50.5511,26.0675],"timezone":"Asia/Bahrain","wikidata":"Q398"},
-  "manama": {"name":"Manama","zh":"麦纳麦","zhHant":"麥納麥","subdivision":"13","position":[50.5831,26.2361],"timezone":"Asia/Bahrain","population":560000,"wikidata":"Q3882"}
+  "bahrain": {"names":{"en":"Bahrain","zh-Hans":"巴林","zh-Hant":"巴林"},"subdivision":"14","position":[50.5511,26.0675],"timezone":"Asia/Bahrain","wikidata":"Q398"},
+  "manama": {"names":{"en":"Manama","zh-Hans":"麦纳麦","zh-Hant":"麥納麥"},"subdivision":"13","position":[50.5831,26.2361],"timezone":"Asia/Bahrain","population":560000,"wikidata":"Q3882"}
 }

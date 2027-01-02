@@ -1,7 +1,7 @@
 {
-  "name": "Giant Food",
-  "zh": "Giant Food",
-  "zhHant": "Giant Food",
+  "names": {
+    "en": "Giant Food"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的超市",

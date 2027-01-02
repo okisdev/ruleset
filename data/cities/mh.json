@@ -1,13 +1,13 @@
 {
-  "aur-atoll": {"name":"Aur Atoll","zh":"奥尔环礁","zhHant":"奧爾環礁","position":[171.1,8.2],"timezone":"Pacific/Majuro","wikidata":"Q260549"},
-  "enewetak-island": {"name":"Enewetak Island","zh":"埃内韦塔克","zhHant":"埃內韋塔克","position":[162.3418,11.3515],"timezone":"Pacific/Majuro","wikidata":"Q27577370"},
-  "jeh-island": {"name":"Jeh Island","zh":"Jeh Island","zhHant":"Jeh Island","position":[168.9397,7.4906],"timezone":"Pacific/Majuro","wikidata":"Q27577115"},
-  "kili-island": {"name":"Kili Island","zh":"基利岛","zhHant":"基利島","position":[169.1167,5.6167],"timezone":"Pacific/Majuro","wikidata":"Q697832"},
-  "likiep-island": {"name":"Likiep Island","zh":"Likiep Island","zhHant":"Likiep Island","position":[169.3107,9.8251],"timezone":"Pacific/Majuro","wikidata":"Q27576971"},
-  "majkin": {"name":"Majkin","zh":"Majkin","zhHant":"Majkin","position":[168.1834,8.1583],"timezone":"Pacific/Majuro","wikidata":"Q27577134"},
-  "majuro": {"name":"Majuro","zh":"马朱罗","zhHant":"馬朱羅","subdivision":"T","position":[171.38,7.103],"timezone":"Pacific/Majuro","population":25000,"wikidata":"Q12919"},
-  "rongelap-island": {"name":"Rongelap Island","zh":"朗格拉普","zhHant":"朗格拉普","position":[166.7833,11.3167],"timezone":"Pacific/Majuro","wikidata":"Q542619"},
-  "ujae-atoll": {"name":"Ujae Atoll","zh":"乌贾环礁","zhHant":"烏賈環礁","position":[165.65,9.05],"timezone":"Pacific/Majuro","wikidata":"Q697802"},
-  "utirik-island": {"name":"Utirik Island","zh":"Utirik Island","zhHant":"Utirik Island","position":[169.8524,11.2269],"timezone":"Pacific/Majuro","wikidata":"Q126121868"},
-  "wotje": {"name":"Wotje","zh":"沃杰环礁","zhHant":"沃傑環礁","position":[170.2372,9.4522],"timezone":"Pacific/Majuro","wikidata":"Q56324612"}
+  "aur-atoll": {"names":{"en":"Aur Atoll","zh-Hans":"奥尔环礁","zh-Hant":"奧爾環礁"},"position":[171.1,8.2],"timezone":"Pacific/Majuro","wikidata":"Q260549"},
+  "enewetak-island": {"names":{"en":"Enewetak Island","zh-Hans":"埃内韦塔克","zh-Hant":"埃內韋塔克"},"position":[162.3418,11.3515],"timezone":"Pacific/Majuro","wikidata":"Q27577370"},
+  "jeh-island": {"names":{"en":"Jeh Island"},"position":[168.9397,7.4906],"timezone":"Pacific/Majuro","wikidata":"Q27577115"},
+  "kili-island": {"names":{"en":"Kili Island","zh-Hans":"基利岛","zh-Hant":"基利島"},"position":[169.1167,5.6167],"timezone":"Pacific/Majuro","wikidata":"Q697832"},
+  "likiep-island": {"names":{"en":"Likiep Island"},"position":[169.3107,9.8251],"timezone":"Pacific/Majuro","wikidata":"Q27576971"},
+  "majkin": {"names":{"en":"Majkin"},"position":[168.1834,8.1583],"timezone":"Pacific/Majuro","wikidata":"Q27577134"},
+  "majuro": {"names":{"en":"Majuro","zh-Hans":"马朱罗","zh-Hant":"馬朱羅"},"subdivision":"T","position":[171.38,7.103],"timezone":"Pacific/Majuro","population":25000,"wikidata":"Q12919"},
+  "rongelap-island": {"names":{"en":"Rongelap Island","zh-Hans":"朗格拉普","zh-Hant":"朗格拉普"},"position":[166.7833,11.3167],"timezone":"Pacific/Majuro","wikidata":"Q542619"},
+  "ujae-atoll": {"names":{"en":"Ujae Atoll","zh-Hans":"乌贾环礁","zh-Hant":"烏賈環礁"},"position":[165.65,9.05],"timezone":"Pacific/Majuro","wikidata":"Q697802"},
+  "utirik-island": {"names":{"en":"Utirik Island"},"position":[169.8524,11.2269],"timezone":"Pacific/Majuro","wikidata":"Q126121868"},
+  "wotje": {"names":{"en":"Wotje","zh-Hans":"沃杰环礁","zh-Hant":"沃傑環礁"},"position":[170.2372,9.4522],"timezone":"Pacific/Majuro","wikidata":"Q56324612"}
 }

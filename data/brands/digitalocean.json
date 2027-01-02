@@ -1,7 +1,7 @@
 {
-  "name": "DigitalOcean",
-  "zh": "DigitalOcean",
-  "zhHant": "DigitalOcean",
+  "names": {
+    "en": "DigitalOcean"
+  },
   "category": "cloud",
   "type": "software",
   "about": "云服务器",

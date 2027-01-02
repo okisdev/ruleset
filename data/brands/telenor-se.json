@@ -1,7 +1,9 @@
 {
-  "name": "Telenor Sweden",
-  "zh": "Telenor 瑞典",
-  "zhHant": "Telenor 瑞典",
+  "names": {
+    "en": "Telenor Sweden",
+    "zh-Hans": "Telenor 瑞典",
+    "zh-Hant": "Telenor 瑞典"
+  },
   "owner": "telenor-group",
   "category": "lifestyle",
   "type": "telecom",

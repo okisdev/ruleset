@@ -1,7 +1,7 @@
 {
-  "name": "MyChart",
-  "zh": "MyChart",
-  "zhHant": "MyChart",
+  "names": {
+    "en": "MyChart"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的病历",

@@ -1,7 +1,9 @@
 {
-  "name": "Narwal",
-  "zh": "云鲸",
-  "zhHant": "雲鯨",
+  "names": {
+    "en": "Narwal",
+    "zh-Hans": "云鲸",
+    "zh-Hant": "雲鯨"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "扫地机器人",

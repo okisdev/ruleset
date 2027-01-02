@@ -1,7 +1,9 @@
 {
-  "name": "Gonet Ecuador",
-  "zh": "Gonet 厄瓜多尔",
-  "zhHant": "Gonet 厄瓜多爾",
+  "names": {
+    "en": "Gonet Ecuador",
+    "zh-Hans": "Gonet 厄瓜多尔",
+    "zh-Hant": "Gonet 厄瓜多爾"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "厄瓜多尔的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Mornington Communications",
-  "zh": "Mornington Communications",
-  "zhHant": "Mornington Communications",
+  "names": {
+    "en": "Mornington Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

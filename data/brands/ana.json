@@ -1,7 +1,9 @@
 {
-  "name": "ANA",
-  "zh": "全日空",
-  "zhHant": "全日空",
+  "names": {
+    "en": "ANA",
+    "zh-Hans": "全日空",
+    "zh-Hant": "全日空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

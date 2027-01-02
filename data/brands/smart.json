@@ -1,7 +1,9 @@
 {
-  "name": "smart",
-  "zh": "smart 汽车",
-  "zhHant": "smart 汽車",
+  "names": {
+    "en": "smart",
+    "zh-Hans": "smart 汽车",
+    "zh-Hant": "smart 汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

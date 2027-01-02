@@ -1,7 +1,7 @@
 {
-  "name": "UHD Now",
-  "zh": "UHD Now",
-  "zhHant": "UHD Now",
+  "names": {
+    "en": "UHD Now"
+  },
   "category": "video",
   "type": "streaming",
   "domains": [

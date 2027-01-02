@@ -1,7 +1,7 @@
 {
-  "name": "Caltrain",
-  "zh": "Caltrain",
-  "zhHant": "Caltrain",
+  "names": {
+    "en": "Caltrain"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "旧金山湾区的火车",

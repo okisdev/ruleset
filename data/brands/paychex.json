@@ -1,7 +1,7 @@
 {
-  "name": "Paychex",
-  "zh": "Paychex",
-  "zhHant": "Paychex",
+  "names": {
+    "en": "Paychex"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "发薪",

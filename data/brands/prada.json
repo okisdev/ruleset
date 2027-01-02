@@ -1,7 +1,9 @@
 {
-  "name": "Prada",
-  "zh": "普拉达",
-  "zhHant": "普拉達",
+  "names": {
+    "en": "Prada",
+    "zh-Hans": "普拉达",
+    "zh-Hant": "普拉達"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

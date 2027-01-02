@@ -1,7 +1,7 @@
 {
-  "name": "Apple TV",
-  "zh": "Apple TV",
-  "zhHant": "Apple TV",
+  "names": {
+    "en": "Apple TV"
+  },
   "owner": "apple",
   "category": "video",
   "type": "streaming",

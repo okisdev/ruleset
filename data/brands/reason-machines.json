@@ -1,7 +1,7 @@
 {
-  "name": "Reason Machines",
-  "zh": "Reason Machines",
-  "zhHant": "Reason Machines",
+  "names": {
+    "en": "Reason Machines"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

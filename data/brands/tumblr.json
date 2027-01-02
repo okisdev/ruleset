@@ -1,7 +1,9 @@
 {
-  "name": "Tumblr",
-  "zh": "汤博乐",
-  "zhHant": "湯博樂",
+  "names": {
+    "en": "Tumblr",
+    "zh-Hans": "汤博乐",
+    "zh-Hant": "湯博樂"
+  },
   "category": "social",
   "type": "social",
   "about": "博客",

@@ -1,7 +1,7 @@
 {
-  "name": "Superdrug Mobile",
-  "zh": "Superdrug Mobile",
-  "zhHant": "Superdrug Mobile",
+  "names": {
+    "en": "Superdrug Mobile"
+  },
   "owner": "as-watson",
   "category": "lifestyle",
   "type": "telecom",

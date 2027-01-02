@@ -1,7 +1,9 @@
 {
-  "name": "XuetangX",
-  "zh": "学堂在线",
-  "zhHant": "學堂在線",
+  "names": {
+    "en": "XuetangX",
+    "zh-Hans": "学堂在线",
+    "zh-Hant": "學堂在線"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "在线课程",

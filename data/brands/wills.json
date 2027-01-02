@@ -1,7 +1,9 @@
 {
-  "name": "Will's",
-  "zh": "威尔仕",
-  "zhHant": "威爾仕",
+  "names": {
+    "en": "Will's",
+    "zh-Hans": "威尔仕",
+    "zh-Hant": "威爾仕"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "健身房",

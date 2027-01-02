@@ -1,7 +1,9 @@
 {
-  "name": "Tmall",
-  "zh": "天猫",
-  "zhHant": "天貓",
+  "names": {
+    "en": "Tmall",
+    "zh-Hans": "天猫",
+    "zh-Hant": "天貓"
+  },
   "owner": "alibaba",
   "category": "shopping",
   "type": "online-shopping",

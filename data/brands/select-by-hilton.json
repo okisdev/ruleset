@@ -1,7 +1,7 @@
 {
-  "name": "Select by Hilton",
-  "zh": "Select by Hilton",
-  "zhHant": "Select by Hilton",
+  "names": {
+    "en": "Select by Hilton"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

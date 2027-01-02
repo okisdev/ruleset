@@ -1,7 +1,9 @@
 {
-  "name": "NGA",
-  "zh": "NGA 玩家社区",
-  "zhHant": "NGA 玩家社區",
+  "names": {
+    "en": "NGA",
+    "zh-Hans": "NGA 玩家社区",
+    "zh-Hant": "NGA 玩家社區"
+  },
   "category": "social",
   "type": "social",
   "about": "游戏论坛",

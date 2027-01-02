@@ -1,7 +1,7 @@
 {
-  "name": "Carsome",
-  "zh": "Carsome",
-  "zhHant": "Carsome",
+  "names": {
+    "en": "Carsome"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "东南亚的二手车",

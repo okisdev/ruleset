@@ -1,7 +1,9 @@
 {
-  "name": "Corning",
-  "zh": "康宁",
-  "zhHant": "康寧",
+  "names": {
+    "en": "Corning",
+    "zh-Hans": "康宁",
+    "zh-Hant": "康寧"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "玻璃",

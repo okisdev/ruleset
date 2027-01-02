@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Commercial Bank",
-  "zh": "上海商业银行",
-  "zhHant": "上海商業銀行",
+  "names": {
+    "en": "Shanghai Commercial Bank",
+    "zh-Hans": "上海商业银行",
+    "zh-Hant": "上海商業銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

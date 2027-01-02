@@ -1,7 +1,9 @@
 {
-  "name": "Benjamin Moore",
-  "zh": "本杰明摩尔",
-  "zhHant": "本傑明摩爾",
+  "names": {
+    "en": "Benjamin Moore",
+    "zh-Hans": "本杰明摩尔",
+    "zh-Hant": "本傑明摩爾"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "涂料",

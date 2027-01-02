@@ -1,7 +1,9 @@
 {
-  "name": "TamJai Yunnan Mixian",
-  "zh": "谭仔云南米线",
-  "zhHant": "譚仔雲南米線",
+  "names": {
+    "en": "TamJai Yunnan Mixian",
+    "zh-Hans": "谭仔云南米线",
+    "zh-Hant": "譚仔雲南米線"
+  },
   "owner": "tam-jai-international",
   "category": "lifestyle",
   "type": "restaurant",

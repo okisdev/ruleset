@@ -1,7 +1,7 @@
 {
-  "name": "Interpark",
-  "zh": "Interpark",
-  "zhHant": "Interpark",
+  "names": {
+    "en": "Interpark"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "韩国的演出票",

@@ -1,7 +1,9 @@
 {
-  "name": "Sisyphe",
-  "zh": "西西弗书店",
-  "zhHant": "西西弗書店",
+  "names": {
+    "en": "Sisyphe",
+    "zh-Hans": "西西弗书店",
+    "zh-Hant": "西西弗書店"
+  },
   "category": "shopping",
   "type": "books",
   "about": "书店",

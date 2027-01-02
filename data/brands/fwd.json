@@ -1,7 +1,9 @@
 {
-  "name": "FWD Insurance",
-  "zh": "富卫保险",
-  "zhHant": "富衞保險",
+  "names": {
+    "en": "FWD Insurance",
+    "zh-Hans": "富卫保险",
+    "zh-Hant": "富衞保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "人寿保险",

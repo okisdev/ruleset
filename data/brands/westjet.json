@@ -1,7 +1,9 @@
 {
-  "name": "WestJet",
-  "zh": "西捷航空",
-  "zhHant": "西捷航空",
+  "names": {
+    "en": "WestJet",
+    "zh-Hans": "西捷航空",
+    "zh-Hant": "西捷航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Savanna Fibre Uganda",
-  "zh": "Savanna Fibre 乌干达",
-  "zhHant": "Savanna Fibre 烏干達",
+  "names": {
+    "en": "Savanna Fibre Uganda",
+    "zh-Hans": "Savanna Fibre 乌干达",
+    "zh-Hant": "Savanna Fibre 烏干達"
+  },
   "owner": "savanna-fibre",
   "category": "lifestyle",
   "type": "telecom",

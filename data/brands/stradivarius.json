@@ -1,7 +1,9 @@
 {
-  "name": "Stradivarius",
-  "zh": "斯特拉迪瓦里斯",
-  "zhHant": "斯特拉迪瓦里斯",
+  "names": {
+    "en": "Stradivarius",
+    "zh-Hans": "斯特拉迪瓦里斯",
+    "zh-Hant": "斯特拉迪瓦里斯"
+  },
   "owner": "inditex",
   "category": "shopping",
   "type": "clothing",

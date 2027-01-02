@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Baptist Hospital",
-  "zh": "香港浸信会医院",
-  "zhHant": "香港浸信會醫院",
+  "names": {
+    "en": "Hong Kong Baptist Hospital",
+    "zh-Hans": "香港浸信会医院",
+    "zh-Hant": "香港浸信會醫院"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "香港的私立医院",

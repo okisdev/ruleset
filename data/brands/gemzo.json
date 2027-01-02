@@ -1,7 +1,7 @@
 {
-  "name": "Gemzo",
-  "zh": "Gemzo",
-  "zhHant": "Gemzo",
+  "names": {
+    "en": "Gemzo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴勒斯坦的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Skyworth",
-  "zh": "创维",
-  "zhHant": "創維",
+  "names": {
+    "en": "Skyworth",
+    "zh-Hans": "创维",
+    "zh-Hant": "創維"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "电视",

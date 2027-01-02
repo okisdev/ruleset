@@ -1,7 +1,9 @@
 {
-  "name": "FunTalk",
-  "zh": "乐语通信",
-  "zhHant": "樂語通信",
+  "names": {
+    "en": "FunTalk",
+    "zh-Hans": "乐语通信",
+    "zh-Hant": "樂語通信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的虚拟运营商",

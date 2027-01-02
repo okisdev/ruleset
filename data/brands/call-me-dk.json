@@ -1,7 +1,7 @@
 {
-  "name": "Call me",
-  "zh": "Call me",
-  "zhHant": "Call me",
+  "names": {
+    "en": "Call me"
+  },
   "owner": "norlys",
   "category": "lifestyle",
   "type": "telecom",

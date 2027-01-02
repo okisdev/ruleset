@@ -1,7 +1,7 @@
 {
-  "name": "PPCTV",
-  "zh": "PPCTV",
-  "zhHant": "PPCTV",
+  "names": {
+    "en": "PPCTV"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "柬埔寨的宽带",

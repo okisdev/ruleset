@@ -1,7 +1,7 @@
 {
-  "name": "Yarn",
-  "zh": "Yarn",
-  "zhHant": "Yarn",
+  "names": {
+    "en": "Yarn"
+  },
   "category": "developer",
   "type": "software",
   "about": "软件源",

@@ -1,7 +1,7 @@
 {
-  "name": "Smiggle",
-  "zh": "Smiggle",
-  "zhHant": "Smiggle",
+  "names": {
+    "en": "Smiggle"
+  },
   "category": "shopping",
   "type": "books",
   "about": "儿童文具",

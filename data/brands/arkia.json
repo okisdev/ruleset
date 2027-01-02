@@ -1,7 +1,9 @@
 {
-  "name": "Arkia",
-  "zh": "阿基亚以色列航空",
-  "zhHant": "阿基亞以色列航空",
+  "names": {
+    "en": "Arkia",
+    "zh-Hans": "阿基亚以色列航空",
+    "zh-Hant": "阿基亞以色列航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "以色列的航空公司",

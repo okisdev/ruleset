@@ -1,7 +1,9 @@
 {
-  "name": "Air France",
-  "zh": "法国航空",
-  "zhHant": "法國航空",
+  "names": {
+    "en": "Air France",
+    "zh-Hans": "法国航空",
+    "zh-Hant": "法國航空"
+  },
   "owner": "air-france-klm",
   "category": "lifestyle",
   "type": "airline",

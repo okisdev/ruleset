@@ -1,7 +1,9 @@
 {
-  "name": "wolai",
-  "zh": "我来",
-  "zhHant": "我來",
+  "names": {
+    "en": "wolai",
+    "zh-Hans": "我来",
+    "zh-Hant": "我來"
+  },
   "category": "productivity",
   "type": "software",
   "about": "笔记",

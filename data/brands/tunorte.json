@@ -1,7 +1,7 @@
 {
-  "name": "Norte Comunicaciones",
-  "zh": "Norte Comunicaciones",
-  "zhHant": "Norte Comunicaciones",
+  "names": {
+    "en": "Norte Comunicaciones"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的宽带",

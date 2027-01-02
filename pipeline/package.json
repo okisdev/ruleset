@@ -5,6 +5,7 @@
   "exports": {
     "./tile-archive": "./src/tile-archive.ts",
     "./service-day": "./src/service-day.ts",
+    "./languages": "./src/languages.ts",
     "./transport/*": "./src/transport/*.ts",
     "./schedule": "./src/subjects/schedule.ts",
     "./airframes": "./src/subjects/airframes.ts",

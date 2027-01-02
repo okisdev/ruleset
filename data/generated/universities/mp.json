@@ -1,5 +1,5 @@
 {
-  "02r11y182": {"name":"Adam Smith University","aliases":["Adam Smith University of Liberia","École Supérieure Universitaire Adam Smith"],"place":"Saipan","position":[145.7207,15.2066],"domains":["adamsmith.edu"],"url":"https://www.adamsmith.edu/","established":1991,"links":2},
-  "042zqcx93": {"name":"Northern Marianas College","zh":"北马里亚纳学院","zhHant":"北馬里亞納學院","aliases":["NMC"],"place":"Saipan","position":[145.7545,15.2123],"near":true,"domains":["marianas.edu"],"url":"https://www.marianas.edu/","established":1981,"links":5},
-  "049nq3475": {"name":"Graceland International University","aliases":["GIU"],"place":"Saipan","position":[145.7545,15.2123],"near":true,"domains":["giu-edu.us"],"url":"https://www.giu-edu.us/","established":1973,"links":0}
+  "02r11y182": {"names":{"en":"Adam Smith University"},"aliases":["Adam Smith University of Liberia","École Supérieure Universitaire Adam Smith"],"place":"Saipan","position":[145.7207,15.2066],"domains":["adamsmith.edu"],"url":"https://www.adamsmith.edu/","established":1991,"links":2},
+  "042zqcx93": {"names":{"en":"Northern Marianas College","zh-Hans":"北马里亚纳学院","zh-Hant":"北馬里亞納學院"},"aliases":["NMC"],"place":"Saipan","position":[145.7545,15.2123],"near":true,"domains":["marianas.edu"],"url":"https://www.marianas.edu/","established":1981,"links":5},
+  "049nq3475": {"names":{"en":"Graceland International University"},"aliases":["GIU"],"place":"Saipan","position":[145.7545,15.2123],"near":true,"domains":["giu-edu.us"],"url":"https://www.giu-edu.us/","established":1973,"links":0}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "CanalBox Uganda",
-  "zh": "CanalBox 乌干达",
-  "zhHant": "CanalBox 烏干達",
+  "names": {
+    "en": "CanalBox Uganda",
+    "zh-Hans": "CanalBox 乌干达",
+    "zh-Hant": "CanalBox 烏干達"
+  },
   "owner": "canal-plus",
   "category": "lifestyle",
   "type": "telecom",

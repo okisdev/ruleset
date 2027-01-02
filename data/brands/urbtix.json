@@ -1,7 +1,9 @@
 {
-  "name": "URBTIX",
-  "zh": "城市售票网",
-  "zhHant": "城市售票網",
+  "names": {
+    "en": "URBTIX",
+    "zh-Hans": "城市售票网",
+    "zh-Hant": "城市售票網"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "香港的演出票务",

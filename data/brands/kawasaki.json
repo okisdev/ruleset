@@ -1,7 +1,9 @@
 {
-  "name": "Kawasaki",
-  "zh": "川崎",
-  "zhHant": "川崎",
+  "names": {
+    "en": "Kawasaki",
+    "zh-Hans": "川崎",
+    "zh-Hant": "川崎"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "摩托车",

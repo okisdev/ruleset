@@ -1,7 +1,7 @@
 {
-  "name": "UNDO",
-  "zh": "UNDO",
-  "zhHant": "UNDO",
+  "names": {
+    "en": "UNDO"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "比利时的虚拟运营商",

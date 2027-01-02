@@ -1,7 +1,7 @@
 {
-  "name": "Zendesk",
-  "zh": "Zendesk",
-  "zhHant": "Zendesk",
+  "names": {
+    "en": "Zendesk"
+  },
   "category": "productivity",
   "type": "software",
   "about": "客服",

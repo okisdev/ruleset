@@ -1,7 +1,7 @@
 {
-  "name": "Sim Local",
-  "zh": "Sim Local",
-  "zhHant": "Sim Local",
+  "names": {
+    "en": "Sim Local"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

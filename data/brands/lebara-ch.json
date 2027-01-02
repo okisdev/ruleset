@@ -1,7 +1,9 @@
 {
-  "name": "Lebara Switzerland",
-  "zh": "Lebara 瑞士",
-  "zhHant": "Lebara 瑞士",
+  "names": {
+    "en": "Lebara Switzerland",
+    "zh-Hans": "Lebara 瑞士",
+    "zh-Hant": "Lebara 瑞士"
+  },
   "owner": "sunrise-group",
   "category": "lifestyle",
   "type": "telecom",

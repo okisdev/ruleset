@@ -1,7 +1,7 @@
 {
-  "name": "11st",
-  "zh": "11st",
-  "zhHant": "11st",
+  "names": {
+    "en": "11st"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "韩国的网购",

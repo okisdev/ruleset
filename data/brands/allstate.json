@@ -1,7 +1,9 @@
 {
-  "name": "Allstate",
-  "zh": "好事达",
-  "zhHant": "好事達",
+  "names": {
+    "en": "Allstate",
+    "zh-Hans": "好事达",
+    "zh-Hant": "好事達"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的车险和房屋险",

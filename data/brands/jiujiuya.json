@@ -1,7 +1,9 @@
 {
-  "name": "Jiujiuya",
-  "zh": "久久丫",
-  "zhHant": "久久丫",
+  "names": {
+    "en": "Jiujiuya",
+    "zh-Hans": "久久丫",
+    "zh-Hant": "久久丫"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "卤味",

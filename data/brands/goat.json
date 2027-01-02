@@ -1,7 +1,7 @@
 {
-  "name": "GOAT",
-  "zh": "GOAT",
-  "zhHant": "GOAT",
+  "names": {
+    "en": "GOAT"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的球鞋交易平台",

@@ -1,7 +1,7 @@
 {
-  "name": "Snapchat",
-  "zh": "Snapchat",
-  "zhHant": "Snapchat",
+  "names": {
+    "en": "Snapchat"
+  },
   "category": "social",
   "type": "social",
   "domains": [

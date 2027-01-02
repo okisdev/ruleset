@@ -1,7 +1,9 @@
 {
-  "name": "Dalian Airlines",
-  "zh": "大连航空",
-  "zhHant": "大連航空",
+  "names": {
+    "en": "Dalian Airlines",
+    "zh-Hans": "大连航空",
+    "zh-Hant": "大連航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

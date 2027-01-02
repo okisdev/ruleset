@@ -1,7 +1,9 @@
 {
-  "name": "Lexin",
-  "zh": "分期乐",
-  "zhHant": "分期樂",
+  "names": {
+    "en": "Lexin",
+    "zh-Hans": "分期乐",
+    "zh-Hant": "分期樂"
+  },
   "category": "finance",
   "type": "credit",
   "about": "消费信贷",

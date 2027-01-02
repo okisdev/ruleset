@@ -1,7 +1,7 @@
 {
-  "name": "UQ WiMAX",
-  "zh": "UQ WiMAX",
-  "zhHant": "UQ WiMAX",
+  "names": {
+    "en": "UQ WiMAX"
+  },
   "owner": "kddi",
   "category": "lifestyle",
   "type": "telecom",

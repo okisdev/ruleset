@@ -1,7 +1,7 @@
 {
-  "name": "Resy",
-  "zh": "Resy",
-  "zhHant": "Resy",
+  "names": {
+    "en": "Resy"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "餐厅订位",

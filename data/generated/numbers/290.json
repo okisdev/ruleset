@@ -1,11 +1,11 @@
 {
   "places": [
-    {"name":"Jamestown"},
-    {"name":"St. Helena"},
-    {"name":"Tristan da Cunha"}
+    {"names":{"en":"Jamestown"}},
+    {"names":{"en":"St. Helena"}},
+    {"names":{"en":"Tristan da Cunha"}}
   ],
   "carriers": [
-    {"name":"Sure South Atlantic Ltd"}
+    {"names":{"en":"Sure South Atlantic Ltd"}}
   ],
   "prefixes": {
     "29022": [0,null],

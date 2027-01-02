@@ -1,7 +1,9 @@
 {
-  "name": "Tsui Wah",
-  "zh": "翠华餐厅",
-  "zhHant": "翠華餐廳",
+  "names": {
+    "en": "Tsui Wah",
+    "zh-Hans": "翠华餐厅",
+    "zh-Hant": "翠華餐廳"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "港式茶餐厅",

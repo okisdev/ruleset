@@ -1,7 +1,9 @@
 {
-  "name": "Herborist",
-  "zh": "佰草集",
-  "zhHant": "佰草集",
+  "names": {
+    "en": "Herborist",
+    "zh-Hans": "佰草集",
+    "zh-Hant": "佰草集"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

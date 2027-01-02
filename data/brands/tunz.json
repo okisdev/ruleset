@@ -1,7 +1,7 @@
 {
-  "name": "Tunz",
-  "zh": "Tunz",
-  "zhHant": "Tunz",
+  "names": {
+    "en": "Tunz"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

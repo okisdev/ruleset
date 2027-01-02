@@ -1,7 +1,7 @@
 {
-  "name": "La Colombe",
-  "zh": "La Colombe",
-  "zhHant": "La Colombe",
+  "names": {
+    "en": "La Colombe"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "咖啡",

@@ -1,7 +1,7 @@
 {
-  "name": "Holafly",
-  "zh": "Holafly",
-  "zhHant": "Holafly",
+  "names": {
+    "en": "Holafly"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "旅行 eSIM",

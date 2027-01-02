@@ -1,7 +1,7 @@
 {
-  "name": "Rimatel",
-  "zh": "Rimatel",
-  "zhHant": "Rimatel",
+  "names": {
+    "en": "Rimatel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "毛里塔尼亚的宽带",

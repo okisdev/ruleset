@@ -1,5 +1,5 @@
 {
-  "00h1apf46": {"name":"Centre Hospitalier Universitaire de Yopougon","aliases":["CHU Yopougon"],"place":"Abidjan","position":[-4.0017,5.3544],"near":true,"established":1990,"links":1},
-  "048h7jv87": {"name":"Centre Hospitalier Universitaire de Cocody","aliases":["CHU de Cocody"],"place":"Abidjan","position":[-3.994,5.3445],"established":1970,"links":1},
-  "056221z03": {"name":"University Hospital Medical Center at Treichville","local":"Centre Hospitalier Universitaire de Treichville","aliases":["CHU","CHU de Treichville"],"place":"Abidjan","position":[-4.0017,5.3544],"near":true,"domains":["chu-treichville.com"],"url":"https://www.chu-treichville.com/","established":1938,"links":2}
+  "00h1apf46": {"names":{"en":"Centre Hospitalier Universitaire de Yopougon"},"aliases":["CHU Yopougon"],"place":"Abidjan","position":[-4.0017,5.3544],"near":true,"established":1990,"links":1},
+  "048h7jv87": {"names":{"en":"Centre Hospitalier Universitaire de Cocody"},"aliases":["CHU de Cocody"],"place":"Abidjan","position":[-3.994,5.3445],"established":1970,"links":1},
+  "056221z03": {"names":{"en":"University Hospital Medical Center at Treichville","fr":"Centre Hospitalier Universitaire de Treichville"},"aliases":["CHU","CHU de Treichville"],"place":"Abidjan","position":[-4.0017,5.3544],"near":true,"domains":["chu-treichville.com"],"url":"https://www.chu-treichville.com/","established":1938,"links":2}
 }

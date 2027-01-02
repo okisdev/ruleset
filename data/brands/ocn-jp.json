@@ -1,7 +1,7 @@
 {
-  "name": "OCN",
-  "zh": "OCN",
-  "zhHant": "OCN",
+  "names": {
+    "en": "OCN"
+  },
   "owner": "ntt-docomo",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Tide",
-  "zh": "汰渍",
-  "zhHant": "汰漬",
+  "names": {
+    "en": "Tide",
+    "zh-Hans": "汰渍",
+    "zh-Hant": "汰漬"
+  },
   "owner": "procter-gamble",
   "category": "shopping",
   "type": "household",

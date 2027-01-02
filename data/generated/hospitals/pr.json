@@ -1,9 +1,9 @@
 {
-  "017ysyq31": {"name":"San Juan City Hospital","aliases":["SJCH"],"place":"San Juan","position":[-66.1057,18.4663],"near":true,"domains":["sjmhim.tripod.com"],"url":"https://sjmhim.tripod.com/hospital_files/2.htm","links":0},
-  "01ffvgk12": {"name":"Hospital Metropolitano Dr. Pila","aliases":["Hospital Dr. Pila"],"place":"Ponce","position":[-66.6106,18.0036],"domains":["metropavia.com"],"url":"https://www.metropavia.com/DrPila.cfm","established":1925,"links":2},
-  "02njytm78": {"name":"Auxilio Mutuo Hospital","place":"San Juan","position":[-66.1057,18.4663],"near":true,"domains":["auxiliomutuo.com"],"url":"https://www.auxiliomutuo.com/en","established":1883,"links":0},
-  "043d2wd47": {"name":"Hospital Oncológico Andrés Grillasca","aliases":["HOAG","Hospital Oncológico"],"place":"Ponce","position":[-66.5925,18.0322],"domains":["hoagp.org"],"url":"https://hoagp.org/","established":1946,"links":2},
-  "057m7sf25": {"name":"Doctors' Center Hospital","place":"Manatí","position":[-66.4921,18.4275],"near":true,"domains":["tuhospitalfamiliar.com"],"url":"https://www.tuhospitalfamiliar.com/","established":1959,"links":0},
-  "05908st72": {"name":"Hospital Damas","aliases":["Santo Asilo de Damas"],"place":"Ponce","position":[-66.6178,17.9971],"domains":["hospitaldamas.com"],"url":"https://www.hospitaldamas.com/","established":1863,"links":2},
-  "05jygpn52": {"name":"Hospital Episcopal San Lucas","aliases":["Hospital San Lucas"],"place":"Ponce","position":[-66.594,18.0307],"domains":["sanlucaspr.org"],"url":"https://www.sanlucaspr.org/","established":1907,"links":2}
+  "017ysyq31": {"names":{"en":"San Juan City Hospital"},"aliases":["SJCH"],"place":"San Juan","position":[-66.1057,18.4663],"near":true,"domains":["sjmhim.tripod.com"],"url":"https://sjmhim.tripod.com/hospital_files/2.htm","links":0},
+  "01ffvgk12": {"names":{"en":"Hospital Metropolitano Dr. Pila"},"aliases":["Hospital Dr. Pila"],"place":"Ponce","position":[-66.6106,18.0036],"domains":["metropavia.com"],"url":"https://www.metropavia.com/DrPila.cfm","established":1925,"links":2},
+  "02njytm78": {"names":{"en":"Auxilio Mutuo Hospital"},"place":"San Juan","position":[-66.1057,18.4663],"near":true,"domains":["auxiliomutuo.com"],"url":"https://www.auxiliomutuo.com/en","established":1883,"links":0},
+  "043d2wd47": {"names":{"en":"Hospital Oncológico Andrés Grillasca"},"aliases":["HOAG","Hospital Oncológico"],"place":"Ponce","position":[-66.5925,18.0322],"domains":["hoagp.org"],"url":"https://hoagp.org/","established":1946,"links":2},
+  "057m7sf25": {"names":{"en":"Doctors' Center Hospital"},"place":"Manatí","position":[-66.4921,18.4275],"near":true,"domains":["tuhospitalfamiliar.com"],"url":"https://www.tuhospitalfamiliar.com/","established":1959,"links":0},
+  "05908st72": {"names":{"en":"Hospital Damas"},"aliases":["Santo Asilo de Damas"],"place":"Ponce","position":[-66.6178,17.9971],"domains":["hospitaldamas.com"],"url":"https://www.hospitaldamas.com/","established":1863,"links":2},
+  "05jygpn52": {"names":{"en":"Hospital Episcopal San Lucas"},"aliases":["Hospital San Lucas"],"place":"Ponce","position":[-66.594,18.0307],"domains":["sanlucaspr.org"],"url":"https://www.sanlucaspr.org/","established":1907,"links":2}
 }

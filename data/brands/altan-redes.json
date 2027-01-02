@@ -1,7 +1,7 @@
 {
-  "name": "Altán Redes",
-  "zh": "Altán Redes",
-  "zhHant": "Altán Redes",
+  "names": {
+    "en": "Altán Redes"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的运营商",

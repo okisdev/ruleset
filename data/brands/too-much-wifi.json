@@ -1,7 +1,7 @@
 {
-  "name": "TooMuchWifi",
-  "zh": "TooMuchWifi",
-  "zhHant": "TooMuchWifi",
+  "names": {
+    "en": "TooMuchWifi"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

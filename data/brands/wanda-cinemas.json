@@ -1,7 +1,9 @@
 {
-  "name": "Wanda Cinemas",
-  "zh": "万达影城",
-  "zhHant": "萬達影城",
+  "names": {
+    "en": "Wanda Cinemas",
+    "zh-Hans": "万达影城",
+    "zh-Hant": "萬達影城"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "影院",

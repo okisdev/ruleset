@@ -1,6 +1,6 @@
 {
-  "bitola": {"name":"Bitola","zh":"比托拉","zhHant":"比托拉","subdivision":"04","position":[21.3395,41.0391],"timezone":"Europe/Skopje","population":87000,"wikidata":"Q157246"},
-  "ohrid": {"name":"Ohrid","zh":"奥赫里德","zhHant":"奧赫里德","subdivision":"58","position":[20.8019,41.1169],"timezone":"Europe/Skopje","wikidata":"Q1223508"},
-  "skopje": {"name":"Skopje","zh":"斯科普里","zhHant":"斯科普里","subdivision":"79","position":[21.4335,42],"timezone":"Europe/Skopje","population":490000,"wikidata":"Q384"},
-  "tetovo": {"name":"Tetovo","zh":"泰托沃","zhHant":"泰托沃","subdivision":"76","position":[20.9701,42.0092],"timezone":"Europe/Skopje","population":120000,"wikidata":"Q157024"}
+  "bitola": {"names":{"en":"Bitola","zh-Hans":"比托拉","zh-Hant":"比托拉"},"subdivision":"04","position":[21.3395,41.0391],"timezone":"Europe/Skopje","population":87000,"wikidata":"Q157246"},
+  "ohrid": {"names":{"en":"Ohrid","zh-Hans":"奥赫里德","zh-Hant":"奧赫里德"},"subdivision":"58","position":[20.8019,41.1169],"timezone":"Europe/Skopje","wikidata":"Q1223508"},
+  "skopje": {"names":{"en":"Skopje","zh-Hans":"斯科普里","zh-Hant":"斯科普里"},"subdivision":"79","position":[21.4335,42],"timezone":"Europe/Skopje","population":490000,"wikidata":"Q384"},
+  "tetovo": {"names":{"en":"Tetovo","zh-Hans":"泰托沃","zh-Hant":"泰托沃"},"subdivision":"76","position":[20.9701,42.0092],"timezone":"Europe/Skopje","population":120000,"wikidata":"Q157024"}
 }

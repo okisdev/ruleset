@@ -1,7 +1,7 @@
 {
-  "name": "Cintex Wireless",
-  "zh": "Cintex Wireless",
-  "zhHant": "Cintex Wireless",
+  "names": {
+    "en": "Cintex Wireless"
+  },
   "owner": "hth-communications",
   "category": "lifestyle",
   "type": "telecom",

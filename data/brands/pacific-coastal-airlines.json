@@ -1,7 +1,7 @@
 {
-  "name": "Pacific Coastal Airlines",
-  "zh": "Pacific Coastal Airlines",
-  "zhHant": "Pacific Coastal Airlines",
+  "names": {
+    "en": "Pacific Coastal Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

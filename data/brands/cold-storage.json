@@ -1,7 +1,7 @@
 {
-  "name": "Cold Storage",
-  "zh": "Cold Storage",
-  "zhHant": "Cold Storage",
+  "names": {
+    "en": "Cold Storage"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "新加坡和马来西亚的超市",

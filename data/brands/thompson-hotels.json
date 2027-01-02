@@ -1,7 +1,9 @@
 {
-  "name": "Thompson Hotels",
-  "zh": "汤普森酒店",
-  "zhHant": "湯普森酒店",
+  "names": {
+    "en": "Thompson Hotels",
+    "zh-Hans": "汤普森酒店",
+    "zh-Hant": "湯普森酒店"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

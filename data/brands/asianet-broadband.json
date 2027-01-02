@@ -1,7 +1,7 @@
 {
-  "name": "Asianet Broadband",
-  "zh": "Asianet Broadband",
-  "zhHant": "Asianet Broadband",
+  "names": {
+    "en": "Asianet Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

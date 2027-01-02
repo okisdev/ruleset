@@ -1,7 +1,9 @@
 {
-  "name": "Samsung",
-  "zh": "三星",
-  "zhHant": "三星",
+  "names": {
+    "en": "Samsung",
+    "zh-Hans": "三星",
+    "zh-Hant": "三星"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "手机和家电",

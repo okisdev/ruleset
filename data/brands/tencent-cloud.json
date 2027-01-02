@@ -1,7 +1,9 @@
 {
-  "name": "Tencent Cloud",
-  "zh": "腾讯云",
-  "zhHant": "騰訊雲",
+  "names": {
+    "en": "Tencent Cloud",
+    "zh-Hans": "腾讯云",
+    "zh-Hant": "騰訊雲"
+  },
   "owner": "tencent",
   "category": "cloud",
   "type": "software",

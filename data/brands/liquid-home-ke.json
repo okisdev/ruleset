@@ -1,7 +1,9 @@
 {
-  "name": "Liquid Home Kenya",
-  "zh": "Liquid Home 肯尼亚",
-  "zhHant": "Liquid Home 肯尼亞",
+  "names": {
+    "en": "Liquid Home Kenya",
+    "zh-Hans": "Liquid Home 肯尼亚",
+    "zh-Hant": "Liquid Home 肯尼亞"
+  },
   "owner": "cassava-technologies",
   "category": "lifestyle",
   "type": "telecom",

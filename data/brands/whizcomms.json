@@ -1,7 +1,7 @@
 {
-  "name": "WhizComms",
-  "zh": "WhizComms",
-  "zhHant": "WhizComms",
+  "names": {
+    "en": "WhizComms"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新加坡的宽带",

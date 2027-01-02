@@ -1,7 +1,9 @@
 {
-  "name": "Mubu",
-  "zh": "幕布",
-  "zhHant": "幕布",
+  "names": {
+    "en": "Mubu",
+    "zh-Hans": "幕布",
+    "zh-Hant": "幕布"
+  },
   "category": "productivity",
   "type": "software",
   "about": "大纲笔记",

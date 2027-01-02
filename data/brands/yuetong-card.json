@@ -1,7 +1,9 @@
 {
-  "name": "Yuetong Card",
-  "zh": "粤通卡",
-  "zhHant": "粵通卡",
+  "names": {
+    "en": "Yuetong Card",
+    "zh-Hans": "粤通卡",
+    "zh-Hant": "粵通卡"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "广东的 ETC 通行卡",

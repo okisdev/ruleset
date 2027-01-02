@@ -1,7 +1,7 @@
 {
-  "name": "HUMO",
-  "zh": "HUMO",
-  "zhHant": "HUMO",
+  "names": {
+    "en": "HUMO"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

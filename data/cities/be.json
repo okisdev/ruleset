@@ -1,13 +1,13 @@
 {
-  "antwerp": {"name":"Antwerp","zh":"安特卫普","zhHant":"安特衞普","subdivision":"VAN","position":[4.4131,51.2223],"timezone":"Europe/Brussels","population":920000,"wikidata":"Q12892"},
-  "arlon": {"name":"Arlon","zh":"阿尔隆","zhHant":"阿爾隆","subdivision":"WLX","position":[5.8167,49.6833],"timezone":"Europe/Brussels","population":26000,"wikidata":"Q675960"},
-  "brugge": {"name":"Brugge","zh":"布鲁日","zhHant":"布魯日","subdivision":"VWV","position":[3.23,51.2204],"timezone":"Europe/Brussels","population":150000,"wikidata":"Q12994"},
-  "brussels": {"name":"Brussels","zh":"布鲁塞尔","zhHant":"布魯塞爾","subdivision":"BRU","position":[4.3314,50.8353],"timezone":"Europe/Brussels","population":1700000,"wikidata":"Q239"},
-  "charleroi": {"name":"Charleroi","zh":"沙勒罗瓦","zhHant":"夏勒哇","subdivision":"WHT","position":[4.45,50.4204],"timezone":"Europe/Brussels","population":350000,"wikidata":"Q81046"},
-  "gent": {"name":"Gent","zh":"根特","zhHant":"根特","subdivision":"VOV","position":[3.7,51.03],"timezone":"Europe/Brussels","population":440000,"wikidata":"Q1296"},
-  "hasselt": {"name":"Hasselt","zh":"哈瑟尔特","zhHant":"哈瑟爾特","subdivision":"VLI","position":[5.484,50.964],"timezone":"Europe/Brussels","population":69000,"wikidata":"Q58780"},
-  "liege": {"name":"Liege","zh":"列日","zhHant":"列日","subdivision":"WLG","position":[5.58,50.63],"timezone":"Europe/Brussels","population":750000,"wikidata":"Q3992"},
-  "mons": {"name":"Mons","zh":"蒙斯","zhHant":"芒斯","subdivision":"WHT","position":[3.939,50.446],"timezone":"Europe/Brussels","population":91000,"wikidata":"Q83407"},
-  "namur": {"name":"Namur","zh":"那慕尔","zhHant":"那慕爾","subdivision":"WNA","position":[4.87,50.4704],"timezone":"Europe/Brussels","population":110000,"wikidata":"Q134121"},
-  "oostende": {"name":"Oostende","zh":"奥斯坦德","zhHant":"奧斯坦德","subdivision":"VWV","position":[2.9259,51.2141],"timezone":"Europe/Brussels","wikidata":"Q21766156"}
+  "antwerp": {"names":{"en":"Antwerp","zh-Hans":"安特卫普","zh-Hant":"安特衞普"},"subdivision":"VAN","position":[4.4131,51.2223],"timezone":"Europe/Brussels","population":920000,"wikidata":"Q12892"},
+  "arlon": {"names":{"en":"Arlon","zh-Hans":"阿尔隆","zh-Hant":"阿爾隆"},"subdivision":"WLX","position":[5.8167,49.6833],"timezone":"Europe/Brussels","population":26000,"wikidata":"Q675960"},
+  "brugge": {"names":{"en":"Brugge","zh-Hans":"布鲁日","zh-Hant":"布魯日"},"subdivision":"VWV","position":[3.23,51.2204],"timezone":"Europe/Brussels","population":150000,"wikidata":"Q12994"},
+  "brussels": {"names":{"en":"Brussels","zh-Hans":"布鲁塞尔","zh-Hant":"布魯塞爾"},"subdivision":"BRU","position":[4.3314,50.8353],"timezone":"Europe/Brussels","population":1700000,"wikidata":"Q239"},
+  "charleroi": {"names":{"en":"Charleroi","zh-Hans":"沙勒罗瓦","zh-Hant":"夏勒哇"},"subdivision":"WHT","position":[4.45,50.4204],"timezone":"Europe/Brussels","population":350000,"wikidata":"Q81046"},
+  "gent": {"names":{"en":"Gent","zh-Hans":"根特","zh-Hant":"根特"},"subdivision":"VOV","position":[3.7,51.03],"timezone":"Europe/Brussels","population":440000,"wikidata":"Q1296"},
+  "hasselt": {"names":{"en":"Hasselt","zh-Hans":"哈瑟尔特","zh-Hant":"哈瑟爾特"},"subdivision":"VLI","position":[5.484,50.964],"timezone":"Europe/Brussels","population":69000,"wikidata":"Q58780"},
+  "liege": {"names":{"en":"Liege","zh-Hans":"列日","zh-Hant":"列日"},"subdivision":"WLG","position":[5.58,50.63],"timezone":"Europe/Brussels","population":750000,"wikidata":"Q3992"},
+  "mons": {"names":{"en":"Mons","zh-Hans":"蒙斯","zh-Hant":"芒斯"},"subdivision":"WHT","position":[3.939,50.446],"timezone":"Europe/Brussels","population":91000,"wikidata":"Q83407"},
+  "namur": {"names":{"en":"Namur","zh-Hans":"那慕尔","zh-Hant":"那慕爾"},"subdivision":"WNA","position":[4.87,50.4704],"timezone":"Europe/Brussels","population":110000,"wikidata":"Q134121"},
+  "oostende": {"names":{"en":"Oostende","zh-Hans":"奥斯坦德","zh-Hant":"奧斯坦德"},"subdivision":"VWV","position":[2.9259,51.2141],"timezone":"Europe/Brussels","wikidata":"Q21766156"}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Aeroflot",
-  "zh": "俄罗斯航空",
-  "zhHant": "俄羅斯航空",
+  "names": {
+    "en": "Aeroflot",
+    "zh-Hans": "俄罗斯航空",
+    "zh-Hant": "俄羅斯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

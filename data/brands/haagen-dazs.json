@@ -1,7 +1,9 @@
 {
-  "name": "Häagen-Dazs",
-  "zh": "哈根达斯",
-  "zhHant": "哈根達斯",
+  "names": {
+    "en": "Häagen-Dazs",
+    "zh-Hans": "哈根达斯",
+    "zh-Hant": "哈根達斯"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "冰淇淋",

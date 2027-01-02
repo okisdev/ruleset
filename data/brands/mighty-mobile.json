@@ -1,7 +1,7 @@
 {
-  "name": "Mighty Mobile",
-  "zh": "Mighty Mobile",
-  "zhHant": "Mighty Mobile",
+  "names": {
+    "en": "Mighty Mobile"
+  },
   "owner": "kogan",
   "category": "lifestyle",
   "type": "telecom",

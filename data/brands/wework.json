@@ -1,7 +1,7 @@
 {
-  "name": "WeWork",
-  "zh": "WeWork",
-  "zhHant": "WeWork",
+  "names": {
+    "en": "WeWork"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "共享办公",

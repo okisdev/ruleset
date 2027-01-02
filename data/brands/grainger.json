@@ -1,7 +1,9 @@
 {
-  "name": "Grainger",
-  "zh": "固安捷",
-  "zhHant": "固安捷",
+  "names": {
+    "en": "Grainger",
+    "zh-Hans": "固安捷",
+    "zh-Hant": "固安捷"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "工业品",

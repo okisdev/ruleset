@@ -1,7 +1,7 @@
 {
-  "name": "Interphone",
-  "zh": "Interphone",
-  "zhHant": "Interphone",
+  "names": {
+    "en": "Interphone"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的宽带",

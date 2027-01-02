@@ -1,7 +1,9 @@
 {
-  "name": "Kogan Mobile Australia",
-  "zh": "Kogan Mobile 澳大利亚",
-  "zhHant": "Kogan Mobile 澳洲",
+  "names": {
+    "en": "Kogan Mobile Australia",
+    "zh-Hans": "Kogan Mobile 澳大利亚",
+    "zh-Hant": "Kogan Mobile 澳洲"
+  },
   "owner": "kogan",
   "category": "lifestyle",
   "type": "telecom",

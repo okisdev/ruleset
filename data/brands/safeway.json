@@ -1,7 +1,9 @@
 {
-  "name": "Safeway",
-  "zh": "西夫韦",
-  "zhHant": "西夫韋",
+  "names": {
+    "en": "Safeway",
+    "zh-Hans": "西夫韦",
+    "zh-Hant": "西夫韋"
+  },
   "owner": "albertsons",
   "category": "shopping",
   "type": "supermarket",

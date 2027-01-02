@@ -1,7 +1,9 @@
 {
-  "name": "TUI fly Belgium",
-  "zh": "TUI fly 比利时",
-  "zhHant": "TUI fly 比利時",
+  "names": {
+    "en": "TUI fly Belgium",
+    "zh-Hans": "TUI fly 比利时",
+    "zh-Hant": "TUI fly 比利時"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "比利时的航空公司",

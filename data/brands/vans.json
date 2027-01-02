@@ -1,7 +1,9 @@
 {
-  "name": "Vans",
-  "zh": "范斯",
-  "zhHant": "范斯",
+  "names": {
+    "en": "Vans",
+    "zh-Hans": "范斯",
+    "zh-Hant": "范斯"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "板鞋",

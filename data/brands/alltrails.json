@@ -1,7 +1,7 @@
 {
-  "name": "AllTrails",
-  "zh": "AllTrails",
-  "zhHant": "AllTrails",
+  "names": {
+    "en": "AllTrails"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "徒步路线",

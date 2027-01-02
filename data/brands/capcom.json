@@ -1,7 +1,9 @@
 {
-  "name": "Capcom",
-  "zh": "卡普空",
-  "zhHant": "卡普空",
+  "names": {
+    "en": "Capcom",
+    "zh-Hans": "卡普空",
+    "zh-Hant": "卡普空"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "怪物猎人",

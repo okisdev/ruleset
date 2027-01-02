@@ -1,7 +1,7 @@
 {
-  "name": "ICOCA",
-  "zh": "ICOCA",
-  "zhHant": "ICOCA",
+  "names": {
+    "en": "ICOCA"
+  },
   "category": "finance",
   "type": "public-transport",
   "about": "日本的交通卡",

@@ -1,7 +1,7 @@
 {
-  "name": "Daallo Airlines",
-  "zh": "Daallo Airlines",
-  "zhHant": "Daallo Airlines",
+  "names": {
+    "en": "Daallo Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "吉布提的航空公司",

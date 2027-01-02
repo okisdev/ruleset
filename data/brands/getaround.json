@@ -1,7 +1,7 @@
 {
-  "name": "Getaround",
-  "zh": "Getaround",
-  "zhHant": "Getaround",
+  "names": {
+    "en": "Getaround"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "共享租车",

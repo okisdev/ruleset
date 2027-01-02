@@ -1,7 +1,9 @@
 {
-  "name": "Kintetsu",
-  "zh": "近铁",
-  "zhHant": "近鐵",
+  "names": {
+    "en": "Kintetsu",
+    "zh-Hans": "近铁",
+    "zh-Hant": "近鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

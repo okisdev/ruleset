@@ -1,7 +1,9 @@
 {
-  "name": "Yixintang",
-  "zh": "一心堂",
-  "zhHant": "一心堂",
+  "names": {
+    "en": "Yixintang",
+    "zh-Hans": "一心堂",
+    "zh-Hant": "一心堂"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "连锁药店",

@@ -1,7 +1,9 @@
 {
-  "name": "Save the Children",
-  "zh": "救助儿童会",
-  "zhHant": "救助兒童會",
+  "names": {
+    "en": "Save the Children",
+    "zh-Hans": "救助儿童会",
+    "zh-Hant": "救助兒童會"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "儿童",

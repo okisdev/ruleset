@@ -1,3 +1,3 @@
 {
-  "macau-international-airport": {"iata":"MFM","icao":"VMMC","type":"large","name":"Macau International Airport","zh":"澳门国际机场","zhHant":"澳門國際機場","city":"mo-macau","timezone":"Asia/Macau","position":[113.592,22.1496],"brand":"macau-airport"}
+  "macau-international-airport": {"iata":"MFM","icao":"VMMC","type":"large","names":{"en":"Macau International Airport","zh-Hans":"澳门国际机场","zh-Hant":"澳門國際機場"},"city":"mo-macau","timezone":"Asia/Macau","position":[113.592,22.1496],"brand":"macau-airport"}
 }

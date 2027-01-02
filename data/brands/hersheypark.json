@@ -1,7 +1,7 @@
 {
-  "name": "Hersheypark",
-  "zh": "Hersheypark",
-  "zhHant": "Hersheypark",
+  "names": {
+    "en": "Hersheypark"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "美国的乐园",

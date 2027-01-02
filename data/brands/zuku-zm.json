@@ -1,7 +1,9 @@
 {
-  "name": "Zuku Zambia",
-  "zh": "Zuku 赞比亚",
-  "zhHant": "Zuku 贊比亞",
+  "names": {
+    "en": "Zuku Zambia",
+    "zh-Hans": "Zuku 赞比亚",
+    "zh-Hant": "Zuku 贊比亞"
+  },
   "owner": "wananchi-group",
   "category": "lifestyle",
   "type": "telecom",

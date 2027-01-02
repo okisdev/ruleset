@@ -1,7 +1,7 @@
 {
-  "name": "komoot",
-  "zh": "komoot",
-  "zhHant": "komoot",
+  "names": {
+    "en": "komoot"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "徒步路线",

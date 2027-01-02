@@ -1,7 +1,9 @@
 {
-  "name": "Circle K",
-  "zh": "OK便利店",
-  "zhHant": "OK便利店",
+  "names": {
+    "en": "Circle K",
+    "zh-Hans": "OK便利店",
+    "zh-Hant": "OK便利店"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "连锁便利店",

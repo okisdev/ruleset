@@ -1,7 +1,7 @@
 {
-  "name": "ASOM-Net",
-  "zh": "ASOM-Net",
-  "zhHant": "ASOM-Net",
+  "names": {
+    "en": "ASOM-Net"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

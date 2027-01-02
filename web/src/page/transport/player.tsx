@@ -1,3 +1,4 @@
+import { textIn, titleOf } from 'atlas-pipeline/languages';
 import { IconButton } from '@mokiea/react/button';
 import { XIcon } from '@mokiea/react/icon';
 import type { Viewport } from 'atlas-pipeline/formats';
@@ -138,7 +139,7 @@ const positionsOf = (net: Net, { calls }: Pattern) => calls.map((id) => net.plac
 
 /** One trip on its track, without the parts that no source has. */
 function OneTrip({ view, found, display, onClose }: Props & PlayerProps & { found: FoundTrip; onClose: () => void }) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const { net, sections, line, day } = view;
   const { book, trip, pattern } = found;
   const times = useMemo(() => book.times(trip), [book, trip]);
@@ -175,7 +176,7 @@ function OneTrip({ view, found, display, onClose }: Props & PlayerProps & { foun
       caption={
         <span>
           {status}
-          {next && ` · ${l.nextStop} ${net.place(next)?.[field]} ${clock(times[2 * sample.index + 2])}`}
+          {next && ` · ${l.nextStop} ${titleOf(net.place(next), tag)} ${clock(times[2 * sample.index + 2])}`}
         </span>
       }
     >
@@ -242,7 +243,7 @@ const gridOf = (viewport: Viewport) =>
 
 /** Every train that the timetable has on the way in the part of the map that is shown. */
 function AllTrips({ view, viewport, display, onClose }: Props & PlayerProps & { onClose: () => void }) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const { net, day, at, mode, picks, today, clock: now } = view;
   const [kind, choose] = useState('');
   const [waiting, wait] = useState(false);
@@ -330,9 +331,9 @@ function AllTrips({ view, viewport, display, onClose }: Props & PlayerProps & { 
   const kinds = useMemo(() => {
     const names = new Map<string, string>();
     for (const { table } of kept?.books ?? [])
-      for (const [, , , , , , key] of table.trips) if (key) names.set(key, table.kinds?.[key]?.[field] ?? key);
+      for (const [, , , , , , key] of table.trips) if (key) names.set(key, textIn(table.kinds?.[key], tag) ?? key);
     return [...names].sort(([a], [b]) => a.localeCompare(b, 'en'));
-  }, [kept, field]);
+  }, [kept, tag]);
   return (
     <Controls
       player={player}

@@ -1,4 +1,4 @@
 {
-  "02z79er63": {"name":"National University Hospital","local":"المستشفى الوطني الجامعي بدمشق","aliases":["Al Assad University Hospital","مستشفى الأسد الجامعي"],"place":"Damascus","position":[36.2696,33.5057],"domains":["nuhd.edu.sy"],"url":"https://www.nuhd.edu.sy","established":1988,"links":6},
-  "042rbpa77": {"name":"Damascus Hospital","local":"مستشفى دمشق","aliases":["Al Mujtahid Hospital"],"place":"Damascus","position":[36.296,33.5004],"domains":["damascushospital.org.sy"],"url":"https://www.damascushospital.org.sy/","established":1947,"links":3}
+  "02z79er63": {"names":{"en":"National University Hospital","ar":"المستشفى الوطني الجامعي بدمشق"},"aliases":["Al Assad University Hospital","مستشفى الأسد الجامعي"],"place":"Damascus","position":[36.2696,33.5057],"domains":["nuhd.edu.sy"],"url":"https://www.nuhd.edu.sy","established":1988,"links":6},
+  "042rbpa77": {"names":{"en":"Damascus Hospital","ar":"مستشفى دمشق"},"aliases":["Al Mujtahid Hospital"],"place":"Damascus","position":[36.296,33.5004],"domains":["damascushospital.org.sy"],"url":"https://www.damascushospital.org.sy/","established":1947,"links":3}
 }

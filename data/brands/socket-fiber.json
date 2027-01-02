@@ -1,7 +1,7 @@
 {
-  "name": "Socket Fiber",
-  "zh": "Socket Fiber",
-  "zhHant": "Socket Fiber",
+  "names": {
+    "en": "Socket Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

@@ -1,4 +1,4 @@
 {
-  "futuna-island": {"name":"Futuna Island","zh":"富图纳岛","zhHant":"富圖納島","subdivision":"SG","position":[-178.14,-14.2775],"timezone":"Pacific/Wallis","wikidata":"Q664321"},
-  "wallis-island": {"name":"Wallis Island","zh":"瓦利斯岛","zhHant":"瓦利斯島","position":[-176.2,-13.3],"timezone":"Pacific/Wallis","wikidata":"Q489003"}
+  "futuna-island": {"names":{"en":"Futuna Island","zh-Hans":"富图纳岛","zh-Hant":"富圖納島"},"subdivision":"SG","position":[-178.14,-14.2775],"timezone":"Pacific/Wallis","wikidata":"Q664321"},
+  "wallis-island": {"names":{"en":"Wallis Island","zh-Hans":"瓦利斯岛","zh-Hant":"瓦利斯島"},"position":[-176.2,-13.3],"timezone":"Pacific/Wallis","wikidata":"Q489003"}
 }

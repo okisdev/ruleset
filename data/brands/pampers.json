@@ -1,7 +1,9 @@
 {
-  "name": "Pampers",
-  "zh": "帮宝适",
-  "zhHant": "幫寶適",
+  "names": {
+    "en": "Pampers",
+    "zh-Hans": "帮宝适",
+    "zh-Hant": "幫寶適"
+  },
   "owner": "procter-gamble",
   "category": "shopping",
   "type": "baby",

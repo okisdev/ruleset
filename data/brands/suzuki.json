@@ -1,7 +1,9 @@
 {
-  "name": "Suzuki",
-  "zh": "铃木",
-  "zhHant": "鈴木",
+  "names": {
+    "en": "Suzuki",
+    "zh-Hans": "铃木",
+    "zh-Hant": "鈴木"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

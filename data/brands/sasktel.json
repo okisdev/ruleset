@@ -1,7 +1,7 @@
 {
-  "name": "SaskTel",
-  "zh": "SaskTel",
-  "zhHant": "SaskTel",
+  "names": {
+    "en": "SaskTel"
+  },
   "owner": "sasktel",
   "category": "lifestyle",
   "type": "telecom",

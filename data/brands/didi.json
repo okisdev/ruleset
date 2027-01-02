@@ -1,7 +1,9 @@
 {
-  "name": "DiDi",
-  "zh": "滴滴出行",
-  "zhHant": "滴滴出行",
+  "names": {
+    "en": "DiDi",
+    "zh-Hans": "滴滴出行",
+    "zh-Hant": "滴滴出行"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "网约车",

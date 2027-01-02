@@ -1,7 +1,7 @@
 {
-  "name": "Sibirskiy Medved",
-  "zh": "Sibirskiy Medved",
-  "zhHant": "Sibirskiy Medved",
+  "names": {
+    "en": "Sibirskiy Medved"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

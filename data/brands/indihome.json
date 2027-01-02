@@ -1,7 +1,7 @@
 {
-  "name": "IndiHome",
-  "zh": "IndiHome",
-  "zhHant": "IndiHome",
+  "names": {
+    "en": "IndiHome"
+  },
   "owner": "telkom-indonesia",
   "category": "lifestyle",
   "type": "telecom",

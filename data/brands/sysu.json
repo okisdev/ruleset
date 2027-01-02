@@ -1,7 +1,9 @@
 {
-  "name": "Sun Yat-sen University",
-  "zh": "中山大学",
-  "zhHant": "中山大學",
+  "names": {
+    "en": "Sun Yat-sen University",
+    "zh-Hans": "中山大学",
+    "zh-Hant": "中山大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

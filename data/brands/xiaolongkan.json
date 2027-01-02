@@ -1,7 +1,9 @@
 {
-  "name": "Xiaolongkan",
-  "zh": "小龙坎",
-  "zhHant": "小龍坎",
+  "names": {
+    "en": "Xiaolongkan",
+    "zh-Hans": "小龙坎",
+    "zh-Hant": "小龍坎"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "火锅",

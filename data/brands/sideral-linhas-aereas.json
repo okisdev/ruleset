@@ -1,7 +1,7 @@
 {
-  "name": "Sideral Linhas Aéreas",
-  "zh": "Sideral Linhas Aéreas",
-  "zhHant": "Sideral Linhas Aéreas",
+  "names": {
+    "en": "Sideral Linhas Aéreas"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴西的航空公司",

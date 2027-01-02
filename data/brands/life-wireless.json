@@ -1,7 +1,7 @@
 {
-  "name": "Life Wireless",
-  "zh": "Life Wireless",
-  "zhHant": "Life Wireless",
+  "names": {
+    "en": "Life Wireless"
+  },
   "owner": "telrite",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Trade Republic",
-  "zh": "Trade Republic",
-  "zhHant": "Trade Republic",
+  "names": {
+    "en": "Trade Republic"
+  },
   "category": "finance",
   "type": "broker",
   "about": "德国的券商",

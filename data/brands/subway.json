@@ -1,7 +1,9 @@
 {
-  "name": "Subway",
-  "zh": "赛百味",
-  "zhHant": "賽百味",
+  "names": {
+    "en": "Subway",
+    "zh-Hans": "赛百味",
+    "zh-Hant": "賽百味"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "三明治",

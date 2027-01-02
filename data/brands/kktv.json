@@ -1,7 +1,7 @@
 {
-  "name": "KKTV",
-  "zh": "KKTV",
-  "zhHant": "KKTV",
+  "names": {
+    "en": "KKTV"
+  },
   "category": "video",
   "type": "streaming",
   "about": "台湾的影视会员",

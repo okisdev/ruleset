@@ -1,7 +1,9 @@
 {
-  "name": "Tele2 Kazakhstan",
-  "zh": "Tele2 哈萨克斯坦",
-  "zhHant": "Tele2 哈薩克",
+  "names": {
+    "en": "Tele2 Kazakhstan",
+    "zh-Hans": "Tele2 哈萨克斯坦",
+    "zh-Hant": "Tele2 哈薩克"
+  },
   "owner": "power-international-holding",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Konami",
-  "zh": "科乐美",
-  "zhHant": "科樂美",
+  "names": {
+    "en": "Konami",
+    "zh-Hans": "科乐美",
+    "zh-Hant": "科樂美"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏",

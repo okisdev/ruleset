@@ -1,7 +1,7 @@
 {
-  "name": "toob",
-  "zh": "toob",
-  "zhHant": "toob",
+  "names": {
+    "en": "toob"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Oysho",
-  "zh": "奥依修",
-  "zhHant": "奧依修",
+  "names": {
+    "en": "Oysho",
+    "zh-Hans": "奥依修",
+    "zh-Hant": "奧依修"
+  },
   "owner": "inditex",
   "category": "shopping",
   "type": "clothing",

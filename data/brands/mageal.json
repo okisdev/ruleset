@@ -1,7 +1,7 @@
 {
-  "name": "Mageal",
-  "zh": "Mageal",
-  "zhHant": "Mageal",
+  "names": {
+    "en": "Mageal"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

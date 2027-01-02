@@ -1,7 +1,9 @@
 {
-  "name": "Panasonic",
-  "zh": "松下",
-  "zhHant": "樂聲",
+  "names": {
+    "en": "Panasonic",
+    "zh-Hans": "松下",
+    "zh-Hant": "樂聲"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家电",

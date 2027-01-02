@@ -1,7 +1,9 @@
 {
-  "name": "Human Health",
-  "zh": "盈健医疗",
-  "zhHant": "盈健醫療",
+  "names": {
+    "en": "Human Health",
+    "zh-Hans": "盈健医疗",
+    "zh-Hant": "盈健醫療"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "香港的诊所",

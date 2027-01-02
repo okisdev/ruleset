@@ -1,7 +1,9 @@
 {
-  "name": "XGIMI",
-  "zh": "极米",
-  "zhHant": "極米",
+  "names": {
+    "en": "XGIMI",
+    "zh-Hans": "极米",
+    "zh-Hant": "極米"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "投影仪",

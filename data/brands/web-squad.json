@@ -1,7 +1,7 @@
 {
-  "name": "Web sQuad",
-  "zh": "Web sQuad",
-  "zhHant": "Web sQuad",
+  "names": {
+    "en": "Web sQuad"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

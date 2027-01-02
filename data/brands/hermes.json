@@ -1,7 +1,9 @@
 {
-  "name": "Hermès",
-  "zh": "爱马仕",
-  "zhHant": "愛馬仕",
+  "names": {
+    "en": "Hermès",
+    "zh-Hans": "爱马仕",
+    "zh-Hant": "愛馬仕"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

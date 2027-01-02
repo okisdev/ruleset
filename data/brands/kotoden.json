@@ -1,7 +1,9 @@
 {
-  "name": "Kotoden",
-  "zh": "高松琴平电气铁道",
-  "zhHant": "高松琴平電氣鐵道",
+  "names": {
+    "en": "Kotoden",
+    "zh-Hans": "高松琴平电气铁道",
+    "zh-Hant": "高松琴平電氣鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

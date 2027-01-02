@@ -1,7 +1,7 @@
 {
-  "name": "MCM",
-  "zh": "MCM",
-  "zhHant": "MCM",
+  "names": {
+    "en": "MCM"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "箱包",

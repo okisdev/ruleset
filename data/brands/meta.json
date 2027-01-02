@@ -1,7 +1,7 @@
 {
-  "name": "Meta",
-  "zh": "Meta",
-  "zhHant": "Meta",
+  "names": {
+    "en": "Meta"
+  },
   "owner": "meta",
   "category": "platform",
   "type": "software",

@@ -1,7 +1,7 @@
 {
-  "name": "Aviacon Zitotrans",
-  "zh": "Aviacon Zitotrans",
-  "zhHant": "Aviacon Zitotrans",
+  "names": {
+    "en": "Aviacon Zitotrans"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的货运航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Last.fm",
-  "zh": "Last.fm",
-  "zhHant": "Last.fm",
+  "names": {
+    "en": "Last.fm"
+  },
   "category": "music",
   "type": "streaming",
   "about": "听歌记录",

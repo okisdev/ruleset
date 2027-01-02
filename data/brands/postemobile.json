@@ -1,7 +1,7 @@
 {
-  "name": "PosteMobile",
-  "zh": "PosteMobile",
-  "zhHant": "PosteMobile",
+  "names": {
+    "en": "PosteMobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的虚拟运营商",

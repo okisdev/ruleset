@@ -1,7 +1,9 @@
 {
-  "name": "iShenzhen",
-  "zh": "i 深圳",
-  "zhHant": "i 深圳",
+  "names": {
+    "en": "iShenzhen",
+    "zh-Hans": "i 深圳",
+    "zh-Hant": "i 深圳"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "深圳的政务",

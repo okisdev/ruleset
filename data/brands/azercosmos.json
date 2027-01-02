@@ -1,7 +1,7 @@
 {
-  "name": "Azercosmos",
-  "zh": "Azercosmos",
-  "zhHant": "Azercosmos",
+  "names": {
+    "en": "Azercosmos"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的卫星通信",

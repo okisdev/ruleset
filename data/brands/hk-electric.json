@@ -1,7 +1,9 @@
 {
-  "name": "HK Electric",
-  "zh": "港灯",
-  "zhHant": "港燈",
+  "names": {
+    "en": "HK Electric",
+    "zh-Hans": "港灯",
+    "zh-Hant": "港燈"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "香港岛的电力公司",

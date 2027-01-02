@@ -1,7 +1,7 @@
 {
-  "name": "LOA Network",
-  "zh": "LOA Network",
-  "zhHant": "LOA Network",
+  "names": {
+    "en": "LOA Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

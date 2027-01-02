@@ -1,7 +1,7 @@
 {
-  "name": "CityJet",
-  "zh": "CityJet",
-  "zhHant": "CityJet",
+  "names": {
+    "en": "CityJet"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "爱尔兰的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Hobonichi",
-  "zh": "Hobonichi",
-  "zhHant": "Hobonichi",
+  "names": {
+    "en": "Hobonichi"
+  },
   "category": "shopping",
   "type": "books",
   "about": "手账",

@@ -1,7 +1,9 @@
 {
-  "name": "Yota Nicaragua",
-  "zh": "Yota 尼加拉瓜",
-  "zhHant": "Yota 尼加拉瓜",
+  "names": {
+    "en": "Yota Nicaragua",
+    "zh-Hans": "Yota 尼加拉瓜",
+    "zh-Hant": "Yota 尼加拉瓜"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼加拉瓜的宽带",

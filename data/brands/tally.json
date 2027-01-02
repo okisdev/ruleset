@@ -1,7 +1,7 @@
 {
-  "name": "Tally",
-  "zh": "Tally",
-  "zhHant": "Tally",
+  "names": {
+    "en": "Tally"
+  },
   "category": "productivity",
   "type": "software",
   "about": "表单",

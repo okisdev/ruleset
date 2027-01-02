@@ -1,7 +1,9 @@
 {
-  "name": "Cayman Airways",
-  "zh": "开曼航空",
-  "zhHant": "開曼航空",
+  "names": {
+    "en": "Cayman Airways",
+    "zh-Hans": "开曼航空",
+    "zh-Hant": "開曼航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "开曼群岛的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Shiseido",
-  "zh": "资生堂",
-  "zhHant": "資生堂",
+  "names": {
+    "en": "Shiseido",
+    "zh-Hans": "资生堂",
+    "zh-Hant": "資生堂"
+  },
   "owner": "shiseido",
   "category": "shopping",
   "type": "health-beauty",

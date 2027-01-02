@@ -1,7 +1,7 @@
 {
-  "name": "J:COM",
-  "zh": "J:COM",
-  "zhHant": "J:COM",
+  "names": {
+    "en": "J:COM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

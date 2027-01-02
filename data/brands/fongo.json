@@ -1,7 +1,7 @@
 {
-  "name": "Fongo",
-  "zh": "Fongo",
-  "zhHant": "Fongo",
+  "names": {
+    "en": "Fongo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

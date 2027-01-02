@@ -1,7 +1,7 @@
 {
-  "name": "Eswatini Mobile",
-  "zh": "Eswatini Mobile",
-  "zhHant": "Eswatini Mobile",
+  "names": {
+    "en": "Eswatini Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯威士兰的运营商",

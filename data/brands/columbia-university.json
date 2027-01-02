@@ -1,7 +1,9 @@
 {
-  "name": "Columbia University",
-  "zh": "哥伦比亚大学",
-  "zhHant": "哥倫比亞大學",
+  "names": {
+    "en": "Columbia University",
+    "zh-Hans": "哥伦比亚大学",
+    "zh-Hant": "哥倫比亞大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

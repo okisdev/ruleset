@@ -1,7 +1,7 @@
 {
-  "name": "MyWay Airlines",
-  "zh": "MyWay Airlines",
-  "zhHant": "MyWay Airlines",
+  "names": {
+    "en": "MyWay Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "格鲁吉亚的航空公司",

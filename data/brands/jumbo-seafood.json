@@ -1,7 +1,9 @@
 {
-  "name": "Jumbo Seafood",
-  "zh": "珍宝海鲜",
-  "zhHant": "珍寶海鮮",
+  "names": {
+    "en": "Jumbo Seafood",
+    "zh-Hans": "珍宝海鲜",
+    "zh-Hant": "珍寶海鮮"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "新加坡的海鲜",

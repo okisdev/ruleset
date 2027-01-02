@@ -1,7 +1,7 @@
 {
-  "name": "Backcountry",
-  "zh": "Backcountry",
-  "zhHant": "Backcountry",
+  "names": {
+    "en": "Backcountry"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "美国的户外电商",

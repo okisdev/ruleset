@@ -1,7 +1,9 @@
 {
-  "name": "DBS Bank",
-  "zh": "星展银行",
-  "zhHant": "星展銀行",
+  "names": {
+    "en": "DBS Bank",
+    "zh-Hans": "星展银行",
+    "zh-Hant": "星展銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "新加坡的银行",

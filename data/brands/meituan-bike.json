@@ -1,7 +1,9 @@
 {
-  "name": "Meituan Bike",
-  "zh": "美团单车",
-  "zhHant": "美團單車",
+  "names": {
+    "en": "Meituan Bike",
+    "zh-Hans": "美团单车",
+    "zh-Hant": "美團單車"
+  },
   "owner": "meituan",
   "category": "lifestyle",
   "type": "bike-sharing",

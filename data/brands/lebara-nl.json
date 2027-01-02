@@ -1,7 +1,9 @@
 {
-  "name": "Lebara Netherlands",
-  "zh": "Lebara 荷兰",
-  "zhHant": "Lebara 荷蘭",
+  "names": {
+    "en": "Lebara Netherlands",
+    "zh-Hans": "Lebara 荷兰",
+    "zh-Hant": "Lebara 荷蘭"
+  },
   "owner": "lebara-group",
   "category": "lifestyle",
   "type": "telecom",

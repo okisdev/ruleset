@@ -1,7 +1,7 @@
 {
-  "name": "ECAir",
-  "zh": "ECAir",
-  "zhHant": "ECAir",
+  "names": {
+    "en": "ECAir"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "刚果布的航空公司"

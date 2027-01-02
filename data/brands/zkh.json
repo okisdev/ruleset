@@ -1,7 +1,9 @@
 {
-  "name": "ZKH",
-  "zh": "震坤行",
-  "zhHant": "震坤行",
+  "names": {
+    "en": "ZKH",
+    "zh-Hans": "震坤行",
+    "zh-Hant": "震坤行"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "工业品",

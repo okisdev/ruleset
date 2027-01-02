@@ -1,17 +1,17 @@
 {
   "places": [],
   "carriers": [
-    {"name":"ITPC"},
-    {"name":"Itisaluna"},
-    {"name":"Kalimat"},
-    {"name":"Mobitel"},
-    {"name":"ITC Fanoos"},
-    {"name":"Imam Hussien Holy Shrine"},
-    {"name":"IraqTel"},
-    {"name":"Korek"},
-    {"name":"Omnnea"},
-    {"name":"Asiacell"},
-    {"name":"Zain"}
+    {"names":{"en":"ITPC"}},
+    {"names":{"en":"Itisaluna"}},
+    {"names":{"en":"Kalimat"}},
+    {"names":{"en":"Mobitel"}},
+    {"names":{"en":"ITC Fanoos"}},
+    {"names":{"en":"Imam Hussien Holy Shrine"}},
+    {"names":{"en":"IraqTel"}},
+    {"names":{"en":"Korek"}},
+    {"names":{"en":"Omnnea"}},
+    {"names":{"en":"Asiacell"}},
+    {"names":{"en":"Zain"}}
   ],
   "prefixes": {
     "96473": [null,0],

@@ -1,7 +1,9 @@
 {
-  "name": "Wizz Air",
-  "zh": "威兹航空",
-  "zhHant": "威茲航空",
+  "names": {
+    "en": "Wizz Air",
+    "zh-Hans": "威兹航空",
+    "zh-Hant": "威茲航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

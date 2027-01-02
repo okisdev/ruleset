@@ -1,7 +1,9 @@
 {
-  "name": "MasterClass",
-  "zh": "大师班",
-  "zhHant": "大師班",
+  "names": {
+    "en": "MasterClass",
+    "zh-Hans": "大师班",
+    "zh-Hant": "大師班"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "名人课程",

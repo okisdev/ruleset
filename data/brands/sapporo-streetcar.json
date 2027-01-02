@@ -1,7 +1,9 @@
 {
-  "name": "Sapporo Streetcar",
-  "zh": "札幌市电",
-  "zhHant": "札幌市電",
+  "names": {
+    "en": "Sapporo Streetcar",
+    "zh-Hans": "札幌市电",
+    "zh-Hant": "札幌市電"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的电车",

@@ -1,7 +1,7 @@
 {
-  "name": "MEO",
-  "zh": "MEO",
-  "zhHant": "MEO",
+  "names": {
+    "en": "MEO"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

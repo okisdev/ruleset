@@ -1,7 +1,7 @@
 {
-  "name": "Databricks",
-  "zh": "Databricks",
-  "zhHant": "Databricks",
+  "names": {
+    "en": "Databricks"
+  },
   "category": "developer",
   "type": "software",
   "about": "数据平台",

@@ -1,7 +1,7 @@
 {
-  "name": "Kuuskaista",
-  "zh": "Kuuskaista",
-  "zhHant": "Kuuskaista",
+  "names": {
+    "en": "Kuuskaista"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "芬兰的宽带",

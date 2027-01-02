@@ -1,7 +1,9 @@
 {
-  "name": "Ten Ren's Tea",
-  "zh": "天仁茗茶",
-  "zhHant": "天仁茗茶",
+  "names": {
+    "en": "Ten Ren's Tea",
+    "zh-Hans": "天仁茗茶",
+    "zh-Hant": "天仁茗茶"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "台湾的茶叶和茶饮",

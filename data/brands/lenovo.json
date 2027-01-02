@@ -1,7 +1,9 @@
 {
-  "name": "Lenovo",
-  "zh": "联想",
-  "zhHant": "聯想",
+  "names": {
+    "en": "Lenovo",
+    "zh-Hans": "联想",
+    "zh-Hant": "聯想"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "电脑",

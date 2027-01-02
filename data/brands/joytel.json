@@ -1,7 +1,7 @@
 {
-  "name": "Joytel",
-  "zh": "Joytel",
-  "zhHant": "Joytel",
+  "names": {
+    "en": "Joytel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "旅行上网卡",

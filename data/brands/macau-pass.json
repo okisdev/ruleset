@@ -1,7 +1,9 @@
 {
-  "name": "Macau Pass",
-  "zh": "澳门通",
-  "zhHant": "澳門通",
+  "names": {
+    "en": "Macau Pass",
+    "zh-Hans": "澳门通",
+    "zh-Hant": "澳門通"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "澳门的交通和支付卡",

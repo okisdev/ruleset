@@ -1,7 +1,9 @@
 {
-  "name": "Okamoto",
-  "zh": "冈本",
-  "zhHant": "岡本",
+  "names": {
+    "en": "Okamoto",
+    "zh-Hans": "冈本",
+    "zh-Hant": "岡本"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "安全套",

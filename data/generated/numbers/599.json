@@ -1,16 +1,16 @@
 {
   "places": [
-    {"name":"St. Eustatius"},
-    {"name":"Saba"},
-    {"name":"Bonaire"}
+    {"names":{"en":"St. Eustatius"}},
+    {"names":{"en":"Saba"}},
+    {"names":{"en":"Bonaire"}}
   ],
   "carriers": [
-    {"name":"Telcell"},
-    {"name":"Chippie"},
-    {"name":"Satel"},
-    {"name":"Digicel"},
-    {"name":"Kla"},
-    {"name":"Antelecom"}
+    {"names":{"en":"Telcell"}},
+    {"names":{"en":"Chippie"}},
+    {"names":{"en":"Satel"}},
+    {"names":{"en":"Digicel"}},
+    {"names":{"en":"Kla"}},
+    {"names":{"en":"Antelecom"}}
   ],
   "prefixes": {
     "5993180": [0,null],

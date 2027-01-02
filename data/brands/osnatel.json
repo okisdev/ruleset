@@ -1,7 +1,7 @@
 {
-  "name": "osnatel",
-  "zh": "osnatel",
-  "zhHant": "osnatel",
+  "names": {
+    "en": "osnatel"
+  },
   "owner": "ewe-group",
   "category": "lifestyle",
   "type": "telecom",

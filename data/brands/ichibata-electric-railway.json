@@ -1,7 +1,9 @@
 {
-  "name": "Ichibata Electric Railway",
-  "zh": "一畑电车",
-  "zhHant": "一畑電車",
+  "names": {
+    "en": "Ichibata Electric Railway",
+    "zh-Hans": "一畑电车",
+    "zh-Hant": "一畑電車"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

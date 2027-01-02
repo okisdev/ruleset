@@ -1,7 +1,7 @@
 {
-  "name": "Groq",
-  "zh": "Groq",
-  "zhHant": "Groq",
+  "names": {
+    "en": "Groq"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

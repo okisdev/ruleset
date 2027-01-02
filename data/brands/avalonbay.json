@@ -1,7 +1,7 @@
 {
-  "name": "AvalonBay",
-  "zh": "AvalonBay",
-  "zhHant": "AvalonBay",
+  "names": {
+    "en": "AvalonBay"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "美国的公寓",

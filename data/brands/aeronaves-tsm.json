@@ -1,7 +1,7 @@
 {
-  "name": "Aeronaves TSM",
-  "zh": "Aeronaves TSM",
-  "zhHant": "Aeronaves TSM",
+  "names": {
+    "en": "Aeronaves TSM"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "墨西哥的货运航空公司",

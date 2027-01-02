@@ -1,7 +1,7 @@
 {
-  "name": "Purple Cow Internet",
-  "zh": "Purple Cow Internet",
-  "zhHant": "Purple Cow Internet",
+  "names": {
+    "en": "Purple Cow Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

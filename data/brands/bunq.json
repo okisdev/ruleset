@@ -1,7 +1,7 @@
 {
-  "name": "bunq",
-  "zh": "bunq",
-  "zhHant": "bunq",
+  "names": {
+    "en": "bunq"
+  },
   "category": "finance",
   "type": "bank",
   "about": "荷兰的数字银行",

@@ -1,7 +1,9 @@
 {
-  "name": "realme",
-  "zh": "真我",
-  "zhHant": "真我",
+  "names": {
+    "en": "realme",
+    "zh-Hans": "真我",
+    "zh-Hant": "真我"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "手机",

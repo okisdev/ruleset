@@ -1,7 +1,7 @@
 {
-  "name": "IFL Group",
-  "zh": "IFL Group",
-  "zhHant": "IFL Group",
+  "names": {
+    "en": "IFL Group"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

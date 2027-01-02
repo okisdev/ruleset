@@ -1,7 +1,7 @@
 {
-  "name": "Fairway Market",
-  "zh": "Fairway Market",
-  "zhHant": "Fairway Market",
+  "names": {
+    "en": "Fairway Market"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "纽约的超市",

@@ -1,7 +1,7 @@
 {
-  "name": "Baron Aviation Services",
-  "zh": "Baron Aviation Services",
-  "zhHant": "Baron Aviation Services",
+  "names": {
+    "en": "Baron Aviation Services"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

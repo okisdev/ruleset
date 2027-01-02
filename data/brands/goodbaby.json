@@ -1,7 +1,9 @@
 {
-  "name": "Goodbaby",
-  "zh": "好孩子",
-  "zhHant": "好孩子",
+  "names": {
+    "en": "Goodbaby",
+    "zh-Hans": "好孩子",
+    "zh-Hant": "好孩子"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "童车",

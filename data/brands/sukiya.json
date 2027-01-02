@@ -1,7 +1,9 @@
 {
-  "name": "Sukiya",
-  "zh": "食其家",
-  "zhHant": "食其家",
+  "names": {
+    "en": "Sukiya",
+    "zh-Hans": "食其家",
+    "zh-Hant": "食其家"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "牛肉饭",

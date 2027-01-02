@@ -1,7 +1,7 @@
 {
-  "name": "Wireless Nation",
-  "zh": "Wireless Nation",
-  "zhHant": "Wireless Nation",
+  "names": {
+    "en": "Wireless Nation"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的虚拟运营商",

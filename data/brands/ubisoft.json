@@ -1,7 +1,9 @@
 {
-  "name": "Ubisoft",
-  "zh": "育碧",
-  "zhHant": "育碧",
+  "names": {
+    "en": "Ubisoft",
+    "zh-Hans": "育碧",
+    "zh-Hant": "育碧"
+  },
   "category": "gaming",
   "type": "gaming",
   "domains": [

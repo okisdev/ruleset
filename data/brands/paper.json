@@ -1,7 +1,7 @@
 {
-  "name": "Paper",
-  "zh": "Paper",
-  "zhHant": "Paper",
+  "names": {
+    "en": "Paper"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "Giga Libya",
-  "zh": "Giga 利比亚",
-  "zhHant": "Giga 利比亞",
+  "names": {
+    "en": "Giga Libya",
+    "zh-Hans": "Giga 利比亚",
+    "zh-Hant": "Giga 利比亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "利比亚的宽带",

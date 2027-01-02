@@ -1,7 +1,7 @@
 {
-  "name": "Lintas Data Prima",
-  "zh": "Lintas Data Prima",
-  "zhHant": "Lintas Data Prima",
+  "names": {
+    "en": "Lintas Data Prima"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

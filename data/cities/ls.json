@@ -1,10 +1,10 @@
 {
-  "butha-buthe": {"name":"Butha-Buthe","zh":"布塔-布泰","zhHant":"布塔-布泰","subdivision":"C","position":[28.25,-28.75],"timezone":"Africa/Maseru","population":16000,"wikidata":"Q382249"},
-  "hlotse": {"name":"Hlotse","zh":"莱里贝","zhHant":"萊里貝","subdivision":"C","position":[28.056,-28.878],"timezone":"Africa/Maseru","population":48000,"wikidata":"Q993076"},
-  "mafetang": {"name":"Mafetang","zh":"马费滕","zhHant":"馬費滕","subdivision":"E","position":[27.25,-29.8166],"timezone":"Africa/Maseru","population":57000,"wikidata":"Q1013379"},
-  "maseru": {"name":"Maseru","zh":"马塞卢","zhHant":"馬塞盧","subdivision":"A","position":[27.4833,-29.3167],"timezone":"Africa/Maseru","population":360000,"wikidata":"Q3909"},
-  "mohales-hoek": {"name":"Mohales Hoek","zh":"莫哈莱斯胡克","zhHant":"莫哈萊斯胡克","subdivision":"F","position":[27.48,-30.159],"timezone":"Africa/Maseru","population":25000,"wikidata":"Q1818943"},
-  "mokhotlong": {"name":"Mokhotlong","zh":"莫霍特隆","zhHant":"莫霍特隆","subdivision":"J","position":[29.078,-29.291],"timezone":"Africa/Maseru","population":8800,"wikidata":"Q1013428"},
-  "moyeni": {"name":"Moyeni","zh":"古廷","zhHant":"古廷","subdivision":"G","position":[27.716,-30.411],"timezone":"Africa/Maseru","population":24000,"wikidata":"Q1003318"},
-  "teyateyaneng": {"name":"Teyateyaneng","zh":"泰亚泰亚嫩","zhHant":"泰亞泰亞嫩","subdivision":"D","position":[27.753,-29.153],"timezone":"Africa/Maseru","population":5100,"wikidata":"Q844423"}
+  "butha-buthe": {"names":{"en":"Butha-Buthe","zh-Hans":"布塔-布泰","zh-Hant":"布塔-布泰"},"subdivision":"C","position":[28.25,-28.75],"timezone":"Africa/Maseru","population":16000,"wikidata":"Q382249"},
+  "hlotse": {"names":{"en":"Hlotse","zh-Hans":"莱里贝","zh-Hant":"萊里貝"},"subdivision":"C","position":[28.056,-28.878],"timezone":"Africa/Maseru","population":48000,"wikidata":"Q993076"},
+  "mafetang": {"names":{"en":"Mafetang","zh-Hans":"马费滕","zh-Hant":"馬費滕"},"subdivision":"E","position":[27.25,-29.8166],"timezone":"Africa/Maseru","population":57000,"wikidata":"Q1013379"},
+  "maseru": {"names":{"en":"Maseru","zh-Hans":"马塞卢","zh-Hant":"馬塞盧"},"subdivision":"A","position":[27.4833,-29.3167],"timezone":"Africa/Maseru","population":360000,"wikidata":"Q3909"},
+  "mohales-hoek": {"names":{"en":"Mohales Hoek","zh-Hans":"莫哈莱斯胡克","zh-Hant":"莫哈萊斯胡克"},"subdivision":"F","position":[27.48,-30.159],"timezone":"Africa/Maseru","population":25000,"wikidata":"Q1818943"},
+  "mokhotlong": {"names":{"en":"Mokhotlong","zh-Hans":"莫霍特隆","zh-Hant":"莫霍特隆"},"subdivision":"J","position":[29.078,-29.291],"timezone":"Africa/Maseru","population":8800,"wikidata":"Q1013428"},
+  "moyeni": {"names":{"en":"Moyeni","zh-Hans":"古廷","zh-Hant":"古廷"},"subdivision":"G","position":[27.716,-30.411],"timezone":"Africa/Maseru","population":24000,"wikidata":"Q1003318"},
+  "teyateyaneng": {"names":{"en":"Teyateyaneng","zh-Hans":"泰亚泰亚嫩","zh-Hant":"泰亞泰亞嫩"},"subdivision":"D","position":[27.753,-29.153],"timezone":"Africa/Maseru","population":5100,"wikidata":"Q844423"}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Coolnet Palestine",
-  "zh": "Coolnet 巴勒斯坦",
-  "zhHant": "Coolnet 巴勒斯坦",
+  "names": {
+    "en": "Coolnet Palestine",
+    "zh-Hans": "Coolnet 巴勒斯坦",
+    "zh-Hant": "Coolnet 巴勒斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴勒斯坦的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "1GLOBAL",
-  "zh": "1GLOBAL",
-  "zhHant": "1GLOBAL",
+  "names": {
+    "en": "1GLOBAL"
+  },
   "owner": "1global",
   "category": "lifestyle",
   "type": "telecom",

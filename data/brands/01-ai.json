@@ -1,7 +1,9 @@
 {
-  "name": "01.AI",
-  "zh": "零一万物",
-  "zhHant": "零一萬物",
+  "names": {
+    "en": "01.AI",
+    "zh-Hans": "零一万物",
+    "zh-Hant": "零一萬物"
+  },
   "category": "ai",
   "type": "ai",
   "about": "大模型",

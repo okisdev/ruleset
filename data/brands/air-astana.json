@@ -1,7 +1,9 @@
 {
-  "name": "Air Astana",
-  "zh": "阿斯塔纳航空",
-  "zhHant": "阿斯塔納航空",
+  "names": {
+    "en": "Air Astana",
+    "zh-Hans": "阿斯塔纳航空",
+    "zh-Hant": "阿斯塔納航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "哈萨克斯坦的航空公司",

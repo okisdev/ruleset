@@ -1,7 +1,7 @@
 {
-  "duqm-international-airport": {"iata":"DQM","icao":"OODQ","type":"large","name":"Duqm International Airport","zh":"杜古姆国际机场","zhHant":"杜古姆國際機場","city":"om-duqm","timezone":"Asia/Muscat","position":[57.6342,19.5019]},
-  "khasab-airport": {"iata":"KHS","icao":"OOKB","type":"medium","name":"Khasab Airport","zh":"海塞卜机场","zhHant":"加薩空軍基地機場","city":"om-khasab","timezone":"Asia/Muscat","position":[56.2406,26.171]},
-  "muscat-international-airport": {"iata":"MCT","icao":"OOMS","type":"large","name":"Muscat International Airport","zh":"马斯喀特国际机场","zhHant":"馬斯喀特國際機場","city":"om-muscat","timezone":"Asia/Muscat","position":[58.2853,23.6002]},
-  "salalah-international-airport": {"iata":"SLL","icao":"OOSA","type":"large","name":"Salalah International Airport","zh":"塞拉莱机场","zhHant":"塞拉萊機場","city":"om-salalah","timezone":"Asia/Muscat","position":[54.0913,17.0387]},
-  "suhar-international-airport": {"iata":"OHS","icao":"OOSH","type":"medium","name":"Suhar International Airport","zh":"苏哈尔机场","zhHant":"蘇哈爾機場","city":"om-sohar","timezone":"Asia/Muscat","position":[56.6254,24.386]}
+  "duqm-international-airport": {"iata":"DQM","icao":"OODQ","type":"large","names":{"en":"Duqm International Airport","zh-Hans":"杜古姆国际机场","zh-Hant":"杜古姆國際機場"},"city":"om-duqm","timezone":"Asia/Muscat","position":[57.6342,19.5019]},
+  "khasab-airport": {"iata":"KHS","icao":"OOKB","type":"medium","names":{"en":"Khasab Airport","zh-Hans":"海塞卜机场","zh-Hant":"加薩空軍基地機場"},"city":"om-khasab","timezone":"Asia/Muscat","position":[56.2406,26.171]},
+  "muscat-international-airport": {"iata":"MCT","icao":"OOMS","type":"large","names":{"en":"Muscat International Airport","zh-Hans":"马斯喀特国际机场","zh-Hant":"馬斯喀特國際機場"},"city":"om-muscat","timezone":"Asia/Muscat","position":[58.2853,23.6002]},
+  "salalah-international-airport": {"iata":"SLL","icao":"OOSA","type":"large","names":{"en":"Salalah International Airport","zh-Hans":"塞拉莱机场","zh-Hant":"塞拉萊機場"},"city":"om-salalah","timezone":"Asia/Muscat","position":[54.0913,17.0387]},
+  "suhar-international-airport": {"iata":"OHS","icao":"OOSH","type":"medium","names":{"en":"Suhar International Airport","zh-Hans":"苏哈尔机场","zh-Hant":"蘇哈爾機場"},"city":"om-sohar","timezone":"Asia/Muscat","position":[56.6254,24.386]}
 }

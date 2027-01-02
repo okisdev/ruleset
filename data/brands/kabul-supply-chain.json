@@ -1,7 +1,7 @@
 {
-  "name": "Kabul Supply Chain",
-  "zh": "Kabul Supply Chain",
-  "zhHant": "Kabul Supply Chain",
+  "names": {
+    "en": "Kabul Supply Chain"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿富汗的宽带",

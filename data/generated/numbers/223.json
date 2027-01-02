@@ -1,17 +1,17 @@
 {
   "places": [
-    {"name":"Bamako"},
-    {"name":"Koulikoro"},
-    {"name":"Mopti"},
-    {"name":"Kayes"},
-    {"name":"Sikasso"},
-    {"name":"Gao/Kidal"},
-    {"name":"Tombouctou"}
+    {"names":{"en":"Bamako"}},
+    {"names":{"en":"Koulikoro"}},
+    {"names":{"en":"Mopti"}},
+    {"names":{"en":"Kayes"}},
+    {"names":{"en":"Sikasso"}},
+    {"names":{"en":"Gao/Kidal"}},
+    {"names":{"en":"Tombouctou"}}
   ],
   "carriers": [
-    {"name":"Orange"},
-    {"name":"Sotelma"},
-    {"name":"Atel"}
+    {"names":{"en":"Orange"}},
+    {"names":{"en":"Sotelma"}},
+    {"names":{"en":"Atel"}}
   ],
   "prefixes": {
     "223200": [null,0],

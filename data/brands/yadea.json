@@ -1,7 +1,9 @@
 {
-  "name": "Yadea",
-  "zh": "雅迪",
-  "zhHant": "雅迪",
+  "names": {
+    "en": "Yadea",
+    "zh-Hans": "雅迪",
+    "zh-Hant": "雅迪"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "电动车",

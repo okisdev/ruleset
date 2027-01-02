@@ -1,7 +1,9 @@
 {
-  "name": "Good Me",
-  "zh": "古茗",
-  "zhHant": "古茗",
+  "names": {
+    "en": "Good Me",
+    "zh-Hans": "古茗",
+    "zh-Hant": "古茗"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "平价茶饮",

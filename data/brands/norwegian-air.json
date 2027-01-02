@@ -1,7 +1,9 @@
 {
-  "name": "Norwegian Air",
-  "zh": "挪威航空",
-  "zhHant": "挪威航空",
+  "names": {
+    "en": "Norwegian Air",
+    "zh-Hans": "挪威航空",
+    "zh-Hant": "挪威航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

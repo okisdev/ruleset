@@ -1,7 +1,7 @@
 {
-  "name": "Xmind",
-  "zh": "Xmind",
-  "zhHant": "Xmind",
+  "names": {
+    "en": "Xmind"
+  },
   "category": "productivity",
   "type": "software",
   "about": "思维导图",

@@ -1,7 +1,7 @@
 {
-  "name": "Marcus by Goldman Sachs",
-  "zh": "Marcus by Goldman Sachs",
-  "zhHant": "Marcus by Goldman Sachs",
+  "names": {
+    "en": "Marcus by Goldman Sachs"
+  },
   "category": "finance",
   "type": "bank",
   "about": "高盛的储蓄",

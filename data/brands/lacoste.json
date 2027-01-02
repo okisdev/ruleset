@@ -1,7 +1,9 @@
 {
-  "name": "Lacoste",
-  "zh": "法国鳄鱼",
-  "zhHant": "法國鱷魚",
+  "names": {
+    "en": "Lacoste",
+    "zh-Hans": "法国鳄鱼",
+    "zh-Hant": "法國鱷魚"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

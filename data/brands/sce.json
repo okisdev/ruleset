@@ -1,7 +1,9 @@
 {
-  "name": "Southern California Edison",
-  "zh": "南加州爱迪生公司",
-  "zhHant": "南加州愛迪生公司",
+  "names": {
+    "en": "Southern California Edison",
+    "zh-Hans": "南加州爱迪生公司",
+    "zh-Hant": "南加州愛迪生公司"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "加州的电力",

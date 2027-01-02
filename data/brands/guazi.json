@@ -1,7 +1,9 @@
 {
-  "name": "Guazi",
-  "zh": "瓜子二手车",
-  "zhHant": "瓜子二手車",
+  "names": {
+    "en": "Guazi",
+    "zh-Hans": "瓜子二手车",
+    "zh-Hant": "瓜子二手車"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "汽车交易",

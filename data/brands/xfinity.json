@@ -1,7 +1,7 @@
 {
-  "name": "Xfinity",
-  "zh": "Xfinity",
-  "zhHant": "Xfinity",
+  "names": {
+    "en": "Xfinity"
+  },
   "owner": "comcast",
   "category": "lifestyle",
   "type": "telecom",

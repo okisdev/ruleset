@@ -1,7 +1,7 @@
 {
-  "name": "RentSmart",
-  "zh": "RentSmart",
-  "zhHant": "RentSmart",
+  "names": {
+    "en": "RentSmart"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "用信用卡交租的平台",

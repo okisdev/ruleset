@@ -1,7 +1,9 @@
 {
-  "name": "Busy Ming",
-  "zh": "零食很忙",
-  "zhHant": "零食很忙",
+  "names": {
+    "en": "Busy Ming",
+    "zh-Hans": "零食很忙",
+    "zh-Hant": "零食很忙"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "量贩零食",

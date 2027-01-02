@@ -1,7 +1,9 @@
 {
-  "name": "Dataline Ukraine",
-  "zh": "Dataline 乌克兰",
-  "zhHant": "Dataline 烏克蘭",
+  "names": {
+    "en": "Dataline Ukraine",
+    "zh-Hans": "Dataline 乌克兰",
+    "zh-Hant": "Dataline 烏克蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

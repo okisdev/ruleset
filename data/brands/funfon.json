@@ -1,7 +1,7 @@
 {
-  "name": "FunFón",
-  "zh": "FunFón",
-  "zhHant": "FunFón",
+  "names": {
+    "en": "FunFón"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

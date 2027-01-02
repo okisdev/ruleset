@@ -1,7 +1,9 @@
 {
-  "name": "Eu Yan Sang",
-  "zh": "余仁生",
-  "zhHant": "余仁生",
+  "names": {
+    "en": "Eu Yan Sang",
+    "zh-Hans": "余仁生",
+    "zh-Hant": "余仁生"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "中药",

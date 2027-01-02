@@ -1,7 +1,9 @@
 {
-  "name": "China Resources Gas",
-  "zh": "华润燃气",
-  "zhHant": "華潤燃氣",
+  "names": {
+    "en": "China Resources Gas",
+    "zh-Hans": "华润燃气",
+    "zh-Hant": "華潤燃氣"
+  },
   "owner": "china-resources",
   "category": "lifestyle",
   "type": "utility",

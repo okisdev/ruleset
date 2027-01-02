@@ -1,7 +1,7 @@
 {
-  "name": "Tops",
-  "zh": "Tops",
-  "zhHant": "Tops",
+  "names": {
+    "en": "Tops"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "泰国的超市",

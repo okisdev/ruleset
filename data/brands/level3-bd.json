@@ -1,7 +1,9 @@
 {
-  "name": "Level3 Carrier Bangladesh",
-  "zh": "Level3 Carrier 孟加拉国",
-  "zhHant": "Level3 Carrier 孟加拉",
+  "names": {
+    "en": "Level3 Carrier Bangladesh",
+    "zh-Hans": "Level3 Carrier 孟加拉国",
+    "zh-Hant": "Level3 Carrier 孟加拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

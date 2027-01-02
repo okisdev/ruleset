@@ -1,7 +1,7 @@
 {
-  "name": "Síminn",
-  "zh": "Síminn",
-  "zhHant": "Síminn",
+  "names": {
+    "en": "Síminn"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "冰岛的运营商",

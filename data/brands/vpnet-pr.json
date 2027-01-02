@@ -1,7 +1,7 @@
 {
-  "name": "RedVerde",
-  "zh": "RedVerde",
-  "zhHant": "RedVerde",
+  "names": {
+    "en": "RedVerde"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波多黎各的宽带",

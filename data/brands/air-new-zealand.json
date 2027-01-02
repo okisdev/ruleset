@@ -1,7 +1,9 @@
 {
-  "name": "Air New Zealand",
-  "zh": "新西兰航空",
-  "zhHant": "新西蘭航空",
+  "names": {
+    "en": "Air New Zealand",
+    "zh-Hans": "新西兰航空",
+    "zh-Hant": "新西蘭航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

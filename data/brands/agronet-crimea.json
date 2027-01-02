@@ -1,7 +1,7 @@
 {
-  "name": "AgroNet Crimea",
-  "zh": "AgroNet Crimea",
-  "zhHant": "AgroNet Crimea",
+  "names": {
+    "en": "AgroNet Crimea"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Mount Sinai",
-  "zh": "西奈山医院",
-  "zhHant": "西奈山醫院",
+  "names": {
+    "en": "Mount Sinai",
+    "zh-Hans": "西奈山医院",
+    "zh-Hant": "西奈山醫院"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的医院",

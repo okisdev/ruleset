@@ -1,7 +1,9 @@
 {
-  "name": "SingPost",
-  "zh": "新加坡邮政",
-  "zhHant": "新加坡郵政",
+  "names": {
+    "en": "SingPost",
+    "zh-Hans": "新加坡邮政",
+    "zh-Hant": "新加坡郵政"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "新加坡的邮政",

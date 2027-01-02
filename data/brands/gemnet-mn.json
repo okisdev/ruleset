@@ -1,7 +1,9 @@
 {
-  "name": "Gemnet Mongolia",
-  "zh": "Gemnet 蒙古",
-  "zhHant": "Gemnet 蒙古",
+  "names": {
+    "en": "Gemnet Mongolia",
+    "zh-Hans": "Gemnet 蒙古",
+    "zh-Hant": "Gemnet 蒙古"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "蒙古的宽带",

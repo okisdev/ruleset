@@ -1,7 +1,7 @@
 {
-  "name": "Cinia",
-  "zh": "Cinia",
-  "zhHant": "Cinia",
+  "names": {
+    "en": "Cinia"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "芬兰的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "YemenNet",
-  "zh": "YemenNet",
-  "zhHant": "YemenNet",
+  "names": {
+    "en": "YemenNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "也门的宽带",

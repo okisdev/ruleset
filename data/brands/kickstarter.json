@@ -1,7 +1,7 @@
 {
-  "name": "Kickstarter",
-  "zh": "Kickstarter",
-  "zhHant": "Kickstarter",
+  "names": {
+    "en": "Kickstarter"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "众筹",

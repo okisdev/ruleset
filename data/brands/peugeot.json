@@ -1,7 +1,9 @@
 {
-  "name": "Peugeot",
-  "zh": "标致",
-  "zhHant": "標緻",
+  "names": {
+    "en": "Peugeot",
+    "zh-Hans": "标致",
+    "zh-Hant": "標緻"
+  },
   "owner": "stellantis",
   "category": "lifestyle",
   "type": "automaker",

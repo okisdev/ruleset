@@ -1,7 +1,7 @@
 {
-  "name": "my.t",
-  "zh": "my.t",
-  "zhHant": "my.t",
+  "names": {
+    "en": "my.t"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "毛里求斯的运营商",

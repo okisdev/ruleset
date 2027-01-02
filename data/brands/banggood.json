@@ -1,7 +1,9 @@
 {
-  "name": "Banggood",
-  "zh": "棒谷",
-  "zhHant": "棒谷",
+  "names": {
+    "en": "Banggood",
+    "zh-Hans": "棒谷",
+    "zh-Hant": "棒谷"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "跨境电商",

@@ -1,7 +1,7 @@
 {
-  "name": "MUBI",
-  "zh": "MUBI",
-  "zhHant": "MUBI",
+  "names": {
+    "en": "MUBI"
+  },
   "category": "video",
   "type": "streaming",
   "about": "艺术电影",

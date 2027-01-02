@@ -1,7 +1,7 @@
 {
-  "name": "Symphony Communication",
-  "zh": "Symphony Communication",
-  "zhHant": "Symphony Communication",
+  "names": {
+    "en": "Symphony Communication"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "泰国的宽带",

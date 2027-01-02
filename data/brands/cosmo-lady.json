@@ -1,7 +1,9 @@
 {
-  "name": "Cosmo Lady",
-  "zh": "都市丽人",
-  "zhHant": "都市麗人",
+  "names": {
+    "en": "Cosmo Lady",
+    "zh-Hans": "都市丽人",
+    "zh-Hant": "都市麗人"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "内衣",

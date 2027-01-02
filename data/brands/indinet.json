@@ -1,7 +1,7 @@
 {
-  "name": "Indinet",
-  "zh": "Indinet",
-  "zhHant": "Indinet",
+  "names": {
+    "en": "Indinet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

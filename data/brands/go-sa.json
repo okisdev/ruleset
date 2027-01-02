@@ -1,7 +1,9 @@
 {
-  "name": "GO Telecom Saudi Arabia",
-  "zh": "GO Telecom 沙特阿拉伯",
-  "zhHant": "GO Telecom 沙地阿拉伯",
+  "names": {
+    "en": "GO Telecom Saudi Arabia",
+    "zh-Hans": "GO Telecom 沙特阿拉伯",
+    "zh-Hant": "GO Telecom 沙地阿拉伯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "沙特阿拉伯的宽带",

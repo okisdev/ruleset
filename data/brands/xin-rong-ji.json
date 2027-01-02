@@ -1,7 +1,9 @@
 {
-  "name": "Xin Rong Ji",
-  "zh": "新荣记",
-  "zhHant": "新榮記",
+  "names": {
+    "en": "Xin Rong Ji",
+    "zh-Hans": "新荣记",
+    "zh-Hant": "新榮記"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "台州菜",

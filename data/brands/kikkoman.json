@@ -1,7 +1,9 @@
 {
-  "name": "Kikkoman",
-  "zh": "龟甲万",
-  "zhHant": "龜甲萬",
+  "names": {
+    "en": "Kikkoman",
+    "zh-Hans": "龟甲万",
+    "zh-Hant": "龜甲萬"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "酱油",

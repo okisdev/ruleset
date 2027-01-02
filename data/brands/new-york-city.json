@@ -1,7 +1,9 @@
 {
-  "name": "New York City Government",
-  "zh": "纽约市政府",
-  "zhHant": "紐約市政府",
+  "names": {
+    "en": "New York City Government",
+    "zh-Hans": "纽约市政府",
+    "zh-Hant": "紐約市政府"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "纽约的政务",

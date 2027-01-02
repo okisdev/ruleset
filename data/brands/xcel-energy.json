@@ -1,7 +1,7 @@
 {
-  "name": "Xcel Energy",
-  "zh": "Xcel Energy",
-  "zhHant": "Xcel Energy",
+  "names": {
+    "en": "Xcel Energy"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "美国的电力",

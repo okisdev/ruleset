@@ -1,7 +1,7 @@
 {
-  "name": "Gate 1 Travel",
-  "zh": "Gate 1 Travel",
-  "zhHant": "Gate 1 Travel",
+  "names": {
+    "en": "Gate 1 Travel"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "跟团旅行",

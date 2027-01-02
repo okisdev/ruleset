@@ -1,7 +1,7 @@
 {
-  "name": "Saigon Postel",
-  "zh": "Saigon Postel",
-  "zhHant": "Saigon Postel",
+  "names": {
+    "en": "Saigon Postel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的宽带",

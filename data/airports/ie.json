@@ -1,12 +1,12 @@
 {
-  "connemara-regional-airport": {"iata":"NNR","icao":"EICA","type":"small","name":"Connemara Regional Airport","zh":"康尼马拉机场","zhHant":"康尼馬拉機場","city":"ie-connemara","timezone":"Europe/Dublin","position":[-9.4678,53.2303]},
-  "cork-international-airport": {"iata":"ORK","icao":"EICK","type":"large","name":"Cork International Airport","zh":"科克国际机场","zhHant":"科克國際機場","city":"ie-cork","timezone":"Europe/Dublin","position":[-8.4911,51.8413]},
-  "donegal-airport": {"iata":"CFN","icao":"EIDL","type":"medium","name":"Donegal Airport","zh":"多尼戈尔机场","zhHant":"多尼戈爾機場","city":"ie-donegal","timezone":"Europe/Dublin","position":[-8.341,55.0442]},
-  "dublin-airport": {"iata":"DUB","icao":"EIDW","type":"hub","name":"Dublin Airport","zh":"都柏林机场","zhHant":"都柏林機場","city":"ie-dublin","timezone":"Europe/Dublin","position":[-6.2621,53.4287]},
-  "inisheer-aerodrome": {"iata":"INQ","icao":"EIIR","type":"small","name":"Inisheer Aerodrome","zh":"伊尼希尔岛机场","zhHant":"伊尼希爾島機場","city":"ie-inis-oirr","timezone":"Europe/Dublin","position":[-9.5109,53.0647]},
-  "inishmaan-aerodrome": {"iata":"IIA","icao":"EIMN","type":"small","name":"Inishmaan Aerodrome","zh":"伊尼什马恩岛机场","zhHant":"伊尼什萌島機場","city":"ie-inis-meain","timezone":"Europe/Dublin","position":[-9.5681,53.093]},
-  "inishmore-aerodrome": {"iata":"IOR","icao":"EIIM","type":"small","name":"Inishmore Aerodrome","zh":"伊尼什莫尔岛机场","zhHant":"伊尼什莫爾島機場","city":"ie-inis-mor","timezone":"Europe/Dublin","position":[-9.6536,53.1067]},
-  "ireland-west-airport": {"iata":"NOC","icao":"EIKN","type":"large","name":"Ireland West Airport","zh":"西爱尔兰机场","zhHant":"西愛爾蘭機場","city":"ie-knock","timezone":"Europe/Dublin","position":[-8.817,53.9104]},
-  "kerry-airport": {"iata":"KIR","icao":"EIKY","type":"medium","name":"Kerry Airport","zh":"凯里机场","zhHant":"凱里機場","city":"ie-kerry","timezone":"Europe/Dublin","position":[-9.5238,52.1809]},
-  "shannon-airport": {"iata":"SNN","icao":"EINN","type":"large","name":"Shannon Airport","zh":"香农机场","zhHant":"香農機場","city":"ie-shannon","timezone":"Europe/Dublin","position":[-8.9248,52.702]}
+  "connemara-regional-airport": {"iata":"NNR","icao":"EICA","type":"small","names":{"en":"Connemara Regional Airport","zh-Hans":"康尼马拉机场","zh-Hant":"康尼馬拉機場"},"city":"ie-connemara","timezone":"Europe/Dublin","position":[-9.4678,53.2303]},
+  "cork-international-airport": {"iata":"ORK","icao":"EICK","type":"large","names":{"en":"Cork International Airport","zh-Hans":"科克国际机场","zh-Hant":"科克國際機場"},"city":"ie-cork","timezone":"Europe/Dublin","position":[-8.4911,51.8413]},
+  "donegal-airport": {"iata":"CFN","icao":"EIDL","type":"medium","names":{"en":"Donegal Airport","zh-Hans":"多尼戈尔机场","zh-Hant":"多尼戈爾機場"},"city":"ie-donegal","timezone":"Europe/Dublin","position":[-8.341,55.0442]},
+  "dublin-airport": {"iata":"DUB","icao":"EIDW","type":"hub","names":{"en":"Dublin Airport","zh-Hans":"都柏林机场","zh-Hant":"都柏林機場"},"city":"ie-dublin","timezone":"Europe/Dublin","position":[-6.2621,53.4287]},
+  "inisheer-aerodrome": {"iata":"INQ","icao":"EIIR","type":"small","names":{"en":"Inisheer Aerodrome","zh-Hans":"伊尼希尔岛机场","zh-Hant":"伊尼希爾島機場"},"city":"ie-inis-oirr","timezone":"Europe/Dublin","position":[-9.5109,53.0647]},
+  "inishmaan-aerodrome": {"iata":"IIA","icao":"EIMN","type":"small","names":{"en":"Inishmaan Aerodrome","zh-Hans":"伊尼什马恩岛机场","zh-Hant":"伊尼什萌島機場"},"city":"ie-inis-meain","timezone":"Europe/Dublin","position":[-9.5681,53.093]},
+  "inishmore-aerodrome": {"iata":"IOR","icao":"EIIM","type":"small","names":{"en":"Inishmore Aerodrome","zh-Hans":"伊尼什莫尔岛机场","zh-Hant":"伊尼什莫爾島機場"},"city":"ie-inis-mor","timezone":"Europe/Dublin","position":[-9.6536,53.1067]},
+  "ireland-west-airport": {"iata":"NOC","icao":"EIKN","type":"large","names":{"en":"Ireland West Airport","zh-Hans":"西爱尔兰机场","zh-Hant":"西愛爾蘭機場"},"city":"ie-knock","timezone":"Europe/Dublin","position":[-8.817,53.9104]},
+  "kerry-airport": {"iata":"KIR","icao":"EIKY","type":"medium","names":{"en":"Kerry Airport","zh-Hans":"凯里机场","zh-Hant":"凱里機場"},"city":"ie-kerry","timezone":"Europe/Dublin","position":[-9.5238,52.1809]},
+  "shannon-airport": {"iata":"SNN","icao":"EINN","type":"large","names":{"en":"Shannon Airport","zh-Hans":"香农机场","zh-Hant":"香農機場"},"city":"ie-shannon","timezone":"Europe/Dublin","position":[-8.9248,52.702]}
 }

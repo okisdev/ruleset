@@ -1,7 +1,7 @@
 {
-  "name": "Best Western Plus",
-  "zh": "Best Western Plus",
-  "zhHant": "Best Western Plus",
+  "names": {
+    "en": "Best Western Plus"
+  },
   "owner": "best-western",
   "category": "lifestyle",
   "type": "lodging",

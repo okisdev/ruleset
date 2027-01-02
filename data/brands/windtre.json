@@ -1,7 +1,7 @@
 {
-  "name": "WINDTRE",
-  "zh": "WINDTRE",
-  "zhHant": "WINDTRE",
+  "names": {
+    "en": "WINDTRE"
+  },
   "owner": "ck-hutchison",
   "category": "lifestyle",
   "type": "telecom",

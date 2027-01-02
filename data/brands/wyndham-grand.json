@@ -1,7 +1,9 @@
 {
-  "name": "Wyndham Grand",
-  "zh": "温德姆至尊酒店",
-  "zhHant": "溫德姆至尊酒店",
+  "names": {
+    "en": "Wyndham Grand",
+    "zh-Hans": "温德姆至尊酒店",
+    "zh-Hant": "溫德姆至尊酒店"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

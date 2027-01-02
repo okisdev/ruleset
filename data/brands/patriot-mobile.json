@@ -1,7 +1,7 @@
 {
-  "name": "Patriot Mobile",
-  "zh": "Patriot Mobile",
-  "zhHant": "Patriot Mobile",
+  "names": {
+    "en": "Patriot Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Transatel",
-  "zh": "Transatel",
-  "zhHant": "Transatel",
+  "names": {
+    "en": "Transatel"
+  },
   "owner": "ntt",
   "category": "lifestyle",
   "type": "telecom",

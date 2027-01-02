@@ -1,7 +1,7 @@
 {
-  "name": "Powell's Books",
-  "zh": "Powell's Books",
-  "zhHant": "Powell's Books",
+  "names": {
+    "en": "Powell's Books"
+  },
   "category": "shopping",
   "type": "books",
   "about": "波特兰的书店",

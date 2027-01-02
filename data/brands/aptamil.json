@@ -1,7 +1,9 @@
 {
-  "name": "Aptamil",
-  "zh": "爱他美",
-  "zhHant": "愛他美",
+  "names": {
+    "en": "Aptamil",
+    "zh-Hans": "爱他美",
+    "zh-Hant": "愛他美"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "奶粉",

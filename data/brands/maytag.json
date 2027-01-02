@@ -1,7 +1,9 @@
 {
-  "name": "Maytag",
-  "zh": "美泰克",
-  "zhHant": "美泰克",
+  "names": {
+    "en": "Maytag",
+    "zh-Hans": "美泰克",
+    "zh-Hant": "美泰克"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "惠而浦旗下的家电",

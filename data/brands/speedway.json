@@ -1,7 +1,7 @@
 {
-  "name": "Speedway",
-  "zh": "Speedway",
-  "zhHant": "Speedway",
+  "names": {
+    "en": "Speedway"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "美国的加油站和便利店",

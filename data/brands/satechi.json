@@ -1,7 +1,7 @@
 {
-  "name": "Satechi",
-  "zh": "Satechi",
-  "zhHant": "Satechi",
+  "names": {
+    "en": "Satechi"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "充电配件",

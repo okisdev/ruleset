@@ -1,7 +1,9 @@
 {
-  "name": "Fukuoka City Subway",
-  "zh": "福冈市地铁",
-  "zhHant": "福岡市地鐵",
+  "names": {
+    "en": "Fukuoka City Subway",
+    "zh-Hans": "福冈市地铁",
+    "zh-Hant": "福岡市地鐵"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的地铁",

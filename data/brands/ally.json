@@ -1,7 +1,7 @@
 {
-  "name": "Ally Bank",
-  "zh": "Ally Bank",
-  "zhHant": "Ally Bank",
+  "names": {
+    "en": "Ally Bank"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

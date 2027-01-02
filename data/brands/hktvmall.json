@@ -1,7 +1,7 @@
 {
-  "name": "HKTVmall",
-  "zh": "HKTVmall",
-  "zhHant": "HKTVmall",
+  "names": {
+    "en": "HKTVmall"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "香港的网上商场",

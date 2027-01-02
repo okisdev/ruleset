@@ -1,7 +1,9 @@
 {
-  "name": "Aloft Hotels",
-  "zh": "雅乐轩酒店",
-  "zhHant": "雅樂軒酒店",
+  "names": {
+    "en": "Aloft Hotels",
+    "zh-Hans": "雅乐轩酒店",
+    "zh-Hant": "雅樂軒酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

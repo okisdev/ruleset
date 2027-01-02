@@ -1,7 +1,7 @@
 {
-  "name": "HelloJets",
-  "zh": "HelloJets",
-  "zhHant": "HelloJets",
+  "names": {
+    "en": "HelloJets"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "罗马尼亚的航空公司",

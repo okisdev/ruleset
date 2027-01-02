@@ -1,7 +1,7 @@
 {
-  "name": "RackNerd",
-  "zh": "RackNerd",
-  "zhHant": "RackNerd",
+  "names": {
+    "en": "RackNerd"
+  },
   "category": "cloud",
   "type": "software",
   "about": "云主机",

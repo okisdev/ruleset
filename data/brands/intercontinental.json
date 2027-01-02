@@ -1,7 +1,9 @@
 {
-  "name": "InterContinental",
-  "zh": "洲际酒店",
-  "zhHant": "洲際酒店",
+  "names": {
+    "en": "InterContinental",
+    "zh-Hans": "洲际酒店",
+    "zh-Hant": "洲際酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

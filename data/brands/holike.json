@@ -1,7 +1,9 @@
 {
-  "name": "Holike",
-  "zh": "好莱客",
-  "zhHant": "好萊客",
+  "names": {
+    "en": "Holike",
+    "zh-Hans": "好莱客",
+    "zh-Hant": "好萊客"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "定制衣柜",

@@ -1,7 +1,7 @@
 {
-  "name": "Netflix",
-  "zh": "Netflix",
-  "zhHant": "Netflix",
+  "names": {
+    "en": "Netflix"
+  },
   "category": "video",
   "type": "streaming",
   "about": "流媒体",

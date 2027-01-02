@@ -1,7 +1,7 @@
 {
-  "name": "OpenTable",
-  "zh": "OpenTable",
-  "zhHant": "OpenTable",
+  "names": {
+    "en": "OpenTable"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "餐厅订位",

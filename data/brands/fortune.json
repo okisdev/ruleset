@@ -1,7 +1,9 @@
 {
-  "name": "Fortune",
-  "zh": "财富",
-  "zhHant": "財富",
+  "names": {
+    "en": "Fortune",
+    "zh-Hans": "财富",
+    "zh-Hant": "財富"
+  },
   "category": "news",
   "type": "news",
   "about": "商业杂志",

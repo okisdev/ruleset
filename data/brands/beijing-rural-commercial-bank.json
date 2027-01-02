@@ -1,7 +1,9 @@
 {
-  "name": "Beijing Rural Commercial Bank",
-  "zh": "北京农商银行",
-  "zhHant": "北京農商銀行",
+  "names": {
+    "en": "Beijing Rural Commercial Bank",
+    "zh-Hans": "北京农商银行",
+    "zh-Hant": "北京農商銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

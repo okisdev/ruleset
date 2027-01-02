@@ -754,7 +754,7 @@ cn-hongning-railway	line		红柠铁路	osm:r8396839
 cn-hongpailou-flyover-link	line		红牌楼疏解线	osm:r21914325
 cn-hongqi-line	line		虹七线	osm:r10649685
 cn-hongtangxiang-flyover-link	line		洪塘乡疏解线	osm:r11278571
-cn-hongui-line	line		洪儀線	osm:r6346667
+cn-hongui-line	line		洪仪线	osm:r6346667
 cn-hongyi-line	line		红一线	osm:r10802092
 cn-hongzhen-branch	line		洪镇支线	osm:r19946368
 cn-hongzhuang-link	line		洪庄联络线	osm:r11305993
@@ -1352,7 +1352,7 @@ cn-mimeng-high-speed-line	line		弥蒙高速线	osm:r11950929
 cn-minhe-branch	line		民和支线	osm:r10873004
 cn-mixiong-connecting-line	line		米雄联络线	osm:r20149286
 cn-moxinpo-link	line		磨心坡联络线	osm:w669a25fa2fde
-cn-mtr-east-rail-lines	line		港鐵東鐵	osm:r6582964
+cn-mtr-east-rail-lines	line		港铁东铁	osm:r6582964
 cn-mu-emu-zuzouxingyou-line	line		牡动车组走行右线	osm:wff81fc41fc10
 cn-mu-emu-zuzouxingzuo-line	line		牡动车组走行左线	osm:w99acb2a670ed
 cn-mubai-link	line		穆白联络线	osm:r19479444
@@ -1956,7 +1956,7 @@ cn-wenlingbei-link	line		温岭北联络线	osm:r16771003
 cn-wensanluzhantingche-line	line		文三路站停车线	osm:wb294cb538419
 cn-wentao-link	line		温桃联络线	osm:w06c94cbabf01
 cn-wenzhounan-flyover-link	line		温州南疏解线	osm:r11281808
-cn-west-rail-line	line		西鐵綫	osm:r272079
+cn-west-rail-line	line		西铁线	osm:r272079
 cn-wubei-down-departure-line	line		武北下行发车线	osm:r19806911
 cn-wubei-down-freight-link	line		武北下行货车联络线	osm:r19806916
 cn-wubei-down-loop-departure-line	line		武北下行环发线	osm:r19806915

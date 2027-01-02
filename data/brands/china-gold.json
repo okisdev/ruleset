@@ -1,7 +1,9 @@
 {
-  "name": "China Gold",
-  "zh": "中国黄金",
-  "zhHant": "中國黃金",
+  "names": {
+    "en": "China Gold",
+    "zh-Hans": "中国黄金",
+    "zh-Hant": "中國黃金"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "金饰",

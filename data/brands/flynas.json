@@ -1,7 +1,9 @@
 {
-  "name": "flynas",
-  "zh": "纳斯航空",
-  "zhHant": "納斯航空",
+  "names": {
+    "en": "flynas",
+    "zh-Hans": "纳斯航空",
+    "zh-Hant": "納斯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "沙特的航空公司",

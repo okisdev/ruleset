@@ -1,7 +1,7 @@
 {
-  "name": "Endeavor Air",
-  "zh": "Endeavor Air",
-  "zhHant": "Endeavor Air",
+  "names": {
+    "en": "Endeavor Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

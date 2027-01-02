@@ -1,7 +1,7 @@
 {
-  "name": "Blockchain.com",
-  "zh": "Blockchain.com",
-  "zhHant": "Blockchain.com",
+  "names": {
+    "en": "Blockchain.com"
+  },
   "category": "finance",
   "type": "crypto",
   "domains": [

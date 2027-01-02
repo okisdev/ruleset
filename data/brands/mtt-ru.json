@@ -1,7 +1,9 @@
 {
-  "name": "MTT Russia",
-  "zh": "MTT 俄罗斯",
-  "zhHant": "MTT 俄羅斯",
+  "names": {
+    "en": "MTT Russia",
+    "zh-Hans": "MTT 俄罗斯",
+    "zh-Hant": "MTT 俄羅斯"
+  },
   "owner": "mts-group",
   "category": "lifestyle",
   "type": "telecom",

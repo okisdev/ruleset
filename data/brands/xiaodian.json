@@ -1,7 +1,9 @@
 {
-  "name": "Xiaodian",
-  "zh": "小电",
-  "zhHant": "小電",
+  "names": {
+    "en": "Xiaodian",
+    "zh-Hans": "小电",
+    "zh-Hant": "小電"
+  },
   "category": "lifestyle",
   "type": "power-bank",
   "about": "共享充电宝",

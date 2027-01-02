@@ -1,7 +1,7 @@
 {
-  "name": "Kakao T",
-  "zh": "Kakao T",
-  "zhHant": "Kakao T",
+  "names": {
+    "en": "Kakao T"
+  },
   "owner": "kakao",
   "category": "lifestyle",
   "type": "ride-hailing",

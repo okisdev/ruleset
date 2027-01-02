@@ -1,7 +1,9 @@
 {
-  "name": "Weiyun",
-  "zh": "微云",
-  "zhHant": "微雲",
+  "names": {
+    "en": "Weiyun",
+    "zh-Hans": "微云",
+    "zh-Hant": "微雲"
+  },
   "owner": "tencent",
   "category": "storage",
   "type": "software",

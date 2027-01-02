@@ -1,7 +1,7 @@
 {
-  "name": "Elsa-Tech",
-  "zh": "Elsa-Tech",
-  "zhHant": "Elsa-Tech",
+  "names": {
+    "en": "Elsa-Tech"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "科索沃的宽带",

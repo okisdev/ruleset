@@ -1,7 +1,9 @@
 {
-  "name": "ALDI",
-  "zh": "奥乐齐",
-  "zhHant": "奧樂齊",
+  "names": {
+    "en": "ALDI",
+    "zh-Hans": "奥乐齐",
+    "zh-Hant": "奧樂齊"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "德国的平价超市",

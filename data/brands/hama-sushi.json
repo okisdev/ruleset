@@ -1,7 +1,9 @@
 {
-  "name": "Hama Sushi",
-  "zh": "滨寿司",
-  "zhHant": "濱壽司",
+  "names": {
+    "en": "Hama Sushi",
+    "zh-Hans": "滨寿司",
+    "zh-Hant": "濱壽司"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "回转寿司",

@@ -1,7 +1,9 @@
 {
-  "name": "Makita",
-  "zh": "牧田",
-  "zhHant": "牧田",
+  "names": {
+    "en": "Makita",
+    "zh-Hans": "牧田",
+    "zh-Hant": "牧田"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "电动工具",

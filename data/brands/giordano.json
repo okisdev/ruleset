@@ -1,7 +1,9 @@
 {
-  "name": "Giordano",
-  "zh": "佐丹奴",
-  "zhHant": "佐丹奴",
+  "names": {
+    "en": "Giordano",
+    "zh-Hans": "佐丹奴",
+    "zh-Hant": "佐丹奴"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "香港的休闲服饰",

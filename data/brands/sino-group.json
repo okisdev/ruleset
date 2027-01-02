@@ -1,7 +1,9 @@
 {
-  "name": "Sino Group",
-  "zh": "信和集团",
-  "zhHant": "信和集團",
+  "names": {
+    "en": "Sino Group",
+    "zh-Hans": "信和集团",
+    "zh-Hant": "信和集團"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的开发商",

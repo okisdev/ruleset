@@ -1,7 +1,7 @@
 {
-  "name": "Net Kabel",
-  "zh": "Net Kabel",
-  "zhHant": "Net Kabel",
+  "names": {
+    "en": "Net Kabel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "北马其顿的宽带",

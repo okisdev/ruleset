@@ -1,7 +1,7 @@
 {
-  "name": "Net at Once",
-  "zh": "Net at Once",
-  "zhHant": "Net at Once",
+  "names": {
+    "en": "Net at Once"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞典的宽带",

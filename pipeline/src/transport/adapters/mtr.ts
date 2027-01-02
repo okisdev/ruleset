@@ -1,7 +1,8 @@
-import type { IndoorGraph, StationPlan } from '../../formats.ts';
+import type { IndoorGraph } from '../../formats.ts';
+import { calledIn, type Columns, localTo } from '../../spelling.ts';
 import { Sections } from '../geometry.ts';
 import type { Draft } from '../import.ts';
-import type { Code, FareTable, Headway, Line, Pattern, Place, Point } from '../model.ts';
+import type { Code, Facilities, FareTable, Headway, Line, Pattern, Place, Point } from '../model.ts';
 import { readManifest, readOperators } from '../store.ts';
 import {
   type AdapterContext,
@@ -9,13 +10,16 @@ import {
   type CityPattern,
   type CityPoint,
   codesOf,
+  type DrawnPlan,
   exitsOf,
   type GtfsCalendar,
   operatorOf,
+  plansOf,
   reader,
   walks,
 } from './common.ts';
 
+type Equipped = Facilities['places'][string][number];
 type Group = 'rail' | 'airport' | 'light';
 interface Release {
   version: string;
@@ -72,7 +76,7 @@ export function mtr(id: string, folder: string, known: AdapterContext): Draft {
       : [...new Set([...(served.get(key) ?? []).map(({ line }) => line), ...tolled])].map((line) => `${line}-${code}`);
   const hill = new Set(patterns.filter(({ mode }) => mode === 'funicular').flatMap(({ stops }) => stops));
   const places = Object.entries(points).map(([key, point]): Place => {
-    const { name, zh = name, zhHant = zh, codes, fareIds = {}, arrivalCode, aliases = [], position, special } = point;
+    const { name, zh, zhHant, codes, fareIds = {}, arrivalCode, aliases = [], position, special } = point;
     proposals.set(
       key,
       !tram(key) ? `=${key}` : hill.has(key) ? `peak tram ${name.replace(/ station$/i, '')}` : `tram ${name}`,
@@ -82,9 +86,7 @@ export function mtr(id: string, folder: string, known: AdapterContext): Draft {
     return {
       id: key,
       kind: tram(key) ? 'stop' : 'station',
-      name,
-      zh,
-      zhHant,
+      ...calledIn('hk', { name, zh, zhHant }),
       position,
       ...(special ? { occasional: true as const } : {}),
       ...(words.length ? { aliases: words } : {}),
@@ -106,9 +108,8 @@ export function mtr(id: string, folder: string, known: AdapterContext): Draft {
     places.push({
       id: border,
       kind: 'station',
-      name: station.name,
-      zh: station.zh,
-      zhHant: station.zhHant,
+      names: station.names,
+      ...localTo('hk'),
       position: station.position,
       ...(station.city ? { city: station.city } : {}),
       codes: codesOf('cr-telegraph', ['XJA']),
@@ -120,7 +121,7 @@ export function mtr(id: string, folder: string, known: AdapterContext): Draft {
     const surfaced = surface.patterns.includes(pattern);
     const { mode, color } = pattern;
     const own = mode === 'light-rail' || surfaced;
-    const names =
+    const names: Columns =
       mode === 'funicular'
         ? { name: 'Peak Tram', zh: '山顶缆车', zhHant: '山頂纜車' }
         : surfaced
@@ -129,16 +130,20 @@ export function mtr(id: string, folder: string, known: AdapterContext): Draft {
               zh: `电车 ${pattern.zh}`,
               zhHant: `電車 ${pattern.zhHant}`,
             }
-          : { name: pattern.name, zh: pattern.zh ?? pattern.name, zhHant: pattern.zhHant ?? pattern.name };
+          : { name: pattern.name, zh: pattern.zh, zhHant: pattern.zhHant };
     proposals.set(
       key,
-      mode === 'light-rail' ? `light rail ${key}` : surfaced && mode !== 'funicular' ? `tram route ${key}` : names.name,
+      mode === 'light-rail'
+        ? `light rail ${key}`
+        : surfaced && mode !== 'funicular'
+          ? `tram route ${key}`
+          : names.name!,
     );
     return {
       id: key,
       role: 'service',
       mode,
-      ...names,
+      ...calledIn('hk', names),
       operators: [operator(pattern.operator)],
       color,
       ...(own && !surfaced ? { sign: key } : own ? {} : { sign: key }),
@@ -212,7 +217,7 @@ export function mtr(id: string, folder: string, known: AdapterContext): Draft {
   const facilities = Object.fromEntries(
     Object.entries(release.facilities.stations).flatMap(([key, rows]) => {
       const place = trains.get(key) ?? byFare.get(key);
-      return place ? [[place, rows]] : [];
+      return place ? [[place, rows.map(([kind, en, chinese]): Equipped => [kind, { en, 'zh-Hant': chinese }])]] : [];
     }),
   );
   return {
@@ -242,9 +247,17 @@ export function mtr(id: string, folder: string, known: AdapterContext): Draft {
     links,
     exits: exitsOf(read('exits')),
     fares,
-    plans: read<Record<string, StationPlan>>('indoor'),
+    plans: plansOf('hk', read<Record<string, DrawnPlan>>('indoor')),
     graphs: read<Record<string, IndoorGraph>>('pedestrian'),
-    facilities: { kinds: release.facilities.categories, places: facilities },
+    facilities: {
+      kinds: Object.fromEntries(
+        Object.entries(release.facilities.categories).map(([kind, [en, chinese]]) => [
+          kind,
+          { en, 'zh-Hant': chinese },
+        ]),
+      ),
+      places: facilities,
+    },
     proposals,
   };
 }

@@ -1,7 +1,7 @@
 {
-  "name": "ReserveCalifornia",
-  "zh": "ReserveCalifornia",
-  "zhHant": "ReserveCalifornia",
+  "names": {
+    "en": "ReserveCalifornia"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "加州公园的营地",

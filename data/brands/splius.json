@@ -1,7 +1,7 @@
 {
-  "name": "Splius",
-  "zh": "Splius",
-  "zhHant": "Splius",
+  "names": {
+    "en": "Splius"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的宽带",

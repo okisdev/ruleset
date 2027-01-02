@@ -1,7 +1,9 @@
 {
-  "name": "The History of Whoo",
-  "zh": "Whoo 后",
-  "zhHant": "Whoo 后",
+  "names": {
+    "en": "The History of Whoo",
+    "zh-Hans": "Whoo 后",
+    "zh-Hant": "Whoo 后"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤"

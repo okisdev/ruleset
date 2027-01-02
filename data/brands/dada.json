@@ -1,7 +1,9 @@
 {
-  "name": "Dada",
-  "zh": "达达快送",
-  "zhHant": "達達快送",
+  "names": {
+    "en": "Dada",
+    "zh-Hans": "达达快送",
+    "zh-Hant": "達達快送"
+  },
   "owner": "jd",
   "category": "lifestyle",
   "type": "courier",

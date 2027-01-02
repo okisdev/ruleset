@@ -1,7 +1,9 @@
 {
-  "name": "Fuji Dream Airlines",
-  "zh": "富士梦幻航空",
-  "zhHant": "富士夢幻航空",
+  "names": {
+    "en": "Fuji Dream Airlines",
+    "zh-Hans": "富士梦幻航空",
+    "zh-Hant": "富士夢幻航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

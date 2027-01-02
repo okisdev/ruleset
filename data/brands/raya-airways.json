@@ -1,7 +1,7 @@
 {
-  "name": "Raya Airways",
-  "zh": "Raya Airways",
-  "zhHant": "Raya Airways",
+  "names": {
+    "en": "Raya Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马来西亚的货运航空公司",

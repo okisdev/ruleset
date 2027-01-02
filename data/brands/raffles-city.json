@@ -1,7 +1,9 @@
 {
-  "name": "Raffles City",
-  "zh": "来福士",
-  "zhHant": "來福士",
+  "names": {
+    "en": "Raffles City",
+    "zh-Hans": "来福士",
+    "zh-Hant": "來福士"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "凯德的商场",

@@ -1,7 +1,9 @@
 {
-  "name": "Hongguo",
-  "zh": "红果短剧",
-  "zhHant": "紅果短劇",
+  "names": {
+    "en": "Hongguo",
+    "zh-Hans": "红果短剧",
+    "zh-Hant": "紅果短劇"
+  },
   "owner": "bytedance",
   "category": "video",
   "type": "streaming",

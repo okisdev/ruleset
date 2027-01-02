@@ -1,7 +1,7 @@
 {
-  "name": "Texas Roadhouse",
-  "zh": "Texas Roadhouse",
-  "zhHant": "Texas Roadhouse",
+  "names": {
+    "en": "Texas Roadhouse"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的牛排馆",

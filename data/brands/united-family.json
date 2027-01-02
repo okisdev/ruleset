@@ -1,7 +1,9 @@
 {
-  "name": "United Family Healthcare",
-  "zh": "和睦家医疗",
-  "zhHant": "和睦家醫療",
+  "names": {
+    "en": "United Family Healthcare",
+    "zh-Hans": "和睦家医疗",
+    "zh-Hant": "和睦家醫療"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "私立医院",

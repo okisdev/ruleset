@@ -1,7 +1,9 @@
 {
-  "name": "Gaylord Hotels",
-  "zh": "盖洛德酒店",
-  "zhHant": "蓋洛德酒店",
+  "names": {
+    "en": "Gaylord Hotels",
+    "zh-Hans": "盖洛德酒店",
+    "zh-Hant": "蓋洛德酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

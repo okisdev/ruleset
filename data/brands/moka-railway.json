@@ -1,7 +1,9 @@
 {
-  "name": "Moka Railway",
-  "zh": "真冈铁道",
-  "zhHant": "真岡鐵道",
+  "names": {
+    "en": "Moka Railway",
+    "zh-Hans": "真冈铁道",
+    "zh-Hant": "真岡鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

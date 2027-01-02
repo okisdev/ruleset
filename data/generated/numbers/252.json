@@ -1,20 +1,20 @@
 {
   "places": [
-    {"name":"Mogadishu"},
-    {"name":"Hargeisa"},
-    {"name":"Garowe"}
+    {"names":{"en":"Mogadishu"}},
+    {"names":{"en":"Hargeisa"}},
+    {"names":{"en":"Garowe"}}
   ],
   "carriers": [
-    {"name":"Telesom"},
-    {"name":"Nationlink"},
-    {"name":"AirSom"},
-    {"name":"Golis Telecom"},
-    {"name":"Hormuud"},
-    {"name":"Somtel"},
-    {"name":"Somali Networks"},
-    {"name":"SomNet"},
-    {"name":"Amtel"},
-    {"name":"STG"}
+    {"names":{"en":"Telesom"}},
+    {"names":{"en":"Nationlink"}},
+    {"names":{"en":"AirSom"}},
+    {"names":{"en":"Golis Telecom"}},
+    {"names":{"en":"Hormuud"}},
+    {"names":{"en":"Somtel"}},
+    {"names":{"en":"Somali Networks"}},
+    {"names":{"en":"SomNet"}},
+    {"names":{"en":"Amtel"}},
+    {"names":{"en":"STG"}}
   ],
   "prefixes": {
     "2521": [0,null],

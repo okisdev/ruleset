@@ -1,7 +1,7 @@
 {
-  "name": "U Mobile",
-  "zh": "U Mobile",
-  "zhHant": "U Mobile",
+  "names": {
+    "en": "U Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的运营商",

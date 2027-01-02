@@ -1,7 +1,7 @@
 {
-  "name": "Xplore",
-  "zh": "Xplore",
-  "zhHant": "Xplore",
+  "names": {
+    "en": "Xplore"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的卫星宽带",

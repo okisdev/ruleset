@@ -1,4 +1,4 @@
 {
-  "bermuda": {"name":"Bermuda","zh":"百慕大","zhHant":"百慕達","subdivision":"HAM","position":[-64.74,32.32],"timezone":"Atlantic/Bermuda","wikidata":"Q23635"},
-  "hamilton": {"name":"Hamilton","zh":"哈密尔顿","zhHant":"漢密爾頓","subdivision":"PEM","position":[-64.7839,32.2942],"timezone":"Atlantic/Bermuda","population":52000,"wikidata":"Q30985"}
+  "bermuda": {"names":{"en":"Bermuda","zh-Hans":"百慕大","zh-Hant":"百慕達"},"subdivision":"HAM","position":[-64.74,32.32],"timezone":"Atlantic/Bermuda","wikidata":"Q23635"},
+  "hamilton": {"names":{"en":"Hamilton","zh-Hans":"哈密尔顿","zh-Hant":"漢密爾頓"},"subdivision":"PEM","position":[-64.7839,32.2942],"timezone":"Atlantic/Bermuda","population":52000,"wikidata":"Q30985"}
 }

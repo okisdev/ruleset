@@ -1,7 +1,9 @@
 {
-  "name": "Nongfu Spring",
-  "zh": "农夫山泉",
-  "zhHant": "農夫山泉",
+  "names": {
+    "en": "Nongfu Spring",
+    "zh-Hans": "农夫山泉",
+    "zh-Hant": "農夫山泉"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "饮用水",

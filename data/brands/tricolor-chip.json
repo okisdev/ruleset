@@ -1,7 +1,7 @@
 {
-  "name": "Tricolor Chip",
-  "zh": "Tricolor Chip",
-  "zhHant": "Tricolor Chip",
+  "names": {
+    "en": "Tricolor Chip"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

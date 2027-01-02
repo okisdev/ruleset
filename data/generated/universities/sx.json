@@ -1,4 +1,4 @@
 {
-  "00kgqwj69": {"name":"American University of Integrative Sciences","aliases":["AUIS","St Maarten School of Medicine","USESOM","University of Sint Eustatius School of Medicine"],"place":"Koolbaai","position":[-63.0852,18.0347],"domains":["auis.edu"],"url":"https://auis.edu//","established":1999,"links":2},
-  "02hnxxp83": {"name":"American University of the Caribbean School of Medicine","zh":"加勒比美国大学","zhHant":"加勒比美國大學","aliases":["AUC"],"place":"Philipsburg","position":[-63.1269,18.0503],"domains":["aucmed.edu"],"url":"https://www.aucmed.edu/","established":1978,"links":10}
+  "00kgqwj69": {"names":{"en":"American University of Integrative Sciences"},"aliases":["AUIS","St Maarten School of Medicine","USESOM","University of Sint Eustatius School of Medicine"],"place":"Koolbaai","position":[-63.0852,18.0347],"domains":["auis.edu"],"url":"https://auis.edu//","established":1999,"links":2},
+  "02hnxxp83": {"names":{"en":"American University of the Caribbean School of Medicine","zh-Hans":"加勒比美国大学","zh-Hant":"加勒比美國大學"},"aliases":["AUC"],"place":"Philipsburg","position":[-63.1269,18.0503],"domains":["aucmed.edu"],"url":"https://www.aucmed.edu/","established":1978,"links":10}
 }

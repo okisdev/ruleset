@@ -1,3 +1,3 @@
 {
-  "djibouti-ambouli-airport": {"iata":"JIB","icao":"HDAM","type":"large","name":"Djibouti-Ambouli Airport","zh":"吉布提-安布利国际机场","zhHant":"吉布提-安布利國際機場","city":"dj-djibouti","timezone":"Africa/Djibouti","position":[43.1595,11.5473]}
+  "djibouti-ambouli-airport": {"iata":"JIB","icao":"HDAM","type":"large","names":{"en":"Djibouti-Ambouli Airport","zh-Hans":"吉布提-安布利国际机场","zh-Hant":"吉布提-安布利國際機場"},"city":"dj-djibouti","timezone":"Africa/Djibouti","position":[43.1595,11.5473]}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Lubandaojia",
-  "zh": "鲁班到家",
-  "zhHant": "魯班到家",
+  "names": {
+    "en": "Lubandaojia",
+    "zh-Hans": "鲁班到家",
+    "zh-Hant": "魯班到家"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "安装维修",

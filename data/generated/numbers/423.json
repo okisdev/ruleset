@@ -1,15 +1,15 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Telecom Liechtenstein"},
-    {"name":"Cubic"},
-    {"name":"Dimoco"},
-    {"name":"FL1"},
-    {"name":"Datamobile AG"},
-    {"name":"Velos IoT"},
-    {"name":"First Mobile"},
-    {"name":"Swisscom"},
-    {"name":"Salt"}
+    {"names":{"en":"Telecom Liechtenstein"}},
+    {"names":{"en":"Cubic"}},
+    {"names":{"en":"Dimoco"}},
+    {"names":{"en":"FL1"}},
+    {"names":{"en":"Datamobile AG"}},
+    {"names":{"en":"Velos IoT"}},
+    {"names":{"en":"First Mobile"}},
+    {"names":{"en":"Swisscom"}},
+    {"names":{"en":"Salt"}}
   ],
   "prefixes": {
     "42364": [null,0],

@@ -1,7 +1,7 @@
 {
-  "name": "ZOZOTOWN",
-  "zh": "ZOZOTOWN",
-  "zhHant": "ZOZOTOWN",
+  "names": {
+    "en": "ZOZOTOWN"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "日本的服装电商",

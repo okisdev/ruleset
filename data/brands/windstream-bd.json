@@ -1,7 +1,9 @@
 {
-  "name": "Windstream Communication Bangladesh",
-  "zh": "Windstream Communication 孟加拉国",
-  "zhHant": "Windstream Communication 孟加拉",
+  "names": {
+    "en": "Windstream Communication Bangladesh",
+    "zh-Hans": "Windstream Communication 孟加拉国",
+    "zh-Hant": "Windstream Communication 孟加拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

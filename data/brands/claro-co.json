@@ -1,7 +1,9 @@
 {
-  "name": "Claro Colombia",
-  "zh": "Claro 哥伦比亚",
-  "zhHant": "Claro 哥倫比亞",
+  "names": {
+    "en": "Claro Colombia",
+    "zh-Hans": "Claro 哥伦比亚",
+    "zh-Hant": "Claro 哥倫比亞"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

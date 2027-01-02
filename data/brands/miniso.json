@@ -1,7 +1,9 @@
 {
-  "name": "MINISO",
-  "zh": "名创优品",
-  "zhHant": "名創優品",
+  "names": {
+    "en": "MINISO",
+    "zh-Hans": "名创优品",
+    "zh-Hant": "名創優品"
+  },
   "owner": "miniso",
   "category": "shopping",
   "type": "household",

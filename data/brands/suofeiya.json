@@ -1,7 +1,9 @@
 {
-  "name": "Suofeiya",
-  "zh": "索菲亚家居",
-  "zhHant": "索菲亞家居",
+  "names": {
+    "en": "Suofeiya",
+    "zh-Hans": "索菲亚家居",
+    "zh-Hant": "索菲亞家居"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "定制衣柜",

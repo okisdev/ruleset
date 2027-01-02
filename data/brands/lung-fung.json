@@ -1,7 +1,9 @@
 {
-  "name": "Lung Fung",
-  "zh": "龙丰药房",
-  "zhHant": "龍豐藥房",
+  "names": {
+    "en": "Lung Fung",
+    "zh-Hans": "龙丰药房",
+    "zh-Hant": "龍豐藥房"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "香港的药妆",

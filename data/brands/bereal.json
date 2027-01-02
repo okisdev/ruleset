@@ -1,7 +1,7 @@
 {
-  "name": "BeReal",
-  "zh": "BeReal",
-  "zhHant": "BeReal",
+  "names": {
+    "en": "BeReal"
+  },
   "category": "social",
   "type": "social",
   "about": "照片社交",

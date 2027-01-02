@@ -1,7 +1,7 @@
 {
-  "name": "art'otel",
-  "zh": "art'otel",
-  "zhHant": "art'otel",
+  "names": {
+    "en": "art'otel"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

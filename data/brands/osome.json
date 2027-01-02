@@ -1,7 +1,7 @@
 {
-  "name": "Osome",
-  "zh": "Osome",
-  "zhHant": "Osome",
+  "names": {
+    "en": "Osome"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "公司秘书",

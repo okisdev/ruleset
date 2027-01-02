@@ -1,7 +1,9 @@
 {
-  "name": "Mattel Mauritania",
-  "zh": "Mattel 毛里塔尼亚",
-  "zhHant": "Mattel 毛里塔尼亞",
+  "names": {
+    "en": "Mattel Mauritania",
+    "zh-Hans": "Mattel 毛里塔尼亚",
+    "zh-Hant": "Mattel 毛里塔尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "毛里塔尼亚的运营商",

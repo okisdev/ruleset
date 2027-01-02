@@ -1,7 +1,9 @@
 {
-  "name": "Zhuomuniao",
-  "zh": "啄木鸟维修",
-  "zhHant": "啄木鳥維修",
+  "names": {
+    "en": "Zhuomuniao",
+    "zh-Hans": "啄木鸟维修",
+    "zh-Hant": "啄木鳥維修"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "家电维修",

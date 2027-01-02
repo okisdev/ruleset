@@ -1,7 +1,7 @@
 {
-  "name": "Moi Mobiili",
-  "zh": "Moi Mobiili",
-  "zhHant": "Moi Mobiili",
+  "names": {
+    "en": "Moi Mobiili"
+  },
   "owner": "telenor-group",
   "category": "lifestyle",
   "type": "telecom",

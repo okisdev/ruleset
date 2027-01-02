@@ -1,7 +1,9 @@
 {
-  "name": "Uganda Airlines",
-  "zh": "乌干达航空",
-  "zhHant": "烏干達航空",
+  "names": {
+    "en": "Uganda Airlines",
+    "zh-Hans": "乌干达航空",
+    "zh-Hant": "烏干達航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌干达的航空公司"

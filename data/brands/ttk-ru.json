@@ -1,7 +1,7 @@
 {
-  "name": "TransTeleCom",
-  "zh": "TransTeleCom",
-  "zhHant": "TransTeleCom",
+  "names": {
+    "en": "TransTeleCom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

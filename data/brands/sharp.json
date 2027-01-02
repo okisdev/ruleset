@@ -1,7 +1,9 @@
 {
-  "name": "Sharp",
-  "zh": "夏普",
-  "zhHant": "聲寶",
+  "names": {
+    "en": "Sharp",
+    "zh-Hans": "夏普",
+    "zh-Hant": "聲寶"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家电",

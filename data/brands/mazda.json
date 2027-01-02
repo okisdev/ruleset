@@ -1,7 +1,9 @@
 {
-  "name": "Mazda",
-  "zh": "马自达",
-  "zhHant": "萬事得",
+  "names": {
+    "en": "Mazda",
+    "zh-Hans": "马自达",
+    "zh-Hant": "萬事得"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

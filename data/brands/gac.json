@@ -1,7 +1,9 @@
 {
-  "name": "GAC",
-  "zh": "广汽集团",
-  "zhHant": "廣汽集團",
+  "names": {
+    "en": "GAC",
+    "zh-Hans": "广汽集团",
+    "zh-Hant": "廣汽集團"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

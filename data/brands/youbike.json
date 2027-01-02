@@ -1,7 +1,9 @@
 {
-  "name": "YouBike",
-  "zh": "微笑单车",
-  "zhHant": "微笑單車",
+  "names": {
+    "en": "YouBike",
+    "zh-Hans": "微笑单车",
+    "zh-Hant": "微笑單車"
+  },
   "category": "lifestyle",
   "type": "bike-sharing",
   "about": "台湾的共享单车",

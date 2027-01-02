@@ -1,7 +1,9 @@
 {
-  "name": "Martinair",
-  "zh": "马丁航空",
-  "zhHant": "馬丁航空",
+  "names": {
+    "en": "Martinair",
+    "zh-Hans": "马丁航空",
+    "zh-Hant": "馬丁航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "荷兰的货运航空公司",

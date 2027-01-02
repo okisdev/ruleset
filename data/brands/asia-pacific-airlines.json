@@ -1,7 +1,7 @@
 {
-  "name": "Asia Pacific Airlines",
-  "zh": "Asia Pacific Airlines",
-  "zhHant": "Asia Pacific Airlines",
+  "names": {
+    "en": "Asia Pacific Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "关岛的货运航空公司",

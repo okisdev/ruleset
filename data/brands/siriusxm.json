@@ -1,7 +1,7 @@
 {
-  "name": "SiriusXM",
-  "zh": "SiriusXM",
-  "zhHant": "SiriusXM",
+  "names": {
+    "en": "SiriusXM"
+  },
   "owner": "siriusxm-group",
   "category": "video",
   "type": "streaming",

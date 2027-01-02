@@ -1,7 +1,7 @@
 {
-  "name": "Hudson",
-  "zh": "Hudson",
-  "zhHant": "Hudson",
+  "names": {
+    "en": "Hudson"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "机场的便利店",

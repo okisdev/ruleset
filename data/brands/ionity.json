@@ -1,7 +1,7 @@
 {
-  "name": "IONITY",
-  "zh": "IONITY",
-  "zhHant": "IONITY",
+  "names": {
+    "en": "IONITY"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "欧洲的充电站",

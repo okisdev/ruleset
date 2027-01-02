@@ -1,7 +1,9 @@
 {
-  "name": "Meiji",
-  "zh": "明治",
-  "zhHant": "明治",
+  "names": {
+    "en": "Meiji",
+    "zh-Hans": "明治",
+    "zh-Hant": "明治"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "乳品与巧克力",

@@ -1,7 +1,9 @@
 {
-  "name": "Savanna Fibre Tanzania",
-  "zh": "Savanna Fibre 坦桑尼亚",
-  "zhHant": "Savanna Fibre 坦桑尼亞",
+  "names": {
+    "en": "Savanna Fibre Tanzania",
+    "zh-Hans": "Savanna Fibre 坦桑尼亚",
+    "zh-Hant": "Savanna Fibre 坦桑尼亞"
+  },
   "owner": "savanna-fibre",
   "category": "lifestyle",
   "type": "telecom",

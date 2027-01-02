@@ -1,7 +1,9 @@
 {
-  "name": "Target",
-  "zh": "塔吉特",
-  "zhHant": "塔吉特",
+  "names": {
+    "en": "Target",
+    "zh-Hans": "塔吉特",
+    "zh-Hant": "塔吉特"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国连锁百货超市",

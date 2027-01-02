@@ -1,7 +1,7 @@
 {
-  "name": "Metfone",
-  "zh": "Metfone",
-  "zhHant": "Metfone",
+  "names": {
+    "en": "Metfone"
+  },
   "owner": "viettel",
   "category": "lifestyle",
   "type": "telecom",

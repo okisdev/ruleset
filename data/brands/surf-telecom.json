@@ -1,7 +1,7 @@
 {
-  "name": "Surf Telecom",
-  "zh": "Surf Telecom",
-  "zhHant": "Surf Telecom",
+  "names": {
+    "en": "Surf Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Airbnb",
-  "zh": "爱彼迎",
-  "zhHant": "愛彼迎",
+  "names": {
+    "en": "Airbnb",
+    "zh-Hans": "爱彼迎",
+    "zh-Hant": "愛彼迎"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "民宿预订",

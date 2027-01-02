@@ -1,5 +1,7 @@
 import { assign, type Claim, Identities, type Identity, resolveAll, sameName } from './identity.ts';
-import type { Code, Line, Pattern, Place, Timetable, Titles, Track, TrackCell } from './model.ts';
+import type { Named } from '../formats.ts';
+import { titleOf } from '../languages.ts';
+import type { Code, Line, Pattern, Place, Timetable, Track, TrackCell } from './model.ts';
 import type { Stored } from './store.ts';
 
 /** A network whose places and lines still have the keys of the source. */
@@ -9,19 +11,14 @@ export interface Draft extends Omit<Stored, 'tracks'> {
   tracks?: { cells: TrackCell[]; read: (file: string) => Track[] };
 }
 
-const languages: Record<string, (titles: Titles) => string> = {
-  en: ({ name }) => name,
-  'zh-Hans': ({ zh }) => zh,
-  'zh-Hant': ({ zhHant }) => zhHant,
-};
-export const titleOf = (language: string | undefined, titles: Titles) =>
-  languages[language ?? 'en']?.(titles) ?? titles.local ?? titles.name;
+/** The name in the language of the source, by which the register knows an entity. */
+export const sourceName = (language = 'en', named: Named) => named.names[language] ?? titleOf(named, 'en');
 
 /** One scheme can be all a source has, so the manifest says which ones tell two entities apart. */
 const identifying = (schemes: string[], codes: Code[] = []) => codes.filter(({ scheme }) => schemes.includes(scheme));
 const claimOf = (draft: Draft, entity: Place | Line, schemes: string[]): Claim => ({
   kind: 'role' in entity ? 'line' : entity.kind,
-  name: titleOf(draft.manifest.language, entity),
+  name: sourceName(draft.manifest.language, entity),
   operators: entity.operators ?? [],
   codes: identifying(schemes, entity.codes),
 });
@@ -54,7 +51,13 @@ export function resolveDraft(draft: Draft, identities: Identities): Resolved {
     const claim = claims[i];
     if ('review' in verdict) {
       const { review: reason, candidates } = verdict;
-      resolved.review.push({ key, reason, candidates, claim, proposal: draft.proposals.get(key) ?? entities[i].name });
+      resolved.review.push({
+        key,
+        reason,
+        candidates,
+        claim,
+        proposal: draft.proposals.get(key) ?? titleOf(entities[i], 'en'),
+      });
       continue;
     }
     resolved.ids.set(key, verdict.id);
@@ -143,7 +146,7 @@ export function rename(draft: Draft, ids: Map<string, string>, identities: Ident
   const keyed = <T>(record: Record<string, T>, key = to) =>
     Object.fromEntries(Object.entries(record).map(([name, value]) => [key(name), value]));
   const patternIds = new Map<string, string>();
-  const titles = new Map(draft.places.map((place) => [place.id, place.name]));
+  const titles = new Map(draft.places.map((place) => [place.id, titleOf(place, 'en')]));
   const pattern = ({ towards, ...entry }: Pattern): Pattern => {
     const [line] = entry.lines;
     const id = line && entry.id.startsWith(`${line}.`) ? to(line) + entry.id.slice(line.length) : entry.id;

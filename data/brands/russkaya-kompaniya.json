@@ -1,7 +1,7 @@
 {
-  "name": "Russkaya Kompaniya",
-  "zh": "Russkaya Kompaniya",
-  "zhHant": "Russkaya Kompaniya",
+  "names": {
+    "en": "Russkaya Kompaniya"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

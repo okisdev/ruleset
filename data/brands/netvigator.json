@@ -1,7 +1,9 @@
 {
-  "name": "NETVIGATOR",
-  "zh": "网上行",
-  "zhHant": "網上行",
+  "names": {
+    "en": "NETVIGATOR",
+    "zh-Hans": "网上行",
+    "zh-Hant": "網上行"
+  },
   "owner": "pccw",
   "category": "lifestyle",
   "type": "telecom",

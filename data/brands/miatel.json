@@ -1,7 +1,7 @@
 {
-  "name": "Miatel",
-  "zh": "Miatel",
-  "zhHant": "Miatel",
+  "names": {
+    "en": "Miatel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的虚拟运营商",

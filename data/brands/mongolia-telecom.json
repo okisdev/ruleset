@@ -1,7 +1,7 @@
 {
-  "name": "Mongolia Telecom",
-  "zh": "Mongolia Telecom",
-  "zhHant": "Mongolia Telecom",
+  "names": {
+    "en": "Mongolia Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "蒙古的宽带",

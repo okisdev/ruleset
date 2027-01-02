@@ -1,7 +1,9 @@
 {
-  "name": "Azteca Comunicaciones Colombia",
-  "zh": "Azteca Comunicaciones 哥伦比亚",
-  "zhHant": "Azteca Comunicaciones 哥倫比亞",
+  "names": {
+    "en": "Azteca Comunicaciones Colombia",
+    "zh-Hans": "Azteca Comunicaciones 哥伦比亚",
+    "zh-Hant": "Azteca Comunicaciones 哥倫比亞"
+  },
   "owner": "grupo-salinas",
   "category": "lifestyle",
   "type": "telecom",

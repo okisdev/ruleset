@@ -1,7 +1,9 @@
 {
-  "name": "SHEIN",
-  "zh": "希音",
-  "zhHant": "希音",
+  "names": {
+    "en": "SHEIN",
+    "zh-Hans": "希音",
+    "zh-Hant": "希音"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "跨境快时尚",

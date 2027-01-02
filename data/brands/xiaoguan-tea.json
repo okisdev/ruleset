@@ -1,7 +1,9 @@
 {
-  "name": "Xiaoguan Tea",
-  "zh": "小罐茶",
-  "zhHant": "小罐茶",
+  "names": {
+    "en": "Xiaoguan Tea",
+    "zh-Hans": "小罐茶",
+    "zh-Hant": "小罐茶"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "茶叶",

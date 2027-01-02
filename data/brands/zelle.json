@@ -1,7 +1,7 @@
 {
-  "name": "Zelle",
-  "zh": "Zelle",
-  "zhHant": "Zelle",
+  "names": {
+    "en": "Zelle"
+  },
   "category": "finance",
   "type": "payment",
   "about": "美国的银行间转账",

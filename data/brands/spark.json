@@ -1,7 +1,7 @@
 {
-  "name": "Spark",
-  "zh": "Spark",
-  "zhHant": "Spark",
+  "names": {
+    "en": "Spark"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "iWay Switzerland",
-  "zh": "iWay 瑞士",
-  "zhHant": "iWay 瑞士",
+  "names": {
+    "en": "iWay Switzerland",
+    "zh-Hans": "iWay 瑞士",
+    "zh-Hant": "iWay 瑞士"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

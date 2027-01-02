@@ -1,7 +1,7 @@
 {
-  "name": "Render",
-  "zh": "Render",
-  "zhHant": "Render",
+  "names": {
+    "en": "Render"
+  },
   "category": "cloud",
   "type": "software",
   "about": "应用托管",

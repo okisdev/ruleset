@@ -1,9 +1,9 @@
 {
-  "boryspil-international-airport": {"iata":"KBP","icao":"UKBB","type":"hub","name":"Boryspil International Airport","zh":"鲍里斯皮尔国际机场","zhHant":"鮑里斯皮爾國際機場","city":"ua-kyiv","timezone":"Europe/Kyiv","position":[30.8947,50.345]},
-  "dnipro-international-airport": {"iata":"DNK","icao":"UKDD","type":"medium","name":"Dnipro International Airport","zh":"第聂伯国际机场","zhHant":"第聶伯國際機場","city":"ua-dnipro","timezone":"Europe/Kyiv","position":[35.1006,48.3572]},
-  "igor-sikorsky-kyiv-international-airport": {"iata":"IEV","icao":"UKKK","type":"medium","name":"Igor Sikorsky Kyiv International Airport","zh":"基辅国际机场","zhHant":"基輔國際機場","city":"ua-kyiv","timezone":"Europe/Kyiv","position":[30.4519,50.4019]},
-  "kharkiv-international-airport": {"iata":"HRK","icao":"UKHH","type":"medium","name":"Kharkiv International Airport","zh":"哈尔科夫国际机场","zhHant":"哈爾科夫國際機場","city":"ua-kharkiv","timezone":"Europe/Kyiv","position":[36.2908,49.9269]},
-  "lviv-international-airport": {"iata":"LWO","icao":"UKLL","type":"large","name":"Lviv International Airport","zh":"利沃夫基利茨基国际机场","zhHant":"利沃夫基利茨基國際機場","city":"ua-lviv","timezone":"Europe/Kyiv","position":[23.9561,49.8125]},
-  "odesa-international-airport": {"iata":"ODS","icao":"UKOO","type":"large","name":"Odesa International Airport","zh":"敖德萨国际机场","zhHant":"敖德薩國際機場","city":"ua-odesa","timezone":"Europe/Kyiv","position":[30.6726,46.4272]},
-  "zaporizhzhia-international-airport": {"iata":"OZH","icao":"UKDE","type":"medium","name":"Zaporizhzhia International Airport","zh":"扎波罗热国际机场","zhHant":"扎波羅熱國際機場","city":"ua-zaporizhzhia","timezone":"Europe/Kyiv","position":[35.3147,47.867]}
+  "boryspil-international-airport": {"iata":"KBP","icao":"UKBB","type":"hub","names":{"en":"Boryspil International Airport","zh-Hans":"鲍里斯皮尔国际机场","zh-Hant":"鮑里斯皮爾國際機場"},"city":"ua-kyiv","timezone":"Europe/Kyiv","position":[30.8947,50.345]},
+  "dnipro-international-airport": {"iata":"DNK","icao":"UKDD","type":"medium","names":{"en":"Dnipro International Airport","zh-Hans":"第聂伯国际机场","zh-Hant":"第聶伯國際機場"},"city":"ua-dnipro","timezone":"Europe/Kyiv","position":[35.1006,48.3572]},
+  "igor-sikorsky-kyiv-international-airport": {"iata":"IEV","icao":"UKKK","type":"medium","names":{"en":"Igor Sikorsky Kyiv International Airport","zh-Hans":"基辅国际机场","zh-Hant":"基輔國際機場"},"city":"ua-kyiv","timezone":"Europe/Kyiv","position":[30.4519,50.4019]},
+  "kharkiv-international-airport": {"iata":"HRK","icao":"UKHH","type":"medium","names":{"en":"Kharkiv International Airport","zh-Hans":"哈尔科夫国际机场","zh-Hant":"哈爾科夫國際機場"},"city":"ua-kharkiv","timezone":"Europe/Kyiv","position":[36.2908,49.9269]},
+  "lviv-international-airport": {"iata":"LWO","icao":"UKLL","type":"large","names":{"en":"Lviv International Airport","zh-Hans":"利沃夫基利茨基国际机场","zh-Hant":"利沃夫基利茨基國際機場"},"city":"ua-lviv","timezone":"Europe/Kyiv","position":[23.9561,49.8125]},
+  "odesa-international-airport": {"iata":"ODS","icao":"UKOO","type":"large","names":{"en":"Odesa International Airport","zh-Hans":"敖德萨国际机场","zh-Hant":"敖德薩國際機場"},"city":"ua-odesa","timezone":"Europe/Kyiv","position":[30.6726,46.4272]},
+  "zaporizhzhia-international-airport": {"iata":"OZH","icao":"UKDE","type":"medium","names":{"en":"Zaporizhzhia International Airport","zh-Hans":"扎波罗热国际机场","zh-Hant":"扎波羅熱國際機場"},"city":"ua-zaporizhzhia","timezone":"Europe/Kyiv","position":[35.3147,47.867]}
 }

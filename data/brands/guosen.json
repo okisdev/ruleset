@@ -1,7 +1,9 @@
 {
-  "name": "Guosen Securities",
-  "zh": "国信证券",
-  "zhHant": "國信證券",
+  "names": {
+    "en": "Guosen Securities",
+    "zh-Hans": "国信证券",
+    "zh-Hant": "國信證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "券商",

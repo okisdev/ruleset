@@ -1,7 +1,9 @@
 {
-  "name": "Beeline Russia",
-  "zh": "Beeline 俄罗斯",
-  "zhHant": "Beeline 俄羅斯",
+  "names": {
+    "en": "Beeline Russia",
+    "zh-Hans": "Beeline 俄罗斯",
+    "zh-Hant": "Beeline 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的运营商",

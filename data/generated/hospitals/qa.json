@@ -1,7 +1,7 @@
 {
-  "00qh6jg85": {"name":"Al-Ahli Hospital","place":"Doha","position":[51.531,25.2855],"near":true,"domains":["ahlihospital.com"],"url":"https://ahlihospital.com","established":2004,"links":0},
-  "00x6vsv29": {"name":"Qatar Orthopaedic and Sports Medicine Hospital","local":"سبيتار","aliases":["ASPETAR"],"place":"Doha","position":[51.531,25.2855],"near":true,"domains":["aspetar.com"],"url":"https://www.aspetar.com/","established":2007,"links":0},
-  "01bgafn72": {"name":"Hamad General Hospital","place":"Doha","position":[51.531,25.2855],"near":true,"domains":["hamad.qa"],"url":"https://www.hamad.qa/EN/Hospitals-and-services/Hamad-General-Hospital/Pages/default.aspx","established":1982,"links":0},
-  "02a1eyd35": {"name":"The Pearl International Hospital","local":"مستشفى اللؤلؤة الدولي","aliases":["Pearl International Hospital"],"place":"Doha","position":[51.531,25.2855],"near":true,"domains":["tpihospital.com"],"url":"https://tpihospital.com","established":2025,"links":0},
-  "038t6hw46": {"name":"Al Emadi Hospital","local":"مستشفى العمادي","place":"Doha","position":[51.531,25.2855],"near":true,"domains":["alemadihospital.com.qa"],"url":"https://alemadihospital.com.qa","established":2004,"links":0}
+  "00qh6jg85": {"names":{"en":"Al-Ahli Hospital"},"place":"Doha","position":[51.531,25.2855],"near":true,"domains":["ahlihospital.com"],"url":"https://ahlihospital.com","established":2004,"links":0},
+  "00x6vsv29": {"names":{"en":"Qatar Orthopaedic and Sports Medicine Hospital","ar":"سبيتار"},"aliases":["ASPETAR"],"place":"Doha","position":[51.531,25.2855],"near":true,"domains":["aspetar.com"],"url":"https://www.aspetar.com/","established":2007,"links":0},
+  "01bgafn72": {"names":{"en":"Hamad General Hospital"},"place":"Doha","position":[51.531,25.2855],"near":true,"domains":["hamad.qa"],"url":"https://www.hamad.qa/EN/Hospitals-and-services/Hamad-General-Hospital/Pages/default.aspx","established":1982,"links":0},
+  "02a1eyd35": {"names":{"en":"The Pearl International Hospital","ar":"مستشفى اللؤلؤة الدولي"},"aliases":["Pearl International Hospital"],"place":"Doha","position":[51.531,25.2855],"near":true,"domains":["tpihospital.com"],"url":"https://tpihospital.com","established":2025,"links":0},
+  "038t6hw46": {"names":{"en":"Al Emadi Hospital","ar":"مستشفى العمادي"},"place":"Doha","position":[51.531,25.2855],"near":true,"domains":["alemadihospital.com.qa"],"url":"https://alemadihospital.com.qa","established":2004,"links":0}
 }

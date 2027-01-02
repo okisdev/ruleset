@@ -1,7 +1,9 @@
 {
-  "name": "Oracle",
-  "zh": "甲骨文",
-  "zhHant": "甲骨文",
+  "names": {
+    "en": "Oracle",
+    "zh-Hans": "甲骨文",
+    "zh-Hant": "甲骨文"
+  },
   "category": "cloud",
   "type": "software",
   "about": "数据库与云",

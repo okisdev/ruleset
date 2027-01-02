@@ -1,7 +1,7 @@
 {
-  "name": "Canaryfly",
-  "zh": "Canaryfly",
-  "zhHant": "Canaryfly",
+  "names": {
+    "en": "Canaryfly"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的航空公司",

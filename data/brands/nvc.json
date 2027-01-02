@@ -1,7 +1,9 @@
 {
-  "name": "NVC Lighting",
-  "zh": "雷士照明",
-  "zhHant": "雷士照明",
+  "names": {
+    "en": "NVC Lighting",
+    "zh-Hans": "雷士照明",
+    "zh-Hant": "雷士照明"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "照明",

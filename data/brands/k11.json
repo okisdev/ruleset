@@ -1,7 +1,7 @@
 {
-  "name": "K11",
-  "zh": "K11",
-  "zhHant": "K11",
+  "names": {
+    "en": "K11"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "购物艺术中心",

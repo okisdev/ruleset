@@ -1,7 +1,9 @@
 {
-  "name": "Yostar",
-  "zh": "悠星网络",
-  "zhHant": "悠星網絡",
+  "names": {
+    "en": "Yostar",
+    "zh-Hans": "悠星网络",
+    "zh-Hant": "悠星網絡"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "碧蓝档案",

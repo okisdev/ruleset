@@ -1,7 +1,9 @@
 {
-  "name": "Utsunomiya Light Rail",
-  "zh": "宇都宫轻轨",
-  "zhHant": "宇都宮輕軌",
+  "names": {
+    "en": "Utsunomiya Light Rail",
+    "zh-Hans": "宇都宫轻轨",
+    "zh-Hant": "宇都宮輕軌"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的电车",

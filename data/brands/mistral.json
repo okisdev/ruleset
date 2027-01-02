@@ -1,7 +1,7 @@
 {
-  "name": "Mistral",
-  "zh": "Mistral",
-  "zhHant": "Mistral",
+  "names": {
+    "en": "Mistral"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

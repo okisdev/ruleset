@@ -1,7 +1,9 @@
 {
-  "name": "RELX",
-  "zh": "悦刻",
-  "zhHant": "悦刻",
+  "names": {
+    "en": "RELX",
+    "zh-Hans": "悦刻",
+    "zh-Hant": "悦刻"
+  },
   "category": "shopping",
   "type": "tobacco",
   "about": "电子烟",

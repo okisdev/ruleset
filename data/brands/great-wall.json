@@ -1,7 +1,9 @@
 {
-  "name": "Great Wall Motor",
-  "zh": "长城汽车",
-  "zhHant": "長城汽車",
+  "names": {
+    "en": "Great Wall Motor",
+    "zh-Hans": "长城汽车",
+    "zh-Hant": "長城汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

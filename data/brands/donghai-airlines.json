@@ -1,7 +1,9 @@
 {
-  "name": "Donghai Airlines",
-  "zh": "东海航空",
-  "zhHant": "東海航空",
+  "names": {
+    "en": "Donghai Airlines",
+    "zh-Hans": "东海航空",
+    "zh-Hant": "東海航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

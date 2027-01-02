@@ -1,7 +1,9 @@
 {
-  "name": "KPMG",
-  "zh": "毕马威",
-  "zhHant": "畢馬威",
+  "names": {
+    "en": "KPMG",
+    "zh-Hans": "毕马威",
+    "zh-Hant": "畢馬威"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "会计与咨询",

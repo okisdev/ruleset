@@ -1,7 +1,7 @@
 {
-  "name": "Omni Group",
-  "zh": "Omni Group",
-  "zhHant": "Omni Group",
+  "names": {
+    "en": "Omni Group"
+  },
   "category": "productivity",
   "type": "software",
   "about": "Mac 软件",

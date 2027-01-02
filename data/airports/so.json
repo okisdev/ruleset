@@ -1,9 +1,9 @@
 {
-  "aden-adde-international-airport": {"iata":"MGQ","icao":"HCMM","type":"large","name":"Aden Adde International Airport","zh":"亚丁·阿德国际机场","zhHant":"亞丁·阿德國際機場","city":"so-mogadishu","timezone":"Africa/Mogadishu","position":[45.3047,2.0144]},
-  "beledweyne-airport": {"iata":"BLW","icao":"HCMN","type":"small","name":"Beledweyne Airport","zh":"贝莱德文机场","zhHant":"貝萊德文機場","city":"so-beledweyne","timezone":"Africa/Mogadishu","position":[45.2388,4.767]},
-  "bender-qassim-international-airport": {"iata":"BSA","icao":"HCMF","type":"large","name":"Bender Qassim International Airport","zh":"班达卡西姆国际机场","zhHant":"班達卡西姆國際機場","city":"so-bosaso","timezone":"Africa/Mogadishu","position":[49.1392,11.2752]},
-  "berbera-airport": {"iata":"BBO","icao":"HCMI","type":"medium","name":"Berbera Airport","zh":"柏培拉机场","zhHant":"柏培拉機場","city":"so-berbera","timezone":"Africa/Mogadishu","position":[44.9367,10.385]},
-  "egal-international-airport": {"iata":"HGA","icao":"HCMH","type":"large","name":"Egal International Airport","zh":"埃加勒国际机场","zhHant":"埃加勒國際機場","city":"so-hargeisa","timezone":"Africa/Mogadishu","position":[44.0835,9.5141]},
-  "galcaio-airport": {"iata":"GLK","icao":"HCMR","type":"small","name":"Galcaio Airport","zh":"加勒卡约机场","zhHant":"加勒卡約機場","city":"so-gaalkacyo","timezone":"Africa/Mogadishu","position":[47.4547,6.7808]},
-  "garowe-airport": {"iata":"GGR","icao":"HCGR","type":"small","name":"Garowe Airport","zh":"加罗韦机场","zhHant":"加羅韋機場","city":"so-garowe","timezone":"Africa/Mogadishu","position":[48.5681,8.4585]}
+  "aden-adde-international-airport": {"iata":"MGQ","icao":"HCMM","type":"large","names":{"en":"Aden Adde International Airport","zh-Hans":"亚丁·阿德国际机场","zh-Hant":"亞丁·阿德國際機場"},"city":"so-mogadishu","timezone":"Africa/Mogadishu","position":[45.3047,2.0144]},
+  "beledweyne-airport": {"iata":"BLW","icao":"HCMN","type":"small","names":{"en":"Beledweyne Airport","zh-Hans":"贝莱德文机场","zh-Hant":"貝萊德文機場"},"city":"so-beledweyne","timezone":"Africa/Mogadishu","position":[45.2388,4.767]},
+  "bender-qassim-international-airport": {"iata":"BSA","icao":"HCMF","type":"large","names":{"en":"Bender Qassim International Airport","zh-Hans":"班达卡西姆国际机场","zh-Hant":"班達卡西姆國際機場"},"city":"so-bosaso","timezone":"Africa/Mogadishu","position":[49.1392,11.2752]},
+  "berbera-airport": {"iata":"BBO","icao":"HCMI","type":"medium","names":{"en":"Berbera Airport","zh-Hans":"柏培拉机场","zh-Hant":"柏培拉機場"},"city":"so-berbera","timezone":"Africa/Mogadishu","position":[44.9367,10.385]},
+  "egal-international-airport": {"iata":"HGA","icao":"HCMH","type":"large","names":{"en":"Egal International Airport","zh-Hans":"埃加勒国际机场","zh-Hant":"埃加勒國際機場"},"city":"so-hargeisa","timezone":"Africa/Mogadishu","position":[44.0835,9.5141]},
+  "galcaio-airport": {"iata":"GLK","icao":"HCMR","type":"small","names":{"en":"Galcaio Airport","zh-Hans":"加勒卡约机场","zh-Hant":"加勒卡約機場"},"city":"so-gaalkacyo","timezone":"Africa/Mogadishu","position":[47.4547,6.7808]},
+  "garowe-airport": {"iata":"GGR","icao":"HCGR","type":"small","names":{"en":"Garowe Airport","zh-Hans":"加罗韦机场","zh-Hant":"加羅韋機場"},"city":"so-garowe","timezone":"Africa/Mogadishu","position":[48.5681,8.4585]}
 }

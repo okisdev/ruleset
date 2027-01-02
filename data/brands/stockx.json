@@ -1,7 +1,7 @@
 {
-  "name": "StockX",
-  "zh": "StockX",
-  "zhHant": "StockX",
+  "names": {
+    "en": "StockX"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的球鞋交易平台",

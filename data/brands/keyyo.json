@@ -1,7 +1,7 @@
 {
-  "name": "Keyyo",
-  "zh": "Keyyo",
-  "zhHant": "Keyyo",
+  "names": {
+    "en": "Keyyo"
+  },
   "owner": "bouygues",
   "category": "lifestyle",
   "type": "telecom",

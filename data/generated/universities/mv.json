@@ -1,6 +1,6 @@
 {
-  "005azck40": {"name":"Villa College","aliases":["VC"],"place":"Malé","position":[73.5091,4.1696],"domains":["villacollege.edu.mv"],"url":"https://villacollege.edu.mv","established":2007,"links":1},
-  "00dbrh564": {"name":"Maldives National University","local":"ދިވެހިރާއްޖޭގެ ޤައުމީ ޔުނިވަރސިޓީ","aliases":["MCHE","MNU","Maldives College of Higher Education"],"place":"Malé","position":[73.5091,4.1713],"domains":["mnu.edu.mv"],"url":"https://mnu.edu.mv/","established":1973,"links":8},
-  "02m4bb038": {"name":"Islamic University of Maldives","local":"ދިވެހިރާއްޖޭގެ އިސްލާމިކް ޔުނިވަރސިޓީ","aliases":["College of Islamic Studies","IUM"],"place":"Malé","position":[73.5092,4.1752],"near":true,"domains":["ium.edu.mv"],"url":"https://www.ium.edu.mv","established":2004,"links":0},
-  "02xq49b61": {"name":"Zikura International College","aliases":["ZI College","ZIC"],"place":"Fuvahmulah","position":[73.424,-0.2988],"near":true,"domains":["zikura.edu.mv"],"url":"https://zikura.edu.mv","established":2015,"links":0}
+  "005azck40": {"names":{"en":"Villa College"},"aliases":["VC"],"place":"Malé","position":[73.5091,4.1696],"domains":["villacollege.edu.mv"],"url":"https://villacollege.edu.mv","established":2007,"links":1},
+  "00dbrh564": {"names":{"en":"Maldives National University","dv":"ދިވެހިރާއްޖޭގެ ޤައުމީ ޔުނިވަރސިޓީ"},"aliases":["MCHE","MNU","Maldives College of Higher Education"],"place":"Malé","position":[73.5091,4.1713],"domains":["mnu.edu.mv"],"url":"https://mnu.edu.mv/","established":1973,"links":8},
+  "02m4bb038": {"names":{"en":"Islamic University of Maldives","dv":"ދިވެހިރާއްޖޭގެ އިސްލާމިކް ޔުނިވަރސިޓީ"},"aliases":["College of Islamic Studies","IUM"],"place":"Malé","position":[73.5092,4.1752],"near":true,"domains":["ium.edu.mv"],"url":"https://www.ium.edu.mv","established":2004,"links":0},
+  "02xq49b61": {"names":{"en":"Zikura International College"},"aliases":["ZI College","ZIC"],"place":"Fuvahmulah","position":[73.424,-0.2988],"near":true,"domains":["zikura.edu.mv"],"url":"https://zikura.edu.mv","established":2015,"links":0}
 }

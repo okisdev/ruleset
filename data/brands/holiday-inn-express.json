@@ -1,7 +1,9 @@
 {
-  "name": "Holiday Inn Express",
-  "zh": "智选假日酒店",
-  "zhHant": "智選假日酒店",
+  "names": {
+    "en": "Holiday Inn Express",
+    "zh-Hans": "智选假日酒店",
+    "zh-Hant": "智選假日酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

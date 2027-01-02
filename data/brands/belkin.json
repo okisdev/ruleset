@@ -1,7 +1,9 @@
 {
-  "name": "Belkin",
-  "zh": "贝尔金",
-  "zhHant": "貝爾金",
+  "names": {
+    "en": "Belkin",
+    "zh-Hans": "贝尔金",
+    "zh-Hant": "貝爾金"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "充电和连接配件",

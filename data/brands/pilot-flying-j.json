@@ -1,7 +1,7 @@
 {
-  "name": "Pilot Flying J",
-  "zh": "Pilot Flying J",
-  "zhHant": "Pilot Flying J",
+  "names": {
+    "en": "Pilot Flying J"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "美国的公路服务站",

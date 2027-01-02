@@ -1,7 +1,7 @@
 {
-  "name": "Auric Air",
-  "zh": "Auric Air",
-  "zhHant": "Auric Air",
+  "names": {
+    "en": "Auric Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "坦桑尼亚的航空公司",

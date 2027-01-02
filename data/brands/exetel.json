@@ -1,7 +1,7 @@
 {
-  "name": "Exetel",
-  "zh": "Exetel",
-  "zhHant": "Exetel",
+  "names": {
+    "en": "Exetel"
+  },
   "owner": "superloop",
   "category": "lifestyle",
   "type": "telecom",

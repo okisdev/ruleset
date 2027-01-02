@@ -1,7 +1,7 @@
 {
-  "name": "Lonestar Cell MTN",
-  "zh": "Lonestar Cell MTN",
-  "zhHant": "Lonestar Cell MTN",
+  "names": {
+    "en": "Lonestar Cell MTN"
+  },
   "owner": "mtn-group",
   "category": "lifestyle",
   "type": "telecom",

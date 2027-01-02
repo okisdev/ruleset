@@ -1,7 +1,9 @@
 {
-  "name": "Macao Water",
-  "zh": "澳门自来水",
-  "zhHant": "澳門自來水",
+  "names": {
+    "en": "Macao Water",
+    "zh-Hans": "澳门自来水",
+    "zh-Hant": "澳門自來水"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "澳门的水务",

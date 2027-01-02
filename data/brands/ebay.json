@@ -1,7 +1,9 @@
 {
-  "name": "eBay",
-  "zh": "易贝",
-  "zhHant": "易貝",
+  "names": {
+    "en": "eBay",
+    "zh-Hans": "易贝",
+    "zh-Hant": "易貝"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "综合电商",

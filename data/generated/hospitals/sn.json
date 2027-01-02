@@ -1,4 +1,4 @@
 {
-  "01n1j0f20": {"name":"Hôpital Aristide Le Dantec","aliases":["Centre hospitalier national Aristide Le Dantec"],"place":"Dakar","position":[-17.4441,14.6937],"near":true,"domains":["hopitaldantec.gouv.sn"],"url":"https://www.hopitaldantec.gouv.sn/","established":1912,"links":0},
-  "046yvwt23": {"name":"Hôpital Principal de Dakar","aliases":["HPD"],"place":"Dakar","position":[-17.4348,14.6614],"domains":["hopitalprincipal.sn"],"url":"https://www.hopitalprincipal.sn/","established":1862,"links":2}
+  "01n1j0f20": {"names":{"en":"Hôpital Aristide Le Dantec"},"aliases":["Centre hospitalier national Aristide Le Dantec"],"place":"Dakar","position":[-17.4441,14.6937],"near":true,"domains":["hopitaldantec.gouv.sn"],"url":"https://www.hopitaldantec.gouv.sn/","established":1912,"links":0},
+  "046yvwt23": {"names":{"en":"Hôpital Principal de Dakar"},"aliases":["HPD"],"place":"Dakar","position":[-17.4348,14.6614],"domains":["hopitalprincipal.sn"],"url":"https://www.hopitalprincipal.sn/","established":1862,"links":2}
 }

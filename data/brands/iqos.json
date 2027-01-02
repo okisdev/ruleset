@@ -1,7 +1,7 @@
 {
-  "name": "IQOS",
-  "zh": "IQOS",
-  "zhHant": "IQOS",
+  "names": {
+    "en": "IQOS"
+  },
   "category": "shopping",
   "type": "tobacco",
   "about": "加热烟",

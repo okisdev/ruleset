@@ -1,7 +1,7 @@
 {
-  "name": "Canar Telecom",
-  "zh": "Canar Telecom",
-  "zhHant": "Canar Telecom",
+  "names": {
+    "en": "Canar Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "苏丹的宽带",

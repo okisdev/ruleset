@@ -1,7 +1,9 @@
 {
-  "name": "Guerlain",
-  "zh": "娇兰",
-  "zhHant": "嬌蘭",
+  "names": {
+    "en": "Guerlain",
+    "zh-Hans": "娇兰",
+    "zh-Hant": "嬌蘭"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "health-beauty",

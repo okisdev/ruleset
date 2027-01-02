@@ -1,7 +1,7 @@
 {
-  "name": "Culiance",
-  "zh": "Culiance",
-  "zhHant": "Culiance",
+  "names": {
+    "en": "Culiance"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

@@ -1,7 +1,9 @@
 {
-  "name": "Youngor",
-  "zh": "雅戈尔",
-  "zhHant": "雅戈爾",
+  "names": {
+    "en": "Youngor",
+    "zh-Hans": "雅戈尔",
+    "zh-Hant": "雅戈爾"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "男装",

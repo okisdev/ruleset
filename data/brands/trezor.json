@@ -1,7 +1,7 @@
 {
-  "name": "Trezor",
-  "zh": "Trezor",
-  "zhHant": "Trezor",
+  "names": {
+    "en": "Trezor"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "硬件钱包",

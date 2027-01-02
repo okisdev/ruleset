@@ -1,7 +1,9 @@
 {
-  "name": "Banyan Tree",
-  "zh": "悦榕庄",
-  "zhHant": "悦榕莊",
+  "names": {
+    "en": "Banyan Tree",
+    "zh-Hans": "悦榕庄",
+    "zh-Hant": "悦榕莊"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "度假酒店",

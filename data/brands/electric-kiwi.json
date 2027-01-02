@@ -1,7 +1,7 @@
 {
-  "name": "Electric Kiwi",
-  "zh": "Electric Kiwi",
-  "zhHant": "Electric Kiwi",
+  "names": {
+    "en": "Electric Kiwi"
+  },
   "owner": "electric-kiwi",
   "category": "lifestyle",
   "type": "utility",

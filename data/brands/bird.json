@@ -1,7 +1,7 @@
 {
-  "name": "Bird",
-  "zh": "Bird",
-  "zhHant": "Bird",
+  "names": {
+    "en": "Bird"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "共享滑板车",

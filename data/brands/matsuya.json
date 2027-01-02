@@ -1,7 +1,9 @@
 {
-  "name": "Matsuya",
-  "zh": "松屋",
-  "zhHant": "松屋",
+  "names": {
+    "en": "Matsuya",
+    "zh-Hans": "松屋",
+    "zh-Hant": "松屋"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "日本的牛肉饭",

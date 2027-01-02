@@ -1,7 +1,9 @@
 {
-  "name": "Konka",
-  "zh": "康佳",
-  "zhHant": "康佳",
+  "names": {
+    "en": "Konka",
+    "zh-Hans": "康佳",
+    "zh-Hant": "康佳"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "电视与家电",

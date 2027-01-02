@@ -1,7 +1,7 @@
 {
-  "name": "Wegmans",
-  "zh": "Wegmans",
-  "zhHant": "Wegmans",
+  "names": {
+    "en": "Wegmans"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "东部的超市",

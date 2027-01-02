@@ -1,7 +1,7 @@
 {
-  "name": "netvoip",
-  "zh": "netvoip",
-  "zhHant": "netvoip",
+  "names": {
+    "en": "netvoip"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

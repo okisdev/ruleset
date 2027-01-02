@@ -1,7 +1,9 @@
 {
-  "name": "ING",
-  "zh": "荷兰国际集团",
-  "zhHant": "荷蘭國際集團",
+  "names": {
+    "en": "ING",
+    "zh-Hans": "荷兰国际集团",
+    "zh-Hant": "荷蘭國際集團"
+  },
   "category": "finance",
   "type": "bank",
   "about": "荷兰的银行",

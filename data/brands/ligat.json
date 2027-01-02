@@ -1,7 +1,7 @@
 {
-  "name": "LigaT",
-  "zh": "LigaT",
-  "zhHant": "LigaT",
+  "names": {
+    "en": "LigaT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "葡萄牙的宽带",

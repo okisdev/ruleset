@@ -1,7 +1,9 @@
 {
-  "name": "Lawson Ticket",
-  "zh": "罗森票务",
-  "zhHant": "羅森票務",
+  "names": {
+    "en": "Lawson Ticket",
+    "zh-Hans": "罗森票务",
+    "zh-Hant": "羅森票務"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "日本的演出票",

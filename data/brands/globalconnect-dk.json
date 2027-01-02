@@ -1,7 +1,9 @@
 {
-  "name": "GlobalConnect Denmark",
-  "zh": "GlobalConnect 丹麦",
-  "zhHant": "GlobalConnect 丹麥",
+  "names": {
+    "en": "GlobalConnect Denmark",
+    "zh-Hans": "GlobalConnect 丹麦",
+    "zh-Hant": "GlobalConnect 丹麥"
+  },
   "owner": "globalconnect",
   "category": "lifestyle",
   "type": "telecom",

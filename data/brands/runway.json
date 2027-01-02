@@ -1,7 +1,7 @@
 {
-  "name": "Runway",
-  "zh": "Runway",
-  "zhHant": "Runway",
+  "names": {
+    "en": "Runway"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

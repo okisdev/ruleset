@@ -1,7 +1,9 @@
 {
-  "name": "Linimo",
-  "zh": "Linimo磁浮",
-  "zhHant": "Linimo磁浮",
+  "names": {
+    "en": "Linimo",
+    "zh-Hans": "Linimo磁浮",
+    "zh-Hant": "Linimo磁浮"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的新交通",

@@ -1,7 +1,9 @@
 {
-  "name": "SPAR Mobile South Africa",
-  "zh": "SPAR Mobile 南非",
-  "zhHant": "SPAR Mobile 南非",
+  "names": {
+    "en": "SPAR Mobile South Africa",
+    "zh-Hans": "SPAR Mobile 南非",
+    "zh-Hant": "SPAR Mobile 南非"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的虚拟运营商",

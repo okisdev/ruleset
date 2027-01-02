@@ -1,7 +1,7 @@
 {
-  "name": "& Other Stories",
-  "zh": "& Other Stories",
-  "zhHant": "& Other Stories",
+  "names": {
+    "en": "& Other Stories"
+  },
   "owner": "hm-group",
   "category": "shopping",
   "type": "clothing",

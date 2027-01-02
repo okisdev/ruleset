@@ -1,7 +1,9 @@
 {
-  "name": "Eddie Bauer",
-  "zh": "艾迪堡",
-  "zhHant": "艾迪堡",
+  "names": {
+    "en": "Eddie Bauer",
+    "zh-Hans": "艾迪堡",
+    "zh-Hant": "艾迪堡"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的户外服装",

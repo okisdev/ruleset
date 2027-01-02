@@ -1,7 +1,7 @@
 {
-  "name": "Huel",
-  "zh": "Huel",
-  "zhHant": "Huel",
+  "names": {
+    "en": "Huel"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "代餐",

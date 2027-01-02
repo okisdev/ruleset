@@ -1,9 +1,9 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Kolbi ICE"},
-    {"name":"Movistar"},
-    {"name":"Claro"}
+    {"names":{"en":"Kolbi ICE"}},
+    {"names":{"en":"Movistar"}},
+    {"names":{"en":"Claro"}}
   ],
   "prefixes": {
     "5063": [null,0],

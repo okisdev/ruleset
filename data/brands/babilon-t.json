@@ -1,7 +1,7 @@
 {
-  "name": "Babilon-T",
-  "zh": "Babilon-T",
-  "zhHant": "Babilon-T",
+  "names": {
+    "en": "Babilon-T"
+  },
   "owner": "babilon",
   "category": "lifestyle",
   "type": "telecom",

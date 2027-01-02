@@ -1,4 +1,4 @@
 {
-  "diori-hamani-international-airport": {"iata":"NIM","icao":"DRRN","type":"large","name":"Diori Hamani International Airport","zh":"迪奥里·哈马尼国际机场","zhHant":"迪奧里·哈馬尼國際機場","city":"ne-niamey-niamey","timezone":"Africa/Niamey","position":[2.1836,13.4815]},
-  "zinder-airport": {"iata":"ZND","icao":"DRZR","type":"medium","name":"Zinder Airport","zh":"津德尔机场","zhHant":"津德爾機場","city":"ne-zinder","timezone":"Africa/Niamey","position":[8.9838,13.779]}
+  "diori-hamani-international-airport": {"iata":"NIM","icao":"DRRN","type":"large","names":{"en":"Diori Hamani International Airport","zh-Hans":"迪奥里·哈马尼国际机场","zh-Hant":"迪奧里·哈馬尼國際機場"},"city":"ne-niamey-niamey","timezone":"Africa/Niamey","position":[2.1836,13.4815]},
+  "zinder-airport": {"iata":"ZND","icao":"DRZR","type":"medium","names":{"en":"Zinder Airport","zh-Hans":"津德尔机场","zh-Hant":"津德爾機場"},"city":"ne-zinder","timezone":"Africa/Niamey","position":[8.9838,13.779]}
 }

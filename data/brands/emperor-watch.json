@@ -1,7 +1,9 @@
 {
-  "name": "Emperor Watch & Jewellery",
-  "zh": "英皇钟表珠宝",
-  "zhHant": "英皇鐘錶珠寶",
+  "names": {
+    "en": "Emperor Watch & Jewellery",
+    "zh-Hans": "英皇钟表珠宝",
+    "zh-Hant": "英皇鐘錶珠寶"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "香港的钟表店",

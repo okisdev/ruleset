@@ -1,7 +1,9 @@
 {
-  "name": "SEGA",
-  "zh": "世嘉",
-  "zhHant": "世嘉",
+  "names": {
+    "en": "SEGA",
+    "zh-Hans": "世嘉",
+    "zh-Hant": "世嘉"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏",

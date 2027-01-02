@@ -1,7 +1,9 @@
 {
-  "name": "Fénix Equatorial Guinea",
-  "zh": "Fénix 赤道几内亚",
-  "zhHant": "Fénix 赤道幾內亞",
+  "names": {
+    "en": "Fénix Equatorial Guinea",
+    "zh-Hans": "Fénix 赤道几内亚",
+    "zh-Hant": "Fénix 赤道幾內亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "赤道几内亚的宽带",

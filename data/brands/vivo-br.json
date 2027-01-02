@@ -1,7 +1,9 @@
 {
-  "name": "Vivo Brazil",
-  "zh": "Vivo 巴西",
-  "zhHant": "Vivo 巴西",
+  "names": {
+    "en": "Vivo Brazil",
+    "zh-Hans": "Vivo 巴西",
+    "zh-Hant": "Vivo 巴西"
+  },
   "owner": "telefonica",
   "category": "lifestyle",
   "type": "telecom",

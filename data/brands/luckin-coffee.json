@@ -1,7 +1,9 @@
 {
-  "name": "Luckin Coffee",
-  "zh": "瑞幸咖啡",
-  "zhHant": "瑞幸咖啡",
+  "names": {
+    "en": "Luckin Coffee",
+    "zh-Hans": "瑞幸咖啡",
+    "zh-Hant": "瑞幸咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "连锁咖啡",

@@ -1,7 +1,7 @@
 {
-  "name": "Costa Rica Green Airways",
-  "zh": "Costa Rica Green Airways",
-  "zhHant": "Costa Rica Green Airways",
+  "names": {
+    "en": "Costa Rica Green Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "哥斯达黎加的航空公司",

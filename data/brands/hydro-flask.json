@@ -1,7 +1,7 @@
 {
-  "name": "Hydro Flask",
-  "zh": "Hydro Flask",
-  "zhHant": "Hydro Flask",
+  "names": {
+    "en": "Hydro Flask"
+  },
   "category": "shopping",
   "type": "household",
   "about": "保温杯",

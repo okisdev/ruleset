@@ -1,7 +1,9 @@
 {
-  "name": "Petronas",
-  "zh": "马来西亚国家石油",
-  "zhHant": "馬來西亞國家石油",
+  "names": {
+    "en": "Petronas",
+    "zh-Hans": "马来西亚国家石油",
+    "zh-Hant": "馬來西亞國家石油"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

@@ -1,7 +1,9 @@
 {
-  "name": "Bridgestone",
-  "zh": "普利司通",
-  "zhHant": "普利司通",
+  "names": {
+    "en": "Bridgestone",
+    "zh-Hans": "普利司通",
+    "zh-Hant": "普利司通"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "轮胎",

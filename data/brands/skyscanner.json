@@ -1,7 +1,9 @@
 {
-  "name": "Skyscanner",
-  "zh": "天巡",
-  "zhHant": "天巡",
+  "names": {
+    "en": "Skyscanner",
+    "zh-Hans": "天巡",
+    "zh-Hant": "天巡"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "机票比价",

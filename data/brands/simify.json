@@ -1,7 +1,7 @@
 {
-  "name": "Simify",
-  "zh": "Simify",
-  "zhHant": "Simify",
+  "names": {
+    "en": "Simify"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

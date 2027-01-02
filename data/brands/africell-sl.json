@@ -1,7 +1,9 @@
 {
-  "name": "Africell Sierra Leone",
-  "zh": "Africell 塞拉利昂",
-  "zhHant": "Africell 塞拉利昂",
+  "names": {
+    "en": "Africell Sierra Leone",
+    "zh-Hans": "Africell 塞拉利昂",
+    "zh-Hant": "Africell 塞拉利昂"
+  },
   "owner": "africell-group",
   "category": "lifestyle",
   "type": "telecom",

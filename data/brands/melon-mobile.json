@@ -1,7 +1,7 @@
 {
-  "name": "Melon Mobile",
-  "zh": "Melon Mobile",
-  "zhHant": "Melon Mobile",
+  "names": {
+    "en": "Melon Mobile"
+  },
   "owner": "cell-c",
   "category": "lifestyle",
   "type": "telecom",

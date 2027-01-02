@@ -1,7 +1,7 @@
 {
-  "name": "PureTalk",
-  "zh": "PureTalk",
-  "zhHant": "PureTalk",
+  "names": {
+    "en": "PureTalk"
+  },
   "owner": "telrite",
   "category": "lifestyle",
   "type": "telecom",

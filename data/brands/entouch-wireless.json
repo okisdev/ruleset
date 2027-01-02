@@ -1,7 +1,7 @@
 {
-  "name": "enTouch Wireless",
-  "zh": "enTouch Wireless",
-  "zhHant": "enTouch Wireless",
+  "names": {
+    "en": "enTouch Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

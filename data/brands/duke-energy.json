@@ -1,7 +1,9 @@
 {
-  "name": "Duke Energy",
-  "zh": "杜克能源",
-  "zhHant": "杜克能源",
+  "names": {
+    "en": "Duke Energy",
+    "zh-Hans": "杜克能源",
+    "zh-Hant": "杜克能源"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "美国的电力",

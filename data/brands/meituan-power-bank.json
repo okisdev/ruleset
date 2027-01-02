@@ -1,7 +1,9 @@
 {
-  "name": "Meituan Power Bank",
-  "zh": "美团充电宝",
-  "zhHant": "美團充電寶",
+  "names": {
+    "en": "Meituan Power Bank",
+    "zh-Hans": "美团充电宝",
+    "zh-Hant": "美團充電寶"
+  },
   "owner": "meituan",
   "category": "lifestyle",
   "type": "power-bank",

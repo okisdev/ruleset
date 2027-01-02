@@ -1,7 +1,7 @@
 {
-  "name": "Kujtesa",
-  "zh": "Kujtesa",
-  "zhHant": "Kujtesa",
+  "names": {
+    "en": "Kujtesa"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "科索沃的宽带",

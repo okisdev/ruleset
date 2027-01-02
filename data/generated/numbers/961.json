@@ -1,16 +1,16 @@
 {
   "places": [
-    {"name":"Beirut"},
-    {"name":"Metn"},
-    {"name":"Chouf"},
-    {"name":"North Lebanon"},
-    {"name":"South Lebanon"},
-    {"name":"Bekaa"},
-    {"name":"Jbeil & Keserwan"}
+    {"names":{"en":"Beirut"}},
+    {"names":{"en":"Metn"}},
+    {"names":{"en":"Chouf"}},
+    {"names":{"en":"North Lebanon"}},
+    {"names":{"en":"South Lebanon"}},
+    {"names":{"en":"Bekaa"}},
+    {"names":{"en":"Jbeil & Keserwan"}}
   ],
   "carriers": [
-    {"name":"Touch"},
-    {"name":"Alfa"}
+    {"names":{"en":"Touch"}},
+    {"names":{"en":"Alfa"}}
   ],
   "prefixes": {
     "96121": [0,null],

@@ -1,7 +1,7 @@
 {
-  "name": "Nomad",
-  "zh": "Nomad",
-  "zhHant": "Nomad",
+  "names": {
+    "en": "Nomad"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "旅行 eSIM",

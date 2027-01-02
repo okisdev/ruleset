@@ -1,7 +1,7 @@
 {
-  "name": "Shentel",
-  "zh": "Shentel",
-  "zhHant": "Shentel",
+  "names": {
+    "en": "Shentel"
+  },
   "owner": "shentel",
   "category": "lifestyle",
   "type": "telecom",

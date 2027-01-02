@@ -1,7 +1,9 @@
 {
-  "name": "MegaTel Slovenia",
-  "zh": "MegaTel 斯洛文尼亚",
-  "zhHant": "MegaTel 斯洛文尼亞",
+  "names": {
+    "en": "MegaTel Slovenia",
+    "zh-Hans": "MegaTel 斯洛文尼亚",
+    "zh-Hant": "MegaTel 斯洛文尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯洛文尼亚的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "FlashEx",
-  "zh": "闪送",
-  "zhHant": "閃送",
+  "names": {
+    "en": "FlashEx",
+    "zh-Hans": "闪送",
+    "zh-Hant": "閃送"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "同城急送",

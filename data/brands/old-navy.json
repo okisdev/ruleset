@@ -1,7 +1,7 @@
 {
-  "name": "Old Navy",
-  "zh": "Old Navy",
-  "zhHant": "Old Navy",
+  "names": {
+    "en": "Old Navy"
+  },
   "owner": "gap",
   "category": "shopping",
   "type": "clothing",

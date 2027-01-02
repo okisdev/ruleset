@@ -1,7 +1,9 @@
 {
-  "name": "IBW Nicaragua",
-  "zh": "IBW 尼加拉瓜",
-  "zhHant": "IBW 尼加拉瓜",
+  "names": {
+    "en": "IBW Nicaragua",
+    "zh-Hans": "IBW 尼加拉瓜",
+    "zh-Hant": "IBW 尼加拉瓜"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼加拉瓜的宽带",

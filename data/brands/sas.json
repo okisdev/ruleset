@@ -1,7 +1,9 @@
 {
-  "name": "SAS",
-  "zh": "北欧航空",
-  "zhHant": "北歐航空",
+  "names": {
+    "en": "SAS",
+    "zh-Hans": "北欧航空",
+    "zh-Hant": "北歐航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

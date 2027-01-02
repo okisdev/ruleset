@@ -1,7 +1,9 @@
 {
-  "name": "Imperial College London",
-  "zh": "帝国理工学院",
-  "zhHant": "帝國理工學院",
+  "names": {
+    "en": "Imperial College London",
+    "zh-Hans": "帝国理工学院",
+    "zh-Hant": "帝國理工學院"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

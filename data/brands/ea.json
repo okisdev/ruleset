@@ -1,7 +1,9 @@
 {
-  "name": "EA",
-  "zh": "艺电",
-  "zhHant": "藝電",
+  "names": {
+    "en": "EA",
+    "zh-Hans": "艺电",
+    "zh-Hant": "藝電"
+  },
   "category": "gaming",
   "type": "gaming",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "Garmin",
-  "zh": "佳明",
-  "zhHant": "佳明",
+  "names": {
+    "en": "Garmin",
+    "zh-Hans": "佳明",
+    "zh-Hant": "佳明"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "运动手表",

@@ -1,7 +1,9 @@
 {
-  "name": "TIM Italy",
-  "zh": "意大利电信",
-  "zhHant": "義大利電信",
+  "names": {
+    "en": "TIM Italy",
+    "zh-Hans": "意大利电信",
+    "zh-Hant": "義大利電信"
+  },
   "owner": "tim-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Torikizoku",
-  "zh": "鸟贵族",
-  "zhHant": "鳥貴族",
+  "names": {
+    "en": "Torikizoku",
+    "zh-Hans": "鸟贵族",
+    "zh-Hant": "鳥貴族"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "日本的串烧",

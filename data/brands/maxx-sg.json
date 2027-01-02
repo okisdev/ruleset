@@ -1,7 +1,9 @@
 {
-  "name": "MAXX Singapore",
-  "zh": "MAXX 新加坡",
-  "zhHant": "MAXX 新加坡",
+  "names": {
+    "en": "MAXX Singapore",
+    "zh-Hans": "MAXX 新加坡",
+    "zh-Hant": "MAXX 新加坡"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新加坡的虚拟运营商"

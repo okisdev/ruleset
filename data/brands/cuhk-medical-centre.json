@@ -1,7 +1,9 @@
 {
-  "name": "CUHK Medical Centre",
-  "zh": "中大医院",
-  "zhHant": "中大醫院",
+  "names": {
+    "en": "CUHK Medical Centre",
+    "zh-Hans": "中大医院",
+    "zh-Hant": "中大醫院"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "香港的私立医院",

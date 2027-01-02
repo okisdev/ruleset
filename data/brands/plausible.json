@@ -1,7 +1,7 @@
 {
-  "name": "Plausible",
-  "zh": "Plausible",
-  "zhHant": "Plausible",
+  "names": {
+    "en": "Plausible"
+  },
   "category": "developer",
   "type": "software",
   "about": "网站统计",

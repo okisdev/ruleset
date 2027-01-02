@@ -1,7 +1,9 @@
 {
-  "name": "Café de Coral",
-  "zh": "大家乐",
-  "zhHant": "大家樂",
+  "names": {
+    "en": "Café de Coral",
+    "zh-Hans": "大家乐",
+    "zh-Hant": "大家樂"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "香港的快餐",

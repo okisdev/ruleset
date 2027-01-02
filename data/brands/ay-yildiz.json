@@ -1,7 +1,7 @@
 {
-  "name": "AY YILDIZ",
-  "zh": "AY YILDIZ",
-  "zhHant": "AY YILDIZ",
+  "names": {
+    "en": "AY YILDIZ"
+  },
   "owner": "telefonica",
   "category": "lifestyle",
   "type": "telecom",

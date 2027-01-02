@@ -1,7 +1,7 @@
 {
-  "name": "Handshake",
-  "zh": "Handshake",
-  "zhHant": "Handshake",
+  "names": {
+    "en": "Handshake"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "美国的校招",

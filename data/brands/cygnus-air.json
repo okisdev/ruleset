@@ -1,7 +1,7 @@
 {
-  "name": "Cygnus Air",
-  "zh": "Cygnus Air",
-  "zhHant": "Cygnus Air",
+  "names": {
+    "en": "Cygnus Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的货运航空公司",

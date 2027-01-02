@@ -1,7 +1,7 @@
 {
-  "name": "Node.js",
-  "zh": "Node.js",
-  "zhHant": "Node.js",
+  "names": {
+    "en": "Node.js"
+  },
   "category": "developer",
   "type": "software",
   "about": "开发工具",

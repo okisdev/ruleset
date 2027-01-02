@@ -1,7 +1,7 @@
 {
-  "name": "Bloomingdale's",
-  "zh": "Bloomingdale's",
-  "zhHant": "Bloomingdale's",
+  "names": {
+    "en": "Bloomingdale's"
+  },
   "owner": "macys",
   "category": "shopping",
   "type": "mall",

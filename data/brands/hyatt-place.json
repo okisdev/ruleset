@@ -1,7 +1,9 @@
 {
-  "name": "Hyatt Place",
-  "zh": "凯悦嘉轩酒店",
-  "zhHant": "凱悦嘉軒酒店",
+  "names": {
+    "en": "Hyatt Place",
+    "zh-Hans": "凯悦嘉轩酒店",
+    "zh-Hant": "凱悦嘉軒酒店"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

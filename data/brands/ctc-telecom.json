@@ -1,7 +1,7 @@
 {
-  "name": "CTC Telecom",
-  "zh": "CTC Telecom",
-  "zhHant": "CTC Telecom",
+  "names": {
+    "en": "CTC Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

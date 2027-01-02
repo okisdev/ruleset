@@ -1,7 +1,7 @@
 {
-  "balti": {"name":"Bălți","zh":"伯尔兹","zhHant":"伯爾茲","subdivision":"BA","position":[27.9053,47.7591],"timezone":"Europe/Chisinau","population":150000,"wikidata":"Q37801"},
-  "cahul": {"name":"Cahul","zh":"卡胡尔","zhHant":"卡胡爾","subdivision":"CA","position":[28.1944,45.9079],"timezone":"Europe/Chisinau","population":63000,"wikidata":"Q503469"},
-  "chisinau": {"name":"Chişinău","zh":"基希讷乌","zhHant":"基施紐","subdivision":"CU","position":[28.8577,47.005],"timezone":"Europe/Chisinau","population":690000,"wikidata":"Q21197"},
-  "dubasari": {"name":"Dubăsari","zh":"杜伯萨里","zhHant":"杜伯薩里","subdivision":"SN","position":[29.1608,47.2631],"timezone":"Europe/Chisinau","population":23000,"wikidata":"Q688654"},
-  "tiraspol": {"name":"Tiraspol","zh":"蒂拉斯波尔","zhHant":"提拉斯浦","subdivision":"BD","position":[29.64,46.8531],"timezone":"Europe/Chisinau","population":160000,"wikidata":"Q132572"}
+  "balti": {"names":{"en":"Bălți","zh-Hans":"伯尔兹","zh-Hant":"伯爾茲"},"subdivision":"BA","position":[27.9053,47.7591],"timezone":"Europe/Chisinau","population":150000,"wikidata":"Q37801"},
+  "cahul": {"names":{"en":"Cahul","zh-Hans":"卡胡尔","zh-Hant":"卡胡爾"},"subdivision":"CA","position":[28.1944,45.9079],"timezone":"Europe/Chisinau","population":63000,"wikidata":"Q503469"},
+  "chisinau": {"names":{"en":"Chişinău","zh-Hans":"基希讷乌","zh-Hant":"基施紐"},"subdivision":"CU","position":[28.8577,47.005],"timezone":"Europe/Chisinau","population":690000,"wikidata":"Q21197"},
+  "dubasari": {"names":{"en":"Dubăsari","zh-Hans":"杜伯萨里","zh-Hant":"杜伯薩里"},"subdivision":"SN","position":[29.1608,47.2631],"timezone":"Europe/Chisinau","population":23000,"wikidata":"Q688654"},
+  "tiraspol": {"names":{"en":"Tiraspol","zh-Hans":"蒂拉斯波尔","zh-Hant":"提拉斯浦"},"subdivision":"BD","position":[29.64,46.8531],"timezone":"Europe/Chisinau","population":160000,"wikidata":"Q132572"}
 }

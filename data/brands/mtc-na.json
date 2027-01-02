@@ -1,7 +1,9 @@
 {
-  "name": "MTC Namibia",
-  "zh": "MTC 纳米比亚",
-  "zhHant": "MTC 納米比亞",
+  "names": {
+    "en": "MTC Namibia",
+    "zh-Hans": "MTC 纳米比亚",
+    "zh-Hant": "MTC 納米比亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "纳米比亚的运营商",

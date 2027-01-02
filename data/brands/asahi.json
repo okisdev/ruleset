@@ -1,7 +1,9 @@
 {
-  "name": "Asahi",
-  "zh": "朝日啤酒",
-  "zhHant": "朝日啤酒",
+  "names": {
+    "en": "Asahi",
+    "zh-Hans": "朝日啤酒",
+    "zh-Hant": "朝日啤酒"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "啤酒",

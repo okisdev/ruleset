@@ -1,7 +1,7 @@
 {
-  "name": "Pinecone",
-  "zh": "Pinecone",
-  "zhHant": "Pinecone",
+  "names": {
+    "en": "Pinecone"
+  },
   "category": "ai",
   "type": "ai",
   "about": "向量数据库",

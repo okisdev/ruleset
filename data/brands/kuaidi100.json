@@ -1,7 +1,9 @@
 {
-  "name": "Kuaidi100",
-  "zh": "快递 100",
-  "zhHant": "快遞 100",
+  "names": {
+    "en": "Kuaidi100",
+    "zh-Hans": "快递 100",
+    "zh-Hant": "快遞 100"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递查询",

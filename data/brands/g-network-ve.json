@@ -1,7 +1,7 @@
 {
-  "name": "G-Network",
-  "zh": "G-Network",
-  "zhHant": "G-Network",
+  "names": {
+    "en": "G-Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

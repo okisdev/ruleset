@@ -1,7 +1,7 @@
 {
-  "name": "Gamma",
-  "zh": "Gamma",
-  "zhHant": "Gamma",
+  "names": {
+    "en": "Gamma"
+  },
   "category": "ai",
   "type": "ai",
   "about": "演示文稿",

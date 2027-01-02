@@ -1,7 +1,7 @@
 {
-  "name": "STAR",
-  "zh": "STAR",
-  "zhHant": "STAR",
+  "names": {
+    "en": "STAR"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

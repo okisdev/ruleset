@@ -1,7 +1,9 @@
 {
-  "name": "Disneyland Paris",
-  "zh": "巴黎迪士尼",
-  "zhHant": "巴黎迪士尼",
+  "names": {
+    "en": "Disneyland Paris",
+    "zh-Hans": "巴黎迪士尼",
+    "zh-Hant": "巴黎迪士尼"
+  },
   "owner": "disney",
   "category": "lifestyle",
   "type": "attraction",

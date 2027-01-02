@@ -1,7 +1,9 @@
 {
-  "name": "Connect Broadband India",
-  "zh": "Connect Broadband 印度",
-  "zhHant": "Connect Broadband 印度",
+  "names": {
+    "en": "Connect Broadband India",
+    "zh-Hans": "Connect Broadband 印度",
+    "zh-Hant": "Connect Broadband 印度"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

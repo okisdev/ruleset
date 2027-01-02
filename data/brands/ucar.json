@@ -1,7 +1,9 @@
 {
-  "name": "UCAR",
-  "zh": "神州专车",
-  "zhHant": "神州專車",
+  "names": {
+    "en": "UCAR",
+    "zh-Hans": "神州专车",
+    "zh-Hant": "神州專車"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "网约车",

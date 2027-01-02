@@ -1,7 +1,7 @@
 {
-  "name": "Publix",
-  "zh": "Publix",
-  "zhHant": "Publix",
+  "names": {
+    "en": "Publix"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "东南部的超市",

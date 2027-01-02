@@ -1,7 +1,9 @@
 {
-  "name": "Mashang Consumer Finance",
-  "zh": "马上消费金融",
-  "zhHant": "馬上消費金融",
+  "names": {
+    "en": "Mashang Consumer Finance",
+    "zh-Hans": "马上消费金融",
+    "zh-Hant": "馬上消費金融"
+  },
   "category": "finance",
   "type": "credit",
   "about": "消费信贷",

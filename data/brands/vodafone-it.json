@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Italy",
-  "zh": "Vodafone 意大利",
-  "zhHant": "Vodafone 意大利",
+  "names": {
+    "en": "Vodafone Italy",
+    "zh-Hans": "Vodafone 意大利",
+    "zh-Hant": "Vodafone 意大利"
+  },
   "owner": "swisscom-group",
   "category": "lifestyle",
   "type": "telecom",

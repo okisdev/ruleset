@@ -1,7 +1,7 @@
 {
-  "name": "Jack in the Box",
-  "zh": "Jack in the Box",
-  "zhHant": "Jack in the Box",
+  "names": {
+    "en": "Jack in the Box"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的汉堡",

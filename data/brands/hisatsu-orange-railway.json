@@ -1,7 +1,9 @@
 {
-  "name": "Hisatsu Orange Railway",
-  "zh": "肥萨橙铁道",
-  "zhHant": "肥薩橙鐵道",
+  "names": {
+    "en": "Hisatsu Orange Railway",
+    "zh-Hans": "肥萨橙铁道",
+    "zh-Hant": "肥薩橙鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

@@ -1,7 +1,7 @@
 {
-  "name": "Sateliot",
-  "zh": "Sateliot",
-  "zhHant": "Sateliot",
+  "names": {
+    "en": "Sateliot"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的卫星通信",

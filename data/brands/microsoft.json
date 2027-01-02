@@ -1,7 +1,9 @@
 {
-  "name": "Microsoft",
-  "zh": "微软",
-  "zhHant": "微軟",
+  "names": {
+    "en": "Microsoft",
+    "zh-Hans": "微软",
+    "zh-Hant": "微軟"
+  },
   "owner": "microsoft",
   "category": "platform",
   "type": "software",

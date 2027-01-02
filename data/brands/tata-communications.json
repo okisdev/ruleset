@@ -1,7 +1,9 @@
 {
-  "name": "Tata Communications",
-  "zh": "塔塔通信",
-  "zhHant": "塔塔通信",
+  "names": {
+    "en": "Tata Communications",
+    "zh-Hans": "塔塔通信",
+    "zh-Hant": "塔塔通信"
+  },
   "owner": "tata-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Wu Ye Ban",
-  "zh": "五爷拌面",
-  "zhHant": "五爺拌麪",
+  "names": {
+    "en": "Wu Ye Ban",
+    "zh-Hans": "五爷拌面",
+    "zh-Hant": "五爺拌麪"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "拌面",

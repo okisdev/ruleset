@@ -1,7 +1,7 @@
 {
-  "name": "Progressive",
-  "zh": "Progressive",
-  "zhHant": "Progressive",
+  "names": {
+    "en": "Progressive"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的车险",

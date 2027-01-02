@@ -1,7 +1,7 @@
 {
-  "name": "WightFibre",
-  "zh": "WightFibre",
-  "zhHant": "WightFibre",
+  "names": {
+    "en": "WightFibre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

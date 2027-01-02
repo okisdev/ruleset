@@ -1,7 +1,7 @@
 {
-  "name": "Equity Residential",
-  "zh": "Equity Residential",
-  "zhHant": "Equity Residential",
+  "names": {
+    "en": "Equity Residential"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "美国的公寓",

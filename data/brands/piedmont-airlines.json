@@ -1,7 +1,7 @@
 {
-  "name": "Piedmont Airlines",
-  "zh": "Piedmont Airlines",
-  "zhHant": "Piedmont Airlines",
+  "names": {
+    "en": "Piedmont Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

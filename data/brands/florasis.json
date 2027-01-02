@@ -1,7 +1,9 @@
 {
-  "name": "Florasis",
-  "zh": "花西子",
-  "zhHant": "花西子",
+  "names": {
+    "en": "Florasis",
+    "zh-Hans": "花西子",
+    "zh-Hant": "花西子"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "彩妆",

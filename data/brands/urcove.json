@@ -1,7 +1,9 @@
 {
-  "name": "UrCove",
-  "zh": "逸扉酒店",
-  "zhHant": "逸扉酒店",
+  "names": {
+    "en": "UrCove",
+    "zh-Hans": "逸扉酒店",
+    "zh-Hant": "逸扉酒店"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "Mouser Electronics",
-  "zh": "贸泽电子",
-  "zhHant": "貿澤電子",
+  "names": {
+    "en": "Mouser Electronics",
+    "zh-Hans": "贸泽电子",
+    "zh-Hant": "貿澤電子"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电子元件",

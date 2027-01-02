@@ -1,7 +1,7 @@
 {
-  "name": "GETESA",
-  "zh": "GETESA",
-  "zhHant": "GETESA",
+  "names": {
+    "en": "GETESA"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "赤道几内亚的运营商",

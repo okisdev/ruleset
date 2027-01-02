@@ -1,7 +1,9 @@
 {
-  "name": "Friso",
-  "zh": "美素佳儿",
-  "zhHant": "美素佳兒",
+  "names": {
+    "en": "Friso",
+    "zh-Hans": "美素佳儿",
+    "zh-Hant": "美素佳兒"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "奶粉",

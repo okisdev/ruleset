@@ -1,7 +1,9 @@
 {
-  "name": "NAB",
-  "zh": "澳大利亚国民银行",
-  "zhHant": "澳洲國民銀行",
+  "names": {
+    "en": "NAB",
+    "zh-Hans": "澳大利亚国民银行",
+    "zh-Hant": "澳洲國民銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "澳大利亚的银行",

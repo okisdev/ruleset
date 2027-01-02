@@ -1,7 +1,9 @@
 {
-  "name": "UnitedHealthcare",
-  "zh": "联合健康",
-  "zhHant": "聯合健康",
+  "names": {
+    "en": "UnitedHealthcare",
+    "zh-Hans": "联合健康",
+    "zh-Hant": "聯合健康"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的医疗保险",

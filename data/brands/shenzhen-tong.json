@@ -1,7 +1,9 @@
 {
-  "name": "Shenzhen Tong",
-  "zh": "深圳通",
-  "zhHant": "深圳通",
+  "names": {
+    "en": "Shenzhen Tong",
+    "zh-Hans": "深圳通",
+    "zh-Hant": "深圳通"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "深圳交通卡",

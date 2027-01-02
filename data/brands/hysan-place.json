@@ -1,7 +1,9 @@
 {
-  "name": "Hysan Place",
-  "zh": "希慎广场",
-  "zhHant": "希慎廣場",
+  "names": {
+    "en": "Hysan Place",
+    "zh-Hans": "希慎广场",
+    "zh-Hant": "希慎廣場"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

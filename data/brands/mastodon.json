@@ -1,7 +1,7 @@
 {
-  "name": "Mastodon",
-  "zh": "Mastodon",
-  "zhHant": "Mastodon",
+  "names": {
+    "en": "Mastodon"
+  },
   "category": "social",
   "type": "social",
   "about": "去中心化社交",

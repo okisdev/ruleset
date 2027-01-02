@@ -1,4 +1,4 @@
 {
-  "lonnmnd": {"region":"gb","name":"NoMad London","city":"London","address":"28 Bow Street, WC2E 7AW","phone":"+44 20 3906 1600","url":"https://www.hilton.com/en/hotels/lonnmnd-nomad-london/","position":[-0.1227,51.5137]},
-  "sinndnd": {"region":"sg","name":"NoMad Hilton Singapore","city":"Singapore","address":"230 Orchard Road, 238854","phone":"+65 6991 0000","url":"https://www.hilton.com/en/hotels/sinndnd-nomad-singapore/","position":[103.8382,1.3019]}
+  "lonnmnd": {"region":"gb","names":{"en":"NoMad London"},"city":"London","address":"28 Bow Street, WC2E 7AW","phone":"+44 20 3906 1600","url":"https://www.hilton.com/en/hotels/lonnmnd-nomad-london/","position":[-0.1227,51.5137]},
+  "sinndnd": {"region":"sg","names":{"en":"NoMad Hilton Singapore"},"city":"Singapore","address":"230 Orchard Road, 238854","phone":"+65 6991 0000","url":"https://www.hilton.com/en/hotels/sinndnd-nomad-singapore/","position":[103.8382,1.3019]}
 }

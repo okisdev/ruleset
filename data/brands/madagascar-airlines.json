@@ -1,7 +1,9 @@
 {
-  "name": "Madagascar Airlines",
-  "zh": "马达加斯加航空",
-  "zhHant": "馬達加斯加航空",
+  "names": {
+    "en": "Madagascar Airlines",
+    "zh-Hans": "马达加斯加航空",
+    "zh-Hant": "馬達加斯加航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马达加斯加的航空公司",

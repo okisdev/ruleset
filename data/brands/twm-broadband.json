@@ -1,7 +1,9 @@
 {
-  "name": "Taiwan Mobile Broadband",
-  "zh": "台湾大宽频",
-  "zhHant": "台灣大寬頻",
+  "names": {
+    "en": "Taiwan Mobile Broadband",
+    "zh-Hans": "台湾大宽频",
+    "zh-Hant": "台灣大寬頻"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的宽带",

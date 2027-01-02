@@ -1,7 +1,9 @@
 {
-  "name": "Yanjiyou",
-  "zh": "言几又",
-  "zhHant": "言幾又",
+  "names": {
+    "en": "Yanjiyou",
+    "zh-Hans": "言几又",
+    "zh-Hant": "言幾又"
+  },
   "category": "shopping",
   "type": "books",
   "about": "书店",

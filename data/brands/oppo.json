@@ -1,7 +1,7 @@
 {
-  "name": "OPPO",
-  "zh": "OPPO",
-  "zhHant": "OPPO",
+  "names": {
+    "en": "OPPO"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "手机",

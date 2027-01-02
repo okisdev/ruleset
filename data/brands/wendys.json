@@ -1,7 +1,9 @@
 {
-  "name": "Wendy's",
-  "zh": "温蒂汉堡",
-  "zhHant": "溫蒂漢堡",
+  "names": {
+    "en": "Wendy's",
+    "zh-Hans": "温蒂汉堡",
+    "zh-Hant": "溫蒂漢堡"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的汉堡",

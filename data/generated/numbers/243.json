@@ -1,19 +1,19 @@
 {
   "places": [
-    {"name":"Kinshasa"},
-    {"name":"Katanga"},
-    {"name":"Bas-Congo/Bandundu"},
-    {"name":"Kasai-Oriental/Kasai-Occidental"},
-    {"name":"Oriental Province (Kisanga/Mbandaka)"},
-    {"name":"North Kivu/South Kivu/Maniema"}
+    {"names":{"en":"Kinshasa"}},
+    {"names":{"en":"Katanga"}},
+    {"names":{"en":"Bas-Congo/Bandundu"}},
+    {"names":{"en":"Kasai-Oriental/Kasai-Occidental"}},
+    {"names":{"en":"Oriental Province (Kisanga/Mbandaka)"}},
+    {"names":{"en":"North Kivu/South Kivu/Maniema"}}
   ],
   "carriers": [
-    {"name":"Orange"},
-    {"name":"Vodacom"},
-    {"name":"Tatem Telecom"},
-    {"name":"Yozma Timeturns sprl -YTT"},
-    {"name":"Africell"},
-    {"name":"Airtel"}
+    {"names":{"en":"Orange"}},
+    {"names":{"en":"Vodacom"}},
+    {"names":{"en":"Tatem Telecom"}},
+    {"names":{"en":"Yozma Timeturns sprl -YTT"}},
+    {"names":{"en":"Africell"}},
+    {"names":{"en":"Airtel"}}
   ],
   "prefixes": {
     "2431": [0,null],

@@ -1,7 +1,9 @@
 {
-  "name": "Yiche",
-  "zh": "易车",
-  "zhHant": "易車",
+  "names": {
+    "en": "Yiche",
+    "zh-Hans": "易车",
+    "zh-Hant": "易車"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "汽车资讯",

@@ -1,7 +1,9 @@
 {
-  "name": "Orange Central African Republic",
-  "zh": "Orange 中非共和国",
-  "zhHant": "Orange 中非共和國",
+  "names": {
+    "en": "Orange Central African Republic",
+    "zh-Hans": "Orange 中非共和国",
+    "zh-Hant": "Orange 中非共和國"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "LocoBike",
-  "zh": "LocoBike",
-  "zhHant": "LocoBike",
+  "names": {
+    "en": "LocoBike"
+  },
   "category": "lifestyle",
   "type": "bike-sharing",
   "about": "香港的共享单车",

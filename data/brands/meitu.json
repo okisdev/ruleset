@@ -1,7 +1,9 @@
 {
-  "name": "Meitu",
-  "zh": "美图",
-  "zhHant": "美圖",
+  "names": {
+    "en": "Meitu",
+    "zh-Hans": "美图",
+    "zh-Hant": "美圖"
+  },
   "category": "productivity",
   "type": "software",
   "about": "修图软件",

@@ -1,7 +1,7 @@
 {
-  "name": "CyberGhost",
-  "zh": "CyberGhost",
-  "zhHant": "CyberGhost",
+  "names": {
+    "en": "CyberGhost"
+  },
   "category": "productivity",
   "type": "software",
   "about": "网络加密",

@@ -1,7 +1,9 @@
 {
-  "name": "Dianping",
-  "zh": "大众点评",
-  "zhHant": "大眾點評",
+  "names": {
+    "en": "Dianping",
+    "zh-Hans": "大众点评",
+    "zh-Hant": "大眾點評"
+  },
   "owner": "meituan",
   "category": "lifestyle",
   "type": "food-delivery",

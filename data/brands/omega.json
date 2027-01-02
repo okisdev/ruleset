@@ -1,7 +1,9 @@
 {
-  "name": "Omega",
-  "zh": "欧米茄",
-  "zhHant": "歐米茄",
+  "names": {
+    "en": "Omega",
+    "zh-Hans": "欧米茄",
+    "zh-Hant": "歐米茄"
+  },
   "owner": "swatch-group",
   "category": "shopping",
   "type": "jewelry",

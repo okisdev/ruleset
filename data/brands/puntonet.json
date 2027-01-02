@@ -1,7 +1,7 @@
 {
-  "name": "Puntonet",
-  "zh": "Puntonet",
-  "zhHant": "Puntonet",
+  "names": {
+    "en": "Puntonet"
+  },
   "owner": "puntonet",
   "category": "lifestyle",
   "type": "telecom",

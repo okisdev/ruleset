@@ -1,7 +1,9 @@
 {
-  "name": "Riot Games",
-  "zh": "拳头游戏",
-  "zhHant": "Riot Games",
+  "names": {
+    "en": "Riot Games",
+    "zh-Hans": "拳头游戏",
+    "zh-Hant": "Riot Games"
+  },
   "owner": "tencent",
   "category": "gaming",
   "type": "gaming",

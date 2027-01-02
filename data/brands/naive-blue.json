@@ -1,7 +1,9 @@
 {
-  "name": "Naive Blue",
-  "zh": "天真蓝",
-  "zhHant": "天真藍",
+  "names": {
+    "en": "Naive Blue",
+    "zh-Hans": "天真蓝",
+    "zh-Hant": "天真藍"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "照相馆",
