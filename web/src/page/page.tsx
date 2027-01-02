@@ -27,7 +27,7 @@ import { readFlights, stationsAt } from '../search/read.ts';
 import { connectionOf, networkOf } from './airways.ts';
 import { readAccess } from '../access.ts';
 import { useViewportPoints } from '../search/viewport.ts';
-import { AccessCard, AccessLinks, accessRegion, accessPoints } from './access.tsx';
+import { AccessCard, accessRegion, accessPoints } from './access.tsx';
 import { inArea } from './area-map.ts';
 import { AreaCard, useAreas } from './areas.tsx';
 import { AircraftCard } from './aircraft.tsx';
@@ -40,7 +40,7 @@ import { hrefOf, push, type Route, useRoute, within } from './route.ts';
 import { LANGUAGES } from './words/index.ts';
 import { pointRoute, type MapPoint } from './points.ts';
 import type { MapStatus } from './basemap.ts';
-import { Nearby } from './transport/nearby.tsx';
+import { NearbyLater } from './transport/nearby.tsx';
 import { TransportPanel } from './transport/panel.tsx';
 import type { Playback } from './transport/player.tsx';
 import { useTransport } from './transport/view.ts';
@@ -113,17 +113,16 @@ function MapNotice({ status, loading, retry }: { status: MapStatus; loading: boo
 export function Page() {
   const words = useWords();
   const route = useRoute();
-  const { query, opened, change, leave } = useQuery();
+  const { query, opened, from, depart, change, leave } = useQuery();
   const [active, setActive] = useState(false);
   const [directory, setDirectory] = useState<Directory>();
   const [failed, setFailed] = useState(false);
   const field = useRef<HTMLInputElement>(null);
 
   /** A search leaves the map where it was until something is opened. */
-  const [under, setUnder] = useState<Route>(route.q ? {} : route);
+  const [under, setUnder] = useState<Route>(route.q ? (from ?? {}) : route);
   if (!route.q && hrefOf(route) !== hrefOf(under)) setUnder(route);
   const here = route.q ? under : route;
-  const found = useFound(directory, query, here.network);
   const brand = useMemo(
     () => (here.id ? directory?.brands.find(({ id }) => id === here.id) : undefined),
     [directory, here.id],
@@ -200,6 +199,8 @@ export function Page() {
   const [viewport, setViewport] = useState<Viewport>();
   const [playback, display] = useState<Playback>();
   const transport = useTransport(here, viewport);
+  const start = from && transport.net?.place(from.stop);
+  const found = useFound(directory, query, here.network, transport.net, start && from);
   const visible =
     transport.active || legs?.length || here.area === 'all' || here.model || here.airframe || here.data
       ? undefined
@@ -310,6 +311,7 @@ export function Page() {
   }, [entered, query, ready]);
   const stepBack = () => {
     if (query) return change('');
+    if (from) return depart(undefined);
     const back = document.querySelector<HTMLElement>('.card:not([data-gone]) [data-back]');
     if (back) return back.click();
     if (hrefOf(route) !== hrefOf({})) push({});
@@ -346,7 +348,16 @@ export function Page() {
       <None>{words.missing}</None>
     )
   ) : transport.active ? (
-    <TransportPanel {...shared} view={transport} viewport={viewport} display={display} />
+    <TransportPanel
+      {...shared}
+      view={transport}
+      viewport={viewport}
+      display={display}
+      onDepart={(stop) => {
+        depart(within(here, { stop }));
+        field.current?.focus();
+      }}
+    />
   ) : here.access && here.place ? (
     <AccessCard {...shared} asked={access} point={entry} />
   ) : here.model || here.airframe ? (
@@ -368,15 +379,9 @@ export function Page() {
   ) : (airport || airline) && (here.leg || here.flight) ? (
     <FlightPanel {...shared} airport={airport} brand={brand} asked={routes} />
   ) : airport ? (
-    <>
-      <AirportCard {...shared} airport={airport} network={routes} />
-      <AccessLinks asked={access} go={visit} region={airport.region} airport={airport.id} />
-    </>
+    <AirportCard {...shared} airport={airport} network={routes} access={access} />
   ) : here.station && here.place ? (
-    <>
-      <StationCard {...shared} id={here.station} place={here.place} asked={stops} />
-      <AccessLinks asked={access} go={visit} region={here.place} station={here.station} />
-    </>
+    <StationCard {...shared} id={here.station} place={here.place} asked={stops} access={access} />
   ) : here.area && here.place ? (
     <AreaCard {...shared} areas={areas} points={local} />
   ) : city ? (
@@ -397,16 +402,14 @@ export function Page() {
     here.stop,
     here.to,
     here.operator,
-    here.line,
-    here.pattern,
+    here.line ?? here.pattern,
     here.trip,
-    here.layer,
     here.spot,
     here.place,
     here.area,
     here.access,
     here.kind,
-    here.type,
+    here.place ? undefined : here.type,
     here.id,
     here.airport,
     here.model,
@@ -424,6 +427,7 @@ export function Page() {
     here.data,
     here.airport || here.city || here.station || here.data === 'contacts' ? 'deeper' : undefined,
   ];
+  const part = [here.layer, here.pattern, here.type].join(' ');
   const searching = Boolean(directory ? found : query.trim());
   const view = !content ? undefined : searching ? 'search' : `at ${steps.join(' ')}`;
   const networks = networksAt(directory ?? { transport: [] }, airport?.region ?? station?.region ?? here.place);
@@ -551,6 +555,7 @@ export function Page() {
         {/* Pressing inside the card keeps the field focused, or the card would close under the pointer. */}
         <Fold
           view={view}
+          part={part}
           steady={searching}
           depth={searching ? 9 : steps.filter(Boolean).length}
           onMouseDown={(event) => active && event.preventDefault()}
@@ -558,11 +563,11 @@ export function Page() {
           {content}
           {!searching &&
             !transport.active &&
-            (station || airport || hotel || shop || organization) &&
+            (hotel || shop || organization) &&
             !here.leg &&
             spot &&
             !('approximate' in spot && spot.approximate) && (
-              <Nearby key={spot.position.join()} networks={networks} position={spot.position} go={visit} />
+              <NearbyLater key={spot.position.join()} networks={networks} position={spot.position} go={visit} />
             )}
         </Fold>
         <form
@@ -573,12 +578,31 @@ export function Page() {
           }}
         >
           <SearchIcon />
+          {start && (
+            <button
+              type="button"
+              className="origin"
+              aria-label={words.transport.notFrom(start[words.field])}
+              onClick={() => {
+                depart(undefined);
+                field.current?.focus();
+              }}
+            >
+              {start[words.field]} →
+            </button>
+          )}
           <input
             ref={field}
             type="text"
             value={query}
             aria-label={words.search}
-            placeholder={words.hint}
+            placeholder={
+              start
+                ? words.transport.toFrom(start[words.field])
+                : transport.active
+                  ? words.transport.search
+                  : words.hint
+            }
             onChange={(event) => change(event.target.value)}
             role="combobox"
             aria-autocomplete="list"

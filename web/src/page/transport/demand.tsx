@@ -1,7 +1,7 @@
 import { atHour } from '../../transport/draw.ts';
 import { Waiting } from '../address.tsx';
 import { useWords } from '../language.ts';
-import { clock, PlaceRow, placeRoute, type Props } from './parts.tsx';
+import { clock, Item, placeLit, PlaceRow, placeRoute, type Props } from './parts.tsx';
 
 const most = 12;
 
@@ -25,11 +25,8 @@ export function Demand({ view, route, go }: Props) {
     new Date(month),
   );
   return (
-    <section>
-      <p className="rail-note">
-        {l.month} · {title}
-      </p>
-      <div className="tap-bars">
+    <>
+      <div className="bars">
         {bars.map((count, i) => {
           const label = `${clock(i * 3600)} · ${number.format(count)}`;
           return (
@@ -46,31 +43,31 @@ export function Demand({ view, route, go }: Props) {
           );
         })}
       </div>
-      <div className="rail-ticks">
+      <div className="ticks">
         <span>00</span>
         <strong>
           {clock(hour * 3600)} · {number.format(bars[hour])}
         </strong>
         <span>23</span>
       </div>
-      <p className="rail-note">{l.demandNote}</p>
+      <p className="note">{[l.month, title, l.demandNote].join(' · ')}</p>
       {busiest.length > 0 && (
-        <ul className="rows volume-rows">
+        <ul className="rows">
           {busiest.map(([id]) => {
             const place = net.place(id);
             return (
               place && (
-                <li key={id}>
-                  <PlaceRow net={net} place={place} to={{ ...placeRoute(route, id), layer: route.layer }} go={go}>
+                <Item key={id} lit={placeLit(place)}>
+                  <PlaceRow net={net} place={place} to={placeRoute(route, id, { layer: route.layer })} go={go}>
                     {l.entries} {number.format(places[id][2 * hour])} · {l.exits}{' '}
                     {number.format(places[id][2 * hour + 1])}
                   </PlaceRow>
-                </li>
+                </Item>
               )
             );
           })}
         </ul>
       )}
-    </section>
+    </>
   );
 }

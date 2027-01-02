@@ -1,7 +1,7 @@
 import type { ExpressionSpecification, LayerSpecification, StyleSpecification } from 'maplibre-gl';
 import { edition, firstZoom, lastZoom } from '../tiles.ts';
 import { localLayers, localName } from './basemap.ts';
-import { networkLayers } from './transport/layers.ts';
+import { networkLayers, ofLine } from './transport/layers.ts';
 import { areaLayers } from './area-map.ts';
 import type { Words } from './words/en.ts';
 
@@ -422,10 +422,24 @@ export function styleOf(
     },
     ...rail.filter((l) => 'source' in l && l.source === 'journey'),
     {
+      id: 'lit',
+      type: 'circle',
+      source: 'lit',
+      paint: {
+        'circle-color': palette.accent,
+        'circle-opacity': 0.18,
+        'circle-radius': 15,
+        'circle-stroke-color': palette.accent,
+        'circle-stroke-width': 2,
+      },
+    },
+    {
       id: 'train-position',
       type: 'circle',
       source: 'vehicles',
       paint: {
+        'circle-opacity': ofLine(1, 0.25),
+        'circle-stroke-opacity': ofLine(1, 0.25),
         'circle-color': palette === DARK ? '#ffa266' : '#c64420',
         'circle-stroke-color': palette.land,
         'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 3, ['case', ['get', 'solo'], 1.4, 0.25], 7, 1.4],
@@ -472,7 +486,7 @@ export function styleOf(
         'text-anchor': 'bottom',
         'text-offset': [0, -0.65],
       },
-      paint: { 'text-color': palette.ink, ...halo },
+      paint: { 'text-color': palette.ink, 'text-opacity': ofLine(1, 0.25), ...halo },
     },
   ];
   for (const layer of layers) {
@@ -494,6 +508,7 @@ export function styleOf(
       flying: { default: Boolean(flights) },
       leg: { default: '' },
       area: { default: '' },
+      line: { default: '' },
     },
     sources: {
       detail: {
@@ -510,6 +525,7 @@ export function styleOf(
       },
       railways: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       vehicles: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
+      lit: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       journey: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       areas: { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, promoteId: 'id' },
       places: { type: 'geojson', data: places, promoteId: 'code' },

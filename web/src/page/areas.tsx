@@ -90,6 +90,7 @@ export function AreaCard({
           </Sign>
         }
         note={parent?.[words.field] ?? (supported && placeName(place, words))}
+        wide
         back={parent ? { place, city: parent.id } : { place, area: current ? 'all' : undefined }}
         go={go}
       />

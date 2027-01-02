@@ -34,53 +34,36 @@ export function accessPoints(region?: string, file?: AccessFile, view?: Viewport
 
 const icons = { entrance: DoorOpenIcon, gate: TicketIcon, facility: CircleInfoIcon };
 
-export function AccessLinks({
-  asked,
-  go,
-  region,
-  airport,
-  station,
-}: Pick<Shared, 'go'> & {
-  asked: Asked<AccessFile>;
-  region: string;
-  airport?: string;
-  station?: string;
-}) {
+/** The gates and facilities of an airport, or the entrances of a station. */
+export const accessOf = (file: AccessFile | undefined, { airport, station }: { airport?: string; station?: string }) =>
+  (file?.points ?? []).filter((p) => (airport ? p.airport === airport : station && p.station === station));
+
+export function AccessLinks({ points, go, region }: Pick<Shared, 'go'> & { points: AccessPoint[]; region: string }) {
   const words = useWords();
-  const list = (asked.value?.points ?? [])
-    .filter((p) => (airport ? p.airport === airport : station && p.station === station))
-    .sort(
-      (a, b) =>
-        (a.terminal ?? '').localeCompare(b.terminal ?? '', words.tag, { numeric: true }) ||
-        a[words.field].localeCompare(b[words.field], words.tag, { numeric: true }),
-    );
+  const list = points.toSorted(
+    (a, b) =>
+      (a.terminal ?? '').localeCompare(b.terminal ?? '', words.tag, { numeric: true }) ||
+      a[words.field].localeCompare(b[words.field], words.tag, { numeric: true }),
+  );
   const { shown, more } = useMore(list.length);
-  if (!list.length) return null;
   return (
-    <section className="guide">
-      <details>
-        <summary>
-          {airport ? words.gates : words.entrances} · {list.length}
-        </summary>
-        <ul className="rows">
-          {list.slice(0, shown).map((p) => {
-            const Icon = icons[p.kind];
-            return (
-              <li key={p.id}>
-                <Go go={go} to={{ place: region, access: p.id }}>
-                  <i aria-hidden>
-                    <Icon />
-                  </i>
-                  <b>{p[words.field]}</b>
-                  {p.terminal && <small>{p.terminal}</small>}
-                </Go>
-              </li>
-            );
-          })}
-          {more && <li>{more}</li>}
-        </ul>
-      </details>
-    </section>
+    <ul className="rows">
+      {list.slice(0, shown).map((p) => {
+        const Icon = icons[p.kind];
+        return (
+          <li key={p.id}>
+            <Go go={go} to={{ place: region, access: p.id }}>
+              <i aria-hidden>
+                <Icon />
+              </i>
+              <b>{p[words.field]}</b>
+              {p.terminal && <small>{p.terminal}</small>}
+            </Go>
+          </li>
+        );
+      })}
+      {more && <li>{more}</li>}
+    </ul>
   );
 }
 

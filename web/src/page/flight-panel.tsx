@@ -114,7 +114,7 @@ export function RouteLink({ network, route, go }: Pick<Shared, 'route' | 'go'> &
   if (!network.value) return <Waiting {...network} />;
   if (!network.value.legs.length) return <p className="credit">{words.noRoutes}</p>;
   return (
-    <ul className="rows connections">
+    <ul className="rows">
       <li>
         <Go go={go} to={{ ...route, leg: 'all' }}>
           <i aria-hidden>
@@ -352,6 +352,7 @@ export function FlightPanel({
           )
         }
         note={name}
+        wide
         back={back}
         go={go}
       />
@@ -368,7 +369,7 @@ export function FlightPanel({
                   <GlobeIcon />
                   {scopeOf(network, words)}
                 </h2>
-                <ul className="rows connections">
+                <ul className="rows">
                   {network.pairs.slice(0, shown).map(({ from, to, code, services }) => {
                     const forward = services.some((s) => s.from === from.iata),
                       reverse = services.some((s) => s.from === to.iata);

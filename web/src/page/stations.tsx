@@ -1,8 +1,10 @@
-import { Guide } from './guide.tsx';
+import type { AccessFile } from '../access.ts';
+import { AccessLinks, accessOf } from './access.tsx';
+import { Guide, isGuided } from './guide.tsx';
 import { BoardingPassIcon, ChevronRightIcon, EllipsisIcon, MapPinIcon } from '@mokiea/react/icon';
 import type { Station } from 'atlas-pipeline/formats';
 import { type Asked, Waiting } from './address.tsx';
-import { isTerritoryItself, placeName } from './directory.ts';
+import { isTerritoryItself, networksAt, placeName } from './directory.ts';
 import { StationIcon } from './icons.tsx';
 import { RAILWAY, TRAVEL } from './kinds.ts';
 import { useWords } from './language.ts';
@@ -10,6 +12,8 @@ import { Sign } from './mark.tsx';
 import { None } from './none.tsx';
 import { CityRow, Fact, FEW, Go, Head, type Shared } from './panel.tsx';
 import { useMore } from './stores.tsx';
+import { Nearby } from './transport/nearby.tsx';
+import { openView, viewed } from './views.ts';
 
 export function StationRow({ station, city, go }: { station: Station; city?: string; go: Shared['go'] }) {
   const words = useWords();
@@ -77,12 +81,24 @@ export function StationRows({
 
 export function StationCard({
   directory,
+  route,
   go,
   id,
   place,
   asked,
-}: Pick<Shared, 'directory' | 'go'> & { id: string; place: string; asked: Asked<Station[]> }) {
+  access,
+}: Shared & { id: string; place: string; asked: Asked<Station[]>; access: Asked<AccessFile> }) {
   const words = useWords();
+  const doors = accessOf(access.value, { station: id });
+  const guided = isGuided(directory, { station: id });
+  const near = networksAt(directory, place);
+  const views = viewed({ place, station: id }, [
+    { key: 'facts', label: words.facts },
+    doors.length > 0 && { key: 'doors', label: words.entrances, count: doors.length },
+    guided && { key: 'guide', label: words.guide.access },
+    near.length > 0 && { key: 'near', label: words.transport.around },
+  ]);
+  const open = openView(views, route);
   const station = asked.value?.find((station) => station.id === id);
   const title = station?.[words.field] ?? words.station;
   const city = directory.cities.find((city) => city.id === station?.city);
@@ -96,34 +112,44 @@ export function StationCard({
           .filter((part, index, all) => part && part !== title && all.indexOf(part) === index)
           .join(' · ')}
         back={{ place, kind: TRAVEL.id, type: RAILWAY }}
+        views={station ? views : undefined}
+        view={open}
+        wide={doors.length > FEW || guided}
         go={go}
       />
       {!asked.value ? (
         <Waiting {...asked} />
       ) : !station ? (
         <None>{words.missing}</None>
+      ) : open === 'doors' ? (
+        <AccessLinks points={doors} go={go} region={place} />
+      ) : open === 'guide' ? (
+        <Guide directory={directory} go={go} station={station.id} />
+      ) : open === 'near' ? (
+        <Nearby key={station.id} networks={near} position={station.position} go={go} />
       ) : (
-        <dl className="facts">
-          <Fact sign={<BoardingPassIcon />} label={words.stationCode} values={station.code ? [station.code] : []} />
-          <Fact sign={<MapPinIcon />} label={words.position} values={[station.position.toReversed().join(', ')]} />
-        </dl>
-      )}
-      {station && networks.length > 0 && (
-        <nav className="chips rail-link">
-          {networks.map((network) => (
-            <Go key={network.id} to={{ network: network.id, stop: station.id }} go={go}>
-              <StationIcon station={station} />
-              {network[words.field]}
-              <ChevronRightIcon />
-            </Go>
-          ))}
-        </nav>
-      )}
-      {station && <Guide directory={directory} go={go} station={station.id} />}
-      {city && !isTerritoryItself(city) && (
-        <ul className="rows">
-          <CityRow city={city} go={go} />
-        </ul>
+        <>
+          <dl className="facts">
+            <Fact sign={<BoardingPassIcon />} label={words.stationCode} values={station.code ? [station.code] : []} />
+            <Fact sign={<MapPinIcon />} label={words.position} values={[station.position.toReversed().join(', ')]} />
+          </dl>
+          {networks.length > 0 && (
+            <nav className="chips">
+              {networks.map((network) => (
+                <Go key={network.id} to={{ network: network.id, stop: station.id }} go={go}>
+                  <StationIcon station={station} />
+                  {network[words.field]}
+                  <ChevronRightIcon />
+                </Go>
+              ))}
+            </nav>
+          )}
+          {city && !isTerritoryItself(city) && (
+            <ul className="rows">
+              <CityRow city={city} go={go} />
+            </ul>
+          )}
+        </>
       )}
     </>
   );

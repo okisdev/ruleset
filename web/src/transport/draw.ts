@@ -3,6 +3,7 @@ import type {
   Demand,
   Frame,
   Line,
+  Link,
   Mode,
   Overview,
   Pattern,
@@ -149,6 +150,21 @@ export function drawJourney(net: Net, journey: Journey, sections: Sections): Fea
     return ends.length === 2 ? [stroke(ends, { line: '', color: walkColor, sketch: true, offset: 0 })] : [];
   });
   return [...walks, ...drawStretches(net, stretchesOf(net, journey), sections)];
+}
+
+/** The ways to walk from the open place, each with its length at its other end. */
+export function drawWalks(net: Net, walks: Pick<Link, 'from' | 'to' | 'metres'>[], length: (metres: number) => string) {
+  return walks.flatMap(({ from, to, metres }): Feature[] => {
+    const ends = net.positions([from, to]);
+    const place = net.place(to);
+    if (ends.length < 2 || !place) return [];
+    const called = (name: string) => `${name} ${length(metres)}`;
+    const label = { name: called(place.name), zh: called(place.zh), zhHant: called(place.zhHant) };
+    return [
+      stroke(ends, { line: '', color: walkColor, sketch: true, offset: 0 }),
+      point(ends[1], { ...label, code: to, urban: true, rank: 0, color: walkColor }),
+    ];
+  });
 }
 
 /** One trip over everything else on the map, without the parts whose track is unknown. */

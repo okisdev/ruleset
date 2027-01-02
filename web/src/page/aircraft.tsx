@@ -41,7 +41,7 @@ export function FleetLink({ brand, directory, go }: LinkProps & { brand: string 
   return (
     <section className="guide">
       {models.length > 0 && (
-        <details>
+        <details open>
           <summary>
             {w.cabins} · {models.length}
           </summary>
@@ -137,6 +137,7 @@ function History({ airframe, directory, go, route }: Shared & { airframe: Airfra
           </Sign>
         }
         note={'MSN ' + airframe.msn}
+        wide
         go={go}
         back={{ model: airframe.aircraftType }}
       />
@@ -224,6 +225,7 @@ export function AircraftCard(props: Shared) {
       <Head
         title={type?.name ?? w.type}
         note={codes}
+        wide
         mark={
           <Sign>
             <PlaneIcon />
