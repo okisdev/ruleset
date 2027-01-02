@@ -6,16 +6,17 @@ import { fill, temporary } from './transport-sample.ts';
 
 const folder = fileURLToPath(new URL('../extract/', import.meta.url));
 /** Calls a function of a release script, which needs nothing but Python, and returns its answer or its error. */
-function call(region: string, expression: string, input: unknown): unknown {
+function call(region: string, expression: string, input: unknown, setup = ''): unknown {
   const code = `
 import json, sys
 from pathlib import Path
 sys.path.insert(0, ${JSON.stringify(folder + region)})
 import release
 x = json.load(sys.stdin)
+${setup}
 try:
     print(json.dumps(${expression}))
-except ValueError as error:
+except (ValueError, OSError) as error:
     print(json.dumps({"error": str(error)}))
 `;
   const env = { ...process.env, PYTHONDONTWRITEBYTECODE: '1' };
@@ -91,4 +92,37 @@ test('the facilities of Hong Kong need their 36 kinds and 95 stations', () => {
   assert.equal(tables(36, 95), '95');
   assert.match(tables(36, 94), /Incomplete accessibility data/);
   assert.match(tables(35, 95), /Incomplete accessibility data/);
+});
+
+/** Answers each request with the next one of `x["answers"]`: a status, or null for a connection that broke. */
+const feeds = `
+import io
+from urllib.error import HTTPError, URLError
+release.time.sleep = lambda seconds: None
+answers = iter(x["answers"])
+asked = []
+class Response(io.BytesIO):
+    status = 200
+    url = x["url"]
+def urlopen(*args, **options):
+    asked.append(1)
+    answer = next(answers)
+    if answer is None:
+        raise URLError("EOF occurred")
+    if answer != 200:
+        raise HTTPError(x["url"], answer, "refused", {}, None)
+    return Response(b"ok")
+release.urlopen = urlopen
+`;
+
+test('a feed is asked again when its connection breaks or it is busy, and not when it refuses', () => {
+  const url = 'https://feed.example/file';
+  for (const region of ['japan', 'hongkong']) {
+    const fetched = (answers: (number | null)[]) =>
+      JSON.stringify(call(region, '[release.fetch(x["url"], 9).decode(), len(asked)]', { url, answers }, feeds));
+    assert.equal(fetched([200]), '["ok",1]');
+    assert.equal(fetched([null, 503, 429, 200]), '["ok",4]');
+    assert.match(fetched([null, null, null, null, 200]), /error.*EOF occurred/);
+    assert.match(fetched([404, 200]), /error.*404/);
+  }
 });
