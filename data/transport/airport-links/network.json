@@ -1,0 +1,50 @@
+{
+  "id": "airport-links",
+  "name": "Airport links",
+  "zh": "机场联络线",
+  "zhHant": "機場聯絡線",
+  "aliases": [
+    "Airport rail links",
+    "Airport ferries",
+    "机场铁路",
+    "機場鐵路",
+    "机场快线",
+    "機場快綫"
+  ],
+  "regions": [
+    "cn",
+    "hk",
+    "kr",
+    "mo",
+    "my",
+    "th",
+    "tw",
+    "us"
+  ],
+  "timezone": "UTC",
+  "language": "en",
+  "frame": [
+    -75,
+    1,
+    142,
+    46
+  ],
+  "adapter": "list",
+  "identifiedBy": [
+    "atlas"
+  ],
+  "sources": [
+    {
+      "id": "operators",
+      "name": "Airports and operators, as each line names them",
+      "url": "https://github.com/okisdev/atlas/blob/main/data/transport/airport-links/lines.json",
+      "license": "CC-BY-4.0"
+    }
+  ],
+  "layers": {
+    "places": "operators",
+    "services": "operators",
+    "patterns": "operators",
+    "links": "operators"
+  }
+}

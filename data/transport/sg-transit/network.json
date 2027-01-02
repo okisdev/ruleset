@@ -1,0 +1,87 @@
+{
+  "id": "sg-transit",
+  "name": "Singapore public transport",
+  "zh": "新加坡公共交通",
+  "zhHant": "新加坡公共交通",
+  "aliases": [
+    "Singapore transit",
+    "Singapore MRT",
+    "MRT",
+    "LRT",
+    "新加坡地铁",
+    "新加坡地鐵",
+    "新加坡公交",
+    "新加坡巴士"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "timezone": "Asia/Singapore",
+  "language": "en",
+  "currency": "SGD",
+  "frame": [
+    103.4,
+    1.1,
+    104.3,
+    1.7
+  ],
+  "signs": [
+    "sign",
+    "lta-stop"
+  ],
+  "adapter": "lta",
+  "identifiedBy": [
+    "sign",
+    "lta-stop",
+    "lta-service"
+  ],
+  "sources": [
+    {
+      "id": "lta",
+      "name": "Land Transport Authority of Singapore and Ministry of Manpower",
+      "url": "https://datamall.lta.gov.sg/",
+      "license": "Singapore Open Data Licence 1.0, https://datamall.lta.gov.sg/content/datamall/en/SingaporeOpenDataLicence.html"
+    },
+    {
+      "id": "ptc",
+      "name": "Public Transport Council, adult card fares",
+      "url": "https://www.ptc.gov.sg/fares/distance-fares-and-transfer-rules/",
+      "license": "Facts with a link to the Public Transport Council"
+    },
+    {
+      "id": "osm",
+      "name": "OpenStreetMap contributors, BBBike Singapore extract",
+      "url": "https://download.bbbike.org/osm/bbbike/Singapore/",
+      "license": "Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+      "shareAlike": true
+    },
+    {
+      "id": "arrivelah",
+      "name": "ArriveLah, LTA bus arrivals",
+      "url": "https://github.com/cheeaun/arrivelah",
+      "license": "Singapore Open Data Licence 1.0, https://datamall.lta.gov.sg/content/datamall/en/SingaporeOpenDataLicence.html"
+    }
+  ],
+  "layers": {
+    "places": "lta",
+    "infrastructure": "lta",
+    "services": "lta",
+    "patterns": "lta",
+    "links": "osm",
+    "exits": "lta",
+    "paths": "osm",
+    "demand": "lta"
+  },
+  "live": {
+    "boards": {
+      "format": "arrivelah",
+      "source": "arrivelah",
+      "scheme": "lta-stop"
+    },
+    "status": {
+      "format": "file",
+      "source": "lta",
+      "url": "https://www.mytransport.sg/trainstatus"
+    }
+  }
+}

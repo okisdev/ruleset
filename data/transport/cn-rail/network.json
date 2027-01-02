@@ -1,0 +1,72 @@
+{
+  "id": "cn-rail",
+  "name": "China Railway",
+  "zh": "中国铁路",
+  "zhHant": "中國鐵路",
+  "aliases": [
+    "国铁",
+    "國鐵",
+    "中国高铁",
+    "中國高鐵",
+    "China Railways",
+    "China high-speed rail",
+    "12306"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "timezone": "Asia/Shanghai",
+  "language": "zh-Hans",
+  "currency": "CNY",
+  "frame": [
+    73,
+    16,
+    136,
+    54
+  ],
+  "signs": [
+    "cr-telegraph"
+  ],
+  "adapter": "cr",
+  "identifiedBy": [
+    "cr-telegraph",
+    "osm"
+  ],
+  "numbers": "^[GCDZTKVNSYL]\\d{1,5}$",
+  "begins": {
+    "2026-12-20": "2026-12-05",
+    "2027-01-01": "2026-12-28"
+  },
+  "sources": [
+    {
+      "id": "cr",
+      "name": "Chinese Railway GTFS, Jeremy Gao (wensimehrp)",
+      "url": "https://github.com/wensimehrp/chinese-railway-gtfs/releases",
+      "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "positions",
+      "name": "OpenStreetMap contributors, station positions of Chinese Railway GTFS",
+      "url": "https://github.com/wensimehrp/chinese-railway-gtfs/releases",
+      "license": "Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+      "shareAlike": true
+    },
+    {
+      "id": "osm",
+      "name": "OpenStreetMap contributors, Geofabrik China extract",
+      "url": "https://download.geofabrik.de/asia/china.html",
+      "license": "Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+      "shareAlike": true
+    }
+  ],
+  "layers": {
+    "places": "positions",
+    "infrastructure": "osm",
+    "patterns": "cr",
+    "paths": "osm",
+    "tracks": "osm",
+    "spots": "osm",
+    "overview": "osm"
+  }
+}

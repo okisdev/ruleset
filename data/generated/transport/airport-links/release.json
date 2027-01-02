@@ -1,0 +1,18 @@
+{
+  "versions": {
+    "operators": {
+      "version": "2027-01-01"
+    }
+  },
+  "counts": {
+    "places": 196,
+    "operators": 14,
+    "services": 35,
+    "patterns": 35,
+    "links": 4
+  },
+  "archives": {
+    "release": "airport-links-e3b0c44298fc",
+    "files": {}
+  }
+}

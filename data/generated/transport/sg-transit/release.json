@@ -1,0 +1,29 @@
+{
+  "versions": {
+    "lta": {
+      "version": "2027-01-01"
+    },
+    "osm": {
+      "version": "2027-01-01"
+    }
+  },
+  "counts": {
+    "places": 5399,
+    "operators": 4,
+    "services": 615,
+    "patterns": 987,
+    "trips": 24377,
+    "sections": 24711,
+    "links": 9481,
+    "exits": 609,
+    "fares": 1,
+    "demand": 5390
+  },
+  "archives": {
+    "release": "sg-transit-ae4b107604dc",
+    "files": {
+      "geometry": "d05c9a0e5cbf910958ebd7742d73ec4415de47296d4a61f34b046784d82b7f0e",
+      "extract": "bdf99bc66cc0788b5f150713cbd695cf99b5b4fff02dae78b534736f0a763946"
+    }
+  }
+}

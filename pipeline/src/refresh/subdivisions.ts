@@ -1,6 +1,6 @@
 import { holds } from '../distance.ts';
 import { plainName } from '../networks/places.ts';
-import { digest } from '../networks/snapshot.ts';
+import { digest } from '../archives.ts';
 
 type Ring = [number, number][];
 interface Area {

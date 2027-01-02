@@ -1,8 +1,6 @@
-import { createHash } from 'node:crypto';
-import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
-import { downloadTo } from '../download.ts';
+import { openPinned } from '../archives.ts';
 import { cache } from '../paths.ts';
 import { parseAddress, type Range } from './ranges.ts';
 
@@ -35,9 +33,6 @@ export interface StoreSnapshot {
 const extensions = { country: 'csv', network: 'csv', holder: 'csv', place: 'jsonl', store: 'jsonl' };
 type Table = keyof typeof extensions;
 
-const release = 'https://github.com/okisdev/atlas/releases/download';
-
-export const digest = (content: Buffer) => createHash('sha256').update(content).digest('hex');
 export const cacheFile = (name: Table, sha256: string) => join(cache, `${name}-${sha256}.${extensions[name]}.gz`);
 
 /** Reads the first columns of a table as ranges with the value of the third. */
@@ -68,14 +63,14 @@ export function readNames(text: string) {
 
 /** A pinned table, from the cache or the release that holds it. */
 export async function openTable<Name extends Table>(
-  { release: tag, files }: { release: string; files: Record<Name, string> },
+  { release, files }: { release: string; files: Record<Name, string> },
   name: Name,
 ) {
-  const file = cacheFile(name, files[name]);
-  let content = existsSync(file) ? readFileSync(file) : undefined;
-  if (!content || digest(content) !== files[name]) {
-    await downloadTo(`${release}/${tag}/${name}.${extensions[name]}.gz`, file, files[name]);
-    content = readFileSync(file);
-  }
+  const content = await openPinned({
+    release,
+    asset: `${name}.${extensions[name]}.gz`,
+    file: cacheFile(name, files[name]),
+    sha256: files[name],
+  });
   return gunzipSync(content).toString('utf8');
 }

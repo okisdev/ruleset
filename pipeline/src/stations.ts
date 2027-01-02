@@ -84,13 +84,15 @@ export function loadStations(directory: string, listed: Station[], cities: City[
 }
 
 /** One file for each territory, an index of them, and the names cut into files that a search picks by the words it looks for. */
-export function stationFiles({ places, all }: Stations) {
+export function stationFiles({ places, all }: Stations, networks: Map<string, string[]> = new Map()) {
   const files = new Map<string, string>();
   if (!all.length) return files;
+  const joined = (station: Station): Station =>
+    networks.has(station.id) ? { ...station, networks: networks.get(station.id) } : station;
   const totals = Object.fromEntries([...places].map(([region, { length }]) => [region, length]));
   files.set('catalog/stations/index.json', `${JSON.stringify({ total: all.length, territories: totals }, null, 2)}\n`);
   for (const [region, stations] of places)
-    files.set(`catalog/stations/${region}.json`, `${JSON.stringify({ stations }, null, 2)}\n`);
+    files.set(`catalog/stations/${region}.json`, `${JSON.stringify({ stations: stations.map(joined) }, null, 2)}\n`);
   /* Every file exists, so that a search never asks for one that is missing. */
   const cut = new Map(shards.map((shard): [string, StationNames[]] => [shard, []]));
   for (const [rank, { id, region, type, code, name, zh, zhHant, local, city }] of all.entries()) {
@@ -104,6 +106,7 @@ export function stationFiles({ places, all }: Stations) {
       zhHant: zhHant === name ? undefined : zhHant,
       local,
       city,
+      networks: networks.get(id),
       rank,
     };
     const texts = [name, zh, zhHant, local, code].filter((text) => text !== undefined);

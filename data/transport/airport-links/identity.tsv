@@ -1,0 +1,232 @@
+id	kind	operators	name	codes
+cn-shanghai-airport-link-line	line	shanghai-metro	Airport Link Line	atlas:cn-shanghai-airport-link-line
+cn-shanghai-maglev	line	shanghai-maglev	Shanghai Maglev	atlas:cn-shanghai-maglev
+cn-shanghai-metro-line-10	line	shanghai-metro	Line 10	atlas:cn-shanghai-metro-line-10
+cn-shanghai-metro-line-2	line	shanghai-metro	Line 2	atlas:cn-shanghai-metro-line-2
+hk-cks-skypier-fuyong	line	chu-kong	Hong Kong International Airport – Shenzhen Fuyong	atlas:hk-cks-skypier-fuyong
+hk-cks-skypier-humen	line	chu-kong	Hong Kong International Airport – Dongguan Humen	atlas:hk-cks-skypier-humen
+hk-cks-skypier-jiuzhou	line	chu-kong	Hong Kong International Airport – Zhuhai Jiuzhou	atlas:hk-cks-skypier-jiuzhou
+hk-cks-skypier-nansha	line	chu-kong	Hong Kong International Airport – Guangzhou Nansha	atlas:hk-cks-skypier-nansha
+hk-cks-skypier-pazhou	line	chu-kong	Hong Kong International Airport – Guangzhou Pazhou	atlas:hk-cks-skypier-pazhou
+hk-cks-skypier-shekou	line	chu-kong	Hong Kong International Airport – Shenzhen Shekou	atlas:hk-cks-skypier-shekou
+hk-cks-skypier-zhongshan	line	chu-kong	Hong Kong International Airport – Zhongshan	atlas:hk-cks-skypier-zhongshan
+hk-cotai-water-jet-sheung-wan-taipa	line	cotai-water-jet	Hong Kong (Sheung Wan) – Macao (Taipa)	atlas:hk-cotai-water-jet-sheung-wan-taipa
+hk-cotai-water-jet-skypier-taipa	line	cotai-water-jet	Hong Kong International Airport – Macao (Taipa)	atlas:hk-cotai-water-jet-skypier-taipa
+hk-turbojet-skypier-macau-outer-harbour	line	turbojet	Hong Kong International Airport – Macao Maritime Ferry Terminal	atlas:hk-turbojet-skypier-macau-outer-harbour
+kr-arex-all-stop	line	arex	AREX All-stop Train	atlas:kr-arex-all-stop
+kr-arex-express	line	arex	AREX Express Train	atlas:kr-arex-express
+mo-lrt-taipa-line	line	macao-light-rapid-transit	Taipa Line	atlas:mo-lrt-taipa-line
+my-klia-ekspres	line	express-rail-link	KLIA Ekspres	atlas:my-klia-ekspres
+my-klia-transit	line	express-rail-link	KLIA Transit	atlas:my-klia-transit
+th-bangkok-dark-red-line	line	srt-electrified-train	SRT Dark Red Line	atlas:th-bangkok-dark-red-line
+tw-kaohsiung-metro-red-line	line	kaohsiung-rapid-transit	Kaohsiung Metro Red Line	atlas:tw-kaohsiung-metro-red-line
+tw-taoyuan-airport-mrt	line	taoyuan-metro	Taoyuan Airport MRT	atlas:tw-taoyuan-airport-mrt
+tw-thsr-nangang-taichung-via-hsinchu	line	thsr	THSR Nangang – Taichung via Hsinchu	atlas:tw-thsr-nangang-taichung-via-hsinchu
+tw-thsr-nangang-taichung-via-miaoli	line	thsr	THSR Nangang – Taichung via Miaoli	atlas:tw-thsr-nangang-taichung-via-miaoli
+tw-thsr-nangang-zuoying-all-stops	line	thsr	THSR Nangang – Zuoying all stops	atlas:tw-thsr-nangang-zuoying-all-stops
+tw-thsr-nangang-zuoying-via-changhua	line	thsr	THSR Nangang – Zuoying via Changhua	atlas:tw-thsr-nangang-zuoying-via-changhua
+tw-thsr-nangang-zuoying-via-chiayi	line	thsr	THSR Nangang – Zuoying via Chiayi	atlas:tw-thsr-nangang-zuoying-via-chiayi
+tw-thsr-nangang-zuoying-via-hsinchu	line	thsr	THSR Nangang – Zuoying via Hsinchu	atlas:tw-thsr-nangang-zuoying-via-hsinchu
+tw-thsr-taipei-taichung-via-miaoli	line	thsr	THSR Taipei – Taichung via Miaoli	atlas:tw-thsr-taipei-taichung-via-miaoli
+tw-thsr-taipei-zuoying-via-hsinchu	line	thsr	THSR Taipei – Zuoying via Hsinchu	atlas:tw-thsr-taipei-zuoying-via-hsinchu
+us-airtrain-jfk-howard-beach	line	alstom	AirTrain JFK via Howard Beach	atlas:us-airtrain-jfk-howard-beach
+us-airtrain-jfk-jamaica	line	alstom	AirTrain JFK via Jamaica	atlas:us-airtrain-jfk-jamaica
+us-lirr-grand-central-jamaica	line	mta	LIRR from Grand Central Madison	atlas:us-lirr-grand-central-jamaica
+us-lirr-penn-jamaica	line	mta	LIRR from Penn Station	atlas:us-lirr-penn-jamaica
+us-nyc-subway-a-far-rockaway	line	mta	A train toward Far Rockaway	atlas:us-nyc-subway-a-far-rockaway
+cn-fuyong-ferry-terminal	port		Shenzhen Fuyong	atlas:cn-fuyong-ferry-terminal
+cn-humen-ferry-terminal	port		Dongguan Humen	atlas:cn-humen-ferry-terminal
+cn-jiuzhou-ferry-terminal	port		Zhuhai Jiuzhou	atlas:cn-jiuzhou-ferry-terminal
+cn-nansha-ferry-terminal	port		Guangzhou Nansha	atlas:cn-nansha-ferry-terminal
+cn-pazhou-ferry-terminal	port		Guangzhou Pazhou	atlas:cn-pazhou-ferry-terminal
+cn-shekou-ferry-terminal	port		Shenzhen Shekou	atlas:cn-shekou-ferry-terminal
+cn-zhongshan-ferry-terminal	port		Zhongshan	atlas:cn-zhongshan-ferry-terminal
+hk-sheung-wan-ferry-terminal	port		Hong Kong–Macau Ferry Terminal, Sheung Wan	atlas:hk-sheung-wan-ferry-terminal
+hk-skypier	port		SkyPier Terminal	atlas:hk-skypier
+mo-outer-harbour-ferry-terminal	port		Macao Maritime Ferry Terminal	atlas:mo-outer-harbour-ferry-terminal
+mo-taipa-ferry-terminal	port		Taipa Ferry Terminal	atlas:mo-taipa-ferry-terminal
+cn-q1038308	station		Pudong Airport Terminal 1&2 station	atlas:cn-q1038308
+cn-q1038472	station		Gangcheng Road station	atlas:cn-q1038472
+cn-q1038676	station		Loushanguan Road Station	atlas:cn-q1038676
+cn-q1038683	station		Weining Road station	atlas:cn-q1038683
+cn-q1038693	station		Songhong Road station	atlas:cn-q1038693
+cn-q1039059	station		Beixinjing station	atlas:cn-q1039059
+cn-q1039067	station		Century Park Station	atlas:cn-q1039067
+cn-q107059822	station		Panxiang Road · Shanghai National Accounting Institute station	atlas:cn-q107059822
+cn-q1073404	station		Jing'an Temple station	atlas:cn-q1073404
+cn-q1073409	station		Century Avenue Station	atlas:cn-q1073409
+cn-q1073601	station		Longyang Road station	atlas:cn-q1073601
+cn-q1073609	station		East Nanjing Road station	atlas:cn-q1073609
+cn-q1073629	station		Lujiazui station	atlas:cn-q1073629
+cn-q1074052	station		Zhangjiang High Technology Park Station	atlas:cn-q1074052
+cn-q1074402	station		West Nanjing Road station	atlas:cn-q1074402
+cn-q1074412	station		Dongchang Road station	atlas:cn-q1074412
+cn-q10895947	station		Shuangjiang Road station	atlas:cn-q10895947
+cn-q130337183	station		National Exhibition and Convention Center Station	atlas:cn-q130337183
+cn-q15276904	station		Shanghai Science and Technology Museum station	atlas:cn-q15276904
+cn-q2215953	station		South Shaanxi Road station	atlas:cn-q2215953
+cn-q48808570	station		Guofan Road station	atlas:cn-q48808570
+cn-q48808580	station		West Gaoqiao station	atlas:cn-q48808580
+cn-q48808584	station		Gaoqiao station	atlas:cn-q48808584
+cn-q56811317	station		Jilong Road station	atlas:cn-q56811317
+cn-q5935842	station		Yili Road station	atlas:cn-q5935842
+cn-q5936098	station		Shanghai Zoo station	atlas:cn-q5936098
+cn-q6119580	station		Shuicheng Road station	atlas:cn-q6119580
+cn-q62005345	station		Jinghong Road station	atlas:cn-q62005345
+cn-q685103	station		Yuyuan Garden station	atlas:cn-q685103
+cn-q743476	station		Jiangsu Road station	atlas:cn-q743476
+cn-q843820	station		Hailun Road station	atlas:cn-q843820
+cn-q877291	station		Laoximen station	atlas:cn-q877291
+cn-q877309	station		Siping Road station	atlas:cn-q877309
+cn-q942388	station		North Sichuan Road station	atlas:cn-q942388
+cn-q952567	station		Hongqiao Road station	atlas:cn-q952567
+cn-q964221	station		People's Square station	atlas:cn-q964221
+cn-q972510	station		Zhongshan Park Station	atlas:cn-q972510
+cn-q985903	station		Site of the First CPC National Congress·Xintiandi Station	atlas:cn-q985903
+cn-q985926	station		East Yingao Road station	atlas:cn-q985926
+cn-q985965	station		Songyuan Road station	atlas:cn-q985965
+cn-q985969	station		Longxi Road station	atlas:cn-q985969
+cn-q985978	station		Sanmen Road station	atlas:cn-q985978
+cn-q985980	station		Wujiaochang station	atlas:cn-q985980
+cn-q985988	station		Jiao Tong University station	atlas:cn-q985988
+cn-q986024	station		Shanghai Library station	atlas:cn-q986024
+cn-q986030	station		Tiantong Road station	atlas:cn-q986030
+cn-q986044	station		Jiangwan Stadium station	atlas:cn-q986044
+cn-q986047	station		Guoquan Road station	atlas:cn-q986047
+cn-q986058	station		Xinjiangwancheng station	atlas:cn-q986058
+cn-q986092	station		Youdian Xincun station	atlas:cn-q986092
+cn-q986160	station		Tongji University station	atlas:cn-q986160
+cn-q986163	station		Zhongchun Road station	atlas:cn-q986163
+cn-q986492	station		Hongqiao Airport Terminal 1 station	atlas:cn-q986492
+cn-q986797	station		Middle Chuangxin Road station	atlas:cn-q986797
+cn-q986832	station		Yuandong Avenue station	atlas:cn-q986832
+cn-q986837	station		Tangzhen station	atlas:cn-q986837
+cn-q986851	station		Lingkong Road station	atlas:cn-q986851
+cn-q986866	station		Guanglan Road station	atlas:cn-q986866
+cn-q986886	station		Haitiansan Road station	atlas:cn-q986886
+cn-q986901	station		Chuansha station	atlas:cn-q986901
+cn-q986997	station		Jinke Road station	atlas:cn-q986997
+cn-q987210	station		East Huaxia Road station	atlas:cn-q987210
+cn-q997461	station		Hongqiao Airport Terminal 2 station	atlas:cn-q997461
+cn-q997669	station		Hongqiao Railway Station station	atlas:cn-q997669
+cn-shanghai-kangqiao-east	station		Kangqiao East	atlas:cn-shanghai-kangqiao-east
+cn-shanghai-sanlin-south	station		Sanlin South	atlas:cn-shanghai-sanlin-south
+cn-shanghai-shanghai-international-resort	station		Shanghai International Resort	atlas:cn-shanghai-shanghai-international-resort
+kr-q14412748	station		Cheongna International City Station	atlas:kr-q14412748
+kr-q15894783	station		Yeongjong Station	atlas:kr-q15894783
+kr-q20415	station		Seoul Station	atlas:kr-q20415
+kr-q31178924	station		Incheon International Airport Terminal 2 Station	atlas:kr-q31178924
+kr-q54255	station		Incheon International Airport Terminal 1 Station	atlas:kr-q54255
+kr-q54256	station		Incheon International Airport Cargo Terminal Station	atlas:kr-q54256
+kr-q54257	station		Geomam Station	atlas:kr-q54257
+kr-q54261	station		Gyeyang Station	atlas:kr-q54261
+kr-q54263	station		Gimpo International Airport Station	atlas:kr-q54263
+kr-q54265	station		Digital Media City Station	atlas:kr-q54265
+kr-q54267	station		Hongik University Station	atlas:kr-q54267
+kr-q54272	station		Gongdeok Station	atlas:kr-q54272
+kr-q58999	station		Unseo Station	atlas:kr-q58999
+kr-q59984	station		Magongnaru Station	atlas:kr-q59984
+mo-q15916664	station		Taipa Ferry Terminal Station	atlas:mo-q15916664
+mo-q15925520	station		Barra Station	atlas:mo-q15925520
+mo-q15929664	station		Lotus Station	atlas:mo-q15929664
+mo-q19854875	station		Pai Kok Station	atlas:mo-q19854875
+mo-q19854925	station		East Asian Games Station	atlas:mo-q19854925
+mo-q19854975	station		Ocean Station	atlas:mo-q19854975
+mo-q19855022	station		MUST Station	atlas:mo-q19855022
+mo-q19855138	station		Cotai East Station	atlas:mo-q19855138
+mo-q19855140	station		Cotai West Station	atlas:mo-q19855140
+mo-q19855154	station		Stadium Station	atlas:mo-q19855154
+mo-q19855263	station		Jockey Club Station	atlas:mo-q19855263
+mo-q38877804	station		Airport Station	atlas:mo-q38877804
+mo-q97929182	station		Union Hospital Station	atlas:mo-q97929182
+my-q19646176	station		KLIA T2 ERL station	atlas:my-q19646176
+my-q4207481	station		Putrajaya Sentral, Putrajaya	atlas:my-q4207481
+my-q4383982	station		KLIA T1 ERL station	atlas:my-q4383982
+my-q4854431	station		Bandar Tasik Selatan station	atlas:my-q4854431
+my-q7403495	station		Salak Tinggi ERL station	atlas:my-q7403495
+my-q801042	station		Kuala Lumpur Sentral station	atlas:my-q801042
+th-q100631366	station		Lak Hok Station	atlas:th-q100631366
+th-q100635380	station		Thung Song Hong Station	atlas:th-q100635380
+th-q107751653	station		Kan Kheha Station	atlas:th-q107751653
+th-q108596671	station		Chatuchak station	atlas:th-q108596671
+th-q108596711	station		Wat Samian Nari station	atlas:th-q108596711
+th-q23925684	station		Krung Thep Aphiwat Central Terminal	atlas:th-q23925684
+th-q35596136	station		Don Mueang station	atlas:th-q35596136
+th-q6633329	station		Bang Khen Station	atlas:th-q6633329
+th-q6633383	station		Rangsit Station	atlas:th-q6633383
+th-q6633446	station		Lak Si Station	atlas:th-q6633446
+tw-q106998382	station		Zuoying Station	atlas:tw-q106998382
+tw-q10928605	station		Kengkou Station	atlas:tw-q10928605
+tw-q10934358	station		Dayuan Station	atlas:tw-q10934358
+tw-q11047860	station		Shanbi Station	atlas:tw-q11047860
+tw-q11048834	station		Gangshan Station	atlas:tw-q11048834
+tw-q11081532	station		New Taipei Industrial Park Station	atlas:tw-q11081532
+tw-q11105605	station		Linkou Station	atlas:tw-q11105605
+tw-q11112227	station		Taoyuan Sports Park Station	atlas:tw-q11112227
+tw-q11122120	station		Airport Hotel MRT station	atlas:tw-q11122120
+tw-q11122129	station		Airport Terminal 1 Station	atlas:tw-q11122129
+tw-q11122132	station		Airport Terminal 2 Station	atlas:tw-q11122132
+tw-q11122236	station		Hengshan Station	atlas:tw-q11122236
+tw-q11132684	station		Laojie River Station	atlas:tw-q11132684
+tw-q11145005	station		Taishan Station	atlas:tw-q11145005
+tw-q11145037	station		Taishan Guihe Station	atlas:tw-q11145037
+tw-q11673235	station		Kaohsiung International Airport MRT station	atlas:tw-q11673235
+tw-q15914183	station		Huanbei Station	atlas:tw-q15914183
+tw-q15929852	station		Linghang Station	atlas:tw-q15929852
+tw-q15933073	station		National Taiwan Sport University Station	atlas:tw-q15933073
+tw-q15941714	station		Chang Gung Memorial Hospital Station	atlas:tw-q15941714
+tw-q15942500	station		Xingnan Station	atlas:tw-q15942500
+tw-q18119044	station		Taipei main station	atlas:tw-q18119044
+tw-q2790448	station		Changhua HSR station	atlas:tw-q2790448
+tw-q46606019	station		HSR Zuoying Station	atlas:tw-q46606019
+tw-q4778843	station		Aozihdi Station	atlas:tw-q4778843
+tw-q5034397	station		Caoya Station	atlas:tw-q5034397
+tw-q5119086	station		Cianjhen Senior High School Station	atlas:tw-q5119086
+tw-q5119106	station		Ciaotou Sugar Refinery Station	atlas:tw-q5119106
+tw-q5119107	station		Qiaotou Station	atlas:tw-q5119107
+tw-q5120916	station		Cingpu Station	atlas:tw-q5120916
+tw-q5333214	station		Ecological District Station	atlas:tw-q5333214
+tw-q5470226	station		Formosa Boulevard Station	atlas:tw-q5470226
+tw-q5521209	station		Kaohsiung Medical University Gangshan Hospital Station	atlas:tw-q5521209
+tw-q5913054	station		Houjing Station	atlas:tw-q5913054
+tw-q5931423	station		Sanchong Station	atlas:tw-q5931423
+tw-q5972184	station		Houyi Station	atlas:tw-q5972184
+tw-q5976522	station		Nanzih Technology Industrial Park Station	atlas:tw-q5976522
+tw-q5976604	station		Kaohsiung Arena Station	atlas:tw-q5976604
+tw-q5976856	station		Metropolitan Park Station	atlas:tw-q5976856
+tw-q5977599	station		Shihjia Station	atlas:tw-q5977599
+tw-q5977628	station		Oil Refinery Elementary School Station	atlas:tw-q5977628
+tw-q6125756	station		Kaisyuan Station	atlas:tw-q6125756
+tw-q6126437	station		Sanduo Shopping District Station	atlas:tw-q6126437
+tw-q6141052	station		Chiayi HSR station	atlas:tw-q6141052
+tw-q6142478	station		Taichung HSR station	atlas:tw-q6142478
+tw-q6146504	station		Taoyuan HSR station	atlas:tw-q6146504
+tw-q6148073	station		Hsinchu HSR station	atlas:tw-q6148073
+tw-q698107	station		Banqiao station	atlas:tw-q698107
+tw-q698337	station		Nangang Station	atlas:tw-q698337
+tw-q700372	station		Tainan HSR station	atlas:tw-q700372
+tw-q700588	station		Taipei Main Station	atlas:tw-q700588
+tw-q700763	station		Central Park Station	atlas:tw-q700763
+tw-q709900	station		Kaohsiung main station	atlas:tw-q709900
+tw-q7506833	station		Siaogang Station	atlas:tw-q7506833
+tw-q8035766	station		World Games Station	atlas:tw-q8035766
+tw-q8044700	station		Xinzhuang Fuduxin Station	atlas:tw-q8044700
+tw-q84032	station		Yunlin HSR station	atlas:tw-q84032
+tw-q891815	station		Miaoli HSR station	atlas:tw-q891815
+us-q11310077	station		Jamaica	atlas:us-q11310077
+us-q16643515	station		Jamaica	atlas:us-q16643515
+us-q16713677	station		Howard Beach	atlas:us-q16713677
+us-q2331252	station		Rockaway Boulevard	atlas:us-q2331252
+us-q2447422	station		Euclid Avenue station	atlas:us-q2447422
+us-q2612734	station		Jay Street – MetroTech	atlas:us-q2612734
+us-q2612742	station		Utica Avenue	atlas:us-q2612742
+us-q2612913	station		Broadway Junction	atlas:us-q2612913
+us-q3498505	station		42nd Street – Port Authority Bus Terminal	atlas:us-q3498505
+us-q4038675	station		Federal Circle	atlas:us-q4038675
+us-q4042697	station		Lefferts Boulevard	atlas:us-q4042697
+us-q54451	station		Pennsylvania Station	atlas:us-q54451
+us-q648421	station		Howard Beach – JFK Airport	atlas:us-q648421
+us-q65081891	station		Grand Central Madison station	atlas:us-q65081891
+us-q7702622	station		Terminal 4	atlas:us-q7702622
+us-q7702624	station		Terminal 5	atlas:us-q7702624
+us-q7702629	station		Terminal 8	atlas:us-q7702629

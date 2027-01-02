@@ -1,5 +1,11 @@
 /** Letters without case and accents, so that `Mexico` finds `México`. */
-export const plain = (text: string) => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').normalize('NFC');
+export const plain = (text: string) =>
+  text
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .normalize('NFC')
+    .replace(/[ァ-ヶ]/g, (kana) => String.fromCharCode(kana.charCodeAt(0) - 0x60));
 export const wordsOf = (text: string) => text.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 export const isHan = (text: string) => /^\p{Script=Han}/u.test(text);
 
@@ -28,3 +34,5 @@ export function shardsOf(name: string) {
     .flatMap((word) => [shardOf(word), ...(word.replace(ending, '').match(/\p{Script=Han}/gu) ?? []).map(shardAt)])
     .filter((shard) => shard !== undefined);
 }
+/** The files that an exact word stands in, which a word of one letter has as well: the sign of a line, or the code of a stop. */
+export const exactShard = (word: string) => shardOf(word) ?? shardAt(word);

@@ -1,0 +1,16 @@
+{
+  "cn-fuyong-ferry-terminal": {"kind":"port","name":"Shenzhen Fuyong","zh":"深圳福永","zhHant":"深圳福永","position":[113.809,22.6053]},
+  "cn-humen-ferry-terminal": {"kind":"port","name":"Dongguan Humen","zh":"东莞虎门","zhHant":"東莞虎門"},
+  "cn-jiuzhou-ferry-terminal": {"kind":"port","name":"Zhuhai Jiuzhou","zh":"珠海九洲","zhHant":"珠海九洲"},
+  "cn-nansha-ferry-terminal": {"kind":"port","name":"Guangzhou Nansha","zh":"广州南沙","zhHant":"廣州南沙","position":[113.6073,22.7727]},
+  "cn-pazhou-ferry-terminal": {"kind":"port","name":"Guangzhou Pazhou","zh":"广州琶洲","zhHant":"廣州琶洲","position":[113.3622,23.1069]},
+  "cn-shanghai-kangqiao-east": {"kind":"station","name":"Kangqiao East","zh":"康桥东","zhHant":"康橋東"},
+  "cn-shanghai-sanlin-south": {"kind":"station","name":"Sanlin South","zh":"三林南","zhHant":"三林南"},
+  "cn-shanghai-shanghai-international-resort": {"kind":"station","name":"Shanghai International Resort","zh":"上海国际旅游度假区","zhHant":"上海國際旅遊度假區"},
+  "cn-shekou-ferry-terminal": {"kind":"port","name":"Shenzhen Shekou","zh":"深圳蛇口","zhHant":"深圳蛇口","position":[113.9136,22.4685]},
+  "cn-zhongshan-ferry-terminal": {"kind":"port","name":"Zhongshan","zh":"中山","zhHant":"中山"},
+  "hk-sheung-wan-ferry-terminal": {"kind":"port","name":"Hong Kong–Macau Ferry Terminal, Sheung Wan","zh":"上环港澳码头","zhHant":"上環港澳碼頭","position":[114.1522,22.2894]},
+  "hk-skypier": {"kind":"port","name":"SkyPier Terminal","zh":"海天中转大楼","zhHant":"海天中轉大樓","position":[113.944,22.3185]},
+  "mo-outer-harbour-ferry-terminal": {"kind":"port","name":"Macao Maritime Ferry Terminal","zh":"澳门外港客运码头","zhHant":"澳門外港客運碼頭","position":[113.5589,22.1971]},
+  "mo-taipa-ferry-terminal": {"kind":"port","name":"Taipa Ferry Terminal","zh":"氹仔客运码头","zhHant":"氹仔客運碼頭","position":[113.576,22.1639]}
+}

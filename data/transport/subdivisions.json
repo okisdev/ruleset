@@ -1,0 +1,284 @@
+{
+  "jp-01": {
+    "name": "Hokkaido",
+    "zh": "北海道",
+    "zhHant": "北海道",
+    "local": "北海道"
+  },
+  "jp-02": {
+    "name": "Aomori",
+    "zh": "青森县",
+    "zhHant": "青森縣",
+    "local": "青森県"
+  },
+  "jp-03": {
+    "name": "Iwate",
+    "zh": "岩手县",
+    "zhHant": "岩手縣",
+    "local": "岩手県"
+  },
+  "jp-04": {
+    "name": "Miyagi",
+    "zh": "宫城县",
+    "zhHant": "宮城縣",
+    "local": "宮城県"
+  },
+  "jp-05": {
+    "name": "Akita",
+    "zh": "秋田县",
+    "zhHant": "秋田縣",
+    "local": "秋田県"
+  },
+  "jp-06": {
+    "name": "Yamagata",
+    "zh": "山形县",
+    "zhHant": "山形縣",
+    "local": "山形県"
+  },
+  "jp-07": {
+    "name": "Fukushima",
+    "zh": "福岛县",
+    "zhHant": "福島縣",
+    "local": "福島県"
+  },
+  "jp-08": {
+    "name": "Ibaraki",
+    "zh": "茨城县",
+    "zhHant": "茨城縣",
+    "local": "茨城県"
+  },
+  "jp-09": {
+    "name": "Tochigi",
+    "zh": "栃木县",
+    "zhHant": "栃木縣",
+    "local": "栃木県"
+  },
+  "jp-10": {
+    "name": "Gunma",
+    "zh": "群马县",
+    "zhHant": "群馬縣",
+    "local": "群馬県"
+  },
+  "jp-11": {
+    "name": "Saitama",
+    "zh": "埼玉县",
+    "zhHant": "埼玉縣",
+    "local": "埼玉県"
+  },
+  "jp-12": {
+    "name": "Chiba",
+    "zh": "千叶县",
+    "zhHant": "千葉縣",
+    "local": "千葉県"
+  },
+  "jp-13": {
+    "name": "Tokyo",
+    "zh": "东京都",
+    "zhHant": "東京都",
+    "local": "東京都"
+  },
+  "jp-14": {
+    "name": "Kanagawa",
+    "zh": "神奈川县",
+    "zhHant": "神奈川縣",
+    "local": "神奈川県"
+  },
+  "jp-15": {
+    "name": "Niigata",
+    "zh": "新潟县",
+    "zhHant": "新潟縣",
+    "local": "新潟県"
+  },
+  "jp-16": {
+    "name": "Toyama",
+    "zh": "富山县",
+    "zhHant": "富山縣",
+    "local": "富山県"
+  },
+  "jp-17": {
+    "name": "Ishikawa",
+    "zh": "石川县",
+    "zhHant": "石川縣",
+    "local": "石川県"
+  },
+  "jp-18": {
+    "name": "Fukui",
+    "zh": "福井县",
+    "zhHant": "福井縣",
+    "local": "福井県"
+  },
+  "jp-19": {
+    "name": "Yamanashi",
+    "zh": "山梨县",
+    "zhHant": "山梨縣",
+    "local": "山梨県"
+  },
+  "jp-20": {
+    "name": "Nagano",
+    "zh": "长野县",
+    "zhHant": "長野縣",
+    "local": "長野県"
+  },
+  "jp-21": {
+    "name": "Gifu",
+    "zh": "岐阜县",
+    "zhHant": "岐阜縣",
+    "local": "岐阜県"
+  },
+  "jp-22": {
+    "name": "Shizuoka",
+    "zh": "静冈县",
+    "zhHant": "靜岡縣",
+    "local": "静岡県"
+  },
+  "jp-23": {
+    "name": "Aichi",
+    "zh": "爱知县",
+    "zhHant": "愛知縣",
+    "local": "愛知県"
+  },
+  "jp-24": {
+    "name": "Mie",
+    "zh": "三重县",
+    "zhHant": "三重縣",
+    "local": "三重県"
+  },
+  "jp-25": {
+    "name": "Shiga",
+    "zh": "滋贺县",
+    "zhHant": "滋賀縣",
+    "local": "滋賀県"
+  },
+  "jp-26": {
+    "name": "Kyoto",
+    "zh": "京都府",
+    "zhHant": "京都府",
+    "local": "京都府"
+  },
+  "jp-27": {
+    "name": "Osaka",
+    "zh": "大阪府",
+    "zhHant": "大阪府",
+    "local": "大阪府"
+  },
+  "jp-28": {
+    "name": "Hyogo",
+    "zh": "兵库县",
+    "zhHant": "兵庫縣",
+    "local": "兵庫県"
+  },
+  "jp-29": {
+    "name": "Nara",
+    "zh": "奈良县",
+    "zhHant": "奈良縣",
+    "local": "奈良県"
+  },
+  "jp-30": {
+    "name": "Wakayama",
+    "zh": "和歌山县",
+    "zhHant": "和歌山縣",
+    "local": "和歌山県"
+  },
+  "jp-31": {
+    "name": "Tottori",
+    "zh": "鸟取县",
+    "zhHant": "鳥取縣",
+    "local": "鳥取県"
+  },
+  "jp-32": {
+    "name": "Shimane",
+    "zh": "岛根县",
+    "zhHant": "島根縣",
+    "local": "島根県"
+  },
+  "jp-33": {
+    "name": "Okayama",
+    "zh": "冈山县",
+    "zhHant": "岡山縣",
+    "local": "岡山県"
+  },
+  "jp-34": {
+    "name": "Hiroshima",
+    "zh": "广岛县",
+    "zhHant": "廣島縣",
+    "local": "広島県"
+  },
+  "jp-35": {
+    "name": "Yamaguchi",
+    "zh": "山口县",
+    "zhHant": "山口縣",
+    "local": "山口県"
+  },
+  "jp-36": {
+    "name": "Tokushima",
+    "zh": "德岛县",
+    "zhHant": "德島縣",
+    "local": "徳島県"
+  },
+  "jp-37": {
+    "name": "Kagawa",
+    "zh": "香川县",
+    "zhHant": "香川縣",
+    "local": "香川県"
+  },
+  "jp-38": {
+    "name": "Ehime",
+    "zh": "爱媛县",
+    "zhHant": "愛媛縣",
+    "local": "愛媛県"
+  },
+  "jp-39": {
+    "name": "Kochi",
+    "zh": "高知县",
+    "zhHant": "高知縣",
+    "local": "高知県"
+  },
+  "jp-40": {
+    "name": "Fukuoka",
+    "zh": "福冈县",
+    "zhHant": "福岡縣",
+    "local": "福岡県"
+  },
+  "jp-41": {
+    "name": "Saga",
+    "zh": "佐贺县",
+    "zhHant": "佐賀縣",
+    "local": "佐賀県"
+  },
+  "jp-42": {
+    "name": "Nagasaki",
+    "zh": "长崎县",
+    "zhHant": "長崎縣",
+    "local": "長崎県"
+  },
+  "jp-43": {
+    "name": "Kumamoto",
+    "zh": "熊本县",
+    "zhHant": "熊本縣",
+    "local": "熊本県"
+  },
+  "jp-44": {
+    "name": "Oita",
+    "zh": "大分县",
+    "zhHant": "大分縣",
+    "local": "大分県"
+  },
+  "jp-45": {
+    "name": "Miyazaki",
+    "zh": "宫崎县",
+    "zhHant": "宮崎縣",
+    "local": "宮崎県"
+  },
+  "jp-46": {
+    "name": "Kagoshima",
+    "zh": "鹿儿岛县",
+    "zhHant": "鹿兒島縣",
+    "local": "鹿児島県"
+  },
+  "jp-47": {
+    "name": "Okinawa",
+    "zh": "冲绳县",
+    "zhHant": "沖繩縣",
+    "local": "沖縄県"
+  }
+}
