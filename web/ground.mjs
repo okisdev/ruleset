@@ -10,7 +10,6 @@ import { GeoJSONVT } from '@maplibre/geojson-vt';
 import { fromGeojsonVt } from '@maplibre/vt-pbf';
 import { replace } from '@okisdev/foundation/node';
 import { request } from '@okisdev/foundation';
-import { Converter } from 'opencc-js';
 
 const RELEASE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/';
 const SOURCES = {
@@ -18,7 +17,6 @@ const SOURCES = {
   admin_0_boundary_lines_land: '74d9c16229c095fde65943a9919e337682f044bcebccb120764f38edf3b70f4a',
   admin_1_states_provinces_lines: '1a1f30ccaaf4cc9c4bde34266f0b8cbb955d3a4cf254b756912255f2ec7c75b6',
   lakes: '2d036f53dedec578001c5c30c2959ee7d4eebc1306900fa4367c49929ec8f2d9',
-  populated_places: '9b8e3de09048ef00dfc70357dbb9fa324493f214b5e0ae4daf1aa79a8d10116b',
   railroads: 'a0962d7866060ae3e24df255f6d662389ac9ba7e0df40cf329c2281190b861e6',
 };
 const DEEPEST = 5;
@@ -95,13 +93,6 @@ function placesOf(units) {
     .sort((a, b) => (a.code < b.code ? -1 : 1));
 }
 
-const simplified = Converter({ from: 'hk', to: 'cn' });
-const traditional = Converter({ from: 'cn', to: 'hk' });
-/** Towns that the page spells in another way. */
-const SPELLED = { Macau: 'Macao' };
-/** The source mixes both scripts in its Chinese names. */
-const named = (name, zh) => (zh ? { name, zh: simplified(zh), zhHant: traditional(simplified(zh)) } : { name });
-
 const thin = (features, properties, from) =>
   features.flatMap((feature) => {
     const kept = properties(feature.properties);
@@ -110,7 +101,7 @@ const thin = (features, properties, from) =>
       : [];
   });
 
-const [units, borders, provinces, lakes, towns, rails] = await Promise.all(Object.keys(SOURCES).map(read));
+const [units, borders, provinces, lakes, rails] = await Promise.all(Object.keys(SOURCES).map(read));
 const outline = new GeoJSONVT(
   { type: 'FeatureCollection', features: units },
   { maxZoom: 1, indexMaxZoom: 0, extent: 1024, tolerance: 2, buffer: 0 },
@@ -146,14 +137,6 @@ const layers = {
     rails,
     ({ scalerank }) => (scalerank < 10 ? {} : undefined),
     ({ scalerank }) => Math.min(5, scalerank - 1),
-  ),
-  town: thin(
-    towns,
-    ({ NAME: name, NAME_EN: english, NAME_ZH: zh, MIN_ZOOM: rank }) => ({
-      ...named(SPELLED[english || name] ?? (english || name), zh),
-      rank,
-    }),
-    ({ MIN_ZOOM: zoom }) => zoom - 1.7,
   ),
 };
 

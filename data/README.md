@@ -159,6 +159,6 @@ Each entry in `routing/protected.json` records a `host`, the functional reason t
 
 ## Build outputs
 
-`dist/latest/` holds everything published under `/latest/`. [Published files](../README.md#published-files) `dist/page.json` is what the map loads, and it is not published.
+`dist/latest/` holds everything published under `/latest/`. [Published files](../README.md#published-files) `dist/page/` is what the map loads, and it is not published: `directory.json` has the English names and those on the signs, and `names/<language>.json` what one other language adds, which a page loads for its reader or for a search in the letters of that language.
 
 For each routing list, the build writes a Surge list under `surge/` and a classical YAML provider under `mihomo/`. Both retain rule order and address options. `manifest.json` lists both paths in profile order. Entries generated from a `region` declaration also contain the `subcategory` ID and the lowercase `region` code. The direct list has `region` set to `null`.
