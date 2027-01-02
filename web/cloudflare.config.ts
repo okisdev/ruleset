@@ -9,7 +9,7 @@ export default defineConfig({
     domains: ['atlas.harisfox.com', 'ruleset.harisfox.com'],
     workersDev: false,
     /* The Worker sets the headers of these files. It also answers every path without a file. */
-    assets: { runWorkerFirst: ['/latest/*', '/assets/*', '/transit/*'] },
+    assets: { runWorkerFirst: ['/latest/*', '/assets/*', '/live/*'] },
     env: {
       ASSETS: bindings.assets(),
       GROUND: bindings.r2({ name: 'atlas-ground' }),

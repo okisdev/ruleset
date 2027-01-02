@@ -64,6 +64,7 @@ const tidy = (text: string) =>
     .replace(/(?<=(station|halt|stop)), .*$/i, '')
     .replaceAll(/\s*\|\s*/g, ' / ')
     .replaceAll('_', ' ')
+    .replaceAll('挢', '桥')
     .replace(/\s+/g, ' ')
     .trim();
 

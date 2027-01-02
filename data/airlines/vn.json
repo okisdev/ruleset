@@ -84,8 +84,8 @@
     ],
     "alliance": "skyteam",
     "hubs": [
-      "HAN",
-      "SGN"
+      "vn-noi-bai-international-airport",
+      "vn-tan-son-nhat-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",

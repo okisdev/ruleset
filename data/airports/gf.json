@@ -1,5 +1,5 @@
 {
-  "CAY": {"icao":"SOCA","type":"large","name":"Cayenne – Félix Eboué Airport","zh":"开云-罗尚博国际机场","zhHant":"開雲-羅尚博國際機場","city":"gf-cayenne","timezone":"America/Cayenne","position":[-52.3613,4.82]},
-  "LDX": {"icao":"SOOM","type":"medium","name":"Saint-Laurent-du-Maroni Airport","zh":"马罗尼河畔圣洛朗机场","zhHant":"馬羅尼河畔聖洛朗機場","city":"gf-saint-laurent-du-maroni","timezone":"America/Cayenne","position":[-54.035,5.4819]},
-  "MPY": {"icao":"SOOA","type":"medium","name":"Maripasoula Airport","zh":"马里帕苏拉机场","zhHant":"馬里帕蘇拉機場","city":"gf-maripasoula","timezone":"America/Cayenne","position":[-54.0394,3.6559]}
+  "cayenne-felix-eboue-airport": {"iata":"CAY","icao":"SOCA","type":"large","name":"Cayenne – Félix Eboué Airport","zh":"开云-罗尚博国际机场","zhHant":"開雲-羅尚博國際機場","city":"gf-cayenne","timezone":"America/Cayenne","position":[-52.3613,4.82]},
+  "maripasoula-airport": {"iata":"MPY","icao":"SOOA","type":"medium","name":"Maripasoula Airport","zh":"马里帕苏拉机场","zhHant":"馬里帕蘇拉機場","city":"gf-maripasoula","timezone":"America/Cayenne","position":[-54.0394,3.6559]},
+  "saint-laurent-du-maroni-airport": {"iata":"LDX","icao":"SOOM","type":"medium","name":"Saint-Laurent-du-Maroni Airport","zh":"马罗尼河畔圣洛朗机场","zhHant":"馬羅尼河畔聖洛朗機場","city":"gf-saint-laurent-du-maroni","timezone":"America/Cayenne","position":[-54.035,5.4819]}
 }

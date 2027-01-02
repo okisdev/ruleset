@@ -40,10 +40,10 @@
     ],
     "alliance": "star",
     "hubs": [
-      "HND",
-      "NRT",
-      "KIX",
-      "ITM"
+      "jp-tokyo-haneda-international-airport",
+      "jp-narita-international-airport",
+      "jp-kansai-international-airport",
+      "jp-osaka-itami-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -132,8 +132,8 @@
     ],
     "alliance": "oneworld",
     "hubs": [
-      "HND",
-      "NRT"
+      "jp-tokyo-haneda-international-airport",
+      "jp-narita-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -173,7 +173,7 @@
       "JTA"
     ],
     "hubs": [
-      "OKA"
+      "jp-naha-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",

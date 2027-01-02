@@ -1,4 +1,3 @@
-import type { Playback } from './rail-player.tsx';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import {
   Map as MapLibre,
@@ -14,17 +13,18 @@ import {
 import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Airport, Names, PageCity } from 'atlas-pipeline/formats';
-import { placeName, sizeOf } from './directory.ts';
+import { placeName } from './directory.ts';
 import { canPreload } from './loading.ts';
 import { registerBasemap, watchBasemap, type MapStatus } from './basemap.ts';
-import type { TransitPath } from './transit.ts';
 import { flightsOf } from './flights.ts';
-import { citiesOf, locationsOf, pointKey, type MapPoint, type Viewport } from './points.ts';
+import { airportsOf, citiesOf, locationsOf, pointKey, type MapPoint, type Viewport } from './points.ts';
 import { imageOf, MapChoices, MapSigns, type MapChoice } from './map-signs.tsx';
 import type { Area, AreaFile } from '../areas.ts';
 import { areasForMap } from './area-map.ts';
 import type { Kind } from './kinds.ts';
 import { useWords } from './language.ts';
+import type { Route } from './route.ts';
+import type { Playback } from './transport/player.tsx';
 import land from './places.json';
 import { DARK, labelsOf, LIGHT, styleOf } from './style.ts';
 import type { Words } from './words/en.ts';
@@ -64,7 +64,8 @@ export interface Spot extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> 
 
 interface WorldMapProps {
   playback?: Playback;
-  onTrain: (number: string, id: string, day: string) => void;
+  /** Opens what a vehicle stands for. */
+  onVehicle: (part: Route) => void;
   railway?: GeoJSON.FeatureCollection;
   journey?: GeoJSON.FeatureCollection;
   railBounds?: [number, number, number, number];
@@ -78,7 +79,6 @@ interface WorldMapProps {
   lit: string[];
   airports?: Airport[];
   legs?: { from: string; to: string }[];
-  transit?: TransitPath;
   onStop: (station: string) => void;
   selectedLeg?: string;
   onLeg?: (code: string) => void;
@@ -127,18 +127,6 @@ function pointsOf(totals: Map<string, number>, counted: boolean, words: Words): 
   };
 }
 
-const airportsOf = (airports: Airport[]): GeoJSON.FeatureCollection => ({
-  type: 'FeatureCollection',
-  features: airports.map((airport) => {
-    const { iata: code, name, zh, zhHant, position } = airport;
-    return {
-      type: 'Feature',
-      properties: { code, name, zh, zhHant, rank: sizeOf(airport) },
-      geometry: { type: 'Point', coordinates: position },
-    };
-  }),
-});
-
 const spotOf = (spot: Spot | undefined): GeoJSON.FeatureCollection => ({
   type: 'FeatureCollection',
   features: spot
@@ -157,7 +145,7 @@ const noCities: PageCity[] = [];
 
 export default function WorldMap({
   playback,
-  onTrain,
+  onVehicle,
   railway,
   journey,
   railBounds,
@@ -166,7 +154,6 @@ export default function WorldMap({
   counted,
   airports = noAirports,
   legs,
-  transit,
   onStop,
   selectedLeg,
   onLeg,
@@ -202,12 +189,11 @@ export default function WorldMap({
   const flights = useMemo(() => (codes ? flightsOf(airports, codes.split(' ')) : undefined), [airports, codes]);
   const flying = Boolean(flights);
   const focus = selectedLeg && flights?.routes.has(selectedLeg) ? selectedLeg : '';
-  const frame = railBounds ?? transit?.bounds ?? flights?.routes.get(focus) ?? flights?.bounds;
-  const spot = flying || transit ? undefined : open;
+  const frame = railBounds ?? flights?.routes.get(focus) ?? flights?.bounds;
+  const spot = flying ? undefined : open;
   const pointIndex = useMemo(() => new Map(points.map((point) => [pointKey(point), point])), [points]);
   const selectedArea = areas?.features.find((f) => f.properties.id === area)?.properties;
   const current = {
-    transit,
     onStop,
     areas,
     onArea,
@@ -222,7 +208,7 @@ export default function WorldMap({
     onAirport,
     onLeg,
     onRailLine,
-    onTrain,
+    onVehicle,
     onCity,
     onPoint,
     onViewport,
@@ -342,7 +328,7 @@ export default function WorldMap({
     };
     const areaUnder = (event: MapMouseEvent) => {
       const { areas } = latest.current;
-      if (latest.current.transit || !areas || !created.getLayer('district-fill')) return;
+      if (!areas || !created.getLayer('district-fill')) return;
       const feature = created.queryRenderedFeatures(event.point, {
         layers: ['district-name', 'district-fill', 'region-name', 'region-fill'],
       })[0];
@@ -351,9 +337,7 @@ export default function WorldMap({
     const objects = () =>
       latest.current.onRailLine
         ? ['point-cluster', 'point', 'point-name', 'urban-name', 'urban-stop', 'tap-volume']
-        : latest.current.transit
-          ? ['transit-stop', 'transit-name']
-          : ['point-cluster', 'point', 'point-name', 'airport', 'town'];
+        : ['point-cluster', 'point', 'point-name', 'airport', 'town'];
     function choicesOf(features: MapGeoJSONFeature[]) {
       const { airports, cities, pointIndex, onAirport, onCity, onPoint, words } = latest.current;
       const choices = new Map<string, MapChoice>();
@@ -375,13 +359,6 @@ export default function WorldMap({
             if (created.isMoving()) tiles.aim(center, zoom, innerWidth, innerHeight, created.getZoom());
           };
           choices.set(key, { key, type: 'cluster', name: point_count.toLocaleString(words.tag), open });
-        } else if (feature.source === 'transit' && latest.current.transit?.stationIds.has(code)) {
-          choices.set(key, {
-            key,
-            type: 'station',
-            name: feature.properties[words.field] ?? feature.properties.name,
-            open: () => latest.current.onStop(code),
-          });
         } else if (feature.source === 'railways' && feature.properties.urban) {
           choices.set(key, {
             key,
@@ -399,7 +376,7 @@ export default function WorldMap({
               open: () => onPoint(point),
             });
         } else if (feature.source === 'airports') {
-          const airport = airports.find((a) => a.iata === code);
+          const airport = airports.find(({ id }) => id === code);
           if (airport)
             choices.set(key, { key, type: 'airport', name: airport[words.field], open: () => onAirport(airport) });
         } else if (feature.source === 'cities') {
@@ -436,7 +413,7 @@ export default function WorldMap({
       const hit = nearby(event).length > 0;
       const area = !hit && areaUnder(event);
       if (area) return light(area.id, 'areas');
-      light(hit || latest.current.transit ? undefined : under(event));
+      light(hit ? undefined : under(event));
       if (hit) created.getCanvas().style.cursor = 'pointer';
     });
     created.on('mouseout', () => light());
@@ -456,8 +433,8 @@ export default function WorldMap({
           { layers: ['train-position', 'train-label'] },
         )[0];
         if (vehicle) {
-          const { number, id, day } = vehicle.properties;
-          return latest.current.onTrain(number, id, day);
+          const { open } = vehicle.properties;
+          return open && latest.current.onVehicle(JSON.parse(open));
         }
       }
       if (rail && created.getLayer('rail-hub')) {
@@ -498,7 +475,7 @@ export default function WorldMap({
       else {
         const area = areaUnder(event);
         if (area) latest.current.onArea(area);
-        else if (!latest.current.transit) latest.current.onPlace(under(event));
+        else latest.current.onPlace(under(event));
       }
     });
     const flip = () => {
@@ -553,18 +530,8 @@ export default function WorldMap({
       ['airport', 'airport'],
     ] as const)
       if (map!.getLayer(layer))
-        map!.setLayoutProperty(
-          layer,
-          'visibility',
-          !flying && !transit && layers?.includes(group) ? 'visible' : 'none',
-        );
-  }, [map, ready, layers, flying, transit]);
-  useEffect(() => {
-    if (ready)
-      void map
-        ?.getSource<GeoJSONSource>('transit')
-        ?.setData(transit?.data ?? { type: 'FeatureCollection', features: [] });
-  }, [map, ready, transit]);
+        map!.setLayoutProperty(layer, 'visibility', !flying && layers?.includes(group) ? 'visible' : 'none');
+  }, [map, ready, layers, flying]);
   useEffect(() => {
     if (!ready || !map) return;
     const source = map.getSource<GeoJSONSource>('flights');
@@ -651,14 +618,14 @@ export default function WorldMap({
       const fit = () => {
         map.setMinZoom(Math.log2(innerWidth / 512));
         const padding = room();
-        if (transit || railBounds) {
+        if (railBounds) {
           padding.top += 24;
           padding.left = padding.right = Math.min(88, Math.round(innerWidth * 0.18));
         }
         const width = innerWidth - padding.left - padding.right;
-        if (!transit && !railBounds) padding.bottom = Math.max(padding.bottom, innerHeight - padding.top - width);
+        if (!railBounds) padding.bottom = Math.max(padding.bottom, innerHeight - padding.top - width);
         padMap(map, padding);
-        fitTo(frame, transit || railBounds ? 14 : 8);
+        fitTo(frame, railBounds ? 14 : 8);
       };
       fit();
       const subscription = map.on('resize', fit);
@@ -696,7 +663,7 @@ export default function WorldMap({
       Math.max(...frames.map(([, , , north]) => north)),
     ];
     fitTo(bounds, spot ? spotZoom : 8, room());
-  }, [map, key, spot, spotZoom, frame, selectedArea, transit, railBounds]);
+  }, [map, key, spot, spotZoom, frame, selectedArea, railBounds]);
 
   return (
     <>

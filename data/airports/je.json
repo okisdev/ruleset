@@ -1,3 +1,3 @@
 {
-  "JER": {"icao":"EGJJ","type":"medium","name":"Jersey Airport","zh":"泽西机场","zhHant":"澤西機場","city":"je-jersey","timezone":"Europe/Jersey","position":[-2.1955,49.2079]}
+  "jersey-airport": {"iata":"JER","icao":"EGJJ","type":"medium","name":"Jersey Airport","zh":"泽西机场","zhHant":"澤西機場","city":"je-jersey","timezone":"Europe/Jersey","position":[-2.1955,49.2079]}
 }

@@ -1,6 +1,6 @@
 {
-  "AAK": {"icao":"NGUK","type":"small","name":"Aranuka Airport","zh":"阿拉鲁卡机场","zhHant":"阿拉魯卡機場","city":"ki-aranuka","timezone":"Pacific/Tarawa","position":[173.637,0.1853]},
-  "BBG": {"icao":"NGTU","type":"small","name":"Butaritari Airport","zh":"布塔里塔里机场","zhHant":"布塔里塔里機場","city":"ki-butaritari","timezone":"Pacific/Tarawa","position":[172.811,3.0858]},
-  "CXI": {"icao":"PLCH","type":"large","name":"Cassidy International Airport","zh":"卡西迪国际机场","zhHant":"卡西迪國際機場","city":"ki-kiritimati","timezone":"Pacific/Kiritimati","position":[-157.35,1.9863]},
-  "TRW": {"icao":"NGTA","type":"large","name":"Bonriki International Airport","zh":"邦里基国际机场","zhHant":"邦里基國際機場","city":"ki-tarawa","timezone":"Pacific/Tarawa","position":[173.147,1.3816]}
+  "aranuka-airport": {"iata":"AAK","icao":"NGUK","type":"small","name":"Aranuka Airport","zh":"阿拉鲁卡机场","zhHant":"阿拉魯卡機場","city":"ki-aranuka","timezone":"Pacific/Tarawa","position":[173.637,0.1853]},
+  "bonriki-international-airport": {"iata":"TRW","icao":"NGTA","type":"large","name":"Bonriki International Airport","zh":"邦里基国际机场","zhHant":"邦里基國際機場","city":"ki-tarawa","timezone":"Pacific/Tarawa","position":[173.147,1.3816]},
+  "butaritari-airport": {"iata":"BBG","icao":"NGTU","type":"small","name":"Butaritari Airport","zh":"布塔里塔里机场","zhHant":"布塔里塔里機場","city":"ki-butaritari","timezone":"Pacific/Tarawa","position":[172.811,3.0858]},
+  "cassidy-international-airport": {"iata":"CXI","icao":"PLCH","type":"large","name":"Cassidy International Airport","zh":"卡西迪国际机场","zhHant":"卡西迪國際機場","city":"ki-kiritimati","timezone":"Pacific/Kiritimati","position":[-157.35,1.9863]}
 }

@@ -1,4 +1,4 @@
 {
-  "BLZ": {"icao":"FWCL","type":"large","name":"Chileka International Airport","zh":"奇莱卡国际机场","zhHant":"奇萊卡國際機場","city":"mw-blantyre","timezone":"Africa/Blantyre","position":[34.9723,-15.6772]},
-  "LLW": {"icao":"FWKI","type":"large","name":"Kamuzu International Airport","zh":"利隆圭国际机场","zhHant":"利隆圭國際機場","city":"mw-lilongwe","timezone":"Africa/Blantyre","position":[33.781,-13.7894]}
+  "chileka-international-airport": {"iata":"BLZ","icao":"FWCL","type":"large","name":"Chileka International Airport","zh":"奇莱卡国际机场","zhHant":"奇萊卡國際機場","city":"mw-blantyre","timezone":"Africa/Blantyre","position":[34.9723,-15.6772]},
+  "kamuzu-international-airport": {"iata":"LLW","icao":"FWKI","type":"large","name":"Kamuzu International Airport","zh":"利隆圭国际机场","zhHant":"利隆圭國際機場","city":"mw-lilongwe","timezone":"Africa/Blantyre","position":[33.781,-13.7894]}
 }

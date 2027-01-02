@@ -1,3 +1,3 @@
 {
-  "SBH": {"icao":"TFFJ","type":"medium","name":"St. Jean Airport","zh":"圣巴泰勒米机场","zhHant":"聖巴泰勒米機場","city":"bl-saint-barthelemy","timezone":"America/St_Barthelemy","position":[-62.8433,17.9044]}
+  "st-jean-airport": {"iata":"SBH","icao":"TFFJ","type":"medium","name":"St. Jean Airport","zh":"圣巴泰勒米机场","zhHant":"聖巴泰勒米機場","city":"bl-saint-barthelemy","timezone":"America/St_Barthelemy","position":[-62.8433,17.9044]}
 }

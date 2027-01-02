@@ -30,6 +30,9 @@ export const emergencyOf = ({ territories }: Directory, place: string, words: Wo
   (territories.find(({ region }) => region === place)?.emergency ?? []).map(({ number, use }) =>
     use ? `${number} ${use.map((service) => words.services[service]).join(words.comma)}` : number,
   );
+/** The transport networks that reach a place. */
+export const networksAt = ({ transport }: Pick<Directory, 'transport'>, place?: string) =>
+  place ? transport.filter(({ regions }) => regions.includes(place)) : [];
 export const typeName = (type: string | undefined, { types }: Directory, words: Words) =>
   type ? ((words.type as Record<string, string>)[type] ?? types[type]?.[words.field] ?? type) : words.kind.other;
 

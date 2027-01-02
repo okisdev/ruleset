@@ -1,4 +1,4 @@
 {
-  "SIN": {"icao":"WSSS","type":"hub","name":"Singapore Changi Airport","zh":"新加坡樟宜机场","zhHant":"新加坡樟宜機場","city":"sg-singapore","timezone":"Asia/Singapore","position":[103.994,1.3502],"brand":"changi"},
-  "XSP": {"icao":"WSSL","type":"medium","name":"Seletar Airport","zh":"实里达机场","zhHant":"實里達機場","city":"sg-singapore","timezone":"Asia/Singapore","position":[103.8667,1.4156]}
+  "seletar-airport": {"iata":"XSP","icao":"WSSL","type":"medium","name":"Seletar Airport","zh":"实里达机场","zhHant":"實里達機場","city":"sg-singapore","timezone":"Asia/Singapore","position":[103.8667,1.4156]},
+  "singapore-changi-airport": {"iata":"SIN","icao":"WSSS","type":"hub","name":"Singapore Changi Airport","zh":"新加坡樟宜机场","zhHant":"新加坡樟宜機場","city":"sg-singapore","timezone":"Asia/Singapore","position":[103.994,1.3502],"brand":"changi"}
 }

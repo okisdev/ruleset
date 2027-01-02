@@ -1,20 +1,21 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative, sep } from 'node:path';
+import { basename, dirname, join, relative, sep } from 'node:path';
 import { isTerritory } from './directory/territories.ts';
 import { loadSource } from './load.ts';
 import { openTable, type PlaceSnapshot, type Snapshot, type StoreSnapshot } from './networks/snapshot.ts';
-import { data, page, published } from './paths.ts';
+import { data, live, page, published } from './paths.ts';
 import { organizationFiles } from './organizations.ts';
 import { buildArtifacts } from './publish/artifacts.ts';
 import { mapFiles } from './publish/map.ts';
 import { buildNetworks } from './publish/networks.ts';
 import { buildNumbers } from './publish/numbers.ts';
 import { buildPage } from './publish/page.ts';
-import { transitFiles } from './publish/transit.ts';
-import { railFiles } from './publish/rail.ts';
-import { jpRailFiles } from './publish/jp-rail.ts';
+import { groundFiles } from './publish/ground.ts';
+import { transportNames } from './publish/transport-names.ts';
+import { liveKeys, networksOf, transportFiles } from './publish/transport.ts';
 import { stationFiles } from './stations.ts';
 import { readStores, storeFiles } from './stores.ts';
+import { loadTransport } from './transport/load.ts';
 
 type Files = Map<string, string | Buffer>;
 
@@ -56,28 +57,39 @@ async function build(check: boolean) {
     openTable(placed, 'place'),
     openTable(chains, 'store'),
   ]);
-  const stores = readStores(store, source.directory.brands, isTerritory);
+  const { brands } = source.directory;
+  const [networks, ground] = await Promise.all([
+    loadTransport({ brands, stations: source.stations.all, cities: source.subjects.cities }),
+    groundFiles(),
+  ]);
+  const joined = networksOf(networks);
+  const listed = new Set(source.stations.all.map(({ id }) => id));
+  const stores = readStores(store, brands, isTerritory);
   const files: Files = new Map([
     ...mapFiles(source, stores),
-    ...transitFiles(source.stations.all),
-    ...railFiles(source.stations.all, source.subjects.cities),
-    ...jpRailFiles(source.stations.all),
+    ...ground,
+    ...transportFiles(networks, brands, { stations: listed, served: source.served }),
+    ...transportNames(networks, listed),
     ...storeFiles(stores),
     ...buildArtifacts(source),
     ...buildNumbers(source),
     ...Object.entries(source.organizations).flatMap(([name, entries]) => [...organizationFiles(name, entries)]),
-    ...stationFiles(source.stations),
+    ...stationFiles(source.stations, joined),
     ...buildNetworks(source, { country, network, holder, place }),
   ]);
-  const pageText = JSON.stringify(buildPage(source, stores, files));
+  const own: [file: string, text: string][] = [
+    [page, JSON.stringify(buildPage(source, stores, files))],
+    [live, JSON.stringify(liveKeys(networks))],
+  ];
   if (check) {
     const stale = staleFiles(published, files).map((path) => `latest/${path}`);
-    if (!existsSync(page) || readFileSync(page, 'utf8') !== pageText) stale.push('page.json');
+    for (const [file, text] of own)
+      if (!existsSync(file) || readFileSync(file, 'utf8') !== text) stale.push(basename(file));
     for (const path of stale) console.error(`out of date: dist/${path}`);
     if (stale.length) throw new Error('Rebuild dist/ with pnpm build.');
   } else {
     writeFiles(published, files);
-    writeFileSync(page, pageText);
+    for (const [file, text] of own) writeFileSync(file, text);
   }
 
   const { lists, unclassified } = source.routing;
@@ -85,9 +97,8 @@ async function build(check: boolean) {
     console.log(`Names in service lists that no brand claims (${unclassified.length}):`);
     for (const name of unclassified) console.log(`  ${name}`);
   }
-  const { owners, brands } = source.directory;
   console.log(
-    `${lists.length} lists, ${brands.length} brands, ${owners.length} owners, ${brands.flatMap(({ domains }) => domains).length} domains, ${files.size} files.`,
+    `${lists.length} lists, ${brands.length} brands, ${source.directory.owners.length} owners, ${brands.flatMap(({ domains }) => domains).length} domains, ${files.size} files.`,
   );
 }
 

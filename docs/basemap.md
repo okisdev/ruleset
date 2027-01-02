@@ -27,7 +27,7 @@ Protomaps rotates daily builds. If the source expires, recover the verified file
 
 ## Singapore
 
-Keep the Singapore archive in `data/generated/transit/sg/streets.pmtiles` for local and bundled delivery. Use the same source and extraction command with `--bbox=103.59,1.19,104.06,1.47`. Require SHA256 `d82647af7665b67d27b759b072c940e910c9293a1a1f51970595a47b49b3cda3` and 24,303,094 bytes. Reassemble the 256 KiB parts in order and verify the complete digest before deployment. No bucket upload is required for Singapore.
+The site serves the Singapore archive itself. The GitHub release `streets-d82647af7665` holds it as `streets.pmtiles`, and a build keeps its copy in `.cache/`. Use the same source and extraction command with `--bbox=103.59,1.19,104.06,1.47`. Require SHA256 `d82647af7665b67d27b759b072c940e910c9293a1a1f51970595a47b49b3cda3` and 24,303,094 bytes. Reassemble the 256 KiB parts in order and verify the complete digest before deployment. No bucket upload is required for Singapore.
 
 ## Publish a new revision
 

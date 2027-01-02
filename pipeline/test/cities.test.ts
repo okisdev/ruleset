@@ -14,12 +14,16 @@ test('an airport carries the names of the city it refers to', () => {
 
 test('an airport may name a city that is not listed', () => {
   const files = sample();
-  files['airports/hk.json'].HKG.city = { name: 'Lantau', zh: '大屿山', zhHant: '大嶼山' };
+  files['airports/hk.json']['hong-kong-airport'].city = { name: 'Lantau', zh: '大屿山', zhHant: '大嶼山' };
   assert.deepEqual(load(files).subjects.airports[0].city, { name: 'Lantau', zh: '大屿山', zhHant: '大嶼山' });
 });
 
 for (const [name, change, message] of [
-  ['an unknown city', (files) => (files['airports/hk.json'].HKG.city = 'hk-kowloon'), /no city is called hk-kowloon/],
+  [
+    'an unknown city',
+    (files) => (files['airports/hk.json']['hong-kong-airport'].city = 'hk-kowloon'),
+    /no city is called hk-kowloon/,
+  ],
   [
     'a position outside the world',
     (files) => (files['cities/hk.json']['hong-kong'].position = [22.3, 114.1]),

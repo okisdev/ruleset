@@ -1,9 +1,9 @@
 {
-  "AAY": {"icao":"OYGD","type":"medium","name":"Al Ghaydah International Airport","zh":"盖达机场","zhHant":"蓋達機場","city":"ye-al-ghaydah","timezone":"Asia/Aden","position":[52.1742,16.1933]},
-  "ADE": {"icao":"OYAA","type":"large","name":"Aden International Airport","zh":"亚丁国际机场","zhHant":"亞丁國際機場","city":"ye-aden","timezone":"Asia/Aden","position":[45.03,12.8296]},
-  "GXF": {"icao":"OYSY","type":"large","name":"Seiyun Hadhramaut International Airport","zh":"赛文国际机场","zhHant":"賽文國際機場","city":"ye-seiyun","timezone":"Asia/Aden","position":[48.7881,15.9659]},
-  "RIY": {"icao":"OYRN","type":"large","name":"Riyan International Airport","zh":"里扬机场","zhHant":"里揚機場","city":"ye-mukalla","timezone":"Asia/Aden","position":[49.3753,14.6622]},
-  "SAH": {"icao":"OYSN","type":"large","name":"Sanaa International Airport","zh":"萨那国际机场","zhHant":"薩那國際機場","city":"ye-sanaa","timezone":"Asia/Aden","position":[44.2197,15.4763]},
-  "SCT": {"icao":"OYSQ","type":"medium","name":"Socotra Airport","zh":"索科特拉机场","zhHant":"索科特拉機場","city":"ye-socotra","timezone":"Asia/Aden","position":[53.9062,12.6321]},
-  "TAI": {"icao":"OYTZ","type":"medium","name":"Taiz International Airport","zh":"塔伊兹国际机场","zhHant":"塔伊茲國際機場","city":"ye-taizz","timezone":"Asia/Aden","position":[44.1391,13.686]}
+  "aden-international-airport": {"iata":"ADE","icao":"OYAA","type":"large","name":"Aden International Airport","zh":"亚丁国际机场","zhHant":"亞丁國際機場","city":"ye-aden","timezone":"Asia/Aden","position":[45.03,12.8296]},
+  "al-ghaydah-international-airport": {"iata":"AAY","icao":"OYGD","type":"medium","name":"Al Ghaydah International Airport","zh":"盖达机场","zhHant":"蓋達機場","city":"ye-al-ghaydah","timezone":"Asia/Aden","position":[52.1742,16.1933]},
+  "riyan-international-airport": {"iata":"RIY","icao":"OYRN","type":"large","name":"Riyan International Airport","zh":"里扬机场","zhHant":"里揚機場","city":"ye-mukalla","timezone":"Asia/Aden","position":[49.3753,14.6622]},
+  "sanaa-international-airport": {"iata":"SAH","icao":"OYSN","type":"large","name":"Sanaa International Airport","zh":"萨那国际机场","zhHant":"薩那國際機場","city":"ye-sanaa","timezone":"Asia/Aden","position":[44.2197,15.4763]},
+  "seiyun-hadhramaut-international-airport": {"iata":"GXF","icao":"OYSY","type":"large","name":"Seiyun Hadhramaut International Airport","zh":"赛文国际机场","zhHant":"賽文國際機場","city":"ye-seiyun","timezone":"Asia/Aden","position":[48.7881,15.9659]},
+  "socotra-airport": {"iata":"SCT","icao":"OYSQ","type":"medium","name":"Socotra Airport","zh":"索科特拉机场","zhHant":"索科特拉機場","city":"ye-socotra","timezone":"Asia/Aden","position":[53.9062,12.6321]},
+  "taiz-international-airport": {"iata":"TAI","icao":"OYTZ","type":"medium","name":"Taiz International Airport","zh":"塔伊兹国际机场","zhHant":"塔伊茲國際機場","city":"ye-taizz","timezone":"Asia/Aden","position":[44.1391,13.686]}
 }

@@ -1,3 +1,3 @@
 {
-  "FAE": {"icao":"EKVG","type":"large","name":"Vágar Airport","zh":"沃格机场","zhHant":"沃格機場","city":"fo-vagar","timezone":"Atlantic/Faroe","position":[-7.2758,62.0633]}
+  "vagar-airport": {"iata":"FAE","icao":"EKVG","type":"large","name":"Vágar Airport","zh":"沃格机场","zhHant":"沃格機場","city":"fo-vagar","timezone":"Atlantic/Faroe","position":[-7.2758,62.0633]}
 }

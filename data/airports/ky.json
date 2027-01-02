@@ -1,4 +1,4 @@
 {
-  "CYB": {"icao":"MWCB","type":"medium","name":"Charles Kirkconnell International Airport","zh":"开曼布拉克岛机场","zhHant":"開曼布拉克島機場","city":"ky-cayman-brac","timezone":"America/Cayman","position":[-79.8828,19.687]},
-  "GCM": {"icao":"MWCR","type":"large","name":"Owen Roberts International Airport","zh":"欧文·罗伯茨国际机场","zhHant":"歐文·羅伯茨國際機場","city":"ky-grand-cayman","timezone":"America/Cayman","position":[-81.3577,19.2928]}
+  "charles-kirkconnell-international-airport": {"iata":"CYB","icao":"MWCB","type":"medium","name":"Charles Kirkconnell International Airport","zh":"开曼布拉克岛机场","zhHant":"開曼布拉克島機場","city":"ky-cayman-brac","timezone":"America/Cayman","position":[-79.8828,19.687]},
+  "owen-roberts-international-airport": {"iata":"GCM","icao":"MWCR","type":"large","name":"Owen Roberts International Airport","zh":"欧文·罗伯茨国际机场","zhHant":"歐文·羅伯茨國際機場","city":"ky-grand-cayman","timezone":"America/Cayman","position":[-81.3577,19.2928]}
 }

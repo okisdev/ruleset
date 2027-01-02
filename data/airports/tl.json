@@ -1,6 +1,6 @@
 {
-  "BCH": {"icao":"WPEC","type":"medium","name":"Baucau Airport","zh":"包考机场","zhHant":"包考機場","city":"tl-baucau","timezone":"Asia/Dili","position":[126.4,-8.4865]},
-  "DIL": {"icao":"WPDL","type":"large","name":"Presidente Nicolau Lobato International Airport","zh":"尼古劳·洛巴托总统国际机场","zhHant":"尼古勞·洛巴托總統國際機場","city":"tl-dili","timezone":"Asia/Dili","position":[125.5245,-8.5466]},
-  "OEC": {"icao":"WPOC","type":"large","name":"Oecusse Route of the Sandalwood International Airport","zh":"欧库西机场","zhHant":"歐庫西機場","city":{"name":"Oecussi","zh":"欧库西","zhHant":"歐庫西"},"timezone":"Asia/Dili","position":[124.3379,-9.1984]},
-  "UAI": {"icao":"WPDB","type":"medium","name":"Suai Airport","zh":"苏艾机场","zhHant":"蘇艾機場","city":"tl-suai","timezone":"Asia/Dili","position":[125.2863,-9.3019]}
+  "baucau-airport": {"iata":"BCH","icao":"WPEC","type":"medium","name":"Baucau Airport","zh":"包考机场","zhHant":"包考機場","city":"tl-baucau","timezone":"Asia/Dili","position":[126.4,-8.4865]},
+  "oecusse-route-of-the-sandalwood-international-airport": {"iata":"OEC","icao":"WPOC","type":"large","name":"Oecusse Route of the Sandalwood International Airport","zh":"欧库西机场","zhHant":"歐庫西機場","city":{"name":"Oecussi","zh":"欧库西","zhHant":"歐庫西"},"timezone":"Asia/Dili","position":[124.3379,-9.1984]},
+  "presidente-nicolau-lobato-international-airport": {"iata":"DIL","icao":"WPDL","type":"large","name":"Presidente Nicolau Lobato International Airport","zh":"尼古劳·洛巴托总统国际机场","zhHant":"尼古勞·洛巴托總統國際機場","city":"tl-dili","timezone":"Asia/Dili","position":[125.5245,-8.5466]},
+  "suai-airport": {"iata":"UAI","icao":"WPDB","type":"medium","name":"Suai Airport","zh":"苏艾机场","zhHant":"蘇艾機場","city":"tl-suai","timezone":"Asia/Dili","position":[125.2863,-9.3019]}
 }

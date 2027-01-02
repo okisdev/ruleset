@@ -1,7 +1,7 @@
 import type { ExpressionSpecification, LayerSpecification, StyleSpecification } from 'maplibre-gl';
 import { edition, firstZoom, lastZoom } from '../tiles.ts';
 import { localLayers, localName } from './basemap.ts';
-import { railLayers } from './rail-map.ts';
+import { networkLayers } from './transport/layers.ts';
 import { areaLayers } from './area-map.ts';
 import type { Words } from './words/en.ts';
 
@@ -60,6 +60,8 @@ export function labelsOf({ field, stack }: Words): [layer: string, property: 'te
     ['neighbourhood', 'text-font', stack],
     ['train-label', 'text-font', stack],
     ['train-direction', 'text-font', stack],
+    ['urban-name', 'text-field', name],
+    ['urban-name', 'text-font', stack],
     ['rail-hub-name', 'text-field', name],
     ['rail-hub-name', 'text-font', stack],
     ['rail-call-name', 'text-field', name],
@@ -67,12 +69,21 @@ export function labelsOf({ field, stack }: Words): [layer: string, property: 'te
     ['point-name', 'text-field', name],
     ['point-name', 'text-font', stack],
     ['point-cluster', 'text-font', stack],
-    ['transit-name', 'text-field', name],
-    ['transit-name', 'text-font', stack],
     [
       'airport',
       'text-field',
-      ['step', ['zoom'], ['get', 'code'], 6, ['format', ['get', 'code'], {}, '\n', {}, name, { 'font-scale': 0.85 }]],
+      [
+        'step',
+        ['zoom'],
+        ['coalesce', ['get', 'iata'], name],
+        6,
+        [
+          'case',
+          ['has', 'iata'],
+          ['format', ['get', 'iata'], {}, '\n', {}, name, { 'font-scale': 0.85 }],
+          ['format', name, { 'font-scale': 0.85 }],
+        ],
+      ],
     ],
     ['airport-open', 'text-field', name],
     ['town', 'text-font', stack],
@@ -107,8 +118,7 @@ export function styleOf(
   const bright: ExpressionSpecification = ['any', selected, state('hover')];
   const endpoint: ExpressionSpecification = ['==', ['geometry-type'], 'Point'];
   const water: ExpressionSpecification = ['interpolate', ['linear'], ['zoom'], 5, palette.water, 9, palette.coast];
-  const transitColor: ExpressionSpecification = ['coalesce', ['get', 'color'], palette.accent];
-  const rail = railLayers(palette === DARK, words);
+  const rail = networkLayers(palette === DARK, words);
   const layers: LayerSpecification[] = [
     { id: 'water', type: 'background', paint: { 'background-color': water } },
     {
@@ -371,39 +381,6 @@ export function styleOf(
       paint: { 'text-color': palette.ink, ...halo },
     },
     {
-      id: 'transit-line',
-      source: 'transit',
-      type: 'line',
-      filter: ['==', ['geometry-type'], 'LineString'],
-      paint: { 'line-color': transitColor, 'line-width': 3, 'line-dasharray': [2, 1] },
-    },
-    {
-      id: 'transit-stop',
-      source: 'transit',
-      type: 'circle',
-      filter: endpoint,
-      paint: {
-        'circle-color': ['case', ['get', 'transfer'], palette.ink, palette.land],
-        'circle-radius': ['case', ['==', ['get', 'rank'], 2], 3, 5],
-        'circle-stroke-color': transitColor,
-        'circle-stroke-width': 2,
-      },
-    },
-    {
-      id: 'transit-name',
-      source: 'transit',
-      type: 'symbol',
-      filter: endpoint,
-      layout: {
-        ...label('transit-name'),
-        'text-size': 12,
-        'text-variable-anchor': ['top', 'bottom', 'left', 'right'],
-        'text-radial-offset': 0.8,
-        'symbol-sort-key': ['get', 'rank'],
-      },
-      paint: { 'text-color': palette.ink, ...halo },
-    },
-    {
       id: 'flight',
       type: 'line',
       source: 'flights',
@@ -547,7 +524,6 @@ export function styleOf(
         data: { type: 'FeatureCollection', features: [] },
       },
       open: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
-      transit: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       flights: { type: 'geojson', data: flights ?? { type: 'FeatureCollection', features: [] }, promoteId: 'code' },
     },
     layers,

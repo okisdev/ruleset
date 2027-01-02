@@ -1,5 +1,5 @@
 {
-  "AGT": {"icao":"SGES","type":"large","name":"Guaraní International Airport","zh":"瓜拉尼国际机场","zhHant":"瓜拉尼國際機場","city":"py-ciudad-del-este","timezone":"America/Asuncion","position":[-54.8436,-25.4555]},
-  "ASU": {"icao":"SGAS","type":"large","name":"Silvio Pettirossi International Airport","zh":"西尔维奥·佩蒂罗西国际机场","zhHant":"西爾維奧·佩蒂羅西國際機場","city":"py-asuncion","timezone":"America/Asuncion","position":[-57.5192,-25.2402]},
-  "ENO": {"icao":"SGEN","type":"large","name":"Teniente Ramon A. Ayub Gonzalez International Airport","zh":"恩卡纳西翁机场","zhHant":"恩卡納西翁機場","city":"py-encarnacion","timezone":"America/Asuncion","position":[-55.8376,-27.2275]}
+  "guarani-international-airport": {"iata":"AGT","icao":"SGES","type":"large","name":"Guaraní International Airport","zh":"瓜拉尼国际机场","zhHant":"瓜拉尼國際機場","city":"py-ciudad-del-este","timezone":"America/Asuncion","position":[-54.8436,-25.4555]},
+  "silvio-pettirossi-international-airport": {"iata":"ASU","icao":"SGAS","type":"large","name":"Silvio Pettirossi International Airport","zh":"西尔维奥·佩蒂罗西国际机场","zhHant":"西爾維奧·佩蒂羅西國際機場","city":"py-asuncion","timezone":"America/Asuncion","position":[-57.5192,-25.2402]},
+  "teniente-ramon-a-ayub-gonzalez-international-airport": {"iata":"ENO","icao":"SGEN","type":"large","name":"Teniente Ramon A. Ayub Gonzalez International Airport","zh":"恩卡纳西翁机场","zhHant":"恩卡納西翁機場","city":"py-encarnacion","timezone":"America/Asuncion","position":[-55.8376,-27.2275]}
 }

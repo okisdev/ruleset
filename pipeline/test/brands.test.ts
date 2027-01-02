@@ -242,7 +242,16 @@ test('an airport code leads to one airport with a position', () => {
     [hongKong.icao, hongKong.region, hongKong.zh, hongKong.zhHant, hongKong.brand],
     ['VHHH', 'hk', '香港国际机场', '香港國際機場', 'hkia'],
   );
-  assert.equal(new Set(airports.map(({ iata }) => iata)).size, airports.length);
+  assert.equal(hongKong.id, 'hk-hong-kong-international-airport');
+  assert.equal(new Set(airports.map(({ id }) => id)).size, airports.length);
+  for (const kind of ['iata', 'icao']) {
+    const codes = airports.flatMap((airport) => airport[kind] ?? []);
+    assert.equal(new Set(codes).size, codes.length, kind);
+  }
+  assert.deepEqual(
+    airports.filter(({ iata, status }) => !iata && !status),
+    [],
+  );
   const linked = new Set(airports.map(({ brand }) => brand));
   for (const id of ['hkia', 'bcia', 'haneda']) assert.ok(linked.has(id) && brands.some((brand) => brand.id === id), id);
 });

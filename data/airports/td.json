@@ -1,3 +1,3 @@
 {
-  "NDJ": {"icao":"FTTJ","type":"large","name":"N'Djamena International Airport","zh":"恩贾梅纳国际机场","zhHant":"恩賈梅納國際機場","city":"td-ndjamena","timezone":"Africa/Ndjamena","position":[15.034,12.1337]}
+  "ndjamena-international-airport": {"iata":"NDJ","icao":"FTTJ","type":"large","name":"N'Djamena International Airport","zh":"恩贾梅纳国际机场","zhHant":"恩賈梅納國際機場","city":"td-ndjamena","timezone":"Africa/Ndjamena","position":[15.034,12.1337]}
 }

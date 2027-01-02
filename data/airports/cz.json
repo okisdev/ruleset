@@ -1,8 +1,8 @@
 {
-  "BRQ": {"icao":"LKTB","type":"medium","name":"Brno-Tuřany Airport","zh":"布尔诺-图拉尼机场","zhHant":"布爾諾-圖拉尼機場","city":"cz-brno","timezone":"Europe/Prague","position":[16.694,49.1513]},
-  "JCL": {"icao":"LKCS","type":"large","name":"České Budějovice South Bohemian Airport","zh":"捷克布杰约维采机场","zhHant":"捷克布傑約維采機場","city":"cz-ceske-budejovice","timezone":"Europe/Prague","position":[14.4283,48.9482]},
-  "KLV": {"icao":"LKKV","type":"medium","name":"Karlovy Vary Airport","zh":"卡罗维发利机场","zhHant":"卡羅維發利機場","city":"cz-karlovy-vary","timezone":"Europe/Prague","position":[12.915,50.203]},
-  "OSR": {"icao":"LKMT","type":"large","name":"Leoš Janáček Airport","zh":"俄斯特拉发机场","zhHant":"俄斯特拉發機場","city":"cz-ostrava","timezone":"Europe/Prague","position":[18.1111,49.6963]},
-  "PED": {"icao":"LKPD","type":"large","name":"Pardubice Airport","zh":"帕尔杜比采机场","zhHant":"帕爾杜比採機場","city":"cz-pardubice","timezone":"Europe/Prague","position":[15.7398,50.015]},
-  "PRG": {"icao":"LKPR","type":"hub","name":"Václav Havel Airport","zh":"布拉格瓦茨拉夫·哈维尔国际机场","zhHant":"布拉格瓦茨拉夫·哈維爾國際機場","city":"cz-prague","timezone":"Europe/Prague","position":[14.2599,50.1009]}
+  "brno-turany-airport": {"iata":"BRQ","icao":"LKTB","type":"medium","name":"Brno-Tuřany Airport","zh":"布尔诺-图拉尼机场","zhHant":"布爾諾-圖拉尼機場","city":"cz-brno","timezone":"Europe/Prague","position":[16.694,49.1513]},
+  "ceske-budejovice-south-bohemian-airport": {"iata":"JCL","icao":"LKCS","type":"large","name":"České Budějovice South Bohemian Airport","zh":"捷克布杰约维采机场","zhHant":"捷克布傑約維采機場","city":"cz-ceske-budejovice","timezone":"Europe/Prague","position":[14.4283,48.9482]},
+  "karlovy-vary-airport": {"iata":"KLV","icao":"LKKV","type":"medium","name":"Karlovy Vary Airport","zh":"卡罗维发利机场","zhHant":"卡羅維發利機場","city":"cz-karlovy-vary","timezone":"Europe/Prague","position":[12.915,50.203]},
+  "leos-janacek-airport": {"iata":"OSR","icao":"LKMT","type":"large","name":"Leoš Janáček Airport","zh":"俄斯特拉发机场","zhHant":"俄斯特拉發機場","city":"cz-ostrava","timezone":"Europe/Prague","position":[18.1111,49.6963]},
+  "pardubice-airport": {"iata":"PED","icao":"LKPD","type":"large","name":"Pardubice Airport","zh":"帕尔杜比采机场","zhHant":"帕爾杜比採機場","city":"cz-pardubice","timezone":"Europe/Prague","position":[15.7398,50.015]},
+  "vaclav-havel-airport": {"iata":"PRG","icao":"LKPR","type":"hub","name":"Václav Havel Airport","zh":"布拉格瓦茨拉夫·哈维尔国际机场","zhHant":"布拉格瓦茨拉夫·哈維爾國際機場","city":"cz-prague","timezone":"Europe/Prague","position":[14.2599,50.1009]}
 }

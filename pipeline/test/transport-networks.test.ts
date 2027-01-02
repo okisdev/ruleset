@@ -256,6 +256,34 @@ test('an exit of Hong Kong is the door at the street and is listed once', () => 
   assert.equal(new Set(keys).size, keys.length);
 });
 
+const travel = (file: string) => JSON.parse(readFileSync(join(data, 'travel', `${file}.json`), 'utf8'));
+
+test('every place that serves an airport is in a network, and the large airports have one', () => {
+  const places = new Set([...networks.values()].flatMap((network) => network.places.map(({ id }) => id)));
+  const rows: [string, string][] = [
+    ...travel('airport-stations').map(({ place: id, airport }): [string, string] => [id, airport]),
+    ...travel('terminals').flatMap(({ stations, airport }) => stations.map((id: string) => [id, airport])),
+  ];
+  assert.deepEqual(
+    rows.filter(([id]) => !places.has(id)),
+    [],
+  );
+  const served = new Set(rows.map(([, airport]) => airport));
+  for (const airport of [
+    'cn-shanghai-hongqiao-international-airport',
+    'cn-shanghai-pudong-international-airport',
+    'hk-hong-kong-international-airport',
+    'jp-kansai-international-airport',
+    'jp-narita-international-airport',
+    'jp-tokyo-haneda-international-airport',
+    'kr-incheon-international-airport',
+    'mo-macau-international-airport',
+    'tw-taiwan-taoyuan-international-airport',
+    'us-john-f-kennedy-international-airport',
+  ])
+    assert.ok(served.has(airport), airport);
+});
+
 test('airport lines keep the calls of their operator', () => {
   const links = open('airport-links');
   const count = (id: string) => links.calls(`${id}.1`).length;
@@ -267,6 +295,39 @@ test('airport lines keep the calls of their operator', () => {
   assert.deepEqual(express.map(({ calls }) => calls.join()).sort(), [
     'hk-awe,hk-air,hk-tsy,hk-kow,hk-hok',
     'hk-hok,hk-kow,hk-tsy,hk-air,hk-awe',
+  ]);
+});
+
+test('AirTrain JFK reaches its terminals in order and changes to the subway and the railroad on foot', () => {
+  const { network, net, calls } = open('airport-links');
+  const terminals = new Map(travel('airport-stations').map((row) => [row.place, row.terminals]));
+  for (const id of ['us-airtrain-jfk-jamaica', 'us-airtrain-jfk-howard-beach']) {
+    assert.ok(net.pattern(`${id}.1`)!.partial);
+    assert.deepEqual(
+      calls(`${id}.1`).flatMap((stop) => terminals.get(stop) ?? []),
+      ['T8', 'T5', 'T6', 'T4'],
+    );
+  }
+  const reached = (from: string) =>
+    network.links.flatMap((link) => (link.from === from ? [link.to] : link.to === from ? [link.from] : []));
+  const lines = (id: string) => reached(calls(`${id}.1`)[0]).flatMap((stop) => net.linesAt([stop]).map((on) => on.id));
+  assert.deepEqual(lines('us-airtrain-jfk-howard-beach'), ['us-nyc-subway-a-far-rockaway']);
+  assert.deepEqual(lines('us-airtrain-jfk-jamaica').sort(), ['us-lirr-grand-central-jamaica', 'us-lirr-penn-jamaica']);
+});
+
+test('each terminal of Haneda is reached by both of its railways', () => {
+  const { net, places } = open('jp-rail');
+  const reached = travel('terminals')
+    .filter(({ airport }) => airport === 'jp-tokyo-haneda-international-airport')
+    .map(({ terminal, stations }) => [
+      terminal,
+      stations.flatMap((id: string) => net.members(id).flatMap((part) => places.get(part)?.operators ?? [])).sort(),
+    ]);
+  const both = ['keikyu', 'tokyo-monorail'];
+  assert.deepEqual(reached, [
+    ['T1', both],
+    ['T2', both],
+    ['T3', both],
   ]);
 });
 

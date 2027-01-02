@@ -8,7 +8,9 @@ import { renderNotice } from '../src/publish/notice.ts';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const { upstreams } = loadSource(data);
-const addresses = globSync(['pipeline/src/refresh/*.ts', 'web/*.mjs', 'web/*.py'], { cwd: root }).flatMap((file) =>
+const addresses = globSync(['pipeline/src/refresh/*.ts', 'pipeline/extract/**/*.py', 'web/*.mjs', 'web/*.py'], {
+  cwd: root,
+}).flatMap((file) =>
   [...readFileSync(root + file, 'utf8').matchAll(/https:\/\/[^\s'"`)>\\]+/g)].map(([address]) => ({ file, address })),
 );
 

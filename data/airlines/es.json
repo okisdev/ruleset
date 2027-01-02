@@ -9,7 +9,7 @@
     ],
     "alliance": "skyteam",
     "hubs": [
-      "MAD"
+      "es-adolfo-suarez-madrid-barajas-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -98,7 +98,7 @@
     ],
     "alliance": "oneworld",
     "hubs": [
-      "MAD"
+      "es-adolfo-suarez-madrid-barajas-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -122,7 +122,7 @@
       "IBS"
     ],
     "hubs": [
-      "MAD"
+      "es-adolfo-suarez-madrid-barajas-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",

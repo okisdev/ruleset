@@ -1,14 +1,14 @@
 {
-  "BFQ": {"icao":"MPPI","type":"small","name":"Bahia Piña Airport","zh":"皮尼亚港机场","zhHant":"皮尼亞港機場","city":"pa-puerto-pina","timezone":"America/Panama","position":[-78.1799,7.5874]},
-  "BLB": {"icao":"MPPA","type":"medium","name":"Panamá Pacífico International Airport","zh":"巴拿马太平洋国际机场","zhHant":"巴拿馬太平洋國際機場","city":"pa-panama-city","timezone":"America/Panama","position":[-79.5996,8.9148]},
-  "BOC": {"icao":"MPBO","type":"medium","name":"Bocas del Toro \"Isla Colón\" International Airport","zh":"博卡斯德尔托罗-科隆岛国际机场","zhHant":"博卡斯德爾托羅-科隆島國際機場","city":"pa-bocas-del-toro","timezone":"America/Panama","position":[-82.2508,9.3409]},
-  "CHX": {"icao":"MPCH","type":"medium","name":"Changuinola Captain Manuel Niño International Airport","zh":"钱吉诺拉机场","zhHant":"錢吉諾拉機場","city":"pa-changuinola","timezone":"America/Panama","position":[-82.5151,9.459]},
-  "CTD": {"icao":"MPCE","type":"medium","name":"Alonso Valderrama Airport","zh":"奇特雷机场","zhHant":"奇特雷機場","city":"pa-chitre","timezone":"America/Panama","position":[-80.4098,7.9878]},
-  "DAV": {"icao":"MPDA","type":"medium","name":"Enrique Malek International Airport","zh":"戴维机场","zhHant":"戴維機場","city":"pa-david","timezone":"America/Panama","position":[-82.4364,8.389]},
-  "ONX": {"icao":"MPEJ","type":"medium","name":"Enrique Adolfo Jimenez Airport","zh":"科隆机场","zhHant":"科隆機場","city":"pa-colon","timezone":"America/Panama","position":[-79.8674,9.3566]},
-  "OTD": {"icao":"MPRA","type":"small","name":"Raul Arias Espinoza Airport","zh":"孔塔多拉岛机场","zhHant":"孔塔多拉島機場","city":"pa-contadora-island","timezone":"America/Panama","position":[-79.0347,8.6288]},
-  "PAC": {"icao":"MPMG","type":"medium","name":"Marcos A. Gelabert International Airport","zh":"阿尔布鲁克国际机场","zhHant":"阿爾布魯克國際機場","city":"pa-panama-city","timezone":"America/Panama","position":[-79.5556,8.9733]},
-  "PDM": {"icao":"MPPD","type":"small","name":"Capt. J. Montenegro Airport","zh":"佩达西机场","zhHant":"佩達西機場","city":"pa-pedasi","timezone":"America/Panama","position":[-80.0433,7.5348]},
-  "PTY": {"icao":"MPTO","type":"hub","name":"Tocumen International Airport","zh":"托库门国际机场","zhHant":"托庫門國際機場","city":"pa-panama-city","timezone":"America/Panama","position":[-79.3835,9.0714]},
-  "RIH": {"icao":"MPSM","type":"small","name":"Scarlett Martinez International Airport","zh":"里奥阿托机场","zhHant":"里奧阿托機場","city":"pa-rio-hato","timezone":"America/Panama","position":[-80.1279,8.3759]}
+  "alonso-valderrama-airport": {"iata":"CTD","icao":"MPCE","type":"medium","name":"Alonso Valderrama Airport","zh":"奇特雷机场","zhHant":"奇特雷機場","city":"pa-chitre","timezone":"America/Panama","position":[-80.4098,7.9878]},
+  "bahia-pina-airport": {"iata":"BFQ","icao":"MPPI","type":"small","name":"Bahia Piña Airport","zh":"皮尼亚港机场","zhHant":"皮尼亞港機場","city":"pa-puerto-pina","timezone":"America/Panama","position":[-78.1799,7.5874]},
+  "bocas-del-toro-isla-colon-international-airport": {"iata":"BOC","icao":"MPBO","type":"medium","name":"Bocas del Toro \"Isla Colón\" International Airport","zh":"博卡斯德尔托罗-科隆岛国际机场","zhHant":"博卡斯德爾托羅-科隆島國際機場","city":"pa-bocas-del-toro","timezone":"America/Panama","position":[-82.2508,9.3409]},
+  "capt-j-montenegro-airport": {"iata":"PDM","icao":"MPPD","type":"small","name":"Capt. J. Montenegro Airport","zh":"佩达西机场","zhHant":"佩達西機場","city":"pa-pedasi","timezone":"America/Panama","position":[-80.0433,7.5348]},
+  "changuinola-captain-manuel-nino-international-airport": {"iata":"CHX","icao":"MPCH","type":"medium","name":"Changuinola Captain Manuel Niño International Airport","zh":"钱吉诺拉机场","zhHant":"錢吉諾拉機場","city":"pa-changuinola","timezone":"America/Panama","position":[-82.5151,9.459]},
+  "enrique-adolfo-jimenez-airport": {"iata":"ONX","icao":"MPEJ","type":"medium","name":"Enrique Adolfo Jimenez Airport","zh":"科隆机场","zhHant":"科隆機場","city":"pa-colon","timezone":"America/Panama","position":[-79.8674,9.3566]},
+  "enrique-malek-international-airport": {"iata":"DAV","icao":"MPDA","type":"medium","name":"Enrique Malek International Airport","zh":"戴维机场","zhHant":"戴維機場","city":"pa-david","timezone":"America/Panama","position":[-82.4364,8.389]},
+  "marcos-a-gelabert-international-airport": {"iata":"PAC","icao":"MPMG","type":"medium","name":"Marcos A. Gelabert International Airport","zh":"阿尔布鲁克国际机场","zhHant":"阿爾布魯克國際機場","city":"pa-panama-city","timezone":"America/Panama","position":[-79.5556,8.9733]},
+  "panama-pacifico-international-airport": {"iata":"BLB","icao":"MPPA","type":"medium","name":"Panamá Pacífico International Airport","zh":"巴拿马太平洋国际机场","zhHant":"巴拿馬太平洋國際機場","city":"pa-panama-city","timezone":"America/Panama","position":[-79.5996,8.9148]},
+  "raul-arias-espinoza-airport": {"iata":"OTD","icao":"MPRA","type":"small","name":"Raul Arias Espinoza Airport","zh":"孔塔多拉岛机场","zhHant":"孔塔多拉島機場","city":"pa-contadora-island","timezone":"America/Panama","position":[-79.0347,8.6288]},
+  "scarlett-martinez-international-airport": {"iata":"RIH","icao":"MPSM","type":"small","name":"Scarlett Martinez International Airport","zh":"里奥阿托机场","zhHant":"里奧阿托機場","city":"pa-rio-hato","timezone":"America/Panama","position":[-80.1279,8.3759]},
+  "tocumen-international-airport": {"iata":"PTY","icao":"MPTO","type":"hub","name":"Tocumen International Airport","zh":"托库门国际机场","zhHant":"托庫門國際機場","city":"pa-panama-city","timezone":"America/Panama","position":[-79.3835,9.0714]}
 }

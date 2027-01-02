@@ -1,5 +1,5 @@
 {
-  "ROP": {"icao":"PGRO","type":"large","name":"Rota International Airport","zh":"罗塔国际机场","zhHant":"羅塔國際機場","city":"mp-rota","timezone":"Pacific/Saipan","position":[145.2411,14.1733]},
-  "SPN": {"icao":"PGSN","type":"medium","name":"Saipan International Airport","zh":"塞班国际机场","zhHant":"塞班國際機場","city":"mp-saipan","timezone":"Pacific/Saipan","position":[145.7288,15.1194]},
-  "TIQ": {"icao":"PGWT","type":"medium","name":"Tinian International Airport","zh":"天宁机场","zhHant":"天寧機場","city":"mp-tinian","timezone":"Pacific/Saipan","position":[145.6194,14.9992]}
+  "rota-international-airport": {"iata":"ROP","icao":"PGRO","type":"large","name":"Rota International Airport","zh":"罗塔国际机场","zhHant":"羅塔國際機場","city":"mp-rota","timezone":"Pacific/Saipan","position":[145.2411,14.1733]},
+  "saipan-international-airport": {"iata":"SPN","icao":"PGSN","type":"medium","name":"Saipan International Airport","zh":"塞班国际机场","zhHant":"塞班國際機場","city":"mp-saipan","timezone":"Pacific/Saipan","position":[145.7288,15.1194]},
+  "tinian-international-airport": {"iata":"TIQ","icao":"PGWT","type":"medium","name":"Tinian International Airport","zh":"天宁机场","zhHant":"天寧機場","city":"mp-tinian","timezone":"Pacific/Saipan","position":[145.6194,14.9992]}
 }

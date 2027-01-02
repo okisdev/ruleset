@@ -40,7 +40,7 @@
     ],
     "alliance": "star",
     "hubs": [
-      "PEK"
+      "cn-beijing-capital-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -213,8 +213,8 @@
     ],
     "alliance": "skyteam",
     "hubs": [
-      "PVG",
-      "SHA"
+      "cn-shanghai-pudong-international-airport",
+      "cn-shanghai-hongqiao-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -317,7 +317,7 @@
       "878"
     ],
     "hubs": [
-      "CKG"
+      "cn-chongqing-jiangbei-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -448,8 +448,8 @@
       "880"
     ],
     "hubs": [
-      "HAK",
-      "PEK"
+      "cn-haikou-meilan-international-airport",
+      "cn-beijing-capital-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -574,7 +574,7 @@
       "891"
     ],
     "hubs": [
-      "HGH"
+      "cn-hangzhou-xiaoshan-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -646,7 +646,7 @@
       "912"
     ],
     "hubs": [
-      "TAO"
+      "cn-qingdao-jiaodong-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -702,9 +702,9 @@
       "324"
     ],
     "hubs": [
-      "TNA",
-      "TAO",
-      "YNT"
+      "cn-jinan-yaoqiang-international-airport",
+      "cn-qingdao-jiaodong-international-airport",
+      "cn-yantai-penglai-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -743,8 +743,8 @@
     ],
     "alliance": "star",
     "hubs": [
-      "SZX",
-      "CAN"
+      "cn-shenzhen-baoan-international-airport",
+      "cn-guangzhou-baiyun-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -803,8 +803,8 @@
       "871"
     ],
     "hubs": [
-      "SZX",
-      "NKG"
+      "cn-shenzhen-baoan-international-airport",
+      "cn-nanjing-lukou-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -907,9 +907,9 @@
     ],
     "alliance": "skyteam",
     "hubs": [
-      "XMN",
-      "FOC",
-      "HGH"
+      "cn-xiamen-gaoqi-international-airport",
+      "cn-fuzhou-changle-international-airport",
+      "cn-hangzhou-xiaoshan-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",

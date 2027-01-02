@@ -67,7 +67,7 @@ The choice of networks draws on the per network user estimates of APNIC Labs.
 - `callsigns` maps an ICAO code to its spoken designator when known.
 - `dot` lists the five digit airline identifiers of the US Department of Transportation. A reporting carrier can use a different code from the one printed on tickets.
 - `prefixes` lists the first three digits of passenger ticket numbers issued by the airline. Keep leading zeroes. An issuer need not fly any particular leg of the trip.
-- `hubs` lists verified hub airports by IATA code. `alliance` is `oneworld`, `skyteam` or `star`. A missing field means no information.
+- `hubs` lists verified hub airports by their `id`. `alliance` is `oneworld`, `skyteam` or `star`. A missing field means no information.
 - `cargo` is `true` for an airline that carries no passengers.
 - `sources` and `checked` state where the codes were read and when.
 
@@ -75,7 +75,7 @@ An ICAO code leads to one `id`. IATA lets two airlines share a code when their r
 
 ## Code history
 
-Both airline and airport files carry `codeHistory` and `codeConflicts` beside their current entries. A history row gives the `kind` (`iata` or `icao`), `code`, `region`, `id`, `sources` and `checked` date. An airport ID points to its current IATA code. An airline ID points to a brand, including a former airline whose brand remains. A holder outside the directory has a null ID and a name.
+Both airline and airport files carry `codeHistory` and `codeConflicts` beside their current entries. A history row gives the `kind` (`iata` or `icao`), `code`, `region`, `id`, `sources` and `checked` date. An airport ID points to an entry in `airports`, closed ones included. An airline ID points to a brand, including a former airline whose brand remains. An airline outside the directory has a null ID and a name.
 
 Check a dated record against the inclusive local dates `start` and `end`. An absent boundary is unknown. Two assignments can meet on the day of a handover. A conflict lists the kind and code when there are multiple holders across time or in the current directory. Keep multiple candidates when a date cannot resolve the holder. Never attach an old airport to its replacement merely because the code is the same.
 
@@ -126,16 +126,18 @@ A weekly row groups one airline and region, direction and Monday `start`. It giv
 - `terminals` gives usual check-in locations, a terminal map, station IDs and directed transfers. Follow `stationVia` when the station serves the terminal through another building. The small `stations` list names these stations. Walking and transfer minutes exclude time at counters and border checks. Confirm the operating flight before travelling.
 - `facilities` lists passenger services, access sides and locations. Check `eligibility` for admission rules and `hours` for opening times and temporary closures. Both links must appear in `sources`.
 - `services` uses the airline brand ID. The optional links in `links` lead to the airline. `apps` holds Apple app IDs and Android package names. Airlines can share a `loyalty` program ID.
-- `connections` lists railway, metro and ferry stops in order. Use a station ID to open its regional station file or look up its longitude and latitude in `stopPositions`. Draw a schematic only between consecutive stops with known positions. Obtain track geometry separately. A port ID is shared across water routes. An airport can require one change. Follow `interchange` at a stop to another connection ID. Respect suspended and transit only services. A partial line omits some stops, and a conditional stop has limited service.
-- Where published, `trains.forward` follows stop order and `back` runs in reverse. Weekdays are numbered from Monday (1) to Sunday (7), daily when absent. Check public holiday service with the operator. A timetable's effective date and a record's verification date refer to different events.
+
+Stations, lines and ferries of an airport are in the [transport networks](transport.md). A place that serves an airport on foot names it in `airport` and its terminals in `terminals`.
 
 ## Airports
 
-`catalog/airports.json` lists under `airports` the airports with scheduled flights that have an IATA code, one entry each.
+`catalog/airports.json` lists under `airports` the airports with scheduled flights, one entry each, and those that are planned, under construction or closed.
 
+- `id` is the territory and the English name, `hk-hong-kong-international-airport`. It belongs to one airport, while a code can move to the next one.
+- `status` is `planned`, `construction` or `closed`. It is absent while the airport has scheduled flights.
 - The optional `metro` code joins the airport to the `metros` list of city codes, selected airport members, sources and verification dates. These groups help find nearby alternatives. Check interchangeability with the airline.
 - `timezone` is the IANA zone of the airport. Use this field for the local clock and keep the airport file’s attribution notice.
-- `iata` is the code of three letters on a ticket, `HKG`. It is unique in the file.
+- `iata` is the code of three letters on a ticket, `HKG`. It is unique in the file, and absent before an airport has one and after another airport took it over.
 - `icao` is the code of four characters that pilots and flight trackers use, `VHHH`. It is absent when the airport has none.
 - `region` is the lowercase code of the territory it stands in.
 - `type` is `hub`, `large`, `medium`, `small`, `heliport` or `seaplane`. A hub has had more than ten million passengers in a year.
@@ -143,7 +145,7 @@ A weekly row groups one airline and region, direction and Monday `start`. It giv
 - `position` is a longitude and a latitude.
 - `brand` is the `id` of the operator in the brand directory, when it has an entry there.
 
-An airport that has closed for a while, such as those of Ukraine, stays in the file. A listed airport is no promise that flights run today.
+An airport without flights for a while, such as those of Ukraine, keeps its entry without a `status`. One that lost them for good is `closed`. A listed airport is no promise that flights run today.
 
 The positions and codes start from OurAirports and the Chinese names from Wikidata, both free of copyright. An IATA code is listed when tickets use it.
 

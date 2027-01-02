@@ -8,32 +8,33 @@ export interface Route {
   kind?: string;
   type?: string;
   id?: string;
-  /** The IATA code of an airport. */
+  /** The ID of an airport. */
   airport?: string;
   model?: string;
   airframe?: string;
-  connection?: string;
   leg?: string;
   flight?: string;
-  transit?: string;
+  /** An open network of `catalog/transport/`. The parts up to `day` are only about it. */
+  network?: string;
   stop?: string;
+  /** Where the trip from the open stop goes. */
+  to?: string;
+  /** The brand that runs its lines. */
+  operator?: string;
+  line?: string;
   pattern?: string;
-  at?: string;
+  /** The key or the number of a trip, which the files of the open stop hold. */
+  trip?: string;
+  /** Lines to compare on the map. */
+  lines?: string;
+  /** A mode, or what the map and the list show instead of the lines. */
   layer?: string;
   sort?: string;
-  exit?: string;
-  rail?: string;
-  operator?: string;
-  hub?: string;
-  train?: string;
-  line?: string;
-  lines?: string;
-  from?: string;
-  to?: string;
-  tier?: string;
+  /** Which of the ways to go there. */
   run?: string;
-  facility?: string;
-
+  exit?: string;
+  spot?: string;
+  at?: string;
   day?: string;
   /** The ID of a city. */
   city?: string;
@@ -66,28 +67,22 @@ const PARTS = [
   'airport',
   'model',
   'airframe',
-  'connection',
   'leg',
   'flight',
-  'transit',
+  'network',
   'stop',
+  'to',
+  'operator',
+  'line',
   'pattern',
-  'at',
+  'trip',
+  'lines',
   'layer',
   'sort',
-  'exit',
-  'rail',
-  'operator',
-  'hub',
-  'train',
-  'line',
-  'lines',
-  'from',
-  'to',
-  'tier',
   'run',
-  'facility',
-
+  'exit',
+  'spot',
+  'at',
   'day',
   'city',
   'station',
@@ -128,6 +123,8 @@ export function routeNow(): Route {
   const values = new URLSearchParams(location.search);
   return Object.fromEntries(PARTS.flatMap((part) => (values.get(part) ? [[part, values.get(part)!]] : [])));
 }
+/** Another view of the open network at the same time. */
+export const within = ({ network, day, at }: Route, part: Route = {}): Route => ({ network, day, at, ...part });
 export const markNow = () => (history.state ?? {}) as Mark;
 
 export function push(route: Route, mark: Mark = {}) {

@@ -1,4 +1,4 @@
 {
-  "ACI": {"icao":"EGJA","type":"medium","name":"Alderney Airport","zh":"奥尔德尼机场","zhHant":"奧爾德尼機場","city":"gg-alderney","timezone":"Europe/Guernsey","position":[-2.2147,49.7061]},
-  "GCI": {"icao":"EGJB","type":"medium","name":"Guernsey Airport","zh":"根西机场","zhHant":"根西機場","city":"gg-guernsey","timezone":"Europe/Guernsey","position":[-2.602,49.435]}
+  "alderney-airport": {"iata":"ACI","icao":"EGJA","type":"medium","name":"Alderney Airport","zh":"奥尔德尼机场","zhHant":"奧爾德尼機場","city":"gg-alderney","timezone":"Europe/Guernsey","position":[-2.2147,49.7061]},
+  "guernsey-airport": {"iata":"GCI","icao":"EGJB","type":"medium","name":"Guernsey Airport","zh":"根西机场","zhHant":"根西機場","city":"gg-guernsey","timezone":"Europe/Guernsey","position":[-2.602,49.435]}
 }

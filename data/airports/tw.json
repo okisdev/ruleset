@@ -1,15 +1,15 @@
 {
-  "CYI": {"icao":"RCKU","type":"medium","name":"Chiayi Airport","zh":"嘉义机场","zhHant":"嘉義機場","city":"tw-chiayi","timezone":"Asia/Taipei","position":[120.3905,23.4626]},
-  "HUN": {"icao":"RCYU","type":"large","name":"Hualien Chiashan Airport","zh":"花莲机场","zhHant":"花蓮機場","city":"tw-hualien","timezone":"Asia/Taipei","position":[121.618,24.0232]},
-  "KHH": {"icao":"RCKH","type":"hub","name":"Kaohsiung International Airport","zh":"高雄国际机场","zhHant":"高雄國際機場","city":"tw-kaohsiung","timezone":"Asia/Taipei","position":[120.35,22.5771]},
-  "KNH": {"icao":"RCBS","type":"medium","name":"Kinmen Airport","zh":"金门机场","zhHant":"金門機場","city":"tw-kinmen","timezone":"Asia/Taipei","position":[118.359,24.4279]},
-  "KYD": {"icao":"RCLY","type":"medium","name":"Lanyu Airport","zh":"兰屿机场","zhHant":"蘭嶼機場","city":"tw-orchid-island","timezone":"Asia/Taipei","position":[121.535,22.027]},
-  "LZN": {"icao":"RCFG","type":"medium","name":"Matsu Nangan Airport","zh":"马祖南竿机场","zhHant":"馬祖南竿機場","city":"tw-matsu","timezone":"Asia/Taipei","position":[119.9584,26.1597]},
-  "MFK": {"icao":"RCMT","type":"medium","name":"Matsu Beigan Airport","zh":"马祖北竿机场","zhHant":"馬祖北竿機場","city":"tw-matsu","timezone":"Asia/Taipei","position":[120.0027,26.2241]},
-  "MZG": {"icao":"RCQC","type":"large","name":"Penghu Magong Airport","zh":"澎湖机场","zhHant":"澎湖機場","city":{"name":"Penghu","zh":"澎湖","zhHant":"澎湖"},"timezone":"Asia/Taipei","position":[119.628,23.5687]},
-  "RMQ": {"icao":"RCMQ","type":"large","name":"Taichung International Airport","zh":"台中国际机场","zhHant":"台中國際機場","city":"tw-taichung","timezone":"Asia/Taipei","position":[120.621,24.2647]},
-  "TNN": {"icao":"RCNN","type":"large","name":"Tainan International Airport","zh":"台南机场","zhHant":"台南機場","city":"tw-tainan","timezone":"Asia/Taipei","position":[120.206,22.9504]},
-  "TPE": {"icao":"RCTP","type":"hub","name":"Taiwan Taoyuan International Airport","zh":"台湾桃园国际机场","zhHant":"台灣桃園國際機場","city":"tw-taipei","timezone":"Asia/Taipei","position":[121.233,25.0777],"brand":"taoyuan-airport"},
-  "TSA": {"icao":"RCSS","type":"hub","name":"Taipei Songshan International Airport","zh":"台北松山机场","zhHant":"台北松山機場","city":"tw-taipei","timezone":"Asia/Taipei","position":[121.5528,25.0672]},
-  "TTT": {"icao":"RCFN","type":"medium","name":"Taitung Airport","zh":"台东机场","zhHant":"台東機場","city":"tw-taitung","timezone":"Asia/Taipei","position":[121.1018,22.7549]}
+  "chiayi-airport": {"iata":"CYI","icao":"RCKU","type":"medium","name":"Chiayi Airport","zh":"嘉义机场","zhHant":"嘉義機場","city":"tw-chiayi","timezone":"Asia/Taipei","position":[120.3905,23.4626]},
+  "hualien-chiashan-airport": {"iata":"HUN","icao":"RCYU","type":"large","name":"Hualien Chiashan Airport","zh":"花莲机场","zhHant":"花蓮機場","city":"tw-hualien","timezone":"Asia/Taipei","position":[121.618,24.0232]},
+  "kaohsiung-international-airport": {"iata":"KHH","icao":"RCKH","type":"hub","name":"Kaohsiung International Airport","zh":"高雄国际机场","zhHant":"高雄國際機場","city":"tw-kaohsiung","timezone":"Asia/Taipei","position":[120.35,22.5771]},
+  "kinmen-airport": {"iata":"KNH","icao":"RCBS","type":"medium","name":"Kinmen Airport","zh":"金门机场","zhHant":"金門機場","city":"tw-kinmen","timezone":"Asia/Taipei","position":[118.359,24.4279]},
+  "lanyu-airport": {"iata":"KYD","icao":"RCLY","type":"medium","name":"Lanyu Airport","zh":"兰屿机场","zhHant":"蘭嶼機場","city":"tw-orchid-island","timezone":"Asia/Taipei","position":[121.535,22.027]},
+  "matsu-beigan-airport": {"iata":"MFK","icao":"RCMT","type":"medium","name":"Matsu Beigan Airport","zh":"马祖北竿机场","zhHant":"馬祖北竿機場","city":"tw-matsu","timezone":"Asia/Taipei","position":[120.0027,26.2241]},
+  "matsu-nangan-airport": {"iata":"LZN","icao":"RCFG","type":"medium","name":"Matsu Nangan Airport","zh":"马祖南竿机场","zhHant":"馬祖南竿機場","city":"tw-matsu","timezone":"Asia/Taipei","position":[119.9584,26.1597]},
+  "penghu-magong-airport": {"iata":"MZG","icao":"RCQC","type":"large","name":"Penghu Magong Airport","zh":"澎湖机场","zhHant":"澎湖機場","city":{"name":"Penghu","zh":"澎湖","zhHant":"澎湖"},"timezone":"Asia/Taipei","position":[119.628,23.5687]},
+  "taichung-international-airport": {"iata":"RMQ","icao":"RCMQ","type":"large","name":"Taichung International Airport","zh":"台中国际机场","zhHant":"台中國際機場","city":"tw-taichung","timezone":"Asia/Taipei","position":[120.621,24.2647]},
+  "tainan-international-airport": {"iata":"TNN","icao":"RCNN","type":"large","name":"Tainan International Airport","zh":"台南机场","zhHant":"台南機場","city":"tw-tainan","timezone":"Asia/Taipei","position":[120.206,22.9504]},
+  "taipei-songshan-international-airport": {"iata":"TSA","icao":"RCSS","type":"hub","name":"Taipei Songshan International Airport","zh":"台北松山机场","zhHant":"台北松山機場","city":"tw-taipei","timezone":"Asia/Taipei","position":[121.5528,25.0672]},
+  "taitung-airport": {"iata":"TTT","icao":"RCFN","type":"medium","name":"Taitung Airport","zh":"台东机场","zhHant":"台東機場","city":"tw-taitung","timezone":"Asia/Taipei","position":[121.1018,22.7549]},
+  "taiwan-taoyuan-international-airport": {"iata":"TPE","icao":"RCTP","type":"hub","name":"Taiwan Taoyuan International Airport","zh":"台湾桃园国际机场","zhHant":"台灣桃園國際機場","city":"tw-taipei","timezone":"Asia/Taipei","position":[121.233,25.0777],"brand":"taoyuan-airport"}
 }

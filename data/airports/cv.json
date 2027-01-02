@@ -1,9 +1,9 @@
 {
-  "BVC": {"icao":"GVBA","type":"large","name":"Aristides Pereira International Airport","zh":"阿里斯蒂德斯·佩雷拉国际机场","zhHant":"博阿維斯塔","city":"cv-boa-vista-island","timezone":"Atlantic/Cape_Verde","position":[-22.8889,16.1365]},
-  "MMO": {"icao":"GVMA","type":"medium","name":"Maio Airport","zh":"马尤岛机场","zhHant":"馬尤島機場","city":"cv-maio-island","timezone":"Atlantic/Cape_Verde","position":[-23.2137,15.1559]},
-  "RAI": {"icao":"GVNP","type":"large","name":"Nelson Mandela International Airport","zh":"纳尔逊·曼德拉国际机场","zhHant":"納爾遜·曼德拉國際機場","city":"cv-praia","timezone":"Atlantic/Cape_Verde","position":[-23.4847,14.9411]},
-  "SFL": {"icao":"GVSF","type":"small","name":"São Filipe Airport","zh":"圣菲利佩机场","zhHant":"聖菲利佩機場","city":"cv-sao-filipe","timezone":"Atlantic/Cape_Verde","position":[-24.48,14.885]},
-  "SID": {"icao":"GVAC","type":"large","name":"Amílcar Cabral International Airport","zh":"阿米尔卡·加布拉尔国际机场","zhHant":"阿米爾卡·加布拉爾國際機場","city":"cv-sal","timezone":"Atlantic/Cape_Verde","position":[-22.9494,16.7414]},
-  "SNE": {"icao":"GVSN","type":"medium","name":"Preguiça Airport","zh":"圣尼古劳岛机场","zhHant":"聖尼古勞島機場","city":{"name":"Sao Nicolau Island","zh":"圣尼古劳岛","zhHant":"聖尼古勞島"},"timezone":"Atlantic/Cape_Verde","position":[-24.2841,16.5889]},
-  "VXE": {"icao":"GVSV","type":"large","name":"Cesaria Evora International Airport","zh":"塞萨里娅·埃沃拉国际机场","zhHant":"塞薩里婭·埃沃拉國際機場","city":{"name":"Sao Vicente Island","zh":"圣维森特岛","zhHant":"聖維森特島"},"timezone":"Atlantic/Cape_Verde","position":[-25.0553,16.8334]}
+  "amilcar-cabral-international-airport": {"iata":"SID","icao":"GVAC","type":"large","name":"Amílcar Cabral International Airport","zh":"阿米尔卡·加布拉尔国际机场","zhHant":"阿米爾卡·加布拉爾國際機場","city":"cv-sal","timezone":"Atlantic/Cape_Verde","position":[-22.9494,16.7414]},
+  "aristides-pereira-international-airport": {"iata":"BVC","icao":"GVBA","type":"large","name":"Aristides Pereira International Airport","zh":"阿里斯蒂德斯·佩雷拉国际机场","zhHant":"博阿維斯塔","city":"cv-boa-vista-island","timezone":"Atlantic/Cape_Verde","position":[-22.8889,16.1365]},
+  "cesaria-evora-international-airport": {"iata":"VXE","icao":"GVSV","type":"large","name":"Cesaria Evora International Airport","zh":"塞萨里娅·埃沃拉国际机场","zhHant":"塞薩里婭·埃沃拉國際機場","city":{"name":"Sao Vicente Island","zh":"圣维森特岛","zhHant":"聖維森特島"},"timezone":"Atlantic/Cape_Verde","position":[-25.0553,16.8334]},
+  "maio-airport": {"iata":"MMO","icao":"GVMA","type":"medium","name":"Maio Airport","zh":"马尤岛机场","zhHant":"馬尤島機場","city":"cv-maio-island","timezone":"Atlantic/Cape_Verde","position":[-23.2137,15.1559]},
+  "nelson-mandela-international-airport": {"iata":"RAI","icao":"GVNP","type":"large","name":"Nelson Mandela International Airport","zh":"纳尔逊·曼德拉国际机场","zhHant":"納爾遜·曼德拉國際機場","city":"cv-praia","timezone":"Atlantic/Cape_Verde","position":[-23.4847,14.9411]},
+  "preguica-airport": {"iata":"SNE","icao":"GVSN","type":"medium","name":"Preguiça Airport","zh":"圣尼古劳岛机场","zhHant":"聖尼古勞島機場","city":{"name":"Sao Nicolau Island","zh":"圣尼古劳岛","zhHant":"聖尼古勞島"},"timezone":"Atlantic/Cape_Verde","position":[-24.2841,16.5889]},
+  "sao-filipe-airport": {"iata":"SFL","icao":"GVSF","type":"small","name":"São Filipe Airport","zh":"圣菲利佩机场","zhHant":"聖菲利佩機場","city":"cv-sao-filipe","timezone":"Atlantic/Cape_Verde","position":[-24.48,14.885]}
 }

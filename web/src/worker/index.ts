@@ -1,10 +1,11 @@
 import type { InferEnv } from 'cf/config';
 import type config from '../../cloudflare.config.ts';
+import networks from '../../../dist/live.json' with { type: 'json' };
 import { handleContacts, isContactsPath } from './carddav.ts';
-import { arrivals } from './arrivals.ts';
 import { iconAsset } from './icons.ts';
 import { LICENSE } from './license.ts';
 import { isWithinLimit } from './limit.ts';
+import { handleLive, isLivePath } from './live.ts';
 import { handleLookup, isLookupPath } from './lookup.ts';
 import { SECURITY_PATH, securityText } from './security.ts';
 import { handleTile } from './tiles.ts';
@@ -33,6 +34,9 @@ function contentType(path: string): string {
   return 'application/octet-stream';
 }
 
+/** What is wrong in a network, as a deployment last saw it. It is too old to show after some minutes. */
+const observed = /^catalog\/transport\/[^/]+\/status\.json$/;
+
 const MESSAGES = { 404: 'Not found', 405: 'Method not allowed', 429: 'Too many requests' };
 
 function errorResponse(method: string, status: keyof typeof MESSAGES): Response {
@@ -49,13 +53,13 @@ async function answer(request: Request, env: Env, context: ExecutionContext): Pr
   const { method } = request;
   const { pathname } = new URL(request.url);
   const contacts = isContactsPath(request.url);
-  const board = pathname.startsWith('/transit/');
-  if ((contacts || board || isLookupPath(pathname)) && !(await isWithinLimit(request, env.LIMITER)))
+  const live = isLivePath(pathname);
+  if ((contacts || live || isLookupPath(pathname)) && !(await isWithinLimit(request, env.LIMITER)))
     return errorResponse(method, 429);
   if (contacts) return handleContacts(request, env.ASSETS);
   if (method !== 'GET' && method !== 'HEAD') return errorResponse(method, 405);
 
-  if (board) return arrivals(request, context);
+  if (live) return handleLive(request, networks, context);
   if (pathname.startsWith('/tiles/')) return handleTile(request, env.GROUND, context, env.ASSETS);
   if (isLookupPath(pathname)) return handleLookup(request, env.ASSETS);
   if (pathname === SECURITY_PATH)
@@ -90,7 +94,7 @@ async function answer(request: Request, env: Env, context: ExecutionContext): Pr
   response.headers.set('Access-Control-Allow-Origin', '*');
   response.headers.set(
     'Cache-Control',
-    path === 'catalog/transit/sg/status.json' ? 'no-store' : icon ? 'public, max-age=86400' : 'public, max-age=300',
+    observed.test(path) ? 'no-store' : icon ? 'public, max-age=86400' : 'public, max-age=300',
   );
   response.headers.set('Content-Type', contentType(path));
   response.headers.set('Link', LICENSE);

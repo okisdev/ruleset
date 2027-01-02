@@ -18,8 +18,8 @@
     ],
     "alliance": "star",
     "hubs": [
-      "DEL",
-      "BOM"
+      "in-indira-gandhi-international-airport",
+      "in-chhatrapati-shivaji-maharaj-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",

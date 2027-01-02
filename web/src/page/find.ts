@@ -4,10 +4,9 @@ import type { Hit } from '../search/hit.ts';
 import { createSearch, ranked } from '../search/index.ts';
 import { isAddress, type Live, liveReader } from '../search/live.ts';
 import { institutionsAt, organizationNames, readNumberTable, readTable, stationNames } from '../search/read.ts';
-import { transitHits, transitQuery } from '../search/transit.ts';
-import { railHits, trainPattern } from '../search/rail.ts';
-import { jpQuery, jpRailHits } from '../search/jp-rail.ts';
 import { isQuery } from '../search/text.ts';
+import { numberedIn, tripHits } from '../search/transport.ts';
+import { namesIn } from '../transport/data.ts';
 
 export interface Found {
   /** The text that the hits answer. */
@@ -23,12 +22,7 @@ export interface Found {
 const NONE: Hit[] = [];
 
 /** Answers the text as it is typed. What needs a file joins the rest when it arrives, and until then the last answer stays. */
-export function useFound(
-  directory: Directory | undefined,
-  query: string,
-  localTransit?: 'sg' | 'hk',
-  localJpRail?: boolean,
-): Found | undefined {
+export function useFound(directory: Directory | undefined, query: string, network?: string): Found | undefined {
   const text = useDeferredValue(query);
   const search = useMemo(() => directory && createSearch(directory), [directory]);
   const read = useMemo(
@@ -40,13 +34,11 @@ export function useFound(
         institutionsAt,
         organizationNames,
         stationNames,
-        railHits,
-        localTransit: localTransit === 'hk',
-        transitHits: (text) => transitHits(text, localTransit),
-        localJpRail,
-        jpRailHits,
+        transportNames: namesIn,
+        tripHits,
+        network,
       }),
-    [directory, localTransit, localJpRail],
+    [directory, network],
   );
   const known = useMemo(() => (search && isQuery(text) ? search(text) : NONE), [search, text]);
   const ask = useMemo(() => (isQuery(text) ? read?.(text) : undefined), [read, text]);
@@ -65,7 +57,8 @@ export function useFound(
   const settled = !ask || answer?.ask === ask;
   /* An address reads as a name too, `99.9` as one with 99 in it, so nothing stands in for the answer of its file. */
   const address = Boolean(ask) && isAddress(text);
-  const train = !settled && (trainPattern.test(text.trim()) || transitQuery(text) || jpQuery(text));
+  /* So does the number of a train, which the page has to know before it can lead there. */
+  const train = !settled && Boolean(directory && numberedIn(directory.transport, text).length);
   const pending = !settled && (!known.length || address || train);
   /* Until then the answer to an earlier text fills in. */
   const live = ask && (settled || pending) ? answer?.live : undefined;

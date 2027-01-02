@@ -1,3 +1,3 @@
 {
-  "DOH": {"icao":"OTHH","type":"hub","name":"Hamad International Airport","zh":"哈马德国际机场","zhHant":"哈馬德國際機場","city":"qa-doha","timezone":"Asia/Qatar","position":[51.6081,25.2731]}
+  "hamad-international-airport": {"iata":"DOH","icao":"OTHH","type":"hub","name":"Hamad International Airport","zh":"哈马德国际机场","zhHant":"哈馬德國際機場","city":"qa-doha","timezone":"Asia/Qatar","position":[51.6081,25.2731]}
 }

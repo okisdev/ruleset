@@ -1,6 +1,6 @@
 {
-  "DYU": {"icao":"UTDD","type":"large","name":"Dushanbe International Airport","zh":"杜尚别机场","zhHant":"杜尚別機場","city":"tj-dushanbe","timezone":"Asia/Dushanbe","position":[68.823,38.5437]},
-  "KQT": {"icao":"UTDT","type":"large","name":"Bokhtar International Airport","zh":"博赫塔尔国际机场","zhHant":"波赫塔爾國際機場","city":"tj-bokhtar","timezone":"Asia/Dushanbe","position":[68.8645,37.8663]},
-  "LBD": {"icao":"UTDL","type":"large","name":"Khujand International Airport","zh":"苦盏机场","zhHant":"苦盞機場","city":"tj-khujand","timezone":"Asia/Dushanbe","position":[69.6947,40.2154]},
-  "TJU": {"icao":"UTDK","type":"large","name":"Kulob International Airport","zh":"库洛布机场","zhHant":"庫洛布機場","city":"tj-kulob","timezone":"Asia/Dushanbe","position":[69.805,37.9881]}
+  "bokhtar-international-airport": {"iata":"KQT","icao":"UTDT","type":"large","name":"Bokhtar International Airport","zh":"博赫塔尔国际机场","zhHant":"波赫塔爾國際機場","city":"tj-bokhtar","timezone":"Asia/Dushanbe","position":[68.8645,37.8663]},
+  "dushanbe-international-airport": {"iata":"DYU","icao":"UTDD","type":"large","name":"Dushanbe International Airport","zh":"杜尚别机场","zhHant":"杜尚別機場","city":"tj-dushanbe","timezone":"Asia/Dushanbe","position":[68.823,38.5437]},
+  "khujand-international-airport": {"iata":"LBD","icao":"UTDL","type":"large","name":"Khujand International Airport","zh":"苦盏机场","zhHant":"苦盞機場","city":"tj-khujand","timezone":"Asia/Dushanbe","position":[69.6947,40.2154]},
+  "kulob-international-airport": {"iata":"TJU","icao":"UTDK","type":"large","name":"Kulob International Airport","zh":"库洛布机场","zhHant":"庫洛布機場","city":"tj-kulob","timezone":"Asia/Dushanbe","position":[69.805,37.9881]}
 }

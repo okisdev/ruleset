@@ -1,3 +1,3 @@
 {
-  "KWI": {"icao":"OKKK","type":"hub","name":"Kuwait International Airport","zh":"科威特国际机场","zhHant":"科威特國際機場","city":"kw-kuwait-city","timezone":"Asia/Kuwait","position":[47.9698,29.2245]}
+  "kuwait-international-airport": {"iata":"KWI","icao":"OKKK","type":"hub","name":"Kuwait International Airport","zh":"科威特国际机场","zhHant":"科威特國際機場","city":"kw-kuwait-city","timezone":"Asia/Kuwait","position":[47.9698,29.2245]}
 }

@@ -61,7 +61,7 @@ export function checkFeed(feed: FlightFeed, source: string, directory: FlightDir
   if (!isDate(feed.start) || !isDate(feed.end) || feed.start > feed.end) fail(`${where}: invalid coverage`);
   if (!Array.isArray(feed.flights) || !feed.flights.length) return fail(`${where}: no flights`);
   const holders = new Map(directory?.airlines.map((r) => [r.id + ' ' + r.region, r]));
-  const known = new Set(directory?.airports.map((r) => r.iata));
+  const known = new Map(directory?.airports.flatMap(({ id, iata }) => (iata ? [[iata, id] as const] : [])));
   const seen = new Set<string>();
   for (const [i, item] of feed.flights.entries()) {
     const row = where + ' ' + (i + 1);
@@ -99,7 +99,7 @@ export function checkFeed(feed: FlightFeed, source: string, directory: FlightDir
     if (
       periods &&
       ![from, to].every((code) =>
-        permits(periods.airports.codeHistory, code, code, undefined, interval.start, interval.end),
+        permits(periods.airports.codeHistory, code, known.get(code)!, undefined, interval.start, interval.end),
       )
     )
       fail(row + ': airport code outside its assignment');

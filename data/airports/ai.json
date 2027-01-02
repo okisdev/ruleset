@@ -1,3 +1,3 @@
 {
-  "AXA": {"icao":"TQPF","type":"medium","name":"Clayton J. Lloyd International Airport","zh":"瓦利机场","zhHant":"瓦利機場","city":"ai-the-valley","timezone":"America/Anguilla","position":[-63.0538,18.2048]}
+  "clayton-j-lloyd-international-airport": {"iata":"AXA","icao":"TQPF","type":"medium","name":"Clayton J. Lloyd International Airport","zh":"瓦利机场","zhHant":"瓦利機場","city":"ai-the-valley","timezone":"America/Anguilla","position":[-63.0538,18.2048]}
 }

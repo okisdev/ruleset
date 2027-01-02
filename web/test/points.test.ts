@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import type { PageDirectory, Station } from 'atlas-pipeline/formats';
-import { citiesOf, locationsOf, pointKey, pointRoute, type MapPoint } from '../src/page/points.ts';
+import type { Airport, PageDirectory, Station } from 'atlas-pipeline/formats';
+import { airportsOf, citiesOf, locationsOf, pointKey, pointRoute, type MapPoint } from '../src/page/points.ts';
 
 const base: MapPoint = { name: 'Central', id: '42', region: 'hk', type: 'metro', position: [114.16, 22.28] };
 
@@ -39,6 +39,13 @@ test('coincident places with a shared local ID remain individually selectable', 
   ]);
 });
 
+test('a place or a spot of a network opens there, whatever the directory calls it', () => {
+  const network = 'hk-transit';
+  for (const type of ['metro', 'bus', 'railway'] as const)
+    assert.deepEqual(pointRoute({ ...base, type, network }), { network, stop: '42' });
+  assert.deepEqual(pointRoute({ ...base, type: 'spot', network }), { network, spot: '42' });
+});
+
 test('a position known only to the city contributes neither a pin nor a cluster member', () => {
   const hospital: MapPoint = { ...base, type: 'hospital', near: true };
   assert.deepEqual(locationsOf([hospital]), locationsOf([]));
@@ -67,4 +74,25 @@ test('entrances, gates and facilities keep the source reference in a regional ro
   for (const type of ['entrance', 'gate', 'facility'] as const) {
     assert.deepEqual(pointRoute({ ...base, id: 'osm-99', type }), { place: 'hk', access: 'osm-99' });
   }
+});
+
+test('an airport is on the map by its own ID and shows its code, which one without a code does not have', () => {
+  const airport = (id: string, iata?: string) =>
+    ({
+      id,
+      ...(iata ? { iata } : {}),
+      name: id,
+      zh: id,
+      zhHant: id,
+      type: 'large_airport',
+      position: [1, 2],
+    }) as unknown as Airport;
+  const { features } = airportsOf([airport('hk-kai-tak'), airport('sg-changi', 'SIN')]);
+  assert.deepEqual(
+    features.map(({ properties }) => [properties?.code, properties?.iata]),
+    [
+      ['hk-kai-tak', undefined],
+      ['sg-changi', 'SIN'],
+    ],
+  );
 });

@@ -1,8 +1,8 @@
 {
-  "EBB": {"icao":"HUEN","type":"large","name":"Entebbe International Airport","zh":"恩德培国际机场","zhHant":"恩德培國際機場","city":"ug-entebbe","timezone":"Africa/Kampala","position":[32.4435,0.0424]},
-  "KHX": {"type":"medium","name":"Savannah Airstrip","zh":"Savannah Airstrip","zhHant":"Savannah Airstrip","city":"ug-kihihi","timezone":"Africa/Kampala","position":[29.6997,-0.7165]},
-  "KXO": {"icao":"HUKI","type":"small","name":"Kisoro Airport","zh":"基索罗机场","zhHant":"基索羅機場","city":"ug-kisoro","timezone":"Africa/Kampala","position":[29.7197,-1.2837]},
-  "RUA": {"icao":"HUAR","type":"medium","name":"Arua Airport","zh":"阿鲁阿机场","zhHant":"阿魯阿機場","city":"ug-arua","timezone":"Africa/Kampala","position":[30.9117,3.0492]},
-  "SRT": {"icao":"HUSO","type":"medium","name":"Soroti Airport","zh":"索罗提机场","zhHant":"索羅提機場","city":"ug-soroti","timezone":"Africa/Kampala","position":[33.6228,1.7277]},
-  "ULU": {"icao":"HUGU","type":"medium","name":"Gulu Airport","zh":"古卢机场","zhHant":"古盧機場","city":"ug-gulu","timezone":"Africa/Kampala","position":[32.2718,2.8056]}
+  "arua-airport": {"iata":"RUA","icao":"HUAR","type":"medium","name":"Arua Airport","zh":"阿鲁阿机场","zhHant":"阿魯阿機場","city":"ug-arua","timezone":"Africa/Kampala","position":[30.9117,3.0492]},
+  "entebbe-international-airport": {"iata":"EBB","icao":"HUEN","type":"large","name":"Entebbe International Airport","zh":"恩德培国际机场","zhHant":"恩德培國際機場","city":"ug-entebbe","timezone":"Africa/Kampala","position":[32.4435,0.0424]},
+  "gulu-airport": {"iata":"ULU","icao":"HUGU","type":"medium","name":"Gulu Airport","zh":"古卢机场","zhHant":"古盧機場","city":"ug-gulu","timezone":"Africa/Kampala","position":[32.2718,2.8056]},
+  "kisoro-airport": {"iata":"KXO","icao":"HUKI","type":"small","name":"Kisoro Airport","zh":"基索罗机场","zhHant":"基索羅機場","city":"ug-kisoro","timezone":"Africa/Kampala","position":[29.7197,-1.2837]},
+  "savannah-airstrip": {"iata":"KHX","type":"medium","name":"Savannah Airstrip","zh":"Savannah Airstrip","zhHant":"Savannah Airstrip","city":"ug-kihihi","timezone":"Africa/Kampala","position":[29.6997,-0.7165]},
+  "soroti-airport": {"iata":"SRT","icao":"HUSO","type":"medium","name":"Soroti Airport","zh":"索罗提机场","zhHant":"索羅提機場","city":"ug-soroti","timezone":"Africa/Kampala","position":[33.6228,1.7277]}
 }

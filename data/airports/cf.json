@@ -1,3 +1,3 @@
 {
-  "BGF": {"icao":"FEFF","type":"large","name":"Bangui M'Poko International Airport","zh":"班吉-姆波科国际机场","zhHant":"班吉-姆波科國際機場","city":"cf-bangui","timezone":"Africa/Bangui","position":[18.5188,4.3985]}
+  "bangui-mpoko-international-airport": {"iata":"BGF","icao":"FEFF","type":"large","name":"Bangui M'Poko International Airport","zh":"班吉-姆波科国际机场","zhHant":"班吉-姆波科國際機場","city":"cf-bangui","timezone":"Africa/Bangui","position":[18.5188,4.3985]}
 }

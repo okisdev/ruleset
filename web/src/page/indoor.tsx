@@ -1,27 +1,23 @@
 import { indoorPath, type WalkMode } from '../search/indoor.ts';
 import { useState } from 'react';
-import type { StationPlan, IndoorGraph } from 'atlas-pipeline/formats';
-import { catalog } from '../catalog.ts';
-import { useAsked, Waiting } from './address.tsx';
+import type { StationPlan } from 'atlas-pipeline/formats';
+import type { NetworkEntry } from 'atlas-pipeline/transport/model';
+import { graphOf, planOf } from '../transport/data.ts';
+import { Waiting } from './address.tsx';
 import { useWords } from './language.ts';
+import { useLoaded } from './transport/hooks.ts';
 
-async function loadPlan(key: string) {
-  const [base, id] = key.split(':');
-  const path =
-    base === 'jp' ? 'catalog/jp-rail/access/indoor/' + id + '.json' : 'catalog/transit/hk/indoor/' + id + '.json';
-  const plan = await catalog<StationPlan>(location.origin, path);
-  if (plan.station !== id || !plan.floors?.length) throw new Error('Invalid floor plan');
-  return plan;
+interface Inside {
+  network: NetworkEntry;
+  place: string;
+  exit?: string;
 }
-const loadWalk = (key: string) => {
-  const [base, station] = key.split(':');
-  const path =
-    base === 'jp' ? 'catalog/jp-rail/access/walk/' + station + '.json' : 'catalog/transit/hk/walk/' + station + '.json';
-  return catalog<IndoorGraph>(location.origin, path);
-};
 type XY = [number, number];
-function FloorMap({ plan, exit, base = 'hk' }: { plan: StationPlan; exit?: string; base?: 'hk' | 'jp' }) {
-  const { transit: l, field } = useWords();
+const walkModes = { short: 'short', stepFree: 'avoidSteps', outsideGates: 'avoidGates' } as const;
+
+function FloorMap({ network, place, exit, plan }: Inside & { plan: StationPlan }) {
+  const { transport: l, field } = useWords();
+  const source = network.sources.find(({ id }) => id === network.layers.plans);
   const [idx, index] = useState(() => {
     const i = plan.floors.findIndex((f) =>
       exit ? f.facilities.some((a) => a.ref === exit) : /concourse/i.test(f.name),
@@ -30,7 +26,7 @@ function FloorMap({ plan, exit, base = 'hk' }: { plan: StationPlan; exit?: strin
   });
   const current = plan.floors[idx];
   const [walk, setWalk] = useState(false);
-  const graph = useAsked(walk ? base + ':' + plan.station : undefined, loadWalk);
+  const graph = useLoaded(walk ? `${network.id} ${place}` : undefined, () => graphOf(network.id, place));
   const [mode, setMode] = useState<WalkMode>('short');
   const [start, setStart] = useState('');
   const [end, setEnd] = useState('');
@@ -153,7 +149,12 @@ function FloorMap({ plan, exit, base = 'hk' }: { plan: StationPlan; exit?: strin
       </svg>
       <nav className="floor-items">
         {[...groups.entries()].map(([label, items]) => (
-          <button key={label} aria-pressed={item === label} onClick={() => focus(label === item ? undefined : label)}>
+          <button
+            key={label}
+            type="button"
+            aria-pressed={item === label}
+            onClick={() => focus(label === item ? undefined : label)}
+          >
             {label}
             {items.length > 1 ? ' · ' + items.length : ''}
           </button>
@@ -186,9 +187,9 @@ function FloorMap({ plan, exit, base = 'hk' }: { plan: StationPlan; exit?: strin
               </div>
             ))}
             <nav className="rail-actions">
-              {(['short', 'stepFree', 'outsideGates'] as const).map((m) => (
-                <button key={m} aria-pressed={mode === m} onClick={() => setMode(m)}>
-                  {l[m]}
+              {(Object.keys(walkModes) as WalkMode[]).map((m) => (
+                <button key={m} type="button" aria-pressed={mode === m} onClick={() => setMode(m)}>
+                  {l[walkModes[m]]}
                 </button>
               ))}
             </nav>
@@ -197,35 +198,41 @@ function FloorMap({ plan, exit, base = 'hk' }: { plan: StationPlan; exit?: strin
                 {pathInfo.metres} m ·{' '}
                 {pathInfo.steps
                   .filter((s, i, all) => !i || s.kind !== all[i - 1].kind)
-                  .map((s) => l.walkKinds[s.kind])
+                  .map((s) => l.paths[s.kind])
                   .join(' → ')}
               </p>
             ) : (
-              <p>{l.noFoot}</p>
+              <p>{l.noPath}</p>
             )}
-            <p className="rail-note">{l.staticWalk}</p>
+            <p className="rail-note">{l.indoorNote}</p>
           </>
         )}
       </details>
       <small className="credit">
-        {plan.asOf.replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3')} ·{' '}
-        <a href="/latest/NOTICE.txt" target="_blank" rel="noreferrer">
-          {base === 'jp' ? 'OpenStreetMap · ODbL 1.0' : 'Lands Department · CSDI'}
-        </a>
+        {plan.asOf.replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3')}
+        {source && (
+          <>
+            {' · '}
+            <a href={source.url} target="_blank" rel="noopener">
+              {source.name}
+            </a>
+          </>
+        )}
       </small>
     </>
   );
 }
-export function Indoors({ station, exit, base = 'hk' }: { station: string; exit?: string; base?: 'hk' | 'jp' }) {
+/** The floors of a station, which open at once for somebody who asked for one of its exits. */
+export function Indoors({ network, place, exit }: Inside) {
   const [show, set] = useState(!!exit);
-  const { transit: l } = useWords();
-  const plan = useAsked(show ? base + ':' + station : undefined, loadPlan);
+  const { transport: l } = useWords();
+  const plan = useLoaded(show ? `${network.id} ${place}` : undefined, () => planOf(network.id, place));
   return (
     <details open={show} className="transit-details floor" onToggle={(e) => set(e.currentTarget.open)}>
       <summary>{l.indoor}</summary>
       {show &&
         (plan.value ? (
-          <FloorMap key={base + station + exit} plan={plan.value} exit={exit} base={base} />
+          <FloorMap network={network} place={place} exit={exit} plan={plan.value} />
         ) : (
           <Waiting {...plan} />
         ))}

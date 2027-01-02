@@ -1,6 +1,6 @@
 {
-  "CAP": {"icao":"MTCH","type":"large","name":"Cap Haitien International Airport","zh":"海地角国际机场","zhHant":"海地角國際機場","city":"ht-cap-haitien","timezone":"America/Port-au-Prince","position":[-72.2007,19.7255]},
-  "CYA": {"icao":"MTCA","type":"medium","name":"Antoine-Simon International Airport","zh":"安托万-西蒙机场","zhHant":"安托萬-西蒙機場","city":"ht-les-cayes","timezone":"America/Port-au-Prince","position":[-73.7883,18.2711]},
-  "JEE": {"icao":"MTJE","type":"medium","name":"Jérémie Airport","zh":"热雷米机场","zhHant":"熱雷米機場","city":"ht-jeremie","timezone":"America/Port-au-Prince","position":[-74.1703,18.6631]},
-  "PAP": {"icao":"MTPP","type":"large","name":"Toussaint Louverture International Airport","zh":"太子港杜桑·卢维杜尔国际机场","zhHant":"太子港杜桑·盧維杜爾國際機場","city":"ht-port-au-prince","timezone":"America/Port-au-Prince","position":[-72.2926,18.58]}
+  "antoine-simon-international-airport": {"iata":"CYA","icao":"MTCA","type":"medium","name":"Antoine-Simon International Airport","zh":"安托万-西蒙机场","zhHant":"安托萬-西蒙機場","city":"ht-les-cayes","timezone":"America/Port-au-Prince","position":[-73.7883,18.2711]},
+  "cap-haitien-international-airport": {"iata":"CAP","icao":"MTCH","type":"large","name":"Cap Haitien International Airport","zh":"海地角国际机场","zhHant":"海地角國際機場","city":"ht-cap-haitien","timezone":"America/Port-au-Prince","position":[-72.2007,19.7255]},
+  "jeremie-airport": {"iata":"JEE","icao":"MTJE","type":"medium","name":"Jérémie Airport","zh":"热雷米机场","zhHant":"熱雷米機場","city":"ht-jeremie","timezone":"America/Port-au-Prince","position":[-74.1703,18.6631]},
+  "toussaint-louverture-international-airport": {"iata":"PAP","icao":"MTPP","type":"large","name":"Toussaint Louverture International Airport","zh":"太子港杜桑·卢维杜尔国际机场","zhHant":"太子港杜桑·盧維杜爾國際機場","city":"ht-port-au-prince","timezone":"America/Port-au-Prince","position":[-72.2926,18.58]}
 }

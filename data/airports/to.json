@@ -1,7 +1,7 @@
 {
-  "EUA": {"icao":"NFTE","type":"small","name":"Kaufana Airport","zh":"埃瓦机场","zhHant":"埃瓦機場","city":{"name":"Eua","zh":"埃瓦岛","zhHant":"埃瓦島"},"timezone":"Pacific/Tongatapu","position":[-174.958,-21.3783]},
-  "HPA": {"icao":"NFTL","type":"medium","name":"Lifuka Island Airport","zh":"哈派机场","zhHant":"哈派機場","city":"to-haapai","timezone":"Pacific/Tongatapu","position":[-174.341,-19.777]},
-  "NTT": {"icao":"NFTP","type":"small","name":"Kuini Lavenia Airport","zh":"纽阿托普塔普岛机场","zhHant":"紐阿托普塔普島機場","city":"to-niuatoputapu","timezone":"Pacific/Tongatapu","position":[-173.7911,-15.9773]},
-  "TBU": {"icao":"NFTF","type":"large","name":"Fua'amotu International Airport","zh":"努瓜娄发国际机场","zhHant":"努瓜婁發國際機場","city":"to-nukualofa","timezone":"Pacific/Tongatapu","position":[-175.1492,-21.2414]},
-  "VAV": {"icao":"NFTV","type":"large","name":"Vava'u International Airport","zh":"瓦瓦乌机场","zhHant":"瓦瓦烏機場","city":"to-vavau","timezone":"Pacific/Tongatapu","position":[-173.962,-18.5853]}
+  "fuaamotu-international-airport": {"iata":"TBU","icao":"NFTF","type":"large","name":"Fua'amotu International Airport","zh":"努瓜娄发国际机场","zhHant":"努瓜婁發國際機場","city":"to-nukualofa","timezone":"Pacific/Tongatapu","position":[-175.1492,-21.2414]},
+  "kaufana-airport": {"iata":"EUA","icao":"NFTE","type":"small","name":"Kaufana Airport","zh":"埃瓦机场","zhHant":"埃瓦機場","city":{"name":"Eua","zh":"埃瓦岛","zhHant":"埃瓦島"},"timezone":"Pacific/Tongatapu","position":[-174.958,-21.3783]},
+  "kuini-lavenia-airport": {"iata":"NTT","icao":"NFTP","type":"small","name":"Kuini Lavenia Airport","zh":"纽阿托普塔普岛机场","zhHant":"紐阿托普塔普島機場","city":"to-niuatoputapu","timezone":"Pacific/Tongatapu","position":[-173.7911,-15.9773]},
+  "lifuka-island-airport": {"iata":"HPA","icao":"NFTL","type":"medium","name":"Lifuka Island Airport","zh":"哈派机场","zhHant":"哈派機場","city":"to-haapai","timezone":"Pacific/Tongatapu","position":[-174.341,-19.777]},
+  "vavau-international-airport": {"iata":"VAV","icao":"NFTV","type":"large","name":"Vava'u International Airport","zh":"瓦瓦乌机场","zhHant":"瓦瓦烏機場","city":"to-vavau","timezone":"Pacific/Tongatapu","position":[-173.962,-18.5853]}
 }

@@ -19,6 +19,7 @@ import tempfile
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from http.client import HTTPException
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
@@ -70,12 +71,12 @@ def fetch(url: str, limit: int = 8 * 1024 * 1024, retries: int = 4) -> bytes:
             if not raw or len(raw) > limit:
                 raise ValueError(f"Empty or oversized response for {url}")
             return raw
-        except HTTPError as err:
-            if err.code == 429 and attempt + 1 < retries:
-                delay = min(15.0, float(err.headers.get("Retry-After") or (1.5 * (2**attempt))))
-                time.sleep(delay)
-                continue
-            raise
+        except (OSError, HTTPException) as err:
+            code = err.code if isinstance(err, HTTPError) else None
+            if attempt + 1 == retries or not (code is None or code == 429 or code >= 500):
+                raise
+            asked = err.headers.get("Retry-After") if code == 429 else None
+            time.sleep(min(15.0, float(asked or 1.5 * 2**attempt)))
     raise RuntimeError(f"Failed to fetch {url}")
 
 

@@ -1,6 +1,6 @@
 {
-  "KIN": {"icao":"MKJP","type":"large","name":"Norman Manley International Airport","zh":"金斯敦机场","zhHant":"金斯敦機場","city":"jm-kingston","timezone":"America/Jamaica","position":[-76.7875,17.9357]},
-  "KTP": {"icao":"MKTP","type":"medium","name":"Tinson Pen Airport","zh":"Tinson Pen Airport","zhHant":"Tinson Pen Airport","city":"jm-kingston","timezone":"America/Jamaica","position":[-76.8238,17.9886]},
-  "MBJ": {"icao":"MKJS","type":"large","name":"Sangster International Airport","zh":"蒙特哥贝机场","zhHant":"蒙特哥貝機場","city":"jm-montego-bay","timezone":"America/Jamaica","position":[-77.9132,18.5034]},
-  "OCJ": {"icao":"MKBS","type":"medium","name":"Ian Fleming International Airport","zh":"欧丘里欧机场","zhHant":"歐丘里歐機場","city":"jm-ocho-rios","timezone":"America/Jamaica","position":[-76.9698,18.4041]}
+  "ian-fleming-international-airport": {"iata":"OCJ","icao":"MKBS","type":"medium","name":"Ian Fleming International Airport","zh":"欧丘里欧机场","zhHant":"歐丘里歐機場","city":"jm-ocho-rios","timezone":"America/Jamaica","position":[-76.9698,18.4041]},
+  "norman-manley-international-airport": {"iata":"KIN","icao":"MKJP","type":"large","name":"Norman Manley International Airport","zh":"金斯敦机场","zhHant":"金斯敦機場","city":"jm-kingston","timezone":"America/Jamaica","position":[-76.7875,17.9357]},
+  "sangster-international-airport": {"iata":"MBJ","icao":"MKJS","type":"large","name":"Sangster International Airport","zh":"蒙特哥贝机场","zhHant":"蒙特哥貝機場","city":"jm-montego-bay","timezone":"America/Jamaica","position":[-77.9132,18.5034]},
+  "tinson-pen-airport": {"iata":"KTP","icao":"MKTP","type":"medium","name":"Tinson Pen Airport","zh":"Tinson Pen Airport","zhHant":"Tinson Pen Airport","city":"jm-kingston","timezone":"America/Jamaica","position":[-76.8238,17.9886]}
 }

@@ -70,9 +70,8 @@ export function checkTerminals(
     )
       continue;
     const { id, airport, terminal, stationVia, walkMinutes, checkIn, transfers, map, sources, checked } = row;
-    if (!isText(airport) || !/^[A-Z]{3}$/.test(airport) || !airports.has(airport))
-      fail(`${where}: unknown airport ${airport}`);
-    if (!isText(terminal) || !terminalCode.test(terminal) || !isId(id) || id !== `${airport}-${terminal}`.toLowerCase())
+    if (!isText(airport) || !airports.has(airport)) fail(`${where}: unknown airport ${airport}`);
+    if (!isText(terminal) || !terminalCode.test(terminal) || !isId(id) || !id.endsWith(`-${terminal}`.toLowerCase()))
       fail(`${where}: invalid terminal ID`);
     if (!isTravelUrl(map)) fail(`${where}: invalid map`);
     if (!isList(sources, isTravelUrl) || !isDate(checked)) fail(`${where}: invalid sources or checked date`);

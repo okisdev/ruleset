@@ -12,10 +12,13 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from html import unescape
+from http.client import HTTPException
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import urlopen
 
@@ -51,16 +54,26 @@ def read(folder, name):
         return json.loads(body)
 
 
+def fetch(url, limit, attempts=4):
+    for attempt in range(attempts):
+        try:
+            with urlopen(url, timeout=30) as response:
+                if (
+                    response.status != 200
+                    or urlsplit(response.url).hostname != urlsplit(url).hostname
+                ):
+                    raise ValueError(url)
+                return response.read(limit + 1)
+        except (OSError, HTTPException) as error:
+            refused = isinstance(error, HTTPError) and error.code < 500 and error.code != 429
+            if refused or attempt + 1 == attempts:
+                raise
+            time.sleep(1.5 * 2**attempt)
+
+
 def download(source, name):
-    url = sources[name]
     limit = 32 * 1024 * 1024 if name == "gtfs.zip" else 4 * 1024 * 1024
-    with urlopen(url, timeout=30) as response:
-        if (
-            response.status != 200
-            or urlsplit(response.url).hostname != urlsplit(url).hostname
-        ):
-            raise ValueError(name)
-        raw = response.read(limit + 1)
+    raw = fetch(sources[name], limit)
     if not raw or len(raw) > limit:
         raise ValueError(name)
     (source / name).write_bytes(raw)

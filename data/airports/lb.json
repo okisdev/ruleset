@@ -1,3 +1,3 @@
 {
-  "BEY": {"icao":"OLBA","type":"large","name":"Beirut Rafic Hariri International Airport","zh":"贝鲁特-拉菲克·哈里里国际机场","zhHant":"貝魯特-拉菲克·哈里里國際機場","city":"lb-beirut","timezone":"Asia/Beirut","position":[35.4874,33.8198]}
+  "beirut-rafic-hariri-international-airport": {"iata":"BEY","icao":"OLBA","type":"large","name":"Beirut Rafic Hariri International Airport","zh":"贝鲁特-拉菲克·哈里里国际机场","zhHant":"貝魯特-拉菲克·哈里里國際機場","city":"lb-beirut","timezone":"Asia/Beirut","position":[35.4874,33.8198]}
 }

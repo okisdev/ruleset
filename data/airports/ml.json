@@ -1,7 +1,7 @@
 {
-  "BKO": {"icao":"GABS","type":"large","name":"Modibo Keita International Airport","zh":"巴马科国际机场","zhHant":"巴馬科國際機場","city":"ml-bamako","timezone":"Africa/Bamako","position":[-7.9499,12.5335]},
-  "GAQ": {"icao":"GAGO","type":"medium","name":"Gao International Airport","zh":"加奥国际机场","zhHant":"加奧國際機場","city":"ml-gao","timezone":"Africa/Bamako","position":[-0.0054,16.2485]},
-  "KYS": {"icao":"GAKD","type":"medium","name":"Kayes Dag Dag Airport","zh":"卡伊机场","zhHant":"卡伊機場","city":"ml-kayes","timezone":"Africa/Bamako","position":[-11.3993,14.4825]},
-  "MZI": {"icao":"GAMB","type":"medium","name":"Mopti Airport","zh":"莫普提机场","zhHant":"莫普提機場","city":"ml-mopti","timezone":"Africa/Bamako","position":[-4.0796,14.5128]},
-  "TOM": {"icao":"GATB","type":"large","name":"Tombouktou Airport","zh":"廷巴克图机场","zhHant":"廷巴克圖機場","city":"ml-timbuktu","timezone":"Africa/Bamako","position":[-3.0076,16.7305]}
+  "gao-international-airport": {"iata":"GAQ","icao":"GAGO","type":"medium","name":"Gao International Airport","zh":"加奥国际机场","zhHant":"加奧國際機場","city":"ml-gao","timezone":"Africa/Bamako","position":[-0.0054,16.2485]},
+  "kayes-dag-dag-airport": {"iata":"KYS","icao":"GAKD","type":"medium","name":"Kayes Dag Dag Airport","zh":"卡伊机场","zhHant":"卡伊機場","city":"ml-kayes","timezone":"Africa/Bamako","position":[-11.3993,14.4825]},
+  "modibo-keita-international-airport": {"iata":"BKO","icao":"GABS","type":"large","name":"Modibo Keita International Airport","zh":"巴马科国际机场","zhHant":"巴馬科國際機場","city":"ml-bamako","timezone":"Africa/Bamako","position":[-7.9499,12.5335]},
+  "mopti-airport": {"iata":"MZI","icao":"GAMB","type":"medium","name":"Mopti Airport","zh":"莫普提机场","zhHant":"莫普提機場","city":"ml-mopti","timezone":"Africa/Bamako","position":[-4.0796,14.5128]},
+  "tombouktou-airport": {"iata":"TOM","icao":"GATB","type":"large","name":"Tombouktou Airport","zh":"廷巴克图机场","zhHant":"廷巴克圖機場","city":"ml-timbuktu","timezone":"Africa/Bamako","position":[-3.0076,16.7305]}
 }

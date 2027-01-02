@@ -1,4 +1,4 @@
 {
-  "NEV": {"icao":"TKPN","type":"medium","name":"Vance W. Amory International Airport","zh":"万斯·艾默里国际机场","zhHant":"尼維斯","city":"kn-nevis","timezone":"America/St_Kitts","position":[-62.5899,17.2057]},
-  "SKB": {"icao":"TKPK","type":"large","name":"Robert L. Bradshaw International Airport","zh":"罗伯特·L·布拉德肖国际机场","zhHant":"聖基茨島","city":"kn-basseterre","timezone":"America/St_Kitts","position":[-62.7191,17.3108]}
+  "robert-l-bradshaw-international-airport": {"iata":"SKB","icao":"TKPK","type":"large","name":"Robert L. Bradshaw International Airport","zh":"罗伯特·L·布拉德肖国际机场","zhHant":"聖基茨島","city":"kn-basseterre","timezone":"America/St_Kitts","position":[-62.7191,17.3108]},
+  "vance-w-amory-international-airport": {"iata":"NEV","icao":"TKPN","type":"medium","name":"Vance W. Amory International Airport","zh":"万斯·艾默里国际机场","zhHant":"尼維斯","city":"kn-nevis","timezone":"America/St_Kitts","position":[-62.5899,17.2057]}
 }

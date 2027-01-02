@@ -1,3 +1,3 @@
 {
-  "INU": {"icao":"ANYN","type":"medium","name":"Nauru International Airport","zh":"诺鲁国际机场","zhHant":"諾魯國際機場","city":"nr-yaren","timezone":"Pacific/Nauru","position":[166.9195,-0.5479]}
+  "nauru-international-airport": {"iata":"INU","icao":"ANYN","type":"medium","name":"Nauru International Airport","zh":"诺鲁国际机场","zhHant":"諾魯國際機場","city":"nr-yaren","timezone":"Pacific/Nauru","position":[166.9195,-0.5479]}
 }

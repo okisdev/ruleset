@@ -1,7 +1,7 @@
 {
-  "BBK": {"icao":"FBKE","type":"large","name":"Kasane International Airport","zh":"卡萨内机场","zhHant":"卡薩內機場","city":"bw-kasane","timezone":"Africa/Gaborone","position":[25.1662,-17.8317]},
-  "FRW": {"icao":"FBPM","type":"large","name":"Phillip Gaonwe Matante International Airport","zh":"弗朗西斯敦机场","zhHant":"弗朗西斯敦機場","city":"bw-francistown","timezone":"Africa/Gaborone","position":[27.4688,-21.1592]},
-  "GBE": {"icao":"FBSK","type":"large","name":"Sir Seretse Khama International Airport","zh":"塞雷茨·卡马爵士国际机场","zhHant":"塞雷茨·卡馬爵士國際機場","city":"bw-gaborone","timezone":"Africa/Gaborone","position":[25.9182,-24.5552]},
-  "MUB": {"icao":"FBMN","type":"large","name":"Maun International Airport","zh":"马翁机场","zhHant":"馬翁機場","city":"bw-maun","timezone":"Africa/Gaborone","position":[23.4314,-19.9705]},
-  "SWX": {"icao":"FBSW","type":"small","name":"Shakawe Airport","zh":"沙卡韦机场","zhHant":"沙卡韋機場","city":"bw-shakawe","timezone":"Africa/Gaborone","position":[21.8326,-18.3739]}
+  "kasane-international-airport": {"iata":"BBK","icao":"FBKE","type":"large","name":"Kasane International Airport","zh":"卡萨内机场","zhHant":"卡薩內機場","city":"bw-kasane","timezone":"Africa/Gaborone","position":[25.1662,-17.8317]},
+  "maun-international-airport": {"iata":"MUB","icao":"FBMN","type":"large","name":"Maun International Airport","zh":"马翁机场","zhHant":"馬翁機場","city":"bw-maun","timezone":"Africa/Gaborone","position":[23.4314,-19.9705]},
+  "phillip-gaonwe-matante-international-airport": {"iata":"FRW","icao":"FBPM","type":"large","name":"Phillip Gaonwe Matante International Airport","zh":"弗朗西斯敦机场","zhHant":"弗朗西斯敦機場","city":"bw-francistown","timezone":"Africa/Gaborone","position":[27.4688,-21.1592]},
+  "shakawe-airport": {"iata":"SWX","icao":"FBSW","type":"small","name":"Shakawe Airport","zh":"沙卡韦机场","zhHant":"沙卡韋機場","city":"bw-shakawe","timezone":"Africa/Gaborone","position":[21.8326,-18.3739]},
+  "sir-seretse-khama-international-airport": {"iata":"GBE","icao":"FBSK","type":"large","name":"Sir Seretse Khama International Airport","zh":"塞雷茨·卡马爵士国际机场","zhHant":"塞雷茨·卡馬爵士國際機場","city":"bw-gaborone","timezone":"Africa/Gaborone","position":[25.9182,-24.5552]}
 }

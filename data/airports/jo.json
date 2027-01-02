@@ -1,5 +1,5 @@
 {
-  "ADJ": {"icao":"OJAM","type":"large","name":"Marka International Airport","zh":"马尔卡国际机场","zhHant":"馬爾卡國際機場","city":"jo-amman","timezone":"Asia/Amman","position":[35.9916,31.9727]},
-  "AMM": {"icao":"OJAI","type":"large","name":"Queen Alia International Airport","zh":"阿勒娅王后国际机场","zhHant":"阿勒婭王后國際機場","city":"jo-amman","timezone":"Asia/Amman","position":[35.9932,31.7226]},
-  "AQJ": {"icao":"OJAQ","type":"large","name":"King Hussein International Airport","zh":"侯赛因国王国际机场","zhHant":"侯賽因國王國際機場","city":"jo-aqaba","timezone":"Asia/Amman","position":[35.0181,29.6116]}
+  "king-hussein-international-airport": {"iata":"AQJ","icao":"OJAQ","type":"large","name":"King Hussein International Airport","zh":"侯赛因国王国际机场","zhHant":"侯賽因國王國際機場","city":"jo-aqaba","timezone":"Asia/Amman","position":[35.0181,29.6116]},
+  "marka-international-airport": {"iata":"ADJ","icao":"OJAM","type":"large","name":"Marka International Airport","zh":"马尔卡国际机场","zhHant":"馬爾卡國際機場","city":"jo-amman","timezone":"Asia/Amman","position":[35.9916,31.9727]},
+  "queen-alia-international-airport": {"iata":"AMM","icao":"OJAI","type":"large","name":"Queen Alia International Airport","zh":"阿勒娅王后国际机场","zhHant":"阿勒婭王后國際機場","city":"jo-amman","timezone":"Asia/Amman","position":[35.9932,31.7226]}
 }

@@ -26,7 +26,7 @@ test('terminal references resolve in the passenger airline, airport and combined
   checks.finish();
   checkTerminals(
     rows,
-    new Set(codes.map((airport) => airport.iata)),
+    new Set(codes.map((airport) => airport.id)),
     new Set(stops.map((stop) => stop.id)),
     new Set(carriers.map((airline) => airline.id)),
   );

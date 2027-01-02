@@ -1,6 +1,6 @@
 {
-  "DSO": {"icao":"ZKSD","type":"medium","name":"Sondok Airport","zh":"善德机场","zhHant":"善德機場","city":"kp-hamhung","timezone":"Asia/Pyongyang","position":[127.474,39.7452]},
-  "FNJ": {"icao":"ZKPY","type":"large","name":"Pyongyang Sunan International Airport","zh":"平壤顺安国际机场","zhHant":"平壤順安國際機場","city":"kp-pyongyang","timezone":"Asia/Pyongyang","position":[125.67,39.2241]},
-  "RGO": {"icao":"ZKHM","type":"medium","name":"Orang Airport","zh":"清津机场","zhHant":"清津機場","city":"kp-chongjin","timezone":"Asia/Pyongyang","position":[129.6476,41.4285]},
-  "WOS": {"icao":"ZKWS","type":"medium","name":"Wonsan Kalma Airport","zh":"元山机场","zhHant":"元山機場","city":"kp-wonsan","timezone":"Asia/Pyongyang","position":[127.4879,39.1652]}
+  "orang-airport": {"iata":"RGO","icao":"ZKHM","type":"medium","name":"Orang Airport","zh":"清津机场","zhHant":"清津機場","city":"kp-chongjin","timezone":"Asia/Pyongyang","position":[129.6476,41.4285]},
+  "pyongyang-sunan-international-airport": {"iata":"FNJ","icao":"ZKPY","type":"large","name":"Pyongyang Sunan International Airport","zh":"平壤顺安国际机场","zhHant":"平壤順安國際機場","city":"kp-pyongyang","timezone":"Asia/Pyongyang","position":[125.67,39.2241]},
+  "sondok-airport": {"iata":"DSO","icao":"ZKSD","type":"medium","name":"Sondok Airport","zh":"善德机场","zhHant":"善德機場","city":"kp-hamhung","timezone":"Asia/Pyongyang","position":[127.474,39.7452]},
+  "wonsan-kalma-airport": {"iata":"WOS","icao":"ZKWS","type":"medium","name":"Wonsan Kalma Airport","zh":"元山机场","zhHant":"元山機場","city":"kp-wonsan","timezone":"Asia/Pyongyang","position":[127.4879,39.1652]}
 }

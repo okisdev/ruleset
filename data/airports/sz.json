@@ -1,3 +1,3 @@
 {
-  "SHO": {"icao":"FDSK","type":"large","name":"King Mswati III International Airport","zh":"姆斯瓦蒂三世国际机场","zhHant":"姆斯瓦蒂三世國際機場","city":"sz-manzini","timezone":"Africa/Mbabane","position":[31.7169,-26.3586]}
+  "king-mswati-iii-international-airport": {"iata":"SHO","icao":"FDSK","type":"large","name":"King Mswati III International Airport","zh":"姆斯瓦蒂三世国际机场","zhHant":"姆斯瓦蒂三世國際機場","city":"sz-manzini","timezone":"Africa/Mbabane","position":[31.7169,-26.3586]}
 }

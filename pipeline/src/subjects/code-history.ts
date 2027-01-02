@@ -25,7 +25,7 @@ export function assignments(
     holders.get(key)!.add(id);
   };
   for (const row of subjects[subject]) {
-    const id = row.region + ' ' + ('id' in row ? row.id : row.iata);
+    const id = row.region + ' ' + row.id;
     known.add(id);
     for (const kind of kinds) {
       const value = row[kind];

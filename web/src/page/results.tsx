@@ -1,19 +1,10 @@
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import {
-  BusIcon,
-  SubwayIcon,
-  LocomotiveIcon,
-  PlaneIcon,
-  LandmarkIcon,
-  MapPinIcon,
-  NetworkIcon,
-  PhoneIcon,
-} from '@mokiea/react/icon';
+import { LocomotiveIcon, PlaneIcon, LandmarkIcon, MapPinIcon, NetworkIcon, PhoneIcon } from '@mokiea/react/icon';
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { Hit, Subject } from '../search/hit.ts';
 import { isHan } from '../search/text.ts';
 import { type About, aboutOf, cityMark, isTerritoryItself, numberText, placeName, typeName } from './directory.ts';
-import { AirportIcon, Flag, KindIcon, OrganizationIcon, StationIcon } from './icons.tsx';
+import { AirportIcon, Flag, KindIcon, ModeIcon, OrganizationIcon, PlaceIcon, StationIcon } from './icons.tsx';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
 import { writtenName } from './number.tsx';
@@ -28,32 +19,22 @@ interface Row extends About {
 
 function rowOf(subject: Subject, directory: Directory, words: Words): Row {
   const place = (code: string | null | undefined) => (code ? placeName(code, words) : undefined);
-  if ('transit' in subject)
+  const networkName = (id: string) => directory.transport.find((network) => network.id === id)?.[words.field];
+  if ('trip' in subject) return { icon: <LocomotiveIcon />, title: subject.trip, what: networkName(subject.network) };
+  if ('network' in subject) {
+    const { network } = subject;
+    return { icon: <ModeIcon mode={network.modes[0]} />, title: network[words.field], what: words.transport.network };
+  }
+  if ('transport' in subject) {
+    const { network, kind, mode, code, name, zh = name, zhHant = zh } = subject.transport;
     return {
-      icon: subject.transit === 'metro' ? <SubwayIcon /> : <BusIcon />,
-      title:
-        subject.transit === 'network'
-          ? subject.region === 'hk'
-            ? words.transit.hk
-            : words.transit.title
-          : (subject[words.field] ?? subject.name),
-      what: subject.region === 'hk' ? words.transit.hk : words.transit[subject.transit],
-      where: subject.code,
+      icon: kind === 'line' ? <ModeIcon mode={mode} /> : <PlaceIcon kind={kind} />,
+      title: { name, zh, zhHant }[words.field],
+      what: code ?? (kind === 'line' ? mode && words.transport.modes[mode] : words.transport.places[kind]),
+      code: code ? true : undefined,
+      where: networkName(network),
     };
-  if ('rail' in subject)
-    return {
-      icon: <LocomotiveIcon />,
-      title: subject.label[words.field],
-      what: words.rail[subject.rail],
-      where: subject.code,
-    };
-  if ('jpRail' in subject)
-    return {
-      icon: subject.jpRail === 'hub' || subject.jpRail === 'service' ? <SubwayIcon /> : <LocomotiveIcon />,
-      title: subject.label[words.field],
-      what: words.jpRail[subject.jpRail],
-      where: subject.code ?? subject.local,
-    };
+  }
   if ('brand' in subject) {
     const { brand } = subject;
     return {
@@ -72,8 +53,8 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
     return {
       icon: <AirportIcon airport={subject.airport} />,
       title: subject.airport[words.field],
-      what: subject.airport.iata,
-      code: true,
+      what: subject.airport.iata ?? (subject.airport.status && words.transport[subject.airport.status]),
+      code: subject.airport.iata ? true : undefined,
       where: subject.airport.city[words.field],
     };
   if ('city' in subject)
@@ -143,10 +124,11 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
 }
 
 /** The places a hit is at, to light them up on the map. */
-export function placesOf({ subject, to }: Hit): string[] {
-  if ('transit' in subject) return to.transit ? [to.transit] : [];
-  if ('rail' in subject) return ['cn'];
-  if ('jpRail' in subject) return ['jp'];
+export function placesOf({ subject }: Hit, { transport }: Pick<Directory, 'transport'>): string[] {
+  const network =
+    'transport' in subject ? subject.transport.network : 'network' in subject ? subject.network : undefined;
+  if (network)
+    return (typeof network === 'string' ? transport.find(({ id }) => id === network) : network)?.regions ?? [];
   if ('brand' in subject) return subject.place ? [subject.place] : subject.brand.regions;
   if ('airport' in subject) return [subject.airport.region];
   if ('city' in subject) return [subject.city.region];

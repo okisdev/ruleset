@@ -18,7 +18,7 @@ import {
 } from '../subjects/flights.ts';
 import { refreshKorea } from './korea.ts';
 import { refreshUS } from './bts.ts';
-import { readTable } from './airports.ts';
+import { readTable } from '../csv.ts';
 
 const hongKong = 'https://www.hongkongairport.com/flightinfo-rest/rest/flights/past';
 const taiwan = 'https://www.caa.gov.tw/FileAtt.ashx?lang=1&id=16679';

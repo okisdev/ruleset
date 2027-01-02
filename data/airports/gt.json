@@ -1,8 +1,8 @@
 {
-  "AAZ": {"icao":"MGQZ","type":"small","name":"Quezaltenango Airport","zh":"克萨尔特南戈机场","zhHant":"克薩爾特南戈機場","city":"gt-quetzaltenango","timezone":"America/Guatemala","position":[-91.502,14.8656]},
-  "FRS": {"icao":"MGMM","type":"medium","name":"Mundo Maya International Airport","zh":"马雅世界国际机场","zhHant":"馬雅世界國際機場","city":"gt-flores","timezone":"America/Guatemala","position":[-89.8661,16.9137]},
-  "GUA": {"icao":"MGGT","type":"large","name":"La Aurora International Airport","zh":"拉奥罗拉国际机场","zhHant":"拉奧羅拉國際機場","city":"gt-guatemala-city","timezone":"America/Guatemala","position":[-90.5275,14.5829]},
-  "HUG": {"icao":"MGHT","type":"small","name":"Huehuetenango Airport","zh":"韦韦特南戈机场","zhHant":"韋韋特南戈機場","city":"gt-huehuetenango","timezone":"America/Guatemala","position":[-91.5056,15.3167]},
-  "PBR": {"icao":"MGPB","type":"medium","name":"Puerto Barrios Airport","zh":"巴里奥斯港机场","zhHant":"巴里奧斯港機場","city":"gt-puerto-barrios","timezone":"America/Guatemala","position":[-88.5838,15.7309]},
-  "RER": {"icao":"MGRT","type":"medium","name":"Retalhuleu Airport","zh":"雷塔卢莱乌机场","zhHant":"雷塔盧萊烏機場","city":"gt-retalhuleu","timezone":"America/Guatemala","position":[-91.697,14.5214]}
+  "huehuetenango-airport": {"iata":"HUG","icao":"MGHT","type":"small","name":"Huehuetenango Airport","zh":"韦韦特南戈机场","zhHant":"韋韋特南戈機場","city":"gt-huehuetenango","timezone":"America/Guatemala","position":[-91.5056,15.3167]},
+  "la-aurora-international-airport": {"iata":"GUA","icao":"MGGT","type":"large","name":"La Aurora International Airport","zh":"拉奥罗拉国际机场","zhHant":"拉奧羅拉國際機場","city":"gt-guatemala-city","timezone":"America/Guatemala","position":[-90.5275,14.5829]},
+  "mundo-maya-international-airport": {"iata":"FRS","icao":"MGMM","type":"medium","name":"Mundo Maya International Airport","zh":"马雅世界国际机场","zhHant":"馬雅世界國際機場","city":"gt-flores","timezone":"America/Guatemala","position":[-89.8661,16.9137]},
+  "puerto-barrios-airport": {"iata":"PBR","icao":"MGPB","type":"medium","name":"Puerto Barrios Airport","zh":"巴里奥斯港机场","zhHant":"巴里奧斯港機場","city":"gt-puerto-barrios","timezone":"America/Guatemala","position":[-88.5838,15.7309]},
+  "quezaltenango-airport": {"iata":"AAZ","icao":"MGQZ","type":"small","name":"Quezaltenango Airport","zh":"克萨尔特南戈机场","zhHant":"克薩爾特南戈機場","city":"gt-quetzaltenango","timezone":"America/Guatemala","position":[-91.502,14.8656]},
+  "retalhuleu-airport": {"iata":"RER","icao":"MGRT","type":"medium","name":"Retalhuleu Airport","zh":"雷塔卢莱乌机场","zhHant":"雷塔盧萊烏機場","city":"gt-retalhuleu","timezone":"America/Guatemala","position":[-91.697,14.5214]}
 }

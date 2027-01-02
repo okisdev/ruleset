@@ -1,8 +1,8 @@
 {
-  "GBB": {"icao":"UBBQ","type":"medium","name":"Gabala International Airport","zh":"甘巴拉国际机场","zhHant":"甘巴拉國際機場","city":{"name":"Gabala","zh":"甘巴拉","zhHant":"甘巴拉"},"timezone":"Asia/Baku","position":[47.7254,40.8086]},
-  "GNJ": {"icao":"UBBG","type":"large","name":"Ganja International Airport","zh":"占贾国际机场","zhHant":"佔賈國際機場","city":"az-ganja","timezone":"Asia/Baku","position":[46.3204,40.7387]},
-  "GYD": {"icao":"UBBB","type":"large","name":"Heydar Aliyev International Airport","zh":"盖达尔·阿利耶夫国际机场","zhHant":"蓋達爾·阿利耶夫國際機場","city":"az-baku","timezone":"Asia/Baku","position":[50.0509,40.4728]},
-  "LHL": {"icao":"UBLC","type":"medium","name":"Lachin International Airport","zh":"拉钦国际机场","zhHant":"拉欽國際機場","city":{"name":"Lachin","zh":"拉钦","zhHant":"拉欽"},"timezone":"Asia/Baku","position":[46.3631,39.8838]},
-  "LLK": {"icao":"UBBL","type":"small","name":"Lankaran International Airport","zh":"连科兰国际机场","zhHant":"連科蘭國際機場","city":"az-lankaran","timezone":"Asia/Baku","position":[48.807,38.7579]},
-  "NAJ": {"icao":"UBBN","type":"large","name":"Nakhchivan International Airport","zh":"纳希切万国际机场","zhHant":"納希切萬國際機場","city":"az-nakhchivan","timezone":"Asia/Baku","position":[45.4584,39.1888]}
+  "gabala-international-airport": {"iata":"GBB","icao":"UBBQ","type":"medium","name":"Gabala International Airport","zh":"甘巴拉国际机场","zhHant":"甘巴拉國際機場","city":{"name":"Gabala","zh":"甘巴拉","zhHant":"甘巴拉"},"timezone":"Asia/Baku","position":[47.7254,40.8086]},
+  "ganja-international-airport": {"iata":"GNJ","icao":"UBBG","type":"large","name":"Ganja International Airport","zh":"占贾国际机场","zhHant":"佔賈國際機場","city":"az-ganja","timezone":"Asia/Baku","position":[46.3204,40.7387]},
+  "heydar-aliyev-international-airport": {"iata":"GYD","icao":"UBBB","type":"large","name":"Heydar Aliyev International Airport","zh":"盖达尔·阿利耶夫国际机场","zhHant":"蓋達爾·阿利耶夫國際機場","city":"az-baku","timezone":"Asia/Baku","position":[50.0509,40.4728]},
+  "lachin-international-airport": {"iata":"LHL","icao":"UBLC","type":"medium","name":"Lachin International Airport","zh":"拉钦国际机场","zhHant":"拉欽國際機場","city":{"name":"Lachin","zh":"拉钦","zhHant":"拉欽"},"timezone":"Asia/Baku","position":[46.3631,39.8838]},
+  "lankaran-international-airport": {"iata":"LLK","icao":"UBBL","type":"small","name":"Lankaran International Airport","zh":"连科兰国际机场","zhHant":"連科蘭國際機場","city":"az-lankaran","timezone":"Asia/Baku","position":[48.807,38.7579]},
+  "nakhchivan-international-airport": {"iata":"NAJ","icao":"UBBN","type":"large","name":"Nakhchivan International Airport","zh":"纳希切万国际机场","zhHant":"納希切萬國際機場","city":"az-nakhchivan","timezone":"Asia/Baku","position":[45.4584,39.1888]}
 }

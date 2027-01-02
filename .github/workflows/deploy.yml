@@ -36,24 +36,25 @@ jobs:
         with:
           version: '0.14.0'
           enable-cache: false
-      - name: Validate the latest rail timetable
+      - name: Refresh the China Railway timetable
         if: github.ref == 'refs/heads/main'
+        timeout-minutes: 30
         env:
           GH_TOKEN: ${{ github.token }}
-        run: pnpm refresh:rail:latest
-      - name: Validate Hong Kong transit data
+        run: pnpm refresh:transport:latest cn-rail
+      - name: Refresh the Hong Kong fares, facilities and tram intervals
         if: github.ref == 'refs/heads/main'
-        timeout-minutes: 4
-        run: pnpm refresh:hk
-      - name: Validate Japan open rail feeds
+        timeout-minutes: 6
+        run: pnpm refresh:transport:latest hk-transit
+      - name: Check the open Japan rail feeds
         if: github.ref == 'refs/heads/main'
-        timeout-minutes: 4
-        run: pnpm refresh:jp-rail --check-only
+        timeout-minutes: 6
+        run: pnpm refresh:transport:latest jp-rail --check-only
       - run: pnpm run build
       - run: pnpm exec vp check
       - run: pnpm test
       - run: pnpm --filter atlas-web build
-      - run: pnpm check:rail
+      - run: pnpm check:assets
       - name: Deploy the Worker and assets
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         working-directory: web

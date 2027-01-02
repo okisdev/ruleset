@@ -258,23 +258,47 @@ for (const [name, path, change, message] of [
     'an airport of a brand that runs none',
     'airports/hk.json',
     (value) => {
-      value.HKG.brand = 'ikea';
+      value['hong-kong-airport'].brand = 'ikea';
     },
     /ikea: needs the type airport/,
   ],
   [
-    'an airport code of two territories',
+    'an airport code of two airports',
     'airports/hk.json',
     (value) => {
-      value.PEK = value.HKG;
+      value['kai-tak-airport'] = value['hong-kong-airport'];
     },
-    /already belongs to/,
+    /HKG already belongs to hk-hong-kong-airport/,
+  ],
+  [
+    'an open airport without a code',
+    'airports/hk.json',
+    (value) => {
+      delete value['hong-kong-airport'].iata;
+    },
+    /an airport with scheduled flights has an IATA code/,
+  ],
+  [
+    'an airport under its code instead of its name',
+    'airports/hk.json',
+    (value) => {
+      value.HKG = { ...value['hong-kong-airport'], iata: 'HHP', icao: 'VHSS' };
+    },
+    /the key is the English name in lowercase with hyphens/,
+  ],
+  [
+    'an unknown status of an airport',
+    'airports/hk.json',
+    (value) => {
+      value['hong-kong-airport'].status = 'open';
+    },
+    /status is one of planned, construction, closed, or left out/,
   ],
   [
     'an airport at an impossible place',
     'airports/hk.json',
     (value) => {
-      value.HKG.position = [22.3, 113.9];
+      value['hong-kong-airport'].position = [22.3, 113.9];
     },
     /position is a longitude and a latitude/,
   ],
@@ -282,7 +306,7 @@ for (const [name, path, change, message] of [
     'an airport without a city',
     'airports/hk.json',
     (value) => {
-      delete value.HKG.city;
+      delete value['hong-kong-airport'].city;
     },
     /city: must be an object/,
   ],
