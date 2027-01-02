@@ -1,14 +1,15 @@
 import type { Viewport } from 'atlas-pipeline/formats';
 import { serviceTime } from 'atlas-pipeline/service-day';
-import type { LiveBoard, LiveStatus, LiveTrains } from 'atlas-pipeline/transport/live';
-import type { Line, LiveKind, Mode, NetworkEntry, Point } from 'atlas-pipeline/transport/model';
-import type { Net } from 'atlas-pipeline/transport/net';
+import type { LiveBoard, LiveCall, LiveStatus, LiveTrains } from 'atlas-pipeline/transport/live';
+import type { Line, Link, LiveKind, Mode, NetworkEntry, Point } from 'atlas-pipeline/transport/model';
+import { type Net, waysFrom } from 'atlas-pipeline/transport/net';
 import { preferences, type Preference } from 'atlas-pipeline/transport/plan';
 import { useMemo, useState } from 'react';
 import {
   demandOf,
   exitsOf,
   findTrips,
+  linksOf,
   openNetwork,
   overviewOf,
   sectionsOf,
@@ -27,6 +28,7 @@ import {
   drawTracks,
   drawTrip,
   drawVolume,
+  drawWalks,
   frameAround,
   inView,
   meets,
@@ -36,15 +38,22 @@ import {
   servicesShown,
   stretchesOf,
 } from '../../transport/draw.ts';
-import { boardKeys, drawArrivals, drawTrains } from '../../transport/live.ts';
+import { boardKeys, boardOf, drawArrivals, drawTrains } from '../../transport/live.ts';
 import { useAsked } from '../address.tsx';
+import { useWords } from '../language.ts';
+import { useLit } from '../lit.ts';
 import type { MapPoint } from '../points.ts';
 import type { Route } from '../route.ts';
-import { useFeed, useJourneys, useLoaded, useNow } from './hooks.ts';
+import { useFeed, useFeeds, useJourneys, useLoaded, useNow, useSettled } from './hooks.ts';
 
 const mostPins = 250;
 const mostCells = 12;
 export const mostPicks = 6;
+/** A place with more boards than this shows one of them at a time. */
+const mostBoards = 4;
+const mostWalks = 10;
+/** A pointer that rests on a row for this long wants to see its line. */
+const rests = 90;
 const second = 1000;
 
 /** The first and the last day that a timetable of the network covers. */
@@ -74,6 +83,7 @@ const secondsOf = (text?: string) => {
 export const picksOf = ({ lines }: Route) => lines?.split(',').filter(Boolean).slice(0, mostPicks) ?? [];
 /** A network without services knows its trains one by one, so nobody can plan a change between them. */
 export const isDirectOnly = ({ counts }: NetworkEntry) => !counts.services;
+const counted = (layer?: string) => layer === 'demand' || layer === 'riders';
 const isBus = (net: Net, id: string) => {
   const lines = net.linesAt(net.members(id));
   return lines.length > 0 && lines.every(({ mode }) => mode === 'bus');
@@ -87,8 +97,26 @@ function feedOf(net: Net | undefined, kind: LiveKind, key?: string) {
   return kind === 'status' ? `/live/${net.entry.id}/status` : key && `/live/${net.entry.id}/${kind}/${key}`;
 }
 
+/** The ways to walk from some places to others, the nearest first. A way between two of them counts once. */
+function walksFrom(ways: ReadonlyMap<string, Link[]>, places: string[]): Link[] {
+  const inside = new Set(places);
+  const seen = new Set<string>();
+  return places
+    .flatMap((id) => ways.get(id) ?? [])
+    .sort((a, b) => a.metres - b.metres)
+    .filter(({ from, to }) => {
+      const key = inside.has(to) ? [from, to].sort().join(' ') : to;
+      return !seen.has(key) && seen.add(key);
+    })
+    .slice(0, mostWalks);
+}
+/** Minutes until a live call, and none for one without a time or that does not run. */
+export const minutesTo = ({ time, stopped }: Pick<LiveCall, 'time' | 'stopped'>, now: number) =>
+  time === undefined || stopped ? undefined : Math.max(0, Math.ceil((time - now) / 60_000));
+
 /** Everything that the panel and the map show of the open network. */
 export function useTransport(route: Route, viewport?: Viewport) {
+  const { transport: l } = useWords();
   const id = route.network;
   const opened = useAsked(id, openNetwork);
   const net = opened.value;
@@ -176,11 +204,33 @@ export function useTransport(route: Route, viewport?: Viewport) {
   const spots = useAsked(entry?.layers.spots && (route.spot || (viewport?.zoom ?? 0) >= 11) ? id : undefined, spotsOf);
   const spot = route.spot ? spots.value?.find((point) => String(point.id) === route.spot) : undefined;
 
+  const around = !!stop && layer === 'around';
+  const links = useLoaded(around && net?.has('walks') ? `links ${id}` : undefined, () => linksOf(net!.entry));
+  const ways = useMemo(() => links.value && waysFrom(links.value), [links.value]);
+  const walks = useMemo(() => ways && walksFrom(ways, places), [ways, places]);
+
+  const lit = useSettled(useLit(), rests);
+  const [kind, litId] = lit?.key.split(' ') ?? [];
+  /** The way of the line that the reader points at, which the map has no other drawing of at a stop. */
+  const pointed = useMemo((): Stretch[] => {
+    if (!net || !stop || to || route.trip || counted(layer) || kind !== 'line') return [];
+    const own = net.pattern(lit?.pattern);
+    return (own ? [own] : branchesOf(net, litId)).map((way) => ({
+      line: net.line(litId),
+      pattern: way,
+      calls: way.calls,
+    }));
+  }, [net, stop, to, route.trip, layer, kind, litId, lit?.pattern]);
+  const pointedAt = useMemo(() => sectionsIn(pointed), [pointed]);
+  const laid = useLoaded(pointedAt.length ? ['pointed', id, ...pointedAt].join(' ') : undefined, () =>
+    sectionsOf(net!.entry.id, pointedAt),
+  );
+
   const counting = layer === 'demand' && !!net?.has('demand');
   const demand = useLoaded(counting ? [id, stop?.id].join(' ') : undefined, () => demandOf(net!.entry, stop && places));
   const hour = Math.floor(time / 3600);
 
-  const tracks = useMemo(() => {
+  const base = useMemo(() => {
     if (!net) return;
     if (counting && home) return demand.value && collect(drawVolume(net, atHour(demand.value, hour)));
     if (layer === 'riders' && home)
@@ -214,6 +264,15 @@ export function useTransport(route: Route, viewport?: Viewport) {
     overview.value,
     line,
   ]);
+  const tracks = useMemo(() => {
+    if (!net || !(pointed.length || walks?.length)) return base;
+    const way = pointed.length && (laid.value || !pointedAt.length) ? (laid.value ?? empty) : undefined;
+    return collect([
+      ...(base?.features ?? []),
+      ...(way ? drawStretches(net, pointed, way) : []),
+      ...(walks ? drawWalks(net, walks, l.metres) : []),
+    ]);
+  }, [net, base, pointed, pointedAt, laid.value, walks, l]);
   const trip = useMemo(
     () => (net && found && drawn ? drawTrip(net, found.pattern, drawn) : undefined),
     [net, found, drawn],
@@ -221,10 +280,10 @@ export function useTransport(route: Route, viewport?: Viewport) {
   const limits = !!(line || picks.length || operator);
   const bounds = useMemo(() => {
     if (trip) return frameAround(trip);
-    if (journey || (limits && stretches.length)) return tracks && frameAround(tracks);
+    if (journey || (limits && stretches.length)) return base && frameAround(base);
     if (limits) return overview.value && frameAround(collect(drawOverview(overview.value, shown)));
     return home && !route.to ? entry?.frame : undefined;
-  }, [trip, journey, limits, stretches, tracks, overview.value, shown, home, route.to, entry]);
+  }, [trip, journey, limits, stretches, base, overview.value, shown, home, route.to, entry]);
 
   const exits = useLoaded(net?.has('exits') && stop ? id : undefined, () => exitsOf(net!.entry));
   const doors = useMemo(() => exits.value?.filter(({ place }) => places.includes(place)) ?? [], [exits.value, places]);
@@ -233,12 +292,18 @@ export function useTransport(route: Route, viewport?: Viewport) {
   const today = day === clock.day && at === undefined;
   const keys = useMemo(() => (net && places.length ? boardKeys(net, places) : []), [net, places]);
   const [picked, pick] = useState('');
-  const key = keys.includes(picked) ? picked : keys[0];
-  const board = useFeed<LiveBoard>(
-    today && !to && !counting && !route.trip ? feedOf(net, 'boards', key) : undefined,
+  const open = useMemo(
+    () => (keys.length <= mostBoards ? keys : [keys.includes(picked) ? picked : keys[0]]),
+    [keys, picked],
+  );
+  const live = !!entry?.live.boards && keys.length > 0 && today;
+  const feeds = useFeeds<LiveBoard>(
+    live && !to && !route.trip && !counting ? open.flatMap((key) => feedOf(net, 'boards', key) ?? []) : [],
     15 * second,
     45 * second,
   );
+  const announced = useMemo(() => feeds.values && boardOf(open, feeds.values), [open, feeds.values]);
+  const board = { ...feeds, value: announced };
   const tracked = net && line && entry?.live.trains ? net.code(line, entry.live.trains.scheme!) : undefined;
   const trains = useFeed<LiveTrains>(
     today && tracked ? feedOf(net, 'trains', tracked) : undefined,
@@ -260,7 +325,7 @@ export function useTransport(route: Route, viewport?: Viewport) {
     const visible = net.places.filter(({ id: key, position, parent, kind }) => {
       if (!position || !inView(position, viewport) || kind === 'platform' || kind === 'entrance') return false;
       const whole = viewport.zoom >= 14 ? kind !== 'complex' : !parent;
-      if (stop) return key === stop.id || (viewport.zoom >= 13 && whole);
+      if (stop) return key === stop.id || (!around && viewport.zoom >= 13 && whole);
       if (stations) return stations.includes(key);
       return whole && viewport.zoom >= (isBus(net, key) ? 13 : mapped ? 6 : 99);
     });
@@ -285,7 +350,23 @@ export function useTransport(route: Route, viewport?: Viewport) {
         if (kind !== 'station' && inView(position, viewport))
           list.push({ ...names, network: net.entry.id, id: String(key), position, region, type: 'spot' });
     return list;
-  }, [net, trip, to, route.trip, viewport, line, stretches, stop, home, mapped, counting, layer, doors, spots.value]);
+  }, [
+    net,
+    trip,
+    to,
+    route.trip,
+    viewport,
+    line,
+    stretches,
+    stop,
+    home,
+    mapped,
+    counting,
+    layer,
+    around,
+    doors,
+    spots.value,
+  ]);
 
   const focus = useMemo((): (Partial<MapPoint> & { name: string; position: Point }) | undefined => {
     if (door) return { name: door.ref ?? door.name ?? '', position: door.position };
@@ -302,9 +383,15 @@ export function useTransport(route: Route, viewport?: Viewport) {
   }, [door, trip, journey, stop, spot]);
 
   const vehicles = useMemo(() => {
-    if (net && board.value && stop) return { data: drawArrivals(net, places, board.value.rows) };
+    if (net && board.value && stop)
+      return {
+        data: drawArrivals(net, places, board.value.rows, (row) => {
+          const minutes = minutesTo(row, now);
+          return minutes === undefined ? row.line : `${row.line} · ${minutes ? l.minutes(minutes) : l.due}`;
+        }),
+      };
     if (net && trains.value && line) return { data: drawTrains(net, trains.value.trains) };
-  }, [net, board.value, trains.value, stop, places, line]);
+  }, [net, board.value, trains.value, stop, places, line, now, l]);
 
   return {
     active: !!id,
@@ -340,9 +427,13 @@ export function useTransport(route: Route, viewport?: Viewport) {
     doors,
     door,
     keys,
-    key,
+    open,
     pick,
+    live,
     board,
+    around,
+    links,
+    walks,
     trains,
     status,
     tracks,

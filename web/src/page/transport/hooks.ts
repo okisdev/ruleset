@@ -27,12 +27,34 @@ export function useNow(active: boolean) {
   return now;
 }
 
-/** Asks a feed again after each answer while the page is visible. An answer that is too old counts as none. */
-export function useFeed<T extends { updated: number }>(path: string | undefined, interval: number, oldest: number) {
-  const [attempt, retry] = useState(0);
-  const [state, set] = useState<{ path: string; value?: T }>();
+/** Holds a value back until it has been the same for a moment, for what a pointer only passes over. */
+export function useSettled<T>(value: T, pause: number) {
+  const [settled, settle] = useState(value);
   useEffect(() => {
-    if (!path) return;
+    const timer = setTimeout(() => settle(value), pause);
+    return () => clearTimeout(timer);
+  }, [value, pause]);
+  return settled;
+}
+
+async function answerOf<T extends { updated: number }>(path: string, signal: AbortSignal, oldest: number) {
+  const answer = await request(new URL(path, location.origin), {
+    signal,
+    within: 8000,
+    redirects: 'refuse',
+    limit: 256 * 1024,
+  });
+  const value = answer.json() as T;
+  return answer.status === 200 && Math.abs(Date.now() - value.updated) <= oldest ? value : undefined;
+}
+
+/** Asks feeds again after their answers while the page is visible. An answer that is too old counts as none. */
+export function useFeeds<T extends { updated: number }>(paths: string[], interval: number, oldest: number) {
+  const key = paths.join(' ');
+  const [attempt, retry] = useState(0);
+  const [state, set] = useState<{ key: string; values: (T | undefined)[] }>();
+  useEffect(() => {
+    if (!key) return;
     let timer: ReturnType<typeof setTimeout> | undefined;
     let current: AbortController | undefined;
     const refresh = async () => {
@@ -41,21 +63,12 @@ export function useFeed<T extends { updated: number }>(path: string | undefined,
       if (document.hidden) return;
       const control = new AbortController();
       current = control;
-      let value: T | undefined;
-      try {
-        const answer = await request(new URL(path, location.origin), {
-          signal: control.signal,
-          within: 8000,
-          redirects: 'refuse',
-          limit: 256 * 1024,
-        });
-        const board = answer.json() as T;
-        if (answer.status === 200 && Math.abs(Date.now() - board.updated) <= oldest) value = board;
-      } catch {
-        /* A feed that does not answer leaves the page with its timetable. */
-      }
+      /* A feed that does not answer leaves the page with its timetable. */
+      const values = await Promise.all(
+        key.split(' ').map((path) => answerOf<T>(path, control.signal, oldest).catch(() => undefined)),
+      );
       if (control.signal.aborted) return;
-      set({ path, value });
+      set({ key, values });
       timer = setTimeout(() => void refresh(), interval);
     };
     const begin = () => {
@@ -69,9 +82,13 @@ export function useFeed<T extends { updated: number }>(path: string | undefined,
       current?.abort();
       document.removeEventListener('visibilitychange', begin);
     };
-  }, [path, interval, oldest, attempt]);
-  const own = path && state?.path === path ? state : undefined;
-  return { value: own?.value, failed: !!own && !own.value, retry: () => retry((i) => i + 1) };
+  }, [key, interval, oldest, attempt]);
+  const own = key && state?.key === key ? state : undefined;
+  return { values: own?.values, failed: !!own && !own.values.some(Boolean), retry: () => retry((i) => i + 1) };
+}
+export function useFeed<T extends { updated: number }>(path: string | undefined, interval: number, oldest: number) {
+  const { values, ...rest } = useFeeds<T>(path ? [path] : [], interval, oldest);
+  return { ...rest, value: values?.[0] };
 }
 
 const patience = 20_000;

@@ -1,5 +1,5 @@
 import type { Line, LiveKind, Place } from 'atlas-pipeline/transport/model';
-import type { LiveCall, LiveTrain } from 'atlas-pipeline/transport/live';
+import type { LiveBoard, LiveCall, LiveNotice, LiveStatus, LiveTrain } from 'atlas-pipeline/transport/live';
 import type { Net, Stop } from 'atlas-pipeline/transport/net';
 import { type Drawing, collect } from './draw.ts';
 
@@ -28,6 +28,23 @@ export function lineCoded(net: Net, kind: LiveKind, code: string): Line | undefi
   );
 }
 
+/** A call with the key of the board that it was on. */
+export type Announced = LiveCall & { key: string };
+/** The boards of one place as a single one. It is as old as the oldest of them, and without any of them there is none. */
+export function boardOf(keys: string[], boards: (LiveBoard | undefined)[]) {
+  const known = boards.flatMap((board, i) => (board ? [{ board, key: keys[i] }] : []));
+  if (!known.length) return;
+  return {
+    updated: Math.min(...known.map(({ board }) => board.updated)),
+    rows: known.flatMap(({ board, key }) => board.rows.map((row): Announced => ({ ...row, key }))),
+    messages: [...new Set(known.flatMap(({ board }) => board.message ?? []))],
+    delayed: known.some(({ board }) => board.delayed),
+    unknown: known.every(({ board }) => board.unknown),
+    /** Some of the boards did not answer. */
+    partial: known.length < keys.length,
+  };
+}
+
 /** The call of a pattern that a live arrival is about, when only one fits. */
 export function callOf(net: Net, places: string[], row: LiveCall): Stop | undefined {
   const line = lineCoded(net, 'boards', row.line);
@@ -46,14 +63,24 @@ const marker = (coordinates: [number, number], properties: GeoJSON.GeoJsonProper
   geometry: { type: 'Point', coordinates },
   properties,
 });
-export const drawArrivals = (net: Net, places: string[], rows: LiveCall[]): Drawing =>
+/** Vehicles on their way to the open place, each with what its label says. */
+export const drawArrivals = (net: Net, places: string[], rows: LiveCall[], label: (row: LiveCall) => string): Drawing =>
   collect(
     rows.flatMap((row) => {
       if (!row.position) return [];
+      const line = lineCoded(net, 'boards', row.line)?.id;
       const pattern = callOf(net, places, row)?.pattern;
       const open = pattern && JSON.stringify({ line: pattern.lines[0], pattern: pattern.id });
       return [
-        marker(row.position, { number: row.line, solo: true, stopped: true, bearing: 0, ...(open ? { open } : {}) }),
+        marker(row.position, {
+          number: label(row),
+          solo: true,
+          stopped: true,
+          bearing: 0,
+          ...(line ? { line } : {}),
+          ...(pattern ? { pattern: pattern.id } : {}),
+          ...(open ? { open } : {}),
+        }),
       ];
     }),
   );
@@ -70,3 +97,20 @@ export const drawTrains = (net: Net, trains: LiveTrain[]): Drawing =>
       return [marker([(x + u) / 2, (y + v) / 2], { number, solo: true, stopped: !next, bearing: next ? bearing : 0 })];
     }),
   );
+
+export const linesOf = (net: Net, { lines = [] }: LiveNotice) =>
+  lines.flatMap((code) => lineCoded(net, 'status', code) ?? []);
+/** What the operators say about some lines and the open places, or about the whole network. */
+export function noticesOf(net: Net, places: string[], { notices }: LiveStatus, lines?: Line[]) {
+  const ids = lines && new Set(lines.map(({ id }) => id));
+  const here = notices.filter((notice) => {
+    if (notice.place) return places.length ? places.includes(notice.place) : notice.kind === 'lift' && !lines;
+    return !ids || !notice.lines?.length || linesOf(net, notice).some(({ id }) => ids.has(id));
+  });
+  return {
+    normal: here.filter((notice) => notice.normal),
+    wrong: here.filter((notice) => notice.kind === 'service' && !notice.normal),
+    lifts: here.filter(({ kind }) => kind === 'lift'),
+    crowd: here.find(({ kind }) => kind === 'crowd'),
+  };
+}

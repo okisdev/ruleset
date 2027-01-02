@@ -5,7 +5,7 @@ import type { LiveCall, LiveTrain } from 'atlas-pipeline/transport/live';
 import type { LiveKeys, NetworkEntry } from 'atlas-pipeline/transport/model';
 import { at, city, line, netOf, place } from '../../pipeline/test/transport-sample.ts';
 import { openNetwork } from '../src/transport/data.ts';
-import { boardKeys, callOf, coded, drawArrivals, drawTrains, lineCoded } from '../src/transport/live.ts';
+import { boardKeys, boardOf, callOf, coded, drawArrivals, drawTrains, lineCoded } from '../src/transport/live.ts';
 import { serveNetworks } from './published.ts';
 
 const board = (value: string, rest = {}) => ({ scheme: 'board', value, ...rest });
@@ -85,16 +85,19 @@ test('a bus with a position is on the map and opens the direction that it drives
       row({ line: '7e', position: at(0.6) }),
       row({ line: '7e', to: 'C' }),
     ],
+    ({ line }) => `${line} soon`,
   );
   assert.deepEqual(
     features.map(({ geometry, properties }) => [
       (geometry as GeoJSON.Point).coordinates,
       properties?.number,
+      properties?.line,
+      properties?.pattern,
       properties?.open,
     ]),
     [
-      [at(0.5), '7e', '{"line":"seven","pattern":"seven.2"}'],
-      [at(0.6), '7e', undefined],
+      [at(0.5), '7e soon', 'seven', 'seven.2', '{"line":"seven","pattern":"seven.2"}'],
+      [at(0.6), '7e soon', 'seven', undefined, undefined],
     ],
   );
 });
@@ -182,4 +185,29 @@ test('the codes that the feeds answer with lead to stations and lines', async ()
     const found = callOf(singapore, [pattern.calls[5]], row({ line: '190', to }));
     assert.deepEqual([found?.pattern.id, found?.index], [pattern.id, 5]);
   }
+});
+
+test('the boards of a place are one, which is as old as the oldest and names what is missing', () => {
+  const calls = (...lines: string[]) => lines.map((line) => row({ line }));
+  assert.equal(boardOf(['A', 'B'], [undefined, undefined]), undefined);
+  const both = boardOf(
+    ['A', 'B'],
+    [
+      { updated: 9, rows: calls('8'), message: 'Crowded' },
+      { updated: 5, rows: calls('7e'), message: 'Crowded', delayed: true, unknown: true },
+    ],
+  )!;
+  assert.deepEqual(
+    both.rows.map(({ line, key }) => [line, key]),
+    [
+      ['8', 'A'],
+      ['7e', 'B'],
+    ],
+  );
+  assert.deepEqual(
+    [both.updated, both.messages, both.delayed, both.unknown, both.partial],
+    [5, ['Crowded'], true, false, false],
+  );
+  const one = boardOf(['A', 'B'], [undefined, { updated: 5, rows: [], unknown: true }])!;
+  assert.deepEqual([one.partial, one.unknown, one.messages], [true, true, []]);
 });

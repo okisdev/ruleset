@@ -1,5 +1,15 @@
-import type { FilterSpecification, LayerSpecification } from 'maplibre-gl';
+import type { ExpressionSpecification, FilterSpecification, LayerSpecification } from 'maplibre-gl';
 import type { Words } from '../words/en.ts';
+
+/** One look for the line that the reader points at, or for all while there is none, and another one for the rest. */
+export const ofLine = (own: number | ExpressionSpecification, rest: number): ExpressionSpecification => [
+  'case',
+  ['in', ['global-state', 'line'], ['literal', ['', null]]],
+  own,
+  ['==', ['get', 'line'], ['global-state', 'line']],
+  own,
+  rest,
+];
 
 /** What the map draws of an open network. */
 export function networkLayers(dark: boolean, words: Words): LayerSpecification[] {
@@ -25,7 +35,7 @@ export function networkLayers(dark: boolean, words: Words): LayerSpecification[]
           ['match', ['get', 'kind'], 'high-speed', colors[0], 'intercity', colors[1], 'suburban', colors[2], colors[3]],
         ],
         'line-width': ['interpolate', ['linear'], ['zoom'], 2, 0.65, 6, 1.35, 12, 2.4, 16, 4],
-        'line-opacity': ['case', ['==', ['get', 'service'], true], 0.4, 0.85],
+        'line-opacity': ofLine(['case', ['==', ['get', 'service'], true], 0.4, 0.85], 0.16),
       },
     },
     {
@@ -35,7 +45,7 @@ export function networkLayers(dark: boolean, words: Words): LayerSpecification[]
       filter: ['==', ['get', 'sketch'], true],
       paint: {
         'line-color': ['to-color', ['get', 'color']],
-        'line-opacity': 0.9,
+        'line-opacity': ofLine(0.9, 0.2),
         'line-width': 2.4,
         'line-dasharray': [2, 2],
       },

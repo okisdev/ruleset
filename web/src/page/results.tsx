@@ -20,6 +20,13 @@ interface Row extends About {
 function rowOf(subject: Subject, directory: Directory, words: Words): Row {
   const place = (code: string | null | undefined) => (code ? placeName(code, words) : undefined);
   const networkName = (id: string) => directory.transport.find((network) => network.id === id)?.[words.field];
+  if ('operator' in subject)
+    return {
+      icon: <LandmarkIcon />,
+      title: subject.operator[words.field],
+      what: words.transport.operator,
+      where: networkName(subject.network),
+    };
   if ('trip' in subject) return { icon: <LocomotiveIcon />, title: subject.trip, what: networkName(subject.network) };
   if ('network' in subject) {
     const { network } = subject;

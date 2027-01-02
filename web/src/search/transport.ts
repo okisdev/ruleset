@@ -1,10 +1,13 @@
 import type { PageNetwork } from 'atlas-pipeline/formats';
 import { serviceTime } from 'atlas-pipeline/service-day';
-import type { TransportName } from 'atlas-pipeline/transport/model';
+import type { Line, Place, TransportName } from 'atlas-pipeline/transport/model';
+import type { Net } from 'atlas-pipeline/transport/net';
 import { entriesFor } from 'atlas-pipeline/transport/timetable';
 import { exactShard, isCommon } from 'atlas-pipeline/names';
 import { inTurn, numbersOf, readIndex } from '../transport/data.ts';
-import { AROUND, type Hit, OPEN, WHOLE } from './hit.ts';
+import { findIn } from '../transport/find.ts';
+import type { Route } from '../page/route.ts';
+import { AROUND, type Hit, OPEN, START, WHOLE } from './hit.ts';
 import { fitting } from './stations.ts';
 import { plain, wordsOf } from './text.ts';
 
@@ -71,6 +74,52 @@ export function transportHits(
     })
     .sort((a, b) => a.fit - b.fit || b.weight - a.weight)
     .slice(0, MOST);
+}
+
+const mostInside = 12;
+const nameOf = (network: string, kind: TransportName['kind'], { id, name, zh, zhHant }: Line | Place, code?: string) =>
+  ({ network, kind, id, name, zh, zhHant, code, weight: 0 }) satisfies TransportName;
+/**
+ * What a text finds in the open network, which knows more names than the files that lead to it. With a stop to begin at
+ * it finds only where a trip can go.
+ */
+export function hitsIn(net: Net, text: string, from?: Route): Hit[] {
+  const network = net.entry.id;
+  const { places, lines, operators } = findIn(net, text, mostInside);
+  const common = { fit: START, weight: OPEN };
+  const stops = places
+    .filter(({ id }) => id !== from?.stop)
+    .map((place): Hit => ({
+      ...common,
+      key: `${place.listed ? 'station' : 'stop'} ${place.id}`,
+      to: from ? { ...from, to: place.id } : { network, stop: place.id },
+      subject: { transport: nameOf(network, place.kind, place, net.signs(place)[0]) },
+    }));
+  if (from) return stops;
+  return [
+    ...lines.map((line): Hit => ({
+      ...common,
+      key: `line ${line.id}`,
+      to: { network, line: line.id },
+      subject: { transport: { ...nameOf(network, 'line', line, line.sign), mode: line.mode } },
+    })),
+    ...stops,
+    ...operators.map(({ id, name, zh, zhHant }): Hit => ({
+      ...common,
+      key: `operator ${id}`,
+      to: { network, operator: id },
+      subject: { operator: { name, zh, zhHant }, network },
+    })),
+  ];
+}
+
+/** The open network answers before the rest of the world, but after a train whose number was asked for. */
+export function insideFirst(inside: Hit[], world: Hit[]): Hit[] {
+  if (!inside.length) return world;
+  const own = new Set(inside.map(({ key }) => key));
+  const others = world.filter(({ key }) => !own.has(key));
+  const isTrip = ({ subject }: Hit) => 'trip' in subject;
+  return [...others.filter(isTrip), ...inside, ...others.filter((hit) => !isTrip(hit))];
 }
 
 /** The networks whose trains have numbers that look like the text. */

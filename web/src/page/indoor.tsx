@@ -76,23 +76,22 @@ function FloorMap({ network, place, exit, plan }: Inside & { plan: StationPlan }
   const groups = Map.groupBy(current.facilities, (f) => f[field] || f.kind);
   const selected = item ? groups.get(item) : current.facilities.filter((f) => exit && f.ref === exit);
   return (
-    <>
-      <div className="rail-date">
-        <select
-          aria-label={l.floor}
-          value={idx}
-          onChange={(e) => {
-            index(Number(e.target.value));
-            focus(undefined);
-          }}
-        >
-          {plan.floors.map((f, i) => (
-            <option key={i} value={i}>
-              {f[field]} · {f.ordinal}
-            </option>
-          ))}
-        </select>
-      </div>
+    <div className="floor">
+      <nav className="tools" aria-label={l.floor}>
+        {plan.floors.map((f, i) => (
+          <button
+            key={i}
+            type="button"
+            aria-pressed={i === idx}
+            onClick={() => {
+              index(i);
+              focus(undefined);
+            }}
+          >
+            {f[field]}
+          </button>
+        ))}
+      </nav>
       <svg className="floor-plan" role="img" aria-label={current[field]} viewBox="0 0 320 212">
         <path
           d={path(current.rings)}
@@ -147,95 +146,86 @@ function FloorMap({ network, place, exit, plan }: Inside & { plan: StationPlan }
           />
         ))}
       </svg>
-      <nav className="floor-items">
-        {[...groups.entries()].map(([label, items]) => (
-          <button
-            key={label}
-            type="button"
-            aria-pressed={item === label}
-            onClick={() => focus(label === item ? undefined : label)}
-          >
-            {label}
-            {items.length > 1 ? ' · ' + items.length : ''}
-          </button>
-        ))}
-      </nav>
-      <details className="transit-details inside-path" open={walk} onToggle={(e) => setWalk(e.currentTarget.open)}>
-        <summary>{l.indoorWalk}</summary>
-        {!graph.value ? (
-          <Waiting {...graph} />
-        ) : (
-          <>
-            {([from, to] as const).map((value, i) => (
-              <div className="rail-date" key={i}>
-                <select
-                  value={value}
-                  aria-label={i === 0 ? l.insideFrom : l.to}
-                  onChange={(e) => {
-                    const v = e.target.value;
-                    (i ? setEnd : setStart)(v);
-                    index(Number(v.split('/')[0]));
-                    focus(undefined);
-                  }}
-                >
-                  {choices.map((c) => (
-                    <option key={c.key} value={c.key}>
-                      {c.label}
-                    </option>
-                  ))}
-                </select>
-              </div>
-            ))}
-            <nav className="rail-actions">
-              {(Object.keys(walkModes) as WalkMode[]).map((m) => (
-                <button key={m} type="button" aria-pressed={mode === m} onClick={() => setMode(m)}>
-                  {l[walkModes[m]]}
-                </button>
+      <div>
+        <nav className="tools">
+          {[...groups.entries()].map(([label, items]) => (
+            <button
+              key={label}
+              type="button"
+              aria-pressed={item === label}
+              onClick={() => focus(label === item ? undefined : label)}
+            >
+              {label}
+              {items.length > 1 ? ' · ' + items.length : ''}
+            </button>
+          ))}
+        </nav>
+        <details className="more" open={walk} onToggle={(e) => setWalk(e.currentTarget.open)}>
+          <summary>{l.indoorWalk}</summary>
+          {!graph.value ? (
+            <Waiting {...graph} />
+          ) : (
+            <>
+              {([from, to] as const).map((value, i) => (
+                <div className="tools" key={i}>
+                  <select
+                    value={value}
+                    aria-label={i === 0 ? l.insideFrom : l.to}
+                    onChange={(e) => {
+                      const v = e.target.value;
+                      (i ? setEnd : setStart)(v);
+                      index(Number(v.split('/')[0]));
+                      focus(undefined);
+                    }}
+                  >
+                    {choices.map((c) => (
+                      <option key={c.key} value={c.key}>
+                        {c.label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
               ))}
-            </nav>
-            {pathInfo ? (
-              <p className="inside-result">
-                {pathInfo.metres} m ·{' '}
-                {pathInfo.steps
-                  .filter((s, i, all) => !i || s.kind !== all[i - 1].kind)
-                  .map((s) => l.paths[s.kind])
-                  .join(' → ')}
-              </p>
-            ) : (
-              <p>{l.noPath}</p>
-            )}
-            <p className="rail-note">{l.indoorNote}</p>
-          </>
-        )}
-      </details>
-      <small className="credit">
-        {plan.asOf.replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3')}
-        {source && (
-          <>
-            {' · '}
-            <a href={source.url} target="_blank" rel="noopener">
-              {source.name}
-            </a>
-          </>
-        )}
-      </small>
-    </>
+              <nav className="tools">
+                {(Object.keys(walkModes) as WalkMode[]).map((m) => (
+                  <button key={m} type="button" aria-pressed={mode === m} onClick={() => setMode(m)}>
+                    {l[walkModes[m]]}
+                  </button>
+                ))}
+              </nav>
+              {pathInfo ? (
+                <p>
+                  {pathInfo.metres} m ·{' '}
+                  {pathInfo.steps
+                    .filter((s, i, all) => !i || s.kind !== all[i - 1].kind)
+                    .map((s) => l.paths[s.kind])
+                    .join(' → ')}
+                </p>
+              ) : (
+                <p>{l.noPath}</p>
+              )}
+              <p className="note">{l.indoorNote}</p>
+            </>
+          )}
+        </details>
+        <small className="credit">
+          {plan.asOf.replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3')}
+          {source && (
+            <>
+              {' · '}
+              <a href={source.url} target="_blank" rel="noopener">
+                {source.name}
+              </a>
+            </>
+          )}
+        </small>
+      </div>
+    </div>
   );
 }
-/** The floors of a station, which open at once for somebody who asked for one of its exits. */
+/** The floors of a station, which begin with the one that has the chosen exit. */
 export function Indoors({ network, place, exit }: Inside) {
-  const [show, set] = useState(!!exit);
-  const { transport: l } = useWords();
-  const plan = useLoaded(show ? `${network.id} ${place}` : undefined, () => planOf(network.id, place));
-  return (
-    <details open={show} className="transit-details floor" onToggle={(e) => set(e.currentTarget.open)}>
-      <summary>{l.indoor}</summary>
-      {show &&
-        (plan.value ? (
-          <FloorMap network={network} place={place} exit={exit} plan={plan.value} />
-        ) : (
-          <Waiting {...plan} />
-        ))}
-    </details>
-  );
+  const plan = useLoaded(`${network.id} ${place}`, () => planOf(network.id, place));
+  if (!plan.value) return <Waiting {...plan} />;
+  return <FloorMap network={network} place={place} exit={exit} plan={plan.value} />;
 }

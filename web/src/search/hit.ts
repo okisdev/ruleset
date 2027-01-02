@@ -2,6 +2,7 @@ import type {
   Airport,
   PageBrand as Brand,
   PageCity as City,
+  Names,
   OrganizationKind,
   OrganizationNames,
   PageNetwork,
@@ -17,6 +18,8 @@ export type Subject =
   | { network: PageNetwork }
   /** A line or a place of a network. */
   | { transport: TransportName }
+  /** Who runs lines of a network. */
+  | { operator: Names; network: string }
   /** The number of a train. */
   | { trip: string; network: string }
   | { brand: Brand; place?: string }

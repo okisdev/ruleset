@@ -17,11 +17,13 @@ import { placeName } from './directory.ts';
 import { canPreload } from './loading.ts';
 import { registerBasemap, watchBasemap, type MapStatus } from './basemap.ts';
 import { flightsOf } from './flights.ts';
+import { coveredBy, footNow, useFoot } from './foot.ts';
 import { airportsOf, citiesOf, locationsOf, pointKey, type MapPoint, type Viewport } from './points.ts';
 import { imageOf, MapChoices, MapSigns, type MapChoice } from './map-signs.tsx';
 import type { Area, AreaFile } from '../areas.ts';
 import { areasForMap } from './area-map.ts';
 import type { Kind } from './kinds.ts';
+import { light as pointAt, useLit } from './lit.ts';
 import { useWords } from './language.ts';
 import type { Route } from './route.ts';
 import type { Playback } from './transport/player.tsx';
@@ -41,11 +43,11 @@ const world = () =>
   narrow.matches
     ? { center: [70, 26] as [number, number], zoom: 0.9 }
     : { center: [11, 28] as [number, number], zoom: Math.max(0.6, Math.log2(innerWidth / 512)) };
-/** The bar and its card take the bottom of the map. */
-const room = () =>
-  narrow.matches
-    ? { top: 64, right: 24, bottom: innerHeight * 0.55, left: 24 }
-    : { top: 72, right: 72, bottom: Math.min(400, innerHeight * 0.42), left: 72 };
+/** The panel takes the bottom of the map. */
+const room = () => {
+  const bottom = coveredBy(footNow(), window) + 24;
+  return narrow.matches ? { top: 64, right: 24, bottom, left: 24 } : { top: 72, right: 72, bottom, left: 72 };
+};
 const noPadding = { top: 0, right: 0, bottom: 0, left: 0 };
 
 /** MapLibre constrains the destination zoom against the padding at the start of a flight. */
@@ -396,6 +398,23 @@ export default function WorldMap({
             { layers: objects() },
           )
         : [];
+    /** What the pointer is on in an open network, for the rows that are about it. */
+    const railUnder = (event: MapMouseEvent): Parameters<typeof pointAt>[0] => {
+      if (!created.getLayer('train-position')) return;
+      const { x, y } = event.point;
+      const [top] = created.queryRenderedFeatures(
+        [
+          [x - 6, y - 6],
+          [x + 6, y + 6],
+        ],
+        { layers: ['train-position', 'train-label', 'urban-stop', 'urban-name', 'point', 'point-name', 'rail-tracks'] },
+      );
+      if (!top) return;
+      const { code, line, pattern } = top.properties;
+      if (line && !code) return { key: `line ${line}`, pattern, map: true };
+      const id = top.source === 'points' ? latest.current.pointIndex.get(code)?.id : code;
+      return id && { key: `place ${id}`, map: true };
+    };
     const keyboard = (event: KeyboardEvent) => {
       if (event.key !== 'Enter' || latest.current.flights || !created.getLayer('town')) return;
       event.preventDefault();
@@ -410,13 +429,17 @@ export default function WorldMap({
         if (!flight && nearby(event).length) created.getCanvas().style.cursor = 'pointer';
         return;
       }
+      if (latest.current.onRailLine) pointAt(railUnder(event));
       const hit = nearby(event).length > 0;
       const area = !hit && areaUnder(event);
       if (area) return light(area.id, 'areas');
       light(hit ? undefined : under(event));
       if (hit) created.getCanvas().style.cursor = 'pointer';
     });
-    created.on('mouseout', () => light());
+    created.on('mouseout', () => {
+      light();
+      pointAt(undefined);
+    });
     created.on('movestart', () => {
       light();
       setChoices([]);
@@ -584,6 +607,19 @@ export default function WorldMap({
         duration: still.matches ? 0 : 350,
       });
   }, [ready, map, playback]);
+  const pointed = useLit();
+  useEffect(() => {
+    if (!ready || !map?.getSource('lit')) return;
+    const [kind, id] = pointed?.key.split(' ') ?? [];
+    map.setGlobalStateProperty('line', kind === 'line' ? id : '');
+    void map.getSource<GeoJSONSource>('lit')!.setData({
+      type: 'FeatureCollection',
+      features:
+        pointed?.at && !pointed.map
+          ? [{ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: pointed.at } }]
+          : [],
+    });
+  }, [ready, map, pointed]);
   const colored = lit.join(' ');
   useEffect(() => {
     if (!ready || !map!.getSource('places')) return;
@@ -664,6 +700,20 @@ export default function WorldMap({
     ];
     fitTo(bounds, spot ? spotZoom : 8, room());
   }, [map, key, spot, spotZoom, frame, selectedArea, railBounds]);
+
+  /** What was in the middle of the free part of the map stays there when the panel takes more or less of it. */
+  const foot = useFoot();
+  const covered = useRef(0);
+  const aimed = useRef(false);
+  aimed.current = Boolean(spot || frame || key);
+  useEffect(() => {
+    if (foot.held) return;
+    const next = coveredBy(foot, window);
+    const more = next - covered.current;
+    covered.current = next;
+    if (map && more !== next && Math.abs(more) > 1 && !map.isMoving() && aimed.current)
+      map.panBy([0, more / 2], { duration: still.matches ? 0 : 280 });
+  }, [map, foot]);
 
   return (
     <>

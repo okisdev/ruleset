@@ -27,7 +27,7 @@ export interface Route {
   trip?: string;
   /** Lines to compare on the map. */
   lines?: string;
-  /** A mode, or what the map and the list show instead of the lines. */
+  /** The open view of a page, or a mode of a network. The map shows what it is about. */
   layer?: string;
   sort?: string;
   /** Which of the ways to go there. */
@@ -105,6 +105,8 @@ interface Mark {
   over?: true;
   /** The result that was opened. */
   at?: string;
+  /** The open stop of a search for where a trip from it goes. */
+  from?: Route;
 }
 
 const listeners = new Set<() => void>();

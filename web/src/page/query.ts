@@ -6,12 +6,12 @@ import { markNow, push, replace, type Route, routeNow } from './route.ts';
 const PAUSE = 250;
 
 /** Puts the text in the address. A search over another page is an entry of its own, so that going back leads there. */
-function write(text: string) {
+function write(text: string, from?: Route) {
   const { q } = routeNow();
   const next = text.trim();
   if (!isQuery(next) || q === next) return;
-  if (q) replace({ q: next }, { ...markNow(), at: undefined });
-  else push({ q: next }, { over: true });
+  if (q) replace({ q: next }, { ...markNow(), at: undefined, from });
+  else push({ q: next }, { over: true, from });
 }
 
 /** The text of the field, which lives in the address too. */
@@ -19,6 +19,8 @@ export function useQuery() {
   const [query, setQuery] = useState(() => routeNow().q ?? '');
   /** The result that was open before the reader came back. */
   const [opened, setOpened] = useState(() => markNow().at);
+  /** The stop that a trip begins at, while the field asks where it goes. */
+  const [from, depart] = useState(() => markNow().from);
   /** The field was emptied by hand, so the entry that this leads back to must not fill it. */
   const emptied = useRef(false);
   useEffect(() => {
@@ -26,6 +28,7 @@ export function useQuery() {
       if (!emptied.current) {
         setQuery(routeNow().q ?? '');
         setOpened(markNow().at);
+        depart(markNow().from);
       }
       emptied.current = false;
     };
@@ -34,9 +37,9 @@ export function useQuery() {
   }, []);
   useEffect(() => {
     if (!query) return;
-    const pause = setTimeout(() => write(query), PAUSE);
+    const pause = setTimeout(() => write(query, from), PAUSE);
     return () => clearTimeout(pause);
-  }, [query]);
+  }, [query, from]);
 
   const change = (text: string) => {
     setQuery(text);
@@ -51,12 +54,13 @@ export function useQuery() {
   const leave = (to: Route, at?: string) => {
     const searching = isQuery(query);
     if (searching) {
-      write(query);
+      write(query, from);
       replace(routeNow(), { ...markNow(), at });
     }
     push(to, searching ? { found: true } : {});
     setQuery('');
     setOpened(undefined);
+    depart(undefined);
   };
-  return { query, opened, change, leave };
+  return { query, opened, from, depart, change, leave };
 }

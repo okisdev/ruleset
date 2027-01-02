@@ -1,7 +1,10 @@
+import { IconButton } from '@mokiea/react/button';
+import { XIcon } from '@mokiea/react/icon';
 import type { Viewport } from 'atlas-pipeline/formats';
 import { serviceDay } from 'atlas-pipeline/service-day';
 import { daySeconds } from 'atlas-pipeline/transport/calendar';
 import { type Pattern, type Point, tripKey } from 'atlas-pipeline/transport/model';
+import type { Net } from 'atlas-pipeline/transport/net';
 import { type Book, offsetsFor } from 'atlas-pipeline/transport/timetable';
 import { type ReactNode, useEffect, useMemo, useState } from 'react';
 import { type FoundTrip, inTurn, sectionsOf, windowsOf } from '../../transport/data.ts';
@@ -34,6 +37,7 @@ const mostSections = 2500;
 const vehicle = (
   { position, bearing, status }: Sample,
   number: string,
+  line: string | undefined,
   solo: boolean,
   open?: Record<string, string>,
 ): GeoJSON.Feature => ({
@@ -44,6 +48,7 @@ const vehicle = (
     solo,
     stopped: status !== 'moving',
     bearing: bearing ?? 0,
+    ...(line ? { line } : {}),
     ...(open ? { open: JSON.stringify(open) } : {}),
   },
 });
@@ -91,8 +96,8 @@ function Controls({
   const { transport: l } = useWords();
   const { second, running, rate, setRate, toggle, jump, first, last } = player;
   return (
-    <div className="rail-player">
-      <div className="rail-actions">
+    <div className="player">
+      <div className="tools">
         <button type="button" onClick={toggle}>
           {running ? l.pause : l.play}
         </button>
@@ -105,33 +110,31 @@ function Controls({
           ))}
         </select>
         {children}
-        <button type="button" aria-label={l.stop} onClick={onClose}>
-          ×
-        </button>
       </div>
-      <input
-        type="range"
-        aria-label={l.timeline}
-        aria-valuetext={clock(second)}
-        min={first}
-        max={last}
-        step={1}
-        value={second}
-        onChange={(event) => jump(Number(event.target.value))}
-      />
-      <div className="rail-ticks">
+      <div className="track">
         <span>{clock(first)}</span>
+        <input
+          type="range"
+          aria-label={l.timeline}
+          aria-valuetext={clock(second)}
+          min={first}
+          max={last}
+          step={1}
+          value={second}
+          onChange={(event) => jump(Number(event.target.value))}
+        />
         <span>{clock(last)}</span>
       </div>
-      <div className="rail-caption">
+      <p>
         <strong>{l.playing}</strong>
         {caption}
-      </div>
+      </p>
+      <IconButton label={l.stop} size="sm" icon={<XIcon />} onClick={onClose} />
     </div>
   );
 }
 
-const positionsOf = ({ net }: Pick<OpenView, 'net'>, { calls }: Pattern) => calls.map((id) => net.place(id)?.position);
+const positionsOf = (net: Net, { calls }: Pattern) => calls.map((id) => net.place(id)?.position);
 
 /** One trip on its track, without the parts that no source has. */
 function OneTrip({ view, found, display, onClose }: Props & PlayerProps & { found: FoundTrip; onClose: () => void }) {
@@ -146,16 +149,16 @@ function OneTrip({ view, found, display, onClose }: Props & PlayerProps & { foun
       const path = sections && pathBetween(sections, pattern.path?.[i] ?? undefined, from);
       return path && measure(path);
     });
-    return motionOf(times, positionsOf(view, pattern), (i) => parts[i]);
-  }, [times, view, pattern, sections]);
+    return motionOf(times, positionsOf(net, pattern), (i) => parts[i]);
+  }, [times, net, pattern, sections]);
   const sample = useMemo(() => sampler(player.second), [sampler, player.second]);
   const number = trip[5]?.[0] ?? line?.sign ?? '';
   useEffect(() => {
     display({
-      data: collect(sample.position ? [vehicle(sample, number, true)] : []),
+      data: collect(sample.position ? [vehicle(sample, number, pattern.lines[0], true)] : []),
       focus: follow ? sample.position : undefined,
     });
-  }, [sample, number, follow, display]);
+  }, [sample, number, pattern, follow, display]);
   const next = pattern.calls[sample.index + 1];
   const status = {
     before: l.dwelling,
@@ -296,7 +299,7 @@ function AllTrips({ view, viewport, display, onClose }: Props & PlayerProps & { 
       .filter((run) => !kind || run.kind === kind)
       .map((run) => {
         const { pattern, times } = run;
-        const positions = positionsOf({ net }, pattern);
+        const positions = positionsOf(net, pattern);
         const between = (i: number) => {
           const number = pattern.path?.[i] ?? undefined;
           if (number === undefined) return;
@@ -318,7 +321,7 @@ function AllTrips({ view, viewport, display, onClose }: Props & PlayerProps & { 
         if (player.second < times[1] || player.second > times.at(-2)!) return [];
         const at = sample(player.second);
         if (!at.position || (viewport && !inView(at.position, viewport))) return [];
-        return [vehicle(at, number, false, { trip: key, stop: pattern.calls[0], day: began })];
+        return [vehicle(at, number, pattern.lines[0], false, { trip: key, stop: pattern.calls[0], day: began })];
       }),
     [samplers, player.second, viewport],
   );
@@ -350,44 +353,9 @@ function AllTrips({ view, viewport, display, onClose }: Props & PlayerProps & { 
   );
 }
 
-function Opener({
-  label,
-  display,
-  children,
-}: {
-  label: string;
-  display: PlayerProps['display'];
-  children: (close: () => void) => ReactNode;
-}) {
-  const [open, show] = useState(false);
+/** Plays the open trip, or everything that runs in the part of the map that is shown. */
+export function Player({ found, ...props }: Props & PlayerProps & { found?: FoundTrip; onClose: () => void }) {
+  const { display } = props;
   useEffect(() => () => display(undefined), [display]);
-  const close = () => {
-    show(false);
-    display(undefined);
-  };
-  if (open) return children(close);
-  return (
-    <nav className="chips rail-replay">
-      <button type="button" onClick={() => show(true)}>
-        {label}
-      </button>
-    </nav>
-  );
-}
-export function TripPlayer(props: Props & PlayerProps & { found: FoundTrip }) {
-  const { transport: l } = useWords();
-  return (
-    <Opener label={l.replay} display={props.display}>
-      {(close) => <OneTrip {...props} onClose={close} />}
-    </Opener>
-  );
-}
-export function TrafficPlayer(props: Props & PlayerProps) {
-  const { transport: l } = useWords();
-  if (!props.view.net.has('motion')) return null;
-  return (
-    <Opener label={l.traffic} display={props.display}>
-      {(close) => <AllTrips {...props} onClose={close} />}
-    </Opener>
-  );
+  return found ? <OneTrip {...props} found={found} /> : <AllTrips {...props} />;
 }

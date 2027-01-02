@@ -69,15 +69,154 @@ function CheckIn({ t, airline, directory, go }: Props & { t: Terminal }) {
   );
 }
 
-export function Guide(props: Props) {
-  const { directory, airport, station, airline, go } = props;
+/** The terminals of an airport, those next to a station, or where an airline usually checks in. */
+function Terminals(props: Props & { guide: AirportGuide; terminals: Terminal[] }) {
+  const { directory, airline, go, guide, terminals } = props;
   const { field, guide: w } = useWords();
-  const known = directory.guide;
-  const active = airport
-    ? known.airports.includes(airport)
+  const targets = new Map(guide.terminals.map((t) => [t.id, t]));
+  return (
+    <div className="columns">
+      {terminals.map((t) => (
+        <div key={t.id} className="access">
+          {!airline && (
+            <>
+              <b>
+                <Go go={go} to={destination(directory, t.airport)}>
+                  {codeOf(directory, t.airport)} · {t.terminal}
+                </Go>
+              </b>
+              {t.stations.map((id) => {
+                const stop = guide.stations.find((s) => s.id === id);
+                return (
+                  stop && (
+                    <p key={id}>
+                      <Go go={go} to={{ station: id, place: stop.region }}>
+                        {stop[field]}
+                      </Go>
+                      {t.walkMinutes && ' · ' + w.walkTime(t.walkMinutes)}
+                      {t.stationVia && ' · ' + w.via(targets.get(t.stationVia)!.terminal)}
+                    </p>
+                  )
+                );
+              })}
+              {t.transfers.map((x, i) => {
+                const target = targets.get(x.to)!;
+                return (
+                  <p key={i}>
+                    →{' '}
+                    {target.airport === t.airport ? (
+                      target.terminal
+                    ) : (
+                      <Go go={go} to={destination(directory, target.airport)}>
+                        {codeOf(directory, target.airport)} · {target.terminal}
+                      </Go>
+                    )}{' '}
+                    ·{' '}
+                    {[w[x.mode], w[x.area], x.via, x.minutes && w.minutes(x.minutes, x.maxMinutes)]
+                      .filter(Boolean)
+                      .join(' · ')}
+                  </p>
+                );
+              })}
+            </>
+          )}
+          <CheckIn {...props} t={t} />
+          <p>
+            <a target="_blank" rel="noreferrer" href={t.map}>
+              {w.map}
+            </a>
+          </p>
+          <Reference record={t} />
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function Facilities({ facilities }: { facilities: AirportGuide['facilities'] }) {
+  const { field, guide: w } = useWords();
+  return (
+    <div className="columns">
+      {facilities.map((f) => (
+        <div key={f.id} className="access">
+          <b>{f[field]}</b>
+          <p>
+            {[w[f.kind], f.terminal, w[f.side], f.level, f.nearGate && w.gate(f.nearGate)].filter(Boolean).join(' · ')}
+          </p>
+          {f.eligibility && (
+            <a href={f.eligibility} target="_blank" rel="noreferrer">
+              {f.hours === f.eligibility ? w.entryHours : w.entry}
+            </a>
+          )}
+          {f.hours && f.hours !== f.eligibility && (
+            <a href={f.hours} target="_blank" rel="noreferrer">
+              {w.hours}
+            </a>
+          )}
+          <Reference record={f} />
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function Service({ service }: { service: AirportGuide['services'][number] }) {
+  const { field, guide: w } = useWords();
+  const { apps, loyalty, links } = service;
+  return (
+    <>
+      {links && (
+        <div className="chips">
+          {(['manageBooking', 'checkIn', 'flightStatus', 'contact'] as const).map(
+            (k) =>
+              links[k] && (
+                <a key={k} href={links[k]} rel="noreferrer" target="_blank">
+                  {w[k]}
+                </a>
+              ),
+          )}
+          {apps?.ios && (
+            <a target="_blank" rel="noreferrer" href={'https://apps.apple.com/app/id' + apps.ios}>
+              App Store
+            </a>
+          )}
+          {apps?.android && (
+            <a target="_blank" rel="noreferrer" href={'https://play.google.com/store/apps/details?id=' + apps.android}>
+              Google Play
+            </a>
+          )}
+        </div>
+      )}
+      {loyalty && (
+        <p>
+          {w.loyalty} ·{' '}
+          <a target="_blank" rel="noreferrer" href={loyalty.url}>
+            {loyalty[field] ?? loyalty.name}
+          </a>{' '}
+          · {loyalty.currency}
+        </p>
+      )}
+      <Reference record={service} />
+    </>
+  );
+}
+
+/** Whether the guide knows an airport, a station or an airline. */
+export const isGuided = (
+  { guide }: Shared['directory'],
+  { airport, station, airline }: Omit<Props, 'directory' | 'go'>,
+) =>
+  airport
+    ? guide.airports.includes(airport)
     : station
-      ? known.stations.includes(station)
-      : airline && known.airlines.includes(airline);
+      ? guide.stations.includes(station)
+      : !!airline && guide.airlines.includes(airline);
+
+/** What travellers need at an airport, next to a station or from an airline. */
+export function Guide(props: Props) {
+  const { directory, airport, station, airline } = props;
+  const { guide: w } = useWords();
+  const active = isGuided(directory, props);
   const asked = useAsked(active ? 'guide' : undefined, readGuide);
   if (!active) return null;
   const guide = asked.value;
@@ -91,140 +230,21 @@ export function Guide(props: Props) {
   );
   const facilities = guide.facilities.filter((f) => f.airport === airport);
   const service = guide.services.find((s) => s.id === airline);
-  const targets = new Map(guide.terminals.map((t) => [t.id, t]));
-  const apps = service?.apps;
-  const loyalty = service?.loyalty;
-  const links = service?.links;
   return (
-    <section className="guide">
-      {service && (
-        <>
-          {links && (
-            <div className="chips">
-              {(['manageBooking', 'checkIn', 'flightStatus', 'contact'] as const).map(
-                (k) =>
-                  links[k] && (
-                    <a key={k} href={links[k]} rel="noreferrer" target="_blank">
-                      {w[k]}
-                    </a>
-                  ),
-              )}
-              {apps?.ios && (
-                <a target="_blank" rel="noreferrer" href={'https://apps.apple.com/app/id' + apps.ios}>
-                  App Store
-                </a>
-              )}
-              {apps?.android && (
-                <a
-                  target="_blank"
-                  rel="noreferrer"
-                  href={'https://play.google.com/store/apps/details?id=' + apps.android}
-                >
-                  Google Play
-                </a>
-              )}
-            </div>
-          )}
-          {loyalty && (
-            <p>
-              {w.loyalty} ·{' '}
-              <a target="_blank" rel="noreferrer" href={loyalty.url}>
-                {loyalty[field] ?? loyalty.name}
-              </a>{' '}
-              · {loyalty.currency}
-            </p>
-          )}
-          <Reference record={service} />
-        </>
-      )}
+    <div className="guide">
+      {service && <Service service={service} />}
       {terminals.length > 0 && (
-        <details>
-          <summary>
-            {airline ? w.typical : w.access} · {terminals.length}
-          </summary>
-          {terminals.map((t) => (
-            <div key={t.id} className="access">
-              {!airline && (
-                <>
-                  <b>
-                    <Go go={go} to={destination(directory, t.airport)}>
-                      {codeOf(directory, t.airport)} · {t.terminal}
-                    </Go>
-                  </b>
-                  {t.stations.map((id) => {
-                    const stop = guide.stations.find((s) => s.id === id);
-                    return (
-                      stop && (
-                        <p key={id}>
-                          <Go go={go} to={{ station: id, place: stop.region }}>
-                            {stop[field]}
-                          </Go>
-                          {t.walkMinutes && ' · ' + w.walkTime(t.walkMinutes)}
-                          {t.stationVia && ' · ' + w.via(targets.get(t.stationVia)!.terminal)}
-                        </p>
-                      )
-                    );
-                  })}
-                  {t.transfers.map((x, i) => {
-                    const target = targets.get(x.to)!;
-                    return (
-                      <p key={i}>
-                        →{' '}
-                        {target.airport === t.airport ? (
-                          target.terminal
-                        ) : (
-                          <Go go={go} to={destination(directory, target.airport)}>
-                            {codeOf(directory, target.airport)} · {target.terminal}
-                          </Go>
-                        )}{' '}
-                        ·{' '}
-                        {[w[x.mode], w[x.area], x.via, x.minutes && w.minutes(x.minutes, x.maxMinutes)]
-                          .filter(Boolean)
-                          .join(' · ')}
-                      </p>
-                    );
-                  })}
-                </>
-              )}
-              <CheckIn {...props} t={t} />
-              <p>
-                <a target="_blank" rel="noreferrer" href={t.map}>
-                  {w.map}
-                </a>
-              </p>
-              <Reference record={t} />
-            </div>
-          ))}
-        </details>
+        <section>
+          <h2>{airline ? w.typical : w.access}</h2>
+          <Terminals {...props} guide={guide} terminals={terminals} />
+        </section>
       )}
       {facilities.length > 0 && (
-        <details>
-          <summary>
-            {w.facilities} · {facilities.length}
-          </summary>
-          {facilities.map((f) => (
-            <div key={f.id} className="access">
-              <b>{f[field]}</b>
-              <p>
-                {[w[f.kind], f.terminal, w[f.side], f.level, f.nearGate && w.gate(f.nearGate)]
-                  .filter(Boolean)
-                  .join(' · ')}
-              </p>
-              {f.eligibility && (
-                <a href={f.eligibility} target="_blank" rel="noreferrer">
-                  {f.hours === f.eligibility ? w.entryHours : w.entry}
-                </a>
-              )}
-              {f.hours && f.hours !== f.eligibility && (
-                <a href={f.hours} target="_blank" rel="noreferrer">
-                  {w.hours}
-                </a>
-              )}
-              <Reference record={f} />
-            </div>
-          ))}
-        </details>
+        <section>
+          <h2>{w.facilities}</h2>
+          <Facilities facilities={facilities} />
+        </section>
       )}
-    </section>
+    </div>
   );
 }

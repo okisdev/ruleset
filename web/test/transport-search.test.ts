@@ -6,8 +6,9 @@ import { type Hit, INSIDE, START, WHOLE, WORD } from '../src/search/hit.ts';
 import { createSearch, ranked } from '../src/search/index.ts';
 import { liveReader } from '../src/search/live.ts';
 import * as files from '../src/search/read.ts';
-import { nameShards, numberedIn, transportHits, tripHits } from '../src/search/transport.ts';
+import { hitsIn, insideFirst, nameShards, numberedIn, transportHits, tripHits } from '../src/search/transport.ts';
 import { namesIn } from '../src/transport/data.ts';
+import { line, netOf, place } from '../../pipeline/test/transport-sample.ts';
 import { directoryNow, forget, serve, serveNetworks } from './published.ts';
 
 const directory: PageDirectory = directoryNow();
@@ -214,4 +215,41 @@ test('the numbers on the signs of Japan lead to their station', async () => {
     list.some(({ to }) => to.stop === 'jp-tokyo-jr-east'),
     list.map(({ key }) => key).join(', '),
   );
+});
+
+const open = netOf({
+  entry: { counts: { services: 1 } },
+  places: [place('mill', 0, 0), place('mill-lane', 1, 0, { listed: true }), place('quay', 2, 0)],
+  operators: [{ id: 'mill-rail', name: 'Mill Rail', zh: '磨坊铁路', zhHant: '磨坊鐵路' }],
+  lines: [line('mill-line', { sign: 'M' })],
+  patterns: [{ id: 'mill-line.1', lines: ['mill-line'], calls: ['mill', 'mill-lane', 'quay'] }],
+});
+const network = open.entry.id;
+
+test('the open network finds its lines, places and operators by what it knows itself', () => {
+  const found = hitsIn(open, 'mill');
+  assert.deepEqual(ids(found).toSorted(), ['line mill-line', 'operator mill-rail', 'station mill-lane', 'stop mill']);
+  assert.deepEqual(found.find(({ key }) => key === 'operator mill-rail')?.to, { network, operator: 'mill-rail' });
+  assert.deepEqual(hitsIn(open, 'nothing like it'), []);
+});
+
+test('a search for where a trip goes finds only other places, and keeps its stop and its time', () => {
+  const from = { network, stop: 'mill', day: '2027-01-02', at: '08:30' };
+  const found = hitsIn(open, 'mill', from);
+  assert.deepEqual(
+    found.map(({ to }) => to),
+    [{ ...from, to: 'mill-lane' }],
+  );
+});
+
+test('the open network answers first, each thing once, and a train comes before it', () => {
+  const hit = (key: string, subject: object = { place: 'hk' }) => ({ key, subject, to: {}, fit: 0, weight: 0 }) as Hit;
+  const world = [hit('brand mill'), hit('stop mill'), hit('trip M1', { trip: 'M1', network })];
+  assert.deepEqual(ids(insideFirst([hit('stop mill'), hit('line mill-line')], world)), [
+    'trip M1',
+    'stop mill',
+    'line mill-line',
+    'brand mill',
+  ]);
+  assert.equal(insideFirst([], world), world);
 });

@@ -1,7 +1,9 @@
 import { areaRegions, type Area, type AreaFile } from '../areas.ts';
+import type { AccessFile } from '../access.ts';
+import { AccessLinks, accessOf } from './access.tsx';
 import { areasAt, regionOf } from './area-map.ts';
 import { FleetLink } from './aircraft.tsx';
-import { Guide } from './guide.tsx';
+import { Guide, isGuided } from './guide.tsx';
 import type {
   Airport,
   OrganizationKind,
@@ -12,6 +14,7 @@ import type {
 } from 'atlas-pipeline/formats';
 import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
+import { Root as Tabs } from '@mokiea/react/tabs';
 import {
   BanknoteIcon,
   BoardingPassIcon,
@@ -62,9 +65,11 @@ import { useWords } from './language.ts';
 import { AirlineFacts, RouteLink, type Routes, Serving } from './flight-panel.tsx';
 import { Mark, Sign } from './mark.tsx';
 import { None } from './none.tsx';
-import { hrefOf, markNow, type Route } from './route.ts';
+import { hrefOf, markNow, replace, type Route } from './route.ts';
 import { tellCopied } from './tell.ts';
-import { AirportLines } from './transport/airport.tsx';
+import { AirportLines, reaching } from './transport/airport.tsx';
+import { Nearby } from './transport/nearby.tsx';
+import { openView, viewed } from './views.ts';
 
 export interface Shared {
   directory: Directory;
@@ -167,7 +172,6 @@ export function PlaceRow({ place, go }: Pick<Shared, 'go'> & { place: string }) 
 /** The place of a chip in the order that chips appear in. */
 const turn = (index: number) => ({ '--turn': index }) as CSSProperties;
 
-/** The head of a page. A page that a search led to goes back to the results, and any other one to `back`. */
 export function CityRow({ city, what, go }: Pick<Shared, 'go'> & { city: City; what?: string }) {
   const words = useWords();
   return (
@@ -183,38 +187,74 @@ export function CityRow({ city, what, go }: Pick<Shared, 'go'> & { city: City; w
   );
 }
 
+/** A view of the open page, which is an address of its own. */
+export interface View {
+  key: string;
+  label: string;
+  count?: number;
+  /** There is something in it that the reader should not miss. */
+  dot?: boolean;
+  to: Route;
+}
+
+/** The head of a page with the views that it has. It stays while they scroll, and is all that a folded panel shows. */
 export function Head({
   title,
   note,
+  brief,
   mark,
   back,
+  actions,
+  views = [],
+  view,
+  wide,
   go,
 }: {
   title: string;
   note?: ReactNode;
+  /** Takes the place of the note while the panel is folded. */
+  brief?: ReactNode;
   mark?: ReactNode;
   back?: Route;
+  actions?: ReactNode;
+  views?: View[];
+  /** The key of the open view. */
+  view?: string;
+  /** The page has lists, which stand side by side where there is room. */
+  wide?: boolean;
   go: Shared['go'];
 }) {
   const words = useWords();
   const { found } = markNow();
   return (
-    <header>
-      {(found || back) && (
-        <IconButton
-          data-back
-          label={words.back}
-          size="sm"
-          icon={<ChevronLeftIcon />}
-          onClick={() => (found ? history.back() : go(back!))}
+    <header data-wide={wide || undefined}>
+      <div className="head">
+        {(found || back) && (
+          <IconButton
+            data-back
+            label={words.back}
+            size="sm"
+            icon={<ChevronLeftIcon />}
+            onClick={() => (found ? history.back() : go(back!))}
+          />
+        )}
+        {mark}
+        <div data-brief={Boolean(brief) || undefined}>
+          <h1>{title}</h1>
+          {note && <p>{note}</p>}
+          {brief && <p className="brief">{brief}</p>}
+        </div>
+        {actions && <div className="actions">{actions}</div>}
+        <IconButton label={words.close} size="sm" icon={<XIcon />} onClick={() => go({})} />
+      </div>
+      {views.length > 1 && (
+        <Tabs
+          label={words.views}
+          value={view ?? views[0].key}
+          options={views.map(({ key, label, count, dot }) => ({ value: key, label, count, dot }))}
+          onChange={(key) => replace(views.find((other) => other.key === key)!.to, markNow())}
         />
       )}
-      {mark}
-      <div>
-        <h1>{title}</h1>
-        {note && <p>{note}</p>}
-      </div>
-      <IconButton label={words.close} size="sm" icon={<XIcon />} onClick={() => go({})} />
     </header>
   );
 }
@@ -337,6 +377,8 @@ function AirportRow({ airport, go }: { airport: Airport; go: Shared['go'] }) {
 }
 /** How many airports a card with other things on it lists. */
 export const FEW = 8;
+/** Groups with more rows than this together have a view each. */
+const FEW_ROWS = 30;
 
 /** One kind. The map shows where it is, and the card who it is once a place is open. */
 /** How many universities or hospitals a place has, or all places together. */
@@ -346,28 +388,30 @@ const organizationsIn = ({ organizations }: Directory, kind: OrganizationKind, p
 export function Listing({ directory, route, go, kind, stops }: Shared & { kind: Kind; stops: Asked<Station[]> }) {
   const { place, type } = route;
   const words = useWords();
+  /** A place has a view for each type, so it counts them all. */
+  const only = place ? undefined : type;
   const members = useMemo(() => {
     const runs = operators(directory);
     return directory.brands.filter((brand) => kindOf(brand) === kind && isAt(brand, place) && !runs.has(brand.id));
   }, [directory, kind, place]);
   const airports = useMemo(
     () =>
-      kind === TRAVEL && (!type || type === AIRPORT)
+      kind === TRAVEL && (!only || only === AIRPORT)
         ? airportsAt(directory, place).toSorted(
             (a, b) => sizeOf(a) - sizeOf(b) || a[words.field].localeCompare(b[words.field], words.tag),
           )
         : [],
-    [directory, kind, place, type, words],
+    [directory, kind, place, only, words],
   );
-  const stations = kind === TRAVEL && (!type || type === RAILWAY) ? stationsIn(directory, place) : 0;
+  const stations = kind === TRAVEL && (!only || only === RAILWAY) ? stationsIn(directory, place) : 0;
   const sets = useMemo(
     () =>
-      ORGANIZATIONS.filter((set) => kind === PUBLIC && (!type || type === set.type))
+      ORGANIZATIONS.filter((set) => kind === PUBLIC && (!only || only === set.type))
         .map((set) => ({ set, total: organizationsIn(directory, set.kind, place) }))
         .filter(({ total }) => total),
-    [directory, kind, type, place],
+    [directory, kind, only, place],
   );
-  const travels = kind === TRAVEL && (!type || type === RAILWAY) ? networksAt(directory, place) : [];
+  const travels = kind === TRAVEL && (!only || only === RAILWAY) ? networksAt(directory, place) : [];
   const railway = stations > 0 || travels.length > 0;
   const groups = useMemo(() => {
     const byType = new Map<string, Brand[]>();
@@ -421,17 +465,38 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
       </>
     );
   }
-  const shown = type ? groups.filter(([id]) => id === type) : groups;
+  const size = (id: string, brands: Brand[]) =>
+    brands.length +
+    (id === AIRPORT ? airports.length : 0) +
+    (id === RAILWAY ? stations + travels.length : 0) +
+    sets.filter(({ set }) => set.type === id).reduce((sum, { total }) => sum + total, 0);
+  /* A few groups with little in them are read at once, and more of them one by one. */
+  const apart = groups.length > 1 && groups.reduce((sum, [id, brands]) => sum + size(id, brands), 0) > FEW_ROWS;
+  const open = type ?? (apart ? groups[0][0] : undefined);
+  const shown = open ? groups.filter(([id]) => id === open) : groups;
+  const whole = Boolean(open);
   return (
     <>
       <Head
-        title={`${placeName(place, words)} · ${type ? typeName(type, directory, words) : words.kind[kind.id]}`}
+        title={`${placeName(place, words)} · ${!apart && type ? typeName(type, directory, words) : words.kind[kind.id]}`}
         mark={
           <Sign>
-            <KindIcon kind={kind.id} type={type} />
+            <KindIcon kind={kind.id} type={apart ? undefined : type} />
           </Sign>
         }
-        back={type ? { place, kind: kind.id } : { place }}
+        back={!apart && type ? { place, kind: kind.id } : { place }}
+        views={
+          apart
+            ? groups.map(([id, brands]) => ({
+                key: id,
+                label: typeName(id, directory, words),
+                count: size(id, brands),
+                to: { place, kind: kind.id, type: id },
+              }))
+            : undefined
+        }
+        view={open}
+        wide
         go={go}
       />
       {!shown.length && <None>{words.empty}</None>}
@@ -446,9 +511,9 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
           <ul className="rows">
             {id === AIRPORT &&
               airports
-                .slice(0, type || airports.length <= FEW + 1 ? undefined : FEW)
+                .slice(0, whole || airports.length <= FEW + 1 ? undefined : FEW)
                 .map((airport) => <AirportRow key={airport.id} airport={airport} go={go} />)}
-            {id === AIRPORT && !type && airports.length > FEW + 1 && (
+            {id === AIRPORT && !whole && airports.length > FEW + 1 && (
               <li>
                 <Go to={{ place, kind: kind.id, type: AIRPORT }} go={go}>
                   <i aria-hidden>
@@ -475,7 +540,7 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
                   key={`${set.kind} ${place}`}
                   set={set}
                   total={total}
-                  whole={Boolean(type)}
+                  whole={whole}
                   place={place}
                   go={go}
                 />
@@ -498,7 +563,7 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
                 key={place}
                 asked={stops}
                 total={stations}
-                whole={Boolean(type)}
+                whole={whole}
                 place={place}
                 directory={directory}
                 go={go}
@@ -586,6 +651,13 @@ export function Profile({
   const selling = place ? (stores[place] ?? 0) : Object.values(stores).reduce((sum, total) => sum + total, 0);
   const staying = place ? (stays.get(place) ?? 0) : [...stays.values()].reduce((sum, total) => sum + total, 0);
   const back = kind ? { place, kind, type } : place && brand.regions.length > 1 ? { id: brand.id } : undefined;
+  const listed = Boolean(place && (directory.hotels[brand.id]?.[place] || stores[place]));
+  const views = viewed({ place, kind, type, id: brand.id }, [
+    { key: 'facts', label: words.facts },
+    flies.length > 0 && isGuided(directory, { airline: brand.id }) && { key: 'guide', label: words.service },
+    directory.fleetBrands.includes(brand.id) && { key: 'fleet', label: words.fleet },
+  ]);
+  const open = openView(views, route);
   return (
     <>
       <Head
@@ -599,100 +671,112 @@ export function Profile({
           .filter(Boolean)
           .join(' · ')}
         back={back}
+        views={views}
+        view={open}
+        wide={
+          flies.length > 0 ||
+          listed ||
+          directory.fleetBrands.includes(brand.id) ||
+          (spread && brand.regions.length > FEW)
+        }
         go={go}
       />
-      {network && <RouteLink network={network} route={route} go={go} />}
-      {serves.length > 0 && (
-        <nav className="chips">
-          {serves.map((served) => (
-            <Go key={served.id} to={{ network: served.id, operator: brand.id }} go={go}>
-              <ModeIcon mode={served.modes[0]} />
-              {served[words.field]}
-            </Go>
-          ))}
-        </nav>
-      )}
-      <dl className="facts">
-        {flies.length > 0 && <AirlineFacts directory={directory} route={route} go={go} />}
-        <Fact
-          sign={<GlobeIcon />}
-          label={words.website}
-          values={brand.domains}
-          href={(domain) => `https://${domain}`}
-        />
-        {!spread && (
-          <>
-            <Fact
-              sign={<PhoneIcon />}
-              label={words.phone}
-              values={[...new Set(phones.map(({ number, international }) => international ?? number))]}
-              href={(number) => `tel:${number}`}
-              show={(number) => phones.find(({ international }) => international === number)?.shown ?? number}
-            />
-            <Fact sign={<LandmarkIcon />} label={words.swiftCode} values={banks.flatMap(({ bics }) => bics)} />
-            <Fact
-              sign={<SimCardIcon />}
-              label={words.networkCode}
-              values={[...new Set(runs.flatMap(({ plmns }) => plmns))]}
-            />
-            <Fact
-              sign={<NetworkIcon />}
-              label={words.asNumber}
-              values={[...new Set(runs.flatMap(({ asns }) => asns.map((asn) => `AS${asn}`)))]}
-            />
-          </>
-        )}
-        <Fact
-          sign={<RouterIcon />}
-          label={words.addresses}
-          values={(brand.networks ?? []).map(({ file }) => `${BASE}${file}`)}
-          href={(address) => address.replace(BASE, '/latest/')}
-          show={(address) => words.ranges(brand.networks!.find(({ file }) => address.endsWith(file))!.total)}
-        />
-      </dl>
-      {directory.fleetBrands.includes(brand.id) && <FleetLink directory={directory} go={go} brand={brand.id} />}
-      {flies.length > 0 && <Guide directory={directory} go={go} airline={brand.id} />}
-      {airports.length > 0 && (
-        <ul className="rows">
-          {airports.map((airport) => (
-            <AirportRow key={airport.id} airport={airport} go={go} />
-          ))}
-        </ul>
-      )}
-      <GroupBrands directory={directory} route={route} go={go} brand={brand} />
-      {place && directory.hotels[brand.id]?.[place] && (
-        <HotelList directory={directory} route={route} go={go} brand={brand} asked={hotels} />
-      )}
-      {place && stores[place] && <StoreList go={go} brand={brand} asked={shops} />}
-      {spread && (
-        <section>
-          <h2>
-            <MapPinIcon />
-            {words.region}
-          </h2>
-          <ul className="rows">
-            {brand.regions
-              .toSorted((a, b) => (stays.get(b) ?? stores[b] ?? 0) - (stays.get(a) ?? stores[a] ?? 0))
-              .map((code) => (
-                <li key={code}>
-                  <Go to={{ place: code, id: brand.id }} go={go}>
-                    <i aria-hidden>
-                      <Flag place={code} />
-                    </i>
-                    <b>{placeName(code, words)}</b>
-                    <small>
-                      {stays.has(code)
-                        ? words.hotels(stays.get(code)!)
-                        : stores[code]
-                          ? words.stores(stores[code])
-                          : sample(code)}
-                    </small>
-                    <ChevronRightIcon />
-                  </Go>
-                </li>
+      {open === 'guide' && <Guide directory={directory} go={go} airline={brand.id} />}
+      {open === 'fleet' && <FleetLink directory={directory} go={go} brand={brand.id} />}
+      {open === 'facts' && (
+        <>
+          {network && <RouteLink network={network} route={route} go={go} />}
+          {serves.length > 0 && (
+            <nav className="chips">
+              {serves.map((served) => (
+                <Go key={served.id} to={{ network: served.id, operator: brand.id }} go={go}>
+                  <ModeIcon mode={served.modes[0]} />
+                  {served[words.field]}
+                </Go>
               ))}
-          </ul>
-        </section>
+            </nav>
+          )}
+          <dl className="facts">
+            {flies.length > 0 && <AirlineFacts directory={directory} route={route} go={go} />}
+            <Fact
+              sign={<GlobeIcon />}
+              label={words.website}
+              values={brand.domains}
+              href={(domain) => `https://${domain}`}
+            />
+            {!spread && (
+              <>
+                <Fact
+                  sign={<PhoneIcon />}
+                  label={words.phone}
+                  values={[...new Set(phones.map(({ number, international }) => international ?? number))]}
+                  href={(number) => `tel:${number}`}
+                  show={(number) => phones.find(({ international }) => international === number)?.shown ?? number}
+                />
+                <Fact sign={<LandmarkIcon />} label={words.swiftCode} values={banks.flatMap(({ bics }) => bics)} />
+                <Fact
+                  sign={<SimCardIcon />}
+                  label={words.networkCode}
+                  values={[...new Set(runs.flatMap(({ plmns }) => plmns))]}
+                />
+                <Fact
+                  sign={<NetworkIcon />}
+                  label={words.asNumber}
+                  values={[...new Set(runs.flatMap(({ asns }) => asns.map((asn) => `AS${asn}`)))]}
+                />
+              </>
+            )}
+            <Fact
+              sign={<RouterIcon />}
+              label={words.addresses}
+              values={(brand.networks ?? []).map(({ file }) => `${BASE}${file}`)}
+              href={(address) => address.replace(BASE, '/latest/')}
+              show={(address) => words.ranges(brand.networks!.find(({ file }) => address.endsWith(file))!.total)}
+            />
+          </dl>
+          {airports.length > 0 && (
+            <ul className="rows">
+              {airports.map((airport) => (
+                <AirportRow key={airport.id} airport={airport} go={go} />
+              ))}
+            </ul>
+          )}
+          <GroupBrands directory={directory} route={route} go={go} brand={brand} />
+          {place && directory.hotels[brand.id]?.[place] && (
+            <HotelList directory={directory} route={route} go={go} brand={brand} asked={hotels} />
+          )}
+          {place && stores[place] && <StoreList go={go} brand={brand} asked={shops} />}
+          {spread && (
+            <section>
+              <h2>
+                <MapPinIcon />
+                {words.region}
+              </h2>
+              <ul className="rows">
+                {brand.regions
+                  .toSorted((a, b) => (stays.get(b) ?? stores[b] ?? 0) - (stays.get(a) ?? stores[a] ?? 0))
+                  .map((code) => (
+                    <li key={code}>
+                      <Go to={{ place: code, id: brand.id }} go={go}>
+                        <i aria-hidden>
+                          <Flag place={code} />
+                        </i>
+                        <b>{placeName(code, words)}</b>
+                        <small>
+                          {stays.has(code)
+                            ? words.hotels(stays.get(code)!)
+                            : stores[code]
+                              ? words.stores(stores[code])
+                              : sample(code)}
+                        </small>
+                        <ChevronRightIcon />
+                      </Go>
+                    </li>
+                  ))}
+              </ul>
+            </section>
+          )}
+        </>
       )}
     </>
   );
@@ -704,7 +788,8 @@ export function AirportCard({
   go,
   airport,
   network,
-}: Shared & { airport: Airport; network: Routes }) {
+  access,
+}: Shared & { airport: Airport; network: Routes; access: Asked<AccessFile> }) {
   const words = useWords();
   const { id, region, iata, icao, status, city, position } = airport;
   const brand = directory.brands.find(({ id }) => id === airport.brand);
@@ -712,6 +797,18 @@ export function AirportCard({
   const title = airport[words.field];
   const local = useClock(airport.timezone, words.tag);
   const place = placeName(region, words);
+  const gates = accessOf(access.value, { airport: id });
+  const near = networksAt(directory, region);
+  const arriving = reaching(directory.transport, id).length > 0;
+  const airlines = network.value?.airlines.length ?? 0;
+  const views = viewed({ airport: id }, [
+    { key: 'facts', label: words.facts },
+    airlines > 0 && { key: 'airlines', label: words.data.airlines, count: airlines },
+    (arriving || near.length > 0) && { key: 'near', label: words.access },
+    isGuided(directory, { airport: id }) && { key: 'guide', label: words.terminals },
+    gates.length > 0 && { key: 'gates', label: words.gates, count: gates.length },
+  ]);
+  const open = openView(views, route);
   return (
     <>
       <Head
@@ -729,34 +826,59 @@ export function AirportCard({
           .filter((part, index, all) => part && all.indexOf(part) === index)
           .join(' · ')}
         back={{ place: region, kind: TRAVEL.id, type: AIRPORT }}
+        views={views}
+        view={open}
+        wide
         go={go}
       />
-      <RouteLink network={network} route={route} go={go} />
-      <dl className="facts">
-        <Fact sign={<ClockIcon />} label={words.localTime} values={local ? [local] : []} />
-        <Fact sign={<GlobeIcon />} label={words.timezone} values={airport.timezone ? [airport.timezone] : []} />
-        {airport.metro && <Fact sign={<GlobeIcon />} label={words.metroCode} values={[airport.metro]} />}
-        <Fact
-          sign={<BoardingPassIcon />}
-          label={words.airportCode}
-          values={[iata, icao].filter((code) => code !== undefined)}
-        />
-        <Fact
-          sign={<GlobeIcon />}
-          label={words.website}
-          values={brand?.domains ?? []}
-          href={(domain) => `https://${domain}`}
-        />
-        <Fact sign={<MapPinIcon />} label={words.position} values={[position.toReversed().join(', ')]} />
-      </dl>
-      {listed && (
-        <ul className="rows">
-          <CityRow city={listed} go={go} />
-        </ul>
+      {open === 'facts' && (
+        <>
+          <RouteLink network={network} route={route} go={go} />
+          <dl className="facts">
+            <Fact sign={<ClockIcon />} label={words.localTime} values={local ? [local] : []} />
+            <Fact sign={<GlobeIcon />} label={words.timezone} values={airport.timezone ? [airport.timezone] : []} />
+            {airport.metro && <Fact sign={<GlobeIcon />} label={words.metroCode} values={[airport.metro]} />}
+            <Fact
+              sign={<BoardingPassIcon />}
+              label={words.airportCode}
+              values={[iata, icao].filter((code) => code !== undefined)}
+            />
+            <Fact
+              sign={<GlobeIcon />}
+              label={words.website}
+              values={brand?.domains ?? []}
+              href={(domain) => `https://${domain}`}
+            />
+            <Fact sign={<MapPinIcon />} label={words.position} values={[position.toReversed().join(', ')]} />
+          </dl>
+          {listed && (
+            <ul className="rows">
+              <CityRow city={listed} go={go} />
+            </ul>
+          )}
+        </>
       )}
-      <AirportLines airport={id} networks={directory.transport} go={go} />
-      <Guide directory={directory} go={go} airport={id} />
-      {network.value && <Serving network={network.value} directory={directory} go={go} />}
+      {open === 'airlines' && <Serving network={network.value!} directory={directory} go={go} />}
+      {open === 'near' && (
+        <>
+          {arriving && (
+            <section>
+              <h2>{words.transport.reaching}</h2>
+              <AirportLines airport={id} networks={directory.transport} go={go} />
+            </section>
+          )}
+          {near.length > 0 && (
+            <section>
+              <h2>
+                {words.transport.near} · {words.transport.straight}
+              </h2>
+              <Nearby key={id} networks={near} position={position} go={go} />
+            </section>
+          )}
+        </>
+      )}
+      {open === 'guide' && <Guide directory={directory} go={go} airport={id} />}
+      {open === 'gates' && <AccessLinks points={gates} go={go} region={region} />}
     </>
   );
 }
@@ -807,6 +929,7 @@ export function CityCard({
           .filter(Boolean)
           .join(' · ')}
         back={{ place: region, area: parent?.id }}
+        wide={airports.length + stations.length > FEW}
         go={go}
       />
       {(parent || Boolean(districts?.length)) && (

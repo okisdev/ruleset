@@ -1,9 +1,10 @@
 import { serviceClock } from 'atlas-pipeline/service-day';
 import type { Line, Pattern, Place, Titles } from 'atlas-pipeline/transport/model';
 import type { Net } from 'atlas-pipeline/transport/net';
-import type { ReactNode } from 'react';
+import { type CSSProperties, Fragment, type ReactNode, useEffect, useRef } from 'react';
 import { branchesOf } from '../../transport/draw.ts';
 import { useWords } from '../language.ts';
+import { light, type Lit, litNow, useIsLit } from '../lit.ts';
 import { Go, type Shared } from '../panel.tsx';
 import { type Route, within } from '../route.ts';
 import type { Words } from '../words/en.ts';
@@ -13,6 +14,8 @@ export type Props = Shared & { view: OpenView };
 
 /** Seconds of a service day as its clock shows them. */
 export const clock = (seconds: number) => serviceClock(Math.floor(seconds / 60));
+/** The same without the days that have passed, where the calls around it tell them. */
+export const hourOf = (seconds: number) => clock(seconds).slice(0, 5);
 
 /** Minor units as money, with the symbol that the country of the currency uses. */
 export function money(minor: number, currency: string, { tag }: Words) {
@@ -38,7 +41,7 @@ function inkOn(color: string) {
 }
 export function Badge({ color, children }: { color?: string; children: ReactNode }) {
   return (
-    <span className="service-badge" style={color ? { backgroundColor: color, color: inkOn(color) } : undefined}>
+    <span className="badge" style={color ? { backgroundColor: color, color: inkOn(color) } : undefined}>
       {children}
     </span>
   );
@@ -48,7 +51,7 @@ export function LineMark({ line: { sign, color, mode } }: { line: Line }) {
   if (sign) return <Badge color={color}>{sign}</Badge>;
   return (
     <i>
-      <span className={`rail-key ${mode}`} style={color ? { background: color } : undefined} />
+      <span className={`stroke ${mode}`} style={color ? { background: color } : undefined} />
     </i>
   );
 }
@@ -64,6 +67,42 @@ export const headed = (net: Net, { towards, bound, calls }: Pattern, field: Word
   towards ?? net.place(bound ?? calls.at(-1))?.[field];
 export const operatorNames = (net: Net, ids: string[] = [], { field }: Words) =>
   ids.flatMap((id) => net.operators.get(id)?.[field] ?? []).join(' · ');
+
+export const lineLit = (id: string, pattern?: string): Lit => ({ key: `line ${id}`, pattern });
+export const placeLit = ({ id, position }: Place): Lit => ({ key: `place ${id}`, at: position });
+
+/** A row that the map shows while the reader points at it, and that shows itself when the reader points at the map. */
+export function Item({
+  lit,
+  children,
+  ...rest
+}: {
+  lit?: Lit;
+  children: ReactNode;
+  className?: string;
+  style?: CSSProperties;
+  'data-open'?: boolean;
+  'data-stage'?: string;
+}) {
+  const row = useRef<HTMLLIElement>(null);
+  const on = useIsLit(lit);
+  useEffect(() => {
+    if (on && litNow()?.map) row.current?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }, [on]);
+  return (
+    <li
+      {...rest}
+      ref={row}
+      data-lit={on || undefined}
+      onPointerEnter={(event) => event.pointerType !== 'touch' && light(lit)}
+      onPointerLeave={() => light(undefined)}
+      onFocus={() => light(lit)}
+      onBlur={() => light(undefined)}
+    >
+      {children}
+    </li>
+  );
+}
 
 export function LineRow({
   net,
@@ -102,7 +141,6 @@ export function PlaceRow({
   place,
   to,
   go,
-  mark,
   detail,
   children,
 }: {
@@ -110,7 +148,6 @@ export function PlaceRow({
   place: Place;
   to: Route;
   go: Shared['go'];
-  mark?: ReactNode;
   detail?: ReactNode;
   children?: ReactNode;
 }) {
@@ -119,7 +156,6 @@ export function PlaceRow({
   const [code] = net.signs(place);
   return (
     <Go go={go} to={to}>
-      {mark}
       <b>
         {place[words.field]}
         {more && <em>{more}</em>}
@@ -132,24 +168,76 @@ export function PlaceRow({
 export const placeRoute = (route: Route, stop: string, part: Route = {}) => within(route, { stop, ...part });
 export const lineRoute = (route: Route, line: string, pattern?: string) => within(route, { line, pattern });
 
-/** Choices that change what the page shows, each of them an address. */
-export function Choices({
-  choices,
-  go,
-}: {
-  choices: { key: string; label: string; to: Route; active: boolean }[];
-  go: Shared['go'];
-}) {
+/** One call of a line or a trip on its diagram. */
+export interface Step {
+  place?: Place;
+  id: string;
+  /** What stands below the name: a code, and the times there. */
+  under?: ReactNode;
+  /** Nobody knows the track from here to the next one. */
+  gap?: boolean;
+  /** A train that stands here, or is on the way to the next one. */
+  train?: { number: string; moving: boolean };
+}
+/** The stops of a line in their order: side by side along the line where there is room, and one below the other on a phone. */
+export function Diagram({ steps, color, route, go }: { steps: Step[]; color?: string } & Pick<Props, 'route' | 'go'>) {
+  const { field } = useWords();
   return (
-    <nav className="chips rail-filters">
-      {choices.map(({ key, label, to, active }) => (
-        <span key={key} data-active={active || undefined}>
-          <Go go={go} to={to}>
-            {label}
+    <ol className="diagram" style={color ? ({ '--line': color } as CSSProperties) : undefined}>
+      {steps.map(({ place, id, under, gap, train }, i) => (
+        <Item
+          key={`${id} ${i}`}
+          lit={place && placeLit(place)}
+          data-stage={gap ? 'gap' : undefined}
+          className={place?.status}
+        >
+          <Go go={go} to={placeRoute(route, id)}>
+            <b>{place?.[field] ?? id}</b>
+            <i aria-hidden>
+              {train && (
+                <span className="here" data-moving={train.moving || undefined}>
+                  {train.number}
+                </span>
+              )}
+            </i>
+            <small>{under}</small>
           </Go>
-        </span>
+        </Item>
       ))}
-    </nav>
+    </ol>
+  );
+}
+
+/** When the next ones come: the first stands out, and a time by timetable or a full vehicle looks different. */
+export interface Coming {
+  /** Minutes from now, or what to say instead. */
+  minutes?: number;
+  text?: string;
+  planned?: boolean;
+  full?: boolean;
+  /** Not a time to hurry for, such as the hours of a whole day. */
+  quiet?: boolean;
+  /** All of it in words. */
+  label: string;
+}
+export function Times({ times }: { times: Coming[] }) {
+  const { transport: l } = useWords();
+  /* The unit belongs to the minutes, and a time of day after them has none. */
+  const last = times.findLastIndex(({ minutes, text }) => minutes && !text);
+  return (
+    <span className="times" role="img" aria-label={times.map(({ label }) => label).join(', ')}>
+      {times.map(({ minutes, text, planned, full, quiet }, i) => {
+        const Part = i || quiet ? 'span' : 'strong';
+        return (
+          <Fragment key={i}>
+            <Part data-planned={planned || undefined} data-full={full || undefined}>
+              {text ?? (minutes || l.due)}
+            </Part>
+            {i === last && <span>{l.minute}</span>}
+          </Fragment>
+        );
+      })}
+    </span>
   );
 }
 
@@ -166,7 +254,7 @@ export function More({
   children: ReactNode;
 }) {
   return (
-    <details className="transit-details" open={open} onToggle={(event) => event.currentTarget.open && onOpen?.()}>
+    <details className="more" open={open} onToggle={(event) => event.currentTarget.open && onOpen?.()}>
       <summary>{title}</summary>
       {children}
     </details>

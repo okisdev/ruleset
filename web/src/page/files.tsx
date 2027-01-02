@@ -106,6 +106,7 @@ export function Files({ directory, go }: Shared) {
             <DatabaseIcon />
           </Sign>
         }
+        wide
         go={go}
       />
       <ul className="rows files">

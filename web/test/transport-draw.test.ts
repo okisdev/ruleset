@@ -15,6 +15,7 @@ import {
   drawTracks,
   drawTrip,
   drawVolume,
+  drawWalks,
   frameAround,
   frameOf,
   hopsOf,
@@ -318,4 +319,18 @@ test('the map leaves out buses and lines that do not run at present until they a
   assert.deepEqual(ids(), ['metro']);
   assert.deepEqual(ids('bus'), ['bus']);
   assert.deepEqual(ids('ferry'), []);
+});
+
+test('a walk is a line to its other end, which says how far it is', () => {
+  const net = netOf({ places: [place('a', 0), place('b', 1), place('lost', 0, 0, { position: undefined })] });
+  const walks = ['b', 'lost', 'nobody'].map((to) => ({ from: 'a', to, metres: 120 }));
+  const drawn = drawWalks(net, walks, (metres) => `${metres} m`);
+  assert.deepEqual(
+    pathsIn(drawn).map(({ path, sketch }) => [path, sketch]),
+    [[[at(0), at(1)], true]],
+  );
+  assert.deepEqual(
+    pinsIn(drawn).map(({ code, zhHant, position }) => [code, zhHant?.endsWith(' 120 m'), position]),
+    [['b', true, at(1)]],
+  );
 });
