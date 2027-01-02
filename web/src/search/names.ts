@@ -127,7 +127,7 @@ export function nameReader(directory: Directory) {
         ),
     ]),
     ...directory.cities.flatMap((city) => {
-      if (isTerritoryItself(city, LANGUAGES[0])) return [];
+      if (isTerritoryItself(city)) return [];
       const names = unique(textsOf(city));
       const size = city.population ?? 0;
       const weight = Math.max(busiest.get(city.id) ?? 0, size >= 1e6 ? 40 : size >= 1e5 ? 10 : 0);

@@ -637,6 +637,7 @@ export default function WorldMap({
     }
   }, [map, ready, colored]);
   const key = flying ? '' : chosen.join(' ');
+  const at = spot?.position;
   useEffect(() => {
     if (!map) return;
     const motion = { duration: still.matches ? 0 : 900 };
@@ -647,7 +648,7 @@ export default function WorldMap({
       if (!camera.center || !camera.zoom || !map.isMoving()) return;
       const { center, zoom } = camera;
       tiles.aim(LngLat.convert(center).toArray(), zoom, innerWidth, innerHeight, map.getZoom());
-      if (!spot || zoom < 10 || !canPreload()) return;
+      if (!at || zoom < 10 || !canPreload()) return;
       const { x, y } = MercatorCoordinate.fromLngLat(center);
       const size = 512 * 2 ** zoom;
       const dx = innerWidth / (2 * size);
@@ -675,12 +676,12 @@ export default function WorldMap({
     }
     map.setMinZoom(0.6);
     padMap(map, noPadding);
-    if (selectedArea && !spot) {
+    if (selectedArea && !at) {
       fitTo(selectedArea.frame, 14, room());
       return;
     }
-    const frames = spot
-      ? [[...spot.position, ...spot.position]]
+    const frames = at
+      ? [[...at, ...at]]
       : key
           .split(' ')
           .flatMap((code) => byCode.get(code) ?? [])
@@ -704,8 +705,8 @@ export default function WorldMap({
       east,
       Math.max(...frames.map(([, , , north]) => north)),
     ];
-    fitTo(bounds, spot ? spotZoom : 8, room());
-  }, [map, key, spot, spotZoom, frame, selectedArea, railBounds]);
+    fitTo(bounds, at ? spotZoom : 8, room());
+  }, [map, key, at, spotZoom, frame, selectedArea, railBounds]);
 
   /** What was in the middle of the free part of the map stays there when the panel takes more or less of it. */
   const foot = useFoot();

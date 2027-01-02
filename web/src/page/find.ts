@@ -52,9 +52,9 @@ export function useFound(
       }),
     [directory, network],
   );
-  const names = useNamesIn(text);
   const known = useMemo(() => (search && isQuery(text) ? search(text) : NONE), [search, text]);
   const inside = useMemo(() => (net && isQuery(text) ? hitsIn(net, text, from) : NONE), [net, text, from]);
+  const names = useNamesIn(text, Boolean(known.length || inside.length));
   const ask = useMemo(() => (isQuery(text) && !from ? read?.(text) : undefined), [read, text, from]);
   const [attempt, setAttempt] = useState(0);
   const [answer, setAnswer] = useState<{ ask: typeof ask; live: Live | 'failed' }>();

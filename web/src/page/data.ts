@@ -1,87 +1,48 @@
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { addNames, type PageNames } from 'atlas-pipeline/page-names';
+import type { PageNames } from 'atlas-pipeline/page-names';
 import { useEffect, useState, useSyncExternalStore } from 'react';
-import { again } from './again.ts';
+import { directoryStore } from './store.ts';
 
 const { '../../../dist/page/directory.json': readDirectory } = import.meta.glob<Directory>(
   '../../../dist/page/directory.json',
   { import: 'default' },
 );
 const lists = import.meta.glob<PageNames>('../../../dist/page/names/*.json', { import: 'default' });
-/** How to read the names in a language, unless the directory has all of them. */
-const readerOf = (tag: string) => lists[`../../../dist/page/names/${tag}.json`];
+const store = directoryStore(readDirectory, (tag) => lists[`../../../dist/page/names/${tag}.json`]);
 
-/** The directory with the names of each language that someone asked for. A new one stands for every language that joins. */
-let state: { directory?: Directory; failed?: true } = {};
-const listeners = new Set<() => void>();
-function publish(next: typeof state) {
-  state = next;
-  listeners.forEach((listener) => listener());
-}
-const subscribe = (listener: () => void) => {
-  listeners.add(listener);
-  return () => listeners.delete(listener);
-};
-export const useDirectory = () => useSyncExternalStore(subscribe, () => state);
-
-/** Asks once for each part, and again for one that failed. */
-const asked = new Map<string, Promise<unknown>>();
-function once<T>(key: string, load: () => Promise<T>): Promise<T> {
-  let known = asked.get(key) as Promise<T> | undefined;
-  if (!known) {
-    known = again(load);
-    asked.set(key, known);
-    known.catch(() => asked.delete(key));
-  }
-  return known;
-}
-
-const added = new Set<string>();
-/** Loads the directory and what some languages call everything in it. English is always there. */
-export async function addLanguages(tags: readonly string[]): Promise<void> {
-  const listed = tags.filter(readerOf);
-  try {
-    const [directory, ...names] = await Promise.all([
-      once('directory', readDirectory),
-      ...listed.map((tag) => once(tag, readerOf(tag))),
-    ]);
-    const fresh = listed.filter((tag) => !added.has(tag));
-    if (state.directory && !fresh.length) return;
-    for (const tag of fresh) {
-      addNames(directory, tag, names[listed.indexOf(tag)]);
-      added.add(tag);
-    }
-    publish({ directory: { ...directory } });
-  } catch (error) {
-    if (!state.directory) publish({ failed: true });
-    throw error;
-  }
-}
+export const addLanguage = store.add;
+export const useDirectory = () => useSyncExternalStore(store.subscribe, store.now);
 
 const letters: [script: RegExp, tags: string[]][] = [
   [/\p{Script=Han}/u, ['zh-Hans', 'zh-Hant', 'ja']],
   [/[\p{Script=Hiragana}\p{Script=Katakana}]/u, ['ja', 'ja-Hira']],
   [/\p{Script=Hangul}/u, ['ko']],
 ];
-/** Loads the names in the letters of a text, which a reader of another language does not have yet. */
-export function useNamesIn(text: string) {
-  const { directory } = useDirectory();
+/**
+ * Loads the names in the letters of a text that the page does not have yet. One language of a script that finds something
+ * is enough, so a reader of Chinese loads no Japanese names for a search in Chinese.
+ */
+export function useNamesIn(text: string, found: boolean) {
+  useDirectory();
   const lacking = letters
-    .flatMap(([script, tags]) => (script.test(text) ? tags : []))
-    .filter((tag) => readerOf(tag) && !added.has(tag))
+    .filter(([script, tags]) => script.test(text) && !(found && tags.some(store.has)))
+    .flatMap(([, tags]) => tags)
+    .filter(store.lacks)
     .join(' ');
   const [failed, setFailed] = useState<string>();
+  /* A text that is typed again asks again. */
+  useEffect(() => setFailed(undefined), [text]);
   useEffect(() => {
-    if (!directory || !lacking || failed === lacking) return;
+    if (!lacking || failed === text) return;
     let left = false;
-    addLanguages(lacking.split(' ')).catch(() => left || setFailed(lacking));
+    for (const tag of lacking.split(' ')) store.add(tag).catch(() => left || setFailed(text));
     return () => {
       left = true;
     };
-  }, [directory, lacking, failed]);
+  }, [lacking, failed, text]);
   return {
-    pending: Boolean(lacking) && failed !== lacking,
-    failed: Boolean(lacking) && failed === lacking,
+    pending: Boolean(lacking) && failed !== text,
+    failed: Boolean(lacking) && failed === text,
     retry: () => setFailed(undefined),
   };
 }

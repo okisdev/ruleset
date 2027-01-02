@@ -6,7 +6,6 @@ import { type Holder, holderAt, placeAt } from '../lookup/tables.ts';
 import { readPlaces, readTable } from '../search/read.ts';
 import { isTerritoryItself, placeName } from './directory.ts';
 import { useWords } from './language.ts';
-import type { Words } from './words/en.ts';
 import { Sign } from './mark.tsx';
 import { Failed, Looking, None } from './none.tsx';
 import { BrandRow, CityRow, Fact, Head, PlaceRow, type Shared } from './panel.tsx';
@@ -44,10 +43,10 @@ export interface Located extends Holder {
 }
 
 /** The place to show for an address, with its city. Neither adds anything to a territory that is one city. */
-export function locate(holder: Located | undefined, { cities }: Directory, words: Words) {
+export function locate(holder: Located | undefined, { cities }: Directory) {
   const { place } = holder ?? {};
   const city = place?.city ? cities.find(({ id }) => id === place.city) : undefined;
-  return city && isTerritoryItself(city, words) ? {} : { place, city };
+  return city && isTerritoryItself(city) ? {} : { place, city };
 }
 
 export async function readHolder(ip: string): Promise<Located> {
@@ -73,7 +72,7 @@ export function Address({
   const words = useWords();
   const { value: holder } = asked;
   const { country, asn, network, kind } = holder ?? {};
-  const { place, city } = locate(holder, directory, words);
+  const { place, city } = locate(holder, directory);
   const brands = holder
     ? [...new Set([holder.service, holder.carrier])].flatMap((id) =>
         directory.brands.filter((brand) => brand.id === id),

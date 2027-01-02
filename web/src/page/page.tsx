@@ -246,16 +246,18 @@ export function Page() {
       return anchor && { ...anchor, approximate: true };
     }
     if (!located || !directory) return hotel ?? (shop && pointOf(shop)) ?? organization ?? airport ?? station ?? city;
-    const { place, city: near } = locate(located, directory, words);
+    const { place, city: near } = locate(located, directory);
     if (!place) return;
     return { names: near?.names ?? { en: place.name }, position: place.position, approximate: true };
-  }, [directory, hotel, shop, organization, airport, station, city, located, number, origin.value, entry, words]);
+  }, [directory, hotel, shop, organization, airport, station, city, located, number, origin.value, entry]);
 
   useShortcut('/', (event) => {
     event.preventDefault();
     field.current?.select();
   });
-  const served = useMemo(() => directory?.airports.filter(({ status }) => !status), [directory]);
+  /* The directory is a new one whenever names join, and its airports are not. A new list would move the map. */
+  const airports = directory?.airports;
+  const served = useMemo(() => airports?.filter(({ status }) => !status), [airports]);
   const totals = useMemo(() => {
     const counts = new Map<string, number>();
     if (!directory) return counts;

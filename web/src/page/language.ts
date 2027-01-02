@@ -1,6 +1,7 @@
 import { languageFor } from 'atlas-pipeline/languages';
 import { useSyncExternalStore } from 'react';
-import { addLanguages } from './data.ts';
+import { addLanguage } from './data.ts';
+import { tellFailed } from './tell.ts';
 import type { Words } from './words/en.ts';
 import { LANGUAGES } from './words/index.ts';
 
@@ -41,7 +42,7 @@ function apply(next: Words) {
   void words.fonts?.();
   listeners.forEach((listener) => listener());
 }
-const names = (next: Words) => addLanguages([languageFor(next.tag)]);
+const names = (next: Words) => addLanguage(languageFor(next.tag));
 
 let turn = 0;
 /** Keeps the old language until the names of the next one are there. The last choice wins, and one that fails changes nothing. */
@@ -58,8 +59,7 @@ async function change(next: Words) {
 }
 
 apply(match(chosen ? [chosen] : navigator.languages));
-/* The page itself says when its data did not load. */
-names(words!).catch(() => undefined);
+names(words!).catch(() => tellFailed(words));
 addEventListener('languagechange', () => {
   if (!chosen) change(match(navigator.languages)).catch(() => undefined);
 });
