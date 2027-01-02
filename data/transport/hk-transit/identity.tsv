@@ -1,0 +1,319 @@
+id	kind	operators	name	codes
+hk-airport-express	line	mtr	機場快綫	mtr-line:AEL
+hk-disneyland-resort-line	line	mtr	迪士尼綫	mtr-line:DRL
+hk-east-rail-line	line	mtr	東鐵綫	mtr-line:EAL
+hk-island-line	line	mtr	港島綫	mtr-line:ISL
+hk-kwun-tong-line	line	mtr	觀塘綫	mtr-line:KTL
+hk-light-rail-505	line	mtr	輕鐵 505	mtr-route:505
+hk-light-rail-507	line	mtr	輕鐵 507	mtr-route:507
+hk-light-rail-610	line	mtr	輕鐵 610	mtr-route:610
+hk-light-rail-614	line	mtr	輕鐵 614	mtr-route:614
+hk-light-rail-614p	line	mtr	輕鐵 614P	mtr-route:614P
+hk-light-rail-615	line	mtr	輕鐵 615	mtr-route:615
+hk-light-rail-615p	line	mtr	輕鐵 615P	mtr-route:615P
+hk-light-rail-705	line	mtr	輕鐵 705	mtr-route:705
+hk-light-rail-706	line	mtr	輕鐵 706	mtr-route:706
+hk-light-rail-751	line	mtr	輕鐵 751	mtr-route:751
+hk-light-rail-761p	line	mtr	輕鐵 761P	mtr-route:761P
+hk-peak-tram	line	peak-tram	山頂纜車	td-route:5001
+hk-south-island-line	line	mtr	南港島綫	mtr-line:SIL
+hk-tram-route-4001	line	hk-tramways	電車 筲箕灣總站 → 上環街市(西港城)總站	td-route:4001
+hk-tram-route-4002	line	hk-tramways	電車 筲箕灣總站 → 跑馬地總站	td-route:4002
+hk-tram-route-4003	line	hk-tramways	電車 堅尼地城總站 → 跑馬地總站	td-route:4003
+hk-tram-route-4004	line	hk-tramways	電車 石塘咀總站 → 銅鑼灣總站	td-route:4004
+hk-tram-route-4005	line	hk-tramways	電車 北角總站 → 石塘咀總站	td-route:4005
+hk-tram-route-4007	line	hk-tramways	電車 筲箕灣總站 → 堅尼地城總站	td-route:4007
+hk-tseung-kwan-o-line	line	mtr	將軍澳綫	mtr-line:TKL
+hk-tsuen-wan-line	line	mtr	荃灣綫	mtr-line:TWL
+hk-tuen-ma-line	line	mtr	屯馬綫	mtr-line:TML
+hk-tung-chung-line	line	mtr	東涌綫	mtr-line:TCL
+hk-001	station		屯門碼頭	mtr-light-rail:001 mtr-light-rail:FEP
+hk-010	station		美樂	mtr-light-rail:010 mtr-light-rail:MEG
+hk-015	station		蝴蝶	mtr-light-rail:015 mtr-light-rail:BUT
+hk-020	station		輕鐵車廠	mtr-light-rail:020 mtr-light-rail:LRD
+hk-030	station		龍門	mtr-light-rail:030 mtr-light-rail:LUM
+hk-040	station		青山村	mtr-light-rail:040 mtr-light-rail:TSS
+hk-050	station		青雲	mtr-light-rail:050 mtr-light-rail:TWN
+hk-060	station		建安	mtr-light-rail:060 mtr-light-rail:KIO
+hk-070	station		河田	mtr-light-rail:070 mtr-light-rail:HOT
+hk-075	station		蔡意橋	mtr-light-rail:075 mtr-light-rail:CYB
+hk-080	station		澤豐	mtr-light-rail:080 mtr-light-rail:AFF
+hk-090	station		屯門醫院	mtr-light-rail:090 mtr-light-rail:TMH
+hk-100	station		兆康	mtr-light-rail:100 mtr-light-rail:SHL
+hk-110	station		麒麟	mtr-light-rail:110 mtr-light-rail:KEL
+hk-120	station		青松	mtr-light-rail:120 mtr-light-rail:CHC
+hk-130	station		建生	mtr-light-rail:130 mtr-light-rail:KIS
+hk-140	station		田景	mtr-light-rail:140 mtr-light-rail:TNK
+hk-150	station		良景	mtr-light-rail:150 mtr-light-rail:LEK
+hk-160	station		新圍	mtr-light-rail:160 mtr-light-rail:SAW
+hk-170	station		石排	mtr-light-rail:170 mtr-light-rail:SHP
+hk-180	station		山景(北)	mtr-light-rail:180 mtr-light-rail:SKN
+hk-190	station		山景(南)	mtr-light-rail:190 mtr-light-rail:SKS
+hk-200	station		鳴琴	mtr-light-rail:200 mtr-light-rail:MIK
+hk-212	station		大興(北)	mtr-light-rail:212 mtr-light-rail:THN
+hk-220	station		大興(南)	mtr-light-rail:220 mtr-light-rail:THS
+hk-230	station		銀圍	mtr-light-rail:230 mtr-light-rail:NGW
+hk-240	station		兆禧	mtr-light-rail:240 mtr-light-rail:SHE
+hk-250	station		海皇路	mtr-light-rail:250 mtr-light-rail:TSP
+hk-260	station		豐景園	mtr-light-rail:260 mtr-light-rail:GOG
+hk-265	station		兆麟	mtr-light-rail:265 mtr-light-rail:SIL
+hk-270	station		安定	mtr-light-rail:270 mtr-light-rail:ONT
+hk-275	station		友愛	mtr-light-rail:275 mtr-light-rail:YAO
+hk-280	station		市中心	mtr-light-rail:280 mtr-light-rail:TOC
+hk-295	station		屯門	mtr-light-rail:295 mtr-light-rail:TML
+hk-300	station		杯渡	mtr-light-rail:300 mtr-light-rail:PUT
+hk-310	station		何福堂	mtr-light-rail:310 mtr-light-rail:HFT
+hk-320	station		新墟	mtr-light-rail:320 mtr-light-rail:SAH
+hk-330	station		景峰	mtr-light-rail:330 mtr-light-rail:PRV
+hk-340	station		鳳地	mtr-light-rail:340 mtr-light-rail:FUT
+hk-350	station		藍地	mtr-light-rail:350 mtr-light-rail:LTE
+hk-360	station		泥圍	mtr-light-rail:360 mtr-light-rail:NAW
+hk-370	station		鍾屋村	mtr-light-rail:370 mtr-light-rail:CUT
+hk-380	station		洪水橋	mtr-light-rail:380 mtr-light-rail:HSK
+hk-390	station		塘坊村	mtr-light-rail:390 mtr-light-rail:TOF
+hk-400	station		屏山	mtr-light-rail:400 mtr-light-rail:PIS
+hk-425	station		坑尾村	mtr-light-rail:425 mtr-light-rail:HMT
+hk-430	station		天水圍	mtr-light-rail:430 mtr-light-rail:TSL
+hk-435	station		天慈	mtr-light-rail:435 mtr-light-rail:TIT
+hk-445	station		天耀	mtr-light-rail:445 mtr-light-rail:TIY
+hk-448	station		樂湖	mtr-light-rail:448 mtr-light-rail:LOC
+hk-450	station		天湖	mtr-light-rail:450 mtr-light-rail:TWU
+hk-455	station		銀座	mtr-light-rail:455 mtr-light-rail:GIN
+hk-460	station		天瑞	mtr-light-rail:460 mtr-light-rail:TSU
+hk-468	station		頌富	mtr-light-rail:468 mtr-light-rail:CHF
+hk-480	station		天富	mtr-light-rail:480 mtr-light-rail:TFU
+hk-490	station		翠湖	mtr-light-rail:490 mtr-light-rail:CHE
+hk-500	station		天榮	mtr-light-rail:500 mtr-light-rail:TWI
+hk-510	station		天悅	mtr-light-rail:510 mtr-light-rail:TYU
+hk-520	station		天秀	mtr-light-rail:520 mtr-light-rail:TSA
+hk-530	station		濕地公園	mtr-light-rail:530 mtr-light-rail:WEP
+hk-540	station		天恒	mtr-light-rail:540 mtr-light-rail:THE
+hk-550	station		天逸	mtr-light-rail:550 mtr-light-rail:TYA
+hk-560	station		水邊圍	mtr-light-rail:560 mtr-light-rail:SPW
+hk-570	station		豐年路	mtr-light-rail:570 mtr-light-rail:FNR
+hk-580	station		康樂路	mtr-light-rail:580 mtr-light-rail:HLR
+hk-590	station		大棠路	mtr-light-rail:590 mtr-light-rail:TTR
+hk-600	station		元朗	mtr-light-rail:600 mtr-light-rail:YLL
+hk-920	station		三聖	mtr-light-rail:920 mtr-light-rail:SAS
+hk-adm	station		金鐘	mtr-station:ADM
+hk-air	station		機場	mtr-station:AIR
+hk-aus	station		柯士甸	mtr-station:AUS
+hk-awe	station		博覽館	mtr-station:AWE
+hk-cab	station		銅鑼灣	mtr-station:CAB
+hk-cen	station		中環	mtr-station:CEN
+hk-chh	station		彩虹	mtr-station:CHH
+hk-chw	station		柴灣	mtr-station:CHW
+hk-cio	station		第一城	mtr-station:CIO
+hk-ckt	station		車公廟	mtr-station:CKT
+hk-csw	station		長沙灣	mtr-station:CSW
+hk-dih	station		鑽石山	mtr-station:DIH
+hk-dis	station		迪士尼	mtr-station:DIS
+hk-ets	station		尖東	mtr-station:ETS
+hk-exh	station		會展	mtr-station:EXH mtr-station:EXC
+hk-fan	station		粉嶺	mtr-station:FAN
+hk-foh	station		炮台山	mtr-station:FOH
+hk-fot	station		火炭	mtr-station:FOT
+hk-hah	station		坑口	mtr-station:HAH
+hk-heo	station		恆安	mtr-station:HEO
+hk-hfc	station		杏花邨	mtr-station:HFC
+hk-hik	station		顯徑	mtr-station:HIK
+hk-hku	station		香港大學	mtr-station:HKU
+hk-hok	station		香港	mtr-station:HOK
+hk-hom	station		何文田	mtr-station:HOM
+hk-huh	station		紅磡	mtr-station:HUH
+hk-jor	station		佐敦	mtr-station:JOR
+hk-kat	station		啟德	mtr-station:KAT
+hk-ket	station		堅尼地城	mtr-station:KET
+hk-kob	station		九龍灣	mtr-station:KOB
+hk-kot	station		九龍塘	mtr-station:KOT
+hk-kow	station		九龍	mtr-station:KOW
+hk-ksr	station		錦上路	mtr-station:KSR
+hk-kwf	station		葵芳	mtr-station:KWF
+hk-kwh	station		葵興	mtr-station:KWH
+hk-kwt	station		觀塘	mtr-station:KWT
+hk-lak	station		茘景	mtr-station:LAK
+hk-lat	station		藍田	mtr-station:LAT
+hk-lck	station		茘枝角	mtr-station:LCK
+hk-let	station		利東	mtr-station:LET
+hk-lhp	station		康城	mtr-station:LHP
+hk-lmc	station		落馬洲	mtr-station:LMC
+hk-lof	station		樂富	mtr-station:LOF
+hk-lop	station		朗屏	mtr-station:LOP
+hk-low	station		羅湖	mtr-station:LOW
+hk-mef	station		美孚	mtr-station:MEF
+hk-mkk	station		旺角東	mtr-station:MKK
+hk-mok	station		旺角	mtr-station:MOK
+hk-mos	station		馬鞍山	mtr-station:MOS
+hk-nac	station		南昌	mtr-station:NAC
+hk-nop	station		北角	mtr-station:NOP
+hk-ntk	station		牛頭角	mtr-station:NTK
+hk-ocp	station		海洋公園	mtr-station:OCP
+hk-oly	station		奧運	mtr-station:OLY
+hk-poa	station		寶琳	mtr-station:POA
+hk-pre	station		太子	mtr-station:PRE
+hk-qub	station		鰂魚涌	mtr-station:QUB
+hk-rac	station		馬場	mtr-station:RAC
+hk-shm	station		石門	mtr-station:SHM
+hk-shs	station		上水	mtr-station:SHS
+hk-sht	station		沙田	mtr-station:SHT
+hk-shw	station		上環	mtr-station:SHW
+hk-sih	station		兆康	mtr-station:SIH
+hk-skm	station		石硤尾	mtr-station:SKM
+hk-skw	station		筲箕灣	mtr-station:SKW
+hk-soh	station		海怡半島	mtr-station:SOH
+hk-ssp	station		深水埗	mtr-station:SSP
+hk-stw	station		沙田圍	mtr-station:STW
+hk-sun	station		欣澳	mtr-station:SUN
+hk-suw	station		宋皇臺	mtr-station:SUW
+hk-swh	station		西灣河	mtr-station:SWH
+hk-syp	station		西營盤	mtr-station:SYP
+hk-tak	station		太古	mtr-station:TAK
+hk-tap	station		大埔墟	mtr-station:TAP
+hk-taw	station		大圍	mtr-station:TAW
+hk-tih	station		天后	mtr-station:TIH
+hk-tik	station		調景嶺	mtr-station:TIK
+hk-tis	station		天水圍	mtr-station:TIS
+hk-tko	station		將軍澳	mtr-station:TKO
+hk-tkw	station		土瓜灣	mtr-station:TKW
+hk-tsh	station		大水坑	mtr-station:TSH
+hk-tst	station		尖沙咀	mtr-station:TST
+hk-tsw	station		荃灣	mtr-station:TSW
+hk-tsy	station		青衣	mtr-station:TSY
+hk-tuc	station		東涌	mtr-station:TUC
+hk-tum	station		屯門	mtr-station:TUM
+hk-twh	station		大窩口	mtr-station:TWH
+hk-two	station		太和	mtr-station:TWO
+hk-tww	station		荃灣西	mtr-station:TWW
+hk-uni	station		大學	mtr-station:UNI
+hk-wac	station		灣仔	mtr-station:WAC
+hk-wch	station		黃竹坑	mtr-station:WCH
+hk-wek	station		香港西九龍站	cr-telegraph:XJA
+hk-wha	station		黃埔	mtr-station:WHA
+hk-wks	station		烏溪沙	mtr-station:WKS
+hk-wts	station		黃大仙	mtr-station:WTS
+hk-yat	station		油塘	mtr-station:YAT
+hk-ymt	station		油麻地	mtr-station:YMT
+hk-yul	station		元朗	mtr-station:YUL
+hk-peak-tram-barker-road	stop		白加道站	td-stop:99805
+hk-peak-tram-garden-road-peak-tram-terminal	stop		花園道纜車總站	td-stop:99801
+hk-peak-tram-kennedy-road	stop		堅尼地道站	td-stop:99802
+hk-peak-tram-macdonnell-road	stop		麥當勞道站	td-stop:99803
+hk-peak-tram-may-road	stop		梅道站	td-stop:99804
+hk-peak-tram-peak-tram-terminus	stop		山頂纜車總站	td-stop:99806
+hk-tram-admiralty-mtr-station-east-bound	stop		金鐘港鐵站 (東行方向)	td-stop:99220
+hk-tram-admiralty-mtr-station-west-bound	stop		金鐘港鐵站 (西行方向)	td-stop:99133
+hk-tram-arsenal-street-east-bound	stop		軍器廠街 (東行方向)	td-stop:99221
+hk-tram-arsenal-street-west-bound	stop		軍器廠街 (西行方向)	td-stop:99132
+hk-tram-bank-street-east-bound	stop		銀行街 (東行方向)	td-stop:99218
+hk-tram-bank-street-west-bound	stop		銀行街 (西行方向)	td-stop:99135
+hk-tram-broadwood-road	stop		樂活道	td-stop:99303
+hk-tram-burrows-street-west-bound	stop		巴路士街 (西行方向)	td-stop:99127
+hk-tram-canal-road-west-east-bound	stop		堅拿道西 (東行方向)	td-stop:99227
+hk-tram-canal-road-west-west-bound	stop		堅拿道西 (西行方向)	td-stop:99125
+hk-tram-causeway-bay-terminus	stop		銅鑼灣總站	td-stop:99225
+hk-tram-chai-wan-road-east-bound	stop		柴灣道 (東行方向)	td-stop:99251
+hk-tram-chai-wan-road-west-bound	stop		柴灣道 (西行方向)	td-stop:99101
+hk-tram-colonial-cemetery	stop		天主教墳場	td-stop:99308
+hk-tram-connaught-road-west-west-bound	stop		干諾道西 (西行方向)	td-stop:99142
+hk-tram-cotton-tree-drive-west-bound	stop		紅棉道 (西行方向)	td-stop:99134
+hk-tram-davis-street-west-bound	stop		爹核士街 (西行方向)	td-stop:99153
+hk-tram-eastern-street-east-bound	stop		東邊街 (東行方向)	td-stop:99209
+hk-tram-eastern-street-west-bound	stop		東邊街 (西行方向)	td-stop:99144
+hk-tram-fenwick-street-east-bound	stop		分域街 (東行方向)	td-stop:99131
+hk-tram-finnie-street-east-bound	stop		芬尼街 (東行方向)	td-stop:99243
+hk-tram-finnie-street-west-bound	stop		芬尼街 (西行方向)	td-stop:99110
+hk-tram-fleming-road-east-bound	stop		菲林明道 (東行方向)	td-stop:99224
+hk-tram-foo-ming-street	stop		富明街	td-stop:99301
+hk-tram-fortress-hill-east-bound	stop		炮台山 (東行方向)	td-stop:99236
+hk-tram-fortress-hill-west-bound	stop		炮台山 (西行方向)	td-stop:99117
+hk-tram-gilman-street-east-bound	stop		機利文街 (東行方向)	td-stop:99214
+hk-tram-gilman-street-west-bound	stop		機利文街 (西行方向)	td-stop:99138
+hk-tram-gresson-street-west-bound	stop		機利臣街 (西行方向)	td-stop:99130
+hk-tram-happy-valley-terminus	stop		跑馬地總站	td-stop:99304
+hk-tram-healthy-street-east-east-bound	stop		健康東街 (東行方向)	td-stop:99241
+hk-tram-healthy-street-east-west-bound	stop		健康東街 (西行方向)	td-stop:99112
+hk-tram-healthy-street-west-east-bound	stop		健康西街 (東行方向)	td-stop:99240
+hk-tram-healthy-street-west-west-bound	stop		健康西街 (西行方向)	td-stop:99113
+hk-tram-hennessy-road	stop		軒尼詩道	td-stop:99306
+hk-tram-hill-road-east-bound	stop		山道 (東行方向)	td-stop:99205
+hk-tram-hill-road-west-bound	stop		山道 (西行方向)	td-stop:99148
+hk-tram-hillier-street-east-bound	stop		禧利街 (東行方向)	td-stop:99213
+hk-tram-hing-fat-street-east-bound	stop		興發街 (東行方向)	td-stop:99233
+hk-tram-hoi-foo-street-east-bound	stop		海富街 (東行方向)	td-stop:99249
+hk-tram-hoi-foo-street-west-bound	stop		海富街 (西行方向)	td-stop:99103
+hk-tram-holland-street-east-bound	stop		荷蘭街 (東行方向)	td-stop:99203
+hk-tram-holy-cross-patht-west-bound	stop		聖十字徑 (西行方向)	td-stop:99104
+hk-tram-ice-house-street-east-bound	stop		雪廠街 (東行方向)	td-stop:99217
+hk-tram-java-road-east-bound	stop		渣華道 (東行方向)	td-stop:99242
+hk-tram-java-road-west-bound	stop		渣華道 (西行方向)	td-stop:99111
+hk-tram-jubilee-street-east-bound	stop		租庇利街 (東行方向)	td-stop:99215
+hk-tram-jupiter-street-east-bound	stop		木星街 (東行方向)	td-stop:99235
+hk-tram-jupiter-street-west-bound	stop		木星街 (西行方向)	td-stop:99118
+hk-tram-kennedy-town-praya-west-bound	stop		堅尼地城海傍 (西行方向)	td-stop:99150
+hk-tram-kennedy-town-terminus	stop		堅尼地城總站	td-stop:99201
+hk-tram-kornhill-east-bound	stop		康山 (東行方向)	td-stop:99246
+hk-tram-kornhill-west-bound	stop		康山 (西行方向)	td-stop:99107
+hk-tram-lau-li-street-west-bound	stop		琉璃街 (西行方向)	td-stop:99119
+hk-tram-lau-sin-street-west-bound	stop		留仙街 (西行方向)	td-stop:99120
+hk-tram-leighton-road	stop		禮頓道	td-stop:99302
+hk-tram-leighton-road-2	stop		禮頓道	td-stop:99309
+hk-tram-luard-road-east-bound	stop		盧押道 (東行方向)	td-stop:99222
+hk-tram-macau-ferry-terminal-east-bound	stop		港澳碼頭 (東行方向)	td-stop:99211
+hk-tram-macau-ferry-terminal-west-bound	stop		港澳碼頭 (西行方向)	td-stop:99141
+hk-tram-man-wah-lane-west-bound	stop		文華里 (西行方向)	td-stop:99139
+hk-tram-mount-parker-road-east-bound	stop		柏架山道 (東行方向)	td-stop:99244
+hk-tram-mount-parker-road-west-bound	stop		柏架山道 (西行方向)	td-stop:99109
+hk-tram-murray-road-east-bound	stop		美利道 (東行方向)	td-stop:99219
+hk-tram-nam-hong-street-east-bound	stop		南康街 (東行方向)	td-stop:99250
+hk-tram-north-point-road-east-bound	stop		北角道 (東行方向)	td-stop:99237
+hk-tram-north-point-road-east-bound-2	stop		北角道 (東行方向)	td-stop:99311
+hk-tram-north-point-road-west-bound	stop		北角道 (西行方向)	td-stop:99116
+hk-tram-north-point-terminus	stop		北角總站	td-stop:99312
+hk-tram-north-street-east-bound	stop		北街 (東行方向)	td-stop:99202
+hk-tram-obrien-road-east-bound	stop		柯布連道 (東行方向)	td-stop:99223
+hk-tram-obrien-road-west-bound	stop		柯布連道 (西行方向)	td-stop:99128
+hk-tram-paterson-street-east-bound	stop		百德新街 (東行方向)	td-stop:99230
+hk-tram-paterson-street-west-bound	stop		百德新街 (西行方向)	td-stop:99124
+hk-tram-pedder-street-east-bound	stop		畢打街 (東行方向)	td-stop:99216
+hk-tram-pedder-street-west-bound	stop		畢打街 (西行方向)	td-stop:99136
+hk-tram-pennington-street-west-bound	stop		邊寧頓街 (西行方向)	td-stop:99123
+hk-tram-percival-street-east-bound	stop		波斯富街 (東行方向)	td-stop:99228
+hk-tram-pottinger-street-west-bound	stop		砵甸乍街 (西行方向)	td-stop:99137
+hk-tram-queen-street-east-bound	stop		皇后街 (東行方向)	td-stop:99210
+hk-tram-queens-road-east	stop		皇后大道東	td-stop:99305
+hk-tram-queens-road-west-east-bound	stop		皇后大道西 (東行方向)	td-stop:99204
+hk-tram-queens-road-west-west-bound	stop		皇后大道西 (西行方向)	td-stop:99149
+hk-tram-sands-street-west-bound	stop		山市街 (西行方向)	td-stop:99151
+hk-tram-shau-kei-wan-terminus	stop		筲箕灣總站	td-stop:99310
+hk-tram-shek-tong-tsui-terminus	stop		石塘咀總站	td-stop:99313
+hk-tram-shelter-street-east-bound	stop		信德街 (東行方向)	td-stop:99231
+hk-tram-shelter-street-west-bound	stop		信德街 (西行方向)	td-stop:99122
+hk-tram-shipyard-lane-east-bound	stop		船塢里 (東行方向)	td-stop:99245
+hk-tram-shipyard-lane-west-bound	stop		船塢里 (西行方向)	td-stop:99108
+hk-tram-shu-kuk-street-east-bound	stop		書局街 (東行方向)	td-stop:99238
+hk-tram-shu-kuk-street-west-bound	stop		書局街 (西行方向)	td-stop:99115
+hk-tram-smithfield-west-bound	stop		士美菲路 (西行方向)	td-stop:99152
+hk-tram-sun-sing-street-west-bound	stop		新成街 (西行方向)	td-stop:99102
+hk-tram-sutherland-street-west-bound	stop		修打蘭街 (西行方向)	td-stop:99143
+hk-tram-swatow-street-west-bound	stop		汕頭街 (西行方向)	td-stop:99129
+hk-tram-tai-hong-street-east-bound	stop		太康街 (東行方向)	td-stop:99248
+hk-tram-tai-hong-street-east-bound-2	stop		太安街 (東行方向)	td-stop:99252
+hk-tram-tai-hong-street-west-bound	stop		太康街 (西行方向)	td-stop:99105
+hk-tram-tai-koo-shing-road-east-bound	stop		太古城道 (東行方向)	td-stop:99247
+hk-tram-tai-koo-shing-road-west-bound	stop		太古城道 (西行方向)	td-stop:99106
+hk-tram-tin-chiu-street-east-bound	stop		電照街 (東行方向)	td-stop:99239
+hk-tram-tin-chiu-street-west-bound	stop		電照街 (西行方向)	td-stop:99114
+hk-tram-tonnochy-road-east-bound	stop		杜老誌道 (東行方向)	td-stop:99226
+hk-tram-tonnochy-road-west-bound	stop		杜老誌道 (西行方向)	td-stop:99126
+hk-tram-victoria-park-east-bound	stop		維多利亞公園 (東行方向)	td-stop:99232
+hk-tram-victoria-park-west-bound	stop		維多利亞公園 (西行方向)	td-stop:99121
+hk-tram-water-street-east-bound	stop		水街 (東行方向)	td-stop:99207
+hk-tram-water-street-west-bound	stop		水街 (西行方向)	td-stop:99146
+hk-tram-western-market-terminus	stop		上環街市(西港城)總站	td-stop:99140
+hk-tram-western-market-terminus-2	stop		上環街市(西港城)總站	td-stop:99212
+hk-tram-western-street-east-bound	stop		西邊街 (東行方向)	td-stop:99208
+hk-tram-western-street-west-bound	stop		西邊街 (西行方向)	td-stop:99145
+hk-tram-whitty-street-east-bound	stop		屈地街 (東行方向)	td-stop:99206
+hk-tram-whitty-street-west-bound	stop		屈地街 (西行方向)	td-stop:99147
+hk-tram-wing-hing-street-east-bound	stop		永興街 (東行方向)	td-stop:99234
+hk-tram-wong-nai-chung-road	stop		黃泥涌道	td-stop:99307

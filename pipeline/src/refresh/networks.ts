@@ -15,7 +15,8 @@ import {
   subtractRanges,
   toNetworks,
 } from '../networks/ranges.ts';
-import { cacheFile, digest, readNames, readTable, type Row, type Snapshot } from '../networks/snapshot.ts';
+import { digest } from '../archives.ts';
+import { cacheFile, readNames, readTable, type Row, type Snapshot } from '../networks/snapshot.ts';
 import { cache, data } from '../paths.ts';
 
 interface Publisher {

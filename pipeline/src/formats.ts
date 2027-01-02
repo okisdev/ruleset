@@ -191,9 +191,11 @@ export interface Station extends Names {
   city?: string;
   position: [longitude: number, latitude: number];
   wikidata?: string;
+  /** Published only: the networks whose data has it. */
+  networks?: string[];
 }
 /** What a search needs to know of a station. A Chinese name that repeats the English one is absent. */
-export type StationNames = Pick<Station, 'id' | 'region' | 'type' | 'code' | 'name' | 'local' | 'city'> &
+export type StationNames = Pick<Station, 'id' | 'region' | 'type' | 'code' | 'name' | 'local' | 'city' | 'networks'> &
   Partial<Pick<Station, 'zh' | 'zhHant'>> & {
     /** Its place among all of them, the best known first. */
     rank: number;

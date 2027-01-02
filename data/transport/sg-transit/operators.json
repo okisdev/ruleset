@@ -1,0 +1,6 @@
+{
+  "sbs-transit": { "color": "#7b2082", "codes": [{ "scheme": "lta-operator", "value": "SBST" }] },
+  "smrt": { "color": "#e1251b", "codes": [{ "scheme": "lta-operator", "value": "SMRT" }] },
+  "tower-transit": { "color": "#00853e", "codes": [{ "scheme": "lta-operator", "value": "TTS" }] },
+  "go-ahead-singapore": { "color": "#e4002b", "codes": [{ "scheme": "lta-operator", "value": "GAS" }] }
+}

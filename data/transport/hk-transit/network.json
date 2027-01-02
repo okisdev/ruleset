@@ -1,0 +1,135 @@
+{
+  "id": "hk-transit",
+  "name": "Hong Kong rail and trams",
+  "zh": "香港铁路和电车",
+  "zhHant": "香港鐵路和電車",
+  "aliases": [
+    "MTR",
+    "Hong Kong transit",
+    "Hong Kong MTR",
+    "港铁",
+    "港鐵",
+    "香港地铁",
+    "香港地鐵",
+    "香港公共交通"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "timezone": "Asia/Hong_Kong",
+  "language": "zh-Hant",
+  "currency": "HKD",
+  "frame": [
+    113.8,
+    22.1,
+    114.5,
+    22.6
+  ],
+  "signs": [
+    "mtr-station"
+  ],
+  "adapter": "mtr",
+  "identifiedBy": [
+    "mtr-station",
+    "mtr-light-rail",
+    "mtr-line",
+    "mtr-route",
+    "td-stop",
+    "td-route",
+    "cr-telegraph"
+  ],
+  "sources": [
+    {
+      "id": "mtr",
+      "name": "MTR Corporation Limited, DATA.GOV.HK",
+      "url": "https://data.gov.hk/en-data/dataset/mtr-data-routes-fares-barrier-free-facilities",
+      "license": "DATA.GOV.HK terms and conditions, https://data.gov.hk/en/terms-and-conditions"
+    },
+    {
+      "id": "td",
+      "name": "Transport Department, DATA.GOV.HK",
+      "url": "https://data.gov.hk/en-data/dataset/hk-td-tis_11-pt-headway-en",
+      "license": "DATA.GOV.HK terms and conditions, https://data.gov.hk/en/terms-and-conditions"
+    },
+    {
+      "id": "csdi",
+      "name": "Lands Department, Common Spatial Data Infrastructure portal",
+      "url": "https://portal.csdi.gov.hk/",
+      "license": "CSDI portal terms, https://portal.csdi.gov.hk/csdi-webpage/doc/TNC"
+    },
+    {
+      "id": "osm",
+      "name": "OpenStreetMap contributors, Geofabrik China extract",
+      "url": "https://download.geofabrik.de/asia/china.html",
+      "license": "Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+      "shareAlike": true
+    }
+  ],
+  "layers": {
+    "places": "mtr",
+    "services": "mtr",
+    "patterns": "mtr",
+    "links": "csdi",
+    "exits": "csdi",
+    "paths": "osm",
+    "plans": "csdi",
+    "graphs": "csdi",
+    "facilities": "mtr"
+  },
+  "live": {
+    "boards": {
+      "format": "mtr-next-train",
+      "source": "mtr",
+      "scheme": "mtr-board"
+    },
+    "status": {
+      "format": "td-traffic-news",
+      "source": "td",
+      "url": "https://www.td.gov.hk/en/special_news/spnews.htm"
+    }
+  },
+  "guides": [
+    {
+      "name": "First and last trains",
+      "zh": "首末班车",
+      "zhHant": "首末班車",
+      "address": {
+        "name": "https://www.mtr.com.hk/en/customer/services/service_hours_search.php?query_type=search&station={code}",
+        "zh": "https://www.mtr.com.hk/ch/customer/services/service_hours_search.php?query_type=search&station={code}",
+        "zhHant": "https://www.mtr.com.hk/ch/customer/services/service_hours_search.php?query_type=search&station={code}"
+      },
+      "schemes": [
+        "mtr-fare-rail",
+        "mtr-fare-airport"
+      ]
+    },
+    {
+      "name": "First and last trains",
+      "zh": "首末班车",
+      "zhHant": "首末班車",
+      "address": {
+        "name": "https://www.mtr.com.hk/en/customer/services/schedule_index.html",
+        "zh": "https://www.mtr.com.hk/ch/customer/services/schedule_index.html",
+        "zhHant": "https://www.mtr.com.hk/ch/customer/services/schedule_index.html"
+      },
+      "schemes": [
+        "mtr-light-rail"
+      ]
+    },
+    {
+      "name": "Train frequency",
+      "zh": "行车间隔",
+      "zhHant": "行車間隔",
+      "address": {
+        "name": "https://www.mtr.com.hk/en/customer/services/train_service_index.html",
+        "zh": "https://www.mtr.com.hk/ch/customer/services/train_service_index.html",
+        "zhHant": "https://www.mtr.com.hk/ch/customer/services/train_service_index.html"
+      },
+      "schemes": [
+        "mtr-fare-rail",
+        "mtr-fare-airport",
+        "mtr-light-rail"
+      ]
+    }
+  ]
+}

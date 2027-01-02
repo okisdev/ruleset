@@ -1,0 +1,18 @@
+{
+  "mtr": {
+    "color": "#ac2e44",
+    "codes": [{ "scheme": "operator-name", "value": "MTR" }],
+    "url": "https://www.mtr.com.hk/en/customer/services/train_service_index.html",
+    "status": "https://www.mtr.com.hk/en/customer/main/service_status.html"
+  },
+  "hk-tramways": {
+    "color": "#287768",
+    "codes": [{ "scheme": "operator-name", "value": "Hong Kong Tramways" }],
+    "url": "https://www.hktramways.com/en/schedules-fares"
+  },
+  "peak-tram": {
+    "color": "#8c2633",
+    "codes": [{ "scheme": "operator-name", "value": "Peak Tram" }],
+    "url": "https://www.thepeak.com.hk/en/visit-us/peak-tram"
+  }
+}

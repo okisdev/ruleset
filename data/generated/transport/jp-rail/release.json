@@ -1,0 +1,78 @@
+{
+  "versions": {
+    "n02": {
+      "version": "2025-12-31"
+    },
+    "s12": {
+      "version": "2025-03-31"
+    },
+    "osm": {
+      "version": "2027-01-01",
+      "digest": "2e1d528915f233e63a87d4c722d9ea6ea37aba26493f782d01cee25a7f0cc1e2"
+    },
+    "gtfs-akechi": {
+      "version": "2026/03/14改正-見える化ver2.6e",
+      "digest": "8eb76aa42a3e241eb67cf9be28db16d0f15af49c9bfe66760a9cdb813797d803"
+    },
+    "gtfs-asa-dmv": {
+      "version": "2025/03/15改正-見える化ver2.6h",
+      "digest": "d6c150065303d90885551d9a78449946a816ed308e40cd57d3243a7a4a2830f8"
+    },
+    "gtfs-ise": {
+      "version": "2026/03/14改正-見える化ver2.6d",
+      "digest": "09131d1743ec7588f805f7e1507ea31682c3c87cc62c0178ad49462326d131d4"
+    },
+    "gtfs-konan": {
+      "version": "2026-04-01",
+      "digest": "fbb497f55635fbe85bbf251b567a525906c33f0d96cb3c3c235a1d1a7405bac2"
+    },
+    "gtfs-kumamoto-dentetsu": {
+      "version": "2026v5_20260511dia_rev1229-2026年12月08日 11時16分57秒-西沢ツールver9.10",
+      "digest": "eaa6331b3b10f75e3238652c2226eceb9334c86495a7069a28c5935152e12590"
+    },
+    "gtfs-kumamoto-tram": {
+      "version": "-2025年04月03日 10時57分43秒-西沢ツールver8.22熊本市電用拡張",
+      "digest": "f113520ead4a40295c552fb76baefa13a7701beb099f0abc564cfa9d974af383"
+    },
+    "gtfs-tosaden": {
+      "version": "calendar_datesの訂正",
+      "digest": "212b51162d6b4aac6c0f8a2c80543f6699126e11c098ba519d663932c43501a2"
+    },
+    "gtfs-toyama-tram": {
+      "version": "20260314_2026年03月14日（軌道2026年3月14日改正） その筋屋 1.664",
+      "digest": "f144fe5749ba47078e3f0ee0c8fa53b9dcc1dc3c142676d6c8fd4bd57353669f"
+    },
+    "gtfs-yamagata": {
+      "version": "2026/03/14改正-見える化ver2.6e",
+      "digest": "245af967b8cee8d06e9e568c7ca15e70f17f0fbdd56f10d97a6f5adde2e1b6c1"
+    },
+    "toei": {
+      "version": "2026-11-24",
+      "digest": "60e9039668c0400c29ed11651662631917d29e226464b99f01ad319a399bdae1"
+    }
+  },
+  "counts": {
+    "places": 9956,
+    "operators": 176,
+    "infrastructure": 596,
+    "services": 903,
+    "patterns": 941,
+    "trips": 9308,
+    "sections": 13552,
+    "tracks": 139161,
+    "links": 746,
+    "exits": 8337,
+    "fares": 12215,
+    "plans": 30,
+    "riders": 9189,
+    "graphs": 30,
+    "labels": 5327
+  },
+  "archives": {
+    "release": "jp-rail-b5d066480369",
+    "files": {
+      "geometry": "b9037855533fdc642f9a1b12e0d2eb45afa61405cc32bd036107cc6419888b5d",
+      "extract": "7625a8b00e433d20db2c97fb21b6e886afc2a2a2729f3b8a3f4cee5ac3655e25"
+    }
+  }
+}

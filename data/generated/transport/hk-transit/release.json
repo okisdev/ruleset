@@ -1,0 +1,30 @@
+{
+  "versions": {
+    "mtr": {
+      "version": "2027-01-02"
+    },
+    "td": {
+      "version": "2027-01-02"
+    }
+  },
+  "counts": {
+    "places": 290,
+    "operators": 3,
+    "services": 28,
+    "patterns": 58,
+    "sections": 971,
+    "links": 821,
+    "exits": 688,
+    "fares": 13693,
+    "plans": 98,
+    "graphs": 98,
+    "facilities": 98
+  },
+  "archives": {
+    "release": "hk-transit-65d3469972e8",
+    "files": {
+      "geometry": "dd04edf41e5e248784665d9e9683ffdf81f0d0a811612b8939aa5b81467d7899",
+      "extract": "8a9a09fdc8d0e3313d6b3932edafe8c3e946635aa4d7f62070b720298c3a25a1"
+    }
+  }
+}

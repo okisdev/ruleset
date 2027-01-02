@@ -1,0 +1,3303 @@
+{
+  "jr-east": {
+    "class": "jr",
+    "color": "#008803",
+    "url": "https://www.jreast.co.jp/",
+    "status": "https://traininfo.jreast.co.jp/train_info/e/",
+    "subdivisions": [
+      "jp-02",
+      "jp-03",
+      "jp-04",
+      "jp-05",
+      "jp-06",
+      "jp-07",
+      "jp-08",
+      "jp-09",
+      "jp-10",
+      "jp-11",
+      "jp-12",
+      "jp-13",
+      "jp-14",
+      "jp-15",
+      "jp-19",
+      "jp-20",
+      "jp-22"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "東日本旅客鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jr-east"
+      }
+    ]
+  },
+  "jr-west": {
+    "class": "jr",
+    "color": "#0072BC",
+    "url": "https://www.westjr.co.jp/",
+    "status": "https://trafficinfo.westjr.co.jp/en/",
+    "subdivisions": [
+      "jp-15",
+      "jp-16",
+      "jp-17",
+      "jp-18",
+      "jp-20",
+      "jp-24",
+      "jp-25",
+      "jp-26",
+      "jp-27",
+      "jp-28",
+      "jp-29",
+      "jp-30",
+      "jp-31",
+      "jp-32",
+      "jp-33",
+      "jp-34",
+      "jp-35",
+      "jp-40"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "西日本旅客鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jr-west"
+      }
+    ]
+  },
+  "jr-kyushu": {
+    "class": "jr",
+    "color": "#EE2A24",
+    "url": "https://www.jrkyushu.co.jp/",
+    "status": "https://www.jrkyushu.co.jp/trains/unkou.php",
+    "subdivisions": [
+      "jp-35",
+      "jp-40",
+      "jp-41",
+      "jp-42",
+      "jp-43",
+      "jp-44",
+      "jp-45",
+      "jp-46"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "九州旅客鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jr-kyushu"
+      }
+    ]
+  },
+  "jr-central": {
+    "class": "jr",
+    "color": "#FF7E1C",
+    "url": "https://jr-central.co.jp/",
+    "status": "https://traininfo.jr-central.co.jp/shinkansen/pc/en/index.html",
+    "subdivisions": [
+      "jp-13",
+      "jp-14",
+      "jp-16",
+      "jp-19",
+      "jp-20",
+      "jp-21",
+      "jp-22",
+      "jp-23",
+      "jp-24",
+      "jp-25",
+      "jp-26",
+      "jp-27"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "東海旅客鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jr-central"
+      }
+    ]
+  },
+  "jr-hokkaido": {
+    "class": "jr",
+    "color": "#03C13D",
+    "url": "https://www.jrhokkaido.co.jp/",
+    "status": "https://www3.jrhokkaido.co.jp/webunkou/",
+    "subdivisions": [
+      "jp-01",
+      "jp-02"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "北海道旅客鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jr-hokkaido"
+      }
+    ]
+  },
+  "kintetsu": {
+    "class": "major-private",
+    "color": "#D6001C",
+    "url": "https://www.kintetsu.co.jp/",
+    "status": "https://www.kintetsu.jp/unkou/unkou.html",
+    "subdivisions": [
+      "jp-23",
+      "jp-24",
+      "jp-26",
+      "jp-27",
+      "jp-29"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "近畿日本鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kintetsu"
+      }
+    ]
+  },
+  "meitetsu": {
+    "class": "major-private",
+    "color": "#D12027",
+    "url": "https://www.meitetsu.co.jp/",
+    "status": "https://traininfo.meitetsu.co.jp/pc/top/index.html",
+    "subdivisions": [
+      "jp-21",
+      "jp-23"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "名古屋鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "meitetsu"
+      }
+    ]
+  },
+  "jr-shikoku": {
+    "class": "jr",
+    "color": "#00ACD1",
+    "url": "https://www.jr-shikoku.co.jp/",
+    "status": "https://www.jr-shikoku.co.jp/info/",
+    "subdivisions": [
+      "jp-33",
+      "jp-36",
+      "jp-37",
+      "jp-38",
+      "jp-39"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "四国旅客鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jr-shikoku"
+      }
+    ]
+  },
+  "tobu-railway": {
+    "class": "major-private",
+    "color": "#0F6CC3",
+    "url": "https://www.tobu.co.jp/",
+    "status": "https://www.tobu.co.jp/railway/useful/operation/",
+    "subdivisions": [
+      "jp-08",
+      "jp-09",
+      "jp-10",
+      "jp-11",
+      "jp-12",
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "東武鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "tobu"
+      }
+    ]
+  },
+  "tokyo-metro": {
+    "class": "major-private",
+    "color": "#1498D5",
+    "url": "https://www.tokyometro.jp/",
+    "status": "https://www.tokyometro.jp/unkou/en/",
+    "subdivisions": [
+      "jp-11",
+      "jp-12",
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "東京地下鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "tokyo-metro"
+      }
+    ]
+  },
+  "toei": {
+    "class": "subway",
+    "color": "#00A040",
+    "url": "https://www.kotsu.metro.tokyo.jp/",
+    "status": "https://www.kotsu.metro.tokyo.jp/subway/schedule/",
+    "subdivisions": [
+      "jp-11",
+      "jp-12",
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "東京都"
+      },
+      {
+        "scheme": "atlas",
+        "value": "toei"
+      },
+      {
+        "scheme": "odpt",
+        "value": "Toei"
+      }
+    ]
+  },
+  "osaka-metro": {
+    "class": "subway",
+    "color": "#0068B7",
+    "url": "https://subway.osakametro.co.jp/",
+    "status": "https://subway.osakametro.co.jp/guide/subway_information.php",
+    "subdivisions": [
+      "jp-27"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "大阪市高速電気軌道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "osaka-metro"
+      }
+    ]
+  },
+  "toyama-chiho-railway": {
+    "class": "regional-private",
+    "color": "#E60012",
+    "url": "https://www.chitetsu.co.jp/",
+    "subdivisions": [
+      "jp-16"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "富山地方鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "toyama-chiho"
+      }
+    ]
+  },
+  "nankai": {
+    "class": "major-private",
+    "color": "#0072BC",
+    "url": "https://www.nankai.co.jp/",
+    "status": "https://www.traffic.nankai.co.jp/railinfo/",
+    "subdivisions": [
+      "jp-27",
+      "jp-30"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "南海電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "nankai"
+      }
+    ]
+  },
+  "tokyu-railways": {
+    "class": "major-private",
+    "color": "#EE0000",
+    "url": "https://www.tokyu.co.jp/",
+    "status": "https://www.tokyu.co.jp/unten/",
+    "subdivisions": [
+      "jp-13",
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "東急電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "tokyu"
+      }
+    ]
+  },
+  "seibu-railway": {
+    "class": "major-private",
+    "color": "#0066CC",
+    "url": "https://www.seiburailway.jp/",
+    "status": "https://www.seiburailway.jp/railwayinfo/",
+    "subdivisions": [
+      "jp-11",
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "西武鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "seibu"
+      }
+    ]
+  },
+  "keisei": {
+    "class": "major-private",
+    "color": "#005AAA",
+    "url": "https://www.keisei.co.jp/",
+    "status": "https://www.keisei.co.jp/keisei/tetudou/unkou/",
+    "subdivisions": [
+      "jp-12",
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "京成電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "keisei"
+      }
+    ]
+  },
+  "hankyu-railway": {
+    "class": "major-private",
+    "color": "#800020",
+    "url": "https://www.hankyu.co.jp/",
+    "status": "https://www.hankyu.co.jp/railinfo/",
+    "subdivisions": [
+      "jp-26",
+      "jp-27",
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "阪急電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hankyu"
+      }
+    ]
+  },
+  "keihan-electric-railway": {
+    "class": "major-private",
+    "color": "#007A33",
+    "url": "https://www.keihan.co.jp/",
+    "status": "https://www.keihan.co.jp/traffic/traintraffic/",
+    "subdivisions": [
+      "jp-25",
+      "jp-26",
+      "jp-27"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "京阪電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "keihan"
+      }
+    ]
+  },
+  "nagoya-municipal-subway": {
+    "class": "subway",
+    "color": "#E5A91C",
+    "url": "https://www.kotsu.city.nagoya.jp/",
+    "status": "https://www.kotsu.city.nagoya.jp/jp/pc/SUBWAY/index.html",
+    "subdivisions": [
+      "jp-23"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "名古屋市"
+      },
+      {
+        "scheme": "atlas",
+        "value": "nagoya-municipal"
+      }
+    ]
+  },
+  "hiroden": {
+    "class": "tram",
+    "color": "#00914C",
+    "url": "https://www.hiroden.co.jp/",
+    "subdivisions": [
+      "jp-34"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "広島電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hiroden"
+      }
+    ]
+  },
+  "tosaden-kotsu": {
+    "class": "tram",
+    "color": "#E86800",
+    "url": "https://www.tosaden.co.jp/",
+    "subdivisions": [
+      "jp-39"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "とさでん交通"
+      },
+      {
+        "scheme": "atlas",
+        "value": "tosaden"
+      }
+    ]
+  },
+  "keikyu": {
+    "class": "major-private",
+    "color": "#E5171F",
+    "url": "https://www.keikyu.co.jp/",
+    "status": "https://unkou.keikyu.co.jp/",
+    "subdivisions": [
+      "jp-13",
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "京浜急行電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "keikyu"
+      }
+    ]
+  },
+  "nishitetsu": {
+    "class": "major-private",
+    "color": "#0074C1",
+    "url": "https://www.nishitetsu.jp/",
+    "status": "https://www.nishitetsu.jp/train/service/",
+    "subdivisions": [
+      "jp-40"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "西日本鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "nishitetsu"
+      }
+    ]
+  },
+  "odakyu": {
+    "class": "major-private",
+    "color": "#1E80D5",
+    "url": "https://www.odakyu.jp/",
+    "status": "https://www.odakyu.jp/cgi-bin/user/emg/emergency_bbs.pl",
+    "subdivisions": [
+      "jp-13",
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "小田急電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "odakyu"
+      }
+    ]
+  },
+  "keio": {
+    "class": "major-private",
+    "color": "#DD0077",
+    "url": "https://www.keio.co.jp/",
+    "status": "https://www.keio.co.jp/unkou/unkou_pc.html",
+    "subdivisions": [
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "京王電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "keio"
+      }
+    ]
+  },
+  "iyotetsu": {
+    "class": "regional-private",
+    "color": "#F58220",
+    "url": "https://www.iyotetsu.co.jp/",
+    "subdivisions": [
+      "jp-38"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "伊予鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "iyotetsu"
+      }
+    ]
+  },
+  "matsuura-railway": {
+    "class": "third-sector",
+    "color": "#0072BC",
+    "url": "https://matutetu.com/",
+    "subdivisions": [
+      "jp-41",
+      "jp-42"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "松浦鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "matsuura"
+      }
+    ]
+  },
+  "kotoden": {
+    "class": "regional-private",
+    "color": "#F5A623",
+    "url": "https://www.kotoden.co.jp/",
+    "subdivisions": [
+      "jp-37"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "高松琴平電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kotoden"
+      }
+    ]
+  },
+  "hanshin-electric-railway": {
+    "class": "major-private",
+    "color": "#005BAC",
+    "url": "https://rail.hanshin.co.jp/",
+    "status": "https://rail.hanshin.co.jp/railinfo/",
+    "subdivisions": [
+      "jp-27",
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "阪神電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hanshin"
+      }
+    ]
+  },
+  "sanyo-electric-railway": {
+    "class": "regional-private",
+    "color": "#D81920",
+    "url": "https://www.sanyo-railway.co.jp/",
+    "subdivisions": [
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "山陽電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "sanyo-electric"
+      }
+    ]
+  },
+  "kobe-electric-railway": {
+    "class": "regional-private",
+    "color": "#D81920",
+    "url": "https://www.shintetsu.co.jp/",
+    "subdivisions": [
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "神戸電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kobe-dentetsu"
+      }
+    ]
+  },
+  "sapporo-municipal-subway": {
+    "class": "subway",
+    "color": "#008F4C",
+    "url": "https://www.city.sapporo.jp/st/subway/",
+    "subdivisions": [
+      "jp-01"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "札幌市"
+      },
+      {
+        "scheme": "atlas",
+        "value": "sapporo-municipal"
+      }
+    ]
+  },
+  "echizen-railway": {
+    "class": "third-sector",
+    "color": "#0072BC",
+    "url": "https://www.echizen-tetudo.co.jp/",
+    "subdivisions": [
+      "jp-18"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "えちぜん鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "echizen"
+      }
+    ]
+  },
+  "tosa-kuroshio-railway": {
+    "class": "third-sector",
+    "color": "#0072BC",
+    "url": "https://www.tosakuro.com/",
+    "subdivisions": [
+      "jp-39"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "土佐くろしお鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "tosa-kuroshio"
+      }
+    ]
+  },
+  "sanriku-railway": {
+    "class": "third-sector",
+    "color": "#D81920",
+    "url": "https://www.sanrikutetsudou.com/",
+    "subdivisions": [
+      "jp-03"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "三陸鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "sanriku"
+      }
+    ]
+  },
+  "hankai-tramway": {
+    "class": "tram",
+    "color": "#00854A",
+    "url": "https://www.hankai.co.jp/",
+    "subdivisions": [
+      "jp-27"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "阪堺電気軌道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hankai-tram"
+      }
+    ]
+  },
+  "heisei-chikuho-railway": {
+    "class": "third-sector",
+    "color": "#00854A",
+    "url": "https://www.heichiku.net/",
+    "subdivisions": [
+      "jp-40"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "平成筑豊鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "heisei-chikuho"
+      }
+    ]
+  },
+  "yokohama-municipal-subway": {
+    "class": "subway",
+    "color": "#0068B7",
+    "url": "https://www.city.yokohama.lg.jp/kotsu/sub/",
+    "status": "https://www.city.yokohama.lg.jp/kotsu/sub/unkou/",
+    "subdivisions": [
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "横浜市"
+      },
+      {
+        "scheme": "atlas",
+        "value": "yokohama-municipal"
+      }
+    ]
+  },
+  "tenryu-hamanako-railroad": {
+    "class": "third-sector",
+    "color": "#00854A",
+    "url": "https://www.tenhama.co.jp/",
+    "subdivisions": [
+      "jp-22"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "天竜浜名湖鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "tenhama"
+      }
+    ]
+  },
+  "nagaragawa-railway": {
+    "class": "third-sector",
+    "color": "#00854A",
+    "url": "https://www.nagatetsu.co.jp/",
+    "subdivisions": [
+      "jp-21"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "長良川鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "nagaragawa"
+      }
+    ]
+  },
+  "nagasaki-electric-tramway": {
+    "class": "tram",
+    "color": "#0082C8",
+    "url": "https://www.naga-den.com/",
+    "subdivisions": [
+      "jp-42"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "長崎電気軌道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "nagasaki-tram"
+      }
+    ]
+  },
+  "chichibu-railway": {
+    "class": "regional-private",
+    "color": "#005BAC",
+    "url": "https://www.chichibu-railway.co.jp/",
+    "subdivisions": [
+      "jp-11"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "秩父鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "chichibu"
+      }
+    ]
+  },
+  "fukuoka-city-subway": {
+    "class": "subway",
+    "color": "#E05511",
+    "url": "https://subway.city.fukuoka.lg.jp/",
+    "status": "https://subway.city.fukuoka.lg.jp/unkou/",
+    "subdivisions": [
+      "jp-40"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "福岡市"
+      },
+      {
+        "scheme": "atlas",
+        "value": "fukuoka-municipal"
+      }
+    ]
+  },
+  "kagoshima-city-tram": {
+    "class": "tram",
+    "color": "#F5A623",
+    "url": "https://www.kotsu-city-kagoshima.jp/",
+    "subdivisions": [
+      "jp-46"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "鹿児島市"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kagoshima-tram"
+      }
+    ]
+  },
+  "kumamoto-city-tram": {
+    "class": "tram",
+    "color": "#00854A",
+    "url": "https://www.kotsu-kumamoto.jp/",
+    "subdivisions": [
+      "jp-43"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "熊本市"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kumamoto-tram"
+      }
+    ]
+  },
+  "ohmi-railway": {
+    "class": "regional-private",
+    "color": "#0072BC",
+    "url": "https://www.ohmitetudo.co.jp/railway/",
+    "subdivisions": [
+      "jp-25"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "近江鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "ohmi"
+      }
+    ]
+  },
+  "oigawa-railway": {
+    "class": "regional-private",
+    "color": "#006AB6",
+    "url": "https://daitetsu.jp/",
+    "subdivisions": [
+      "jp-22"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "大井川鐵道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "oigawa"
+      }
+    ]
+  },
+  "kyoto-tango-railway": {
+    "class": "third-sector",
+    "color": "#004C97",
+    "url": "https://trains.willer.co.jp/",
+    "subdivisions": [
+      "jp-26",
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "WILLER TRAINS"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kyoto-tango"
+      }
+    ]
+  },
+  "kyoto-municipal-subway": {
+    "class": "subway",
+    "color": "#29A366",
+    "url": "https://www.city.kyoto.lg.jp/kotsu/",
+    "status": "https://www.city.kyoto.lg.jp/kotsu/page/0000019770.html",
+    "subdivisions": [
+      "jp-26"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "京都市"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kyoto-municipal"
+      }
+    ]
+  },
+  "toyohashi-railroad": {
+    "class": "regional-private",
+    "color": "#D81920",
+    "url": "https://www.toyotetsu.com/",
+    "subdivisions": [
+      "jp-23"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "豊橋鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "toyotetsu"
+      }
+    ]
+  },
+  "akita-nairiku-jukan-railway": {
+    "class": "third-sector",
+    "color": "#E60012",
+    "url": "https://www.akita-nairiku.com/",
+    "subdivisions": [
+      "jp-05"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "秋田内陸縦貫鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "akita-nairiku"
+      }
+    ]
+  },
+  "hokuriku-railroad": {
+    "class": "regional-private",
+    "color": "#F58220",
+    "url": "https://www.hokutetsu.co.jp/",
+    "subdivisions": [
+      "jp-17"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "北陸鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hokutetsu"
+      }
+    ]
+  },
+  "sendai-subway": {
+    "class": "subway",
+    "color": "#008C5E",
+    "url": "https://www.kotsu.city.sendai.jp/",
+    "subdivisions": [
+      "jp-04"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "仙台市"
+      },
+      {
+        "scheme": "atlas",
+        "value": "sendai-municipal"
+      }
+    ]
+  },
+  "hisatsu-orange-railway": {
+    "class": "third-sector",
+    "color": "#F58220",
+    "url": "https://www.hs-orange.com/",
+    "subdivisions": [
+      "jp-43",
+      "jp-46"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "肥薩おれんじ鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hisatsu-orange"
+      }
+    ]
+  },
+  "kanto-railway": {
+    "class": "regional-private",
+    "color": "#0072BC",
+    "url": "https://www.kantetsu.co.jp/",
+    "subdivisions": [
+      "jp-08"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "関東鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kanto-railway"
+      }
+    ]
+  },
+  "sangi-railway": {
+    "class": "regional-private",
+    "color": "#F5A623",
+    "url": "https://www.sangirail.co.jp/",
+    "subdivisions": [
+      "jp-24"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "三岐鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "sangi"
+      }
+    ]
+  },
+  "aoimori-railway": {
+    "class": "third-sector",
+    "color": "#0098D8",
+    "url": "https://aoimorirailway.com/",
+    "subdivisions": [
+      "jp-02"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "青い森鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "aoimori"
+      }
+    ]
+  },
+  "konan-railway": {
+    "class": "regional-private",
+    "color": "#E60012",
+    "url": "https://konantetsudo.jp/",
+    "subdivisions": [
+      "jp-02"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "弘南鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "konan"
+      }
+    ]
+  },
+  "shinano-railway": {
+    "class": "third-sector",
+    "color": "#6E6E73",
+    "url": "https://www.shinanorailway.co.jp/",
+    "subdivisions": [
+      "jp-10",
+      "jp-15",
+      "jp-20"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "しなの鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "shinano"
+      }
+    ]
+  },
+  "sotetsu": {
+    "class": "major-private",
+    "color": "#004C97",
+    "url": "https://www.sotetsu.co.jp/",
+    "status": "https://www.sotetsu.co.jp/train/status/",
+    "subdivisions": [
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "相模鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "sotetsu"
+      }
+    ]
+  },
+  "yoro-railway": {
+    "class": "regional-private",
+    "color": "#D6001C",
+    "url": "https://www.yororailway.co.jp/",
+    "subdivisions": [
+      "jp-21",
+      "jp-24"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "養老鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "yoro"
+      }
+    ]
+  },
+  "hakodate-city-tram": {
+    "class": "tram",
+    "color": "#D81920",
+    "url": "https://www.city.hakodate.hokkaido.jp/bunya/hakodateshiden/",
+    "subdivisions": [
+      "jp-01"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "函館市"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hakodate-tram"
+      }
+    ]
+  },
+  "ichibata-electric-railway": {
+    "class": "regional-private",
+    "color": "#F5A623",
+    "url": "https://www.ichibata.co.jp/railway/",
+    "subdivisions": [
+      "jp-32"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "一畑電車"
+      },
+      {
+        "scheme": "atlas",
+        "value": "ichibata"
+      }
+    ]
+  },
+  "kobe-municipal-subway": {
+    "class": "subway",
+    "color": "#00854A",
+    "url": "https://www.city.kobe.lg.jp/a80062/kurashi/access/kotsukyoku/subway/",
+    "subdivisions": [
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "神戸市"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kobe-municipal"
+      }
+    ]
+  },
+  "fukui-railway": {
+    "class": "tram",
+    "color": "#0072BC",
+    "url": "https://fukutetsu.jp/",
+    "subdivisions": [
+      "jp-18"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "福井鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "fukutetsu"
+      }
+    ]
+  },
+  "izuhakone-railway": {
+    "class": "regional-private",
+    "color": "#0066CC",
+    "url": "https://www.izuhakone.co.jp/",
+    "subdivisions": [
+      "jp-14",
+      "jp-22"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "伊豆箱根鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "izuhakone"
+      }
+    ]
+  },
+  "manyosen": {
+    "class": "tram",
+    "color": "#D81920",
+    "url": "https://www.manyosen.co.jp/",
+    "subdivisions": [
+      "jp-16"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "万葉線"
+      },
+      {
+        "scheme": "atlas",
+        "value": "manyosen"
+      }
+    ]
+  },
+  "abukuma-express": {
+    "class": "third-sector",
+    "color": "#00854A",
+    "url": "https://www.abukyu.co.jp/",
+    "subdivisions": [
+      "jp-04",
+      "jp-07"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "阿武隈急行"
+      },
+      {
+        "scheme": "atlas",
+        "value": "abukuma-express"
+      }
+    ]
+  },
+  "randen": {
+    "class": "tram",
+    "color": "#6A2C91",
+    "url": "https://www.keifuku.co.jp/",
+    "subdivisions": [
+      "jp-26"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "京福電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "keifuku-randen"
+      }
+    ]
+  },
+  "nagano-electric-railway": {
+    "class": "regional-private",
+    "color": "#D81920",
+    "url": "https://www.nagaden-net.co.jp/",
+    "subdivisions": [
+      "jp-20"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "長野電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "nagaden"
+      }
+    ]
+  },
+  "sapporo-streetcar": {
+    "class": "tram",
+    "color": "#008F4C",
+    "url": "https://www.stsp.or.jp/",
+    "subdivisions": [
+      "jp-01"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "一般社団法人札幌市交通事業振興公社"
+      },
+      {
+        "scheme": "atlas",
+        "value": "sapporo-tram"
+      }
+    ]
+  },
+  "shimabara-railway": {
+    "class": "regional-private",
+    "color": "#F2C200",
+    "url": "https://www.shimatetsu.co.jp/",
+    "subdivisions": [
+      "jp-42"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "島原鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "shimabara"
+      }
+    ]
+  },
+  "aichi-loop-railway": {
+    "class": "third-sector",
+    "color": "#00854A",
+    "url": "https://www.aikanrailway.co.jp/",
+    "subdivisions": [
+      "jp-23"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "愛知環状鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "aichi-loop"
+      }
+    ]
+  },
+  "ainokaze-toyama-railway": {
+    "class": "third-sector",
+    "color": "#0098D8",
+    "url": "https://ainokaze.co.jp/",
+    "subdivisions": [
+      "jp-15",
+      "jp-16"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "あいの風とやま鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "ainokaze-toyama"
+      }
+    ]
+  },
+  "jomo-electric-railway": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "url": "https://www.jomorailway.com/howtoride_eng.html",
+    "subdivisions": [
+      "jp-10"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "上毛電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-5388a613"
+      }
+    ]
+  },
+  "astram-line": {
+    "class": "monorail",
+    "color": "#F5A623",
+    "url": "https://www.astramline.co.jp/",
+    "subdivisions": [
+      "jp-34"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "広島高速交通"
+      },
+      {
+        "scheme": "atlas",
+        "value": "astram"
+      }
+    ]
+  },
+  "echigo-tokimeki-railway": {
+    "class": "third-sector",
+    "color": "#E60012",
+    "url": "https://www.echigo-tokimeki.co.jp/",
+    "subdivisions": [
+      "jp-15"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "えちごトキめき鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "echigo-tokimeki"
+      }
+    ]
+  },
+  "aizu-railway": {
+    "class": "third-sector",
+    "color": "#D81920",
+    "url": "https://www.aizutetsudo.jp/",
+    "subdivisions": [
+      "jp-07"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "会津鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "aizu-railway"
+      }
+    ]
+  },
+  "chikuho-electric-railroad": {
+    "class": "regional-private",
+    "color": "#0072BC",
+    "url": "https://www.chikutetsu.co.jp/",
+    "subdivisions": [
+      "jp-40"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "筑豊電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "chikutetsu"
+      }
+    ]
+  },
+  "joshin-electric-railway": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "url": "https://www.joshin-dentetsu.co.jp/",
+    "subdivisions": [
+      "jp-10"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "上信電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-3999761e"
+      }
+    ]
+  },
+  "tsukuba-express": {
+    "class": "third-sector",
+    "color": "#003F8A",
+    "url": "https://www.mir.co.jp/",
+    "subdivisions": [
+      "jp-08",
+      "jp-11",
+      "jp-12",
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "首都圏新都市鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "tsukuba-express"
+      }
+    ]
+  },
+  "hapi-line-fukui": {
+    "class": "third-sector",
+    "color": "#E95295",
+    "url": "https://www.hapi-line.co.jp/",
+    "subdivisions": [
+      "jp-17",
+      "jp-18"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "ハピラインふくい"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hapi-line-fukui"
+      }
+    ]
+  },
+  "ir-ishikawa-railway": {
+    "class": "third-sector",
+    "color": "#00A7DB",
+    "url": "https://www.ishikawa-railway.jp/",
+    "subdivisions": [
+      "jp-16",
+      "jp-17"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "IRいしかわ鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "ir-ishikawa"
+      }
+    ]
+  },
+  "tarumi-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://tarumi-railway.com/",
+    "subdivisions": [
+      "jp-21"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "樽見鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-a8d45ef1"
+      }
+    ]
+  },
+  "tama-toshi-monorail": {
+    "class": "monorail",
+    "color": "#FF6F00",
+    "url": "https://www.tama-monorail.co.jp/",
+    "subdivisions": [
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "多摩都市モノレール"
+      },
+      {
+        "scheme": "atlas",
+        "value": "tama-monorail"
+      }
+    ]
+  },
+  "utsunomiya-light-rail": {
+    "class": "tram",
+    "color": "#F2C200",
+    "url": "https://www.miyarail.co.jp/",
+    "subdivisions": [
+      "jp-09"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "宇都宮ライトレール"
+      },
+      {
+        "scheme": "atlas",
+        "value": "utsunomiya-lrt"
+      }
+    ]
+  },
+  "yui-rail": {
+    "class": "monorail",
+    "color": "#C8102E",
+    "url": "https://www.yui-rail.co.jp/",
+    "subdivisions": [
+      "jp-47"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "沖縄都市モノレール"
+      },
+      {
+        "scheme": "atlas",
+        "value": "yui-rail"
+      }
+    ]
+  },
+  "chiba-urban-monorail": {
+    "class": "monorail",
+    "color": "#0075C2",
+    "url": "https://chiba-monorail.co.jp/",
+    "subdivisions": [
+      "jp-12"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "千葉都市モノレール"
+      },
+      {
+        "scheme": "atlas",
+        "value": "chiba-monorail"
+      }
+    ]
+  },
+  "enshu-railway": {
+    "class": "regional-private",
+    "color": "#E60012",
+    "url": "https://www.entetsu.co.jp/tetsudou/",
+    "subdivisions": [
+      "jp-22"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "遠州鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "entetsu"
+      }
+    ]
+  },
+  "fujikyu-railway": {
+    "class": "regional-private",
+    "color": "#006AB6",
+    "url": "https://www.fujikyu-railway.jp/",
+    "subdivisions": [
+      "jp-19"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "富士山麓電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "fujikyu"
+      }
+    ]
+  },
+  "igr-iwate-galaxy-railway": {
+    "class": "third-sector",
+    "color": "#005BAC",
+    "url": "https://igr.jp/",
+    "subdivisions": [
+      "jp-02",
+      "jp-03"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "アイジーアールいわて銀河鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "igr-iwate"
+      }
+    ]
+  },
+  "kobe-new-transit": {
+    "class": "monorail",
+    "color": "#00A5BF",
+    "url": "https://www.knt-liner.co.jp/",
+    "subdivisions": [
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "神戸新交通"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kobe-new-transit"
+      }
+    ]
+  },
+  "kominato-railway": {
+    "class": "regional-private",
+    "color": "#D81920",
+    "url": "https://www.kominato.co.jp/",
+    "subdivisions": [
+      "jp-12"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "小湊鐵道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kominato"
+      }
+    ]
+  },
+  "kumamoto-electric-railway": {
+    "class": "regional-private",
+    "color": "#006AB6",
+    "url": "https://www.kumamotodentetsu.co.jp/",
+    "subdivisions": [
+      "jp-43"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "熊本電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kumamoto-dentetsu"
+      }
+    ]
+  },
+  "osaka-monorail": {
+    "class": "monorail",
+    "color": "#0A58A2",
+    "url": "https://www.osaka-monorail.co.jp/",
+    "subdivisions": [
+      "jp-27"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "大阪モノレール"
+      },
+      {
+        "scheme": "atlas",
+        "value": "osaka-monorail"
+      }
+    ]
+  },
+  "eizan-electric-railway": {
+    "class": "regional-private",
+    "color": "#00854A",
+    "url": "https://eizandensha.co.jp/",
+    "subdivisions": [
+      "jp-26"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "叡山電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "eizan"
+      }
+    ]
+  },
+  "moka-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://www.moka-railway.co.jp/",
+    "subdivisions": [
+      "jp-08",
+      "jp-09"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "真岡鐵道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-039db222"
+      }
+    ]
+  },
+  "watarase-keikoku-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://www.watetsu.com/",
+    "subdivisions": [
+      "jp-09",
+      "jp-10"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "わたらせ渓谷鐵道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-28db65a8"
+      }
+    ]
+  },
+  "yamagata-railway": {
+    "class": "third-sector",
+    "color": "#E95295",
+    "url": "https://flower-liner.jp/",
+    "subdivisions": [
+      "jp-06"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "山形鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "yamagata"
+      }
+    ]
+  },
+  "izukyu": {
+    "class": "regional-private",
+    "color": "#0098D8",
+    "url": "https://www.izukyu.co.jp/",
+    "subdivisions": [
+      "jp-22"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "伊豆急行"
+      },
+      {
+        "scheme": "atlas",
+        "value": "izukyu"
+      }
+    ]
+  },
+  "hakone-tozan-railway": {
+    "class": "regional-private",
+    "color": "#F05A22",
+    "url": "https://www.hakonenavi.jp/",
+    "subdivisions": [
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "小田急箱根"
+      },
+      {
+        "scheme": "atlas",
+        "value": "odakyu-hakone"
+      }
+    ]
+  },
+  "okayama-electric-tramway": {
+    "class": "tram",
+    "color": "#D81920",
+    "url": "https://okayama-kido.co.jp/",
+    "subdivisions": [
+      "jp-33"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "岡山電気軌道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "okaden"
+      }
+    ]
+  },
+  "yurikamome": {
+    "class": "monorail",
+    "color": "#0076BF",
+    "url": "https://www.yurikamome.co.jp/",
+    "subdivisions": [
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "ゆりかもめ"
+      },
+      {
+        "scheme": "atlas",
+        "value": "yurikamome"
+      }
+    ]
+  },
+  "enoden": {
+    "class": "regional-private",
+    "color": "#00854A",
+    "url": "https://www.enoden.co.jp/",
+    "subdivisions": [
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "江ノ島電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "enoden"
+      }
+    ]
+  },
+  "hokuso-railway": {
+    "class": "third-sector",
+    "color": "#0072BC",
+    "url": "https://www.hokuso-railway.co.jp/",
+    "subdivisions": [
+      "jp-12",
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "北総鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hokuso"
+      }
+    ]
+  },
+  "iga-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://www.igatetsu.co.jp/",
+    "subdivisions": [
+      "jp-24"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "伊賀鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-3eb78795"
+      }
+    ]
+  },
+  "kashima-rinkai-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://www.rintetsu.co.jp/",
+    "subdivisions": [
+      "jp-08"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "鹿島臨海鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-40f2fe4c"
+      }
+    ]
+  },
+  "ueda-electric-railway": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "url": "https://www.uedadentetsu.com/",
+    "subdivisions": [
+      "jp-20"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "上田電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-759c6468"
+      }
+    ]
+  },
+  "ibara-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://www.ibara-railway.co.jp/",
+    "subdivisions": [
+      "jp-33",
+      "jp-34"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "井原鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-e8463064"
+      }
+    ]
+  },
+  "nose-electric-railway": {
+    "class": "regional-private",
+    "color": "#800020",
+    "url": "https://noseden.hankyu.co.jp/",
+    "subdivisions": [
+      "jp-27",
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "能勢電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "noseden"
+      }
+    ]
+  },
+  "shizuoka-railway": {
+    "class": "regional-private",
+    "color": "#0072BC",
+    "url": "https://train.shizutetsu.co.jp/",
+    "subdivisions": [
+      "jp-22"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "静岡鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "shizutetsu"
+      }
+    ]
+  },
+  "chizu-express": {
+    "class": "third-sector",
+    "color": "#0072BC",
+    "url": "https://www.chizukyu.co.jp/",
+    "subdivisions": [
+      "jp-28",
+      "jp-31",
+      "jp-33"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "智頭急行"
+      },
+      {
+        "scheme": "atlas",
+        "value": "chizu-express"
+      }
+    ]
+  },
+  "isumi-railway": {
+    "class": "third-sector",
+    "color": "#F2C200",
+    "url": "https://isumirail.co.jp/",
+    "subdivisions": [
+      "jp-12"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "いすみ鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "isumi"
+      }
+    ]
+  },
+  "alpico-kotsu": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "url": "https://www.alpico.co.jp/traffic/",
+    "subdivisions": [
+      "jp-20"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "アルピコ交通"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-88aa587a"
+      }
+    ]
+  },
+  "wakayama-electric-railway": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "url": "https://www.wakayama-dentetsu.co.jp/",
+    "subdivisions": [
+      "jp-30"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "和歌山電鐵"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-8ab7b5eb"
+      }
+    ]
+  },
+  "yokohama-seaside-line": {
+    "class": "monorail",
+    "color": "#F58220",
+    "url": "https://www.seasideline.co.jp/",
+    "subdivisions": [
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "横浜シーサイドライン"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kanazawa-seaside"
+      }
+    ]
+  },
+  "kumagawa-railroad": {
+    "class": "third-sector",
+    "color": "#0072BC",
+    "url": "https://www.kumagawa-rail.com/",
+    "subdivisions": [
+      "jp-43"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "くま川鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kumagawa"
+      }
+    ]
+  },
+  "nishikigawa-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://nishikigawa.com/",
+    "subdivisions": [
+      "jp-35"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "錦川鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-b3a44689"
+      }
+    ]
+  },
+  "kitakyushu-monorail": {
+    "class": "monorail",
+    "color": "#0071BE",
+    "url": "https://www.kitakyushu-monorail.co.jp/",
+    "subdivisions": [
+      "jp-40"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "北九州高速鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kitakyushu-monorail"
+      }
+    ]
+  },
+  "new-shuttle": {
+    "class": "monorail",
+    "color": "#00854A",
+    "url": "https://www.new-shuttle.jp/",
+    "subdivisions": [
+      "jp-11"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "埼玉新都市交通"
+      },
+      {
+        "scheme": "atlas",
+        "value": "new-shuttle"
+      }
+    ]
+  },
+  "south-hokkaido-railway": {
+    "class": "third-sector",
+    "color": "#005BAC",
+    "url": "https://www.shr-isaribi.jp/",
+    "subdivisions": [
+      "jp-01"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "道南いさりび鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "donan-isaribi"
+      }
+    ]
+  },
+  "hokuetsu-express": {
+    "class": "third-sector",
+    "color": "#D81920",
+    "url": "https://hokuhoku.co.jp/",
+    "subdivisions": [
+      "jp-15"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "北越急行"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hokuhoku"
+      }
+    ]
+  },
+  "tsugaru-railway": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "url": "https://tsutetsu.com/",
+    "subdivisions": [
+      "jp-02"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "津軽鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-05571068"
+      }
+    ]
+  },
+  "yuri-kogen-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://www.obako5.com/",
+    "subdivisions": [
+      "jp-05"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "由利高原鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-7d73c94a"
+      }
+    ]
+  },
+  "fukushima-transportation": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "url": "https://www.fukushima-koutu.co.jp/",
+    "subdivisions": [
+      "jp-07"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "福島交通"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-a772434e"
+      }
+    ]
+  },
+  "akechi-railway": {
+    "class": "third-sector",
+    "color": "#00854A",
+    "url": "https://www.aketetsu.co.jp/",
+    "subdivisions": [
+      "jp-21"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "明知鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "akechi"
+      }
+    ]
+  },
+  "amagi-railway": {
+    "class": "third-sector",
+    "color": "#00854A",
+    "url": "https://www.amatetsu.jp/",
+    "subdivisions": [
+      "jp-40"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "甘木鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "amagi"
+      }
+    ]
+  },
+  "aonami-line": {
+    "class": "third-sector",
+    "color": "#005BAC",
+    "url": "https://www.aonamiline.co.jp/",
+    "subdivisions": [
+      "jp-23"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "名古屋臨海高速鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "aonami"
+      }
+    ]
+  },
+  "hitachinaka-seaside-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "subdivisions": [
+      "jp-08"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "ひたちなか海浜鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-0be2dfb4"
+      }
+    ]
+  },
+  "tokyo-monorail": {
+    "class": "monorail",
+    "color": "#006AB6",
+    "url": "https://www.tokyo-monorail.co.jp/",
+    "subdivisions": [
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "東京モノレール"
+      },
+      {
+        "scheme": "atlas",
+        "value": "tokyo-monorail"
+      }
+    ]
+  },
+  "choshi-electric-railway": {
+    "class": "regional-private",
+    "color": "#0072BC",
+    "url": "https://www.choshi-dentetsu.jp/",
+    "subdivisions": [
+      "jp-12"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "銚子電気鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "choshi-dentetsu"
+      }
+    ]
+  },
+  "ise-railway": {
+    "class": "third-sector",
+    "color": "#0072BC",
+    "url": "https://www.isetetu.co.jp/",
+    "subdivisions": [
+      "jp-24"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "伊勢鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "ise"
+      }
+    ]
+  },
+  "gakunan-electric-train": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "url": "https://www.gakutetsu.jp/",
+    "subdivisions": [
+      "jp-22"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "岳南電車"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-1d20d7e9"
+      }
+    ]
+  },
+  "mizuma-railway": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "url": "https://www.suitetsu.com/",
+    "subdivisions": [
+      "jp-27"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "水間鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-9228a1e2"
+      }
+    ]
+  },
+  "mizushima-rinkai-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://www.mizurin.co.jp/",
+    "subdivisions": [
+      "jp-33"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "水島臨海鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-98ab4fe2"
+      }
+    ]
+  },
+  "kurobe-gorge-railway": {
+    "class": "regional-private",
+    "color": "#F58220",
+    "url": "https://www.kurotetu.co.jp/",
+    "subdivisions": [
+      "jp-16"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "黒部峡谷鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kurobe-gorge"
+      }
+    ]
+  },
+  "minamiaso-railway": {
+    "class": "third-sector",
+    "color": "#00854A",
+    "url": "https://www.mt-torokko.com/",
+    "subdivisions": [
+      "jp-43"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "南阿蘇鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "minamiaso"
+      }
+    ]
+  },
+  "yagan-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://www.yagan.co.jp/",
+    "subdivisions": [
+      "jp-07",
+      "jp-09"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "野岩鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-27f3388a"
+      }
+    ]
+  },
+  "yokkaichi-asunarou-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://www.yar.co.jp/",
+    "subdivisions": [
+      "jp-24"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "四日市あすなろう鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-69ead5a4"
+      }
+    ]
+  },
+  "wakasa-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://wakatetsu.co.jp/",
+    "subdivisions": [
+      "jp-31"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "若桜鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-a4147b8e"
+      }
+    ]
+  },
+  "nagoya-guideway-bus": {
+    "class": "monorail",
+    "color": "#0072BC",
+    "url": "https://www.guideway.co.jp/",
+    "subdivisions": [
+      "jp-23"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "名古屋ガイドウェイバス"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-ee35c0df"
+      }
+    ]
+  },
+  "linimo": {
+    "class": "monorail",
+    "color": "#0091D5",
+    "url": "https://www.linimo.jp/",
+    "subdivisions": [
+      "jp-23"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "愛知高速交通"
+      },
+      {
+        "scheme": "atlas",
+        "value": "linimo"
+      }
+    ]
+  },
+  "toyo-rapid-railway": {
+    "class": "third-sector",
+    "color": "#00A7DB",
+    "url": "https://www.toyokosoku.co.jp/",
+    "subdivisions": [
+      "jp-12"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "東葉高速鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "toyo-rapid"
+      }
+    ]
+  },
+  "hojo-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://www.hojorailway.jp/",
+    "subdivisions": [
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "北条鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-7d631bd0"
+      }
+    ]
+  },
+  "noto-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "subdivisions": [
+      "jp-17"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "のと鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-8626ebcd"
+      }
+    ]
+  },
+  "rinkai-line": {
+    "class": "third-sector",
+    "color": "#00A4DB",
+    "url": "https://www.twr.co.jp/",
+    "subdivisions": [
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "東京臨海高速鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "rinkai"
+      }
+    ]
+  },
+  "saitama-railway": {
+    "class": "third-sector",
+    "color": "#006AB6",
+    "url": "https://www.s-rail.co.jp/",
+    "subdivisions": [
+      "jp-11"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "埼玉高速鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "saitama-railway"
+      }
+    ]
+  },
+  "shonan-monorail": {
+    "class": "monorail",
+    "color": "#D81920",
+    "url": "https://www.shonan-monorail.co.jp/",
+    "subdivisions": [
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "湘南モノレール"
+      },
+      {
+        "scheme": "atlas",
+        "value": "shonan-monorail"
+      }
+    ]
+  },
+  "jr-central-transport-service": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "url": "https://www.tkj-i.co.jp/",
+    "subdivisions": [
+      "jp-23"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "JR東海交通事業"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-62a4dcd9"
+      }
+    ]
+  },
+  "shigaraki-kohgen-railway": {
+    "class": "third-sector",
+    "color": "#007799",
+    "url": "https://koka-skr.co.jp/",
+    "subdivisions": [
+      "jp-25"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "信楽高原鐵道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-70ef6b6b"
+      }
+    ]
+  },
+  "kita-osaka-kyuko-railway": {
+    "class": "third-sector",
+    "color": "#E5171F",
+    "url": "https://www.kita-kyu.co.jp/",
+    "subdivisions": [
+      "jp-27"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "北大阪急行電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kita-osaka-kyuko"
+      }
+    ]
+  },
+  "minatomirai-line": {
+    "class": "third-sector",
+    "color": "#003F8A",
+    "url": "https://www.mm21railway.co.jp/",
+    "subdivisions": [
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "横浜高速鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "minatomirai"
+      }
+    ]
+  },
+  "ryutetsu": {
+    "class": "regional-private",
+    "color": "#E95295",
+    "url": "https://www.ryutetsu.jp/",
+    "subdivisions": [
+      "jp-12"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "流鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "ryutetsu"
+      }
+    ]
+  },
+  "yamaman": {
+    "class": "monorail",
+    "color": "#00A7DB",
+    "url": "https://town.yukarigaoka.jp/yukariliners/",
+    "subdivisions": [
+      "jp-12"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "山万"
+      },
+      {
+        "scheme": "atlas",
+        "value": "yamaman"
+      }
+    ]
+  },
+  "kishu-railway": {
+    "class": "regional-private",
+    "color": "#5C6B73",
+    "subdivisions": [
+      "jp-30"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "紀州鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-389f2c0a"
+      }
+    ]
+  },
+  "asa-coast-railway": {
+    "class": "third-sector",
+    "color": "#0082C8",
+    "url": "https://asatetu.com/",
+    "subdivisions": [
+      "jp-36"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "阿佐海岸鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "asa-coast"
+      }
+    ]
+  },
+  "disney-resort-line": {
+    "class": "monorail",
+    "color": "#E6007E",
+    "url": "https://www.tokyodisneyresort.jp/tdr/resortline.html",
+    "subdivisions": [
+      "jp-12"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "舞浜リゾートライン"
+      },
+      {
+        "scheme": "atlas",
+        "value": "disney-resort-line"
+      }
+    ]
+  },
+  "sakamoto-cable": {
+    "class": "funicular",
+    "color": "#800020",
+    "url": "https://www.sakamoto-cable.jp/",
+    "subdivisions": [
+      "jp-25"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "比叡山鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "hieizan-cable"
+      }
+    ]
+  },
+  "tateyama-kurobe-alpine-route": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.alpen-route.co.jp/",
+    "subdivisions": [
+      "jp-16"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "立山黒部貫光"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-2d13198c"
+      }
+    ]
+  },
+  "sagano-scenic-railway": {
+    "class": "regional-private",
+    "color": "#D81920",
+    "url": "https://www.sagano-kanko.co.jp/",
+    "subdivisions": [
+      "jp-26"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "嵯峨野観光鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "sagano-scenic"
+      }
+    ]
+  },
+  "sendai-airport-transit": {
+    "class": "third-sector",
+    "color": "#0088C2",
+    "url": "https://www.senat.co.jp/",
+    "subdivisions": [
+      "jp-04"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "仙台空港鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "sendai-airport"
+      }
+    ]
+  },
+  "oyama-cable-car": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.ooyama-cable.co.jp/",
+    "subdivisions": [
+      "jp-14"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "大山観光電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-73b7fcff"
+      }
+    ]
+  },
+  "kobe-rokko-railway": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.rokkosan.com/",
+    "subdivisions": [
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "神戸六甲鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-05598144"
+      }
+    ]
+  },
+  "jukkoku-pass-cable-car": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.jukkoku-cable.jp/",
+    "subdivisions": [
+      "jp-22"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "十国峠"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-2fbf1b30"
+      }
+    ]
+  },
+  "sarakura-tozan-railway": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.sarakurayama-cablecar.co.jp/",
+    "subdivisions": [
+      "jp-40"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "皿倉登山鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-5f81b7bd"
+      }
+    ]
+  },
+  "mitake-tozan-railway": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.mitaketozan.co.jp/",
+    "subdivisions": [
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "御岳登山鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-6ed6b292"
+      }
+    ]
+  },
+  "shikoku-cable": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.shikoku-cable.co.jp/",
+    "subdivisions": [
+      "jp-37"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "四国ケーブル"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-723f3205"
+      }
+    ]
+  },
+  "rakutenchi": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://rakutenchi.jp/",
+    "subdivisions": [
+      "jp-44"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "ラクテンチ"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-876b2514"
+      }
+    ]
+  },
+  "maya-cable-car": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.kfcc.co.jp/",
+    "subdivisions": [
+      "jp-28"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "こうべ未来都市機構"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-a59c6897"
+      }
+    ]
+  },
+  "tango-kairiku-kotsu": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.tankai.jp/",
+    "subdivisions": [
+      "jp-26"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "丹後海陸交通"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-cde1603f"
+      }
+    ]
+  },
+  "tsukuba-scenic-railway": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.mt-tsukuba.com/global/",
+    "subdivisions": [
+      "jp-08"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "筑波観光鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "jp-op-e7e82e2e"
+      }
+    ]
+  },
+  "kurama-dera-cable-car": {
+    "class": "funicular",
+    "color": "#7A4B2A",
+    "url": "https://www.kuramadera.or.jp/",
+    "subdivisions": [
+      "jp-26"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "鞍馬寺"
+      },
+      {
+        "scheme": "atlas",
+        "value": "kurama-cable"
+      }
+    ]
+  },
+  "seikan-tunnel-museum-cable-car": {
+    "class": "funicular",
+    "color": "#0072BC",
+    "url": "https://seikan-tunnel-museum.jp/",
+    "subdivisions": [
+      "jp-02"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "一般財団法人青函トンネル記念館"
+      },
+      {
+        "scheme": "atlas",
+        "value": "seikan-tappi"
+      }
+    ]
+  },
+  "shibayama-railway": {
+    "class": "third-sector",
+    "color": "#00854A",
+    "url": "https://www.sibatetu.co.jp/",
+    "subdivisions": [
+      "jp-12"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "芝山鉄道"
+      },
+      {
+        "scheme": "atlas",
+        "value": "shibayama"
+      }
+    ]
+  },
+  "takao-tozan-electric-railway": {
+    "class": "funicular",
+    "color": "#00854A",
+    "url": "https://www.takaotozan.co.jp/",
+    "subdivisions": [
+      "jp-13"
+    ],
+    "codes": [
+      {
+        "scheme": "n02",
+        "value": "高尾登山電鉄"
+      },
+      {
+        "scheme": "atlas",
+        "value": "takao-cable"
+      }
+    ]
+  }
+}
