@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import type { Names, PageDirectory } from 'atlas-pipeline/formats';
+import type { Names } from 'atlas-pipeline/formats';
 import { readAddress, readSpans } from '../src/lookup/address.ts';
 import { holderAt } from '../src/lookup/tables.ts';
 import { type Hit, START, WHOLE } from '../src/search/hit.ts';
@@ -9,10 +9,11 @@ import { ranked } from '../src/search/index.ts';
 import { organizationHits } from '../src/search/organizations.ts';
 import { type Live, liveReader } from '../src/search/live.ts';
 import { stationHits } from '../src/search/stations.ts';
+import { directoryNow } from './published.ts';
 
 const published = new URL('../../dist/latest/', import.meta.url);
 const json = (path: string) => JSON.parse(readFileSync(new URL(path, published), 'utf8'));
-const directory: PageDirectory = JSON.parse(readFileSync(new URL('../page.json', published), 'utf8'));
+const directory = directoryNow();
 const asked: string[] = [];
 const { universities } = json('catalog/universities/names.json');
 const { hospitals } = json('catalog/hospitals/names.json');

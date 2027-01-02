@@ -3,6 +3,7 @@ import { basename, dirname, join, relative, sep } from 'node:path';
 import { isTerritory } from './directory/territories.ts';
 import { loadSource } from './load.ts';
 import { openTable, type PlaceSnapshot, type Snapshot, type StoreSnapshot } from './networks/snapshot.ts';
+import { splitNames } from './page-names.ts';
 import { data, live, page, published } from './paths.ts';
 import { organizationFiles } from './organizations.ts';
 import { buildArtifacts } from './publish/artifacts.ts';
@@ -77,19 +78,24 @@ async function build(check: boolean) {
     ...stationFiles(source.stations, joined),
     ...buildNetworks(source, { country, network, holder, place }),
   ]);
-  const own: [file: string, text: string][] = [
-    [page, JSON.stringify(buildPage(source, stores, files))],
-    [live, JSON.stringify(liveKeys(networks))],
-  ];
+  const { directory, lists: names } = splitNames(buildPage(source, stores, files));
+  const shown: Files = new Map([
+    ['directory.json', JSON.stringify(directory)],
+    ...[...names].map(([tag, list]): [string, string] => [`names/${tag}.json`, JSON.stringify(list)]),
+  ]);
+  const keys = JSON.stringify(liveKeys(networks));
   if (check) {
-    const stale = staleFiles(published, files).map((path) => `latest/${path}`);
-    for (const [file, text] of own)
-      if (!existsSync(file) || readFileSync(file, 'utf8') !== text) stale.push(basename(file));
+    const stale = [
+      ...staleFiles(published, files).map((path) => `latest/${path}`),
+      ...staleFiles(page, shown).map((path) => `page/${path}`),
+      ...(existsSync(live) && readFileSync(live, 'utf8') === keys ? [] : [basename(live)]),
+    ];
     for (const path of stale) console.error(`out of date: dist/${path}`);
     if (stale.length) throw new Error('Rebuild dist/ with pnpm build.');
   } else {
     writeFiles(published, files);
-    for (const [file, text] of own) writeFileSync(file, text);
+    writeFiles(page, shown);
+    writeFileSync(live, keys);
   }
 
   const { lists, unclassified } = source.routing;

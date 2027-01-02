@@ -70,7 +70,7 @@ export function labelsOf({ tag, stack }: Words): [layer: string, property: 'text
 }
 
 /**
- * The base map comes from `ground.mjs`: land, lakes and borders, then provinces, towns and railways as they fit. The airports are those of the directory.
+ * The base map comes from `ground.mjs`: land, lakes and borders, then provinces and railways as they fit. The towns and airports are those of the directory.
  * Railways and airports stay hidden until a kind asks for them.
  */
 export function styleOf(

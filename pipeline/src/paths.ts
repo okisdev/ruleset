@@ -6,7 +6,7 @@ export const data = folder('data');
 /** Everything under `/latest/`. */
 export const published = folder('dist/latest');
 /** What the page loads, next to the published files. */
-export const page = folder('dist/page.json');
+export const page = folder('dist/page');
 /** What the Worker may ask the live feeds for. */
 export const live = folder('dist/live.json');
 /** Downloads that a digest in `data/` pins. */

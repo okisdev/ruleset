@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
-import type { PageDirectory } from 'atlas-pipeline/formats';
+
 import { textsOf } from 'atlas-pipeline/languages';
 import type { Hit } from '../src/search/hit.ts';
 import { aboutOf, cityMark, placeName } from '../src/page/directory.ts';
@@ -9,8 +9,9 @@ import { KINDS } from '../src/page/kinds.ts';
 import { FLAGLESS, TYPE } from '../src/page/signs.ts';
 import { LANGUAGES } from '../src/page/words/index.ts';
 import { createSearch } from '../src/search/index.ts';
+import { directoryNow } from './published.ts';
 
-const directory: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+const directory = directoryNow();
 const search = createSearch(directory);
 const keys = (text: string) => search(text).map(({ key }) => key);
 
@@ -197,6 +198,8 @@ test('two cities of one name are told apart, and a city that is a territory is n
   );
   for (const text of ['hong kong', 'singapore', '澳门'])
     assert.ok(!keys(text).some((key) => /^city (hk|sg|mo)-/.test(key)), text);
+  assert.equal(keys('macau')[0], 'place mo');
+  assert.equal(keys('tunis')[0], 'city tn-tunis');
 });
 
 test('airline codes, callsigns and ticket prefixes keep the matching region and do not replace phone matches', () => {

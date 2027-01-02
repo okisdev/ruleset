@@ -12,6 +12,7 @@
     "./distance": "./src/distance.ts",
     "./formats": "./src/formats.ts",
     "./names": "./src/names.ts",
+    "./page-names": "./src/page-names.ts",
     "./phones": "./src/directory/phones.ts",
     "./holders": "./src/networks/holders.ts",
     "./places": "./src/networks/places.ts",

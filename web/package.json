@@ -25,7 +25,6 @@
     "atlas-pipeline": "workspace:*",
     "cf": "1.4.0",
     "maplibre-gl": "6.23.1",
-    "opencc-js": "1.4.2",
     "pmtiles": "4.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",

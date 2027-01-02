@@ -18,9 +18,8 @@ const territories = new Map(LANGUAGES.map(({ tag }) => [tag, new Intl.DisplayNam
 export const standardName = (code: string, { tag }: Words) => territories.get(tag)!.of(code.toUpperCase()) ?? code;
 export const placeName = (code: string, words: Words) =>
   (words.place as Record<string, string>)[code] ?? standardName(code, words);
-/** Hong Kong and Singapore are listed as territories, which says it all. */
-export const isTerritoryItself = (city: City) =>
-  LANGUAGES.some((words) => titleOf(city, words.tag) === placeName(city.region, words));
+/** Hong Kong and Singapore are listed as territories, which says it all. Tunis and Tunisia share a name in Chinese alone. */
+export const isTerritoryItself = (city: City) => city.names.en === placeName(city.region, LANGUAGES[0]);
 /** What tells a city from another of the same name in its territory. */
 export const cityMark = (city: City, { cities }: Directory, { tag }: Words) =>
   cities.some((other) => other !== city && other.region === city.region && titleOf(other, tag) === titleOf(city, tag))

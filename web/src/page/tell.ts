@@ -8,3 +8,5 @@ export const tellCopied = (done: boolean, what: string, words: Words) =>
     kind: done ? 'success' : 'error',
     duration: done ? 2000 : 4000,
   });
+
+export const tellFailed = (words: Words) => toast(words.failed, { id: 'failed', kind: 'error', duration: 4000 });

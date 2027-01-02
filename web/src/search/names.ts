@@ -40,7 +40,12 @@ export const placeKey = (place: string) => `place ${place}`;
 export const networkKey = (network: string) => `network ${network}`;
 
 /** What people call a territory besides its names. */
-const CALLED: Record<string, string[]> = { ae: ['uae'], gb: ['uk', 'britain', 'england'], us: ['usa', 'america'] };
+const CALLED: Record<string, string[]> = {
+  ae: ['uae'],
+  gb: ['uk', 'britain', 'england'],
+  mo: ['macau'],
+  us: ['usa', 'america'],
+};
 
 /** Finds places, categories, airports, transport networks and brands by their names in any language. */
 export function nameReader(directory: Directory) {

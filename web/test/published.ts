@@ -1,11 +1,19 @@
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
+import type { PageDirectory } from 'atlas-pipeline/formats';
+import { addNames } from 'atlas-pipeline/page-names';
 import type { NetworkEntry } from 'atlas-pipeline/transport/model';
 
 const latest = new URL('../../dist/latest/', import.meta.url);
 
 /** A file of the last build. */
 export const published = (path: string) => JSON.parse(readFileSync(new URL(path, latest), 'utf8'));
-export const directoryNow = () => published('../page.json');
+/** The directory of the page with its names in every language. */
+export function directoryNow(): PageDirectory {
+  const directory: PageDirectory = published('../page/directory.json');
+  for (const file of readdirSync(new URL('../page/names/', latest)))
+    addNames(directory, file.slice(0, -'.json'.length), published(`../page/names/${file}`));
+  return directory;
+}
 
 Object.defineProperty(globalThis, 'location', {
   value: { origin: 'https://example.com', pathname: '/', search: '' },

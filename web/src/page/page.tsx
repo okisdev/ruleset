@@ -1,5 +1,5 @@
-import { titleOf } from 'atlas-pipeline/languages';
-import type { PageDirectory as Directory, Viewport } from 'atlas-pipeline/formats';
+import { languageFor, titleOf } from 'atlas-pipeline/languages';
+import type { Viewport } from 'atlas-pipeline/formats';
 import { IconButton } from '@mokiea/react/button';
 import { DatabaseIcon, LanguagesIcon, NetworkIcon, SearchIcon, XIcon } from '@mokiea/react/icon';
 import { Kbd, useShortcut } from '@mokiea/react/kbd';
@@ -8,8 +8,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { readAddress } from '../lookup/address.ts';
 import type { Hit } from '../search/hit.ts';
 import { isQuery } from '../search/text.ts';
-import { again } from './again.ts';
 import { Address, locate, readHolder, useAsked } from './address.tsx';
+import { hasLanguage, useDirectory } from './data.ts';
 import { networksAt, operators, territoryOf } from './directory.ts';
 import { Contacts, Files } from './files.tsx';
 import { useFound } from './find.ts';
@@ -38,6 +38,7 @@ import { pointOf, readShops, StoreCard } from './stores.tsx';
 import { useQuery } from './query.ts';
 import { LIST, placesOf, Results, rowId } from './results.tsx';
 import { hrefOf, push, type Route, useRoute, within } from './route.ts';
+import { tellFailed } from './tell.ts';
 import { LANGUAGES } from './words/index.ts';
 import { pointRoute, type MapPoint } from './points.ts';
 import type { MapStatus } from './basemap.ts';
@@ -49,6 +50,13 @@ import { World } from './world.tsx';
 
 function Language() {
   const words = useWords();
+  const [next, setNext] = useState<string>();
+  const change = (tag: string) => {
+    setNext(tag);
+    choose(tag)
+      .catch(() => tellFailed(words))
+      .finally(() => setNext((last) => (last === tag ? undefined : last)));
+  };
   return (
     <Menu.Root
       label={words.language}
@@ -58,6 +66,7 @@ function Language() {
           aria-label={`${words.language}: ${words.self}`}
           aria-haspopup="menu"
           aria-expanded={open}
+          aria-busy={Boolean(next)}
           onClick={toggle}
         >
           <LanguagesIcon />
@@ -66,7 +75,7 @@ function Language() {
       )}
     >
       <Menu.Content>
-        <Menu.RadioGroup value={words.tag} onValueChange={choose}>
+        <Menu.RadioGroup value={next ?? words.tag} onValueChange={change}>
           {LANGUAGES.map(({ tag, self }) => (
             <Menu.RadioItem key={tag} value={tag} lang={tag}>
               {self}
@@ -116,8 +125,7 @@ export function Page() {
   const route = useRoute();
   const { query, opened, from, depart, change, leave } = useQuery();
   const [active, setActive] = useState(false);
-  const [directory, setDirectory] = useState<Directory>();
-  const [failed, setFailed] = useState(false);
+  const { directory, failed } = useDirectory();
   const field = useRef<HTMLInputElement>(null);
 
   /** A search leaves the map where it was until something is opened. */
@@ -243,17 +251,13 @@ export function Page() {
     return { names: near?.names ?? { en: place.name }, position: place.position, approximate: true };
   }, [directory, hotel, shop, organization, airport, station, city, located, number, origin.value, entry]);
 
-  useEffect(() => {
-    again(() => import('virtual:directory')).then(
-      ({ default: loaded }) => setDirectory(loaded),
-      () => setFailed(true),
-    );
-  }, []);
   useShortcut('/', (event) => {
     event.preventDefault();
     field.current?.select();
   });
-  const served = useMemo(() => directory?.airports.filter(({ status }) => !status), [directory]);
+  /* The directory is a new one whenever names join, and its airports are not. A new list would move the map. */
+  const airports = directory?.airports;
+  const served = useMemo(() => airports?.filter(({ status }) => !status), [airports]);
   const totals = useMemo(() => {
     const counts = new Map<string, number>();
     if (!directory) return counts;
@@ -485,6 +489,7 @@ export function Page() {
         onRegion={setRegion}
         onArea={({ region, id }) => visit({ place: region, area: id })}
         cities={directory?.cities}
+        named={hasLanguage(languageFor(words.tag))}
         onCity={({ region, id }) => visit({ place: region, city: id })}
         points={transport.active ? transport.pins : drawn}
         onViewport={(next) =>
