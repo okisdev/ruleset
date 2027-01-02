@@ -34,6 +34,7 @@ main .nearby-retry, .map-status { position: absolute; inset-block-start: 62px; i
 .top > * { pointer-events: auto; }
 .top :is(strong, a, button) { display: flex; align-items: center; gap: 6px; }
 .github { inline-size: 14px; block-size: 14px; background: currentColor; mask: url(/latest/icons/github.mono.svg) center / contain no-repeat; }
+.top [aria-busy='true'] { opacity: 0.6; }
 .top strong { margin-inline-end: auto; color: var(--color-fg); font-size: 15px; font-weight: 600; }
 
 /* One object at the foot of the map. It is a search field until there is something to show, and then it grows wider before it grows higher. */

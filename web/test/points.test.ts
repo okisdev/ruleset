@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import type { Airport, PageDirectory, Station } from 'atlas-pipeline/formats';
+import type { Airport, Station } from 'atlas-pipeline/formats';
 import { airportsOf, citiesOf, locationsOf, pointKey, pointRoute, type MapPoint } from '../src/page/points.ts';
 import { en } from '../src/page/words/en.ts';
 import { LANGUAGES } from '../src/page/words/index.ts';
 import { called } from '../../pipeline/test/transport-sample.ts';
+import { directoryNow } from './published.ts';
 
 const base: MapPoint = { ...called('Central'), id: '42', region: 'hk', type: 'metro', position: [114.16, 22.28] };
 
@@ -56,7 +57,7 @@ test('a position known only to the city contributes neither a pin nor a cluster 
 });
 
 test('city labels and nearby interchange stops carry stable directory identifiers in all three languages', () => {
-  const page: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+  const page = directoryNow();
   const { stations }: { stations: Station[] } = JSON.parse(
     readFileSync(new URL('../../dist/latest/catalog/stations/cn.json', import.meta.url), 'utf8'),
   );

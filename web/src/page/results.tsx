@@ -86,7 +86,7 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
       title: titleOf(station, words.tag),
       what: station.code ?? words.station,
       code: station.code ? true : undefined,
-      where: city && !isTerritoryItself(city) ? titleOf(city, words.tag) : place(station.region),
+      where: city && !isTerritoryItself(city, words) ? titleOf(city, words.tag) : place(station.region),
     };
   }
   if ('address' in subject) {

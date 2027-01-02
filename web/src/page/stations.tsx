@@ -59,7 +59,7 @@ export function StationRows({
           <StationRow
             key={station.id}
             station={station}
-            city={city && !isTerritoryItself(city) ? titleOf(city, words.tag) : undefined}
+            city={city && !isTerritoryItself(city, words) ? titleOf(city, words.tag) : undefined}
             go={go}
           />
         );
@@ -145,7 +145,7 @@ export function StationCard({
               ))}
             </nav>
           )}
-          {city && !isTerritoryItself(city) && (
+          {city && !isTerritoryItself(city, words) && (
             <ul className="rows">
               <CityRow city={city} go={go} />
             </ul>

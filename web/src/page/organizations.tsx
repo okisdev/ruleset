@@ -133,7 +133,7 @@ export function OrganizationCard({
       )}
       <ul className="rows">
         {brand && <BrandRow brand={brand} directory={directory} go={go} />}
-        {city && !isTerritoryItself(city) && <CityRow city={city} go={go} />}
+        {city && !isTerritoryItself(city, words) && <CityRow city={city} go={go} />}
       </ul>
     </>
   );

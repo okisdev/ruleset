@@ -2,6 +2,7 @@ import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
 import type { Net } from 'atlas-pipeline/transport/net';
 import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import type { Hit } from '../search/hit.ts';
+import { useNamesIn } from './data.ts';
 import type { Route } from './route.ts';
 import { createSearch, ranked } from '../search/index.ts';
 import { isAddress, type Live, liveReader } from '../search/live.ts';
@@ -51,6 +52,7 @@ export function useFound(
       }),
     [directory, network],
   );
+  const names = useNamesIn(text);
   const known = useMemo(() => (search && isQuery(text) ? search(text) : NONE), [search, text]);
   const inside = useMemo(() => (net && isQuery(text) ? hitsIn(net, text, from) : NONE), [net, text, from]);
   const ask = useMemo(() => (isQuery(text) && !from ? read?.(text) : undefined), [read, text, from]);
@@ -71,7 +73,7 @@ export function useFound(
   const address = Boolean(ask) && isAddress(text);
   /* So does the number of a train, which the page has to know before it can lead there. */
   const train = !settled && Boolean(directory && numberedIn(directory.transport, text).length);
-  const pending = !settled && (!(known.length || inside.length) || address || train);
+  const pending = names.pending || (!settled && (!(known.length || inside.length) || address || train));
   /* Until then the answer to an earlier text fills in. */
   const live = ask && (settled || pending) ? answer?.live : undefined;
   const hits = useMemo(() => {
@@ -82,10 +84,19 @@ export function useFound(
     return insideFirst(inside, world);
   }, [live, known, inside, address, train, from]);
   if (!directory || !isQuery(text)) return undefined;
-  const state = hits.length ? undefined : pending ? 'looking' : typeof live === 'string' ? live : undefined;
+  const state = hits.length
+    ? undefined
+    : pending
+      ? 'looking'
+      : typeof live === 'string'
+        ? live
+        : names.failed
+          ? 'failed'
+          : undefined;
   const retry = () => {
     setAnswer(undefined);
     setAttempt(attempt + 1);
+    names.retry();
   };
   return { text, hits, pending, state, retry };
 }

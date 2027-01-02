@@ -2,8 +2,9 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { GeoJSONVT } from '@maplibre/geojson-vt';
-import type { Airport, FlightCatalog, PageDirectory } from 'atlas-pipeline/formats';
+import type { Airport, FlightCatalog } from 'atlas-pipeline/formats';
 import { flightsOf } from '../src/page/flights.ts';
+import { directoryNow } from './published.ts';
 
 const { airports }: { airports: Airport[] } = JSON.parse(
   readFileSync(new URL('../../dist/latest/catalog/airports.json', import.meta.url), 'utf8'),
@@ -85,7 +86,7 @@ test('polar arcs stay inside Mercator and a network spanning every longitude fit
 test('the assembled directory connects either end of a route and isolates marketing flights', async () => {
   const { networkOf } = await import('../src/page/airways.ts');
   const read = (file: string) => JSON.parse(readFileSync(new URL('../../dist/' + file, import.meta.url), 'utf8'));
-  const directory: PageDirectory = read('page.json');
+  const directory = directoryNow();
   const catalog: FlightCatalog = read('latest/catalog/flights.json');
   assert.match(catalog.notice, /DATA.GOV.HK/);
   assert.match(catalog.notice, /Taoyuan/);
@@ -108,7 +109,7 @@ test('the assembled directory connects either end of a route and isolates market
 
 test('through flights follow stop order in either direction and match leading zeroes', async () => {
   const { networkOf, connectionOf } = await import('../src/page/airways.ts');
-  const directory: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+  const directory = directoryNow();
   const period = { start: '2026-12-15', end: '2026-12-15' };
   const base = { ...period, id: 'cathay-pacific', region: 'hk', departure: '08:30' };
   const hk = {
@@ -178,7 +179,7 @@ test('through flights follow stop order in either direction and match leading ze
 
 test('the legs of a through flight follow its itinerary where the alphabet does not', async () => {
   const { networkOf } = await import('../src/page/airways.ts');
-  const directory: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+  const directory = directoryNow();
   const period = { start: '2026-12-15', end: '2026-12-15' };
   const leg = { ...period, id: 'cathay-pacific', region: 'hk', number: 'CX566', departure: '08:30' };
   const itinerary = ['TPE', 'KIX', 'ICN'];
@@ -209,7 +210,7 @@ test('the legs of a through flight follow its itinerary where the alphabet does 
 test('an airport without a code has no flights, and one with a code is known by its own ID', async () => {
   const { networkOf } = await import('../src/page/airways.ts');
   const read = (file: string) => JSON.parse(readFileSync(new URL('../../dist/' + file, import.meta.url), 'utf8'));
-  const directory: PageDirectory = read('page.json');
+  const directory = directoryNow();
   const catalog: FlightCatalog = read('latest/catalog/flights.json');
   const { pairs, legs } = networkOf(directory, catalog, { airport: 'HKG' });
   assert.ok(pairs.every(({ from, to }) => [from, to].some(({ id }) => id === 'hk-hong-kong-international-airport')));
@@ -220,7 +221,7 @@ test('an airport without a code has no flights, and one with a code is known by 
 
 test('adjacent weeks with identical service show once without merging different aircraft or mutating source dates', async () => {
   const { networkOf } = await import('../src/page/airways.ts');
-  const directory: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+  const directory = directoryNow();
   const leg = {
     id: 'eva-air',
     region: 'tw',
@@ -261,7 +262,7 @@ test('adjacent weeks with identical service show once without merging different 
 
 test('a marketing search retains the contributing timetable but not a disjoint season', async () => {
   const { networkOf } = await import('../src/page/airways.ts');
-  const directory: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+  const directory = directoryNow();
   const row = {
     id: 'eva-air',
     region: 'tw',

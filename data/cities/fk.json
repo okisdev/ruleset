@@ -1,4 +1,4 @@
 {
-  "fox-bay": {"names":{"en":"Fox Bay","zh-Hans":"福克兰群岛","zh-Hant":"福克斯灣"},"position":[-60.087,-51.9506],"timezone":"Atlantic/Stanley","population":120,"wikidata":"Q3366786"},
+  "fox-bay": {"names":{"en":"Fox Bay","zh-Hans":"福克斯湾","zh-Hant":"福克斯灣"},"position":[-60.087,-51.9506],"timezone":"Atlantic/Stanley","population":120,"wikidata":"Q3366786"},
   "stanley": {"names":{"en":"Stanley","zh-Hans":"斯坦利","zh-Hant":"史丹利"},"position":[-57.85,-51.7],"timezone":"Atlantic/Stanley","population":2200,"wikidata":"Q12245"}
 }
