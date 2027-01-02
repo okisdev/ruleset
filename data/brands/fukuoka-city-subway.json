@@ -1,0 +1,14 @@
+{
+  "name": "Fukuoka City Subway",
+  "zh": "福冈市地铁",
+  "zhHant": "福岡市地鐵",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的地铁",
+  "domains": [
+    "subway.city.fukuoka.lg.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

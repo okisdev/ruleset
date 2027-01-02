@@ -1,0 +1,14 @@
+{
+  "name": "Shizuoka Railway",
+  "zh": "静冈铁道",
+  "zhHant": "靜岡鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "train.shizutetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

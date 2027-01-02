@@ -9,6 +9,6 @@
     "hitachi.com"
   ],
   "statements": [
-    "^HITACHI"
+    "^HITACHI(?!NAKA)"
   ]
 }

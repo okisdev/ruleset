@@ -1,0 +1,14 @@
+{
+  "name": "Astram Line",
+  "zh": "广岛高速交通",
+  "zhHant": "廣島高速交通",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的新交通",
+  "domains": [
+    "astramline.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

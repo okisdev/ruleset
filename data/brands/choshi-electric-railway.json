@@ -1,0 +1,14 @@
+{
+  "name": "Choshi Electric Railway",
+  "zh": "铫子电气铁道",
+  "zhHant": "銚子電氣鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "choshi-dentetsu.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

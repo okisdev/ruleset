@@ -1,0 +1,14 @@
+{
+  "name": "Nagoya Guideway Bus",
+  "zh": "名古屋导轨巴士",
+  "zhHant": "名古屋導軌巴士",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的新交通",
+  "domains": [
+    "guideway.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

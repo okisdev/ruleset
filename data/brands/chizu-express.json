@@ -1,0 +1,14 @@
+{
+  "name": "Chizu Express",
+  "zh": "智头急行",
+  "zhHant": "智頭急行",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "chizukyu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Hankyu Railway",
+  "zh": "阪急电铁",
+  "zhHant": "阪急電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "hankyu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

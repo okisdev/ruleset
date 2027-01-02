@@ -1,0 +1,14 @@
+{
+  "name": "Nishitetsu",
+  "zh": "西日本铁道",
+  "zhHant": "西日本鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "nishitetsu.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

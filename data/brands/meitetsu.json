@@ -1,0 +1,14 @@
+{
+  "name": "Meitetsu",
+  "zh": "名古屋铁道",
+  "zhHant": "名古屋鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "meitetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

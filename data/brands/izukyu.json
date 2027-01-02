@@ -1,0 +1,14 @@
+{
+  "name": "Izukyu",
+  "zh": "伊豆急行",
+  "zhHant": "伊豆急行",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "izukyu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

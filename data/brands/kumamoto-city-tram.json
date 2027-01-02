@@ -1,0 +1,14 @@
+{
+  "name": "Kumamoto City Tram",
+  "zh": "熊本市电",
+  "zhHant": "熊本市電",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的电车",
+  "domains": [
+    "kotsu-kumamoto.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

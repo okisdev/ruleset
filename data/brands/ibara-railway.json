@@ -1,0 +1,14 @@
+{
+  "name": "Ibara Railway",
+  "zh": "井原铁道",
+  "zhHant": "井原鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "ibara-railway.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

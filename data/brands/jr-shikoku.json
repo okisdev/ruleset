@@ -1,0 +1,14 @@
+{
+  "name": "JR Shikoku",
+  "zh": "JR四国",
+  "zhHant": "JR四國",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的铁路",
+  "domains": [
+    "jr-shikoku.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

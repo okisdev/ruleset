@@ -1,0 +1,14 @@
+{
+  "name": "IR Ishikawa Railway",
+  "zh": "IR石川铁道",
+  "zhHant": "IR石川鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "ishikawa-railway.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

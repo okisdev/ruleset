@@ -1,0 +1,14 @@
+{
+  "name": "Wakayama Electric Railway",
+  "zh": "和歌山电铁",
+  "zhHant": "和歌山電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "wakayama-dentetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

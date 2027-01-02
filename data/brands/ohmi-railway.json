@@ -1,0 +1,14 @@
+{
+  "name": "Ohmi Railway",
+  "zh": "近江铁道",
+  "zhHant": "近江鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "ohmitetudo.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

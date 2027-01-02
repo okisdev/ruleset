@@ -1,0 +1,14 @@
+{
+  "name": "Kominato Railway",
+  "zh": "小凑铁道",
+  "zhHant": "小湊鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "kominato.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

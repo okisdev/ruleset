@@ -1,0 +1,14 @@
+{
+  "name": "Tokyu Railways",
+  "zh": "东急电铁",
+  "zhHant": "東急電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "tokyu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

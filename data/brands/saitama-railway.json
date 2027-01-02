@@ -1,0 +1,14 @@
+{
+  "name": "Saitama Railway",
+  "zh": "埼玉高速铁道",
+  "zhHant": "埼玉高速鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "s-rail.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

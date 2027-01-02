@@ -1,0 +1,14 @@
+{
+  "name": "Tsugaru Railway",
+  "zh": "津轻铁道",
+  "zhHant": "津輕鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "tsutetsu.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

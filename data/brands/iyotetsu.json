@@ -1,0 +1,14 @@
+{
+  "name": "Iyotetsu",
+  "zh": "伊予铁道",
+  "zhHant": "伊予鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "iyotetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

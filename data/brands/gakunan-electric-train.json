@@ -1,0 +1,14 @@
+{
+  "name": "Gakunan Electric Train",
+  "zh": "岳南电车",
+  "zhHant": "岳南電車",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "gakutetsu.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

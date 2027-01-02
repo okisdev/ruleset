@@ -1,0 +1,14 @@
+{
+  "name": "Yui Rail",
+  "zh": "冲绳单轨电车",
+  "zhHant": "沖繩單軌電車",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的单轨电车",
+  "domains": [
+    "yui-rail.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Kita-Osaka Kyuko Railway",
+  "zh": "北大阪急行电铁",
+  "zhHant": "北大阪急行電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "kita-kyu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

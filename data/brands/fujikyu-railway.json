@@ -1,0 +1,14 @@
+{
+  "name": "Fujikyu Railway",
+  "zh": "富士急行",
+  "zhHant": "富士急行",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "fujikyu-railway.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

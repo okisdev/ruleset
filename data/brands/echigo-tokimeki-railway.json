@@ -1,0 +1,14 @@
+{
+  "name": "Echigo Tokimeki Railway",
+  "zh": "越后心动铁道",
+  "zhHant": "越後心動鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "echigo-tokimeki.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

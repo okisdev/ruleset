@@ -1,0 +1,14 @@
+{
+  "name": "Aizu Railway",
+  "zh": "会津铁道",
+  "zhHant": "會津鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "aizutetsudo.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

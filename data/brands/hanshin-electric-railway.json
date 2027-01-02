@@ -1,0 +1,14 @@
+{
+  "name": "Hanshin Electric Railway",
+  "zh": "阪神电气铁道",
+  "zhHant": "阪神電氣鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "rail.hanshin.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

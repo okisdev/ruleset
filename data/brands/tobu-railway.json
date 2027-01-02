@@ -1,0 +1,14 @@
+{
+  "name": "Tobu Railway",
+  "zh": "东武铁道",
+  "zhHant": "東武鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "tobu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

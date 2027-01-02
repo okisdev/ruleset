@@ -1,0 +1,14 @@
+{
+  "name": "South Hokkaido Railway",
+  "zh": "道南渔火铁道",
+  "zhHant": "道南漁火鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "shr-isaribi.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

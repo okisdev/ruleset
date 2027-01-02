@@ -1,0 +1,14 @@
+{
+  "name": "Hojo Railway",
+  "zh": "北条铁道",
+  "zhHant": "北條鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "hojorailway.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

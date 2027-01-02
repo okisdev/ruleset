@@ -1,0 +1,14 @@
+{
+  "name": "Kobe Electric Railway",
+  "zh": "神户电铁",
+  "zhHant": "神户電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "shintetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

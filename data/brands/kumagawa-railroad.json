@@ -1,0 +1,14 @@
+{
+  "name": "Kumagawa Railroad",
+  "zh": "球磨川铁道",
+  "zhHant": "球磨川鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "kumagawa-rail.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

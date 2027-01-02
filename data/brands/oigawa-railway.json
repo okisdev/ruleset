@@ -1,0 +1,14 @@
+{
+  "name": "Oigawa Railway",
+  "zh": "大井川铁道",
+  "zhHant": "大井川鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "daitetsu.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

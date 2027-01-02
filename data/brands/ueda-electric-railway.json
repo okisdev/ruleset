@@ -1,0 +1,14 @@
+{
+  "name": "Ueda Electric Railway",
+  "zh": "上田电铁",
+  "zhHant": "上田電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "uedadentetsu.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

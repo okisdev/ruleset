@@ -1,0 +1,14 @@
+{
+  "name": "Kyoto Tango Railway",
+  "zh": "京都丹后铁道",
+  "zhHant": "京都丹後鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "trains.willer.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

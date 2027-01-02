@@ -1,0 +1,14 @@
+{
+  "name": "Chichibu Railway",
+  "zh": "秩父铁道",
+  "zhHant": "秩父鐵道",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "chichibu-railway.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

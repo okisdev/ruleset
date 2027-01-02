@@ -1,0 +1,14 @@
+{
+  "name": "Tsukuba Express",
+  "zh": "筑波快线",
+  "zhHant": "筑波快線",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "mir.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

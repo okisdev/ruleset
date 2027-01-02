@@ -1,0 +1,14 @@
+{
+  "name": "Go-Ahead Singapore",
+  "zh": "Go-Ahead Singapore",
+  "zhHant": "Go-Ahead Singapore",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "新加坡的巴士",
+  "domains": [
+    "go-aheadsingapore.com"
+  ],
+  "regions": [
+    "sg"
+  ]
+}

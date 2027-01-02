@@ -1,0 +1,14 @@
+{
+  "name": "Aonami Line",
+  "zh": "青波线",
+  "zhHant": "青波線",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的地方铁路",
+  "domains": [
+    "aonamiline.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

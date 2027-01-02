@@ -1,0 +1,14 @@
+{
+  "name": "Kobe New Transit",
+  "zh": "神户新交通",
+  "zhHant": "神户新交通",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的新交通",
+  "domains": [
+    "knt-liner.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

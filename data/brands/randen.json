@@ -1,0 +1,14 @@
+{
+  "name": "Randen",
+  "zh": "岚电",
+  "zhHant": "嵐電",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的电车",
+  "domains": [
+    "keifuku.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

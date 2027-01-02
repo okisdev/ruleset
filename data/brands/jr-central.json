@@ -13,6 +13,6 @@
     "jp"
   ],
   "statements": [
-    "^(JR東海|JR CENTRAL|EX予約)"
+    "^(JR東海(?!交通)|JR CENTRAL(?! TRANSPORT)|EX予約)"
   ]
 }
