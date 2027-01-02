@@ -1,7 +1,7 @@
 {
-  "name": "Allied Air",
-  "zh": "Allied Air",
-  "zhHant": "Allied Air",
+  "names": {
+    "en": "Allied Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "尼日利亚的货运航空公司",

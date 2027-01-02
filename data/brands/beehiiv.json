@@ -1,7 +1,7 @@
 {
-  "name": "beehiiv",
-  "zh": "beehiiv",
-  "zhHant": "beehiiv",
+  "names": {
+    "en": "beehiiv"
+  },
   "category": "news",
   "type": "news",
   "about": "邮件通讯",

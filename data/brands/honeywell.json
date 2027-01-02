@@ -1,7 +1,9 @@
 {
-  "name": "Honeywell",
-  "zh": "霍尼韦尔",
-  "zhHant": "霍尼韋爾",
+  "names": {
+    "en": "Honeywell",
+    "zh-Hans": "霍尼韦尔",
+    "zh-Hant": "霍尼韋爾"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "自动化、净化与安防",

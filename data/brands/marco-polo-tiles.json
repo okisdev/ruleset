@@ -1,7 +1,9 @@
 {
-  "name": "Marco Polo Tiles",
-  "zh": "马可波罗瓷砖",
-  "zhHant": "馬可波羅瓷磚",
+  "names": {
+    "en": "Marco Polo Tiles",
+    "zh-Hans": "马可波罗瓷砖",
+    "zh-Hant": "馬可波羅瓷磚"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "瓷砖",

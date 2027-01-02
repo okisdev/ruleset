@@ -1,7 +1,9 @@
 {
-  "name": "ZhongAn Insurance",
-  "zh": "众安保险",
-  "zhHant": "眾安保險",
+  "names": {
+    "en": "ZhongAn Insurance",
+    "zh-Hans": "众安保险",
+    "zh-Hant": "眾安保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "互联网保险",

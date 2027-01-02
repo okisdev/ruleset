@@ -1,7 +1,9 @@
 {
-  "name": "Times Car",
-  "zh": "Times 租车",
-  "zhHant": "Times 租車",
+  "names": {
+    "en": "Times Car",
+    "zh-Hans": "Times 租车",
+    "zh-Hant": "Times 租車"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "日本的租车与停车",

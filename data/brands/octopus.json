@@ -1,7 +1,9 @@
 {
-  "name": "Octopus",
-  "zh": "八达通",
-  "zhHant": "八達通",
+  "names": {
+    "en": "Octopus",
+    "zh-Hans": "八达通",
+    "zh-Hant": "八達通"
+  },
   "category": "finance",
   "type": "payment",
   "about": "香港的储值卡，用于交通和小额消费",

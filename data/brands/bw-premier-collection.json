@@ -1,7 +1,7 @@
 {
-  "name": "BW Premier Collection",
-  "zh": "BW Premier Collection",
-  "zhHant": "BW Premier Collection",
+  "names": {
+    "en": "BW Premier Collection"
+  },
   "owner": "best-western",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "CSC Financial",
-  "zh": "中信建投证券",
-  "zhHant": "中信建投證券",
+  "names": {
+    "en": "CSC Financial",
+    "zh-Hans": "中信建投证券",
+    "zh-Hant": "中信建投證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "券商",

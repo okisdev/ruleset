@@ -1,7 +1,7 @@
 {
-  "name": "Kagny Technology",
-  "zh": "Kagny Technology",
-  "zhHant": "Kagny Technology",
+  "names": {
+    "en": "Kagny Technology"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "几内亚的宽带",

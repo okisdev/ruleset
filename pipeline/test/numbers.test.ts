@@ -6,13 +6,12 @@ import { territoryReader } from '../src/numbers/load.ts';
 import { data } from '../src/paths.ts';
 import { buildNumbers, cut, placeReader } from '../src/publish/numbers.ts';
 import { numbersOf, readPrefixes } from '../src/refresh/numbers.ts';
+import { called } from './transport-sample.ts';
 
 const city = (id: string, name: string, subdivision: string): City => ({
   id,
   region: id.slice(0, 2),
-  name,
-  zh: name,
-  zhHant: name,
+  ...called(name),
   subdivision,
   position: [0, 0],
 });
@@ -20,7 +19,7 @@ const city = (id: string, name: string, subdivision: string): City => ({
 test('a start that says the same as a shorter one is left out, and one that takes a name back stays', () => {
   const name = readPrefixes('# comment\n  # comment\n\n861|One\n8612|One\n8613|\n86131|Two\n');
   assert.deepEqual(numbersOf({ name }, {}), {
-    places: [{ name: 'One' }, { name: 'Two' }],
+    places: [called('One'), called('Two')],
     carriers: [],
     prefixes: { 861: [0, null], 8613: [null, null], 86131: [1, null] },
   });
@@ -41,13 +40,13 @@ test('a city counts only in the state that the place names', () => {
     city('jp-date', 'Date', '07'),
     ...['Sapporo', 'Hakodate', 'Otaru'].map((name) => city(`jp-${name.toLowerCase()}`, name, '01')),
   ];
-  const start = (region: string, name: string) => ({ digits: '1', region, place: { name } });
+  const start = (region: string, name: string) => ({ digits: '1', region, place: called(name) });
   const starts = [
     ...['Sapporo', 'Hakodate', 'Otaru'].map((name) => start('jp', `${name}, Hokkaido`)),
     start('us', 'Saint Joseph, LA'),
   ];
   const read = placeReader(starts, cities);
-  const cityOf = (region: string, name: string) => read(start(region, name), { name }).city;
+  const cityOf = (region: string, name: string) => read(start(region, name), called(name)).city;
   assert.equal(cityOf('us', 'Springfield, IL'), 'us-springfield-il');
   assert.equal(cityOf('us', 'Springfield, OH'), undefined);
   assert.equal(cityOf('us', 'Saint Joseph, LA'), undefined);
@@ -56,7 +55,7 @@ test('a city counts only in the state that the place names', () => {
 });
 
 test('a file that is cut keeps what the shorter start says', () => {
-  const carrier = { name: 'Carrier' };
+  const carrier = called('Carrier');
   const starts = [
     { digits: '86', carrier },
     ...Array.from({ length: 4000 }, (_, index) => ({ digits: `861${String(index).padStart(4, '0')}`, carrier })),

@@ -1,7 +1,7 @@
 {
-  "name": "Unefon",
-  "zh": "Unefon",
-  "zhHant": "Unefon",
+  "names": {
+    "en": "Unefon"
+  },
   "owner": "att",
   "category": "lifestyle",
   "type": "telecom",

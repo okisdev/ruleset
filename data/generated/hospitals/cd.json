@@ -1,3 +1,3 @@
 {
-  "05pyye095": {"name":"Kinshasa General Hospital","local":"Hôpital général de kinshasa","aliases":["HGRK","Mama Yemo Hospital"],"place":"Kinshasa","position":[15.3057,-4.309],"established":1924,"links":5}
+  "05pyye095": {"names":{"en":"Kinshasa General Hospital","fr":"Hôpital général de kinshasa"},"aliases":["HGRK","Mama Yemo Hospital"],"place":"Kinshasa","position":[15.3057,-4.309],"established":1924,"links":5}
 }

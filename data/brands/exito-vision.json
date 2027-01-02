@@ -1,7 +1,7 @@
 {
-  "name": "Éxito Visión Cable",
-  "zh": "Éxito Visión Cable",
-  "zhHant": "Éxito Visión Cable",
+  "names": {
+    "en": "Éxito Visión Cable"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

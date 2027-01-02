@@ -6,6 +6,7 @@ import { dirname, join } from 'node:path';
 import { after } from 'node:test';
 import { pathToFileURL } from 'node:url';
 import { gzipSync } from 'node:zlib';
+import type { Named } from '../src/formats.ts';
 import { Identities } from '../src/transport/identity.ts';
 import { accept, type Draft, rename, resolveDraft } from '../src/transport/import.ts';
 import type { Calendar, Line, NetworkEntry, Place, Point, Timetable } from '../src/transport/model.ts';
@@ -18,11 +19,13 @@ export const at = (x: number, y = 0): Point => [
   Math.round((114 + x / 100) * 1e5) / 1e5,
   Math.round((22.3 + y / 100) * 1e5) / 1e5,
 ];
-const titles = (name: string, zh: string) => ({ name, zh, zhHant: zh });
+export const called = (en: string, zh?: string, zhHant = zh): Pick<Named, 'names'> => ({
+  names: { en, ...(zh && { 'zh-Hans': zh, 'zh-Hant': zhHant }) },
+});
 export const place = (id: string, x: number, y = 0, rest: Partial<Place> = {}): Place => ({
   id,
   kind: 'station',
-  ...titles(`${id} Station`, '某站'),
+  ...called(`${id} Station`, '某站'),
   position: at(x, y),
   ...rest,
 });
@@ -30,7 +33,7 @@ export const line = (id: string, rest: Partial<Line> = {}): Line => ({
   id,
   role: 'service',
   mode: 'metro',
-  ...titles(`${id} Line`, '某线'),
+  ...called(`${id} Line`, '某线', '某線'),
   operators: [],
   ...rest,
 });
@@ -61,7 +64,7 @@ const signed = (value: string) => ({ codes: [{ scheme: 'sign', value }] });
 export const city = (): Stored => ({
   manifest: {
     id: 'xx-city',
-    ...titles('Sample City', '样本市'),
+    ...called('Sample City', '样本市', '樣本市'),
     regions: ['xx'],
     timezone: 'Asia/Hong_Kong',
     language: 'en',
@@ -100,11 +103,11 @@ export const city = (): Stored => ({
     supplement: ['high-speed'],
     guides: [
       {
-        ...titles('First trains', '首班车'),
+        ...called('First trains', '首班车', '首班車'),
         address: {
-          name: 'https://example.com/en?at={code}',
-          zh: 'https://example.com/zh?at={code}',
-          zhHant: 'https://example.com/zh?at={code}',
+          en: 'https://example.com/en?at={code}',
+          'zh-Hans': 'https://example.com/zh?at={code}',
+          'zh-Hant': 'https://example.com/zh?at={code}',
         },
         schemes: ['sign'],
       },
@@ -128,7 +131,11 @@ export const city = (): Stored => ({
         { scheme: 'board', value: 'OLD-CEN', to: '2026-01-01' },
       ],
     }),
-    place('park', 1, 0, { ...signed('R2'), local: '公園駅' }),
+    place('park', 1, 0, {
+      ...signed('R2'),
+      names: { ...called('park Station', '某站').names, ja: '公園駅' },
+      local: ['ja'],
+    }),
     place('museum', 2, 0, { ...signed('R3'), parent: 'museums' }),
     place('harbour', 3, 0, signed('R4')),
     place('airport', 4, 0, signed('R5')),
@@ -168,7 +175,7 @@ export const city = (): Stored => ({
       bound: 'cape',
       distance: [0, 1, 2, 3, 4],
     },
-    { id: 'green.1', lines: ['green'], calls: ['airport', 'beach', 'cape'], ...titles('Coast', '海岸') },
+    { id: 'green.1', lines: ['green'], calls: ['airport', 'beach', 'cape'], ...called('Coast', '海岸') },
     { id: 'shore.1', lines: ['shore'], calls: ['gate', 'hill', 'lake'] },
   ],
   timetables: [
@@ -179,7 +186,7 @@ export const city = (): Stored => ({
       from: '2027-01-01',
       to: '2027-12-31',
       calendars: [
-        { ...daily('2027-01-01', '2027-12-31', { days: [...weekdays] }), ...titles('Weekdays', '平日') },
+        { ...daily('2027-01-01', '2027-12-31', { days: [...weekdays] }), ...called('Weekdays', '平日') },
         daily('2027-01-01', '2027-12-31', { days: weekdays.map((day) => !day), added: ['2027-02-08'] }),
       ],
       profiles: [
@@ -193,7 +200,7 @@ export const city = (): Stored => ({
       ],
       headways: { 'shore.1': [[0, 21_600, 36_000, 300, 600]] },
       windows: { 'shore.1': [[0, [21_600, 21_900, null], [86_000, 86_700, null]]] },
-      kinds: { local: titles('Local', '普通') },
+      kinds: { local: called('Local', '普通').names },
     },
   ],
   paths: {
@@ -207,7 +214,7 @@ export const city = (): Stored => ({
     cells: [{ file: '0', frame: [114, 22.3, 114.02, 22.301], total: 1 }],
     read: () => [{ id: 7, mode: 'metro', lines: ['red'], path: [at(0), at(2)], tunnel: true }],
   },
-  spots: [{ id: 9, kind: 'depot', ...titles('Depot', '车辆段'), position: at(1, 1) }],
+  spots: [{ id: 9, kind: 'depot', ...called('Depot', '车辆段', '車輛段'), position: at(1, 1) }],
   overview: [['red', '#ff0000', 'metro', [[at(0), at(4)]]]],
   links: [
     { from: 'museum', to: 'museum-north', kind: 'transfer', metres: 200, seconds: 240, paid: false },
@@ -237,7 +244,7 @@ export const city = (): Stored => ({
       station: 'museum',
       asOf: '20270101',
       floors: [
-        { ...titles('Ground', '地面'), ordinal: 0, rings: [[at(2), at(2.1), at(2, 0.1)]], units: [], facilities: [] },
+        { ...called('Ground', '地面'), ordinal: 0, rings: [[at(2), at(2.1), at(2, 0.1)]], units: [], facilities: [] },
       ],
     },
   },
@@ -252,7 +259,10 @@ export const city = (): Stored => ({
       gates: [1],
     },
   },
-  facilities: { kinds: { lift: ['Lift', '升降机'] }, places: { museum: [['lift', 'Exit A', 'A 出口']] } },
+  facilities: {
+    kinds: { lift: { en: 'Lift', 'zh-Hant': '升降機' } },
+    places: { museum: [['lift', { en: 'Exit A', 'zh-Hant': 'A 出口' }]] },
+  },
   demand: { month: '2026-10', places: { central: Array.from({ length: 48 }, (_, hour) => hour) } },
 });
 

@@ -1,7 +1,9 @@
 {
-  "name": "Univision Mongolia",
-  "zh": "Univision 蒙古",
-  "zhHant": "Univision 蒙古",
+  "names": {
+    "en": "Univision Mongolia",
+    "zh-Hans": "Univision 蒙古",
+    "zh-Hant": "Univision 蒙古"
+  },
   "owner": "unitel-group-mn",
   "category": "lifestyle",
   "type": "telecom",

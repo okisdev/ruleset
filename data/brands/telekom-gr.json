@@ -1,7 +1,9 @@
 {
-  "name": "Telekom Greece",
-  "zh": "Telekom 希腊",
-  "zhHant": "Telekom 希臘",
+  "names": {
+    "en": "Telekom Greece",
+    "zh-Hans": "Telekom 希腊",
+    "zh-Hant": "Telekom 希臘"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

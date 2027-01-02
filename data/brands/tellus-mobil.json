@@ -1,7 +1,7 @@
 {
-  "name": "Tellus Mobil",
-  "zh": "Tellus Mobil",
-  "zhHant": "Tellus Mobil",
+  "names": {
+    "en": "Tellus Mobil"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞典的虚拟运营商",

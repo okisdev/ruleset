@@ -1,7 +1,9 @@
 {
-  "name": "Tamron",
-  "zh": "腾龙",
-  "zhHant": "騰龍",
+  "names": {
+    "en": "Tamron",
+    "zh-Hans": "腾龙",
+    "zh-Hant": "騰龍"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "镜头",

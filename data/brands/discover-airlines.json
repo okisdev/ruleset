@@ -1,7 +1,9 @@
 {
-  "name": "Discover Airlines",
-  "zh": "欧翼探索航空",
-  "zhHant": "歐翼探索航空",
+  "names": {
+    "en": "Discover Airlines",
+    "zh-Hans": "欧翼探索航空",
+    "zh-Hant": "歐翼探索航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "德国的航空公司",

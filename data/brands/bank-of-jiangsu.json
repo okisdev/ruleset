@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Jiangsu",
-  "zh": "江苏银行",
-  "zhHant": "江蘇銀行",
+  "names": {
+    "en": "Bank of Jiangsu",
+    "zh-Hans": "江苏银行",
+    "zh-Hant": "江蘇銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

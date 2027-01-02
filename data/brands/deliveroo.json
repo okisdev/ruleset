@@ -1,7 +1,9 @@
 {
-  "name": "Deliveroo",
-  "zh": "户户送",
-  "zhHant": "户户送",
+  "names": {
+    "en": "Deliveroo",
+    "zh-Hans": "户户送",
+    "zh-Hant": "户户送"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "外卖",

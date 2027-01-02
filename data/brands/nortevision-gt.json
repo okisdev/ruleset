@@ -1,7 +1,7 @@
 {
-  "name": "Nortevisión",
-  "zh": "Nortevisión",
-  "zhHant": "Nortevisión",
+  "names": {
+    "en": "Nortevisión"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "危地马拉的宽带",

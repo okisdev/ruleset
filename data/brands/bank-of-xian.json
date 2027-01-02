@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Xi'an",
-  "zh": "西安银行",
-  "zhHant": "西安銀行",
+  "names": {
+    "en": "Bank of Xi'an",
+    "zh-Hans": "西安银行",
+    "zh-Hant": "西安銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

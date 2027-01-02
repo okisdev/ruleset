@@ -1,7 +1,7 @@
 {
-  "name": "GoFibre",
-  "zh": "GoFibre",
-  "zhHant": "GoFibre",
+  "names": {
+    "en": "GoFibre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "GS25",
-  "zh": "GS25",
-  "zhHant": "GS25",
+  "names": {
+    "en": "GS25"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "韩国连锁便利店",

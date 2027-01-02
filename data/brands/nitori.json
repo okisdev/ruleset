@@ -1,7 +1,9 @@
 {
-  "name": "Nitori",
-  "zh": "宜得利",
-  "zhHant": "宜得利",
+  "names": {
+    "en": "Nitori",
+    "zh-Hans": "宜得利",
+    "zh-Hant": "宜得利"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日系家居",

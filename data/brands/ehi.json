@@ -1,7 +1,9 @@
 {
-  "name": "eHi",
-  "zh": "一嗨租车",
-  "zhHant": "一嗨租車",
+  "names": {
+    "en": "eHi",
+    "zh-Hans": "一嗨租车",
+    "zh-Hant": "一嗨租車"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "自驾租车",

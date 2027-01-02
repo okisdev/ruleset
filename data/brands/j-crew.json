@@ -1,7 +1,7 @@
 {
-  "name": "J.Crew",
-  "zh": "J.Crew",
-  "zhHant": "J.Crew",
+  "names": {
+    "en": "J.Crew"
+  },
   "owner": "j-crew",
   "category": "shopping",
   "type": "clothing",

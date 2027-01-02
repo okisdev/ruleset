@@ -1,7 +1,9 @@
 {
-  "name": "ZA Bank",
-  "zh": "众安银行",
-  "zhHant": "眾安銀行",
+  "names": {
+    "en": "ZA Bank",
+    "zh-Hans": "众安银行",
+    "zh-Hant": "眾安銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

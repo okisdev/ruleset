@@ -1,7 +1,9 @@
 {
-  "name": "Mannings",
-  "zh": "万宁",
-  "zhHant": "萬寧",
+  "names": {
+    "en": "Mannings",
+    "zh-Hans": "万宁",
+    "zh-Hant": "萬寧"
+  },
   "owner": "dfi-retail",
   "category": "shopping",
   "type": "health-beauty",

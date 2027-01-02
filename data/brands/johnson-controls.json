@@ -1,7 +1,9 @@
 {
-  "name": "Johnson Controls",
-  "zh": "江森自控",
-  "zhHant": "江森自控",
+  "names": {
+    "en": "Johnson Controls",
+    "zh-Hans": "江森自控",
+    "zh-Hant": "江森自控"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "楼宇自控",

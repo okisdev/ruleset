@@ -1,7 +1,7 @@
 {
-  "name": "Nebula",
-  "zh": "Nebula",
-  "zhHant": "Nebula",
+  "names": {
+    "en": "Nebula"
+  },
   "category": "video",
   "type": "streaming",
   "about": "创作者视频",

@@ -1,7 +1,9 @@
 {
-  "name": "Yas Comoros",
-  "zh": "Yas 科摩罗",
-  "zhHant": "Yas 科摩羅",
+  "names": {
+    "en": "Yas Comoros",
+    "zh-Hans": "Yas 科摩罗",
+    "zh-Hant": "Yas 科摩羅"
+  },
   "owner": "axian",
   "category": "lifestyle",
   "type": "telecom",

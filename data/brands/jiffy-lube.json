@@ -1,7 +1,7 @@
 {
-  "name": "Jiffy Lube",
-  "zh": "Jiffy Lube",
-  "zhHant": "Jiffy Lube",
+  "names": {
+    "en": "Jiffy Lube"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "美国的汽车保养",

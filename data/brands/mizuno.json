@@ -1,7 +1,9 @@
 {
-  "name": "Mizuno",
-  "zh": "美津浓",
-  "zhHant": "美津濃",
+  "names": {
+    "en": "Mizuno",
+    "zh-Hans": "美津浓",
+    "zh-Hant": "美津濃"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋",

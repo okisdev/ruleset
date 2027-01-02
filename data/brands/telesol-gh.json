@@ -1,7 +1,9 @@
 {
-  "name": "Telesol Ghana",
-  "zh": "Telesol 加纳",
-  "zhHant": "Telesol 加納",
+  "names": {
+    "en": "Telesol Ghana",
+    "zh-Hans": "Telesol 加纳",
+    "zh-Hant": "Telesol 加納"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加纳的宽带",

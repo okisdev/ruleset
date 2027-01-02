@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Albania",
-  "zh": "Vodafone 阿尔巴尼亚",
-  "zhHant": "Vodafone 阿爾巴尼亞",
+  "names": {
+    "en": "Vodafone Albania",
+    "zh-Hans": "Vodafone 阿尔巴尼亚",
+    "zh-Hant": "Vodafone 阿爾巴尼亞"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

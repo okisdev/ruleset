@@ -1,7 +1,7 @@
 {
-  "name": "Sleek",
-  "zh": "Sleek",
-  "zhHant": "Sleek",
+  "names": {
+    "en": "Sleek"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "公司秘书",

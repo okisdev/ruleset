@@ -1,7 +1,7 @@
 {
-  "name": "winSIM",
-  "zh": "winSIM",
-  "zhHant": "winSIM",
+  "names": {
+    "en": "winSIM"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

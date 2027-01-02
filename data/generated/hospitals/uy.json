@@ -1,10 +1,10 @@
 {
-  "003mm3215": {"name":"Mutualista Hospital Evangélico","place":"Montevideo","position":[-56.1882,-34.9033],"near":true,"domains":["hospitalevangelico.com.uy"],"url":"https://www.hospitalevangelico.com.uy/","established":1964,"links":0},
-  "017qzdd52": {"name":"Hospital Maciel","aliases":["ASSE"],"place":"Montevideo","position":[-56.2122,-34.9085],"domains":["hospitalmaciel.com.uy"],"url":"https://hospitalmaciel.com.uy","established":1825,"links":4},
-  "02aj0wy64": {"name":"Centro Hospitalario Pereira Rossell","local":"Hospital Pereira Rossell","place":"Montevideo","position":[-56.1636,-34.8981],"domains":["pereirarossell.gub.uy"],"url":"https://www.pereirarossell.gub.uy/","established":1908,"links":5},
-  "02fbyyv82": {"name":"Hospital Vilardebó","place":"Montevideo","position":[-56.1883,-34.8792],"domains":["hospitalvilardebo.com.uy"],"url":"https://www.hospitalvilardebo.com.uy/","established":1880,"links":3},
-  "02ntpet30": {"name":"Italian Hospital of Montevideo","local":"Hospital Italiano de Montevideo","place":"Montevideo","position":[-56.1643,-34.896],"domains":["sociedadmedicauniversal.com"],"url":"https://sociedadmedicauniversal.com/sucursales/","established":1890,"links":5},
-  "044gxcb75": {"name":"Hospital Central de las Fuerzas Armadas","place":"Montevideo","position":[-56.1546,-34.8839],"domains":["dnsffaa.gub.uy"],"url":"https://www.dnsffaa.gub.uy/","established":1908,"links":3},
-  "04gzs4s06": {"name":"Hospital Británico","aliases":["British Hospital"],"place":"Montevideo","position":[-56.1625,-34.8947],"domains":["hospitalbritanico.com.uy"],"url":"https://www.hospitalbritanico.com.uy/","established":1857,"links":4},
-  "04jdthe46": {"name":"Hospital de Clínicas","place":"Montevideo","position":[-56.1517,-34.8915],"domains":["hc.edu.uy"],"url":"https://www.hc.edu.uy/","established":1953,"links":4}
+  "003mm3215": {"names":{"en":"Mutualista Hospital Evangélico"},"place":"Montevideo","position":[-56.1882,-34.9033],"near":true,"domains":["hospitalevangelico.com.uy"],"url":"https://www.hospitalevangelico.com.uy/","established":1964,"links":0},
+  "017qzdd52": {"names":{"en":"Hospital Maciel"},"aliases":["ASSE"],"place":"Montevideo","position":[-56.2122,-34.9085],"domains":["hospitalmaciel.com.uy"],"url":"https://hospitalmaciel.com.uy","established":1825,"links":4},
+  "02aj0wy64": {"names":{"en":"Centro Hospitalario Pereira Rossell","es":"Hospital Pereira Rossell"},"place":"Montevideo","position":[-56.1636,-34.8981],"domains":["pereirarossell.gub.uy"],"url":"https://www.pereirarossell.gub.uy/","established":1908,"links":5},
+  "02fbyyv82": {"names":{"en":"Hospital Vilardebó"},"place":"Montevideo","position":[-56.1883,-34.8792],"domains":["hospitalvilardebo.com.uy"],"url":"https://www.hospitalvilardebo.com.uy/","established":1880,"links":3},
+  "02ntpet30": {"names":{"en":"Italian Hospital of Montevideo","es":"Hospital Italiano de Montevideo"},"place":"Montevideo","position":[-56.1643,-34.896],"domains":["sociedadmedicauniversal.com"],"url":"https://sociedadmedicauniversal.com/sucursales/","established":1890,"links":5},
+  "044gxcb75": {"names":{"en":"Hospital Central de las Fuerzas Armadas"},"place":"Montevideo","position":[-56.1546,-34.8839],"domains":["dnsffaa.gub.uy"],"url":"https://www.dnsffaa.gub.uy/","established":1908,"links":3},
+  "04gzs4s06": {"names":{"en":"Hospital Británico"},"aliases":["British Hospital"],"place":"Montevideo","position":[-56.1625,-34.8947],"domains":["hospitalbritanico.com.uy"],"url":"https://www.hospitalbritanico.com.uy/","established":1857,"links":4},
+  "04jdthe46": {"names":{"en":"Hospital de Clínicas"},"place":"Montevideo","position":[-56.1517,-34.8915],"domains":["hc.edu.uy"],"url":"https://www.hc.edu.uy/","established":1953,"links":4}
 }

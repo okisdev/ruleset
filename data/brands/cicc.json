@@ -1,7 +1,9 @@
 {
-  "name": "CICC",
-  "zh": "中金公司",
-  "zhHant": "中金公司",
+  "names": {
+    "en": "CICC",
+    "zh-Hans": "中金公司",
+    "zh-Hant": "中金公司"
+  },
   "category": "finance",
   "type": "broker",
   "about": "券商",

@@ -1,7 +1,7 @@
 {
-  "name": "My Indo Airlines",
-  "zh": "My Indo Airlines",
-  "zhHant": "My Indo Airlines",
+  "names": {
+    "en": "My Indo Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的货运航空公司"

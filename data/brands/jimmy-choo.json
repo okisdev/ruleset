@@ -1,7 +1,9 @@
 {
-  "name": "Jimmy Choo",
-  "zh": "周仰杰",
-  "zhHant": "周仰傑",
+  "names": {
+    "en": "Jimmy Choo",
+    "zh-Hans": "周仰杰",
+    "zh-Hant": "周仰傑"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "鞋履",

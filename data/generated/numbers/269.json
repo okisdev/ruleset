@@ -1,16 +1,16 @@
 {
   "places": [
-    {"name":"Domoni"},
-    {"name":"Mutsamudu"},
-    {"name":"Mohéli"},
-    {"name":"Moroni"},
-    {"name":"Mbéni"},
-    {"name":"Mitsamiouli"},
-    {"name":"Foumbouni"}
+    {"names":{"en":"Domoni"}},
+    {"names":{"en":"Mutsamudu"}},
+    {"names":{"en":"Mohéli"}},
+    {"names":{"en":"Moroni"}},
+    {"names":{"en":"Mbéni"}},
+    {"names":{"en":"Mitsamiouli"}},
+    {"names":{"en":"Foumbouni"}}
   ],
   "carriers": [
-    {"name":"Comores Telecom"},
-    {"name":"TELCO"}
+    {"names":{"en":"Comores Telecom"}},
+    {"names":{"en":"TELCO"}}
   ],
   "prefixes": {
     "2693": [null,0],

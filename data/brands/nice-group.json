@@ -1,7 +1,9 @@
 {
-  "name": "Nice Group",
-  "zh": "纳爱斯",
-  "zhHant": "納愛斯",
+  "names": {
+    "en": "Nice Group",
+    "zh-Hans": "纳爱斯",
+    "zh-Hant": "納愛斯"
+  },
   "category": "shopping",
   "type": "household",
   "about": "雕牌等日化",

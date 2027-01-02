@@ -1,7 +1,9 @@
 {
-  "name": "Mitsuwa",
-  "zh": "三和超市",
-  "zhHant": "三和超市",
+  "names": {
+    "en": "Mitsuwa",
+    "zh-Hans": "三和超市",
+    "zh-Hant": "三和超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的日本超市",

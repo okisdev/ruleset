@@ -1,7 +1,9 @@
 {
-  "name": "Atour",
-  "zh": "亚朵",
-  "zhHant": "亞朵",
+  "names": {
+    "en": "Atour",
+    "zh-Hans": "亚朵",
+    "zh-Hant": "亞朵"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "酒店",

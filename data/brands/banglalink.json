@@ -1,7 +1,7 @@
 {
-  "name": "Banglalink",
-  "zh": "Banglalink",
-  "zhHant": "Banglalink",
+  "names": {
+    "en": "Banglalink"
+  },
   "owner": "veon",
   "category": "lifestyle",
   "type": "telecom",

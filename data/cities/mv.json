@@ -1,14 +1,14 @@
 {
-  "baa-atoll": {"name":"Baa Atoll","zh":"巴环礁","zhHant":"巴環礁","position":[72.95,5.1333],"timezone":"Indian/Maldives","wikidata":"Q949513"},
-  "funadhoo": {"name":"Funadhoo","zh":"富纳杜","zhHant":"富納杜","position":[73.2833,6.1333],"timezone":"Indian/Maldives","wikidata":"Q4175766"},
-  "gan-island": {"name":"Gan Island","zh":"甘岛","zhHant":"甘島","position":[73.1555,-0.6952],"timezone":"Indian/Maldives","wikidata":"Q465170"},
-  "hanimaadhoo-island": {"name":"Hanimaadhoo Island","zh":"哈尼马杜","zhHant":"哈尼馬杜","position":[73.1758,6.7658],"timezone":"Indian/Maldives","wikidata":"Q940674"},
-  "hoarafushi": {"name":"Hoarafushi","zh":"Hoarafushi","zhHant":"Hoarafushi","position":[72.8958,6.9806],"timezone":"Indian/Maldives","wikidata":"Q3497997"},
-  "huvadhu-atoll": {"name":"Huvadhu Atoll","zh":"胡瓦杜环礁","zhHant":"胡瓦杜環礁","position":[73.3,0.5],"timezone":"Indian/Maldives","wikidata":"Q2869553"},
-  "kadhdhoo-island": {"name":"Kadhdhoo Island","zh":"Kadhdhoo Island","zhHant":"Kadhdhoo Island","position":[73.5215,1.8579],"timezone":"Indian/Maldives","wikidata":"Q3230900"},
-  "kulhudhuffushi": {"name":"Kulhudhuffushi","zh":"Kulhudhuffushi","zhHant":"Kulhudhuffushi","position":[73.0671,6.6262],"timezone":"Indian/Maldives","wikidata":"Q27765436"},
-  "maafaru": {"name":"Maafaru","zh":"马法卢","zhHant":"馬法盧","position":[73.4803,5.8319],"timezone":"Indian/Maldives","wikidata":"Q4179656"},
-  "maamigili-island": {"name":"Maamigili Island","zh":"马米基里","zhHant":"馬米基里","position":[72.8351,3.4752],"timezone":"Indian/Maldives","wikidata":"Q38885708"},
-  "male": {"name":"Malé","zh":"马累","zhHant":"馬累","subdivision":"12","position":[73.4999,4.1667],"timezone":"Indian/Maldives","population":110000,"wikidata":"Q9347"},
-  "thimarafushi": {"name":"Thimarafushi","zh":"Thimarafushi","zhHant":"Thimarafushi","position":[73.1426,2.2058],"timezone":"Indian/Maldives","wikidata":"Q2324632"}
+  "baa-atoll": {"names":{"en":"Baa Atoll","zh-Hans":"巴环礁","zh-Hant":"巴環礁"},"position":[72.95,5.1333],"timezone":"Indian/Maldives","wikidata":"Q949513"},
+  "funadhoo": {"names":{"en":"Funadhoo","zh-Hans":"富纳杜","zh-Hant":"富納杜"},"position":[73.2833,6.1333],"timezone":"Indian/Maldives","wikidata":"Q4175766"},
+  "gan-island": {"names":{"en":"Gan Island","zh-Hans":"甘岛","zh-Hant":"甘島"},"position":[73.1555,-0.6952],"timezone":"Indian/Maldives","wikidata":"Q465170"},
+  "hanimaadhoo-island": {"names":{"en":"Hanimaadhoo Island","zh-Hans":"哈尼马杜","zh-Hant":"哈尼馬杜"},"position":[73.1758,6.7658],"timezone":"Indian/Maldives","wikidata":"Q940674"},
+  "hoarafushi": {"names":{"en":"Hoarafushi"},"position":[72.8958,6.9806],"timezone":"Indian/Maldives","wikidata":"Q3497997"},
+  "huvadhu-atoll": {"names":{"en":"Huvadhu Atoll","zh-Hans":"胡瓦杜环礁","zh-Hant":"胡瓦杜環礁"},"position":[73.3,0.5],"timezone":"Indian/Maldives","wikidata":"Q2869553"},
+  "kadhdhoo-island": {"names":{"en":"Kadhdhoo Island"},"position":[73.5215,1.8579],"timezone":"Indian/Maldives","wikidata":"Q3230900"},
+  "kulhudhuffushi": {"names":{"en":"Kulhudhuffushi"},"position":[73.0671,6.6262],"timezone":"Indian/Maldives","wikidata":"Q27765436"},
+  "maafaru": {"names":{"en":"Maafaru","zh-Hans":"马法卢","zh-Hant":"馬法盧"},"position":[73.4803,5.8319],"timezone":"Indian/Maldives","wikidata":"Q4179656"},
+  "maamigili-island": {"names":{"en":"Maamigili Island","zh-Hans":"马米基里","zh-Hant":"馬米基里"},"position":[72.8351,3.4752],"timezone":"Indian/Maldives","wikidata":"Q38885708"},
+  "male": {"names":{"en":"Malé","zh-Hans":"马累","zh-Hant":"馬累"},"subdivision":"12","position":[73.4999,4.1667],"timezone":"Indian/Maldives","population":110000,"wikidata":"Q9347"},
+  "thimarafushi": {"names":{"en":"Thimarafushi"},"position":[73.1426,2.2058],"timezone":"Indian/Maldives","wikidata":"Q2324632"}
 }

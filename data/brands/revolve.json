@@ -1,7 +1,7 @@
 {
-  "name": "Revolve",
-  "zh": "Revolve",
-  "zhHant": "Revolve",
+  "names": {
+    "en": "Revolve"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "网售服装",

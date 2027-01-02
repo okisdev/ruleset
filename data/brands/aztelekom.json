@@ -1,7 +1,7 @@
 {
-  "name": "Aztelekom",
-  "zh": "Aztelekom",
-  "zhHant": "Aztelekom",
+  "names": {
+    "en": "Aztelekom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

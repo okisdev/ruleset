@@ -1,7 +1,9 @@
 {
-  "name": "Bestcake",
-  "zh": "贝思客",
-  "zhHant": "貝思客",
+  "names": {
+    "en": "Bestcake",
+    "zh-Hans": "贝思客",
+    "zh-Hant": "貝思客"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "蛋糕",

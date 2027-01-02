@@ -1,7 +1,7 @@
 {
-  "name": "H2O Wireless",
-  "zh": "H2O Wireless",
-  "zhHant": "H2O Wireless",
+  "names": {
+    "en": "H2O Wireless"
+  },
   "owner": "telrite",
   "category": "lifestyle",
   "type": "telecom",

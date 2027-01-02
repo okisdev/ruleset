@@ -1,6 +1,6 @@
 {
-  "00tt5kf04": {"name":"Marien Ngouabi University","zh":"恩古瓦比大学","zhHant":"恩古瓦比大學","local":"Université Marien Ngouabi","aliases":["UMNG"],"place":"Brazzaville","position":[15.248,-4.2763],"domains":["umng.cg"],"url":"https://www.umng.cg","established":1971,"links":18},
-  "03jnxq519": {"name":"Denis Sassou Nguesso University","local":"Université de Denis Sassou N'guesso","aliases":["Université Denis Sassou Nguesso"],"place":"Kintélé","position":[15.357,-4.137],"domains":["udsn.cg"],"url":"https://www.udsn.cg","links":4},
-  "05ecjav59": {"name":"Université Professionnelle d'Afrique","place":"Pointe-Noire","position":[11.8635,-4.7761],"near":true,"links":0},
-  "05naf8y09": {"name":"Université Libre du Congo","aliases":["ULC"],"place":"Brazzaville","position":[15.2832,-4.2661],"near":true,"domains":["universitelibreducongo.com"],"url":"https://universitelibreducongo.com/","established":1995,"links":0}
+  "00tt5kf04": {"names":{"en":"Marien Ngouabi University","zh-Hans":"恩古瓦比大学","zh-Hant":"恩古瓦比大學","fr":"Université Marien Ngouabi"},"aliases":["UMNG"],"place":"Brazzaville","position":[15.248,-4.2763],"domains":["umng.cg"],"url":"https://www.umng.cg","established":1971,"links":18},
+  "03jnxq519": {"names":{"en":"Denis Sassou Nguesso University","fr":"Université de Denis Sassou N'guesso"},"aliases":["Université Denis Sassou Nguesso"],"place":"Kintélé","position":[15.357,-4.137],"domains":["udsn.cg"],"url":"https://www.udsn.cg","links":4},
+  "05ecjav59": {"names":{"en":"Université Professionnelle d'Afrique"},"place":"Pointe-Noire","position":[11.8635,-4.7761],"near":true,"links":0},
+  "05naf8y09": {"names":{"en":"Université Libre du Congo"},"aliases":["ULC"],"place":"Brazzaville","position":[15.2832,-4.2661],"near":true,"domains":["universitelibreducongo.com"],"url":"https://universitelibreducongo.com/","established":1995,"links":0}
 }

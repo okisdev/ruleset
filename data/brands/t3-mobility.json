@@ -1,7 +1,9 @@
 {
-  "name": "T3 Mobility",
-  "zh": "T3出行",
-  "zhHant": "T3出行",
+  "names": {
+    "en": "T3 Mobility",
+    "zh-Hans": "T3出行",
+    "zh-Hant": "T3出行"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "网约车",

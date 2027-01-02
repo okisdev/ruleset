@@ -1,7 +1,9 @@
 {
-  "name": "MUFG Bank",
-  "zh": "三菱日联银行",
-  "zhHant": "三菱日聯銀行",
+  "names": {
+    "en": "MUFG Bank",
+    "zh-Hans": "三菱日联银行",
+    "zh-Hant": "三菱日聯銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "日本的银行",

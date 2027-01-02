@@ -1,7 +1,7 @@
 {
-  "name": "Vivino",
-  "zh": "Vivino",
-  "zhHant": "Vivino",
+  "names": {
+    "en": "Vivino"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "葡萄酒平台",

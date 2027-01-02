@@ -1,7 +1,7 @@
 {
-  "name": "RWG Mobile",
-  "zh": "RWG Mobile",
-  "zhHant": "RWG Mobile",
+  "names": {
+    "en": "RWG Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的虚拟运营商",

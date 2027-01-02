@@ -1,7 +1,9 @@
 {
-  "name": "Odakyu",
-  "zh": "小田急",
-  "zhHant": "小田急",
+  "names": {
+    "en": "Odakyu",
+    "zh-Hans": "小田急",
+    "zh-Hant": "小田急"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

@@ -1,7 +1,9 @@
 {
-  "name": "adidas",
-  "zh": "阿迪达斯",
-  "zhHant": "阿迪達斯",
+  "names": {
+    "en": "adidas",
+    "zh-Hans": "阿迪达斯",
+    "zh-Hant": "阿迪達斯"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋服",

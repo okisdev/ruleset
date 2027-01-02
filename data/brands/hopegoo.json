@@ -1,7 +1,7 @@
 {
-  "name": "HopeGoo",
-  "zh": "HopeGoo",
-  "zhHant": "HopeGoo",
+  "names": {
+    "en": "HopeGoo"
+  },
   "owner": "tongcheng",
   "category": "lifestyle",
   "type": "travel",

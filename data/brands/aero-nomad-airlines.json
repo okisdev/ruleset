@@ -1,7 +1,7 @@
 {
-  "name": "Aero Nomad Airlines",
-  "zh": "Aero Nomad Airlines",
-  "zhHant": "Aero Nomad Airlines",
+  "names": {
+    "en": "Aero Nomad Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "吉尔吉斯斯坦的航空公司",

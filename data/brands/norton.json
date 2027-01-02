@@ -1,7 +1,9 @@
 {
-  "name": "Norton",
-  "zh": "诺顿",
-  "zhHant": "諾頓",
+  "names": {
+    "en": "Norton",
+    "zh-Hans": "诺顿",
+    "zh-Hant": "諾頓"
+  },
   "category": "productivity",
   "type": "software",
   "about": "杀毒",

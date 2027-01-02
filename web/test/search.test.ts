@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import type { PageDirectory } from 'atlas-pipeline/formats';
+import { textsOf } from 'atlas-pipeline/languages';
 import type { Hit } from '../src/search/hit.ts';
 import { aboutOf, cityMark, placeName } from '../src/page/directory.ts';
 import { KINDS } from '../src/page/kinds.ts';
@@ -238,14 +239,15 @@ test('an airport without a code is found by its names and opens by its ID', () =
   const uncoded = directory.airports.filter(({ iata }) => !iata);
   assert.ok(uncoded.length && uncoded.every(({ status }) => status));
   const missing = uncoded
-    .flatMap(({ id, name, zh, zhHant }) => [name, zh, zhHant].map((text) => [text, id]))
+    .flatMap((airport) => textsOf(airport).map((text) => [text, airport.id]))
     .filter(([text, id]) => !search(text).some(({ to }) => to.airport === id));
   assert.deepEqual(missing, []);
 });
 
 test('a network is found by every name that people give it, and lists its modes and territories', () => {
-  for (const { id, name, zh, zhHant, aliases = [] } of directory.transport)
-    for (const text of [name, zh, zhHant, ...aliases]) assert.equal(keys(text)[0], `network ${id}`, text);
+  for (const network of directory.transport)
+    for (const text of [...textsOf(network), ...(network.aliases ?? [])])
+      assert.equal(keys(text)[0], `network ${network.id}`, text);
   assert.equal(search('MTR')[0].to.network, 'hk-transit');
   assert.ok(keys('hong kong tram').includes('network hk-transit'));
   assert.ok(keys('日本 地铁').includes('network jp-rail'));

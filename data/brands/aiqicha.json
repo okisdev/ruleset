@@ -1,7 +1,9 @@
 {
-  "name": "Aiqicha",
-  "zh": "爱企查",
-  "zhHant": "愛企查",
+  "names": {
+    "en": "Aiqicha",
+    "zh-Hans": "爱企查",
+    "zh-Hant": "愛企查"
+  },
   "owner": "baidu",
   "category": "finance",
   "type": "professional-service",

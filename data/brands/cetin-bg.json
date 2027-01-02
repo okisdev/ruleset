@@ -1,7 +1,9 @@
 {
-  "name": "CETIN Bulgaria",
-  "zh": "CETIN 保加利亚",
-  "zhHant": "CETIN 保加利亞",
+  "names": {
+    "en": "CETIN Bulgaria",
+    "zh-Hans": "CETIN 保加利亚",
+    "zh-Hant": "CETIN 保加利亞"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

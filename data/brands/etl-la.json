@@ -1,7 +1,9 @@
 {
-  "name": "ETL Laos",
-  "zh": "ETL 老挝",
-  "zhHant": "ETL 老撾",
+  "names": {
+    "en": "ETL Laos",
+    "zh-Hans": "ETL 老挝",
+    "zh-Hant": "ETL 老撾"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "老挝的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Cox",
-  "zh": "Cox",
-  "zhHant": "Cox",
+  "names": {
+    "en": "Cox"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

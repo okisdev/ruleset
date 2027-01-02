@@ -1,4 +1,4 @@
 {
-  "moroni": {"name":"Moroni","zh":"莫洛尼","zhHant":"莫洛尼","subdivision":"G","position":[43.2402,-11.7042],"timezone":"Indian/Comoro","population":130000,"wikidata":"Q3901"},
-  "ouani": {"name":"Ouani","zh":"欧阿尼","zhHant":"歐阿尼","subdivision":"A","position":[44.4275,-12.135],"timezone":"Indian/Comoro","wikidata":"Q3143004"}
+  "moroni": {"names":{"en":"Moroni","zh-Hans":"莫洛尼","zh-Hant":"莫洛尼"},"subdivision":"G","position":[43.2402,-11.7042],"timezone":"Indian/Comoro","population":130000,"wikidata":"Q3901"},
+  "ouani": {"names":{"en":"Ouani","zh-Hans":"欧阿尼","zh-Hant":"歐阿尼"},"subdivision":"A","position":[44.4275,-12.135],"timezone":"Indian/Comoro","wikidata":"Q3143004"}
 }

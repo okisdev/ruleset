@@ -1,7 +1,7 @@
 {
-  "name": "HBX",
-  "zh": "HBX",
-  "zhHant": "HBX",
+  "names": {
+    "en": "HBX"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "香港的潮流服饰电商",

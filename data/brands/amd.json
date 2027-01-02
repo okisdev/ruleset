@@ -1,7 +1,9 @@
 {
-  "name": "AMD",
-  "zh": "超威半导体",
-  "zhHant": "超威半導體",
+  "names": {
+    "en": "AMD",
+    "zh-Hans": "超威半导体",
+    "zh-Hant": "超威半導體"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "处理器",

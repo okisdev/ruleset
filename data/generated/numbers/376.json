@@ -1,7 +1,7 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Andorra Telecom"}
+    {"names":{"en":"Andorra Telecom"}}
   ],
   "prefixes": {
     "3763": [null,0],

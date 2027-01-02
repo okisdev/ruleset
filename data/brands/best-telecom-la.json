@@ -1,7 +1,9 @@
 {
-  "name": "Best Telecom Laos",
-  "zh": "Best Telecom 老挝",
-  "zhHant": "Best Telecom 老撾",
+  "names": {
+    "en": "Best Telecom Laos",
+    "zh-Hans": "Best Telecom 老挝",
+    "zh-Hant": "Best Telecom 老撾"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "老挝的运营商",

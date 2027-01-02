@@ -1,7 +1,7 @@
 {
-  "name": "Parasail",
-  "zh": "Parasail",
-  "zhHant": "Parasail",
+  "names": {
+    "en": "Parasail"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

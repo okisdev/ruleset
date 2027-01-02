@@ -1,7 +1,7 @@
 {
-  "name": "Finish Line",
-  "zh": "Finish Line",
-  "zhHant": "Finish Line",
+  "names": {
+    "en": "Finish Line"
+  },
   "owner": "jd-sports",
   "category": "shopping",
   "type": "clothing",

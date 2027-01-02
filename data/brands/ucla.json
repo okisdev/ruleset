@@ -1,7 +1,9 @@
 {
-  "name": "UCLA",
-  "zh": "加州大学洛杉矶分校",
-  "zhHant": "加州大學洛杉磯分校",
+  "names": {
+    "en": "UCLA",
+    "zh-Hans": "加州大学洛杉矶分校",
+    "zh-Hant": "加州大學洛杉磯分校"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

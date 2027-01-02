@@ -1,7 +1,7 @@
 {
-  "name": "Hinge",
-  "zh": "Hinge",
-  "zhHant": "Hinge",
+  "names": {
+    "en": "Hinge"
+  },
   "owner": "match-group",
   "category": "social",
   "type": "dating",

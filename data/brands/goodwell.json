@@ -1,7 +1,9 @@
 {
-  "name": "Goodwell",
-  "zh": "高卫物业",
-  "zhHant": "高衞物業",
+  "names": {
+    "en": "Goodwell",
+    "zh-Hans": "高卫物业",
+    "zh-Hant": "高衞物業"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "香港的物业管理",

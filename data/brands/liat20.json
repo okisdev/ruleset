@@ -1,7 +1,7 @@
 {
-  "name": "LIAT20",
-  "zh": "LIAT20",
-  "zhHant": "LIAT20",
+  "names": {
+    "en": "LIAT20"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "安提瓜和巴布达的航空公司",

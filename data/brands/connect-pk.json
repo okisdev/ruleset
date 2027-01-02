@@ -1,7 +1,9 @@
 {
-  "name": "Connect Communications Pakistan",
-  "zh": "Connect Communications 巴基斯坦",
-  "zhHant": "Connect Communications 巴基斯坦",
+  "names": {
+    "en": "Connect Communications Pakistan",
+    "zh-Hans": "Connect Communications 巴基斯坦",
+    "zh-Hant": "Connect Communications 巴基斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

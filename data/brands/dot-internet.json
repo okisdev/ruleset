@@ -1,7 +1,7 @@
 {
-  "name": "Dot Internet",
-  "zh": "Dot Internet",
-  "zhHant": "Dot Internet",
+  "names": {
+    "en": "Dot Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

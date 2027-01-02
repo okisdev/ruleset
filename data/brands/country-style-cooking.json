@@ -1,7 +1,9 @@
 {
-  "name": "Country Style Cooking",
-  "zh": "乡村基",
-  "zhHant": "鄉村基",
+  "names": {
+    "en": "Country Style Cooking",
+    "zh-Hans": "乡村基",
+    "zh-Hant": "鄉村基"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "中式快餐",

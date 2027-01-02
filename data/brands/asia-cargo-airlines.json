@@ -1,7 +1,7 @@
 {
-  "name": "Asia Cargo Airlines",
-  "zh": "Asia Cargo Airlines",
-  "zhHant": "Asia Cargo Airlines",
+  "names": {
+    "en": "Asia Cargo Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的货运航空公司"

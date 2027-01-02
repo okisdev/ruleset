@@ -1,7 +1,9 @@
 {
-  "name": "METRO",
-  "zh": "麦德龙",
-  "zhHant": "麥德龍",
+  "names": {
+    "en": "METRO",
+    "zh-Hans": "麦德龙",
+    "zh-Hant": "麥德龍"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "仓储超市",

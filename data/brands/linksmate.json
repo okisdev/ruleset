@@ -1,7 +1,7 @@
 {
-  "name": "LinksMate",
-  "zh": "LinksMate",
-  "zhHant": "LinksMate",
+  "names": {
+    "en": "LinksMate"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

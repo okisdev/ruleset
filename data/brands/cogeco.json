@@ -1,7 +1,7 @@
 {
-  "name": "Cogeco",
-  "zh": "Cogeco",
-  "zhHant": "Cogeco",
+  "names": {
+    "en": "Cogeco"
+  },
   "owner": "cogeco",
   "category": "lifestyle",
   "type": "telecom",

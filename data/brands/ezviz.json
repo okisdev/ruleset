@@ -1,7 +1,9 @@
 {
-  "name": "EZVIZ",
-  "zh": "萤石",
-  "zhHant": "螢石",
+  "names": {
+    "en": "EZVIZ",
+    "zh-Hans": "萤石",
+    "zh-Hant": "螢石"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "摄像头",

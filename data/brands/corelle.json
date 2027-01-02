@@ -1,7 +1,9 @@
 {
-  "name": "Corelle",
-  "zh": "康宁餐具",
-  "zhHant": "康寧餐具",
+  "names": {
+    "en": "Corelle",
+    "zh-Hans": "康宁餐具",
+    "zh-Hant": "康寧餐具"
+  },
   "category": "shopping",
   "type": "household",
   "about": "餐具",

@@ -1,7 +1,9 @@
 {
-  "name": "RED by SFR Mayotte",
-  "zh": "RED by SFR 马约特",
-  "zhHant": "RED by SFR 馬約特",
+  "names": {
+    "en": "RED by SFR Mayotte",
+    "zh-Hans": "RED by SFR 马约特",
+    "zh-Hant": "RED by SFR 馬約特"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

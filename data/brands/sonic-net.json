@@ -1,7 +1,7 @@
 {
-  "name": "Sonic Internet",
-  "zh": "Sonic Internet",
-  "zhHant": "Sonic Internet",
+  "names": {
+    "en": "Sonic Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的光纤",

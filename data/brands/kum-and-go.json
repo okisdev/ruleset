@@ -1,7 +1,7 @@
 {
-  "name": "Kum & Go",
-  "zh": "Kum & Go",
-  "zhHant": "Kum & Go",
+  "names": {
+    "en": "Kum & Go"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "美国的便利店",

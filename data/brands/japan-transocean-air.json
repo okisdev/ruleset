@@ -1,7 +1,9 @@
 {
-  "name": "Japan Transocean Air",
-  "zh": "日本越洋航空",
-  "zhHant": "日本越洋航空",
+  "names": {
+    "en": "Japan Transocean Air",
+    "zh-Hans": "日本越洋航空",
+    "zh-Hant": "日本越洋航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

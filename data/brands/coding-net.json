@@ -1,7 +1,7 @@
 {
-  "name": "CODING",
-  "zh": "CODING",
-  "zhHant": "CODING",
+  "names": {
+    "en": "CODING"
+  },
   "owner": "tencent",
   "category": "developer",
   "type": "software",

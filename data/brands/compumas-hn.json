@@ -1,7 +1,7 @@
 {
-  "name": "CompuMás",
-  "zh": "CompuMás",
-  "zhHant": "CompuMás",
+  "names": {
+    "en": "CompuMás"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

@@ -1,3 +1,4 @@
+import { textsOf } from 'atlas-pipeline/languages';
 import { call } from '@okisdev/foundation';
 import type { MapCell, MapPoint, PageDirectory, Viewport } from 'atlas-pipeline/formats';
 import { useEffect, useMemo, useState } from 'react';
@@ -117,12 +118,11 @@ export function viewportReader(directory: Directory, origin: string) {
           if (!brand || !brands.has(brand)) continue;
           const label = labels.get(brand);
           if (type === 'store' && label) {
-            const suffix = point.name === brand || point.name === label.name ? '' : ' · ' + point.name;
+            const [own] = textsOf(point);
+            const suffix = !own || own === label.names.en ? '' : ` · ${own}`;
             rows.push({
               ...point,
-              name: label.name + suffix,
-              zh: label.zh + suffix,
-              zhHant: label.zhHant + suffix,
+              names: Object.fromEntries(Object.entries(label.names).map(([tag, name]) => [tag, name + suffix])),
             });
             continue;
           }

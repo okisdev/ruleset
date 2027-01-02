@@ -1,7 +1,9 @@
 {
-  "name": "Paris Baguette",
-  "zh": "巴黎贝甜",
-  "zhHant": "巴黎貝甜",
+  "names": {
+    "en": "Paris Baguette",
+    "zh-Hans": "巴黎贝甜",
+    "zh-Hant": "巴黎貝甜"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "韩系面包",

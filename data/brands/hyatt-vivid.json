@@ -1,7 +1,7 @@
 {
-  "name": "Hyatt Vivid",
-  "zh": "Hyatt Vivid",
-  "zhHant": "Hyatt Vivid",
+  "names": {
+    "en": "Hyatt Vivid"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

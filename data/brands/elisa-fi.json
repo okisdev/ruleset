@@ -1,7 +1,9 @@
 {
-  "name": "Elisa Finland",
-  "zh": "Elisa 芬兰",
-  "zhHant": "Elisa 芬蘭",
+  "names": {
+    "en": "Elisa Finland",
+    "zh-Hans": "Elisa 芬兰",
+    "zh-Hant": "Elisa 芬蘭"
+  },
   "owner": "elisa",
   "category": "lifestyle",
   "type": "telecom",

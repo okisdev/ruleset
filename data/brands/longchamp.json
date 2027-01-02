@@ -1,7 +1,9 @@
 {
-  "name": "Longchamp",
-  "zh": "珑骧",
-  "zhHant": "瓏驤",
+  "names": {
+    "en": "Longchamp",
+    "zh-Hans": "珑骧",
+    "zh-Hant": "瓏驤"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "箱包",

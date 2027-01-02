@@ -1,7 +1,9 @@
 {
-  "name": "Four Points by Sheraton",
-  "zh": "福朋喜来登酒店",
-  "zhHant": "福朋喜來登酒店",
+  "names": {
+    "en": "Four Points by Sheraton",
+    "zh-Hans": "福朋喜来登酒店",
+    "zh-Hant": "福朋喜來登酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

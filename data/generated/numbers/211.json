@@ -1,12 +1,12 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Sudatel Group"},
-    {"name":"Zain"},
-    {"name":"MTN"},
-    {"name":"Network of the World"},
-    {"name":"Gemtel"},
-    {"name":"Digitel"}
+    {"names":{"en":"Sudatel Group"}},
+    {"names":{"en":"Zain"}},
+    {"names":{"en":"MTN"}},
+    {"names":{"en":"Network of the World"}},
+    {"names":{"en":"Gemtel"}},
+    {"names":{"en":"Digitel"}}
   ],
   "prefixes": {
     "21112": [null,0],

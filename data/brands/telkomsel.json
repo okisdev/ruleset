@@ -1,7 +1,7 @@
 {
-  "name": "Telkomsel",
-  "zh": "Telkomsel",
-  "zhHant": "Telkomsel",
+  "names": {
+    "en": "Telkomsel"
+  },
   "owner": "telkom-indonesia",
   "category": "lifestyle",
   "type": "telecom",

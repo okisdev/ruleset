@@ -1,7 +1,9 @@
 {
-  "name": "McLaren",
-  "zh": "迈凯伦",
-  "zhHant": "麥拿倫",
+  "names": {
+    "en": "McLaren",
+    "zh-Hans": "迈凯伦",
+    "zh-Hant": "麥拿倫"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

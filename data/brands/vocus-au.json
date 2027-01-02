@@ -1,7 +1,9 @@
 {
-  "name": "Vocus Australia",
-  "zh": "Vocus 澳大利亚",
-  "zhHant": "Vocus 澳洲",
+  "names": {
+    "en": "Vocus Australia",
+    "zh-Hans": "Vocus 澳大利亚",
+    "zh-Hant": "Vocus 澳洲"
+  },
   "owner": "vocus",
   "category": "lifestyle",
   "type": "telecom",

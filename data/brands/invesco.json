@@ -1,7 +1,9 @@
 {
-  "name": "Invesco",
-  "zh": "景顺",
-  "zhHant": "景順",
+  "names": {
+    "en": "Invesco",
+    "zh-Hans": "景顺",
+    "zh-Hant": "景順"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金公司",

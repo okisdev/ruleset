@@ -1,7 +1,9 @@
 {
-  "name": "Freshippo",
-  "zh": "盒马",
-  "zhHant": "盒馬",
+  "names": {
+    "en": "Freshippo",
+    "zh-Hans": "盒马",
+    "zh-Hant": "盒馬"
+  },
   "owner": "alibaba",
   "category": "shopping",
   "type": "supermarket",

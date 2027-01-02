@@ -1,7 +1,9 @@
 {
-  "name": "Gleneagles Hong Kong",
-  "zh": "港怡医院",
-  "zhHant": "港怡醫院",
+  "names": {
+    "en": "Gleneagles Hong Kong",
+    "zh-Hans": "港怡医院",
+    "zh-Hant": "港怡醫院"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "香港的私立医院",

@@ -1,7 +1,9 @@
 {
-  "name": "Tai Er",
-  "zh": "太二酸菜鱼",
-  "zhHant": "太二酸菜魚",
+  "names": {
+    "en": "Tai Er",
+    "zh-Hans": "太二酸菜鱼",
+    "zh-Hant": "太二酸菜魚"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "酸菜鱼",

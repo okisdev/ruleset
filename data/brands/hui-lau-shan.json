@@ -1,7 +1,9 @@
 {
-  "name": "Hui Lau Shan",
-  "zh": "许留山",
-  "zhHant": "許留山",
+  "names": {
+    "en": "Hui Lau Shan",
+    "zh-Hans": "许留山",
+    "zh-Hant": "許留山"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "芒果甜品",

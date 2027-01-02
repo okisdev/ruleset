@@ -1,7 +1,7 @@
 {
-  "name": "Top Connect",
-  "zh": "Top Connect",
-  "zhHant": "Top Connect",
+  "names": {
+    "en": "Top Connect"
+  },
   "owner": "top-connect",
   "category": "lifestyle",
   "type": "telecom",

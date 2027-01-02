@@ -1,7 +1,7 @@
 {
-  "name": "Replicate",
-  "zh": "Replicate",
-  "zhHant": "Replicate",
+  "names": {
+    "en": "Replicate"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

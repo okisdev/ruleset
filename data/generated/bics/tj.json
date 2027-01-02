@@ -1,6 +1,6 @@
 {
-  "ALIFTJ22": {"name":"ALIF BANK OPEN JOINT STOCK COMPANY","lei":"254900WKR3ECCKB33968"},
-  "BTEJTJ21": {"name":"TEJARAT BANK","lei":"5493007MJ3BLX55XSZ63"},
-  "NATJTJ22": {"name":"NATIONAL BANK OF TAJIKISTAN","lei":"549300BD4QIHNP50TV34"},
-  "SPRBTJ22": {"name":"Closed Joint-Stock Company \"Spitamen Bank\"","lei":"2549004NPIB5I4TC2O29"}
+  "ALIFTJ22": {"names":{"en":"ALIF BANK OPEN JOINT STOCK COMPANY"},"lei":"254900WKR3ECCKB33968"},
+  "BTEJTJ21": {"names":{"en":"TEJARAT BANK"},"lei":"5493007MJ3BLX55XSZ63"},
+  "NATJTJ22": {"names":{"en":"NATIONAL BANK OF TAJIKISTAN"},"lei":"549300BD4QIHNP50TV34"},
+  "SPRBTJ22": {"names":{"en":"Closed Joint-Stock Company \"Spitamen Bank\""},"lei":"2549004NPIB5I4TC2O29"}
 }

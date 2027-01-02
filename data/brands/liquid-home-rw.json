@@ -1,7 +1,9 @@
 {
-  "name": "Liquid Home Rwanda",
-  "zh": "Liquid Home 卢旺达",
-  "zhHant": "Liquid Home 盧旺達",
+  "names": {
+    "en": "Liquid Home Rwanda",
+    "zh-Hans": "Liquid Home 卢旺达",
+    "zh-Hant": "Liquid Home 盧旺達"
+  },
   "owner": "cassava-technologies",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Tobu Railway",
-  "zh": "东武铁道",
-  "zhHant": "東武鐵道",
+  "names": {
+    "en": "Tobu Railway",
+    "zh-Hans": "东武铁道",
+    "zh-Hant": "東武鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

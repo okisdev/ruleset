@@ -1,7 +1,9 @@
 {
-  "name": "SSAW Hotels",
-  "zh": "君亭酒店",
-  "zhHant": "君亭酒店",
+  "names": {
+    "en": "SSAW Hotels",
+    "zh-Hans": "君亭酒店",
+    "zh-Hant": "君亭酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "中高端酒店",

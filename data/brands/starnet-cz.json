@@ -1,7 +1,9 @@
 {
-  "name": "Starnet Czech Republic",
-  "zh": "Starnet 捷克",
-  "zhHant": "Starnet 捷克",
+  "names": {
+    "en": "Starnet Czech Republic",
+    "zh-Hans": "Starnet 捷克",
+    "zh-Hant": "Starnet 捷克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

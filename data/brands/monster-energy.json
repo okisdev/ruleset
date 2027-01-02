@@ -1,7 +1,9 @@
 {
-  "name": "Monster Energy",
-  "zh": "魔爪",
-  "zhHant": "魔爪",
+  "names": {
+    "en": "Monster Energy",
+    "zh-Hans": "魔爪",
+    "zh-Hant": "魔爪"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "能量饮料",

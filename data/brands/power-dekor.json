@@ -1,7 +1,9 @@
 {
-  "name": "Power Dekor",
-  "zh": "圣象地板",
-  "zhHant": "聖象地板",
+  "names": {
+    "en": "Power Dekor",
+    "zh-Hans": "圣象地板",
+    "zh-Hant": "聖象地板"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "地板",

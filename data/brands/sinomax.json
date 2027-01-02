@@ -1,7 +1,9 @@
 {
-  "name": "Sinomax",
-  "zh": "赛诺",
-  "zhHant": "賽諾",
+  "names": {
+    "en": "Sinomax",
+    "zh-Hans": "赛诺",
+    "zh-Hant": "賽諾"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "香港的床垫",

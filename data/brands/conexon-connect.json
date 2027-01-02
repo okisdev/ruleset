@@ -1,7 +1,7 @@
 {
-  "name": "Conexon Connect",
-  "zh": "Conexon Connect",
-  "zhHant": "Conexon Connect",
+  "names": {
+    "en": "Conexon Connect"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

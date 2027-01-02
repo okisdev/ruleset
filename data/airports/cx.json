@@ -1,3 +1,3 @@
 {
-  "christmas-island-international-airport": {"iata":"XCH","icao":"YPXM","type":"medium","name":"Christmas Island International Airport","zh":"圣诞岛机场","zhHant":"聖誕島機場","city":"cx-christmas-island","timezone":"Indian/Christmas","position":[105.6911,-10.4504]}
+  "christmas-island-international-airport": {"iata":"XCH","icao":"YPXM","type":"medium","names":{"en":"Christmas Island International Airport","zh-Hans":"圣诞岛机场","zh-Hant":"聖誕島機場"},"city":"cx-christmas-island","timezone":"Indian/Christmas","position":[105.6911,-10.4504]}
 }

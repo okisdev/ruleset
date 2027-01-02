@@ -1,7 +1,9 @@
 {
-  "name": "Chiyu Banking Corporation",
-  "zh": "集友银行",
-  "zhHant": "集友銀行",
+  "names": {
+    "en": "Chiyu Banking Corporation",
+    "zh-Hans": "集友银行",
+    "zh-Hant": "集友銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

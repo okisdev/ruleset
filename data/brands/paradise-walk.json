@@ -1,7 +1,9 @@
 {
-  "name": "Paradise Walk",
-  "zh": "龙湖天街",
-  "zhHant": "龍湖天街",
+  "names": {
+    "en": "Paradise Walk",
+    "zh-Hans": "龙湖天街",
+    "zh-Hant": "龍湖天街"
+  },
   "owner": "longfor",
   "category": "shopping",
   "type": "mall",

@@ -1,7 +1,9 @@
 {
-  "name": "Merrill",
-  "zh": "美林",
-  "zhHant": "美林",
+  "names": {
+    "en": "Merrill",
+    "zh-Hans": "美林",
+    "zh-Hant": "美林"
+  },
   "category": "finance",
   "type": "broker",
   "about": "美国的券商",

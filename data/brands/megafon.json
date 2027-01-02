@@ -1,7 +1,7 @@
 {
-  "name": "MegaFon",
-  "zh": "MegaFon",
-  "zhHant": "MegaFon",
+  "names": {
+    "en": "MegaFon"
+  },
   "owner": "megafon",
   "category": "lifestyle",
   "type": "telecom",

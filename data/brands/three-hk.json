@@ -1,7 +1,9 @@
 {
-  "name": "3 Hong Kong",
-  "zh": "3香港",
-  "zhHant": "3香港",
+  "names": {
+    "en": "3 Hong Kong",
+    "zh-Hans": "3香港",
+    "zh-Hant": "3香港"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的运营商",

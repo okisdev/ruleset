@@ -1,7 +1,7 @@
 {
-  "name": "Disney+",
-  "zh": "Disney+",
-  "zhHant": "Disney+",
+  "names": {
+    "en": "Disney+"
+  },
   "owner": "disney",
   "category": "video",
   "type": "streaming",

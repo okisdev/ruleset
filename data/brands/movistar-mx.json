@@ -1,7 +1,9 @@
 {
-  "name": "Movistar Mexico",
-  "zh": "Movistar 墨西哥",
-  "zhHant": "Movistar 墨西哥",
+  "names": {
+    "en": "Movistar Mexico",
+    "zh-Hans": "Movistar 墨西哥",
+    "zh-Hant": "Movistar 墨西哥"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的虚拟运营商",

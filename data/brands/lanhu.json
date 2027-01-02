@@ -1,7 +1,9 @@
 {
-  "name": "Lanhu",
-  "zh": "蓝湖",
-  "zhHant": "藍湖",
+  "names": {
+    "en": "Lanhu",
+    "zh-Hans": "蓝湖",
+    "zh-Hant": "藍湖"
+  },
   "category": "productivity",
   "type": "software",
   "about": "设计协作",

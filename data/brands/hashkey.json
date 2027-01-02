@@ -1,7 +1,7 @@
 {
-  "name": "HashKey",
-  "zh": "HashKey",
-  "zhHant": "HashKey",
+  "names": {
+    "en": "HashKey"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "香港的持牌交易所",

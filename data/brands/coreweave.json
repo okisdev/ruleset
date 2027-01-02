@@ -1,7 +1,7 @@
 {
-  "name": "CoreWeave",
-  "zh": "CoreWeave",
-  "zhHant": "CoreWeave",
+  "names": {
+    "en": "CoreWeave"
+  },
   "category": "cloud",
   "type": "software",
   "about": "显卡租用",

@@ -1,7 +1,7 @@
 {
-  "name": "VTR",
-  "zh": "VTR",
-  "zhHant": "VTR",
+  "names": {
+    "en": "VTR"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

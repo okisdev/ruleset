@@ -1,7 +1,9 @@
 {
-  "name": "ICICLE",
-  "zh": "之禾",
-  "zhHant": "之禾",
+  "names": {
+    "en": "ICICLE",
+    "zh-Hans": "之禾",
+    "zh-Hant": "之禾"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

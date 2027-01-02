@@ -1,7 +1,7 @@
 {
-  "name": "SFR",
-  "zh": "SFR",
-  "zhHant": "SFR",
+  "names": {
+    "en": "SFR"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,18 +1,18 @@
 {
   "places": [
-    {"name":"Mitrovica"},
-    {"name":"Gjilan"},
-    {"name":"Prizren"},
-    {"name":"Ferizaj"},
-    {"name":"Prishtina"},
-    {"name":"Peja"},
-    {"name":"Gjakova"}
+    {"names":{"en":"Mitrovica"}},
+    {"names":{"en":"Gjilan"}},
+    {"names":{"en":"Prizren"}},
+    {"names":{"en":"Ferizaj"}},
+    {"names":{"en":"Prishtina"}},
+    {"names":{"en":"Peja"}},
+    {"names":{"en":"Gjakova"}}
   ],
   "carriers": [
-    {"name":"IPKO"},
-    {"name":"vala"},
-    {"name":"Z Mobile"},
-    {"name":"mts d.o.o."}
+    {"names":{"en":"IPKO"}},
+    {"names":{"en":"vala"}},
+    {"names":{"en":"Z Mobile"}},
+    {"names":{"en":"mts d.o.o."}}
   ],
   "prefixes": {
     "38328": [0,null],

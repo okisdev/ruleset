@@ -1,7 +1,9 @@
 {
-  "name": "China Construction Bank",
-  "zh": "建设银行",
-  "zhHant": "建設銀行",
+  "names": {
+    "en": "China Construction Bank",
+    "zh-Hans": "建设银行",
+    "zh-Hant": "建設銀行"
+  },
   "owner": "ccb",
   "category": "finance",
   "type": "bank",

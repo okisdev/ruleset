@@ -1,7 +1,9 @@
 {
-  "name": "Bubba Gump Shrimp",
-  "zh": "阿甘虾餐厅",
-  "zhHant": "阿甘蝦餐廳",
+  "names": {
+    "en": "Bubba Gump Shrimp",
+    "zh-Hans": "阿甘虾餐厅",
+    "zh-Hant": "阿甘蝦餐廳"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "海鲜",

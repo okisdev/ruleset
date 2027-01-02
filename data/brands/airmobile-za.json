@@ -1,7 +1,7 @@
 {
-  "name": "AirMobile",
-  "zh": "AirMobile",
-  "zhHant": "AirMobile",
+  "names": {
+    "en": "AirMobile"
+  },
   "owner": "afrihost",
   "category": "lifestyle",
   "type": "telecom",

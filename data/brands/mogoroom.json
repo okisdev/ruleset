@@ -1,7 +1,9 @@
 {
-  "name": "Mogoroom",
-  "zh": "蘑菇租房",
-  "zhHant": "蘑菇租房",
+  "names": {
+    "en": "Mogoroom",
+    "zh-Hans": "蘑菇租房",
+    "zh-Hant": "蘑菇租房"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "租房平台",

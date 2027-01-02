@@ -1,7 +1,9 @@
 {
-  "name": "Duozhuayu",
-  "zh": "多抓鱼",
-  "zhHant": "多抓魚",
+  "names": {
+    "en": "Duozhuayu",
+    "zh-Hans": "多抓鱼",
+    "zh-Hant": "多抓魚"
+  },
   "category": "shopping",
   "type": "books",
   "about": "二手书",

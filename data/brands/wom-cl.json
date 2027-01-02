@@ -1,7 +1,9 @@
 {
-  "name": "WOM Chile",
-  "zh": "WOM 智利",
-  "zhHant": "WOM 智利",
+  "names": {
+    "en": "WOM Chile",
+    "zh-Hans": "WOM 智利",
+    "zh-Hant": "WOM 智利"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "智利的运营商",

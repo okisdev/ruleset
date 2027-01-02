@@ -1,7 +1,9 @@
 {
-  "name": "Airtel Uganda",
-  "zh": "Airtel 乌干达",
-  "zhHant": "Airtel 烏干達",
+  "names": {
+    "en": "Airtel Uganda",
+    "zh-Hans": "Airtel 乌干达",
+    "zh-Hant": "Airtel 烏干達"
+  },
   "owner": "airtel-group",
   "category": "lifestyle",
   "type": "telecom",

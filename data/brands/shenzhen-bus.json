@@ -1,7 +1,9 @@
 {
-  "name": "Shenzhen Bus",
-  "zh": "深圳巴士集团",
-  "zhHant": "深圳巴士集團",
+  "names": {
+    "en": "Shenzhen Bus",
+    "zh-Hans": "深圳巴士集团",
+    "zh-Hant": "深圳巴士集團"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "深圳的公交",

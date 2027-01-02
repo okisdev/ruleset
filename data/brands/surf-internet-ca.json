@@ -1,7 +1,9 @@
 {
-  "name": "Surf Internet Canada",
-  "zh": "Surf Internet 加拿大",
-  "zhHant": "Surf Internet 加拿大",
+  "names": {
+    "en": "Surf Internet Canada",
+    "zh-Hans": "Surf Internet 加拿大",
+    "zh-Hant": "Surf Internet 加拿大"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "FedEx",
-  "zh": "联邦快递",
-  "zhHant": "聯邦快遞",
+  "names": {
+    "en": "FedEx",
+    "zh-Hans": "联邦快递",
+    "zh-Hant": "聯邦快遞"
+  },
   "owner": "fedex",
   "category": "lifestyle",
   "type": "courier",

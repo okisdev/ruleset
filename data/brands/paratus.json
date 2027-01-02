@@ -1,7 +1,7 @@
 {
-  "name": "Paratus",
-  "zh": "Paratus",
-  "zhHant": "Paratus",
+  "names": {
+    "en": "Paratus"
+  },
   "owner": "paratus-group",
   "category": "lifestyle",
   "type": "telecom",

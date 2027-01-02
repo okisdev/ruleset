@@ -1,7 +1,7 @@
 {
-  "name": "NuCel",
-  "zh": "NuCel",
-  "zhHant": "NuCel",
+  "names": {
+    "en": "NuCel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的虚拟运营商"

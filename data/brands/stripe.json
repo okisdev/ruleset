@@ -1,7 +1,7 @@
 {
-  "name": "Stripe",
-  "zh": "Stripe",
-  "zhHant": "Stripe",
+  "names": {
+    "en": "Stripe"
+  },
   "category": "finance",
   "type": "software",
   "about": "收款和公司注册",

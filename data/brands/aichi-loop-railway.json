@@ -1,7 +1,9 @@
 {
-  "name": "Aichi Loop Railway",
-  "zh": "爱知环状铁道",
-  "zhHant": "愛知環狀鐵道",
+  "names": {
+    "en": "Aichi Loop Railway",
+    "zh-Hans": "爱知环状铁道",
+    "zh-Hant": "愛知環狀鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

@@ -1,7 +1,9 @@
 {
-  "name": "CanalBox Congo",
-  "zh": "CanalBox 刚果（布）",
-  "zhHant": "CanalBox 剛果（布）",
+  "names": {
+    "en": "CanalBox Congo",
+    "zh-Hans": "CanalBox 刚果（布）",
+    "zh-Hant": "CanalBox 剛果（布）"
+  },
   "owner": "canal-plus",
   "category": "lifestyle",
   "type": "telecom",

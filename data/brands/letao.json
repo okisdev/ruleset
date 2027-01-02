@@ -1,7 +1,7 @@
 {
-  "name": "LeTAO",
-  "zh": "LeTAO",
-  "zhHant": "LeTAO",
+  "names": {
+    "en": "LeTAO"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "日本的芝士蛋糕",

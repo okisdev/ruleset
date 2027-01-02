@@ -1,7 +1,9 @@
 {
-  "name": "illy",
-  "zh": "意利",
-  "zhHant": "意利",
+  "names": {
+    "en": "illy",
+    "zh-Hans": "意利",
+    "zh-Hant": "意利"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "咖啡豆",

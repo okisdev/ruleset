@@ -1,7 +1,7 @@
 {
-  "name": "ALIV",
-  "zh": "ALIV",
-  "zhHant": "ALIV",
+  "names": {
+    "en": "ALIV"
+  },
   "owner": "cable-bahamas",
   "category": "lifestyle",
   "type": "telecom",

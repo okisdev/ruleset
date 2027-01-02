@@ -1,7 +1,9 @@
 {
-  "name": "Garuda Indonesia",
-  "zh": "印尼鹰航",
-  "zhHant": "印尼鷹航",
+  "names": {
+    "en": "Garuda Indonesia",
+    "zh-Hans": "印尼鹰航",
+    "zh-Hant": "印尼鷹航"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

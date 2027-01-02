@@ -1,7 +1,9 @@
 {
-  "name": "Traders Hotels",
-  "zh": "盛贸饭店",
-  "zhHant": "盛貿飯店",
+  "names": {
+    "en": "Traders Hotels",
+    "zh-Hans": "盛贸饭店",
+    "zh-Hant": "盛貿飯店"
+  },
   "owner": "shangri-la",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "Home Original Chicken",
-  "zh": "老乡鸡",
-  "zhHant": "老鄉雞",
+  "names": {
+    "en": "Home Original Chicken",
+    "zh-Hans": "老乡鸡",
+    "zh-Hant": "老鄉雞"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "中式快餐",

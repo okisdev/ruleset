@@ -1,7 +1,9 @@
 {
-  "name": "M&G",
-  "zh": "晨光文具",
-  "zhHant": "晨光文具",
+  "names": {
+    "en": "M&G",
+    "zh-Hans": "晨光文具",
+    "zh-Hant": "晨光文具"
+  },
   "category": "shopping",
   "type": "books",
   "about": "文具",

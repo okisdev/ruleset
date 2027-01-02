@@ -1,7 +1,7 @@
 {
-  "name": "fraenk",
-  "zh": "fraenk",
-  "zhHant": "fraenk",
+  "names": {
+    "en": "fraenk"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

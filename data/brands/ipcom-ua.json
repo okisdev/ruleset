@@ -1,7 +1,9 @@
 {
-  "name": "IPCom Ukraine",
-  "zh": "IPCom 乌克兰",
-  "zhHant": "IPCom 烏克蘭",
+  "names": {
+    "en": "IPCom Ukraine",
+    "zh-Hans": "IPCom 乌克兰",
+    "zh-Hant": "IPCom 烏克蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Wahaha",
-  "zh": "娃哈哈",
-  "zhHant": "娃哈哈",
+  "names": {
+    "en": "Wahaha",
+    "zh-Hans": "娃哈哈",
+    "zh-Hant": "娃哈哈"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "饮料",

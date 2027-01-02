@@ -1,7 +1,9 @@
 {
-  "name": "QCell Gambia",
-  "zh": "QCell 冈比亚",
-  "zhHant": "QCell 岡比亞",
+  "names": {
+    "en": "QCell Gambia",
+    "zh-Hans": "QCell 冈比亚",
+    "zh-Hant": "QCell 岡比亞"
+  },
   "owner": "qgroup",
   "category": "lifestyle",
   "type": "telecom",

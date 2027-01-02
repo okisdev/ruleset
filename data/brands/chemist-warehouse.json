@@ -1,7 +1,7 @@
 {
-  "name": "Chemist Warehouse",
-  "zh": "Chemist Warehouse",
-  "zhHant": "Chemist Warehouse",
+  "names": {
+    "en": "Chemist Warehouse"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "澳大利亚的药店",

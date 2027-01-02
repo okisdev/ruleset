@@ -1,7 +1,9 @@
 {
-  "name": "Telavox Norway",
-  "zh": "Telavox 挪威",
-  "zhHant": "Telavox 挪威",
+  "names": {
+    "en": "Telavox Norway",
+    "zh-Hans": "Telavox 挪威",
+    "zh-Hant": "Telavox 挪威"
+  },
   "owner": "telavox",
   "category": "lifestyle",
   "type": "telecom",

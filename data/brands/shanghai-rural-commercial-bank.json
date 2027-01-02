@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Rural Commercial Bank",
-  "zh": "上海农商银行",
-  "zhHant": "上海農商銀行",
+  "names": {
+    "en": "Shanghai Rural Commercial Bank",
+    "zh-Hans": "上海农商银行",
+    "zh-Hant": "上海農商銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

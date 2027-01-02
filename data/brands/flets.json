@@ -1,7 +1,7 @@
 {
-  "name": "FLET'S Hikari",
-  "zh": "FLET'S Hikari",
-  "zhHant": "FLET'S Hikari",
+  "names": {
+    "en": "FLET'S Hikari"
+  },
   "owner": "ntt",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Diallog Telecommunications",
-  "zh": "Diallog Telecommunications",
-  "zhHant": "Diallog Telecommunications",
+  "names": {
+    "en": "Diallog Telecommunications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

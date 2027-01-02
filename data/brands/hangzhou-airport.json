@@ -1,7 +1,9 @@
 {
-  "name": "Hangzhou Xiaoshan International Airport",
-  "zh": "杭州萧山国际机场",
-  "zhHant": "杭州蕭山國際機場",
+  "names": {
+    "en": "Hangzhou Xiaoshan International Airport",
+    "zh-Hans": "杭州萧山国际机场",
+    "zh-Hant": "杭州蕭山國際機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "机场",

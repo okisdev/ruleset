@@ -1,7 +1,7 @@
 {
-  "name": "Wecom Fiber",
-  "zh": "Wecom Fiber",
-  "zhHant": "Wecom Fiber",
+  "names": {
+    "en": "Wecom Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

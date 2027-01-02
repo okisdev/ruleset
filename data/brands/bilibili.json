@@ -1,7 +1,9 @@
 {
-  "name": "Bilibili",
-  "zh": "哔哩哔哩",
-  "zhHant": "嗶哩嗶哩",
+  "names": {
+    "en": "Bilibili",
+    "zh-Hans": "哔哩哔哩",
+    "zh-Hant": "嗶哩嗶哩"
+  },
   "category": "video",
   "type": "streaming",
   "domains": [

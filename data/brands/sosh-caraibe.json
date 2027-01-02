@@ -1,7 +1,7 @@
 {
-  "name": "Sosh Caraïbe",
-  "zh": "Sosh Caraïbe",
-  "zhHant": "Sosh Caraïbe",
+  "names": {
+    "en": "Sosh Caraïbe"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

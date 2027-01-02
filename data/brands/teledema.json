@@ -1,7 +1,7 @@
 {
-  "name": "Teledema",
-  "zh": "Teledema",
-  "zhHant": "Teledema",
+  "names": {
+    "en": "Teledema"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的虚拟运营商",

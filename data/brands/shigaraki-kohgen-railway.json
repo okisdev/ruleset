@@ -1,7 +1,9 @@
 {
-  "name": "Shigaraki Kohgen Railway",
-  "zh": "信乐高原铁道",
-  "zhHant": "信樂高原鐵道",
+  "names": {
+    "en": "Shigaraki Kohgen Railway",
+    "zh-Hans": "信乐高原铁道",
+    "zh-Hant": "信樂高原鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

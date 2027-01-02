@@ -1,7 +1,7 @@
 {
-  "name": "Tonal",
-  "zh": "Tonal",
-  "zhHant": "Tonal",
+  "names": {
+    "en": "Tonal"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "家用健身镜",

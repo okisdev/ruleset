@@ -1,7 +1,7 @@
 {
-  "name": "@T COM",
-  "zh": "@T COM",
-  "zhHant": "@T COM",
+  "names": {
+    "en": "@T COM"
+  },
   "owner": "tokai-communications",
   "category": "lifestyle",
   "type": "telecom",

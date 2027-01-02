@@ -1,7 +1,9 @@
 {
-  "name": "Yihetang",
-  "zh": "益禾堂",
-  "zhHant": "益禾堂",
+  "names": {
+    "en": "Yihetang",
+    "zh-Hans": "益禾堂",
+    "zh-Hant": "益禾堂"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "平价茶饮",

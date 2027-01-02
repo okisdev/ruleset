@@ -1,7 +1,9 @@
 {
-  "name": "Altel Kazakhstan",
-  "zh": "Altel 哈萨克斯坦",
-  "zhHant": "Altel 哈薩克",
+  "names": {
+    "en": "Altel Kazakhstan",
+    "zh-Hans": "Altel 哈萨克斯坦",
+    "zh-Hant": "Altel 哈薩克"
+  },
   "owner": "power-international-holding",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Shouqi",
-  "zh": "首汽约车",
-  "zhHant": "首汽約車",
+  "names": {
+    "en": "Shouqi",
+    "zh-Hans": "首汽约车",
+    "zh-Hant": "首汽約車"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "网约车",

@@ -1,7 +1,7 @@
 {
-  "name": "SimCorner",
-  "zh": "SimCorner",
-  "zhHant": "SimCorner",
+  "names": {
+    "en": "SimCorner"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

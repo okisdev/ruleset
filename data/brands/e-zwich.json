@@ -1,7 +1,7 @@
 {
-  "name": "e-zwich",
-  "zh": "e-zwich",
-  "zhHant": "e-zwich",
+  "names": {
+    "en": "e-zwich"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

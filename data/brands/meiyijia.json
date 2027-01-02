@@ -1,7 +1,9 @@
 {
-  "name": "Meiyijia",
-  "zh": "美宜佳",
-  "zhHant": "美宜佳",
+  "names": {
+    "en": "Meiyijia",
+    "zh-Hans": "美宜佳",
+    "zh-Hant": "美宜佳"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "广东的连锁便利店",

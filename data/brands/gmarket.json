@@ -1,7 +1,7 @@
 {
-  "name": "Gmarket",
-  "zh": "Gmarket",
-  "zhHant": "Gmarket",
+  "names": {
+    "en": "Gmarket"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "韩国的网购",

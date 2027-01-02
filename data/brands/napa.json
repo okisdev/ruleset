@@ -1,7 +1,7 @@
 {
-  "name": "NAPA Auto Parts",
-  "zh": "NAPA Auto Parts",
-  "zhHant": "NAPA Auto Parts",
+  "names": {
+    "en": "NAPA Auto Parts"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "美国的汽配",

@@ -1,7 +1,7 @@
 {
-  "name": "Travelocity",
-  "zh": "Travelocity",
-  "zhHant": "Travelocity",
+  "names": {
+    "en": "Travelocity"
+  },
   "owner": "expedia-group",
   "category": "lifestyle",
   "type": "travel",

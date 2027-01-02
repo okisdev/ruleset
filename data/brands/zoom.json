@@ -1,7 +1,7 @@
 {
-  "name": "Zoom",
-  "zh": "Zoom",
-  "zhHant": "Zoom",
+  "names": {
+    "en": "Zoom"
+  },
   "category": "productivity",
   "type": "software",
   "about": "视频会议",

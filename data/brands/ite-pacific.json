@@ -1,7 +1,7 @@
 {
-  "name": "IT&E",
-  "zh": "IT&E",
-  "zhHant": "IT&E",
+  "names": {
+    "en": "IT&E"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "关岛、北马里亚纳群岛的运营商",

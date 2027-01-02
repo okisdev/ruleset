@@ -1,5 +1,5 @@
 {
-  "DMBKGYGT": {"name":"Demerara Bank Limited","lei":"2549004ITUH4C1O33876"},
-  "GUBAGYGG": {"name":"Bank of Guyana","lei":"254900JES8186NVIBN25"},
-  "GUTIGYGE": {"name":"Guyana Bank for Trade and Industry Limited","lei":"549300BFUZT0WPLV8K64"}
+  "DMBKGYGT": {"names":{"en":"Demerara Bank Limited"},"lei":"2549004ITUH4C1O33876"},
+  "GUBAGYGG": {"names":{"en":"Bank of Guyana"},"lei":"254900JES8186NVIBN25"},
+  "GUTIGYGE": {"names":{"en":"Guyana Bank for Trade and Industry Limited"},"lei":"549300BFUZT0WPLV8K64"}
 }

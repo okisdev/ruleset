@@ -1,7 +1,7 @@
 {
-  "name": "Krymtelekom",
-  "zh": "Krymtelekom",
-  "zhHant": "Krymtelekom",
+  "names": {
+    "en": "Krymtelekom"
+  },
   "owner": "miranda-media",
   "category": "lifestyle",
   "type": "telecom",

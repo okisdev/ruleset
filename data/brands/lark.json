@@ -1,7 +1,7 @@
 {
-  "name": "Lark",
-  "zh": "Lark",
-  "zhHant": "Lark",
+  "names": {
+    "en": "Lark"
+  },
   "owner": "bytedance",
   "category": "productivity",
   "type": "software",

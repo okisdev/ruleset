@@ -1,7 +1,7 @@
 {
-  "name": "Airfast Indonesia",
-  "zh": "Airfast Indonesia",
-  "zhHant": "Airfast Indonesia",
+  "names": {
+    "en": "Airfast Indonesia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的航空公司",

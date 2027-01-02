@@ -1,7 +1,9 @@
 {
-  "name": "Kung Fu Tea",
-  "zh": "功夫茶",
-  "zhHant": "功夫茶",
+  "names": {
+    "en": "Kung Fu Tea",
+    "zh-Hans": "功夫茶",
+    "zh-Hant": "功夫茶"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "奶茶",

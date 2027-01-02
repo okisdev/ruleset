@@ -1,7 +1,9 @@
 {
-  "name": "IELTS",
-  "zh": "雅思",
-  "zhHant": "雅思",
+  "names": {
+    "en": "IELTS",
+    "zh-Hans": "雅思",
+    "zh-Hant": "雅思"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "英语考试",

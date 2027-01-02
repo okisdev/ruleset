@@ -1,7 +1,9 @@
 {
-  "name": "DIGI Italy",
-  "zh": "DIGI 意大利",
-  "zhHant": "DIGI 意大利",
+  "names": {
+    "en": "DIGI Italy",
+    "zh-Hans": "DIGI 意大利",
+    "zh-Hant": "DIGI 意大利"
+  },
   "owner": "digi-group",
   "category": "lifestyle",
   "type": "telecom",

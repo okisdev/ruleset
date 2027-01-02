@@ -1,7 +1,7 @@
 {
-  "name": "GO internet",
-  "zh": "GO internet",
-  "zhHant": "GO internet",
+  "names": {
+    "en": "GO internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的宽带",

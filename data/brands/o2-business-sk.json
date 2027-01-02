@@ -1,7 +1,9 @@
 {
-  "name": "O2 Business Services Slovakia",
-  "zh": "O2 Business Services 斯洛伐克",
-  "zhHant": "O2 Business Services 斯洛伐克",
+  "names": {
+    "en": "O2 Business Services Slovakia",
+    "zh-Hans": "O2 Business Services 斯洛伐克",
+    "zh-Hant": "O2 Business Services 斯洛伐克"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

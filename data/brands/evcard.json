@@ -1,7 +1,7 @@
 {
-  "name": "EVCARD",
-  "zh": "EVCARD",
-  "zhHant": "EVCARD",
+  "names": {
+    "en": "EVCARD"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "共享汽车",

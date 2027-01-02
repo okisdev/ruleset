@@ -1,7 +1,7 @@
 {
-  "name": "Fantastical",
-  "zh": "Fantastical",
-  "zhHant": "Fantastical",
+  "names": {
+    "en": "Fantastical"
+  },
   "category": "productivity",
   "type": "software",
   "about": "日历",

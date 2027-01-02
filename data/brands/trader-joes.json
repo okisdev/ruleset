@@ -1,7 +1,7 @@
 {
-  "name": "Trader Joe's",
-  "zh": "Trader Joe's",
-  "zhHant": "Trader Joe's",
+  "names": {
+    "en": "Trader Joe's"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国连锁超市",

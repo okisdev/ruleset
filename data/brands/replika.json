@@ -1,7 +1,7 @@
 {
-  "name": "Replika",
-  "zh": "Replika",
-  "zhHant": "Replika",
+  "names": {
+    "en": "Replika"
+  },
   "category": "ai",
   "type": "ai",
   "about": "聊天伴侣",

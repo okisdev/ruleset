@@ -1,7 +1,7 @@
 {
-  "name": "SKIMS",
-  "zh": "SKIMS",
-  "zhHant": "SKIMS",
+  "names": {
+    "en": "SKIMS"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "塑身衣",

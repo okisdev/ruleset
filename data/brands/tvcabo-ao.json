@@ -1,7 +1,9 @@
 {
-  "name": "TVCABO Angola",
-  "zh": "TVCABO 安哥拉",
-  "zhHant": "TVCABO 安哥拉",
+  "names": {
+    "en": "TVCABO Angola",
+    "zh-Hans": "TVCABO 安哥拉",
+    "zh-Hant": "TVCABO 安哥拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "安哥拉的宽带",

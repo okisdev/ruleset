@@ -1,7 +1,9 @@
 {
-  "name": "Isumi Railway",
-  "zh": "夷隅铁道",
-  "zhHant": "夷隅鐵道",
+  "names": {
+    "en": "Isumi Railway",
+    "zh-Hans": "夷隅铁道",
+    "zh-Hant": "夷隅鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

@@ -1,7 +1,7 @@
 {
-  "name": "Open Fiber",
-  "zh": "Open Fiber",
-  "zhHant": "Open Fiber",
+  "names": {
+    "en": "Open Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的宽带",

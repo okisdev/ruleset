@@ -1,7 +1,7 @@
 {
-  "name": "KPN",
-  "zh": "KPN",
-  "zhHant": "KPN",
+  "names": {
+    "en": "KPN"
+  },
   "owner": "kpn",
   "category": "lifestyle",
   "type": "telecom",

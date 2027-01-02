@@ -1,7 +1,7 @@
 {
-  "name": "FreeT",
-  "zh": "FreeT",
-  "zhHant": "FreeT",
+  "names": {
+    "en": "FreeT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "韩国的虚拟运营商",

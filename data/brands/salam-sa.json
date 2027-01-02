@@ -1,7 +1,9 @@
 {
-  "name": "Salam Saudi Arabia",
-  "zh": "Salam 沙特阿拉伯",
-  "zhHant": "Salam 沙地阿拉伯",
+  "names": {
+    "en": "Salam Saudi Arabia",
+    "zh-Hans": "Salam 沙特阿拉伯",
+    "zh-Hant": "Salam 沙地阿拉伯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "沙特阿拉伯的虚拟运营商",

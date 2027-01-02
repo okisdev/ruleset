@@ -1,7 +1,7 @@
 {
-  "name": "Central Link TV",
-  "zh": "Central Link TV",
-  "zhHant": "Central Link TV",
+  "names": {
+    "en": "Central Link TV"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "CNN",
-  "zh": "有线电视新闻网",
-  "zhHant": "有線電視新聞網",
+  "names": {
+    "en": "CNN",
+    "zh-Hans": "有线电视新闻网",
+    "zh-Hant": "有線電視新聞網"
+  },
   "category": "news",
   "type": "news",
   "about": "电视新闻",

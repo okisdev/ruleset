@@ -1,7 +1,7 @@
 {
-  "name": "KolpinoNet",
-  "zh": "KolpinoNet",
-  "zhHant": "KolpinoNet",
+  "names": {
+    "en": "KolpinoNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

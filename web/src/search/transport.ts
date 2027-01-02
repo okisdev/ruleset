@@ -1,4 +1,5 @@
 import type { PageNetwork } from 'atlas-pipeline/formats';
+import { textsOf } from 'atlas-pipeline/languages';
 import { serviceTime } from 'atlas-pipeline/service-day';
 import type { Line, Place, TransportName } from 'atlas-pipeline/transport/model';
 import type { Net } from 'atlas-pipeline/transport/net';
@@ -36,9 +37,8 @@ function entriesOf(list: TransportName[]) {
   let entries = read.get(list);
   if (!entries) {
     entries = list.map((value) => {
-      const { name, zh, zhHant, local, code, also = [], listed } = value;
-      const own = listed ? [] : [name, zh, zhHant, local];
-      const names = [...new Set([...own, ...also].flatMap((text) => (text ? [plain(text)] : [])))];
+      const { code, also = [], listed } = value;
+      const names = [...new Set([...(listed ? [] : textsOf(value)), ...also].map(plain))];
       return { value, names, words: names.flatMap(wordsOf), codes: code ? [code] : [] };
     });
     read.set(list, entries);
@@ -77,8 +77,8 @@ export function transportHits(
 }
 
 const mostInside = 12;
-const nameOf = (network: string, kind: TransportName['kind'], { id, name, zh, zhHant }: Line | Place, code?: string) =>
-  ({ network, kind, id, name, zh, zhHant, code, weight: 0 }) satisfies TransportName;
+const nameOf = (network: string, kind: TransportName['kind'], { id, names, local }: Line | Place, code?: string) =>
+  ({ network, kind, id, names, local, code, weight: 0 }) satisfies TransportName;
 /**
  * What a text finds in the open network, which knows more names than the files that lead to it. With a stop to begin at
  * it finds only where a trip can go.
@@ -104,11 +104,11 @@ export function hitsIn(net: Net, text: string, from?: Route): Hit[] {
       subject: { transport: { ...nameOf(network, 'line', line, line.sign), mode: line.mode } },
     })),
     ...stops,
-    ...operators.map(({ id, name, zh, zhHant }): Hit => ({
+    ...operators.map(({ id, names }): Hit => ({
       ...common,
       key: `operator ${id}`,
       to: { network, operator: id },
-      subject: { operator: { name, zh, zhHant }, network },
+      subject: { operator: { names }, network },
     })),
   ];
 }

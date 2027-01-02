@@ -1,7 +1,9 @@
 {
-  "name": "FreeTel Czech Republic",
-  "zh": "FreeTel 捷克",
-  "zhHant": "FreeTel 捷克",
+  "names": {
+    "en": "FreeTel Czech Republic",
+    "zh-Hans": "FreeTel 捷克",
+    "zh-Hant": "FreeTel 捷克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

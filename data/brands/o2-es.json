@@ -1,7 +1,9 @@
 {
-  "name": "O2 Spain",
-  "zh": "O2 西班牙",
-  "zhHant": "O2 西班牙",
+  "names": {
+    "en": "O2 Spain",
+    "zh-Hans": "O2 西班牙",
+    "zh-Hant": "O2 西班牙"
+  },
   "owner": "telefonica",
   "category": "lifestyle",
   "type": "telecom",

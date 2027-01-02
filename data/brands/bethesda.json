@@ -1,7 +1,7 @@
 {
-  "name": "Bethesda",
-  "zh": "Bethesda",
-  "zhHant": "Bethesda",
+  "names": {
+    "en": "Bethesda"
+  },
   "owner": "microsoft",
   "category": "gaming",
   "type": "gaming",

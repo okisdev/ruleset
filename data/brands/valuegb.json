@@ -1,7 +1,7 @@
 {
-  "name": "ValueGB",
-  "zh": "ValueGB",
-  "zhHant": "ValueGB",
+  "names": {
+    "en": "ValueGB"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

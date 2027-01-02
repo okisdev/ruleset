@@ -1,7 +1,9 @@
 {
-  "name": "City University of Hong Kong",
-  "zh": "香港城市大学",
-  "zhHant": "香港城市大學",
+  "names": {
+    "en": "City University of Hong Kong",
+    "zh-Hans": "香港城市大学",
+    "zh-Hant": "香港城市大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

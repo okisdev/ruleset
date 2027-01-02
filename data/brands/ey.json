@@ -1,7 +1,9 @@
 {
-  "name": "EY",
-  "zh": "安永",
-  "zhHant": "安永",
+  "names": {
+    "en": "EY",
+    "zh-Hans": "安永",
+    "zh-Hant": "安永"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "会计与咨询",

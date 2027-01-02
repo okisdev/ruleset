@@ -1,7 +1,9 @@
 {
-  "name": "Sky UK and Ireland",
-  "zh": "Sky UK and 爱尔兰",
-  "zhHant": "Sky UK and 愛爾蘭",
+  "names": {
+    "en": "Sky UK and Ireland",
+    "zh-Hans": "Sky UK and 爱尔兰",
+    "zh-Hant": "Sky UK and 愛爾蘭"
+  },
   "owner": "comcast",
   "category": "lifestyle",
   "type": "telecom",

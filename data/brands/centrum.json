@@ -1,7 +1,9 @@
 {
-  "name": "Centrum",
-  "zh": "善存",
-  "zhHant": "善存",
+  "names": {
+    "en": "Centrum",
+    "zh-Hans": "善存",
+    "zh-Hant": "善存"
+  },
   "owner": "haleon",
   "category": "shopping",
   "type": "medicine",

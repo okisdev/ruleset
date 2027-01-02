@@ -1,7 +1,9 @@
 {
-  "name": "animate",
-  "zh": "安利美特",
-  "zhHant": "安利美特",
+  "names": {
+    "en": "animate",
+    "zh-Hans": "安利美特",
+    "zh-Hant": "安利美特"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "动漫周边",

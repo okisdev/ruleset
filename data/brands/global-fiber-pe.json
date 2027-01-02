@@ -1,7 +1,9 @@
 {
-  "name": "Global Fiber Peru",
-  "zh": "Global Fiber 秘鲁",
-  "zhHant": "Global Fiber 秘魯",
+  "names": {
+    "en": "Global Fiber Peru",
+    "zh-Hans": "Global Fiber 秘鲁",
+    "zh-Hant": "Global Fiber 秘魯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Motel 6",
-  "zh": "Motel 6",
-  "zhHant": "Motel 6",
+  "names": {
+    "en": "Motel 6"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "美国的汽车旅馆",

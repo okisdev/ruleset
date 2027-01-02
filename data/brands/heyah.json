@@ -1,7 +1,7 @@
 {
-  "name": "Heyah",
-  "zh": "Heyah",
-  "zhHant": "Heyah",
+  "names": {
+    "en": "Heyah"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

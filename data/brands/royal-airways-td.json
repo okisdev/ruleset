@@ -1,7 +1,7 @@
 {
-  "name": "Royal Airways",
-  "zh": "Royal Airways",
-  "zhHant": "Royal Airways",
+  "names": {
+    "en": "Royal Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乍得的航空公司"

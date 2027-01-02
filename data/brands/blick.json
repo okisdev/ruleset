@@ -1,7 +1,7 @@
 {
-  "name": "Blick Art Materials",
-  "zh": "Blick Art Materials",
-  "zhHant": "Blick Art Materials",
+  "names": {
+    "en": "Blick Art Materials"
+  },
   "category": "shopping",
   "type": "books",
   "about": "美国的画材",

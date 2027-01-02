@@ -1,7 +1,7 @@
 {
-  "name": "Culver's",
-  "zh": "Culver's",
-  "zhHant": "Culver's",
+  "names": {
+    "en": "Culver's"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的汉堡",

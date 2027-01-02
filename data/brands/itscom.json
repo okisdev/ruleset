@@ -1,7 +1,7 @@
 {
-  "name": "iTSCOM",
-  "zh": "iTSCOM",
-  "zhHant": "iTSCOM",
+  "names": {
+    "en": "iTSCOM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

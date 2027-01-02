@@ -1,7 +1,7 @@
 {
-  "name": "Bumble",
-  "zh": "Bumble",
-  "zhHant": "Bumble",
+  "names": {
+    "en": "Bumble"
+  },
   "category": "social",
   "type": "dating",
   "about": "交友",

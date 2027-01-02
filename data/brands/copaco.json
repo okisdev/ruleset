@@ -1,7 +1,7 @@
 {
-  "name": "Copaco",
-  "zh": "Copaco",
-  "zhHant": "Copaco",
+  "names": {
+    "en": "Copaco"
+  },
   "owner": "copaco",
   "category": "lifestyle",
   "type": "telecom",

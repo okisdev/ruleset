@@ -1,7 +1,7 @@
 {
-  "name": "italki",
-  "zh": "italki",
-  "zhHant": "italki",
+  "names": {
+    "en": "italki"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "语言外教",

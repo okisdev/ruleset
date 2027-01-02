@@ -1,7 +1,9 @@
 {
-  "name": "Coze",
-  "zh": "扣子",
-  "zhHant": "釦子",
+  "names": {
+    "en": "Coze",
+    "zh-Hans": "扣子",
+    "zh-Hant": "釦子"
+  },
   "owner": "bytedance",
   "category": "ai",
   "type": "ai",

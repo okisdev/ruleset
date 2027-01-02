@@ -1,7 +1,7 @@
 {
-  "name": "BIDA Fiber",
-  "zh": "BIDA Fiber",
-  "zhHant": "BIDA Fiber",
+  "names": {
+    "en": "BIDA Fiber"
+  },
   "owner": "converge-ict",
   "category": "lifestyle",
   "type": "telecom",

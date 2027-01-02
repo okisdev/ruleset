@@ -1,7 +1,9 @@
 {
-  "name": "Lavazza",
-  "zh": "拉瓦萨",
-  "zhHant": "拉瓦薩",
+  "names": {
+    "en": "Lavazza",
+    "zh-Hans": "拉瓦萨",
+    "zh-Hant": "拉瓦薩"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "咖啡豆",

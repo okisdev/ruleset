@@ -1,7 +1,7 @@
 {
-  "name": "WebSprix",
-  "zh": "WebSprix",
-  "zhHant": "WebSprix",
+  "names": {
+    "en": "WebSprix"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "埃塞俄比亚的宽带",

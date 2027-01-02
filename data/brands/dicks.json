@@ -1,7 +1,7 @@
 {
-  "name": "Dick's Sporting Goods",
-  "zh": "Dick's Sporting Goods",
-  "zhHant": "Dick's Sporting Goods",
+  "names": {
+    "en": "Dick's Sporting Goods"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "美国的运动用品",

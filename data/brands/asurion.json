@@ -1,7 +1,7 @@
 {
-  "name": "Asurion",
-  "zh": "Asurion",
-  "zhHant": "Asurion",
+  "names": {
+    "en": "Asurion"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "手机保险",

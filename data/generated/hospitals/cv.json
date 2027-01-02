@@ -1,3 +1,3 @@
 {
-  "04vyz7f76": {"name":"Agostinho Neto Hospital","local":"Hospital Agostinho Neto","aliases":["HAN","Hospital Central da Praia","Hospital Central da Praia – Hospital Dr. Agostinho Neto","Hospital Dr. Agostinho Neto"],"place":"Praia","position":[-23.5125,14.9315],"near":true,"domains":["han.gov.cv"],"url":"https://www.han.gov.cv","links":2}
+  "04vyz7f76": {"names":{"en":"Agostinho Neto Hospital","pt":"Hospital Agostinho Neto"},"aliases":["HAN","Hospital Central da Praia","Hospital Central da Praia – Hospital Dr. Agostinho Neto","Hospital Dr. Agostinho Neto"],"place":"Praia","position":[-23.5125,14.9315],"near":true,"domains":["han.gov.cv"],"url":"https://www.han.gov.cv","links":2}
 }

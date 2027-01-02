@@ -1,7 +1,7 @@
 {
-  "name": "Rome2Rio",
-  "zh": "Rome2Rio",
-  "zhHant": "Rome2Rio",
+  "names": {
+    "en": "Rome2Rio"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "路线查询",

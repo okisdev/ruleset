@@ -1,7 +1,7 @@
 {
-  "name": "Digicel",
-  "zh": "Digicel",
-  "zhHant": "Digicel",
+  "names": {
+    "en": "Digicel"
+  },
   "owner": "digicel-group",
   "category": "lifestyle",
   "type": "telecom",

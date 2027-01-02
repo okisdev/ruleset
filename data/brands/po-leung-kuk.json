@@ -1,7 +1,9 @@
 {
-  "name": "Po Leung Kuk",
-  "zh": "保良局",
-  "zhHant": "保良局",
+  "names": {
+    "en": "Po Leung Kuk",
+    "zh-Hans": "保良局",
+    "zh-Hant": "保良局"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "香港的慈善",

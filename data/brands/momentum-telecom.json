@@ -1,7 +1,7 @@
 {
-  "name": "Momentum Telecom",
-  "zh": "Momentum Telecom",
-  "zhHant": "Momentum Telecom",
+  "names": {
+    "en": "Momentum Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Big Echo",
-  "zh": "Big Echo",
-  "zhHant": "Big Echo",
+  "names": {
+    "en": "Big Echo"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "日本的卡拉 OK",

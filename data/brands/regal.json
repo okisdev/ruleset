@@ -1,7 +1,7 @@
 {
-  "name": "Regal Cinemas",
-  "zh": "Regal Cinemas",
-  "zhHant": "Regal Cinemas",
+  "names": {
+    "en": "Regal Cinemas"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "美国的影院",

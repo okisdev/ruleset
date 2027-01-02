@@ -1,7 +1,7 @@
 {
-  "name": "Cdiscount Mobile",
-  "zh": "Cdiscount Mobile",
-  "zhHant": "Cdiscount Mobile",
+  "names": {
+    "en": "Cdiscount Mobile"
+  },
   "owner": "bouygues",
   "category": "lifestyle",
   "type": "telecom",

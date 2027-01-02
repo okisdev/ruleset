@@ -1,7 +1,7 @@
 {
-  "name": "Gate",
-  "zh": "Gate",
-  "zhHant": "Gate",
+  "names": {
+    "en": "Gate"
+  },
   "category": "finance",
   "type": "crypto",
   "domains": [

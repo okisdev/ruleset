@@ -1,7 +1,7 @@
 {
-  "name": "Enter Air",
-  "zh": "Enter Air",
-  "zhHant": "Enter Air",
+  "names": {
+    "en": "Enter Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "波兰的航空公司",

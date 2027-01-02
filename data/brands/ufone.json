@@ -1,7 +1,7 @@
 {
-  "name": "Ufone",
-  "zh": "Ufone",
-  "zhHant": "Ufone",
+  "names": {
+    "en": "Ufone"
+  },
   "owner": "ptcl-group",
   "category": "lifestyle",
   "type": "telecom",

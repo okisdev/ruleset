@@ -1,7 +1,9 @@
 {
-  "name": "Fusion Bank",
-  "zh": "富融银行",
-  "zhHant": "富融銀行",
+  "names": {
+    "en": "Fusion Bank",
+    "zh-Hans": "富融银行",
+    "zh-Hant": "富融銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

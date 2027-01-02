@@ -1,7 +1,9 @@
 {
-  "name": "Fotomax",
-  "zh": "快图美",
-  "zhHant": "快圖美",
+  "names": {
+    "en": "Fotomax",
+    "zh-Hans": "快图美",
+    "zh-Hant": "快圖美"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "香港的冲印",

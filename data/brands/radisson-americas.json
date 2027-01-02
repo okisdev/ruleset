@@ -1,7 +1,7 @@
 {
-  "name": "Radisson Hotels Americas",
-  "zh": "Radisson Hotels Americas",
-  "zhHant": "Radisson Hotels Americas",
+  "names": {
+    "en": "Radisson Hotels Americas"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

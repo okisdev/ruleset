@@ -1,7 +1,7 @@
 {
-  "name": "MoonPay",
-  "zh": "MoonPay",
-  "zhHant": "MoonPay",
+  "names": {
+    "en": "MoonPay"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "法币入金",

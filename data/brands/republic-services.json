@@ -1,7 +1,7 @@
 {
-  "name": "Republic Services",
-  "zh": "Republic Services",
-  "zhHant": "Republic Services",
+  "names": {
+    "en": "Republic Services"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "美国的垃圾清运",

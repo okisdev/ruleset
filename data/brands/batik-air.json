@@ -1,7 +1,9 @@
 {
-  "name": "Batik Air",
-  "zh": "巴迪航空",
-  "zhHant": "巴迪航空",
+  "names": {
+    "en": "Batik Air",
+    "zh-Hans": "巴迪航空",
+    "zh-Hant": "巴迪航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

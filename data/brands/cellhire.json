@@ -1,7 +1,7 @@
 {
-  "name": "Cellhire",
-  "zh": "Cellhire",
-  "zhHant": "Cellhire",
+  "names": {
+    "en": "Cellhire"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "法国、英国的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Abakan Air",
-  "zh": "Abakan Air",
-  "zhHant": "Abakan Air",
+  "names": {
+    "en": "Abakan Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的货运航空公司"

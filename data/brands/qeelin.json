@@ -1,7 +1,9 @@
 {
-  "name": "Qeelin",
-  "zh": "麒麟珠宝",
-  "zhHant": "麒麟珠寶",
+  "names": {
+    "en": "Qeelin",
+    "zh-Hans": "麒麟珠宝",
+    "zh-Hant": "麒麟珠寶"
+  },
   "owner": "kering",
   "category": "shopping",
   "type": "jewelry",

@@ -1,7 +1,9 @@
 {
-  "name": "Xiao AI",
-  "zh": "小爱同学",
-  "zhHant": "小愛同學",
+  "names": {
+    "en": "Xiao AI",
+    "zh-Hans": "小爱同学",
+    "zh-Hant": "小愛同學"
+  },
   "owner": "xiaomi",
   "category": "ai",
   "type": "ai",

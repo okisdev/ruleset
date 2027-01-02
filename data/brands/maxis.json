@@ -1,7 +1,9 @@
 {
-  "name": "Maxis",
-  "zh": "明讯",
-  "zhHant": "明訊",
+  "names": {
+    "en": "Maxis",
+    "zh-Hans": "明讯",
+    "zh-Hant": "明訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的运营商",

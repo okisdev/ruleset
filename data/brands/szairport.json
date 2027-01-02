@@ -1,7 +1,9 @@
 {
-  "name": "Shenzhen Bao'an International Airport",
-  "zh": "深圳宝安国际机场",
-  "zhHant": "深圳寶安國際機場",
+  "names": {
+    "en": "Shenzhen Bao'an International Airport",
+    "zh-Hans": "深圳宝安国际机场",
+    "zh-Hant": "深圳寶安國際機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "机场",

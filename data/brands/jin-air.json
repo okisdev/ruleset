@@ -1,7 +1,9 @@
 {
-  "name": "Jin Air",
-  "zh": "真航空",
-  "zhHant": "真航空",
+  "names": {
+    "en": "Jin Air",
+    "zh-Hans": "真航空",
+    "zh-Hant": "真航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

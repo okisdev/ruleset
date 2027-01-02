@@ -1,7 +1,7 @@
 {
-  "name": "Pure Fitness",
-  "zh": "Pure Fitness",
-  "zhHant": "Pure Fitness",
+  "names": {
+    "en": "Pure Fitness"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "香港的健身房",

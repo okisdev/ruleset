@@ -1,7 +1,9 @@
 {
-  "name": "Woolworths",
-  "zh": "沃尔沃斯",
-  "zhHant": "沃爾沃斯",
+  "names": {
+    "en": "Woolworths",
+    "zh-Hans": "沃尔沃斯",
+    "zh-Hant": "沃爾沃斯"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "澳大利亚的超市",

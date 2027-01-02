@@ -1,7 +1,7 @@
 {
-  "name": "Cargojet",
-  "zh": "Cargojet",
-  "zhHant": "Cargojet",
+  "names": {
+    "en": "Cargojet"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的货运航空公司",

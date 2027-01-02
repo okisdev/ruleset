@@ -1,7 +1,9 @@
 {
-  "name": "Randen",
-  "zh": "岚电",
-  "zhHant": "嵐電",
+  "names": {
+    "en": "Randen",
+    "zh-Hans": "岚电",
+    "zh-Hant": "嵐電"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的电车",

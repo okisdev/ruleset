@@ -1,7 +1,9 @@
 {
-  "name": "Zencom Russia",
-  "zh": "Zencom 俄罗斯",
-  "zhHant": "Zencom 俄羅斯",
+  "names": {
+    "en": "Zencom Russia",
+    "zh-Hans": "Zencom 俄罗斯",
+    "zh-Hant": "Zencom 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

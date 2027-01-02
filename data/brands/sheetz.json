@@ -1,7 +1,7 @@
 {
-  "name": "Sheetz",
-  "zh": "Sheetz",
-  "zhHant": "Sheetz",
+  "names": {
+    "en": "Sheetz"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "东部的便利店和加油站",

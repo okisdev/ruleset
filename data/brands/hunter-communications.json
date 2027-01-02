@@ -1,7 +1,7 @@
 {
-  "name": "Hunter Communications",
-  "zh": "Hunter Communications",
-  "zhHant": "Hunter Communications",
+  "names": {
+    "en": "Hunter Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

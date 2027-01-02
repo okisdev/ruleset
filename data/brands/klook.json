@@ -1,7 +1,9 @@
 {
-  "name": "Klook",
-  "zh": "客路",
-  "zhHant": "客路",
+  "names": {
+    "en": "Klook",
+    "zh-Hans": "客路",
+    "zh-Hant": "客路"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "景点门票和当地玩乐",

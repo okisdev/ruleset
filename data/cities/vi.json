@@ -1,6 +1,6 @@
 {
-  "charlotte-amalie": {"name":"Charlotte Amalie","zh":"夏洛特阿马利亚","zhHant":"夏洛特阿馬利亞","position":[-64.95,18.35],"timezone":"America/St_Thomas","wikidata":"Q51681"},
-  "christiansted": {"name":"Christiansted","zh":"克里斯琴斯特德","zhHant":"克里斯琴斯特德","position":[-64.75,17.7504],"timezone":"America/St_Thomas","population":33000,"wikidata":"Q994719"},
-  "st-croix-island": {"name":"St Croix Island","zh":"圣克罗伊岛","zhHant":"聖克羅伊島","position":[-64.748,17.732],"timezone":"America/St_Thomas","wikidata":"Q642481"},
-  "st-thomas-island": {"name":"St Thomas Island","zh":"圣托马斯岛","zhHant":"聖托馬斯島","position":[-64.9365,18.3533],"timezone":"America/St_Thomas","wikidata":"Q463937"}
+  "charlotte-amalie": {"names":{"en":"Charlotte Amalie","zh-Hans":"夏洛特阿马利亚","zh-Hant":"夏洛特阿馬利亞"},"position":[-64.95,18.35],"timezone":"America/St_Thomas","wikidata":"Q51681"},
+  "christiansted": {"names":{"en":"Christiansted","zh-Hans":"克里斯琴斯特德","zh-Hant":"克里斯琴斯特德"},"position":[-64.75,17.7504],"timezone":"America/St_Thomas","population":33000,"wikidata":"Q994719"},
+  "st-croix-island": {"names":{"en":"St Croix Island","zh-Hans":"圣克罗伊岛","zh-Hant":"聖克羅伊島"},"position":[-64.748,17.732],"timezone":"America/St_Thomas","wikidata":"Q642481"},
+  "st-thomas-island": {"names":{"en":"St Thomas Island","zh-Hans":"圣托马斯岛","zh-Hant":"聖托馬斯島"},"position":[-64.9365,18.3533],"timezone":"America/St_Thomas","wikidata":"Q463937"}
 }

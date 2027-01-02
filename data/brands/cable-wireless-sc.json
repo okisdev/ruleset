@@ -1,7 +1,9 @@
 {
-  "name": "Cable & Wireless Seychelles",
-  "zh": "Cable & Wireless 塞舌尔",
-  "zhHant": "Cable & Wireless 塞舌爾",
+  "names": {
+    "en": "Cable & Wireless Seychelles",
+    "zh-Hans": "Cable & Wireless 塞舌尔",
+    "zh-Hant": "Cable & Wireless 塞舌爾"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塞舌尔的运营商",

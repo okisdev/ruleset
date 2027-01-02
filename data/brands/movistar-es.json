@@ -1,7 +1,9 @@
 {
-  "name": "Movistar Spain",
-  "zh": "Movistar 西班牙",
-  "zhHant": "Movistar 西班牙",
+  "names": {
+    "en": "Movistar Spain",
+    "zh-Hans": "Movistar 西班牙",
+    "zh-Hant": "Movistar 西班牙"
+  },
   "owner": "telefonica",
   "category": "lifestyle",
   "type": "telecom",

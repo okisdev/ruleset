@@ -1,7 +1,9 @@
 {
-  "name": "TIME",
-  "zh": "时代周刊",
-  "zhHant": "時代週刊",
+  "names": {
+    "en": "TIME",
+    "zh-Hans": "时代周刊",
+    "zh-Hant": "時代週刊"
+  },
   "category": "news",
   "type": "news",
   "about": "周刊",

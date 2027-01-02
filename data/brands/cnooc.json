@@ -1,7 +1,9 @@
 {
-  "name": "CNOOC",
-  "zh": "中国海油",
-  "zhHant": "中國海油",
+  "names": {
+    "en": "CNOOC",
+    "zh-Hans": "中国海油",
+    "zh-Hant": "中國海油"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

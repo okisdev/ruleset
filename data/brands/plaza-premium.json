@@ -1,7 +1,9 @@
 {
-  "name": "Plaza Premium",
-  "zh": "环亚机场贵宾室",
-  "zhHant": "環亞機場貴賓室",
+  "names": {
+    "en": "Plaza Premium",
+    "zh-Hans": "环亚机场贵宾室",
+    "zh-Hant": "環亞機場貴賓室"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "机场贵宾室",

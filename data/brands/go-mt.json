@@ -1,7 +1,9 @@
 {
-  "name": "GO Malta",
-  "zh": "GO 马耳他",
-  "zhHant": "GO 馬耳他",
+  "names": {
+    "en": "GO Malta",
+    "zh-Hans": "GO 马耳他",
+    "zh-Hant": "GO 馬耳他"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马耳他的运营商",

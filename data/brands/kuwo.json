@@ -1,7 +1,9 @@
 {
-  "name": "Kuwo",
-  "zh": "酷我音乐",
-  "zhHant": "酷我音樂",
+  "names": {
+    "en": "Kuwo",
+    "zh-Hans": "酷我音乐",
+    "zh-Hant": "酷我音樂"
+  },
   "owner": "tencent",
   "category": "music",
   "type": "streaming",

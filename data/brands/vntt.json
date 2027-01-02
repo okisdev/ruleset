@@ -1,7 +1,7 @@
 {
-  "name": "VNTT",
-  "zh": "VNTT",
-  "zhHant": "VNTT",
+  "names": {
+    "en": "VNTT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的宽带",

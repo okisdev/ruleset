@@ -1,7 +1,9 @@
 {
-  "name": "Bamboo Airways",
-  "zh": "越竹航空",
-  "zhHant": "越竹航空",
+  "names": {
+    "en": "Bamboo Airways",
+    "zh-Hans": "越竹航空",
+    "zh-Hant": "越竹航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "越南的航空公司",

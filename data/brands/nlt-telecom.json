@@ -1,7 +1,7 @@
 {
-  "name": "NLT Telecom",
-  "zh": "NLT Telecom",
-  "zhHant": "NLT Telecom",
+  "names": {
+    "en": "NLT Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的虚拟运营商",

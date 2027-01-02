@@ -1,7 +1,7 @@
 {
-  "name": "Wavely",
-  "zh": "Wavely",
-  "zhHant": "Wavely",
+  "names": {
+    "en": "Wavely"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的虚拟运营商",

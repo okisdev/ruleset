@@ -1,3 +1,4 @@
+import { textIn, textsOf, titleOf } from 'atlas-pipeline/languages';
 import { plain } from 'atlas-pipeline/names';
 import type { LiveCall } from 'atlas-pipeline/transport/live';
 import { type Call, callsAt, callTime, distinct, inForce } from 'atlas-pipeline/transport/timetable';
@@ -24,28 +25,29 @@ const sides = ['departures', 'arrivals', 'all'] as const;
 
 /** What a feed calls a board, by the line it is about or by what stops there. */
 function useLabels({ net, keys }: OpenView) {
-  const { field, transport: l } = useWords();
+  const { transport: l, tag } = useWords();
   return useMemo(() => {
     const named = keys.map((key) => lineCoded(net, 'boards', key.split('-')[0]));
     return new Map(
       keys.map((key, i) => {
         const place = coded(net, 'boards', key);
         const other = place && net.linesAt([place.id]).find((line) => !named.includes(line));
-        return [key, named[i]?.[field] ?? (other && l.modes[other.mode]) ?? place?.[field] ?? key];
+        return [key, titleOf(named[i], tag) ?? (other && l.modes[other.mode]) ?? titleOf(place, tag) ?? key];
       }),
     );
-  }, [net, keys, field, l]);
+  }, [net, keys, tag, l]);
 }
 
 /** What comes next, as the operator announces it. */
 export function LiveBoard({ view, route, go }: Props) {
   const words = useWords();
-  const { transport: l, field, tag } = words;
+  const { transport: l, tag } = words;
   const { net, places, keys, open, pick, board, now } = view;
   const labels = useLabels(view);
   const { value } = board;
   const time = new Intl.DateTimeFormat(tag, { timeStyle: 'short', hourCycle: 'h23', timeZone: net.entry.timezone });
-  const goalOf = ({ to, towards }: LiveCall) => coded(net, 'boards', to)?.[field] ?? said(towards, words) ?? to ?? '';
+  const goalOf = ({ to, towards }: LiveCall) =>
+    titleOf(coded(net, 'boards', to), tag) ?? said(towards, words) ?? to ?? '';
   const nextOf = (row: LiveCall) => {
     const call = callOf(net, places, row);
     return { pattern: call?.pattern, next: call?.pattern.calls[call.index + 1] };
@@ -59,7 +61,7 @@ export function LiveBoard({ view, route, go }: Props) {
   const about = (row: LiveCall) =>
     [
       row.platform && l.platformAt(row.platform),
-      row.via && l.via(coded(net, 'boards', row.via)?.[field] ?? row.via),
+      row.via && l.via(titleOf(coded(net, 'boards', row.via), tag) ?? row.via),
       row.arrives && l.arrivals,
       row.cars && l.cars(row.cars),
       row.special && (said(row.remark, words) ?? l.special),
@@ -87,9 +89,9 @@ export function LiveBoard({ view, route, go }: Props) {
       goal: goalOf(rows[0]),
       about:
         [
-          open.length > 1 && labels.get(rows[0].key) !== line?.[field] && labels.get(rows[0].key),
+          open.length > 1 && labels.get(rows[0].key) !== titleOf(line, tag) && labels.get(rows[0].key),
           platform && l.platformAt(platform),
-          via && l.via(coded(net, 'boards', via)?.[field] ?? via),
+          via && l.via(titleOf(coded(net, 'boards', via), tag) ?? via),
           common(rows, (row) => row.special) && l.special,
         ]
           .filter(Boolean)
@@ -113,7 +115,7 @@ export function LiveBoard({ view, route, go }: Props) {
           </ol>
           {next && (
             <p>
-              {l.nextStop} {net.place(next)?.[field]}
+              {l.nextStop} {titleOf(net.place(next), tag)}
             </p>
           )}
           {line && <HoursNote view={view} line={line.id} next={pattern?.both ? undefined : next} />}
@@ -225,7 +227,7 @@ function HourTable({
  */
 export function Timetable({ view, route, go, otherwise }: Props & { otherwise?: ReactNode }) {
   const words = useWords();
-  const { transport: l, field } = words;
+  const { transport: l, tag } = words;
   const { net, stop, places, day, today, at, time } = view;
   const single = isDirectOnly(net.entry);
   const goals = useMemo(() => view.to && single && new Set(net.members(view.to.id)), [net, view.to, single]);
@@ -260,9 +262,7 @@ export function Timetable({ view, route, go, otherwise }: Props & { otherwise?: 
       trip[5]?.some((number) => plain(number).startsWith(wanted)) ||
       pattern.calls.some((id) => {
         const place = net.place(id);
-        return (
-          place && [place.name, place.zh, place.zhHant, place.local ?? ''].some((name) => plain(name).includes(wanted))
-        );
+        return place && textsOf(place).some((name) => plain(name).includes(wanted));
       })
     );
   });
@@ -310,7 +310,7 @@ export function Timetable({ view, route, go, otherwise }: Props & { otherwise?: 
     </nav>
   );
   const arriving = side === 'arrivals' && !goals;
-  const endOf = (call: Call) => (arriving ? ends(call)[0]?.[field] : headed(net, call.pattern, field));
+  const endOf = (call: Call) => (arriving ? titleOf(ends(call)[0], tag) : headed(net, call.pattern, tag));
 
   if (!single) {
     const services = [
@@ -335,7 +335,10 @@ export function Timetable({ view, route, go, otherwise }: Props & { otherwise?: 
         lit: line && lineLit(line.id, call.pattern.id),
         mark: line ? <LineMark line={line} /> : null,
         goal: endOf(call),
-        about: [line && !line.sign && line[field], !arriving && after && `${l.nextStop} ${net.place(after)?.[field]}`]
+        about: [
+          line && !line.sign && titleOf(line, tag),
+          !arriving && after && `${l.nextStop} ${titleOf(net.place(after), tag)}`,
+        ]
           .filter(Boolean)
           .join(' · '),
         times: times.length ? times : [{ text: range, label: range, quiet: true }],
@@ -379,8 +382,8 @@ export function Timetable({ view, route, go, otherwise }: Props & { otherwise?: 
           const numbers = trip[5]?.join('/');
           const kind = trip[6] && book.table.kinds?.[trip[6]];
           const about = [
-            numbers ? `${from?.[field]} → ${to?.[field]}` : line?.[field],
-            kind && kind[field],
+            numbers ? `${titleOf(from, tag)} → ${titleOf(to, tag)}` : titleOf(line, tag),
+            textIn(kind || undefined, tag),
             goals && l.minutes(Math.round((timeAt(call, later) - callTime(call)) / 60)),
             side === 'all' && arrives !== undefined && departs !== undefined && `${l.arrivals} ${clock(arrives)}`,
           ].filter(Boolean);

@@ -1,7 +1,7 @@
 {
-  "name": "Plusnet",
-  "zh": "Plusnet",
-  "zhHant": "Plusnet",
+  "names": {
+    "en": "Plusnet"
+  },
   "owner": "bt-group",
   "category": "lifestyle",
   "type": "telecom",

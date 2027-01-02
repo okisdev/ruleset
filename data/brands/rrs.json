@@ -1,7 +1,9 @@
 {
-  "name": "RRS",
-  "zh": "日日顺",
-  "zhHant": "日日順",
+  "names": {
+    "en": "RRS",
+    "zh-Hans": "日日顺",
+    "zh-Hant": "日日順"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "家电配送",

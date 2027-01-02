@@ -1,7 +1,9 @@
 {
-  "name": "XCMG",
-  "zh": "徐工",
-  "zhHant": "徐工",
+  "names": {
+    "en": "XCMG",
+    "zh-Hans": "徐工",
+    "zh-Hant": "徐工"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "工程机械",

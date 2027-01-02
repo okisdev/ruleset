@@ -1,7 +1,7 @@
 {
-  "name": "Datadog",
-  "zh": "Datadog",
-  "zhHant": "Datadog",
+  "names": {
+    "en": "Datadog"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

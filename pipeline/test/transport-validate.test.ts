@@ -3,7 +3,7 @@ import test from 'node:test';
 import type { Line, Pattern } from '../src/transport/model.ts';
 import type { Stored } from '../src/transport/store.ts';
 import { countsOf, losses, shared, validate } from '../src/transport/validate.ts';
-import { city, knownTo, line, place } from './transport-sample.ts';
+import { called, city, knownTo, line, place } from './transport-sample.ts';
 
 const find = <T extends { id: string | number }>(entries: T[] | undefined, id: string) =>
   entries!.find((entry) => entry.id === id)!;
@@ -22,8 +22,8 @@ type Change = (network: Stored, known: ReturnType<typeof knownTo>) => void;
 const refused: [what: string, message: RegExp, change: Change][] = [
   [
     'a network with Han in its English name',
-    /^xx-city: has an English name in another script: 样本/,
-    (n) => (n.manifest.name = '样本'),
+    /^xx-city: the name under en is in English$/,
+    (n) => (n.manifest.names.en = '样本'),
   ],
   ['a timezone that does not exist', /no valid timezone/, (n) => (n.manifest.timezone = 'Asia/Nowhere')],
   ['a network in no territory', /is in no territory/, (n) => (n.manifest.regions = [])],
@@ -48,7 +48,11 @@ const refused: [what: string, message: RegExp, change: Change][] = [
     /a ticket for rocket, which is no mode/,
     (n) => n.manifest.supplement!.push('rocket' as never),
   ],
-  ['a guide without a Chinese name', /a guide that needs name, zh and zhHant/, (n) => (n.manifest.guides![0].zh = '')],
+  [
+    'a guide with a Chinese name in one script alone',
+    /a guide without valid names: zh-Hans and zh-Hant come together/,
+    (n) => delete n.manifest.guides![0].names['zh-Hans'],
+  ],
   [
     'a guide for codes nobody has',
     /a guide for codes that no place has: lost/,
@@ -57,7 +61,7 @@ const refused: [what: string, message: RegExp, change: Change][] = [
   [
     'a guide on an unsafe address',
     /no valid guide http:/,
-    (n) => (n.manifest.guides![0].address.zh = 'http://example.com/{code}'),
+    (n) => (n.manifest.guides![0].address['zh-Hans'] = 'http://example.com/{code}'),
   ],
   [
     'a live feed of an unknown source',
@@ -71,36 +75,46 @@ const refused: [what: string, message: RegExp, change: Change][] = [
     /^xx-city: park is not in the identity table$/,
     (_, known) => known.identities.delete('park'),
   ],
-  ['a place without a traditional name', /park needs name, zh and zhHant/, (n) => (station(n, 'park').zhHant = '')],
+  [
+    'a place without a traditional name',
+    /park: zh-Hans and zh-Hant come together/,
+    (n) => delete station(n, 'park').names['zh-Hant'],
+  ],
+  ['a place without an English name', /park: needs an English name/, (n) => delete station(n, 'park').names.en],
+  [
+    'a Chinese name that repeats the English one',
+    /park: leave out a Chinese name that repeats the English one/,
+    (n) => (station(n, 'park').names = called('Park', 'Park').names),
+  ],
   [
     'Han in the English name of a place',
-    /park has an English name in another script: 公园 Station/,
-    (n) => (station(n, 'park').name = '公园 Station'),
+    /park: the name under en is in English/,
+    (n) => (station(n, 'park').names.en = '公园 Station'),
   ],
   [
     'kana in the English name of a place',
-    /park has an English name in another script: パーク/,
-    (n) => (station(n, 'park').name = 'パーク'),
+    /park: the English name is in another script: パーク/,
+    (n) => (station(n, 'park').names.en = 'パーク'),
   ],
   [
     'a long vowel mark in an English name',
-    /park has an English name in another script/,
-    (n) => (station(n, 'park').name = 'Paーk'),
+    /park: the English name is in another script/,
+    (n) => (station(n, 'park').names.en = 'Paーk'),
   ],
   [
     'kana in the simplified name of a place',
-    /park has a Chinese name in another script: 公園の駅/,
-    (n) => (station(n, 'park').zh = '公園の駅'),
+    /park: the Chinese name is in another script: 公園の駅/,
+    (n) => (station(n, 'park').names['zh-Hans'] = '公園の駅'),
   ],
   [
     'kana in the traditional name of a place',
-    /park has a Chinese name in another script/,
-    (n) => (station(n, 'park').zhHant = '公園ヶ丘'),
+    /park: the Chinese name is in another script/,
+    (n) => (station(n, 'park').names['zh-Hant'] = '公園ヶ丘'),
   ],
   [
     'a local name of two lines',
-    /park has a local name that is not one line/,
-    (n) => (station(n, 'park').local = '公園\n駅'),
+    /park: the name under ja needs a tag of a language and one line of text/,
+    (n) => (station(n, 'park').names.ja = '公園\n駅'),
   ],
   ['an unknown kind of place', /park has no kind/, (n) => (station(n, 'park').kind = 'depot' as never)],
   ['an unknown status', /park has an unknown status/, (n) => (station(n, 'park').status = 'gone' as never)],
@@ -157,8 +171,8 @@ const refused: [what: string, message: RegExp, change: Change][] = [
   ['a line without an identity', /red is not in the identity table/, (_, known) => known.identities.delete('red')],
   [
     'a line with Han in its English name',
-    /red has an English name in another script/,
-    (n) => (route(n, 'red').name = '红线'),
+    /red: the name under en is in English/,
+    (n) => (route(n, 'red').names.en = '红线'),
   ],
   ['an unknown mode', /red has no mode/, (n) => (route(n, 'red').mode = 'subway' as never)],
   ['an unknown role', /green has no role/, (n) => (route(n, 'green').role = 'route' as never)],
@@ -270,10 +284,14 @@ const refused: [what: string, message: RegExp, change: Change][] = [
   ],
   [
     'a calendar with Han in its English name',
-    /the calendar 0 of regular has an English name/,
-    (n) => (book(n).calendars[0].name = '平日'),
+    /the calendar 0 of regular: the name under en is in English/,
+    (n) => (book(n).calendars[0].names!.en = '假日'),
   ],
-  ['a kind of train without names', /the kind express of regular needs name/, (n) => (book(n).trips[0][6] = 'express')],
+  [
+    'a kind of train without names',
+    /the kind express of regular: needs names/,
+    (n) => (book(n).trips[0][6] = 'express'),
+  ],
   ['times that go back', /regular has times that go back in profile 0/, (n) => (book(n).profiles[0][3] = 100)],
   ['a time that is no number', /regular has times that go back in profile 1/, (n) => (book(n).profiles[1][2] = NaN)],
   ['two trips of one name', /regular has two trips called r1/, (n) => (book(n).trips[1][0] = 'r1')],
@@ -413,14 +431,23 @@ test('a price of zero is refused, because it would read as a free ride', () => {
 
 test('a name of a pattern keeps to the scripts of its language like every other name', () => {
   const network = city();
-  calls(network, 'green.1').name = '海岸';
-  assert.match(validate(network, knownTo(network)).join('\n'), /green\.1 has an English name in another script: 海岸/);
+  calls(network, 'green.1').names!.en = '海岸站';
+  assert.match(
+    validate(network, knownTo(network)).join('\n'),
+    /green\.1: the English name is in another script: 海岸站/,
+  );
+});
+
+test('a pattern may have no more than a name in the language of the place', () => {
+  const network = city();
+  calls(network, 'green.1').names = { ja: '海岸線' };
+  assert.deepEqual(validate(network, knownTo(network)), []);
 });
 
 test('a name of a spot keeps to them as well', () => {
   const network = city();
-  network.spots![0].zh = '车辆段 ديپو';
-  assert.match(validate(network, knownTo(network)).join('\n'), /9 has a Chinese name in another script: 车辆段/);
+  network.spots![0].names['zh-Hans'] = '车辆段 ديپو';
+  assert.match(validate(network, knownTo(network)).join('\n'), /9: the Chinese name is in another script: 车辆段/);
 });
 
 test('what people keep by hand about a line is checked', () => {

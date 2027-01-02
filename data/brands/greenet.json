@@ -1,7 +1,7 @@
 {
-  "name": "Greenet",
-  "zh": "Greenet",
-  "zhHant": "Greenet",
+  "names": {
+    "en": "Greenet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "荷兰的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "csl",
-  "zh": "csl",
-  "zhHant": "csl",
+  "names": {
+    "en": "csl"
+  },
   "owner": "pccw",
   "category": "lifestyle",
   "type": "telecom",

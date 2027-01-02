@@ -1,7 +1,7 @@
 {
-  "name": "Y!mobile",
-  "zh": "Y!mobile",
-  "zhHant": "Y!mobile",
+  "names": {
+    "en": "Y!mobile"
+  },
   "owner": "softbank",
   "category": "lifestyle",
   "type": "telecom",

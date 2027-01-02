@@ -1,7 +1,7 @@
 {
-  "name": "The RealReal",
-  "zh": "The RealReal",
-  "zhHant": "The RealReal",
+  "names": {
+    "en": "The RealReal"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "二手奢侈品",

@@ -1,7 +1,7 @@
 {
-  "name": "OnePass Mobile",
-  "zh": "OnePass Mobile",
-  "zhHant": "OnePass Mobile",
+  "names": {
+    "en": "OnePass Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

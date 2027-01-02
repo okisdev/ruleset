@@ -1,7 +1,7 @@
 {
-  "name": "Otter.ai",
-  "zh": "Otter.ai",
-  "zhHant": "Otter.ai",
+  "names": {
+    "en": "Otter.ai"
+  },
   "category": "productivity",
   "type": "software",
   "about": "会议记录",

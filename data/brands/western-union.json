@@ -1,7 +1,9 @@
 {
-  "name": "Western Union",
-  "zh": "西联汇款",
-  "zhHant": "西聯匯款",
+  "names": {
+    "en": "Western Union",
+    "zh-Hans": "西联汇款",
+    "zh-Hant": "西聯匯款"
+  },
   "category": "finance",
   "type": "payment",
   "about": "跨境汇款",

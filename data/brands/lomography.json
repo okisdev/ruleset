@@ -1,7 +1,9 @@
 {
-  "name": "Lomography",
-  "zh": "乐魔",
-  "zhHant": "樂魔",
+  "names": {
+    "en": "Lomography",
+    "zh-Hans": "乐魔",
+    "zh-Hant": "樂魔"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "胶片相机",

@@ -1,7 +1,9 @@
 {
-  "name": "Garnier",
-  "zh": "卡尼尔",
-  "zhHant": "卡尼爾",
+  "names": {
+    "en": "Garnier",
+    "zh-Hans": "卡尼尔",
+    "zh-Hant": "卡尼爾"
+  },
   "owner": "loreal",
   "category": "shopping",
   "type": "health-beauty",

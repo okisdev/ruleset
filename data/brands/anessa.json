@@ -1,7 +1,9 @@
 {
-  "name": "Anessa",
-  "zh": "安热沙",
-  "zhHant": "安熱沙",
+  "names": {
+    "en": "Anessa",
+    "zh-Hans": "安热沙",
+    "zh-Hant": "安熱沙"
+  },
   "owner": "shiseido",
   "category": "shopping",
   "type": "health-beauty",

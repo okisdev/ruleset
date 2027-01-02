@@ -1,7 +1,9 @@
 {
-  "name": "Koryolink",
-  "zh": "高丽电信",
-  "zhHant": "高麗電信",
+  "names": {
+    "en": "Koryolink",
+    "zh-Hans": "高丽电信",
+    "zh-Hant": "高麗電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "朝鲜的运营商"

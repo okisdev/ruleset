@@ -1,7 +1,7 @@
 {
-  "name": "MetTel",
-  "zh": "MetTel",
-  "zhHant": "MetTel",
+  "names": {
+    "en": "MetTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

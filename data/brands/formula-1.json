@@ -1,7 +1,9 @@
 {
-  "name": "Formula 1",
-  "zh": "一级方程式赛车",
-  "zhHant": "一級方程式賽車",
+  "names": {
+    "en": "Formula 1",
+    "zh-Hans": "一级方程式赛车",
+    "zh-Hant": "一級方程式賽車"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "赛车",

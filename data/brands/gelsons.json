@@ -1,7 +1,7 @@
 {
-  "name": "Gelson's",
-  "zh": "Gelson's",
-  "zhHant": "Gelson's",
+  "names": {
+    "en": "Gelson's"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "加州的超市",

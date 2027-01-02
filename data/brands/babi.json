@@ -1,7 +1,9 @@
 {
-  "name": "Babi Mantou",
-  "zh": "巴比馒头",
-  "zhHant": "巴比饅頭",
+  "names": {
+    "en": "Babi Mantou",
+    "zh-Hans": "巴比馒头",
+    "zh-Hant": "巴比饅頭"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "包子",

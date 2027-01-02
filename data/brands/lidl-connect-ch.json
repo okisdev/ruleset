@@ -1,7 +1,9 @@
 {
-  "name": "Lidl Connect Switzerland",
-  "zh": "Lidl Connect 瑞士",
-  "zhHant": "Lidl Connect 瑞士",
+  "names": {
+    "en": "Lidl Connect Switzerland",
+    "zh-Hans": "Lidl Connect 瑞士",
+    "zh-Hant": "Lidl Connect 瑞士"
+  },
   "owner": "schwarz-group",
   "category": "lifestyle",
   "type": "telecom",

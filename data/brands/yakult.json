@@ -1,7 +1,9 @@
 {
-  "name": "Yakult",
-  "zh": "养乐多",
-  "zhHant": "養樂多",
+  "names": {
+    "en": "Yakult",
+    "zh-Hans": "养乐多",
+    "zh-Hant": "養樂多"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "乳酸菌饮料",

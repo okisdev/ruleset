@@ -1,7 +1,9 @@
 {
-  "name": "ZAP Angola",
-  "zh": "ZAP 安哥拉",
-  "zhHant": "ZAP 安哥拉",
+  "names": {
+    "en": "ZAP Angola",
+    "zh-Hans": "ZAP 安哥拉",
+    "zh-Hant": "ZAP 安哥拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "安哥拉的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Truespeed",
-  "zh": "Truespeed",
-  "zhHant": "Truespeed",
+  "names": {
+    "en": "Truespeed"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Q-Pets",
-  "zh": "Q-Pets",
-  "zhHant": "Q-Pets",
+  "names": {
+    "en": "Q-Pets"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "香港的宠物店",

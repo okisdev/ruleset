@@ -1,7 +1,9 @@
 {
-  "name": "iNet Armenia",
-  "zh": "iNet 亚美尼亚",
-  "zhHant": "iNet 亞美尼亞",
+  "names": {
+    "en": "iNet Armenia",
+    "zh-Hans": "iNet 亚美尼亚",
+    "zh-Hant": "iNet 亞美尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的宽带",

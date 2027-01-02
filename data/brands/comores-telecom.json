@@ -1,7 +1,7 @@
 {
-  "name": "Comores Telecom",
-  "zh": "Comores Telecom",
-  "zhHant": "Comores Telecom",
+  "names": {
+    "en": "Comores Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "科摩罗的运营商",

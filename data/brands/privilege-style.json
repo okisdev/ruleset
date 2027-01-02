@@ -1,7 +1,7 @@
 {
-  "name": "Privilege Style",
-  "zh": "Privilege Style",
-  "zhHant": "Privilege Style",
+  "names": {
+    "en": "Privilege Style"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的航空公司",

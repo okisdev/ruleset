@@ -1,7 +1,7 @@
 {
-  "name": "OnTrac",
-  "zh": "OnTrac",
-  "zhHant": "OnTrac",
+  "names": {
+    "en": "OnTrac"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "美国的快递",

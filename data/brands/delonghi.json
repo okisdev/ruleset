@@ -1,7 +1,9 @@
 {
-  "name": "De'Longhi",
-  "zh": "德龙",
-  "zhHant": "德龍",
+  "names": {
+    "en": "De'Longhi",
+    "zh-Hans": "德龙",
+    "zh-Hant": "德龍"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "咖啡机",

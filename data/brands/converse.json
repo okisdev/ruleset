@@ -1,7 +1,9 @@
 {
-  "name": "Converse",
-  "zh": "匡威",
-  "zhHant": "匡威",
+  "names": {
+    "en": "Converse",
+    "zh-Hans": "匡威",
+    "zh-Hant": "匡威"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "帆布鞋",

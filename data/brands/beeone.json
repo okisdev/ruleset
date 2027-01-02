@@ -1,7 +1,7 @@
 {
-  "name": "BeeOne",
-  "zh": "BeeOne",
-  "zhHant": "BeeOne",
+  "names": {
+    "en": "BeeOne"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

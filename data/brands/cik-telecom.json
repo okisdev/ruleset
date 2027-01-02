@@ -1,7 +1,7 @@
 {
-  "name": "CIK Telecom",
-  "zh": "CIK Telecom",
-  "zhHant": "CIK Telecom",
+  "names": {
+    "en": "CIK Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

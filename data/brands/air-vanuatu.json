@@ -1,7 +1,9 @@
 {
-  "name": "Air Vanuatu",
-  "zh": "瓦努阿图航空",
-  "zhHant": "瓦努阿圖航空",
+  "names": {
+    "en": "Air Vanuatu",
+    "zh-Hans": "瓦努阿图航空",
+    "zh-Hant": "瓦努阿圖航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "瓦努阿图的航空公司",

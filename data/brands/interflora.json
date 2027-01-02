@@ -1,7 +1,7 @@
 {
-  "name": "Interflora",
-  "zh": "Interflora",
-  "zhHant": "Interflora",
+  "names": {
+    "en": "Interflora"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "鲜花",

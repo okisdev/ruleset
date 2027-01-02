@@ -1,7 +1,9 @@
 {
-  "name": "Fubei",
-  "zh": "付呗",
-  "zhHant": "付唄",
+  "names": {
+    "en": "Fubei",
+    "zh-Hans": "付呗",
+    "zh-Hant": "付唄"
+  },
   "category": "finance",
   "type": "payment",
   "about": "商户收单"

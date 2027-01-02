@@ -1,7 +1,9 @@
 {
-  "name": "Saint Laurent",
-  "zh": "圣罗兰",
-  "zhHant": "聖羅蘭",
+  "names": {
+    "en": "Saint Laurent",
+    "zh-Hans": "圣罗兰",
+    "zh-Hant": "聖羅蘭"
+  },
   "owner": "kering",
   "category": "shopping",
   "type": "clothing",

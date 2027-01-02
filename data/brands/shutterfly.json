@@ -1,7 +1,7 @@
 {
-  "name": "Shutterfly",
-  "zh": "Shutterfly",
-  "zhHant": "Shutterfly",
+  "names": {
+    "en": "Shutterfly"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "照片冲印",

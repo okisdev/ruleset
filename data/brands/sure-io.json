@@ -1,7 +1,7 @@
 {
-  "name": "Sure Diego Garcia",
-  "zh": "Sure Diego Garcia",
-  "zhHant": "Sure Diego Garcia",
+  "names": {
+    "en": "Sure Diego Garcia"
+  },
   "owner": "beyon",
   "category": "lifestyle",
   "type": "telecom",

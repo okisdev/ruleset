@@ -1,7 +1,9 @@
 {
-  "name": "Eutelsat",
-  "zh": "欧洲通信卫星公司",
-  "zhHant": "歐洲通信衛星公司",
+  "names": {
+    "en": "Eutelsat",
+    "zh-Hans": "欧洲通信卫星公司",
+    "zh-Hant": "歐洲通信衛星公司"
+  },
   "owner": "eutelsat-group",
   "category": "lifestyle",
   "type": "telecom",

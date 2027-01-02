@@ -1,7 +1,7 @@
 {
-  "name": "NifMo",
-  "zh": "NifMo",
-  "zhHant": "NifMo",
+  "names": {
+    "en": "NifMo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

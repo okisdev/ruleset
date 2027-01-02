@@ -1,11 +1,11 @@
 {
-  "bokhtar": {"name":"Bokhtar","zh":"博赫塔尔","zhHant":"波赫塔爾","subdivision":"KT","position":[68.7713,37.8373],"timezone":"Asia/Dushanbe","population":310000,"wikidata":"Q648567"},
-  "dushanbe": {"name":"Dushanbe","zh":"杜尚别","zhHant":"杜尚別","subdivision":"DU","position":[68.7739,38.56],"timezone":"Asia/Dushanbe","population":1100000,"wikidata":"Q9365"},
-  "khorugh": {"name":"Khorugh","zh":"霍罗格","zhHant":"霍羅格","subdivision":"GB","position":[71.5476,37.4875],"timezone":"Asia/Dushanbe","population":30000,"wikidata":"Q467501"},
-  "khujand": {"name":"Khujand","zh":"苦盏","zhHant":"苦盞","subdivision":"SU","position":[69.6199,40.29],"timezone":"Asia/Dushanbe","population":440000,"wikidata":"Q373808"},
-  "konibodom": {"name":"Konibodom","zh":"科尼博多姆","zhHant":"科尼博多姆","subdivision":"SU","position":[70.4272,40.2922],"timezone":"Asia/Dushanbe","population":260000,"wikidata":"Q1015752"},
-  "kulob": {"name":"Kulob","zh":"库洛布","zhHant":"庫洛布","subdivision":"KT","position":[69.7757,37.9212],"timezone":"Asia/Dushanbe","population":120000,"wikidata":"Q132043"},
-  "kuybyshevskiy": {"name":"Kuybyshevskiy","zh":"古比雪夫斯基","zhHant":"古比雪夫斯基","subdivision":"KT","position":[68.689,37.9794],"timezone":"Asia/Dushanbe","population":8900,"wikidata":"Q6449099"},
-  "leninobod": {"name":"Leninobod","zh":"索格特州","zhHant":"索格特","subdivision":"SU","position":[69,39.75],"timezone":"Asia/Dushanbe","population":11000,"wikidata":"Q6522635"},
-  "uroteppa": {"name":"Uroteppa","zh":"伊斯塔拉夫尚","zhHant":"伊斯塔拉夫尚","subdivision":"SU","position":[69.0015,39.9219],"timezone":"Asia/Dushanbe","population":160000,"wikidata":"Q936510"}
+  "bokhtar": {"names":{"en":"Bokhtar","zh-Hans":"博赫塔尔","zh-Hant":"波赫塔爾"},"subdivision":"KT","position":[68.7713,37.8373],"timezone":"Asia/Dushanbe","population":310000,"wikidata":"Q648567"},
+  "dushanbe": {"names":{"en":"Dushanbe","zh-Hans":"杜尚别","zh-Hant":"杜尚別"},"subdivision":"DU","position":[68.7739,38.56],"timezone":"Asia/Dushanbe","population":1100000,"wikidata":"Q9365"},
+  "khorugh": {"names":{"en":"Khorugh","zh-Hans":"霍罗格","zh-Hant":"霍羅格"},"subdivision":"GB","position":[71.5476,37.4875],"timezone":"Asia/Dushanbe","population":30000,"wikidata":"Q467501"},
+  "khujand": {"names":{"en":"Khujand","zh-Hans":"苦盏","zh-Hant":"苦盞"},"subdivision":"SU","position":[69.6199,40.29],"timezone":"Asia/Dushanbe","population":440000,"wikidata":"Q373808"},
+  "konibodom": {"names":{"en":"Konibodom","zh-Hans":"科尼博多姆","zh-Hant":"科尼博多姆"},"subdivision":"SU","position":[70.4272,40.2922],"timezone":"Asia/Dushanbe","population":260000,"wikidata":"Q1015752"},
+  "kulob": {"names":{"en":"Kulob","zh-Hans":"库洛布","zh-Hant":"庫洛布"},"subdivision":"KT","position":[69.7757,37.9212],"timezone":"Asia/Dushanbe","population":120000,"wikidata":"Q132043"},
+  "kuybyshevskiy": {"names":{"en":"Kuybyshevskiy","zh-Hans":"古比雪夫斯基","zh-Hant":"古比雪夫斯基"},"subdivision":"KT","position":[68.689,37.9794],"timezone":"Asia/Dushanbe","population":8900,"wikidata":"Q6449099"},
+  "leninobod": {"names":{"en":"Leninobod","zh-Hans":"索格特州","zh-Hant":"索格特"},"subdivision":"SU","position":[69,39.75],"timezone":"Asia/Dushanbe","population":11000,"wikidata":"Q6522635"},
+  "uroteppa": {"names":{"en":"Uroteppa","zh-Hans":"伊斯塔拉夫尚","zh-Hant":"伊斯塔拉夫尚"},"subdivision":"SU","position":[69.0015,39.9219],"timezone":"Asia/Dushanbe","population":160000,"wikidata":"Q936510"}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "Discord",
-  "zh": "Discord",
-  "zhHant": "Discord",
+  "names": {
+    "en": "Discord"
+  },
   "category": "social",
   "type": "social",
   "about": "语音社群会员",

@@ -1,7 +1,7 @@
 {
-  "name": "MiFibra",
-  "zh": "MiFibra",
-  "zhHant": "MiFibra",
+  "names": {
+    "en": "MiFibra"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

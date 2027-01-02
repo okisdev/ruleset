@@ -1,7 +1,9 @@
 {
-  "name": "Seiyu",
-  "zh": "西友",
-  "zhHant": "西友",
+  "names": {
+    "en": "Seiyu",
+    "zh-Hans": "西友",
+    "zh-Hant": "西友"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "日本的超市",

@@ -1,7 +1,7 @@
 {
-  "name": "David Lloyd Clubs",
-  "zh": "David Lloyd Clubs",
-  "zhHant": "David Lloyd Clubs",
+  "names": {
+    "en": "David Lloyd Clubs"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "英国的健身房",

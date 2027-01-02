@@ -1,7 +1,9 @@
 {
-  "name": "China Zheshang Bank",
-  "zh": "浙商银行",
-  "zhHant": "浙商銀行",
+  "names": {
+    "en": "China Zheshang Bank",
+    "zh-Hans": "浙商银行",
+    "zh-Hant": "浙商銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

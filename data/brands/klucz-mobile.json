@@ -1,7 +1,7 @@
 {
-  "name": "Klucz Mobile",
-  "zh": "Klucz Mobile",
-  "zhHant": "Klucz Mobile",
+  "names": {
+    "en": "Klucz Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的虚拟运营商",

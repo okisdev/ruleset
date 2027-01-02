@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong International Airport",
-  "zh": "香港国际机场",
-  "zhHant": "香港國際機場",
+  "names": {
+    "en": "Hong Kong International Airport",
+    "zh-Hans": "香港国际机场",
+    "zh-Hant": "香港國際機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "机场",

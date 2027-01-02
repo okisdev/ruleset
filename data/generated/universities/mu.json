@@ -1,6 +1,6 @@
 {
-  "00mn8c655": {"name":"Open University of Mauritius","aliases":["OU"],"place":"Moka","position":[57.4992,-20.2333],"domains":["open.ac.mu"],"url":"https://open.ac.mu","established":2012,"links":4},
-  "02fgfjw51": {"name":"Mauritius Institute of Education","aliases":["MIE"],"place":"Moka","position":[57.4981,-20.2342],"domains":["portal.mie.ac.mu"],"url":"https://portal.mie.ac.mu/","established":1973,"links":0},
-  "030111688": {"name":"University of Technology, Mauritius","zh":"毛里求斯理工大学","zhHant":"毛里求斯理工大學","aliases":["UTM"],"place":"Port Louis","position":[57.4673,-20.1768],"domains":["utm.ac.mu"],"url":"https://www.utm.ac.mu/","established":2000,"links":7},
-  "05cyprz33": {"name":"University of Mauritius","zh":"毛里裘斯大学","zhHant":"毛里裘斯大學","local":"Université de Maurice","aliases":["UoM"],"place":"Moka","position":[57.497,-20.2339],"domains":["uom.ac.mu"],"url":"https://www.uom.ac.mu","established":1965,"links":16}
+  "00mn8c655": {"names":{"en":"Open University of Mauritius"},"aliases":["OU"],"place":"Moka","position":[57.4992,-20.2333],"domains":["open.ac.mu"],"url":"https://open.ac.mu","established":2012,"links":4},
+  "02fgfjw51": {"names":{"en":"Mauritius Institute of Education"},"aliases":["MIE"],"place":"Moka","position":[57.4981,-20.2342],"domains":["portal.mie.ac.mu"],"url":"https://portal.mie.ac.mu/","established":1973,"links":0},
+  "030111688": {"names":{"en":"University of Technology, Mauritius","zh-Hans":"毛里求斯理工大学","zh-Hant":"毛里求斯理工大學"},"aliases":["UTM"],"place":"Port Louis","position":[57.4673,-20.1768],"domains":["utm.ac.mu"],"url":"https://www.utm.ac.mu/","established":2000,"links":7},
+  "05cyprz33": {"names":{"en":"University of Mauritius","zh-Hans":"毛里裘斯大学","zh-Hant":"毛里裘斯大學","fr":"Université de Maurice"},"aliases":["UoM"],"place":"Moka","position":[57.497,-20.2339],"domains":["uom.ac.mu"],"url":"https://www.uom.ac.mu","established":1965,"links":16}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "PSEG",
-  "zh": "PSEG",
-  "zhHant": "PSEG",
+  "names": {
+    "en": "PSEG"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "新泽西的电力",

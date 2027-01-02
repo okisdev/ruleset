@@ -1,5 +1,5 @@
 {
-  "capitan-corbeta-ca-curbelo-international-airport": {"iata":"PDP","icao":"SULS","type":"medium","name":"Capitan Corbeta CA Curbelo International Airport","zh":"埃斯特角机场","zhHant":"埃斯特角機場","city":"uy-punta-del-este","timezone":"America/Montevideo","position":[-55.0943,-34.8551]},
-  "carrasco-general-cesareo-l-berisso-international-airport": {"iata":"MVD","icao":"SUMU","type":"large","name":"Carrasco General Cesáreo L. Berisso International Airport","zh":"卡拉斯科国际机场","zhHant":"卡拉斯科國際機場","city":"uy-montevideo","timezone":"America/Montevideo","position":[-56.0265,-34.8356]},
-  "pres-gral-oscar-d-gestido-binational-airport": {"iata":"RVY","icao":"SURV","type":"medium","name":"Pres. Gral. Óscar D. Gestido Binational Airport","zh":"里韦拉机场","zhHant":"里韋拉機場","city":"uy-rivera","timezone":"America/Montevideo","position":[-55.4762,-30.9746]}
+  "capitan-corbeta-ca-curbelo-international-airport": {"iata":"PDP","icao":"SULS","type":"medium","names":{"en":"Capitan Corbeta CA Curbelo International Airport","zh-Hans":"埃斯特角机场","zh-Hant":"埃斯特角機場"},"city":"uy-punta-del-este","timezone":"America/Montevideo","position":[-55.0943,-34.8551]},
+  "carrasco-general-cesareo-l-berisso-international-airport": {"iata":"MVD","icao":"SUMU","type":"large","names":{"en":"Carrasco General Cesáreo L. Berisso International Airport","zh-Hans":"卡拉斯科国际机场","zh-Hant":"卡拉斯科國際機場"},"city":"uy-montevideo","timezone":"America/Montevideo","position":[-56.0265,-34.8356]},
+  "pres-gral-oscar-d-gestido-binational-airport": {"iata":"RVY","icao":"SURV","type":"medium","names":{"en":"Pres. Gral. Óscar D. Gestido Binational Airport","zh-Hans":"里韦拉机场","zh-Hant":"里韋拉機場"},"city":"uy-rivera","timezone":"America/Montevideo","position":[-55.4762,-30.9746]}
 }

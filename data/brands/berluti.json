@@ -1,7 +1,9 @@
 {
-  "name": "Berluti",
-  "zh": "伯尔鲁帝",
-  "zhHant": "伯爾魯帝",
+  "names": {
+    "en": "Berluti",
+    "zh-Hans": "伯尔鲁帝",
+    "zh-Hant": "伯爾魯帝"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

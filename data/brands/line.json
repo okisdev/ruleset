@@ -1,7 +1,7 @@
 {
-  "name": "LINE",
-  "zh": "LINE",
-  "zhHant": "LINE",
+  "names": {
+    "en": "LINE"
+  },
   "category": "social",
   "type": "social",
   "domains": [

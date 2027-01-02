@@ -1,7 +1,7 @@
 {
-  "name": "TownePlace Suites",
-  "zh": "TownePlace Suites",
-  "zhHant": "TownePlace Suites",
+  "names": {
+    "en": "TownePlace Suites"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

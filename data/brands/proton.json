@@ -1,7 +1,7 @@
 {
-  "name": "Proton",
-  "zh": "Proton",
-  "zhHant": "Proton",
+  "names": {
+    "en": "Proton"
+  },
   "category": "productivity",
   "type": "software",
   "about": "加密邮箱和 VPN",

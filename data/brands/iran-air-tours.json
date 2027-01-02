@@ -1,7 +1,7 @@
 {
-  "name": "Iran Air Tours",
-  "zh": "Iran Air Tours",
-  "zhHant": "Iran Air Tours",
+  "names": {
+    "en": "Iran Air Tours"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司",

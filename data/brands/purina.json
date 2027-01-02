@@ -1,7 +1,9 @@
 {
-  "name": "Purina",
-  "zh": "普瑞纳",
-  "zhHant": "普瑞納",
+  "names": {
+    "en": "Purina",
+    "zh-Hans": "普瑞纳",
+    "zh-Hant": "普瑞納"
+  },
   "owner": "nestle",
   "category": "shopping",
   "type": "pet",

@@ -1,7 +1,9 @@
 {
-  "name": "Telkom South Africa",
-  "zh": "Telkom 南非",
-  "zhHant": "Telkom 南非",
+  "names": {
+    "en": "Telkom South Africa",
+    "zh-Hans": "Telkom 南非",
+    "zh-Hant": "Telkom 南非"
+  },
   "owner": "telkom-sa",
   "category": "lifestyle",
   "type": "telecom",

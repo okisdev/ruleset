@@ -1,7 +1,9 @@
 {
-  "name": "Telecel Ghana",
-  "zh": "Telecel 加纳",
-  "zhHant": "Telecel 加納",
+  "names": {
+    "en": "Telecel Ghana",
+    "zh-Hans": "Telecel 加纳",
+    "zh-Hant": "Telecel 加納"
+  },
   "owner": "telecel-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Bravo Telecom",
-  "zh": "Bravo Telecom",
-  "zhHant": "Bravo Telecom",
+  "names": {
+    "en": "Bravo Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

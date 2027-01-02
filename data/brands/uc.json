@@ -1,7 +1,9 @@
 {
-  "name": "UC Browser",
-  "zh": "UC 浏览器",
-  "zhHant": "UC 瀏覽器",
+  "names": {
+    "en": "UC Browser",
+    "zh-Hans": "UC 浏览器",
+    "zh-Hant": "UC 瀏覽器"
+  },
   "owner": "alibaba",
   "category": "platform",
   "type": "software",

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { line, netOf, place } from '../../pipeline/test/transport-sample.ts';
+import { called, line, netOf, place } from '../../pipeline/test/transport-sample.ts';
 import { openNetwork } from '../src/transport/data.ts';
 import { findIn } from '../src/transport/find.ts';
 import { serveNetworks } from './published.ts';
@@ -12,28 +12,27 @@ test('a code comes before a name, a name before the start of one, and a busy pla
   const net = netOf({
     entry: { counts: { services: 2 } } as never,
     places: [
-      place('inside', 0, 0, { name: 'Old Park' }),
-      place('start', 0, 0, { name: 'Park Road' }),
-      place('busy', 0, 0, { name: 'Park Lane' }),
-      place('whole', 0, 0, { name: 'Park' }),
-      place('code', 0, 0, { name: 'Elsewhere', codes: [code('PARK')] }),
-      place('former', 0, 0, { name: 'Nowhere', codes: [code('PARK', '2026-01-01')] }),
+      place('inside', 0, 0, called('Old Park')),
+      place('start', 0, 0, called('Park Road')),
+      place('busy', 0, 0, called('Park Lane')),
+      place('whole', 0, 0, called('Park')),
+      place('code', 0, 0, { ...called('Elsewhere'), codes: [code('PARK')] }),
+      place('former', 0, 0, { ...called('Nowhere'), codes: [code('PARK', '2026-01-01')] }),
       place('other', 0, 0, {
-        name: 'Somewhere',
-        local: '公園',
+        names: { en: 'Somewhere', ja: '公園' },
         reading: 'こうえん',
         road: 'Parkway',
         aliases: ['Green'],
       }),
-      place('door', 0, 0, { name: 'Park', kind: 'entrance' }),
-      place('platform', 0, 0, { name: 'Park', kind: 'platform' }),
+      place('door', 0, 0, { ...called('Park'), kind: 'entrance' }),
+      place('platform', 0, 0, { ...called('Park'), kind: 'platform' }),
     ],
-    lines: [line('a', { name: 'Park Line', sign: 'P' }), line('b', { codes: [code('PARK')] })],
+    lines: [line('a', { ...called('Park Line'), sign: 'P' }), line('b', { codes: [code('PARK')] })],
     patterns: [
       { id: 'a.1', lines: ['a'], calls: ['busy', 'whole'] },
       { id: 'b.1', lines: ['b'], calls: ['busy', 'whole'] },
     ],
-    operators: [{ id: 'parks', name: 'Park Trains', zh: '公园铁路', zhHant: '公園鐵路' }],
+    operators: [{ id: 'parks', ...called('Park Trains', '公园铁路', '公園鐵路') }],
   });
   const found = findIn(net, ' PÀRK ', 9);
   assert.deepEqual(ids(found.places), ['code', 'whole', 'busy', 'start', 'other', 'inside']);

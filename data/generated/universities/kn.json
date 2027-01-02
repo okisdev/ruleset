@@ -1,5 +1,5 @@
 {
-  "00e4zxr41": {"name":"Ross University School of Veterinary Medicine","aliases":["RUSVM"],"place":"Basseterre","position":[-62.7592,17.2947],"domains":["rossu.edu"],"url":"https://www.rossu.edu/veterinary-school/","established":1982,"links":2},
-  "01p6z3b24": {"name":"University of Medicine and Health Sciences","aliases":["UMHS"],"place":"Basseterre","position":[-62.7521,17.2945],"domains":["umhs-sk.org"],"url":"https://www.umhs-sk.org/","established":2007,"links":2},
-  "02ma9y414": {"name":"Medical University of the Americas","zh":"美洲医科大学","zhHant":"美洲醫科大學","aliases":["MUA"],"place":"Charlestown","position":[-62.5608,17.1936],"domains":["mua.edu"],"url":"https://www.mua.edu/","established":1998,"links":3}
+  "00e4zxr41": {"names":{"en":"Ross University School of Veterinary Medicine"},"aliases":["RUSVM"],"place":"Basseterre","position":[-62.7592,17.2947],"domains":["rossu.edu"],"url":"https://www.rossu.edu/veterinary-school/","established":1982,"links":2},
+  "01p6z3b24": {"names":{"en":"University of Medicine and Health Sciences"},"aliases":["UMHS"],"place":"Basseterre","position":[-62.7521,17.2945],"domains":["umhs-sk.org"],"url":"https://www.umhs-sk.org/","established":2007,"links":2},
+  "02ma9y414": {"names":{"en":"Medical University of the Americas","zh-Hans":"美洲医科大学","zh-Hant":"美洲醫科大學"},"aliases":["MUA"],"place":"Charlestown","position":[-62.5608,17.1936],"domains":["mua.edu"],"url":"https://www.mua.edu/","established":1998,"links":3}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "TTCL",
-  "zh": "TTCL",
-  "zhHant": "TTCL",
+  "names": {
+    "en": "TTCL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "坦桑尼亚的运营商",

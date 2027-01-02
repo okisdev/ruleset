@@ -1,7 +1,7 @@
 {
-  "name": "EVgo",
-  "zh": "EVgo",
-  "zhHant": "EVgo",
+  "names": {
+    "en": "EVgo"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "美国的电动车快充",

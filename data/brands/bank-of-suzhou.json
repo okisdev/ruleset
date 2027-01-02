@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Suzhou",
-  "zh": "苏州银行",
-  "zhHant": "蘇州銀行",
+  "names": {
+    "en": "Bank of Suzhou",
+    "zh-Hans": "苏州银行",
+    "zh-Hant": "蘇州銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

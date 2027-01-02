@@ -1,7 +1,7 @@
 {
-  "name": "Neon",
-  "zh": "Neon",
-  "zhHant": "Neon",
+  "names": {
+    "en": "Neon"
+  },
   "category": "cloud",
   "type": "software",
   "domains": [

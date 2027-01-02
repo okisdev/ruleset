@@ -1,7 +1,9 @@
 {
-  "name": "So-Young",
-  "zh": "新氧",
-  "zhHant": "新氧",
+  "names": {
+    "en": "So-Young",
+    "zh-Hans": "新氧",
+    "zh-Hant": "新氧"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "医美平台",

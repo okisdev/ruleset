@@ -1,7 +1,7 @@
 {
-  "name": "Progresif",
-  "zh": "Progresif",
-  "zhHant": "Progresif",
+  "names": {
+    "en": "Progresif"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "文莱的虚拟运营商",

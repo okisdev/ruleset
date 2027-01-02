@@ -1,7 +1,7 @@
 {
-  "name": "Cheetahnet",
-  "zh": "Cheetahnet",
-  "zhHant": "Cheetahnet",
+  "names": {
+    "en": "Cheetahnet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌干达的宽带",

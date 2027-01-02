@@ -1,7 +1,9 @@
 {
-  "name": "Budweiser",
-  "zh": "百威",
-  "zhHant": "百威",
+  "names": {
+    "en": "Budweiser",
+    "zh-Hans": "百威",
+    "zh-Hant": "百威"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "啤酒",

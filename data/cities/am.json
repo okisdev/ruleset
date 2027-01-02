@@ -1,10 +1,10 @@
 {
-  "artashat": {"name":"Artashat","zh":"阿尔塔沙特","zhHant":"阿爾塔沙特","subdivision":"AR","position":[44.5506,39.9539],"timezone":"Asia/Yerevan","population":21000,"wikidata":"Q39560"},
-  "ashtarak": {"name":"Ashtarak","zh":"阿什塔拉克","zhHant":"阿什塔拉克","subdivision":"AG","position":[44.3592,40.3017],"timezone":"Asia/Yerevan","population":19000,"wikidata":"Q39510"},
-  "gavarr": {"name":"Gavarr","zh":"加瓦尔","zhHant":"加瓦爾","subdivision":"GR","position":[45.1267,40.3589],"timezone":"Asia/Yerevan","population":22000,"wikidata":"Q39565"},
-  "gyumri": {"name":"Gyumri","zh":"久姆里","zhHant":"久姆里","subdivision":"SH","position":[43.8475,40.7894],"timezone":"Asia/Yerevan","population":150000,"wikidata":"Q199500"},
-  "ijevan": {"name":"Ijevan","zh":"伊杰万","zhHant":"伊傑萬","subdivision":"TV","position":[45.1492,40.8756],"timezone":"Asia/Yerevan","population":15000,"wikidata":"Q62367"},
-  "vanadzor": {"name":"Vanadzor","zh":"瓦纳佐尔","zhHant":"瓦納佐爾","subdivision":"LO","position":[44.4883,40.8128],"timezone":"Asia/Yerevan","population":100000,"wikidata":"Q62337"},
-  "yeghegnadzor": {"name":"Yeghegnadzor","zh":"叶海格纳佐尔","zhHant":"葉海格納佐爾","subdivision":"VD","position":[45.3333,39.7611],"timezone":"Asia/Yerevan","population":8200,"wikidata":"Q39538"},
-  "yerevan": {"name":"Yerevan","zh":"埃里温","zhHant":"葉里温","subdivision":"ER","position":[44.5116,40.1831],"timezone":"Asia/Yerevan","population":1100000,"wikidata":"Q1953"}
+  "artashat": {"names":{"en":"Artashat","zh-Hans":"阿尔塔沙特","zh-Hant":"阿爾塔沙特"},"subdivision":"AR","position":[44.5506,39.9539],"timezone":"Asia/Yerevan","population":21000,"wikidata":"Q39560"},
+  "ashtarak": {"names":{"en":"Ashtarak","zh-Hans":"阿什塔拉克","zh-Hant":"阿什塔拉克"},"subdivision":"AG","position":[44.3592,40.3017],"timezone":"Asia/Yerevan","population":19000,"wikidata":"Q39510"},
+  "gavarr": {"names":{"en":"Gavarr","zh-Hans":"加瓦尔","zh-Hant":"加瓦爾"},"subdivision":"GR","position":[45.1267,40.3589],"timezone":"Asia/Yerevan","population":22000,"wikidata":"Q39565"},
+  "gyumri": {"names":{"en":"Gyumri","zh-Hans":"久姆里","zh-Hant":"久姆里"},"subdivision":"SH","position":[43.8475,40.7894],"timezone":"Asia/Yerevan","population":150000,"wikidata":"Q199500"},
+  "ijevan": {"names":{"en":"Ijevan","zh-Hans":"伊杰万","zh-Hant":"伊傑萬"},"subdivision":"TV","position":[45.1492,40.8756],"timezone":"Asia/Yerevan","population":15000,"wikidata":"Q62367"},
+  "vanadzor": {"names":{"en":"Vanadzor","zh-Hans":"瓦纳佐尔","zh-Hant":"瓦納佐爾"},"subdivision":"LO","position":[44.4883,40.8128],"timezone":"Asia/Yerevan","population":100000,"wikidata":"Q62337"},
+  "yeghegnadzor": {"names":{"en":"Yeghegnadzor","zh-Hans":"叶海格纳佐尔","zh-Hant":"葉海格納佐爾"},"subdivision":"VD","position":[45.3333,39.7611],"timezone":"Asia/Yerevan","population":8200,"wikidata":"Q39538"},
+  "yerevan": {"names":{"en":"Yerevan","zh-Hans":"埃里温","zh-Hant":"葉里温"},"subdivision":"ER","position":[44.5116,40.1831],"timezone":"Asia/Yerevan","population":1100000,"wikidata":"Q1953"}
 }

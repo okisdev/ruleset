@@ -1,7 +1,7 @@
 {
-  "name": "Firstlink Communications",
-  "zh": "Firstlink Communications",
-  "zhHant": "Firstlink Communications",
+  "names": {
+    "en": "Firstlink Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼泊尔的宽带",

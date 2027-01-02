@@ -1,7 +1,7 @@
 {
-  "name": "Empire Fiber Internet",
-  "zh": "Empire Fiber Internet",
-  "zhHant": "Empire Fiber Internet",
+  "names": {
+    "en": "Empire Fiber Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

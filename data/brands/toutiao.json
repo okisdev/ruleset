@@ -1,7 +1,9 @@
 {
-  "name": "Toutiao",
-  "zh": "今日头条",
-  "zhHant": "今日頭條",
+  "names": {
+    "en": "Toutiao",
+    "zh-Hans": "今日头条",
+    "zh-Hant": "今日頭條"
+  },
   "owner": "bytedance",
   "category": "news",
   "type": "news",

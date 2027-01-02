@@ -1,7 +1,9 @@
 {
-  "name": "Steigenberger",
-  "zh": "施柏阁酒店",
-  "zhHant": "施柏閣酒店",
+  "names": {
+    "en": "Steigenberger",
+    "zh-Hans": "施柏阁酒店",
+    "zh-Hant": "施柏閣酒店"
+  },
   "owner": "huazhu",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "Ableton",
-  "zh": "Ableton",
-  "zhHant": "Ableton",
+  "names": {
+    "en": "Ableton"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "音乐制作软件",

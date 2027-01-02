@@ -1,7 +1,9 @@
 {
-  "name": "FPL",
-  "zh": "佛罗里达电力",
-  "zhHant": "佛羅里達電力",
+  "names": {
+    "en": "FPL",
+    "zh-Hans": "佛罗里达电力",
+    "zh-Hant": "佛羅里達電力"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "佛州的电力",

@@ -1,8 +1,8 @@
 {
-  "ashgabat-international-airport": {"iata":"ASB","icao":"UTAA","type":"large","name":"Ashgabat International Airport","zh":"阿什哈巴德国际机场","zhHant":"阿什哈巴德國際機場","city":"tm-ashgabat","timezone":"Asia/Ashgabat","position":[58.361,37.9868]},
-  "balkanabat-international-airport": {"iata":"BKN","icao":"UTAN","type":"medium","name":"Balkanabat International Airport","zh":"巴尔坎纳巴德机场","zhHant":"巴爾坎納巴德機場","city":"tm-balkanabat","timezone":"Asia/Ashgabat","position":[54.206,39.6811]},
-  "dashoguz-international-airport": {"iata":"TAZ","icao":"UTAT","type":"large","name":"Dashoguz International Airport","zh":"达沙古兹机场","zhHant":"達沙古茲機場","city":"tm-dasoguz","timezone":"Asia/Ashgabat","position":[59.8361,41.7599]},
-  "mary-international-airport": {"iata":"MYP","icao":"UTAM","type":"medium","name":"Mary International Airport","zh":"马雷国际机场","zhHant":"馬雷國際機場","city":"tm-mary","timezone":"Asia/Ashgabat","position":[61.8957,37.6235]},
-  "turkmenabat-international-airport": {"iata":"CRZ","icao":"UTAV","type":"large","name":"Türkmenabat International Airport","zh":"土库曼纳巴德机场","zhHant":"土庫曼納巴德機場","city":"tm-turkmenabat","timezone":"Asia/Ashgabat","position":[63.564,38.9307]},
-  "turkmenbasy-international-airport": {"iata":"KRW","icao":"UTAK","type":"medium","name":"Turkmenbaşy International Airport","zh":"土库曼巴希机场","zhHant":"土庫曼巴希機場","city":"tm-turkmenbasy","timezone":"Asia/Ashgabat","position":[53.0051,40.0628]}
+  "ashgabat-international-airport": {"iata":"ASB","icao":"UTAA","type":"large","names":{"en":"Ashgabat International Airport","zh-Hans":"阿什哈巴德国际机场","zh-Hant":"阿什哈巴德國際機場"},"city":"tm-ashgabat","timezone":"Asia/Ashgabat","position":[58.361,37.9868]},
+  "balkanabat-international-airport": {"iata":"BKN","icao":"UTAN","type":"medium","names":{"en":"Balkanabat International Airport","zh-Hans":"巴尔坎纳巴德机场","zh-Hant":"巴爾坎納巴德機場"},"city":"tm-balkanabat","timezone":"Asia/Ashgabat","position":[54.206,39.6811]},
+  "dashoguz-international-airport": {"iata":"TAZ","icao":"UTAT","type":"large","names":{"en":"Dashoguz International Airport","zh-Hans":"达沙古兹机场","zh-Hant":"達沙古茲機場"},"city":"tm-dasoguz","timezone":"Asia/Ashgabat","position":[59.8361,41.7599]},
+  "mary-international-airport": {"iata":"MYP","icao":"UTAM","type":"medium","names":{"en":"Mary International Airport","zh-Hans":"马雷国际机场","zh-Hant":"馬雷國際機場"},"city":"tm-mary","timezone":"Asia/Ashgabat","position":[61.8957,37.6235]},
+  "turkmenabat-international-airport": {"iata":"CRZ","icao":"UTAV","type":"large","names":{"en":"Türkmenabat International Airport","zh-Hans":"土库曼纳巴德机场","zh-Hant":"土庫曼納巴德機場"},"city":"tm-turkmenabat","timezone":"Asia/Ashgabat","position":[63.564,38.9307]},
+  "turkmenbasy-international-airport": {"iata":"KRW","icao":"UTAK","type":"medium","names":{"en":"Turkmenbaşy International Airport","zh-Hans":"土库曼巴希机场","zh-Hant":"土庫曼巴希機場"},"city":"tm-turkmenbasy","timezone":"Asia/Ashgabat","position":[53.0051,40.0628]}
 }

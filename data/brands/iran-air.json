@@ -1,7 +1,9 @@
 {
-  "name": "Iran Air",
-  "zh": "伊朗航空",
-  "zhHant": "伊朗航空",
+  "names": {
+    "en": "Iran Air",
+    "zh-Hans": "伊朗航空",
+    "zh-Hant": "伊朗航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司"

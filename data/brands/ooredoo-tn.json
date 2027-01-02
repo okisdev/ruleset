@@ -1,7 +1,9 @@
 {
-  "name": "Ooredoo Tunisia",
-  "zh": "Ooredoo 突尼斯",
-  "zhHant": "Ooredoo 突尼西亞",
+  "names": {
+    "en": "Ooredoo Tunisia",
+    "zh-Hans": "Ooredoo 突尼斯",
+    "zh-Hant": "Ooredoo 突尼西亞"
+  },
   "owner": "ooredoo-group",
   "category": "lifestyle",
   "type": "telecom",

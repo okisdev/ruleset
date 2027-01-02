@@ -1,7 +1,7 @@
 {
-  "name": "TelAlaska",
-  "zh": "TelAlaska",
-  "zhHant": "TelAlaska",
+  "names": {
+    "en": "TelAlaska"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

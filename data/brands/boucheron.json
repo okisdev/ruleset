@@ -1,7 +1,9 @@
 {
-  "name": "Boucheron",
-  "zh": "宝诗龙",
-  "zhHant": "寶詩龍",
+  "names": {
+    "en": "Boucheron",
+    "zh-Hans": "宝诗龙",
+    "zh-Hant": "寶詩龍"
+  },
   "owner": "kering",
   "category": "shopping",
   "type": "jewelry",

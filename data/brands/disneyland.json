@@ -1,7 +1,9 @@
 {
-  "name": "Disneyland Resort",
-  "zh": "加州迪士尼乐园度假区",
-  "zhHant": "加州迪士尼樂園度假區",
+  "names": {
+    "en": "Disneyland Resort",
+    "zh-Hans": "加州迪士尼乐园度假区",
+    "zh-Hant": "加州迪士尼樂園度假區"
+  },
   "owner": "disney",
   "category": "lifestyle",
   "type": "attraction",

@@ -1,7 +1,9 @@
 {
-  "name": "CAR Inc.",
-  "zh": "神州租车",
-  "zhHant": "神州租車",
+  "names": {
+    "en": "CAR Inc.",
+    "zh-Hans": "神州租车",
+    "zh-Hant": "神州租車"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "自驾租车",

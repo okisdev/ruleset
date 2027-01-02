@@ -1,7 +1,9 @@
 {
-  "name": "Smithsonian",
-  "zh": "史密森尼学会",
-  "zhHant": "史密森尼學會",
+  "names": {
+    "en": "Smithsonian",
+    "zh-Hans": "史密森尼学会",
+    "zh-Hant": "史密森尼學會"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "华盛顿的博物馆",

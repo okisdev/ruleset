@@ -1,7 +1,9 @@
 {
-  "name": "Royal Park Hotel",
-  "zh": "帝都酒店",
-  "zhHant": "帝都酒店",
+  "names": {
+    "en": "Royal Park Hotel",
+    "zh-Hans": "帝都酒店",
+    "zh-Hant": "帝都酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "沙田的酒店",

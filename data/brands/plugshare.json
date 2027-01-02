@@ -1,7 +1,7 @@
 {
-  "name": "PlugShare",
-  "zh": "PlugShare",
-  "zhHant": "PlugShare",
+  "names": {
+    "en": "PlugShare"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "充电站地图",

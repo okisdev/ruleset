@@ -1,7 +1,7 @@
 {
-  "name": "NVIDIA NIM",
-  "zh": "NVIDIA NIM",
-  "zhHant": "NVIDIA NIM",
+  "names": {
+    "en": "NVIDIA NIM"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

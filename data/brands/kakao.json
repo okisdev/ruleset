@@ -1,7 +1,7 @@
 {
-  "name": "KakaoTalk",
-  "zh": "KakaoTalk",
-  "zhHant": "KakaoTalk",
+  "names": {
+    "en": "KakaoTalk"
+  },
   "owner": "kakao",
   "category": "social",
   "type": "social",

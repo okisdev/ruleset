@@ -1,7 +1,9 @@
 {
-  "name": "Canada Post",
-  "zh": "加拿大邮政",
-  "zhHant": "加拿大郵政",
+  "names": {
+    "en": "Canada Post",
+    "zh-Hans": "加拿大邮政",
+    "zh-Hant": "加拿大郵政"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "加拿大的邮政",

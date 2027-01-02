@@ -1,7 +1,9 @@
 {
-  "name": "Ise Railway",
-  "zh": "伊势铁道",
-  "zhHant": "伊勢鐵道",
+  "names": {
+    "en": "Ise Railway",
+    "zh-Hans": "伊势铁道",
+    "zh-Hant": "伊勢鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

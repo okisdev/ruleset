@@ -1,7 +1,9 @@
 {
-  "name": "Xigua Video",
-  "zh": "西瓜视频",
-  "zhHant": "西瓜視頻",
+  "names": {
+    "en": "Xigua Video",
+    "zh-Hans": "西瓜视频",
+    "zh-Hant": "西瓜視頻"
+  },
   "owner": "bytedance",
   "category": "video",
   "type": "streaming",

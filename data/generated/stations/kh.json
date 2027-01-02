@@ -1,7 +1,7 @@
 {
-  "q7374763": {"type":"railway","name":"Phnom Penh railway station","zh":"金边站","zhHant":"金邊站","local":"ស្ថានីយ៍រថភ្លើងភ្នំពេញ","position":[104.9167,11.5725],"links":12},
-  "q56232057": {"type":"railway","name":"Poipet railway station","zh":"波别站","zhHant":"波別站","local":"ស្ថានីយ៍រថភ្លើងប៉ោយប៉ែត","position":[102.5561,13.6573],"links":6},
-  "q56232058": {"type":"railway","name":"Serei Saophoan railway station","position":[102.9732,13.5801],"links":1},
-  "q131821398": {"type":"railway","name":"Kampot railway station","position":[104.1891,10.627],"links":1},
-  "q131918766": {"type":"railway","name":"Sihanoukville railway station","zh":"西哈努克站","zhHant":"西哈努克站","local":"ស្ថានីយ៍រថភ្លើងព្រះសីហនុ","position":[103.5154,10.6437],"links":4}
+  "q7374763": {"type":"railway","names":{"en":"Phnom Penh railway station","zh-Hans":"金边站","zh-Hant":"金邊站","km":"ស្ថានីយ៍រថភ្លើងភ្នំពេញ"},"position":[104.9167,11.5725],"links":12},
+  "q56232057": {"type":"railway","names":{"en":"Poipet railway station","zh-Hans":"波别站","zh-Hant":"波別站","km":"ស្ថានីយ៍រថភ្លើងប៉ោយប៉ែត"},"position":[102.5561,13.6573],"links":6},
+  "q56232058": {"type":"railway","names":{"en":"Serei Saophoan railway station"},"position":[102.9732,13.5801],"links":1},
+  "q131821398": {"type":"railway","names":{"en":"Kampot railway station"},"position":[104.1891,10.627],"links":1},
+  "q131918766": {"type":"railway","names":{"en":"Sihanoukville railway station","zh-Hans":"西哈努克站","zh-Hant":"西哈努克站","km":"ស្ថានីយ៍រថភ្លើងព្រះសីហនុ"},"position":[103.5154,10.6437],"links":4}
 }

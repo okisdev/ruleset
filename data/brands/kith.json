@@ -1,7 +1,7 @@
 {
-  "name": "Kith",
-  "zh": "Kith",
-  "zhHant": "Kith",
+  "names": {
+    "en": "Kith"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "潮流服装",

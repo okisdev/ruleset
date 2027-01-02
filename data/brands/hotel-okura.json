@@ -1,7 +1,9 @@
 {
-  "name": "Hotel Okura",
-  "zh": "大仓酒店",
-  "zhHant": "大倉酒店",
+  "names": {
+    "en": "Hotel Okura",
+    "zh-Hans": "大仓酒店",
+    "zh-Hant": "大倉酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "日本的酒店",

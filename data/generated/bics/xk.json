@@ -1,12 +1,12 @@
 {
-  "BPBXXKPR": {"name":"Banka Për Biznes SH.A.","lei":"529900TEE93ULQTYVX28"},
-  "CBRKXKPR": {"name":"CENTRAL BANK OF THE REPUBLIC OF KOSOVO","lei":"549300AWR7IRCHK46J98"},
-  "EKOMXKPR": {"name":"Banka Ekonomike SH.A.","lei":"52990028CUMXE8UW4875"},
-  "MBKOXKPR": {"name":"ProCredit Bank SH.A.","lei":"5299005769HMQTYGDN91"},
-  "NCBAXKPR": {"name":"Banka Kombëtare Tregtare Kosovë SH.A.","lei":"254900GWHNU4K0SCU751"},
-  "NLPRXKPR": {"name":"\" NLB Banka \" SH.A.","lei":"485100004FEO5ULFDP03"},
-  "PHHAXKPR": {"name":"PriBank Sh.A.","lei":"894500D5XCHAXZ7JHW71"},
-  "RBKOXKPR": {"name":"Raiffeisen Bank Kosovo J.S.C. SH.A.","lei":"529900JNC22YEO7Z1Y98"},
-  "TCZBXKPR": {"name":"TÜRKIYE CUMHURIYETI ZIRAAT BANKASI ANONIM ŞIRKETI","lei":"213800K5KTZFSUS8MR51"},
-  "TEBKXKPR": {"name":"TEB SH A","lei":"789000H0R8QZTDJU1T75"}
+  "BPBXXKPR": {"names":{"en":"Banka Për Biznes SH.A."},"lei":"529900TEE93ULQTYVX28"},
+  "CBRKXKPR": {"names":{"en":"CENTRAL BANK OF THE REPUBLIC OF KOSOVO"},"lei":"549300AWR7IRCHK46J98"},
+  "EKOMXKPR": {"names":{"en":"Banka Ekonomike SH.A."},"lei":"52990028CUMXE8UW4875"},
+  "MBKOXKPR": {"names":{"en":"ProCredit Bank SH.A."},"lei":"5299005769HMQTYGDN91"},
+  "NCBAXKPR": {"names":{"en":"Banka Kombëtare Tregtare Kosovë SH.A."},"lei":"254900GWHNU4K0SCU751"},
+  "NLPRXKPR": {"names":{"en":"\" NLB Banka \" SH.A."},"lei":"485100004FEO5ULFDP03"},
+  "PHHAXKPR": {"names":{"en":"PriBank Sh.A."},"lei":"894500D5XCHAXZ7JHW71"},
+  "RBKOXKPR": {"names":{"en":"Raiffeisen Bank Kosovo J.S.C. SH.A."},"lei":"529900JNC22YEO7Z1Y98"},
+  "TCZBXKPR": {"names":{"en":"TÜRKIYE CUMHURIYETI ZIRAAT BANKASI ANONIM ŞIRKETI"},"lei":"213800K5KTZFSUS8MR51"},
+  "TEBKXKPR": {"names":{"en":"TEB SH A"},"lei":"789000H0R8QZTDJU1T75"}
 }

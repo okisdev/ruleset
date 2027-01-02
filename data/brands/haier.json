@@ -1,7 +1,9 @@
 {
-  "name": "Haier",
-  "zh": "海尔",
-  "zhHant": "海爾",
+  "names": {
+    "en": "Haier",
+    "zh-Hans": "海尔",
+    "zh-Hant": "海爾"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家电",

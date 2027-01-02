@@ -1,7 +1,7 @@
 {
-  "name": "du",
-  "zh": "du",
-  "zhHant": "du",
+  "names": {
+    "en": "du"
+  },
   "owner": "eitc",
   "category": "lifestyle",
   "type": "telecom",

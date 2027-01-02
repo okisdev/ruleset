@@ -1,7 +1,9 @@
 {
-  "name": "Ping An Bank",
-  "zh": "平安银行",
-  "zhHant": "平安銀行",
+  "names": {
+    "en": "Ping An Bank",
+    "zh-Hans": "平安银行",
+    "zh-Hant": "平安銀行"
+  },
   "owner": "ping-an",
   "category": "finance",
   "type": "bank",

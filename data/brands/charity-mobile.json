@@ -1,7 +1,7 @@
 {
-  "name": "Charity Mobile",
-  "zh": "Charity Mobile",
-  "zhHant": "Charity Mobile",
+  "names": {
+    "en": "Charity Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

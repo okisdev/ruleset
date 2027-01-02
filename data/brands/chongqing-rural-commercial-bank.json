@@ -1,7 +1,9 @@
 {
-  "name": "Chongqing Rural Commercial Bank",
-  "zh": "重庆农商银行",
-  "zhHant": "重慶農商銀行",
+  "names": {
+    "en": "Chongqing Rural Commercial Bank",
+    "zh-Hans": "重庆农商银行",
+    "zh-Hant": "重慶農商銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

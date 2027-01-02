@@ -1,7 +1,7 @@
 {
-  "name": "RACSA",
-  "zh": "RACSA",
-  "zhHant": "RACSA",
+  "names": {
+    "en": "RACSA"
+  },
   "owner": "grupo-ice",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Hotto Motto",
-  "zh": "Hotto Motto",
-  "zhHant": "Hotto Motto",
+  "names": {
+    "en": "Hotto Motto"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "日本的便当",

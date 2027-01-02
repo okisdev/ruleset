@@ -1,7 +1,9 @@
 {
-  "name": "Ryanair",
-  "zh": "瑞安航空",
-  "zhHant": "瑞安航空",
+  "names": {
+    "en": "Ryanair",
+    "zh-Hans": "瑞安航空",
+    "zh-Hant": "瑞安航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

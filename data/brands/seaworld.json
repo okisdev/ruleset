@@ -1,7 +1,9 @@
 {
-  "name": "SeaWorld",
-  "zh": "海洋世界",
-  "zhHant": "海洋世界",
+  "names": {
+    "en": "SeaWorld",
+    "zh-Hans": "海洋世界",
+    "zh-Hant": "海洋世界"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "美国的主题乐园",

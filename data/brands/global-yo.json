@@ -1,7 +1,7 @@
 {
-  "name": "Global YO",
-  "zh": "Global YO",
-  "zhHant": "Global YO",
+  "names": {
+    "en": "Global YO"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

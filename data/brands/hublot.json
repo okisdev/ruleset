@@ -1,7 +1,9 @@
 {
-  "name": "Hublot",
-  "zh": "宇舶",
-  "zhHant": "宇舶",
+  "names": {
+    "en": "Hublot",
+    "zh-Hans": "宇舶",
+    "zh-Hant": "宇舶"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "jewelry",

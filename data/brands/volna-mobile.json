@@ -1,7 +1,7 @@
 {
-  "name": "Volna Mobile",
-  "zh": "Volna Mobile",
-  "zhHant": "Volna Mobile",
+  "names": {
+    "en": "Volna Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Astram Line",
-  "zh": "广岛高速交通",
-  "zhHant": "廣島高速交通",
+  "names": {
+    "en": "Astram Line",
+    "zh-Hans": "广岛高速交通",
+    "zh-Hant": "廣島高速交通"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的新交通",

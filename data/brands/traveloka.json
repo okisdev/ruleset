@@ -1,7 +1,7 @@
 {
-  "name": "Traveloka",
-  "zh": "Traveloka",
-  "zhHant": "Traveloka",
+  "names": {
+    "en": "Traveloka"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "东南亚的机酒预订",

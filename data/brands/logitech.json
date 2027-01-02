@@ -1,7 +1,9 @@
 {
-  "name": "Logitech",
-  "zh": "罗技",
-  "zhHant": "羅技",
+  "names": {
+    "en": "Logitech",
+    "zh-Hans": "罗技",
+    "zh-Hant": "羅技"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "键鼠和外设",

@@ -1,7 +1,7 @@
 {
-  "name": "Twin Jet",
-  "zh": "Twin Jet",
-  "zhHant": "Twin Jet",
+  "names": {
+    "en": "Twin Jet"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "法国的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "OYO",
-  "zh": "OYO 酒店",
-  "zhHant": "OYO 酒店",
+  "names": {
+    "en": "OYO",
+    "zh-Hans": "OYO 酒店",
+    "zh-Hant": "OYO 酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "经济酒店",

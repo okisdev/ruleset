@@ -1,7 +1,9 @@
 {
-  "name": "Trenitalia",
-  "zh": "意大利国铁",
-  "zhHant": "意大利國鐵",
+  "names": {
+    "en": "Trenitalia",
+    "zh-Hans": "意大利国铁",
+    "zh-Hant": "意大利國鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "意大利的铁路",

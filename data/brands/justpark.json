@@ -1,7 +1,7 @@
 {
-  "name": "JustPark",
-  "zh": "JustPark",
-  "zhHant": "JustPark",
+  "names": {
+    "en": "JustPark"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "英国的停车",

@@ -1,7 +1,7 @@
 {
-  "name": "Gigafy",
-  "zh": "Gigafy",
-  "zhHant": "Gigafy",
+  "names": {
+    "en": "Gigafy"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的宽带",

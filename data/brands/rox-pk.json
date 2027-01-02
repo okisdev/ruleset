@@ -1,7 +1,9 @@
 {
-  "name": "ROX Pakistan",
-  "zh": "ROX 巴基斯坦",
-  "zhHant": "ROX 巴基斯坦",
+  "names": {
+    "en": "ROX Pakistan",
+    "zh-Hans": "ROX 巴基斯坦",
+    "zh-Hant": "ROX 巴基斯坦"
+  },
   "owner": "veon",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Tom's World",
-  "zh": "汤姆熊",
-  "zhHant": "湯姆熊",
+  "names": {
+    "en": "Tom's World",
+    "zh-Hans": "汤姆熊",
+    "zh-Hant": "湯姆熊"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "街机",

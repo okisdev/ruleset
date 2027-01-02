@@ -1,7 +1,9 @@
 {
-  "name": "FreedomPop US",
-  "zh": "FreedomPop 美国",
-  "zhHant": "FreedomPop 美國",
+  "names": {
+    "en": "FreedomPop US",
+    "zh-Hans": "FreedomPop 美国",
+    "zh-Hant": "FreedomPop 美國"
+  },
   "owner": "red-pocket",
   "category": "lifestyle",
   "type": "telecom",

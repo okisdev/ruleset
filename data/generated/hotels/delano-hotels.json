@@ -1,6 +1,6 @@
 {
-  "b8r1": {"region":"fr","name":"Maison Delano Paris","city":"Paris","address":"4 Rue d'Anjou, 75008 PARIS","phone":"+33 1 83 96 88 88","url":"https://all.accor.com/hotel/B8R1/index.en.shtml","position":[2.3207,48.8695]},
-  "c246": {"region":"us","name":"Delano Miami Beach","city":"Miami Beach","address":"1685 Collins Ave, 33139 MIAMI BEACH","phone":"+1 305-359-7409","url":"https://all.accor.com/hotel/C246/index.en.shtml","position":[-80.1294,25.7921]},
-  "c282": {"region":"ae","name":"Delano Dubai","city":"Dubai","address":"Bluewaters Dubai, 120253 DUBAI","phone":"+971 4 556 6255","url":"https://all.accor.com/hotel/C282/index.en.shtml","position":[55.1215,25.082]},
-  "c3w6": {"region":"gb","name":"Delano London","city":"London","address":"60 Hyde Park Gate, SW7 5BB LONDON","phone":"+44 20 3822 0222","url":"https://all.accor.com/hotel/C3W6/index.en.shtml","position":[-0.1846,51.5019]}
+  "b8r1": {"region":"fr","names":{"en":"Maison Delano Paris"},"city":"Paris","address":"4 Rue d'Anjou, 75008 PARIS","phone":"+33 1 83 96 88 88","url":"https://all.accor.com/hotel/B8R1/index.en.shtml","position":[2.3207,48.8695]},
+  "c246": {"region":"us","names":{"en":"Delano Miami Beach"},"city":"Miami Beach","address":"1685 Collins Ave, 33139 MIAMI BEACH","phone":"+1 305-359-7409","url":"https://all.accor.com/hotel/C246/index.en.shtml","position":[-80.1294,25.7921]},
+  "c282": {"region":"ae","names":{"en":"Delano Dubai"},"city":"Dubai","address":"Bluewaters Dubai, 120253 DUBAI","phone":"+971 4 556 6255","url":"https://all.accor.com/hotel/C282/index.en.shtml","position":[55.1215,25.082]},
+  "c3w6": {"region":"gb","names":{"en":"Delano London"},"city":"London","address":"60 Hyde Park Gate, SW7 5BB LONDON","phone":"+44 20 3822 0222","url":"https://all.accor.com/hotel/C3W6/index.en.shtml","position":[-0.1846,51.5019]}
 }

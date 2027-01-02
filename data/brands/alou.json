@@ -1,7 +1,7 @@
 {
-  "name": "Alou",
-  "zh": "Alou",
-  "zhHant": "Alou",
+  "names": {
+    "en": "Alou"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "佛得角的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "BİMcell",
-  "zh": "BİMcell",
-  "zhHant": "BİMcell",
+  "names": {
+    "en": "BİMcell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的虚拟运营商",

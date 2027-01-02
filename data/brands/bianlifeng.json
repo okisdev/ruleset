@@ -1,7 +1,9 @@
 {
-  "name": "Bianlifeng",
-  "zh": "便利蜂",
-  "zhHant": "便利蜂",
+  "names": {
+    "en": "Bianlifeng",
+    "zh-Hans": "便利蜂",
+    "zh-Hant": "便利蜂"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "连锁便利店",

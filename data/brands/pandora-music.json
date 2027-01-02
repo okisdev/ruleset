@@ -1,7 +1,7 @@
 {
-  "name": "Pandora Music",
-  "zh": "Pandora Music",
-  "zhHant": "Pandora Music",
+  "names": {
+    "en": "Pandora Music"
+  },
   "owner": "siriusxm-group",
   "category": "music",
   "type": "streaming",

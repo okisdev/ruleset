@@ -1,7 +1,7 @@
 {
-  "name": "Cgates",
-  "zh": "Cgates",
-  "zhHant": "Cgates",
+  "names": {
+    "en": "Cgates"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "立陶宛的宽带",

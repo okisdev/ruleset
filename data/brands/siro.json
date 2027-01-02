@@ -1,7 +1,7 @@
 {
-  "name": "SIRO",
-  "zh": "SIRO",
-  "zhHant": "SIRO",
+  "names": {
+    "en": "SIRO"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱尔兰的宽带",

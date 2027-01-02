@@ -1,4 +1,4 @@
 {
-  "douglas": {"name":"Douglas","zh":"道格拉斯","zhHant":"道格拉斯","position":[-4.48,54.1504],"timezone":"Europe/Isle_of_Man","population":36000,"wikidata":"Q18569"},
-  "isle-of-man": {"name":"Isle of Man","zh":"马恩岛","zhHant":"萌島","position":[-4.525,54.235],"timezone":"Europe/Isle_of_Man","wikidata":"Q9676"}
+  "douglas": {"names":{"en":"Douglas","zh-Hans":"道格拉斯","zh-Hant":"道格拉斯"},"position":[-4.48,54.1504],"timezone":"Europe/Isle_of_Man","population":36000,"wikidata":"Q18569"},
+  "isle-of-man": {"names":{"en":"Isle of Man","zh-Hans":"马恩岛","zh-Hant":"萌島"},"position":[-4.525,54.235],"timezone":"Europe/Isle_of_Man","wikidata":"Q9676"}
 }

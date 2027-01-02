@@ -1,7 +1,7 @@
 {
-  "name": "SkyJet M.G.",
-  "zh": "SkyJet M.G.",
-  "zhHant": "SkyJet M.G.",
+  "names": {
+    "en": "SkyJet M.G."
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司"

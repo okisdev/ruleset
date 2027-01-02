@@ -1,7 +1,7 @@
 {
-  "name": "World Mobile",
-  "zh": "World Mobile",
-  "zhHant": "World Mobile",
+  "names": {
+    "en": "World Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

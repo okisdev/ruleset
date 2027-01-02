@@ -1,7 +1,7 @@
 {
-  "name": "Tuullik",
-  "zh": "Tuullik",
-  "zhHant": "Tuullik",
+  "names": {
+    "en": "Tuullik"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格陵兰的运营商",

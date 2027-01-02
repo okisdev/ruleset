@@ -1,7 +1,9 @@
 {
-  "name": "Pilot",
-  "zh": "百乐",
-  "zhHant": "百樂",
+  "names": {
+    "en": "Pilot",
+    "zh-Hans": "百乐",
+    "zh-Hant": "百樂"
+  },
   "category": "shopping",
   "type": "books",
   "about": "笔",

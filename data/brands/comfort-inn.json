@@ -1,7 +1,9 @@
 {
-  "name": "Comfort Inn",
-  "zh": "舒适酒店",
-  "zhHant": "舒適酒店",
+  "names": {
+    "en": "Comfort Inn",
+    "zh-Hans": "舒适酒店",
+    "zh-Hant": "舒適酒店"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

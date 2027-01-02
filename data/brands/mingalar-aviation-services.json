@@ -1,7 +1,7 @@
 {
-  "name": "Mingalar Aviation Services",
-  "zh": "Mingalar Aviation Services",
-  "zhHant": "Mingalar Aviation Services",
+  "names": {
+    "en": "Mingalar Aviation Services"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "缅甸的航空公司",

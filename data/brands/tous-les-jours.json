@@ -1,7 +1,9 @@
 {
-  "name": "Tous Les Jours",
-  "zh": "多乐之日",
-  "zhHant": "多樂之日",
+  "names": {
+    "en": "Tous Les Jours",
+    "zh-Hans": "多乐之日",
+    "zh-Hant": "多樂之日"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "面包",

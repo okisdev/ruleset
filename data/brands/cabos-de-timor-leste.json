@@ -1,7 +1,9 @@
 {
-  "name": "Cabos de Timor-Leste",
-  "zh": "Cabos de 东帝汶",
-  "zhHant": "Cabos de 東帝汶",
+  "names": {
+    "en": "Cabos de Timor-Leste",
+    "zh-Hans": "Cabos de 东帝汶",
+    "zh-Hant": "Cabos de 東帝汶"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "东帝汶的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "21 Air",
-  "zh": "21 Air",
-  "zhHant": "21 Air",
+  "names": {
+    "en": "21 Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "SkyTel Georgia",
-  "zh": "SkyTel 格鲁吉亚",
-  "zhHant": "SkyTel 格魯吉亞",
+  "names": {
+    "en": "SkyTel Georgia",
+    "zh-Hans": "SkyTel 格鲁吉亚",
+    "zh-Hant": "SkyTel 格魯吉亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的宽带",

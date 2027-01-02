@@ -1,7 +1,7 @@
 {
-  "name": "KakaoBank",
-  "zh": "KakaoBank",
-  "zhHant": "KakaoBank",
+  "names": {
+    "en": "KakaoBank"
+  },
   "category": "finance",
   "type": "bank",
   "about": "韩国的网络银行",

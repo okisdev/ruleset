@@ -1,5 +1,5 @@
 {
-  "drevc": {"region":"mx","name":"Hyatt Vivid Cancun","city":"Quintana Roo","address":"Residencial Puerta del Mar Sm 84 MN 12 Lote 1-03, Cancún, 77520","url":"https://www.hyatt.com/hyatt-vivid/en-US/drevc-hyatt-vivid-cancun","position":[-86.8089,21.1788]},
-  "hvpdc": {"region":"mx","name":"Hyatt Vivid Playa del Carmen","city":"Playa del Carmen","address":"Avenida Constituyentes 2 Gonzalo Guerrero, Quintana Roo, 77710","url":"https://www.hyatt.com/hyatt-vivid/en-US/hvpdc-hyatt-vivid-playa-del-carmen","position":[-87.0692,20.6292]},
-  "hyvpc": {"region":"do","name":"Hyatt Vivid Punta Cana","city":"Punta Cana","address":"Carretera Cabeza de Toro, Km 7.7, 23000","url":"https://www.hyatt.com/hyatt-vivid/en-US/hyvpc-hyatt-vivid-punta-cana","position":[-68.3635,18.6492]}
+  "drevc": {"region":"mx","names":{"en":"Hyatt Vivid Cancun"},"city":"Quintana Roo","address":"Residencial Puerta del Mar Sm 84 MN 12 Lote 1-03, Cancún, 77520","url":"https://www.hyatt.com/hyatt-vivid/en-US/drevc-hyatt-vivid-cancun","position":[-86.8089,21.1788]},
+  "hvpdc": {"region":"mx","names":{"en":"Hyatt Vivid Playa del Carmen"},"city":"Playa del Carmen","address":"Avenida Constituyentes 2 Gonzalo Guerrero, Quintana Roo, 77710","url":"https://www.hyatt.com/hyatt-vivid/en-US/hvpdc-hyatt-vivid-playa-del-carmen","position":[-87.0692,20.6292]},
+  "hyvpc": {"region":"do","names":{"en":"Hyatt Vivid Punta Cana"},"city":"Punta Cana","address":"Carretera Cabeza de Toro, Km 7.7, 23000","url":"https://www.hyatt.com/hyatt-vivid/en-US/hyvpc-hyatt-vivid-punta-cana","position":[-68.3635,18.6492]}
 }

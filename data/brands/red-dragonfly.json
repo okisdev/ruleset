@@ -1,7 +1,9 @@
 {
-  "name": "Red Dragonfly",
-  "zh": "红蜻蜓",
-  "zhHant": "紅蜻蜓",
+  "names": {
+    "en": "Red Dragonfly",
+    "zh-Hans": "红蜻蜓",
+    "zh-Hant": "紅蜻蜓"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "皮鞋",

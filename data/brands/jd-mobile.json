@@ -1,7 +1,9 @@
 {
-  "name": "JD Mobile",
-  "zh": "京东通信",
-  "zhHant": "京東通信",
+  "names": {
+    "en": "JD Mobile",
+    "zh-Hans": "京东通信",
+    "zh-Hant": "京東通信"
+  },
   "owner": "jd",
   "category": "lifestyle",
   "type": "telecom",

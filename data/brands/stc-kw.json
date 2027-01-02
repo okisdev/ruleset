@@ -1,7 +1,9 @@
 {
-  "name": "stc Kuwait",
-  "zh": "stc 科威特",
-  "zhHant": "stc 科威特",
+  "names": {
+    "en": "stc Kuwait",
+    "zh-Hans": "stc 科威特",
+    "zh-Hant": "stc 科威特"
+  },
   "owner": "stc-group",
   "category": "lifestyle",
   "type": "telecom",

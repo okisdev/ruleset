@@ -1,7 +1,7 @@
 {
-  "name": "Cronos Airlines",
-  "zh": "Cronos Airlines",
-  "zhHant": "Cronos Airlines",
+  "names": {
+    "en": "Cronos Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "赤道几内亚的航空公司",

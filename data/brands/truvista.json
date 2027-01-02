@@ -1,7 +1,7 @@
 {
-  "name": "TruVista Fiber",
-  "zh": "TruVista Fiber",
-  "zhHant": "TruVista Fiber",
+  "names": {
+    "en": "TruVista Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

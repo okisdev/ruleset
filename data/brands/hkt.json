@@ -1,7 +1,9 @@
 {
-  "name": "HKT",
-  "zh": "香港电讯",
-  "zhHant": "香港電訊",
+  "names": {
+    "en": "HKT",
+    "zh-Hans": "香港电讯",
+    "zh-Hant": "香港電訊"
+  },
   "owner": "pccw",
   "category": "lifestyle",
   "type": "telecom",

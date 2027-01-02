@@ -1,7 +1,9 @@
 {
-  "name": "Holiland",
-  "zh": "好利来",
-  "zhHant": "好利來",
+  "names": {
+    "en": "Holiland",
+    "zh-Hans": "好利来",
+    "zh-Hant": "好利來"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "蛋糕",

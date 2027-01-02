@@ -1,3 +1,3 @@
 {
-  "apia": {"name":"Apia","zh":"阿皮亚","zhHant":"阿皮亞","subdivision":"TU","position":[-171.7386,-13.8415],"timezone":"Pacific/Apia","population":62000,"wikidata":"Q36260"}
+  "apia": {"names":{"en":"Apia","zh-Hans":"阿皮亚","zh-Hant":"阿皮亞"},"subdivision":"TU","position":[-171.7386,-13.8415],"timezone":"Pacific/Apia","population":62000,"wikidata":"Q36260"}
 }

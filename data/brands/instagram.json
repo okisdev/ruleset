@@ -1,7 +1,7 @@
 {
-  "name": "Instagram",
-  "zh": "Instagram",
-  "zhHant": "Instagram",
+  "names": {
+    "en": "Instagram"
+  },
   "owner": "meta",
   "category": "social",
   "type": "social",

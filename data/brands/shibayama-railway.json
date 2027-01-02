@@ -1,7 +1,9 @@
 {
-  "name": "Shibayama Railway",
-  "zh": "芝山铁道",
-  "zhHant": "芝山鐵道",
+  "names": {
+    "en": "Shibayama Railway",
+    "zh-Hans": "芝山铁道",
+    "zh-Hant": "芝山鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

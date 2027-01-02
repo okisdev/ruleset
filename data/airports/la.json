@@ -1,9 +1,9 @@
 {
-  "bokeo-international-airport": {"iata":"BOR","icao":"VLBK","type":"medium","name":"Bokeo International Airport","zh":"博胶国际机场","zhHant":"博膠國際機場","city":{"name":"Ton Pheung","zh":"东鹏","zhHant":"東鵬"},"timezone":"Asia/Vientiane","position":[100.1654,20.324]},
-  "luang-namtha-airport": {"iata":"LXG","icao":"VLLN","type":"small","name":"Luang Namtha Airport","zh":"琅南塔机场","zhHant":"琅南塔機場","city":"la-luang-namtha","timezone":"Asia/Vientiane","position":[101.4,20.967]},
-  "luang-phabang-international-airport": {"iata":"LPQ","icao":"VLLB","type":"large","name":"Luang Phabang International Airport","zh":"琅勃拉邦国际机场","zhHant":"琅勃拉邦國際機場","city":"la-luang-prabang","timezone":"Asia/Vientiane","position":[102.1672,19.9043]},
-  "oudomsay-airport": {"iata":"ODY","icao":"VLOS","type":"small","name":"Oudomsay Airport","zh":"乌多姆塞机场","zhHant":"烏多姆塞","city":{"name":"Muang Xay","zh":"孟赛","zhHant":"孟賽"},"timezone":"Asia/Vientiane","position":[101.994,20.6827]},
-  "pakse-international-airport": {"iata":"PKZ","icao":"VLPS","type":"large","name":"Pakse International Airport","zh":"巴色国际机场","zhHant":"巴色國際機場","city":"la-pakse","timezone":"Asia/Vientiane","position":[105.7799,15.134]},
-  "wattay-international-airport": {"iata":"VTE","icao":"VLVT","type":"large","name":"Wattay International Airport","zh":"瓦岱国际机场","zhHant":"瓦岱國際機場","city":"la-vientiane","timezone":"Asia/Vientiane","position":[102.5667,17.9851]},
-  "xieng-khouang-airport": {"iata":"XKH","icao":"VLXK","type":"small","name":"Xieng Khouang Airport","zh":"川圹机场","zhHant":"川壙機場","city":"la-phonsavan","timezone":"Asia/Vientiane","position":[103.158,19.45]}
+  "bokeo-international-airport": {"iata":"BOR","icao":"VLBK","type":"medium","names":{"en":"Bokeo International Airport","zh-Hans":"博胶国际机场","zh-Hant":"博膠國際機場"},"city":{"names":{"en":"Ton Pheung","zh-Hans":"东鹏","zh-Hant":"東鵬"}},"timezone":"Asia/Vientiane","position":[100.1654,20.324]},
+  "luang-namtha-airport": {"iata":"LXG","icao":"VLLN","type":"small","names":{"en":"Luang Namtha Airport","zh-Hans":"琅南塔机场","zh-Hant":"琅南塔機場"},"city":"la-luang-namtha","timezone":"Asia/Vientiane","position":[101.4,20.967]},
+  "luang-phabang-international-airport": {"iata":"LPQ","icao":"VLLB","type":"large","names":{"en":"Luang Phabang International Airport","zh-Hans":"琅勃拉邦国际机场","zh-Hant":"琅勃拉邦國際機場"},"city":"la-luang-prabang","timezone":"Asia/Vientiane","position":[102.1672,19.9043]},
+  "oudomsay-airport": {"iata":"ODY","icao":"VLOS","type":"small","names":{"en":"Oudomsay Airport","zh-Hans":"乌多姆塞机场","zh-Hant":"烏多姆塞"},"city":{"names":{"en":"Muang Xay","zh-Hans":"孟赛","zh-Hant":"孟賽"}},"timezone":"Asia/Vientiane","position":[101.994,20.6827]},
+  "pakse-international-airport": {"iata":"PKZ","icao":"VLPS","type":"large","names":{"en":"Pakse International Airport","zh-Hans":"巴色国际机场","zh-Hant":"巴色國際機場"},"city":"la-pakse","timezone":"Asia/Vientiane","position":[105.7799,15.134]},
+  "wattay-international-airport": {"iata":"VTE","icao":"VLVT","type":"large","names":{"en":"Wattay International Airport","zh-Hans":"瓦岱国际机场","zh-Hant":"瓦岱國際機場"},"city":"la-vientiane","timezone":"Asia/Vientiane","position":[102.5667,17.9851]},
+  "xieng-khouang-airport": {"iata":"XKH","icao":"VLXK","type":"small","names":{"en":"Xieng Khouang Airport","zh-Hans":"川圹机场","zh-Hant":"川壙機場"},"city":"la-phonsavan","timezone":"Asia/Vientiane","position":[103.158,19.45]}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Gehua Cable",
-  "zh": "歌华有线",
-  "zhHant": "歌華有線",
+  "names": {
+    "en": "Gehua Cable",
+    "zh-Hans": "歌华有线",
+    "zh-Hant": "歌華有線"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的宽带",

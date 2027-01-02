@@ -1,7 +1,9 @@
 {
-  "name": "The Paper",
-  "zh": "澎湃新闻",
-  "zhHant": "澎湃新聞",
+  "names": {
+    "en": "The Paper",
+    "zh-Hans": "澎湃新闻",
+    "zh-Hant": "澎湃新聞"
+  },
   "category": "news",
   "type": "news",
   "about": "新闻",

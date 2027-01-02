@@ -1,7 +1,7 @@
 {
-  "name": "Drury Hotels",
-  "zh": "Drury Hotels",
-  "zhHant": "Drury Hotels",
+  "names": {
+    "en": "Drury Hotels"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "美国的酒店",

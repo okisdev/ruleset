@@ -1,7 +1,9 @@
 {
-  "name": "Equifax",
-  "zh": "艾可菲",
-  "zhHant": "艾可菲",
+  "names": {
+    "en": "Equifax",
+    "zh-Hans": "艾可菲",
+    "zh-Hant": "艾可菲"
+  },
   "category": "finance",
   "type": "credit",
   "about": "征信",

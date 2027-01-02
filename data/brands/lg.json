@@ -1,7 +1,9 @@
 {
-  "name": "LG",
-  "zh": "LG 电子",
-  "zhHant": "LG 電子",
+  "names": {
+    "en": "LG",
+    "zh-Hans": "LG 电子",
+    "zh-Hant": "LG 電子"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家电",

@@ -1,7 +1,7 @@
 {
-  "name": "Mega SIM",
-  "zh": "Mega SIM",
-  "zhHant": "Mega SIM",
+  "names": {
+    "en": "Mega SIM"
+  },
   "owner": "freenet-group",
   "category": "lifestyle",
   "type": "telecom",

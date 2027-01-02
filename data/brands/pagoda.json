@@ -1,7 +1,9 @@
 {
-  "name": "Pagoda",
-  "zh": "百果园",
-  "zhHant": "百果園",
+  "names": {
+    "en": "Pagoda",
+    "zh-Hans": "百果园",
+    "zh-Hant": "百果園"
+  },
   "category": "shopping",
   "type": "fresh-food",
   "about": "水果",

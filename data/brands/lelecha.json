@@ -1,7 +1,9 @@
 {
-  "name": "LELECHA",
-  "zh": "乐乐茶",
-  "zhHant": "樂樂茶",
+  "names": {
+    "en": "LELECHA",
+    "zh-Hans": "乐乐茶",
+    "zh-Hant": "樂樂茶"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "奶茶",

@@ -1,7 +1,7 @@
 {
-  "name": "Sylt Air",
-  "zh": "Sylt Air",
-  "zhHant": "Sylt Air",
+  "names": {
+    "en": "Sylt Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "德国的航空公司"

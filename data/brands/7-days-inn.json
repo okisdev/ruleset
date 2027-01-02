@@ -1,7 +1,9 @@
 {
-  "name": "7 Days Inn",
-  "zh": "7 天酒店",
-  "zhHant": "7 天酒店",
+  "names": {
+    "en": "7 Days Inn",
+    "zh-Hans": "7 天酒店",
+    "zh-Hant": "7 天酒店"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

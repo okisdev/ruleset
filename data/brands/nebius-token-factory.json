@@ -1,7 +1,7 @@
 {
-  "name": "Nebius Token Factory",
-  "zh": "Nebius Token Factory",
-  "zhHant": "Nebius Token Factory",
+  "names": {
+    "en": "Nebius Token Factory"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

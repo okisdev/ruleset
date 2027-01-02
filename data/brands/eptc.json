@@ -1,7 +1,7 @@
 {
-  "name": "Eswatini Posts and Telecommunications Corporation",
-  "zh": "Eswatini Posts and Telecommunications Corporation",
-  "zhHant": "Eswatini Posts and Telecommunications Corporation",
+  "names": {
+    "en": "Eswatini Posts and Telecommunications Corporation"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯威士兰的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Bright Dairy",
-  "zh": "光明乳业",
-  "zhHant": "光明乳業",
+  "names": {
+    "en": "Bright Dairy",
+    "zh-Hans": "光明乳业",
+    "zh-Hant": "光明乳業"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "乳品",

@@ -1,7 +1,9 @@
 {
-  "name": "ETCP",
-  "zh": "ETCP 停车",
-  "zhHant": "ETCP 停車",
+  "names": {
+    "en": "ETCP",
+    "zh-Hans": "ETCP 停车",
+    "zh-Hant": "ETCP 停車"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "停车",

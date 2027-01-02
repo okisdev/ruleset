@@ -1,7 +1,7 @@
 {
-  "name": "SambaNova",
-  "zh": "SambaNova",
-  "zhHant": "SambaNova",
+  "names": {
+    "en": "SambaNova"
+  },
   "category": "ai",
   "type": "ai",
   "about": "模型推理",

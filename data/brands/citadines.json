@@ -1,7 +1,9 @@
 {
-  "name": "Citadines",
-  "zh": "馨乐庭",
-  "zhHant": "馨樂庭",
+  "names": {
+    "en": "Citadines",
+    "zh-Hans": "馨乐庭",
+    "zh-Hant": "馨樂庭"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "雅诗阁旗下的服务公寓",

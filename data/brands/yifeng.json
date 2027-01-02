@@ -1,7 +1,9 @@
 {
-  "name": "Yifeng Pharmacy",
-  "zh": "益丰大药房",
-  "zhHant": "益豐大藥房",
+  "names": {
+    "en": "Yifeng Pharmacy",
+    "zh-Hans": "益丰大药房",
+    "zh-Hant": "益豐大藥房"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "连锁药店",

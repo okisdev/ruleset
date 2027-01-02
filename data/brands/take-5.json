@@ -1,7 +1,7 @@
 {
-  "name": "Take 5 Oil Change",
-  "zh": "Take 5 Oil Change",
-  "zhHant": "Take 5 Oil Change",
+  "names": {
+    "en": "Take 5 Oil Change"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "美国的换油",

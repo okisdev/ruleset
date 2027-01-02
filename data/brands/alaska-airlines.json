@@ -1,7 +1,9 @@
 {
-  "name": "Alaska Airlines",
-  "zh": "阿拉斯加航空",
-  "zhHant": "阿拉斯加航空",
+  "names": {
+    "en": "Alaska Airlines",
+    "zh-Hans": "阿拉斯加航空",
+    "zh-Hant": "阿拉斯加航空"
+  },
   "owner": "alaska-air",
   "category": "lifestyle",
   "type": "airline",

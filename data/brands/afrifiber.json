@@ -1,7 +1,7 @@
 {
-  "name": "Afrifiber",
-  "zh": "Afrifiber",
-  "zhHant": "Afrifiber",
+  "names": {
+    "en": "Afrifiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "吉布提的宽带",

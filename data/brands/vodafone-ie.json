@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Ireland",
-  "zh": "Vodafone 爱尔兰",
-  "zhHant": "Vodafone 愛爾蘭",
+  "names": {
+    "en": "Vodafone Ireland",
+    "zh-Hans": "Vodafone 爱尔兰",
+    "zh-Hant": "Vodafone 愛爾蘭"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

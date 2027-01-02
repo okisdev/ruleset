@@ -1,7 +1,7 @@
 {
-  "name": "Kit",
-  "zh": "Kit",
-  "zhHant": "Kit",
+  "names": {
+    "en": "Kit"
+  },
   "category": "productivity",
   "type": "software",
   "about": "邮件营销",

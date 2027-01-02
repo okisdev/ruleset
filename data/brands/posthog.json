@@ -1,7 +1,7 @@
 {
-  "name": "PostHog",
-  "zh": "PostHog",
-  "zhHant": "PostHog",
+  "names": {
+    "en": "PostHog"
+  },
   "category": "developer",
   "type": "software",
   "about": "产品分析",

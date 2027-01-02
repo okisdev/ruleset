@@ -1,7 +1,7 @@
 {
-  "name": "Penske Truck Rental",
-  "zh": "Penske Truck Rental",
-  "zhHant": "Penske Truck Rental",
+  "names": {
+    "en": "Penske Truck Rental"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "美国的卡车租赁",

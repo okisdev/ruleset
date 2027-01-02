@@ -1,7 +1,9 @@
 {
-  "name": "JLCPCB",
-  "zh": "嘉立创",
-  "zhHant": "嘉立創",
+  "names": {
+    "en": "JLCPCB",
+    "zh-Hans": "嘉立创",
+    "zh-Hant": "嘉立創"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电路板打样",

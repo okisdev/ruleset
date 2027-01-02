@@ -1,7 +1,9 @@
 {
-  "name": "Van Cleef & Arpels",
-  "zh": "梵克雅宝",
-  "zhHant": "梵克雅寶",
+  "names": {
+    "en": "Van Cleef & Arpels",
+    "zh-Hans": "梵克雅宝",
+    "zh-Hant": "梵克雅寶"
+  },
   "owner": "richemont",
   "category": "shopping",
   "type": "jewelry",

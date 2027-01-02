@@ -1,7 +1,9 @@
 {
-  "name": "Bosch",
-  "zh": "博世",
-  "zhHant": "博世",
+  "names": {
+    "en": "Bosch",
+    "zh-Hans": "博世",
+    "zh-Hant": "博世"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "家电、工具与汽车零件",

@@ -1,7 +1,7 @@
 {
-  "name": "Simple Mobile",
-  "zh": "Simple Mobile",
-  "zhHant": "Simple Mobile",
+  "names": {
+    "en": "Simple Mobile"
+  },
   "owner": "verizon",
   "category": "lifestyle",
   "type": "telecom",

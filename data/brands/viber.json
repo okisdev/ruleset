@@ -1,7 +1,7 @@
 {
-  "name": "Viber",
-  "zh": "Viber",
-  "zhHant": "Viber",
+  "names": {
+    "en": "Viber"
+  },
   "category": "social",
   "type": "social",
   "about": "即时通讯",

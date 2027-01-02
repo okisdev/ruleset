@@ -1,7 +1,7 @@
 {
-  "name": "Menchie's",
-  "zh": "Menchie's",
-  "zhHant": "Menchie's",
+  "names": {
+    "en": "Menchie's"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "冻酸奶",

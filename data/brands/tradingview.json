@@ -1,7 +1,7 @@
 {
-  "name": "TradingView",
-  "zh": "TradingView",
-  "zhHant": "TradingView",
+  "names": {
+    "en": "TradingView"
+  },
   "category": "finance",
   "type": "broker",
   "about": "行情图表",

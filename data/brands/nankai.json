@@ -1,7 +1,9 @@
 {
-  "name": "Nankai",
-  "zh": "南海电铁",
-  "zhHant": "南海電鐵",
+  "names": {
+    "en": "Nankai",
+    "zh-Hans": "南海电铁",
+    "zh-Hant": "南海電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

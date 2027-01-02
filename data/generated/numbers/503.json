@@ -1,12 +1,12 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Digicel"},
-    {"name":"Claro"},
-    {"name":"Tigo"},
-    {"name":"Movistar"},
-    {"name":"SIGET"},
-    {"name":"Intelfon"}
+    {"names":{"en":"Digicel"}},
+    {"names":{"en":"Claro"}},
+    {"names":{"en":"Tigo"}},
+    {"names":{"en":"Movistar"}},
+    {"names":{"en":"SIGET"}},
+    {"names":{"en":"Intelfon"}}
   ],
   "prefixes": {
     "5035": [null,0],

@@ -1,7 +1,9 @@
 {
-  "name": "Pan Pacific Hotels",
-  "zh": "泛太平洋酒店",
-  "zhHant": "泛太平洋酒店",
+  "names": {
+    "en": "Pan Pacific Hotels",
+    "zh-Hans": "泛太平洋酒店",
+    "zh-Hant": "泛太平洋酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "新加坡的酒店",

@@ -1,7 +1,7 @@
 {
-  "name": "LMT",
-  "zh": "LMT",
-  "zhHant": "LMT",
+  "names": {
+    "en": "LMT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "拉脱维亚的运营商",

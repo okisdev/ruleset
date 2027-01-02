@@ -1,7 +1,7 @@
 {
-  "name": "hotelF1",
-  "zh": "hotelF1",
-  "zhHant": "hotelF1",
+  "names": {
+    "en": "hotelF1"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "SabaFon",
-  "zh": "SabaFon",
-  "zhHant": "SabaFon",
+  "names": {
+    "en": "SabaFon"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "也门的运营商",

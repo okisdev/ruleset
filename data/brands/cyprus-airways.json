@@ -1,7 +1,9 @@
 {
-  "name": "Cyprus Airways",
-  "zh": "塞浦路斯航空",
-  "zhHant": "塞浦路斯航空",
+  "names": {
+    "en": "Cyprus Airways",
+    "zh-Hans": "塞浦路斯航空",
+    "zh-Hant": "塞浦路斯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "塞浦路斯的航空公司",

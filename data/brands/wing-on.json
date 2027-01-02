@@ -1,7 +1,9 @@
 {
-  "name": "Wing On",
-  "zh": "永安百货",
-  "zhHant": "永安百貨",
+  "names": {
+    "en": "Wing On",
+    "zh-Hans": "永安百货",
+    "zh-Hant": "永安百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的百货",

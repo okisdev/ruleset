@@ -1,7 +1,7 @@
 {
-  "name": "Pace Telecom and Broadcasting",
-  "zh": "Pace Telecom and Broadcasting",
-  "zhHant": "Pace Telecom and Broadcasting",
+  "names": {
+    "en": "Pace Telecom and Broadcasting"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

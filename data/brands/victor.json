@@ -1,7 +1,9 @@
 {
-  "name": "Victor",
-  "zh": "威克多",
-  "zhHant": "威克多",
+  "names": {
+    "en": "Victor",
+    "zh-Hans": "威克多",
+    "zh-Hant": "威克多"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "羽毛球",

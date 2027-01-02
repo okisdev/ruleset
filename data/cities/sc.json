@@ -1,4 +1,4 @@
 {
-  "praslin-island": {"name":"Praslin Island","zh":"普拉兰岛","zhHant":"普拉蘭島","subdivision":"07","position":[55.7322,-4.3206],"timezone":"Indian/Mahe","wikidata":"Q581819"},
-  "victoria": {"name":"Victoria","zh":"维多利亚","zhHant":"維多利亞","subdivision":"16","position":[55.45,-4.6166],"timezone":"Indian/Mahe","population":34000,"wikidata":"Q3940"}
+  "praslin-island": {"names":{"en":"Praslin Island","zh-Hans":"普拉兰岛","zh-Hant":"普拉蘭島"},"subdivision":"07","position":[55.7322,-4.3206],"timezone":"Indian/Mahe","wikidata":"Q581819"},
+  "victoria": {"names":{"en":"Victoria","zh-Hans":"维多利亚","zh-Hant":"維多利亞"},"subdivision":"16","position":[55.45,-4.6166],"timezone":"Indian/Mahe","population":34000,"wikidata":"Q3940"}
 }

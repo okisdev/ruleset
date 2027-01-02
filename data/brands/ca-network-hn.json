@@ -1,7 +1,7 @@
 {
-  "name": "CA Network",
-  "zh": "CA Network",
-  "zhHant": "CA Network",
+  "names": {
+    "en": "CA Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带"

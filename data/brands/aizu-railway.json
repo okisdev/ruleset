@@ -1,7 +1,9 @@
 {
-  "name": "Aizu Railway",
-  "zh": "会津铁道",
-  "zhHant": "會津鐵道",
+  "names": {
+    "en": "Aizu Railway",
+    "zh-Hans": "会津铁道",
+    "zh-Hant": "會津鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

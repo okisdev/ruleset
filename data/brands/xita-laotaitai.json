@@ -1,7 +1,9 @@
 {
-  "name": "Xita Laotaitai",
-  "zh": "西塔老太太",
-  "zhHant": "西塔老太太",
+  "names": {
+    "en": "Xita Laotaitai",
+    "zh-Hans": "西塔老太太",
+    "zh-Hant": "西塔老太太"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "东北烤肉",

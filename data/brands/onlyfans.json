@@ -1,7 +1,7 @@
 {
-  "name": "OnlyFans",
-  "zh": "OnlyFans",
-  "zhHant": "OnlyFans",
+  "names": {
+    "en": "OnlyFans"
+  },
   "category": "social",
   "type": "social",
   "about": "创作者订阅",

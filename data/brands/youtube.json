@@ -1,7 +1,7 @@
 {
-  "name": "YouTube",
-  "zh": "YouTube",
-  "zhHant": "YouTube",
+  "names": {
+    "en": "YouTube"
+  },
   "owner": "google",
   "category": "video",
   "type": "streaming",

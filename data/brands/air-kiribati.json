@@ -1,7 +1,9 @@
 {
-  "name": "Air Kiribati",
-  "zh": "基里巴斯航空",
-  "zhHant": "基里巴斯航空",
+  "names": {
+    "en": "Air Kiribati",
+    "zh-Hans": "基里巴斯航空",
+    "zh-Hant": "基里巴斯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "基里巴斯的航空公司",

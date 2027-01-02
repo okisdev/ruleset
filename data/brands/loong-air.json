@@ -1,7 +1,9 @@
 {
-  "name": "Loong Air",
-  "zh": "长龙航空",
-  "zhHant": "長龍航空",
+  "names": {
+    "en": "Loong Air",
+    "zh-Hans": "长龙航空",
+    "zh-Hant": "長龍航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

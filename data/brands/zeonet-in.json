@@ -1,7 +1,9 @@
 {
-  "name": "Zeonet India",
-  "zh": "Zeonet 印度",
-  "zhHant": "Zeonet 印度",
+  "names": {
+    "en": "Zeonet India",
+    "zh-Hans": "Zeonet 印度",
+    "zh-Hant": "Zeonet 印度"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

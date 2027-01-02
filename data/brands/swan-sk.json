@@ -1,7 +1,9 @@
 {
-  "name": "SWAN Slovakia",
-  "zh": "SWAN 斯洛伐克",
-  "zhHant": "SWAN 斯洛伐克",
+  "names": {
+    "en": "SWAN Slovakia",
+    "zh-Hans": "SWAN 斯洛伐克",
+    "zh-Hant": "SWAN 斯洛伐克"
+  },
   "owner": "swan-sk",
   "category": "lifestyle",
   "type": "telecom",

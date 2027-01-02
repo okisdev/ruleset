@@ -1,7 +1,7 @@
 {
-  "name": "CanadianSIM",
-  "zh": "CanadianSIM",
-  "zhHant": "CanadianSIM",
+  "names": {
+    "en": "CanadianSIM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

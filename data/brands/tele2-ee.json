@@ -1,7 +1,9 @@
 {
-  "name": "Tele2 Estonia",
-  "zh": "Tele2 爱沙尼亚",
-  "zhHant": "Tele2 愛沙尼亞",
+  "names": {
+    "en": "Tele2 Estonia",
+    "zh-Hans": "Tele2 爱沙尼亚",
+    "zh-Hant": "Tele2 愛沙尼亞"
+  },
   "owner": "tele2-group",
   "category": "lifestyle",
   "type": "telecom",

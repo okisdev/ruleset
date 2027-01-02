@@ -1,7 +1,7 @@
 {
-  "name": "Miranda-Media",
-  "zh": "Miranda-Media",
-  "zhHant": "Miranda-Media",
+  "names": {
+    "en": "Miranda-Media"
+  },
   "owner": "miranda-media",
   "category": "lifestyle",
   "type": "telecom",

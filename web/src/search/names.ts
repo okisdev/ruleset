@@ -1,3 +1,4 @@
+import { textsOf } from 'atlas-pipeline/languages';
 import type { Airport, PageBrand as Brand, PageCity as City, PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { isTerritoryItself, NOWHERE, placeName, sizeOf, standardName } from '../page/directory.ts';
 import { AIRPORT, KINDS, kindOf, RAILWAY, TRAVEL } from '../page/kinds.ts';
@@ -59,10 +60,8 @@ export function nameReader(directory: Directory) {
     Object.entries(directory.types).map(([type, names]) => [
       type,
       unique([
-        names.name,
-        names.zh,
-        names.zhHant,
-        ...LANGUAGES.map((words) => (words.type as Record<string, string>)[type] ?? names[words.field]),
+        ...textsOf({ names }),
+        ...LANGUAGES.flatMap((words) => (words.type as Record<string, string>)[type] ?? []),
       ]),
     ]),
   );
@@ -124,7 +123,7 @@ export function nameReader(directory: Directory) {
     ]),
     ...directory.cities.flatMap((city) => {
       if (isTerritoryItself(city)) return [];
-      const names = unique([city.name, city.zh, city.zhHant]);
+      const names = unique(textsOf(city));
       const size = city.population ?? 0;
       const weight = Math.max(busiest.get(city.id) ?? 0, size >= 1e6 ? 40 : size >= 1e5 ? 10 : 0);
       return entry(
@@ -138,14 +137,14 @@ export function nameReader(directory: Directory) {
       );
     }),
     ...directory.airports.map((airport) => {
-      const { name, zh, zhHant, city, region } = airport;
+      const { city, region } = airport;
       return entry(
         airportKey(airport),
         airportRoute(airport),
         { airport },
-        unique([name, zh, zhHant]),
+        unique(textsOf(airport)),
         [
-          aroundOf(`city ${city.name} ${city.zh} ${city.zhHant}`, () => unique([city.name, city.zh, city.zhHant])),
+          aroundOf(`city ${textsOf(city).join(' ')}`, () => unique(textsOf(city))),
           aroundPlace(region),
           aroundType(AIRPORT),
         ],
@@ -158,7 +157,7 @@ export function nameReader(directory: Directory) {
         networkKey(network.id),
         { network: network.id },
         { network },
-        unique([network.name, network.zh, network.zhHant, ...(network.aliases ?? [])]),
+        unique([...textsOf(network), ...(network.aliases ?? [])]),
         [
           aroundType(RAILWAY),
           aroundOf(`modes ${network.id}`, () =>
@@ -175,7 +174,7 @@ export function nameReader(directory: Directory) {
         brandKey(brand),
         brandRoute(brand),
         { brand },
-        unique([brand.name, brand.zh, brand.zhHant, brand.id, ...(brand.aliases ?? [])]),
+        unique([...textsOf(brand), brand.id, ...(brand.aliases ?? [])]),
         [
           aroundType(brand.type ?? ''),
           aroundOf(`kind ${kindOf(brand).id}`, () => LANGUAGES.map(({ kind }) => plain(kind[kindOf(brand).id]))),
@@ -186,12 +185,7 @@ export function nameReader(directory: Directory) {
       ),
     ),
   ];
-  const cities = new Map(
-    directory.airports.map((airport) => [
-      airportKey(airport),
-      unique([airport.city.name, airport.city.zh, airport.city.zhHant]),
-    ]),
-  );
+  const cities = new Map(directory.airports.map((airport) => [airportKey(airport), unique(textsOf(airport.city))]));
   /** All that an entry is called in one text, which rules most entries out at once. */
   const called = new Map(
     entries.map((entry) => [entry, [...entry.names, entry.code, ...(cities.get(entry.key) ?? [])].join('\n')]),

@@ -1,7 +1,7 @@
 {
-  "name": "Letaba Networks",
-  "zh": "Letaba Networks",
-  "zhHant": "Letaba Networks",
+  "names": {
+    "en": "Letaba Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

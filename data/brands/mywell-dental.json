@@ -1,7 +1,9 @@
 {
-  "name": "MyWell Dental",
-  "zh": "美维口腔",
-  "zhHant": "美維口腔",
+  "names": {
+    "en": "MyWell Dental",
+    "zh-Hans": "美维口腔",
+    "zh-Hant": "美維口腔"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "牙科连锁",

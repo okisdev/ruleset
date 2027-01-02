@@ -1,7 +1,9 @@
 {
-  "name": "Wyndham",
-  "zh": "温德姆",
-  "zhHant": "溫德姆",
+  "names": {
+    "en": "Wyndham",
+    "zh-Hans": "温德姆",
+    "zh-Hant": "溫德姆"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

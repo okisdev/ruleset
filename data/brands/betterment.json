@@ -1,7 +1,7 @@
 {
-  "name": "Betterment",
-  "zh": "Betterment",
-  "zhHant": "Betterment",
+  "names": {
+    "en": "Betterment"
+  },
   "category": "finance",
   "type": "fund",
   "about": "智能投顾",

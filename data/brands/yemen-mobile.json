@@ -1,7 +1,7 @@
 {
-  "name": "Yemen Mobile",
-  "zh": "Yemen Mobile",
-  "zhHant": "Yemen Mobile",
+  "names": {
+    "en": "Yemen Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "也门的运营商",

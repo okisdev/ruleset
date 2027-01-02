@@ -1,7 +1,7 @@
 {
-  "name": "Homebrew",
-  "zh": "Homebrew",
-  "zhHant": "Homebrew",
+  "names": {
+    "en": "Homebrew"
+  },
   "category": "developer",
   "type": "software",
   "about": "软件源",

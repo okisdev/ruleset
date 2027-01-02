@@ -1,7 +1,7 @@
 {
-  "name": "San Diego Gas & Electric",
-  "zh": "San Diego Gas & Electric",
-  "zhHant": "San Diego Gas & Electric",
+  "names": {
+    "en": "San Diego Gas & Electric"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "圣地亚哥的电力",

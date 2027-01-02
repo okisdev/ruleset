@@ -1,7 +1,9 @@
 {
-  "name": "AITO",
-  "zh": "问界",
-  "zhHant": "問界",
+  "names": {
+    "en": "AITO",
+    "zh-Hans": "问界",
+    "zh-Hant": "問界"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

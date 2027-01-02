@@ -1,7 +1,9 @@
 {
-  "name": "Sunlogin",
-  "zh": "向日葵远程控制",
-  "zhHant": "向日葵遠程控制",
+  "names": {
+    "en": "Sunlogin",
+    "zh-Hans": "向日葵远程控制",
+    "zh-Hant": "向日葵遠程控制"
+  },
   "category": "productivity",
   "type": "software",
   "about": "远程控制与花生壳",

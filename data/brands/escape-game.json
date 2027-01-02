@@ -1,7 +1,7 @@
 {
-  "name": "The Escape Game",
-  "zh": "The Escape Game",
-  "zhHant": "The Escape Game",
+  "names": {
+    "en": "The Escape Game"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "密室逃脱",

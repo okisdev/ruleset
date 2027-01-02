@@ -1,7 +1,7 @@
 {
-  "name": "MEASAT",
-  "zh": "MEASAT",
-  "zhHant": "MEASAT",
+  "names": {
+    "en": "MEASAT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的卫星通信",

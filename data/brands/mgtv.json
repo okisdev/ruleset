@@ -1,7 +1,9 @@
 {
-  "name": "Mango TV",
-  "zh": "芒果 TV",
-  "zhHant": "芒果 TV",
+  "names": {
+    "en": "Mango TV",
+    "zh-Hans": "芒果 TV",
+    "zh-Hant": "芒果 TV"
+  },
   "category": "video",
   "type": "streaming",
   "domains": [

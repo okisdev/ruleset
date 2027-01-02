@@ -1,7 +1,9 @@
 {
-  "name": "Sinosafe",
-  "zh": "华安保险",
-  "zhHant": "華安保險",
+  "names": {
+    "en": "Sinosafe",
+    "zh-Hans": "华安保险",
+    "zh-Hant": "華安保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险",

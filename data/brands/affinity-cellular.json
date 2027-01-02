@@ -1,7 +1,7 @@
 {
-  "name": "Affinity Cellular",
-  "zh": "Affinity Cellular",
-  "zhHant": "Affinity Cellular",
+  "names": {
+    "en": "Affinity Cellular"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Teledata Mozambique",
-  "zh": "Teledata 莫桑比克",
-  "zhHant": "Teledata 莫桑比克",
+  "names": {
+    "en": "Teledata Mozambique",
+    "zh-Hans": "Teledata 莫桑比克",
+    "zh-Hant": "Teledata 莫桑比克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "莫桑比克的宽带",

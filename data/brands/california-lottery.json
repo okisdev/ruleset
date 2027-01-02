@@ -1,7 +1,7 @@
 {
-  "name": "California Lottery",
-  "zh": "California Lottery",
-  "zhHant": "California Lottery",
+  "names": {
+    "en": "California Lottery"
+  },
   "category": "lifestyle",
   "type": "lottery",
   "about": "加州的彩票",

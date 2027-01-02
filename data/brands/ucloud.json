@@ -1,7 +1,9 @@
 {
-  "name": "UCloud",
-  "zh": "优刻得",
-  "zhHant": "優刻得",
+  "names": {
+    "en": "UCloud",
+    "zh-Hans": "优刻得",
+    "zh-Hant": "優刻得"
+  },
   "category": "cloud",
   "type": "software",
   "about": "云服务",

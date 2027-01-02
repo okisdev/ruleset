@@ -1,7 +1,7 @@
 {
-  "name": "Swiftair",
-  "zh": "Swiftair",
-  "zhHant": "Swiftair",
+  "names": {
+    "en": "Swiftair"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的航空公司",

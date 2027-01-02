@@ -1,7 +1,7 @@
 {
-  "name": "Intercom",
-  "zh": "Intercom",
-  "zhHant": "Intercom",
+  "names": {
+    "en": "Intercom"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

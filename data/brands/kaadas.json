@@ -1,7 +1,9 @@
 {
-  "name": "Kaadas",
-  "zh": "凯迪仕",
-  "zhHant": "凱迪仕",
+  "names": {
+    "en": "Kaadas",
+    "zh-Hans": "凯迪仕",
+    "zh-Hant": "凱迪仕"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "智能门锁",

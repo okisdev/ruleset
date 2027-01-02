@@ -1,7 +1,7 @@
 {
-  "name": "PODA",
-  "zh": "PODA",
-  "zhHant": "PODA",
+  "names": {
+    "en": "PODA"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的运营商",

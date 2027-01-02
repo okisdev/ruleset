@@ -1,7 +1,9 @@
 {
-  "name": "Chen Peng Peng",
-  "zh": "陈鹏鹏潮汕菜",
-  "zhHant": "陳鵬鵬潮汕菜",
+  "names": {
+    "en": "Chen Peng Peng",
+    "zh-Hans": "陈鹏鹏潮汕菜",
+    "zh-Hant": "陳鵬鵬潮汕菜"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "潮汕菜",

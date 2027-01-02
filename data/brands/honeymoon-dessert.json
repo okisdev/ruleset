@@ -1,7 +1,9 @@
 {
-  "name": "Honeymoon Dessert",
-  "zh": "满记甜品",
-  "zhHant": "滿記甜品",
+  "names": {
+    "en": "Honeymoon Dessert",
+    "zh-Hans": "满记甜品",
+    "zh-Hant": "滿記甜品"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "港式甜品",

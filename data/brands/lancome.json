@@ -1,7 +1,9 @@
 {
-  "name": "Lancôme",
-  "zh": "兰蔻",
-  "zhHant": "蘭蔻",
+  "names": {
+    "en": "Lancôme",
+    "zh-Hans": "兰蔻",
+    "zh-Hant": "蘭蔻"
+  },
   "owner": "loreal",
   "category": "shopping",
   "type": "health-beauty",

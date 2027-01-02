@@ -1,7 +1,9 @@
 {
-  "name": "University of Pennsylvania",
-  "zh": "宾夕法尼亚大学",
-  "zhHant": "賓夕法尼亞大學",
+  "names": {
+    "en": "University of Pennsylvania",
+    "zh-Hans": "宾夕法尼亚大学",
+    "zh-Hant": "賓夕法尼亞大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

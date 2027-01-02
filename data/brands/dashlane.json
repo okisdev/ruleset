@@ -1,7 +1,7 @@
 {
-  "name": "Dashlane",
-  "zh": "Dashlane",
-  "zhHant": "Dashlane",
+  "names": {
+    "en": "Dashlane"
+  },
   "category": "productivity",
   "type": "software",
   "about": "密码管理",

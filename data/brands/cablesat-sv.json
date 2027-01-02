@@ -1,7 +1,7 @@
 {
-  "name": "CableSat",
-  "zh": "CableSat",
-  "zhHant": "CableSat",
+  "names": {
+    "en": "CableSat"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "萨尔瓦多的宽带",

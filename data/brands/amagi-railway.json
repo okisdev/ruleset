@@ -1,7 +1,9 @@
 {
-  "name": "Amagi Railway",
-  "zh": "甘木铁道",
-  "zhHant": "甘木鐵道",
+  "names": {
+    "en": "Amagi Railway",
+    "zh-Hans": "甘木铁道",
+    "zh-Hant": "甘木鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

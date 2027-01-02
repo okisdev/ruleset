@@ -1,7 +1,7 @@
 {
-  "name": "BreakFree",
-  "zh": "BreakFree",
-  "zhHant": "BreakFree",
+  "names": {
+    "en": "BreakFree"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

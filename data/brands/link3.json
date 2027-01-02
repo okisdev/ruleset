@@ -1,7 +1,7 @@
 {
-  "name": "Link3",
-  "zh": "Link3",
-  "zhHant": "Link3",
+  "names": {
+    "en": "Link3"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

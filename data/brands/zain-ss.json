@@ -1,7 +1,9 @@
 {
-  "name": "Zain South Sudan",
-  "zh": "Zain 南苏丹",
-  "zhHant": "Zain 南蘇丹",
+  "names": {
+    "en": "Zain South Sudan",
+    "zh-Hans": "Zain 南苏丹",
+    "zh-Hant": "Zain 南蘇丹"
+  },
   "owner": "zain-group",
   "category": "lifestyle",
   "type": "telecom",

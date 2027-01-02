@@ -1,7 +1,9 @@
 {
-  "name": "Pigeon",
-  "zh": "贝亲",
-  "zhHant": "貝親",
+  "names": {
+    "en": "Pigeon",
+    "zh-Hans": "贝亲",
+    "zh-Hant": "貝親"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "奶瓶",

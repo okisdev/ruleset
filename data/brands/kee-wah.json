@@ -1,7 +1,9 @@
 {
-  "name": "Kee Wah Bakery",
-  "zh": "奇华饼家",
-  "zhHant": "奇華餅家",
+  "names": {
+    "en": "Kee Wah Bakery",
+    "zh-Hans": "奇华饼家",
+    "zh-Hant": "奇華餅家"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "香港的饼家",

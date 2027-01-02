@@ -1,7 +1,7 @@
 {
-  "name": "TrueCar",
-  "zh": "TrueCar",
-  "zhHant": "TrueCar",
+  "names": {
+    "en": "TrueCar"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "美国的新车",

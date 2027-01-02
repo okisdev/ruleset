@@ -1,7 +1,7 @@
 {
-  "name": "Union Wireless",
-  "zh": "Union Wireless",
-  "zhHant": "Union Wireless",
+  "names": {
+    "en": "Union Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

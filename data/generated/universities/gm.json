@@ -1,7 +1,7 @@
 {
-  "01s6bpp92": {"name":"International Open University","zh":"国际开放大学","zhHant":"國際開放大學","aliases":["IOU","Islamic Online University"],"place":"Banjul","position":[-16.6736,13.4521],"domains":["iou.edu.gm"],"url":"https://iou.edu.gm","established":2001,"links":7},
-  "024596r45": {"name":"Euclid University","zh":"欧几里得大学","zhHant":"歐幾里得大學","aliases":["EUCLID"],"place":"Banjul","position":[-16.7272,13.4065],"domains":["euclid.int"],"url":"https://www.euclid.int/","established":2013,"links":5},
-  "02qpgtq92": {"name":"The Gambia College","aliases":["GC","Gambia College","University of Education, Brikama, The Gambia"],"place":"Brikama","position":[-16.6572,13.2856],"domains":["gc.edu.gm"],"url":"https://gc.edu.gm","established":1949,"links":4},
-  "038tkkk06": {"name":"University of the Gambia","zh":"冈比亚大学","zhHant":"甘比亞大學","aliases":["UTG"],"place":"Banjul","position":[-16.6856,13.4572],"domains":["utg.edu.gm"],"url":"https://www.utg.edu.gm/","established":1999,"links":9},
-  "04rc9cg08": {"name":"American International University West Africa","aliases":["AIUWA"],"place":"Banjul","position":[-16.6739,13.4633],"domains":["aiu.edu.gm"],"url":"https://www.aiu.edu.gm/","established":2011,"links":4}
+  "01s6bpp92": {"names":{"en":"International Open University","zh-Hans":"国际开放大学","zh-Hant":"國際開放大學"},"aliases":["IOU","Islamic Online University"],"place":"Banjul","position":[-16.6736,13.4521],"domains":["iou.edu.gm"],"url":"https://iou.edu.gm","established":2001,"links":7},
+  "024596r45": {"names":{"en":"Euclid University","zh-Hans":"欧几里得大学","zh-Hant":"歐幾里得大學"},"aliases":["EUCLID"],"place":"Banjul","position":[-16.7272,13.4065],"domains":["euclid.int"],"url":"https://www.euclid.int/","established":2013,"links":5},
+  "02qpgtq92": {"names":{"en":"The Gambia College"},"aliases":["GC","Gambia College","University of Education, Brikama, The Gambia"],"place":"Brikama","position":[-16.6572,13.2856],"domains":["gc.edu.gm"],"url":"https://gc.edu.gm","established":1949,"links":4},
+  "038tkkk06": {"names":{"en":"University of the Gambia","zh-Hans":"冈比亚大学","zh-Hant":"甘比亞大學"},"aliases":["UTG"],"place":"Banjul","position":[-16.6856,13.4572],"domains":["utg.edu.gm"],"url":"https://www.utg.edu.gm/","established":1999,"links":9},
+  "04rc9cg08": {"names":{"en":"American International University West Africa"},"aliases":["AIUWA"],"place":"Banjul","position":[-16.6739,13.4633],"domains":["aiu.edu.gm"],"url":"https://www.aiu.edu.gm/","established":2011,"links":4}
 }

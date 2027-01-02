@@ -1,7 +1,7 @@
 {
-  "name": "Waoo",
-  "zh": "Waoo",
-  "zhHant": "Waoo",
+  "names": {
+    "en": "Waoo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

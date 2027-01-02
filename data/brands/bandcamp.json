@@ -1,7 +1,7 @@
 {
-  "name": "Bandcamp",
-  "zh": "Bandcamp",
-  "zhHant": "Bandcamp",
+  "names": {
+    "en": "Bandcamp"
+  },
   "category": "music",
   "type": "streaming",
   "about": "独立音乐",

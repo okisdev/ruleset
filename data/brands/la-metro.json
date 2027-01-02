@@ -1,7 +1,9 @@
 {
-  "name": "LA Metro",
-  "zh": "洛杉矶地铁",
-  "zhHant": "洛杉磯地鐵",
+  "names": {
+    "en": "LA Metro",
+    "zh-Hans": "洛杉矶地铁",
+    "zh-Hant": "洛杉磯地鐵"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "洛杉矶地铁和巴士",

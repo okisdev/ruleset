@@ -1,7 +1,7 @@
 {
-  "name": "RingGo",
-  "zh": "RingGo",
-  "zhHant": "RingGo",
+  "names": {
+    "en": "RingGo"
+  },
   "owner": "easypark",
   "category": "lifestyle",
   "type": "parking",

@@ -1,7 +1,9 @@
 {
-  "name": "Abukuma Express",
-  "zh": "阿武隈急行",
-  "zhHant": "阿武隈急行",
+  "names": {
+    "en": "Abukuma Express",
+    "zh-Hans": "阿武隈急行",
+    "zh-Hant": "阿武隈急行"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

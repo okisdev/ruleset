@@ -1,7 +1,7 @@
 {
-  "name": "Lutacom",
-  "zh": "Lutacom",
-  "zhHant": "Lutacom",
+  "names": {
+    "en": "Lutacom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

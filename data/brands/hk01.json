@@ -1,7 +1,9 @@
 {
-  "name": "HK01",
-  "zh": "香港 01",
-  "zhHant": "香港 01",
+  "names": {
+    "en": "HK01",
+    "zh-Hans": "香港 01",
+    "zh-Hant": "香港 01"
+  },
   "category": "news",
   "type": "news",
   "about": "香港的网媒",

@@ -1,7 +1,7 @@
 {
-  "name": "Syokinet Solutions",
-  "zh": "Syokinet Solutions",
-  "zhHant": "Syokinet Solutions",
+  "names": {
+    "en": "Syokinet Solutions"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的宽带",

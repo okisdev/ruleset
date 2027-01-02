@@ -1,7 +1,9 @@
 {
-  "name": "Fuzhou Airlines",
-  "zh": "福州航空",
-  "zhHant": "福州航空",
+  "names": {
+    "en": "Fuzhou Airlines",
+    "zh-Hans": "福州航空",
+    "zh-Hant": "福州航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

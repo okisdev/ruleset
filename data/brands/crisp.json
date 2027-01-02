@@ -1,7 +1,7 @@
 {
-  "name": "Crisp",
-  "zh": "Crisp",
-  "zhHant": "Crisp",
+  "names": {
+    "en": "Crisp"
+  },
   "category": "developer",
   "type": "software",
   "about": "客服",

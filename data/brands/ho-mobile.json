@@ -1,7 +1,7 @@
 {
-  "name": "ho. Mobile",
-  "zh": "ho. Mobile",
-  "zhHant": "ho. Mobile",
+  "names": {
+    "en": "ho. Mobile"
+  },
   "owner": "swisscom-group",
   "category": "lifestyle",
   "type": "telecom",

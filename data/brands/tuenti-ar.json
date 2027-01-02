@@ -1,7 +1,9 @@
 {
-  "name": "Tuenti Argentina",
-  "zh": "Tuenti 阿根廷",
-  "zhHant": "Tuenti 阿根廷",
+  "names": {
+    "en": "Tuenti Argentina",
+    "zh-Hans": "Tuenti 阿根廷",
+    "zh-Hant": "Tuenti 阿根廷"
+  },
   "owner": "telecom-argentina",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Kate Spade",
-  "zh": "凯特·丝蓓",
-  "zhHant": "凱特·絲蓓",
+  "names": {
+    "en": "Kate Spade",
+    "zh-Hans": "凯特·丝蓓",
+    "zh-Hant": "凱特·絲蓓"
+  },
   "owner": "tapestry",
   "category": "shopping",
   "type": "clothing",

@@ -1,7 +1,9 @@
 {
-  "name": "StarFlyer",
-  "zh": "星悦航空",
-  "zhHant": "星悦航空",
+  "names": {
+    "en": "StarFlyer",
+    "zh-Hans": "星悦航空",
+    "zh-Hant": "星悦航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

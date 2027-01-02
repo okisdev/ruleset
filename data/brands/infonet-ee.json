@@ -1,7 +1,9 @@
 {
-  "name": "Infonet Estonia",
-  "zh": "Infonet 爱沙尼亚",
-  "zhHant": "Infonet 愛沙尼亞",
+  "names": {
+    "en": "Infonet Estonia",
+    "zh-Hans": "Infonet 爱沙尼亚",
+    "zh-Hant": "Infonet 愛沙尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱沙尼亚的宽带",

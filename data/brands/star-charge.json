@@ -1,7 +1,9 @@
 {
-  "name": "Star Charge",
-  "zh": "星星充电",
-  "zhHant": "星星充電",
+  "names": {
+    "en": "Star Charge",
+    "zh-Hans": "星星充电",
+    "zh-Hant": "星星充電"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "充电网络",

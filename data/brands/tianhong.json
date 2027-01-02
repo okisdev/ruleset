@@ -1,7 +1,9 @@
 {
-  "name": "Tianhong Fund",
-  "zh": "天弘基金",
-  "zhHant": "天弘基金",
+  "names": {
+    "en": "Tianhong Fund",
+    "zh-Hans": "天弘基金",
+    "zh-Hant": "天弘基金"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金公司",

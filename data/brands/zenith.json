@@ -1,7 +1,9 @@
 {
-  "name": "Zenith",
-  "zh": "真力时",
-  "zhHant": "真力時",
+  "names": {
+    "en": "Zenith",
+    "zh-Hans": "真力时",
+    "zh-Hant": "真力時"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "jewelry",

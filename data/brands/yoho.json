@@ -1,7 +1,9 @@
 {
-  "name": "YOHO",
-  "zh": "友和",
-  "zhHant": "友和",
+  "names": {
+    "en": "YOHO",
+    "zh-Hans": "友和",
+    "zh-Hant": "友和"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "香港的数码电商",

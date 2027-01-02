@@ -1,7 +1,7 @@
 {
-  "name": "Uus Programm",
-  "zh": "Uus Programm",
-  "zhHant": "Uus Programm",
+  "names": {
+    "en": "Uus Programm"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱沙尼亚的宽带",

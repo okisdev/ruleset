@@ -1,7 +1,9 @@
 {
-  "name": "Red Wings Airlines",
-  "zh": "红翼航空",
-  "zhHant": "紅翼航空",
+  "names": {
+    "en": "Red Wings Airlines",
+    "zh-Hans": "红翼航空",
+    "zh-Hant": "紅翼航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司",

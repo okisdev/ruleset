@@ -1,7 +1,9 @@
 {
-  "name": "Okashi Land",
-  "zh": "零食物语",
-  "zhHant": "零食物語",
+  "names": {
+    "en": "Okashi Land",
+    "zh-Hans": "零食物语",
+    "zh-Hant": "零食物語"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "香港的零食店",

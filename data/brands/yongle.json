@@ -1,7 +1,9 @@
 {
-  "name": "Yongle",
-  "zh": "永乐票务",
-  "zhHant": "永樂票務",
+  "names": {
+    "en": "Yongle",
+    "zh-Hans": "永乐票务",
+    "zh-Hant": "永樂票務"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "演出票",

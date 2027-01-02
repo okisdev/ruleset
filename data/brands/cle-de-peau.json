@@ -1,7 +1,9 @@
 {
-  "name": "Clé de Peau Beauté",
-  "zh": "肌肤之钥",
-  "zhHant": "肌膚之鑰",
+  "names": {
+    "en": "Clé de Peau Beauté",
+    "zh-Hans": "肌肤之钥",
+    "zh-Hant": "肌膚之鑰"
+  },
   "owner": "shiseido",
   "category": "shopping",
   "type": "health-beauty",

@@ -1,7 +1,9 @@
 {
-  "name": "Zhao Yiming",
-  "zh": "赵一鸣零食",
-  "zhHant": "趙一鳴零食",
+  "names": {
+    "en": "Zhao Yiming",
+    "zh-Hans": "赵一鸣零食",
+    "zh-Hant": "趙一鳴零食"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "量贩零食",

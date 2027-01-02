@@ -1,7 +1,9 @@
 {
-  "name": "Hawaiian Airlines",
-  "zh": "夏威夷航空",
-  "zhHant": "夏威夷航空",
+  "names": {
+    "en": "Hawaiian Airlines",
+    "zh-Hans": "夏威夷航空",
+    "zh-Hant": "夏威夷航空"
+  },
   "owner": "alaska-air",
   "category": "lifestyle",
   "type": "airline",

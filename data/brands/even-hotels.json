@@ -1,7 +1,9 @@
 {
-  "name": "EVEN Hotels",
-  "zh": "逸衡酒店",
-  "zhHant": "逸衡酒店",
+  "names": {
+    "en": "EVEN Hotels",
+    "zh-Hans": "逸衡酒店",
+    "zh-Hant": "逸衡酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

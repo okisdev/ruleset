@@ -20,7 +20,10 @@ test('every label of the map that depends on the language changes with it', () =
   const changed = labelsOf(zhHant).map(([layer, property]) => `${layer} ${property}`);
   const other = textsOf(zhHant);
   const differs = [...textsOf(en)].filter(([key, text]) => text !== other.get(key)).map(([key]) => key);
-  assert.ok(differs.includes('town text-field'));
+  assert.ok(differs.includes('street-name text-field'));
+  assert.equal(other.get('town text-field'), '["get","title"]');
+  const street = ['coalesce', ['get', 'name:zh-Hant'], ['get', 'name:zh'], ['get', 'name'], ''];
+  assert.equal(other.get('street-name text-field'), JSON.stringify(street));
   assert.deepEqual(
     differs.filter((key) => !changed.includes(key)),
     [],

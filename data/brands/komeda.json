@@ -1,7 +1,9 @@
 {
-  "name": "Komeda's Coffee",
-  "zh": "客美多咖啡",
-  "zhHant": "客美多咖啡",
+  "names": {
+    "en": "Komeda's Coffee",
+    "zh-Hans": "客美多咖啡",
+    "zh-Hant": "客美多咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "日本的咖啡",

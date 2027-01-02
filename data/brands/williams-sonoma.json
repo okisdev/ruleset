@@ -1,7 +1,7 @@
 {
-  "name": "Williams Sonoma",
-  "zh": "Williams Sonoma",
-  "zhHant": "Williams Sonoma",
+  "names": {
+    "en": "Williams Sonoma"
+  },
   "owner": "williams-sonoma",
   "category": "shopping",
   "type": "furniture",

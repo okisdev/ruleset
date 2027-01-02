@@ -1,7 +1,7 @@
 {
-  "name": "Tello",
-  "zh": "Tello",
-  "zhHant": "Tello",
+  "names": {
+    "en": "Tello"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的手机卡",

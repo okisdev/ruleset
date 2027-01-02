@@ -1,7 +1,9 @@
 {
-  "name": "The Home Depot",
-  "zh": "家得宝",
-  "zhHant": "家得寶",
+  "names": {
+    "en": "The Home Depot",
+    "zh-Hans": "家得宝",
+    "zh-Hant": "家得寶"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "美国的家装建材",

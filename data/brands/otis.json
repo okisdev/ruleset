@@ -1,7 +1,9 @@
 {
-  "name": "Otis",
-  "zh": "奥的斯电梯",
-  "zhHant": "奧的斯電梯",
+  "names": {
+    "en": "Otis",
+    "zh-Hans": "奥的斯电梯",
+    "zh-Hant": "奧的斯電梯"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电梯",

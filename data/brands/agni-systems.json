@@ -1,7 +1,7 @@
 {
-  "name": "Agni Systems",
-  "zh": "Agni Systems",
-  "zhHant": "Agni Systems",
+  "names": {
+    "en": "Agni Systems"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

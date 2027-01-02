@@ -1,7 +1,7 @@
 {
-  "name": "Westair Aviation",
-  "zh": "Westair Aviation",
-  "zhHant": "Westair Aviation",
+  "names": {
+    "en": "Westair Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "纳米比亚的航空公司",

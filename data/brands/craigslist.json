@@ -1,7 +1,7 @@
 {
-  "name": "Craigslist",
-  "zh": "Craigslist",
-  "zhHant": "Craigslist",
+  "names": {
+    "en": "Craigslist"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "美国的分类信息",

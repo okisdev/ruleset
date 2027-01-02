@@ -1,7 +1,9 @@
 {
-  "name": "Royal Caribbean",
-  "zh": "皇家加勒比",
-  "zhHant": "皇家加勒比",
+  "names": {
+    "en": "Royal Caribbean",
+    "zh-Hans": "皇家加勒比",
+    "zh-Hant": "皇家加勒比"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

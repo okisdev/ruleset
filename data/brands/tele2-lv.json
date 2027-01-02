@@ -1,7 +1,9 @@
 {
-  "name": "Tele2 Latvia",
-  "zh": "Tele2 拉脱维亚",
-  "zhHant": "Tele2 拉脫維亞",
+  "names": {
+    "en": "Tele2 Latvia",
+    "zh-Hans": "Tele2 拉脱维亚",
+    "zh-Hant": "Tele2 拉脫維亞"
+  },
   "owner": "tele2-group",
   "category": "lifestyle",
   "type": "telecom",

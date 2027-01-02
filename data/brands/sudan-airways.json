@@ -1,7 +1,9 @@
 {
-  "name": "Sudan Airways",
-  "zh": "苏丹航空",
-  "zhHant": "蘇丹航空",
+  "names": {
+    "en": "Sudan Airways",
+    "zh-Hans": "苏丹航空",
+    "zh-Hant": "蘇丹航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "苏丹的航空公司",

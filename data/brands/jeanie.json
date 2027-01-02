@@ -1,7 +1,7 @@
 {
-  "name": "Jeanie",
-  "zh": "Jeanie",
-  "zhHant": "Jeanie",
+  "names": {
+    "en": "Jeanie"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

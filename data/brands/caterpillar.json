@@ -1,7 +1,9 @@
 {
-  "name": "Caterpillar",
-  "zh": "卡特彼勒",
-  "zhHant": "卡特彼勒",
+  "names": {
+    "en": "Caterpillar",
+    "zh-Hans": "卡特彼勒",
+    "zh-Hant": "卡特彼勒"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "工程机械",

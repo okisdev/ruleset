@@ -1,7 +1,9 @@
 {
-  "name": "Guinness",
-  "zh": "健力士",
-  "zhHant": "健力士",
+  "names": {
+    "en": "Guinness",
+    "zh-Hans": "健力士",
+    "zh-Hant": "健力士"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "啤酒",

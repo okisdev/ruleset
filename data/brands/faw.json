@@ -1,7 +1,9 @@
 {
-  "name": "FAW",
-  "zh": "中国一汽",
-  "zhHant": "中國一汽",
+  "names": {
+    "en": "FAW",
+    "zh-Hans": "中国一汽",
+    "zh-Hant": "中國一汽"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

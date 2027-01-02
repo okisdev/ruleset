@@ -1,7 +1,7 @@
 {
-  "name": "n8n",
-  "zh": "n8n",
-  "zhHant": "n8n",
+  "names": {
+    "en": "n8n"
+  },
   "category": "productivity",
   "type": "software",
   "about": "自动化",

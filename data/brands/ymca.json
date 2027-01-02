@@ -1,7 +1,9 @@
 {
-  "name": "YMCA",
-  "zh": "基督教青年会",
-  "zhHant": "基督教青年會",
+  "names": {
+    "en": "YMCA",
+    "zh-Hans": "基督教青年会",
+    "zh-Hant": "基督教青年會"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "社区健身",

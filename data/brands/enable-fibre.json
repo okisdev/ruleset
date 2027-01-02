@@ -1,7 +1,7 @@
 {
-  "name": "Enable Fibre",
-  "zh": "Enable Fibre",
-  "zhHant": "Enable Fibre",
+  "names": {
+    "en": "Enable Fibre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "COS",
-  "zh": "COS",
-  "zhHant": "COS",
+  "names": {
+    "en": "COS"
+  },
   "owner": "hm-group",
   "category": "shopping",
   "type": "clothing",

@@ -1,4 +1,4 @@
 {
-  "ascension-island": {"name":"Ascension Island","zh":"阿森松岛","zhHant":"阿森松島","subdivision":"AC","position":[-14.35,-7.95],"timezone":"Atlantic/St_Helena","wikidata":"Q46197"},
-  "jamestown": {"name":"Jamestown","zh":"詹姆斯敦","zhHant":"詹姆斯敦","subdivision":"HL","position":[-5.7179,-15.9251],"timezone":"Atlantic/St_Helena","wikidata":"Q30970"}
+  "ascension-island": {"names":{"en":"Ascension Island","zh-Hans":"阿森松岛","zh-Hant":"阿森松島"},"subdivision":"AC","position":[-14.35,-7.95],"timezone":"Atlantic/St_Helena","wikidata":"Q46197"},
+  "jamestown": {"names":{"en":"Jamestown","zh-Hans":"詹姆斯敦","zh-Hant":"詹姆斯敦"},"subdivision":"HL","position":[-5.7179,-15.9251],"timezone":"Atlantic/St_Helena","wikidata":"Q30970"}
 }

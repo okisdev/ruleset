@@ -1,7 +1,7 @@
 {
-  "name": "Equinox",
-  "zh": "Equinox",
-  "zhHant": "Equinox",
+  "names": {
+    "en": "Equinox"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "美国的高级健身房",

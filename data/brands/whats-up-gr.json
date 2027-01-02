@@ -1,7 +1,9 @@
 {
-  "name": "What's Up Greece",
-  "zh": "What's Up 希腊",
-  "zhHant": "What's Up 希臘",
+  "names": {
+    "en": "What's Up Greece",
+    "zh-Hans": "What's Up 希腊",
+    "zh-Hant": "What's Up 希臘"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Xunyou",
-  "zh": "迅游加速器",
-  "zhHant": "迅遊加速器",
+  "names": {
+    "en": "Xunyou",
+    "zh-Hans": "迅游加速器",
+    "zh-Hant": "迅遊加速器"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏加速器",

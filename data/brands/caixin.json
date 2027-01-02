@@ -1,7 +1,9 @@
 {
-  "name": "Caixin",
-  "zh": "财新",
-  "zhHant": "財新",
+  "names": {
+    "en": "Caixin",
+    "zh-Hans": "财新",
+    "zh-Hant": "財新"
+  },
   "category": "news",
   "type": "news",
   "about": "财经新闻",

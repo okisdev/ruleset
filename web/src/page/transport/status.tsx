@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import type { Line } from 'atlas-pipeline/transport/model';
 import { linesOf, noticesOf } from '../../transport/live.ts';
 import { useWords } from '../language.ts';
@@ -35,7 +36,7 @@ export function Status({ view, lines }: { view: OpenView; lines?: Line[] }) {
       <div className="notices">
         {lifts.map((notice, i) => (
           <p key={i}>
-            {[net.place(notice.place)?.[words.field], said(notice.text, words)].filter(Boolean).join(' · ')}
+            {[titleOf(net.place(notice.place), words.tag), said(notice.text, words)].filter(Boolean).join(' · ')}
           </p>
         ))}
       </div>

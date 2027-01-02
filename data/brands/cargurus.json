@@ -1,7 +1,7 @@
 {
-  "name": "CarGurus",
-  "zh": "CarGurus",
-  "zhHant": "CarGurus",
+  "names": {
+    "en": "CarGurus"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "美国的二手车",

@@ -1,11 +1,11 @@
 {
-  "eros-airport": {"iata":"ERS","icao":"FYWE","type":"medium","name":"Eros Airport","zh":"厄洛斯机场","zhHant":"厄洛斯機場","city":"na-windhoek","timezone":"Africa/Windhoek","position":[17.079,-22.6049]},
-  "halali-airport": {"iata":"HAL","icao":"FYHI","type":"small","name":"Halali Airport","zh":"哈拉立机场","zhHant":"哈拉立機場","city":{"name":"Halali","zh":"哈拉立","zhHant":"哈拉立"},"timezone":"Africa/Windhoek","position":[16.4585,-19.0285]},
-  "hosea-kutako-international-airport": {"iata":"WDH","icao":"FYWH","type":"large","name":"Hosea Kutako International Airport","zh":"霍齐亚·库塔科国际机场","zhHant":"霍齊亞·庫塔科國際機場","city":"na-windhoek","timezone":"Africa/Windhoek","position":[17.4709,-22.4799]},
-  "katima-mulilo-airport": {"iata":"MPA","icao":"FYKM","type":"medium","name":"Katima Mulilo Airport","zh":"卡蒂马穆利洛机场","zhHant":"卡蒂馬穆利洛機場","city":"na-katima-mulilo","timezone":"Africa/Windhoek","position":[24.1767,-17.6343]},
-  "luderitz-airport": {"iata":"LUD","icao":"FYLZ","type":"medium","name":"Luderitz Airport","zh":"吕德里茨机场","zhHant":"呂德里茨機場","city":"na-luderitz","timezone":"Africa/Windhoek","position":[15.2429,-26.6874]},
-  "ondangwa-airport": {"iata":"OND","icao":"FYOA","type":"medium","name":"Ondangwa Airport","zh":"翁丹瓜机场","zhHant":"翁丹瓜機場","city":"na-ondangwa","timezone":"Africa/Windhoek","position":[15.9526,-17.8782]},
-  "oranjemund-airport": {"iata":"OMD","icao":"FYOG","type":"medium","name":"Oranjemund Airport","zh":"奥兰治蒙德机场","zhHant":"奧蘭治蒙德機場","city":"na-oranjemund","timezone":"Africa/Windhoek","position":[16.4464,-28.5853]},
-  "rundu-airport": {"iata":"NDU","icao":"FYRU","type":"medium","name":"Rundu Airport","zh":"龙杜机场","zhHant":"龍杜機場","city":"na-rundu","timezone":"Africa/Windhoek","position":[19.7194,-17.9565]},
-  "walvis-bay-international-airport": {"iata":"WVB","icao":"FYWB","type":"large","name":"Walvis Bay International Airport","zh":"鲸湾港","zhHant":"鯨灣港","city":"na-walvis-bay","timezone":"Africa/Windhoek","position":[14.6471,-22.9793]}
+  "eros-airport": {"iata":"ERS","icao":"FYWE","type":"medium","names":{"en":"Eros Airport","zh-Hans":"厄洛斯机场","zh-Hant":"厄洛斯機場"},"city":"na-windhoek","timezone":"Africa/Windhoek","position":[17.079,-22.6049]},
+  "halali-airport": {"iata":"HAL","icao":"FYHI","type":"small","names":{"en":"Halali Airport","zh-Hans":"哈拉立机场","zh-Hant":"哈拉立機場"},"city":{"names":{"en":"Halali","zh-Hans":"哈拉立","zh-Hant":"哈拉立"}},"timezone":"Africa/Windhoek","position":[16.4585,-19.0285]},
+  "hosea-kutako-international-airport": {"iata":"WDH","icao":"FYWH","type":"large","names":{"en":"Hosea Kutako International Airport","zh-Hans":"霍齐亚·库塔科国际机场","zh-Hant":"霍齊亞·庫塔科國際機場"},"city":"na-windhoek","timezone":"Africa/Windhoek","position":[17.4709,-22.4799]},
+  "katima-mulilo-airport": {"iata":"MPA","icao":"FYKM","type":"medium","names":{"en":"Katima Mulilo Airport","zh-Hans":"卡蒂马穆利洛机场","zh-Hant":"卡蒂馬穆利洛機場"},"city":"na-katima-mulilo","timezone":"Africa/Windhoek","position":[24.1767,-17.6343]},
+  "luderitz-airport": {"iata":"LUD","icao":"FYLZ","type":"medium","names":{"en":"Luderitz Airport","zh-Hans":"吕德里茨机场","zh-Hant":"呂德里茨機場"},"city":"na-luderitz","timezone":"Africa/Windhoek","position":[15.2429,-26.6874]},
+  "ondangwa-airport": {"iata":"OND","icao":"FYOA","type":"medium","names":{"en":"Ondangwa Airport","zh-Hans":"翁丹瓜机场","zh-Hant":"翁丹瓜機場"},"city":"na-ondangwa","timezone":"Africa/Windhoek","position":[15.9526,-17.8782]},
+  "oranjemund-airport": {"iata":"OMD","icao":"FYOG","type":"medium","names":{"en":"Oranjemund Airport","zh-Hans":"奥兰治蒙德机场","zh-Hant":"奧蘭治蒙德機場"},"city":"na-oranjemund","timezone":"Africa/Windhoek","position":[16.4464,-28.5853]},
+  "rundu-airport": {"iata":"NDU","icao":"FYRU","type":"medium","names":{"en":"Rundu Airport","zh-Hans":"龙杜机场","zh-Hant":"龍杜機場"},"city":"na-rundu","timezone":"Africa/Windhoek","position":[19.7194,-17.9565]},
+  "walvis-bay-international-airport": {"iata":"WVB","icao":"FYWB","type":"large","names":{"en":"Walvis Bay International Airport","zh-Hans":"鲸湾港","zh-Hant":"鯨灣港"},"city":"na-walvis-bay","timezone":"Africa/Windhoek","position":[14.6471,-22.9793]}
 }

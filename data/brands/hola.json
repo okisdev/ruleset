@@ -1,7 +1,9 @@
 {
-  "name": "Hola",
-  "zh": "特力和乐",
-  "zhHant": "特力和樂",
+  "names": {
+    "en": "Hola",
+    "zh-Hans": "特力和乐",
+    "zh-Hant": "特力和樂"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家居",

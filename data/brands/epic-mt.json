@@ -1,7 +1,9 @@
 {
-  "name": "Epic Malta",
-  "zh": "Epic 马耳他",
-  "zhHant": "Epic 馬耳他",
+  "names": {
+    "en": "Epic Malta",
+    "zh-Hans": "Epic 马耳他",
+    "zh-Hant": "Epic 馬耳他"
+  },
   "owner": "monaco-telecom",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Sexy Tea",
-  "zh": "茶颜悦色",
-  "zhHant": "茶顏悅色",
+  "names": {
+    "en": "Sexy Tea",
+    "zh-Hans": "茶颜悦色",
+    "zh-Hant": "茶顏悅色"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "长沙的茶饮",

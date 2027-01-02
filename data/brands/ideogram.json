@@ -1,7 +1,7 @@
 {
-  "name": "Ideogram",
-  "zh": "Ideogram",
-  "zhHant": "Ideogram",
+  "names": {
+    "en": "Ideogram"
+  },
   "category": "ai",
   "type": "ai",
   "about": "图像生成",

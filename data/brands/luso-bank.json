@@ -1,7 +1,9 @@
 {
-  "name": "Luso International Bank",
-  "zh": "澳门国际银行",
-  "zhHant": "澳門國際銀行",
+  "names": {
+    "en": "Luso International Bank",
+    "zh-Hans": "澳门国际银行",
+    "zh-Hant": "澳門國際銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "澳门的银行",

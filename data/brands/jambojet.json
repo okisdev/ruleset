@@ -1,7 +1,7 @@
 {
-  "name": "Jambojet",
-  "zh": "Jambojet",
-  "zhHant": "Jambojet",
+  "names": {
+    "en": "Jambojet"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "肯尼亚的航空公司",

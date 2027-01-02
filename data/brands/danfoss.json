@@ -1,7 +1,9 @@
 {
-  "name": "Danfoss",
-  "zh": "丹佛斯",
-  "zhHant": "丹佛斯",
+  "names": {
+    "en": "Danfoss",
+    "zh-Hans": "丹佛斯",
+    "zh-Hant": "丹佛斯"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "供暖与制冷",

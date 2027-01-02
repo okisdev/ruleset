@@ -1,13 +1,13 @@
 {
-  "belize-city": {"name":"Belize City","zh":"伯利兹市","zhHant":"貝里斯市","subdivision":"BZ","position":[-88.1884,17.4987],"timezone":"America/Belize","population":63000,"wikidata":"Q108223"},
-  "belmopan": {"name":"Belmopan","zh":"贝尔墨邦","zhHant":"貝爾墨邦","subdivision":"CY","position":[-88.7671,17.252],"timezone":"America/Belize","population":15000,"wikidata":"Q3043"},
-  "caye-caulker": {"name":"Caye Caulker","zh":"考克岛","zhHant":"考克島","position":[-88.029,17.7422],"timezone":"America/Belize","wikidata":"Q1051967"},
-  "caye-chapel": {"name":"Caye Chapel","zh":"Caye Chapel","zhHant":"Caye Chapel","position":[-88.0425,17.6958],"timezone":"America/Belize","wikidata":"Q5055296"},
-  "corozal": {"name":"Corozal","zh":"科罗萨尔","zhHant":"科羅薩爾","subdivision":"CZL","position":[-88.388,18.398],"timezone":"America/Belize","population":8700,"wikidata":"Q882907"},
-  "dangriga": {"name":"Dangriga","zh":"丹格里加","zhHant":"丹格里加","subdivision":"SC","position":[-88.22,16.97],"timezone":"America/Belize","population":11000,"wikidata":"Q888300"},
-  "el-cayo": {"name":"El Cayo","zh":"埃尔卡约","zhHant":"卡約","subdivision":"CY","position":[-89.061,17.156],"timezone":"America/Belize"},
-  "independence": {"name":"Independence","zh":"Independence","zhHant":"Independence","subdivision":"SC","position":[-88.4167,16.5333],"timezone":"America/Belize","wikidata":"Q2688224"},
-  "orange-walk": {"name":"Orange Walk","zh":"橘园","zhHant":"橘園","subdivision":"OW","position":[-88.56,18.0904],"timezone":"America/Belize","population":21000,"wikidata":"Q882964"},
-  "placencia": {"name":"Placencia","zh":"普拉森舍","zhHant":"普拉森舍機場","position":[-88.3667,16.5139],"timezone":"America/Belize","wikidata":"Q2097877"},
-  "punta-gorda": {"name":"Punta Gorda","zh":"蓬塔戈尔达","zhHant":"蓬塔戈爾達","subdivision":"TOL","position":[-88.81,16.1003],"timezone":"America/Belize","population":7700,"wikidata":"Q883362"}
+  "belize-city": {"names":{"en":"Belize City","zh-Hans":"伯利兹市","zh-Hant":"貝里斯市"},"subdivision":"BZ","position":[-88.1884,17.4987],"timezone":"America/Belize","population":63000,"wikidata":"Q108223"},
+  "belmopan": {"names":{"en":"Belmopan","zh-Hans":"贝尔墨邦","zh-Hant":"貝爾墨邦"},"subdivision":"CY","position":[-88.7671,17.252],"timezone":"America/Belize","population":15000,"wikidata":"Q3043"},
+  "caye-caulker": {"names":{"en":"Caye Caulker","zh-Hans":"考克岛","zh-Hant":"考克島"},"position":[-88.029,17.7422],"timezone":"America/Belize","wikidata":"Q1051967"},
+  "caye-chapel": {"names":{"en":"Caye Chapel"},"position":[-88.0425,17.6958],"timezone":"America/Belize","wikidata":"Q5055296"},
+  "corozal": {"names":{"en":"Corozal","zh-Hans":"科罗萨尔","zh-Hant":"科羅薩爾"},"subdivision":"CZL","position":[-88.388,18.398],"timezone":"America/Belize","population":8700,"wikidata":"Q882907"},
+  "dangriga": {"names":{"en":"Dangriga","zh-Hans":"丹格里加","zh-Hant":"丹格里加"},"subdivision":"SC","position":[-88.22,16.97],"timezone":"America/Belize","population":11000,"wikidata":"Q888300"},
+  "el-cayo": {"names":{"en":"El Cayo","zh-Hans":"埃尔卡约","zh-Hant":"卡約"},"subdivision":"CY","position":[-89.061,17.156],"timezone":"America/Belize"},
+  "independence": {"names":{"en":"Independence"},"subdivision":"SC","position":[-88.4167,16.5333],"timezone":"America/Belize","wikidata":"Q2688224"},
+  "orange-walk": {"names":{"en":"Orange Walk","zh-Hans":"橘园","zh-Hant":"橘園"},"subdivision":"OW","position":[-88.56,18.0904],"timezone":"America/Belize","population":21000,"wikidata":"Q882964"},
+  "placencia": {"names":{"en":"Placencia","zh-Hans":"普拉森舍","zh-Hant":"普拉森舍機場"},"position":[-88.3667,16.5139],"timezone":"America/Belize","wikidata":"Q2097877"},
+  "punta-gorda": {"names":{"en":"Punta Gorda","zh-Hans":"蓬塔戈尔达","zh-Hant":"蓬塔戈爾達"},"subdivision":"TOL","position":[-88.81,16.1003],"timezone":"America/Belize","population":7700,"wikidata":"Q883362"}
 }

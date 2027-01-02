@@ -1,7 +1,9 @@
 {
-  "name": "Lianhua Supermarket",
-  "zh": "联华超市",
-  "zhHant": "聯華超市",
+  "names": {
+    "en": "Lianhua Supermarket",
+    "zh-Hans": "联华超市",
+    "zh-Hant": "聯華超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "上海的超市",

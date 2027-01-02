@@ -1,7 +1,9 @@
 {
-  "name": "The Washington Post",
-  "zh": "华盛顿邮报",
-  "zhHant": "華盛頓郵報",
+  "names": {
+    "en": "The Washington Post",
+    "zh-Hans": "华盛顿邮报",
+    "zh-Hant": "華盛頓郵報"
+  },
   "category": "news",
   "type": "news",
   "about": "报纸",

@@ -1,7 +1,7 @@
 {
-  "name": "Rupic",
-  "zh": "Rupic",
-  "zhHant": "Rupic",
+  "names": {
+    "en": "Rupic"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

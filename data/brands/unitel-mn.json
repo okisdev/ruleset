@@ -1,7 +1,9 @@
 {
-  "name": "Unitel Mongolia",
-  "zh": "Unitel 蒙古",
-  "zhHant": "Unitel 蒙古",
+  "names": {
+    "en": "Unitel Mongolia",
+    "zh-Hans": "Unitel 蒙古",
+    "zh-Hant": "Unitel 蒙古"
+  },
   "owner": "unitel-group-mn",
   "category": "lifestyle",
   "type": "telecom",

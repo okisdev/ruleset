@@ -1,7 +1,7 @@
 {
-  "name": "Executive Residency",
-  "zh": "Executive Residency",
-  "zhHant": "Executive Residency",
+  "names": {
+    "en": "Executive Residency"
+  },
   "owner": "best-western",
   "category": "lifestyle",
   "type": "lodging",

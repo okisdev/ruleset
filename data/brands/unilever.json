@@ -1,7 +1,9 @@
 {
-  "name": "Unilever",
-  "zh": "联合利华",
-  "zhHant": "聯合利華",
+  "names": {
+    "en": "Unilever",
+    "zh-Hans": "联合利华",
+    "zh-Hant": "聯合利華"
+  },
   "owner": "unilever",
   "category": "shopping",
   "type": "household",

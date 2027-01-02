@@ -1,7 +1,7 @@
 {
-  "name": "Dollywood",
-  "zh": "Dollywood",
-  "zhHant": "Dollywood",
+  "names": {
+    "en": "Dollywood"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "美国的乐园",

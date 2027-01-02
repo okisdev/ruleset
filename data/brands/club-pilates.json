@@ -1,7 +1,7 @@
 {
-  "name": "Club Pilates",
-  "zh": "Club Pilates",
-  "zhHant": "Club Pilates",
+  "names": {
+    "en": "Club Pilates"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "普拉提",

@@ -1,7 +1,9 @@
 {
-  "name": "Tommee Tippee",
-  "zh": "汤美星",
-  "zhHant": "湯美星",
+  "names": {
+    "en": "Tommee Tippee",
+    "zh-Hans": "汤美星",
+    "zh-Hant": "湯美星"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "奶瓶",

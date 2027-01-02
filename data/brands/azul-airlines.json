@@ -1,7 +1,9 @@
 {
-  "name": "Azul",
-  "zh": "巴西蓝色航空",
-  "zhHant": "巴西藍色航空",
+  "names": {
+    "en": "Azul",
+    "zh-Hans": "巴西蓝色航空",
+    "zh-Hant": "巴西藍色航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴西的航空公司",

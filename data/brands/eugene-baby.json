@@ -1,7 +1,9 @@
 {
-  "name": "Eugene Baby",
-  "zh": "荷花亲子",
-  "zhHant": "荷花親子",
+  "names": {
+    "en": "Eugene Baby",
+    "zh-Hans": "荷花亲子",
+    "zh-Hant": "荷花親子"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "香港的母婴连锁",

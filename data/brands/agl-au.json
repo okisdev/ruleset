@@ -1,7 +1,7 @@
 {
-  "name": "AGL",
-  "zh": "AGL",
-  "zhHant": "AGL",
+  "names": {
+    "en": "AGL"
+  },
   "owner": "agl-energy",
   "category": "lifestyle",
   "type": "utility",

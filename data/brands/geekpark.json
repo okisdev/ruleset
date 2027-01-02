@@ -1,7 +1,9 @@
 {
-  "name": "GeekPark",
-  "zh": "极客公园",
-  "zhHant": "極客公園",
+  "names": {
+    "en": "GeekPark",
+    "zh-Hans": "极客公园",
+    "zh-Hant": "極客公園"
+  },
   "category": "news",
   "type": "news",
   "about": "科技新闻",

@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Ukraine",
-  "zh": "Vodafone 乌克兰",
-  "zhHant": "Vodafone 烏克蘭",
+  "names": {
+    "en": "Vodafone Ukraine",
+    "zh-Hans": "Vodafone 乌克兰",
+    "zh-Hant": "Vodafone 烏克蘭"
+  },
   "owner": "neqsol",
   "category": "lifestyle",
   "type": "telecom",

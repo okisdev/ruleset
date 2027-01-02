@@ -1,4 +1,4 @@
 {
-  "02chhkx27": {"name":"American Hospital Kosovo","local":"Spitali Amerikan Kosovo","place":"Pristina","position":[21.1669,42.6727],"near":true,"domains":["spitaliamerikan.com"],"url":"https://ks.spitaliamerikan.com","established":2012,"links":0},
-  "04hy66n19": {"name":"Eye Hospital Prishtinë","aliases":["Eye Hospital Prishtine","Eye Hospital Pristina","Eye Hospital Pristina Kosovo"],"place":"Pristina","position":[21.1669,42.6727],"near":true,"domains":["eyehospitalks.com"],"url":"https://eyehospitalks.com/","links":0}
+  "02chhkx27": {"names":{"en":"American Hospital Kosovo","sq":"Spitali Amerikan Kosovo"},"place":"Pristina","position":[21.1669,42.6727],"near":true,"domains":["spitaliamerikan.com"],"url":"https://ks.spitaliamerikan.com","established":2012,"links":0},
+  "04hy66n19": {"names":{"en":"Eye Hospital Prishtinë"},"aliases":["Eye Hospital Prishtine","Eye Hospital Pristina","Eye Hospital Pristina Kosovo"],"place":"Pristina","position":[21.1669,42.6727],"near":true,"domains":["eyehospitalks.com"],"url":"https://eyehospitalks.com/","links":0}
 }

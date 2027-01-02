@@ -1,7 +1,9 @@
 {
-  "name": "LCSC",
-  "zh": "立创商城",
-  "zhHant": "立創商城",
+  "names": {
+    "en": "LCSC",
+    "zh-Hans": "立创商城",
+    "zh-Hant": "立創商城"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电子元件",

@@ -1,7 +1,9 @@
 {
-  "name": "Eurowings",
-  "zh": "欧洲之翼",
-  "zhHant": "歐洲之翼",
+  "names": {
+    "en": "Eurowings",
+    "zh-Hans": "欧洲之翼",
+    "zh-Hant": "歐洲之翼"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "德国的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Changi Airport",
-  "zh": "樟宜机场",
-  "zhHant": "樟宜機場",
+  "names": {
+    "en": "Changi Airport",
+    "zh-Hans": "樟宜机场",
+    "zh-Hant": "樟宜機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "新加坡的机场",

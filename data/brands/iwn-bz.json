@@ -1,7 +1,7 @@
 {
-  "name": "Infinite Wireless & Networking",
-  "zh": "Infinite Wireless & Networking",
-  "zhHant": "Infinite Wireless & Networking",
+  "names": {
+    "en": "Infinite Wireless & Networking"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伯利兹的宽带",

@@ -1,3 +1,3 @@
 {
-  "04j4j0a75": {"name":"National University of Lesotho","zh":"莱索托国立大学","zhHant":"萊索托國立大學","aliases":["NUL"],"place":"Maseru","position":[27.7231,-29.4506],"domains":["nul.ls"],"url":"https://www.nul.ls","established":1945,"links":23}
+  "04j4j0a75": {"names":{"en":"National University of Lesotho","zh-Hans":"莱索托国立大学","zh-Hant":"萊索托國立大學"},"aliases":["NUL"],"place":"Maseru","position":[27.7231,-29.4506],"domains":["nul.ls"],"url":"https://www.nul.ls","established":1945,"links":23}
 }

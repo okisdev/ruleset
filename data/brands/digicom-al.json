@@ -1,7 +1,9 @@
 {
-  "name": "Digicom Albania",
-  "zh": "Digicom 阿尔巴尼亚",
-  "zhHant": "Digicom 阿爾巴尼亞",
+  "names": {
+    "en": "Digicom Albania",
+    "zh-Hans": "Digicom 阿尔巴尼亚",
+    "zh-Hant": "Digicom 阿爾巴尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿尔巴尼亚的宽带",

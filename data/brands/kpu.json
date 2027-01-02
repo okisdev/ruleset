@@ -1,7 +1,7 @@
 {
-  "name": "KPU Telecommunications",
-  "zh": "KPU Telecommunications",
-  "zhHant": "KPU Telecommunications",
+  "names": {
+    "en": "KPU Telecommunications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

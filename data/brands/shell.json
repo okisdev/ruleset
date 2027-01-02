@@ -1,7 +1,9 @@
 {
-  "name": "Shell",
-  "zh": "壳牌",
-  "zhHant": "殼牌",
+  "names": {
+    "en": "Shell",
+    "zh-Hans": "壳牌",
+    "zh-Hant": "殼牌"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油和充电",

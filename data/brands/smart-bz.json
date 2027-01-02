@@ -1,7 +1,9 @@
 {
-  "name": "Smart Belize",
-  "zh": "Smart 伯利兹",
-  "zhHant": "Smart 伯利茲",
+  "names": {
+    "en": "Smart Belize",
+    "zh-Hans": "Smart 伯利兹",
+    "zh-Hant": "Smart 伯利茲"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伯利兹的运营商",

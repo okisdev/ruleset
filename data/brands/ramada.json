@@ -1,7 +1,9 @@
 {
-  "name": "Ramada",
-  "zh": "华美达酒店",
-  "zhHant": "華美達酒店",
+  "names": {
+    "en": "Ramada",
+    "zh-Hans": "华美达酒店",
+    "zh-Hant": "華美達酒店"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

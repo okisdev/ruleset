@@ -1,7 +1,9 @@
 {
-  "name": "Atwell Suites",
-  "zh": "筑格酒店",
-  "zhHant": "築格酒店",
+  "names": {
+    "en": "Atwell Suites",
+    "zh-Hans": "筑格酒店",
+    "zh-Hant": "築格酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

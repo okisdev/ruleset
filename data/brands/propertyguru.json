@@ -1,7 +1,7 @@
 {
-  "name": "PropertyGuru",
-  "zh": "PropertyGuru",
-  "zhHant": "PropertyGuru",
+  "names": {
+    "en": "PropertyGuru"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "新加坡的房产平台",

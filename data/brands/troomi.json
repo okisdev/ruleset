@@ -1,7 +1,7 @@
 {
-  "name": "Troomi Wireless",
-  "zh": "Troomi Wireless",
-  "zhHant": "Troomi Wireless",
+  "names": {
+    "en": "Troomi Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

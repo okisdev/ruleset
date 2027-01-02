@@ -1,7 +1,9 @@
 {
-  "name": "3TREES",
-  "zh": "三棵树",
-  "zhHant": "三棵樹",
+  "names": {
+    "en": "3TREES",
+    "zh-Hans": "三棵树",
+    "zh-Hant": "三棵樹"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "涂料",

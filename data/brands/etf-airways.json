@@ -1,7 +1,7 @@
 {
-  "name": "ETF Airways",
-  "zh": "ETF Airways",
-  "zhHant": "ETF Airways",
+  "names": {
+    "en": "ETF Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "克罗地亚的航空公司",

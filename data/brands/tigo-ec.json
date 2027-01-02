@@ -1,7 +1,9 @@
 {
-  "name": "Tigo Ecuador",
-  "zh": "Tigo 厄瓜多尔",
-  "zhHant": "Tigo 厄瓜多爾",
+  "names": {
+    "en": "Tigo Ecuador",
+    "zh-Hans": "Tigo 厄瓜多尔",
+    "zh-Hant": "Tigo 厄瓜多爾"
+  },
   "owner": "millicom",
   "category": "lifestyle",
   "type": "telecom",

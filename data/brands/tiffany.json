@@ -1,7 +1,9 @@
 {
-  "name": "Tiffany & Co.",
-  "zh": "蒂芙尼",
-  "zhHant": "蒂芙尼",
+  "names": {
+    "en": "Tiffany & Co.",
+    "zh-Hans": "蒂芙尼",
+    "zh-Hant": "蒂芙尼"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "jewelry",

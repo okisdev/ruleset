@@ -1,7 +1,7 @@
 {
-  "name": "PAL Airlines",
-  "zh": "PAL Airlines",
-  "zhHant": "PAL Airlines",
+  "names": {
+    "en": "PAL Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

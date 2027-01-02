@@ -1,7 +1,9 @@
 {
-  "name": "National Government Service Platform",
-  "zh": "国家政务服务平台",
-  "zhHant": "國家政務服務平台",
+  "names": {
+    "en": "National Government Service Platform",
+    "zh-Hans": "国家政务服务平台",
+    "zh-Hant": "國家政務服務平台"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "政务服务",

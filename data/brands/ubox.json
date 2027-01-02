@@ -1,7 +1,9 @@
 {
-  "name": "Ubox",
-  "zh": "友宝",
-  "zhHant": "友寶",
+  "names": {
+    "en": "Ubox",
+    "zh-Hans": "友宝",
+    "zh-Hant": "友寶"
+  },
   "category": "shopping",
   "type": "vending",
   "about": "自动售货",

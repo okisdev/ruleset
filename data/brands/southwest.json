@@ -1,7 +1,9 @@
 {
-  "name": "Southwest Airlines",
-  "zh": "西南航空",
-  "zhHant": "西南航空",
+  "names": {
+    "en": "Southwest Airlines",
+    "zh-Hans": "西南航空",
+    "zh-Hant": "西南航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的廉价航空",

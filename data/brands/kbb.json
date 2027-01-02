@@ -1,7 +1,7 @@
 {
-  "name": "Kelley Blue Book",
-  "zh": "Kelley Blue Book",
-  "zhHant": "Kelley Blue Book",
+  "names": {
+    "en": "Kelley Blue Book"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "车价查询",

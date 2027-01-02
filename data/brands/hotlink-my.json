@@ -1,7 +1,7 @@
 {
-  "name": "Hotlink",
-  "zh": "Hotlink",
-  "zhHant": "Hotlink",
+  "names": {
+    "en": "Hotlink"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的虚拟运营商",

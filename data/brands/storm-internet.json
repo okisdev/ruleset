@@ -1,7 +1,7 @@
 {
-  "name": "Storm Internet",
-  "zh": "Storm Internet",
-  "zhHant": "Storm Internet",
+  "names": {
+    "en": "Storm Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

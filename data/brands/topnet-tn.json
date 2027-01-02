@@ -1,7 +1,9 @@
 {
-  "name": "Topnet Tunisia",
-  "zh": "Topnet 突尼斯",
-  "zhHant": "Topnet 突尼西亞",
+  "names": {
+    "en": "Topnet Tunisia",
+    "zh-Hans": "Topnet 突尼斯",
+    "zh-Hant": "Topnet 突尼西亞"
+  },
   "owner": "tunisie-telecom",
   "category": "lifestyle",
   "type": "telecom",

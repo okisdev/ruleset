@@ -1,7 +1,7 @@
 {
-  "name": "SkyTaxi",
-  "zh": "SkyTaxi",
-  "zhHant": "SkyTaxi",
+  "names": {
+    "en": "SkyTaxi"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "波兰的货运航空公司",

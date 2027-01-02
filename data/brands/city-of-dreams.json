@@ -1,7 +1,9 @@
 {
-  "name": "City of Dreams",
-  "zh": "新濠天地",
-  "zhHant": "新濠天地",
+  "names": {
+    "en": "City of Dreams",
+    "zh-Hans": "新濠天地",
+    "zh-Hant": "新濠天地"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "澳门的度假村",

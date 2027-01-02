@@ -1,7 +1,9 @@
 {
-  "name": "Deutsche Bank",
-  "zh": "德意志银行",
-  "zhHant": "德意志銀行",
+  "names": {
+    "en": "Deutsche Bank",
+    "zh-Hans": "德意志银行",
+    "zh-Hant": "德意志銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "德国的银行",

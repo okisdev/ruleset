@@ -1,7 +1,9 @@
 {
-  "name": "Zuku Tanzania",
-  "zh": "Zuku 坦桑尼亚",
-  "zhHant": "Zuku 坦桑尼亞",
+  "names": {
+    "en": "Zuku Tanzania",
+    "zh-Hans": "Zuku 坦桑尼亚",
+    "zh-Hant": "Zuku 坦桑尼亞"
+  },
   "owner": "wananchi-group",
   "category": "lifestyle",
   "type": "telecom",

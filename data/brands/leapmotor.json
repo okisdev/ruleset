@@ -1,7 +1,9 @@
 {
-  "name": "Leapmotor",
-  "zh": "零跑",
-  "zhHant": "零跑",
+  "names": {
+    "en": "Leapmotor",
+    "zh-Hans": "零跑",
+    "zh-Hant": "零跑"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

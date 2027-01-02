@@ -1,7 +1,9 @@
 {
-  "name": "evian",
-  "zh": "依云",
-  "zhHant": "依雲",
+  "names": {
+    "en": "evian",
+    "zh-Hans": "依云",
+    "zh-Hant": "依雲"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "矿泉水",

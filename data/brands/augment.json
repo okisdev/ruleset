@@ -1,7 +1,7 @@
 {
-  "name": "Augment Code",
-  "zh": "Augment Code",
-  "zhHant": "Augment Code",
+  "names": {
+    "en": "Augment Code"
+  },
   "category": "ai",
   "type": "software",
   "domains": [

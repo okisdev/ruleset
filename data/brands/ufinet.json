@@ -1,7 +1,7 @@
 {
-  "name": "Ufinet",
-  "zh": "Ufinet",
-  "zhHant": "Ufinet",
+  "names": {
+    "en": "Ufinet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多国的宽带",

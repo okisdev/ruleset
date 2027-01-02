@@ -1,7 +1,7 @@
 {
-  "name": "PPC Fiber",
-  "zh": "PPC Fiber",
-  "zhHant": "PPC Fiber",
+  "names": {
+    "en": "PPC Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "希腊的宽带",

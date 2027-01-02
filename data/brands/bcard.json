@@ -1,7 +1,7 @@
 {
-  "name": "Bcard",
-  "zh": "Bcard",
-  "zhHant": "Bcard",
+  "names": {
+    "en": "Bcard"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

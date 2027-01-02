@@ -1,7 +1,9 @@
 {
-  "name": "Laopu Gold",
-  "zh": "老铺黄金",
-  "zhHant": "老鋪黃金",
+  "names": {
+    "en": "Laopu Gold",
+    "zh-Hans": "老铺黄金",
+    "zh-Hant": "老鋪黃金"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "金饰",

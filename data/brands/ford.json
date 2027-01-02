@@ -1,7 +1,9 @@
 {
-  "name": "Ford",
-  "zh": "福特",
-  "zhHant": "福特",
+  "names": {
+    "en": "Ford",
+    "zh-Hans": "福特",
+    "zh-Hant": "福特"
+  },
   "owner": "ford-motor",
   "category": "lifestyle",
   "type": "automaker",

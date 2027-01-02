@@ -1,7 +1,7 @@
 {
-  "name": "Half Price Books",
-  "zh": "Half Price Books",
-  "zhHant": "Half Price Books",
+  "names": {
+    "en": "Half Price Books"
+  },
   "category": "shopping",
   "type": "books",
   "about": "美国的二手书店",

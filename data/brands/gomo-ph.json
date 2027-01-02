@@ -1,7 +1,9 @@
 {
-  "name": "GOMO Philippines",
-  "zh": "GOMO 菲律宾",
-  "zhHant": "GOMO 菲律賓",
+  "names": {
+    "en": "GOMO Philippines",
+    "zh-Hans": "GOMO 菲律宾",
+    "zh-Hant": "GOMO 菲律賓"
+  },
   "owner": "globe-ph",
   "category": "lifestyle",
   "type": "telecom",

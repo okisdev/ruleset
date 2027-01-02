@@ -1,7 +1,9 @@
 {
-  "name": "Enshu Railway",
-  "zh": "远州铁道",
-  "zhHant": "遠州鐵道",
+  "names": {
+    "en": "Enshu Railway",
+    "zh-Hans": "远州铁道",
+    "zh-Hant": "遠州鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

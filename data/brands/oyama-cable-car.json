@@ -1,7 +1,9 @@
 {
-  "name": "Oyama Cable Car",
-  "zh": "大山缆车",
-  "zhHant": "大山纜車",
+  "names": {
+    "en": "Oyama Cable Car",
+    "zh-Hans": "大山缆车",
+    "zh-Hant": "大山纜車"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

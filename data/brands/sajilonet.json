@@ -1,7 +1,7 @@
 {
-  "name": "SajiloNet",
-  "zh": "SajiloNet",
-  "zhHant": "SajiloNet",
+  "names": {
+    "en": "SajiloNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼泊尔的宽带",

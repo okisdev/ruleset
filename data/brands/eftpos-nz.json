@@ -1,7 +1,7 @@
 {
-  "name": "EFTPOS (New Zealand)",
-  "zh": "EFTPOS (New Zealand)",
-  "zhHant": "EFTPOS (New Zealand)",
+  "names": {
+    "en": "EFTPOS (New Zealand)"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

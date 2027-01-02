@@ -1,7 +1,7 @@
 {
-  "name": "Beryl",
-  "zh": "Beryl",
-  "zhHant": "Beryl",
+  "names": {
+    "en": "Beryl"
+  },
   "category": "lifestyle",
   "type": "bike-sharing",
   "about": "英国的共享单车",

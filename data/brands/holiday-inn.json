@@ -1,7 +1,9 @@
 {
-  "name": "Holiday Inn",
-  "zh": "假日酒店",
-  "zhHant": "假日酒店",
+  "names": {
+    "en": "Holiday Inn",
+    "zh-Hans": "假日酒店",
+    "zh-Hant": "假日酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

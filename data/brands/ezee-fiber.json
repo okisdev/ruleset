@@ -1,7 +1,7 @@
 {
-  "name": "Ezee Fiber",
-  "zh": "Ezee Fiber",
-  "zhHant": "Ezee Fiber",
+  "names": {
+    "en": "Ezee Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Debian",
-  "zh": "Debian",
-  "zhHant": "Debian",
+  "names": {
+    "en": "Debian"
+  },
   "category": "developer",
   "type": "software",
   "about": "Linux系统",

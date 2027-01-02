@@ -1,7 +1,9 @@
 {
-  "name": "Komatsu",
-  "zh": "小松",
-  "zhHant": "小松",
+  "names": {
+    "en": "Komatsu",
+    "zh-Hans": "小松",
+    "zh-Hant": "小松"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "工程机械",

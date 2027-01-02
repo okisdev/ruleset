@@ -1,7 +1,9 @@
 {
-  "name": "UPC Slovakia",
-  "zh": "UPC 斯洛伐克",
-  "zhHant": "UPC 斯洛伐克",
+  "names": {
+    "en": "UPC Slovakia",
+    "zh-Hans": "UPC 斯洛伐克",
+    "zh-Hant": "UPC 斯洛伐克"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

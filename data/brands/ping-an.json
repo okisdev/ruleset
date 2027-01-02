@@ -1,7 +1,9 @@
 {
-  "name": "Ping An",
-  "zh": "平安",
-  "zhHant": "平安",
+  "names": {
+    "en": "Ping An",
+    "zh-Hans": "平安",
+    "zh-Hant": "平安"
+  },
   "owner": "ping-an",
   "category": "finance",
   "type": "insurance",

@@ -1,7 +1,7 @@
 {
-  "name": "Blue Dart Aviation",
-  "zh": "Blue Dart Aviation",
-  "zhHant": "Blue Dart Aviation",
+  "names": {
+    "en": "Blue Dart Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度的货运航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "One Hungary",
-  "zh": "One 匈牙利",
-  "zhHant": "One 匈牙利",
+  "names": {
+    "en": "One Hungary",
+    "zh-Hans": "One 匈牙利",
+    "zh-Hant": "One 匈牙利"
+  },
   "owner": "4ig",
   "category": "lifestyle",
   "type": "telecom",

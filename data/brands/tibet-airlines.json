@@ -1,7 +1,9 @@
 {
-  "name": "Tibet Airlines",
-  "zh": "西藏航空",
-  "zhHant": "西藏航空",
+  "names": {
+    "en": "Tibet Airlines",
+    "zh-Hans": "西藏航空",
+    "zh-Hant": "西藏航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

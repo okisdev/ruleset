@@ -1,6 +1,6 @@
 {
-  "al-ahmadi": {"name":"Al Ahmadi","zh":"艾哈迈迪","zhHant":"艾哈邁迪","subdivision":"AH","position":[48.0838,29.0769],"timezone":"Asia/Kuwait","population":69000,"wikidata":"Q980396"},
-  "al-jahra": {"name":"Al Jahra","zh":"杰赫拉","zhHant":"傑赫拉","subdivision":"JA","position":[47.6581,29.3375],"timezone":"Asia/Kuwait","population":190000,"wikidata":"Q1077024"},
-  "hawalli": {"name":"Hawalli","zh":"哈瓦利","zhHant":"哈瓦利","subdivision":"HA","position":[48,29.3333],"timezone":"Asia/Kuwait","population":160000,"wikidata":"Q3235220"},
-  "kuwait-city": {"name":"Kuwait City","zh":"科威特城","zhHant":"科威特城","subdivision":"KU","position":[47.9764,29.3717],"timezone":"Asia/Kuwait","population":2100000,"wikidata":"Q35178"}
+  "al-ahmadi": {"names":{"en":"Al Ahmadi","zh-Hans":"艾哈迈迪","zh-Hant":"艾哈邁迪"},"subdivision":"AH","position":[48.0838,29.0769],"timezone":"Asia/Kuwait","population":69000,"wikidata":"Q980396"},
+  "al-jahra": {"names":{"en":"Al Jahra","zh-Hans":"杰赫拉","zh-Hant":"傑赫拉"},"subdivision":"JA","position":[47.6581,29.3375],"timezone":"Asia/Kuwait","population":190000,"wikidata":"Q1077024"},
+  "hawalli": {"names":{"en":"Hawalli","zh-Hans":"哈瓦利","zh-Hant":"哈瓦利"},"subdivision":"HA","position":[48,29.3333],"timezone":"Asia/Kuwait","population":160000,"wikidata":"Q3235220"},
+  "kuwait-city": {"names":{"en":"Kuwait City","zh-Hans":"科威特城","zh-Hant":"科威特城"},"subdivision":"KU","position":[47.9764,29.3717],"timezone":"Asia/Kuwait","population":2100000,"wikidata":"Q35178"}
 }

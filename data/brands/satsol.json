@@ -1,7 +1,7 @@
 {
-  "name": "SATSOL",
-  "zh": "SATSOL",
-  "zhHant": "SATSOL",
+  "names": {
+    "en": "SATSOL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "所罗门群岛的卫星宽带",

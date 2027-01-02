@@ -1,7 +1,7 @@
 {
-  "name": "Atome",
-  "zh": "Atome",
-  "zhHant": "Atome",
+  "names": {
+    "en": "Atome"
+  },
   "category": "finance",
   "type": "payment",
   "about": "先买后付",

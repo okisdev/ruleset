@@ -1,7 +1,9 @@
 {
-  "name": "b-mobile Japan",
-  "zh": "b-mobile 日本",
-  "zhHant": "b-mobile 日本",
+  "names": {
+    "en": "b-mobile Japan",
+    "zh-Hans": "b-mobile 日本",
+    "zh-Hant": "b-mobile 日本"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

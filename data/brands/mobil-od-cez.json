@@ -1,7 +1,7 @@
 {
-  "name": "Mobil od ČEZ",
-  "zh": "Mobil od ČEZ",
-  "zhHant": "Mobil od ČEZ",
+  "names": {
+    "en": "Mobil od ČEZ"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的虚拟运营商"

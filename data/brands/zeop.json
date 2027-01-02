@@ -1,7 +1,7 @@
 {
-  "name": "Zeop",
-  "zh": "Zeop",
-  "zhHant": "Zeop",
+  "names": {
+    "en": "Zeop"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "留尼汪的运营商",

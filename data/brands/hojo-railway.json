@@ -1,7 +1,9 @@
 {
-  "name": "Hojo Railway",
-  "zh": "北条铁道",
-  "zhHant": "北條鐵道",
+  "names": {
+    "en": "Hojo Railway",
+    "zh-Hans": "北条铁道",
+    "zh-Hant": "北條鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

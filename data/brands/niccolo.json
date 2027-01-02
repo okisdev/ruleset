@@ -1,7 +1,9 @@
 {
-  "name": "Niccolo Hotels",
-  "zh": "尼依格罗酒店",
-  "zhHant": "尼依格羅酒店",
+  "names": {
+    "en": "Niccolo Hotels",
+    "zh-Hans": "尼依格罗酒店",
+    "zh-Hant": "尼依格羅酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "九龙仓旗下的酒店",

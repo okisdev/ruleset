@@ -1,7 +1,9 @@
 {
-  "name": "Apple Software Update",
-  "zh": "Apple 软件更新",
-  "zhHant": "Apple 軟件更新",
+  "names": {
+    "en": "Apple Software Update",
+    "zh-Hans": "Apple 软件更新",
+    "zh-Hant": "Apple 軟件更新"
+  },
   "owner": "apple",
   "category": "platform",
   "type": "software",

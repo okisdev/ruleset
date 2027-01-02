@@ -1,7 +1,7 @@
 {
-  "name": "SP+ Parking",
-  "zh": "SP+ Parking",
-  "zhHant": "SP+ Parking",
+  "names": {
+    "en": "SP+ Parking"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "美国的停车场",

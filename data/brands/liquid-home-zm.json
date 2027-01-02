@@ -1,7 +1,9 @@
 {
-  "name": "Liquid Home Zambia",
-  "zh": "Liquid Home 赞比亚",
-  "zhHant": "Liquid Home 贊比亞",
+  "names": {
+    "en": "Liquid Home Zambia",
+    "zh-Hans": "Liquid Home 赞比亚",
+    "zh-Hant": "Liquid Home 贊比亞"
+  },
   "owner": "cassava-technologies",
   "category": "lifestyle",
   "type": "telecom",

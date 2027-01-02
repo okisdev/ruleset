@@ -1,7 +1,9 @@
 {
-  "name": "CMB Wing Lung Bank",
-  "zh": "招商永隆银行",
-  "zhHant": "招商永隆銀行",
+  "names": {
+    "en": "CMB Wing Lung Bank",
+    "zh-Hans": "招商永隆银行",
+    "zh-Hant": "招商永隆銀行"
+  },
   "owner": "cmb",
   "category": "finance",
   "type": "bank",

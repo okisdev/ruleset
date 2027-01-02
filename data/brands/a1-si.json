@@ -1,7 +1,9 @@
 {
-  "name": "A1 Slovenia",
-  "zh": "A1 斯洛文尼亚",
-  "zhHant": "A1 斯洛文尼亞",
+  "names": {
+    "en": "A1 Slovenia",
+    "zh-Hans": "A1 斯洛文尼亚",
+    "zh-Hant": "A1 斯洛文尼亞"
+  },
   "owner": "a1-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Beijing Airlines",
-  "zh": "北京航空",
-  "zhHant": "北京航空",
+  "names": {
+    "en": "Beijing Airlines",
+    "zh-Hans": "北京航空",
+    "zh-Hant": "北京航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司"

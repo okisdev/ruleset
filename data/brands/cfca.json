@@ -1,7 +1,9 @@
 {
-  "name": "China Financial Certification Authority",
-  "zh": "中国金融认证中心",
-  "zhHant": "中國金融認證中心",
+  "names": {
+    "en": "China Financial Certification Authority",
+    "zh-Hans": "中国金融认证中心",
+    "zh-Hant": "中國金融認證中心"
+  },
   "category": "finance",
   "type": "software",
   "about": "电子认证",

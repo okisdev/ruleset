@@ -1,7 +1,7 @@
 {
-  "name": "BANCOMAT",
-  "zh": "BANCOMAT",
-  "zhHant": "BANCOMAT",
+  "names": {
+    "en": "BANCOMAT"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

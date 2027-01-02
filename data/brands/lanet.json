@@ -1,7 +1,7 @@
 {
-  "name": "Lanet",
-  "zh": "Lanet",
-  "zhHant": "Lanet",
+  "names": {
+    "en": "Lanet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

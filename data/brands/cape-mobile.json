@@ -1,7 +1,7 @@
 {
-  "name": "Cape",
-  "zh": "Cape",
-  "zhHant": "Cape",
+  "names": {
+    "en": "Cape"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

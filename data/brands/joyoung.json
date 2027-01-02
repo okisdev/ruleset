@@ -1,7 +1,9 @@
 {
-  "name": "Joyoung",
-  "zh": "九阳",
-  "zhHant": "九陽",
+  "names": {
+    "en": "Joyoung",
+    "zh-Hans": "九阳",
+    "zh-Hant": "九陽"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "豆浆机与小家电",

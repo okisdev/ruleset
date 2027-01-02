@@ -1,7 +1,7 @@
 {
-  "name": "MNG Airlines",
-  "zh": "MNG Airlines",
-  "zhHant": "MNG Airlines",
+  "names": {
+    "en": "MNG Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "土耳其的货运航空公司",

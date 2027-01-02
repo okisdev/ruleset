@@ -1,7 +1,9 @@
 {
-  "name": "miHoYo",
-  "zh": "米哈游",
-  "zhHant": "米哈游",
+  "names": {
+    "en": "miHoYo",
+    "zh-Hans": "米哈游",
+    "zh-Hant": "米哈游"
+  },
   "owner": "mihoyo",
   "category": "gaming",
   "type": "gaming",

@@ -1,7 +1,9 @@
 {
-  "name": "Element Fresh",
-  "zh": "新元素",
-  "zhHant": "新元素",
+  "names": {
+    "en": "Element Fresh",
+    "zh-Hans": "新元素",
+    "zh-Hant": "新元素"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "西餐",

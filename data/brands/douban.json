@@ -1,7 +1,9 @@
 {
-  "name": "Douban",
-  "zh": "豆瓣",
-  "zhHant": "豆瓣",
+  "names": {
+    "en": "Douban",
+    "zh-Hans": "豆瓣",
+    "zh-Hant": "豆瓣"
+  },
   "category": "social",
   "type": "social",
   "about": "书影音社区",

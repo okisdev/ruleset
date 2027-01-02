@@ -1,7 +1,7 @@
 {
-  "name": "Cube Móvil",
-  "zh": "Cube Móvil",
-  "zhHant": "Cube Móvil",
+  "names": {
+    "en": "Cube Móvil"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的虚拟运营商",

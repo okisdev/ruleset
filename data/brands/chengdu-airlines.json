@@ -1,7 +1,9 @@
 {
-  "name": "Chengdu Airlines",
-  "zh": "成都航空",
-  "zhHant": "成都航空",
+  "names": {
+    "en": "Chengdu Airlines",
+    "zh-Hans": "成都航空",
+    "zh-Hant": "成都航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

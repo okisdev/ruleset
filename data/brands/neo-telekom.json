@@ -1,7 +1,7 @@
 {
-  "name": "Neo-Telekom",
-  "zh": "Neo-Telekom",
-  "zhHant": "Neo-Telekom",
+  "names": {
+    "en": "Neo-Telekom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰、俄罗斯的宽带",

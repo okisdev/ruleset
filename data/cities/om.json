@@ -1,14 +1,14 @@
 {
-  "alayat-samail": {"name":"Alayat Samail","zh":"阿拉亚特萨迈勒","zhHant":"阿拉亞特薩邁勒","subdivision":"DA","position":[57.9782,23.3032],"timezone":"Asia/Muscat"},
-  "duqm": {"name":"Duqm","zh":"杜古姆","zhHant":"杜古姆","subdivision":"WU","position":[57.7,19.65],"timezone":"Asia/Muscat","wikidata":"Q763346"},
-  "hilf": {"name":"Hilf","zh":"希尔夫","zhHant":"希爾夫","subdivision":"SH","position":[58.8768,20.6562],"timezone":"Asia/Muscat"},
-  "ibri": {"name":"Ibri","zh":"伊比利","zhHant":"伊卜里","subdivision":"ZA","position":[56.517,23.2254],"timezone":"Asia/Muscat","population":100000,"wikidata":"Q225376"},
-  "khasab": {"name":"Khasab","zh":"海塞卜","zhHant":"加薩","subdivision":"MU","position":[56.25,26.1833],"timezone":"Asia/Muscat","wikidata":"Q426646"},
-  "mirbat": {"name":"Mirbat","zh":"米尔巴特","zhHant":"米爾巴特","subdivision":"ZU","position":[54.6918,16.9924],"timezone":"Asia/Muscat","population":1100,"wikidata":"Q1938064"},
-  "muscat": {"name":"Muscat","zh":"马斯喀特","zhHant":"馬斯喀特","subdivision":"MA","position":[58.5933,23.6133],"timezone":"Asia/Muscat","population":730000,"wikidata":"Q3826"},
-  "nizwa": {"name":"Nizwa","zh":"尼兹瓦","zhHant":"尼茲瓦","subdivision":"DA","position":[57.5314,22.9264],"timezone":"Asia/Muscat","population":72000,"wikidata":"Q1915327"},
-  "salalah": {"name":"Salalah","zh":"塞拉莱","zhHant":"塞拉萊","subdivision":"ZU","position":[54.0852,17.0255],"timezone":"Asia/Muscat","population":200000,"wikidata":"Q1294439"},
-  "seeb": {"name":"Seeb","zh":"锡卜","zhHant":"錫卜","subdivision":"MA","position":[58.1825,23.6802],"timezone":"Asia/Muscat","population":240000,"wikidata":"Q948050"},
-  "sohar": {"name":"Sohar","zh":"苏哈尔","zhHant":"蘇哈爾","subdivision":"BA","position":[56.7344,24.362],"timezone":"Asia/Muscat","population":150000,"wikidata":"Q943270"},
-  "sur": {"name":"Sur","zh":"苏尔","zhHant":"蘇爾","subdivision":"SH","position":[59.5348,22.5758],"timezone":"Asia/Muscat","population":71000,"wikidata":"Q737270"}
+  "alayat-samail": {"names":{"en":"Alayat Samail","zh-Hans":"阿拉亚特萨迈勒","zh-Hant":"阿拉亞特薩邁勒"},"subdivision":"DA","position":[57.9782,23.3032],"timezone":"Asia/Muscat"},
+  "duqm": {"names":{"en":"Duqm","zh-Hans":"杜古姆","zh-Hant":"杜古姆"},"subdivision":"WU","position":[57.7,19.65],"timezone":"Asia/Muscat","wikidata":"Q763346"},
+  "hilf": {"names":{"en":"Hilf","zh-Hans":"希尔夫","zh-Hant":"希爾夫"},"subdivision":"SH","position":[58.8768,20.6562],"timezone":"Asia/Muscat"},
+  "ibri": {"names":{"en":"Ibri","zh-Hans":"伊比利","zh-Hant":"伊卜里"},"subdivision":"ZA","position":[56.517,23.2254],"timezone":"Asia/Muscat","population":100000,"wikidata":"Q225376"},
+  "khasab": {"names":{"en":"Khasab","zh-Hans":"海塞卜","zh-Hant":"加薩"},"subdivision":"MU","position":[56.25,26.1833],"timezone":"Asia/Muscat","wikidata":"Q426646"},
+  "mirbat": {"names":{"en":"Mirbat","zh-Hans":"米尔巴特","zh-Hant":"米爾巴特"},"subdivision":"ZU","position":[54.6918,16.9924],"timezone":"Asia/Muscat","population":1100,"wikidata":"Q1938064"},
+  "muscat": {"names":{"en":"Muscat","zh-Hans":"马斯喀特","zh-Hant":"馬斯喀特"},"subdivision":"MA","position":[58.5933,23.6133],"timezone":"Asia/Muscat","population":730000,"wikidata":"Q3826"},
+  "nizwa": {"names":{"en":"Nizwa","zh-Hans":"尼兹瓦","zh-Hant":"尼茲瓦"},"subdivision":"DA","position":[57.5314,22.9264],"timezone":"Asia/Muscat","population":72000,"wikidata":"Q1915327"},
+  "salalah": {"names":{"en":"Salalah","zh-Hans":"塞拉莱","zh-Hant":"塞拉萊"},"subdivision":"ZU","position":[54.0852,17.0255],"timezone":"Asia/Muscat","population":200000,"wikidata":"Q1294439"},
+  "seeb": {"names":{"en":"Seeb","zh-Hans":"锡卜","zh-Hant":"錫卜"},"subdivision":"MA","position":[58.1825,23.6802],"timezone":"Asia/Muscat","population":240000,"wikidata":"Q948050"},
+  "sohar": {"names":{"en":"Sohar","zh-Hans":"苏哈尔","zh-Hant":"蘇哈爾"},"subdivision":"BA","position":[56.7344,24.362],"timezone":"Asia/Muscat","population":150000,"wikidata":"Q943270"},
+  "sur": {"names":{"en":"Sur","zh-Hans":"苏尔","zh-Hant":"蘇爾"},"subdivision":"SH","position":[59.5348,22.5758],"timezone":"Asia/Muscat","population":71000,"wikidata":"Q737270"}
 }

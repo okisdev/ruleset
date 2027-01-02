@@ -1,7 +1,7 @@
 {
-  "name": "TLScontact",
-  "zh": "TLScontact",
-  "zhHant": "TLScontact",
+  "names": {
+    "en": "TLScontact"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "签证中心",

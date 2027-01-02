@@ -1,7 +1,7 @@
 {
-  "name": "Sundrug",
-  "zh": "Sundrug",
-  "zhHant": "Sundrug",
+  "names": {
+    "en": "Sundrug"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "日本的药妆",

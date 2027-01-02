@@ -1,10 +1,10 @@
 {
-  "canif": {"region":"mx","name":"Hyatt Ziva Cancun","city":"Cancun","address":"Blvd. Kukulcan, Manzana 51, Lote. 7, 77500","url":"https://www.hyatt.com/ziva/en-US/canif-hyatt-ziva-cancun","position":[-86.7418,21.1358]},
-  "drcfu": {"region":"gr","name":"Hyatt Ziva Corfu","city":"Corfu","address":"Gouvia, Corfu, 49100","url":"https://www.hyatt.com/ziva/en-US/drcfu-hyatt-ziva-corfu","position":[19.8436,39.6578]},
-  "dremp": {"region":"pt","name":"Hyatt Ziva Madeira","city":"Madeira","address":"Sítio da Piedade 9200-044 Caniçal, 9200-044","url":"https://www.hyatt.com/ziva/en-US/dremp-hyatt-ziva-madeira","position":[-16.7098,32.7424]},
-  "drjtf": {"region":"es","name":"Hyatt Ziva Jardin Tropical Tenerife","city":"Tenerife","address":"Calle Gran Bretaña S/N, Costa Adeje, 38660","url":"https://www.hyatt.com/ziva/en-US/drjtf-hyatt-ziva-jardin-tropical-tenerife","position":[-16.7337,28.0754]},
-  "mbjif": {"region":"jm","name":"Hyatt Ziva Rose Hall","city":"Montego Bay","address":"Rose Hall Road, A1","url":"https://www.hyatt.com/ziva/en-US/mbjif-hyatt-ziva-rose-hall","position":[-77.8342,18.5227]},
-  "pujif": {"region":"do","name":"Hyatt Ziva Cap Cana","city":"Cap Cana","address":"Blvd. Zona Hotelera, Playa Juanillo, 23302","url":"https://www.hyatt.com/ziva/en-US/pujif-hyatt-ziva-cap-cana","position":[-68.3957,18.4786]},
-  "pvrif": {"region":"mx","name":"Hyatt Ziva Puerto Vallarta","city":"Puerto Vallarta","address":"Carretera a Barra de Navidad, Km. 3.5 Zona Hotelera Sur, 48390","url":"https://www.hyatt.com/ziva/en-US/pvrif-hyatt-ziva-puerto-vallarta","position":[-105.2438,20.5843]},
-  "sjdif": {"region":"mx","name":"Hyatt Ziva Los Cabos","city":"San Jose del Cabo","address":"Paseo Malecón Sn Lote 5, Zona Hotelera, 23405","url":"https://www.hyatt.com/ziva/en-US/sjdif-hyatt-ziva-los-cabos","position":[-109.702,23.0427]}
+  "canif": {"region":"mx","names":{"en":"Hyatt Ziva Cancun"},"city":"Cancun","address":"Blvd. Kukulcan, Manzana 51, Lote. 7, 77500","url":"https://www.hyatt.com/ziva/en-US/canif-hyatt-ziva-cancun","position":[-86.7418,21.1358]},
+  "drcfu": {"region":"gr","names":{"en":"Hyatt Ziva Corfu"},"city":"Corfu","address":"Gouvia, Corfu, 49100","url":"https://www.hyatt.com/ziva/en-US/drcfu-hyatt-ziva-corfu","position":[19.8436,39.6578]},
+  "dremp": {"region":"pt","names":{"en":"Hyatt Ziva Madeira"},"city":"Madeira","address":"Sítio da Piedade 9200-044 Caniçal, 9200-044","url":"https://www.hyatt.com/ziva/en-US/dremp-hyatt-ziva-madeira","position":[-16.7098,32.7424]},
+  "drjtf": {"region":"es","names":{"en":"Hyatt Ziva Jardin Tropical Tenerife"},"city":"Tenerife","address":"Calle Gran Bretaña S/N, Costa Adeje, 38660","url":"https://www.hyatt.com/ziva/en-US/drjtf-hyatt-ziva-jardin-tropical-tenerife","position":[-16.7337,28.0754]},
+  "mbjif": {"region":"jm","names":{"en":"Hyatt Ziva Rose Hall"},"city":"Montego Bay","address":"Rose Hall Road, A1","url":"https://www.hyatt.com/ziva/en-US/mbjif-hyatt-ziva-rose-hall","position":[-77.8342,18.5227]},
+  "pujif": {"region":"do","names":{"en":"Hyatt Ziva Cap Cana"},"city":"Cap Cana","address":"Blvd. Zona Hotelera, Playa Juanillo, 23302","url":"https://www.hyatt.com/ziva/en-US/pujif-hyatt-ziva-cap-cana","position":[-68.3957,18.4786]},
+  "pvrif": {"region":"mx","names":{"en":"Hyatt Ziva Puerto Vallarta"},"city":"Puerto Vallarta","address":"Carretera a Barra de Navidad, Km. 3.5 Zona Hotelera Sur, 48390","url":"https://www.hyatt.com/ziva/en-US/pvrif-hyatt-ziva-puerto-vallarta","position":[-105.2438,20.5843]},
+  "sjdif": {"region":"mx","names":{"en":"Hyatt Ziva Los Cabos"},"city":"San Jose del Cabo","address":"Paseo Malecón Sn Lote 5, Zona Hotelera, 23405","url":"https://www.hyatt.com/ziva/en-US/sjdif-hyatt-ziva-los-cabos","position":[-109.702,23.0427]}
 }

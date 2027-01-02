@@ -1,7 +1,7 @@
 {
-  "name": "AzerTelecom",
-  "zh": "AzerTelecom",
-  "zhHant": "AzerTelecom",
+  "names": {
+    "en": "AzerTelecom"
+  },
   "owner": "neqsol",
   "category": "lifestyle",
   "type": "telecom",

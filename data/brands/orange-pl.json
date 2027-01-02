@@ -1,7 +1,9 @@
 {
-  "name": "Orange Poland",
-  "zh": "Orange 波兰",
-  "zhHant": "Orange 波蘭",
+  "names": {
+    "en": "Orange Poland",
+    "zh-Hans": "Orange 波兰",
+    "zh-Hant": "Orange 波蘭"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

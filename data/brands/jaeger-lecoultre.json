@@ -1,7 +1,9 @@
 {
-  "name": "Jaeger-LeCoultre",
-  "zh": "积家",
-  "zhHant": "積家",
+  "names": {
+    "en": "Jaeger-LeCoultre",
+    "zh-Hans": "积家",
+    "zh-Hant": "積家"
+  },
   "owner": "richemont",
   "category": "shopping",
   "type": "jewelry",

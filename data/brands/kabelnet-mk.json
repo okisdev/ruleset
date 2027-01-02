@@ -1,7 +1,9 @@
 {
-  "name": "Kabelnet North Macedonia",
-  "zh": "Kabelnet 北马其顿",
-  "zhHant": "Kabelnet 北馬其頓",
+  "names": {
+    "en": "Kabelnet North Macedonia",
+    "zh-Hans": "Kabelnet 北马其顿",
+    "zh-Hant": "Kabelnet 北馬其頓"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "北马其顿的宽带",

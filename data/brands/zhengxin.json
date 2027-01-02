@@ -1,7 +1,9 @@
 {
-  "name": "Zhengxin Chicken",
-  "zh": "正新鸡排",
-  "zhHant": "正新雞排",
+  "names": {
+    "en": "Zhengxin Chicken",
+    "zh-Hans": "正新鸡排",
+    "zh-Hant": "正新雞排"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "鸡排",

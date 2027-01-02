@@ -1,7 +1,7 @@
 {
-  "name": "Sunscape Resorts & Spas",
-  "zh": "Sunscape Resorts & Spas",
-  "zhHant": "Sunscape Resorts & Spas",
+  "names": {
+    "en": "Sunscape Resorts & Spas"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

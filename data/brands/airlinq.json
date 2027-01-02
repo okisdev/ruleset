@@ -1,7 +1,7 @@
 {
-  "name": "Airlinq",
-  "zh": "Airlinq",
-  "zhHant": "Airlinq",
+  "names": {
+    "en": "Airlinq"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞典的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Letterboxd",
-  "zh": "Letterboxd",
-  "zhHant": "Letterboxd",
+  "names": {
+    "en": "Letterboxd"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "影评社区",

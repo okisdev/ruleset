@@ -1,7 +1,7 @@
 {
-  "name": "City Express",
-  "zh": "City Express",
-  "zhHant": "City Express",
+  "names": {
+    "en": "City Express"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

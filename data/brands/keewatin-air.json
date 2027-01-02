@@ -1,7 +1,7 @@
 {
-  "name": "Keewatin Air",
-  "zh": "Keewatin Air",
-  "zhHant": "Keewatin Air",
+  "names": {
+    "en": "Keewatin Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

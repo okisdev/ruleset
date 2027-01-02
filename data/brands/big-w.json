@@ -1,7 +1,7 @@
 {
-  "name": "BIG W",
-  "zh": "BIG W",
-  "zhHant": "BIG W",
+  "names": {
+    "en": "BIG W"
+  },
   "category": "shopping",
   "type": "household",
   "about": "澳大利亚的平价百货",

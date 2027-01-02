@@ -1,7 +1,7 @@
 {
-  "name": "Ljósleiðarinn",
-  "zh": "Ljósleiðarinn",
-  "zhHant": "Ljósleiðarinn",
+  "names": {
+    "en": "Ljósleiðarinn"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "冰岛的宽带",

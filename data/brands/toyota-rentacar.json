@@ -1,7 +1,9 @@
 {
-  "name": "Toyota Rent a Car",
-  "zh": "丰田租车",
-  "zhHant": "豐田租車",
+  "names": {
+    "en": "Toyota Rent a Car",
+    "zh-Hans": "丰田租车",
+    "zh-Hant": "豐田租車"
+  },
   "owner": "toyota",
   "category": "lifestyle",
   "type": "car-rental",

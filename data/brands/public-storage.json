@@ -1,7 +1,7 @@
 {
-  "name": "Public Storage",
-  "zh": "Public Storage",
-  "zhHant": "Public Storage",
+  "names": {
+    "en": "Public Storage"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "美国的自助仓储",

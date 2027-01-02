@@ -1,7 +1,7 @@
 {
-  "name": "Multimedia Network Gostivar",
-  "zh": "Multimedia Network Gostivar",
-  "zhHant": "Multimedia Network Gostivar",
+  "names": {
+    "en": "Multimedia Network Gostivar"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "北马其顿的宽带",

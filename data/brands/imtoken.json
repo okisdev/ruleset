@@ -1,7 +1,7 @@
 {
-  "name": "imToken",
-  "zh": "imToken",
-  "zhHant": "imToken",
+  "names": {
+    "en": "imToken"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "钱包",

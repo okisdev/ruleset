@@ -1,7 +1,7 @@
 {
-  "name": "NetCologne",
-  "zh": "NetCologne",
-  "zhHant": "NetCologne",
+  "names": {
+    "en": "NetCologne"
+  },
   "owner": "netcologne",
   "category": "lifestyle",
   "type": "telecom",

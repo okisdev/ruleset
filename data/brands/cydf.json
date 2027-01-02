@@ -1,7 +1,9 @@
 {
-  "name": "China Youth Development Foundation",
-  "zh": "中国青少年发展基金会",
-  "zhHant": "中國青少年發展基金會",
+  "names": {
+    "en": "China Youth Development Foundation",
+    "zh-Hans": "中国青少年发展基金会",
+    "zh-Hant": "中國青少年發展基金會"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "中国的助学公益",

@@ -1,7 +1,9 @@
 {
-  "name": "Homeking",
-  "zh": "好慷在家",
-  "zhHant": "好慷在家",
+  "names": {
+    "en": "Homeking",
+    "zh-Hans": "好慷在家",
+    "zh-Hant": "好慷在家"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "家政",

@@ -1,7 +1,7 @@
 {
-  "name": "NextGen Communications",
-  "zh": "NextGen Communications",
-  "zhHant": "NextGen Communications",
+  "names": {
+    "en": "NextGen Communications"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

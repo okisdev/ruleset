@@ -1,7 +1,7 @@
 {
-  "name": "aamra networks",
-  "zh": "aamra networks",
-  "zhHant": "aamra networks",
+  "names": {
+    "en": "aamra networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

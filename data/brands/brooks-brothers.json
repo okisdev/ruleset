@@ -1,7 +1,9 @@
 {
-  "name": "Brooks Brothers",
-  "zh": "布克兄弟",
-  "zhHant": "布克兄弟",
+  "names": {
+    "en": "Brooks Brothers",
+    "zh-Hans": "布克兄弟",
+    "zh-Hant": "布克兄弟"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

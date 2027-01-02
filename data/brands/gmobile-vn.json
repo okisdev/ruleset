@@ -1,7 +1,9 @@
 {
-  "name": "Gmobile Vietnam",
-  "zh": "Gmobile 越南",
-  "zhHant": "Gmobile 越南",
+  "names": {
+    "en": "Gmobile Vietnam",
+    "zh-Hans": "Gmobile 越南",
+    "zh-Hant": "Gmobile 越南"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的运营商",

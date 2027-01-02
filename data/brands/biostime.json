@@ -1,7 +1,9 @@
 {
-  "name": "Biostime",
-  "zh": "合生元",
-  "zhHant": "合生元",
+  "names": {
+    "en": "Biostime",
+    "zh-Hans": "合生元",
+    "zh-Hant": "合生元"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "奶粉与益生菌",

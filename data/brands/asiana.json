@@ -1,7 +1,9 @@
 {
-  "name": "Asiana Airlines",
-  "zh": "韩亚航空",
-  "zhHant": "韓亞航空",
+  "names": {
+    "en": "Asiana Airlines",
+    "zh-Hans": "韩亚航空",
+    "zh-Hant": "韓亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "韩国的航空公司",

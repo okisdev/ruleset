@@ -1,7 +1,9 @@
 {
-  "name": "WiA Tanzania",
-  "zh": "WiA 坦桑尼亚",
-  "zhHant": "WiA 坦桑尼亞",
+  "names": {
+    "en": "WiA Tanzania",
+    "zh-Hans": "WiA 坦桑尼亚",
+    "zh-Hant": "WiA 坦桑尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "坦桑尼亚的宽带",

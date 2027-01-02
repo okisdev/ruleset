@@ -1,7 +1,7 @@
 {
-  "name": "Smokey Bay Air",
-  "zh": "Smokey Bay Air",
-  "zhHant": "Smokey Bay Air",
+  "names": {
+    "en": "Smokey Bay Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

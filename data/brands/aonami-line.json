@@ -1,7 +1,9 @@
 {
-  "name": "Aonami Line",
-  "zh": "青波线",
-  "zhHant": "青波線",
+  "names": {
+    "en": "Aonami Line",
+    "zh-Hans": "青波线",
+    "zh-Hant": "青波線"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

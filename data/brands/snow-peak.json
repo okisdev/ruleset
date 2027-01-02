@@ -1,7 +1,9 @@
 {
-  "name": "Snow Peak",
-  "zh": "雪峰",
-  "zhHant": "雪峯",
+  "names": {
+    "en": "Snow Peak",
+    "zh-Hans": "雪峰",
+    "zh-Hant": "雪峯"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "露营装备",

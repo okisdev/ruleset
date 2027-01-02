@@ -1,7 +1,9 @@
 {
-  "name": "China Telecom Macau",
-  "zh": "中国电信澳门",
-  "zhHant": "中國電信澳門",
+  "names": {
+    "en": "China Telecom Macau",
+    "zh-Hans": "中国电信澳门",
+    "zh-Hant": "中國電信澳門"
+  },
   "owner": "china-telecom",
   "category": "lifestyle",
   "type": "telecom",

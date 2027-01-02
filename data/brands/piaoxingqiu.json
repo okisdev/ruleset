@@ -1,7 +1,9 @@
 {
-  "name": "Piaoxingqiu",
-  "zh": "票星球",
-  "zhHant": "票星球",
+  "names": {
+    "en": "Piaoxingqiu",
+    "zh-Hans": "票星球",
+    "zh-Hant": "票星球"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "演出票务",

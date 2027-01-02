@@ -1,7 +1,9 @@
 {
-  "name": "e& Egypt",
-  "zh": "e& 埃及",
-  "zhHant": "e& 埃及",
+  "names": {
+    "en": "e& Egypt",
+    "zh-Hans": "e& 埃及",
+    "zh-Hant": "e& 埃及"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

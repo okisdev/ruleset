@@ -1,7 +1,7 @@
 {
-  "name": "Envoy Air",
-  "zh": "Envoy Air",
-  "zhHant": "Envoy Air",
+  "names": {
+    "en": "Envoy Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Li Auto",
-  "zh": "理想汽车",
-  "zhHant": "理想汽車",
+  "names": {
+    "en": "Li Auto",
+    "zh-Hans": "理想汽车",
+    "zh-Hant": "理想汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "增程和电动车",

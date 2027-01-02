@@ -1,7 +1,7 @@
 {
-  "name": "United Arrows",
-  "zh": "United Arrows",
-  "zhHant": "United Arrows",
+  "names": {
+    "en": "United Arrows"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "日本的服装",

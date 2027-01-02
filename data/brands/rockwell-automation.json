@@ -1,7 +1,9 @@
 {
-  "name": "Rockwell Automation",
-  "zh": "罗克韦尔自动化",
-  "zhHant": "羅克韋爾自動化",
+  "names": {
+    "en": "Rockwell Automation",
+    "zh-Hans": "罗克韦尔自动化",
+    "zh-Hant": "羅克韋爾自動化"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "自动化",

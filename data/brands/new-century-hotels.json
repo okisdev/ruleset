@@ -1,7 +1,9 @@
 {
-  "name": "New Century Hotels",
-  "zh": "开元酒店",
-  "zhHant": "開元酒店",
+  "names": {
+    "en": "New Century Hotels",
+    "zh-Hans": "开元酒店",
+    "zh-Hant": "開元酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "酒店集团",

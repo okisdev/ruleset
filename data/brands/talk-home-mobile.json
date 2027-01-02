@@ -1,7 +1,7 @@
 {
-  "name": "Talk Home Mobile",
-  "zh": "Talk Home Mobile",
-  "zhHant": "Talk Home Mobile",
+  "names": {
+    "en": "Talk Home Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的虚拟运营商",

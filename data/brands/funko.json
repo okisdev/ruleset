@@ -1,7 +1,7 @@
 {
-  "name": "Funko",
-  "zh": "Funko",
-  "zhHant": "Funko",
+  "names": {
+    "en": "Funko"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "公仔",

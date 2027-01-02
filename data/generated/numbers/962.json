@@ -1,25 +1,25 @@
 {
   "places": [
-    {"name":"Mafraq"},
-    {"name":"Jarash"},
-    {"name":"Ajloun"},
-    {"name":"Irbid"},
-    {"name":"Aqaba"},
-    {"name":"Ma’an"},
-    {"name":"Tafileh"},
-    {"name":"Karak"},
-    {"name":"Maan"},
-    {"name":"Southern Region"},
-    {"name":"Zarqa"},
-    {"name":"Madaba"},
-    {"name":"Balqa"},
-    {"name":"Amman"},
-    {"name":"Greater Amman"}
+    {"names":{"en":"Mafraq"}},
+    {"names":{"en":"Jarash"}},
+    {"names":{"en":"Ajloun"}},
+    {"names":{"en":"Irbid"}},
+    {"names":{"en":"Aqaba"}},
+    {"names":{"en":"Ma’an"}},
+    {"names":{"en":"Tafileh"}},
+    {"names":{"en":"Karak"}},
+    {"names":{"en":"Maan"}},
+    {"names":{"en":"Southern Region"}},
+    {"names":{"en":"Zarqa"}},
+    {"names":{"en":"Madaba"}},
+    {"names":{"en":"Balqa"}},
+    {"names":{"en":"Amman"}},
+    {"names":{"en":"Greater Amman"}}
   ],
   "carriers": [
-    {"name":"Orange"},
-    {"name":"Umniah"},
-    {"name":"Zain JO"}
+    {"names":{"en":"Orange"}},
+    {"names":{"en":"Umniah"}},
+    {"names":{"en":"Zain JO"}}
   ],
   "prefixes": {
     "962262": [0,null],

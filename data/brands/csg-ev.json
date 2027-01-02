@@ -1,7 +1,9 @@
 {
-  "name": "CSG EV",
-  "zh": "南网电动",
-  "zhHant": "南網電動",
+  "names": {
+    "en": "CSG EV",
+    "zh-Hans": "南网电动",
+    "zh-Hant": "南網電動"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "南方电网的充电网络",

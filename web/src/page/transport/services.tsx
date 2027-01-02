@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import type { Line, Pattern } from 'atlas-pipeline/transport/model';
 import { hoursFrom } from 'atlas-pipeline/transport/timetable';
 import { type ReactNode, useEffect, useMemo, useState } from 'react';
@@ -82,7 +83,7 @@ export function HoursNote({ view, line, next }: { view: OpenView; line: string; 
 
 /** The lines that leave here, one row for each way they go, with their first and last departure. */
 export function Lines({ view, route, go }: Props) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const { net, places } = view;
   const asked = useHours(view);
   const rows = useMemo(() => {
@@ -99,7 +100,9 @@ export function Lines({ view, route, go }: Props) {
       }
     }
     return [...found.values()].sort((a, b) =>
-      (a.line.sign ?? a.line.name).localeCompare(b.line.sign ?? b.line.name, 'en', { numeric: true }),
+      (a.line.sign ?? titleOf(a.line, 'en')).localeCompare(b.line.sign ?? titleOf(b.line, 'en'), 'en', {
+        numeric: true,
+      }),
     );
   }, [net, places]);
   if (!rows.length) return <None>{l.nothing}</None>;
@@ -119,7 +122,7 @@ export function Lines({ view, route, go }: Props) {
                 go={go}
                 {...(next === undefined
                   ? {}
-                  : { title: headed(net, pattern, field), detail: `${l.nextStop} ${net.place(next)?.[field]}` })}
+                  : { title: headed(net, pattern, tag), detail: `${l.nextStop} ${titleOf(net.place(next), tag)}` })}
               >
                 {hours && hours.map((time) => clock(time)).join(' · ')}
               </LineRow>

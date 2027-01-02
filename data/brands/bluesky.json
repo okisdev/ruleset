@@ -1,7 +1,7 @@
 {
-  "name": "Bluesky",
-  "zh": "Bluesky",
-  "zhHant": "Bluesky",
+  "names": {
+    "en": "Bluesky"
+  },
   "category": "social",
   "type": "social",
   "domains": [

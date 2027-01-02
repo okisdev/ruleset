@@ -1,7 +1,7 @@
 {
-  "name": "eSIMo",
-  "zh": "eSIMo",
-  "zhHant": "eSIMo",
+  "names": {
+    "en": "eSIMo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

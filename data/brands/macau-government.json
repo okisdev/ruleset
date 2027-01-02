@@ -1,7 +1,9 @@
 {
-  "name": "Macao SAR Government",
-  "zh": "澳门特区政府",
-  "zhHant": "澳門特區政府",
+  "names": {
+    "en": "Macao SAR Government",
+    "zh-Hans": "澳门特区政府",
+    "zh-Hant": "澳門特區政府"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "澳门的政务",

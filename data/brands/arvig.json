@@ -1,7 +1,7 @@
 {
-  "name": "Arvig",
-  "zh": "Arvig",
-  "zhHant": "Arvig",
+  "names": {
+    "en": "Arvig"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

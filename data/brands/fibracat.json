@@ -1,7 +1,7 @@
 {
-  "name": "Fibracat",
-  "zh": "Fibracat",
-  "zhHant": "Fibracat",
+  "names": {
+    "en": "Fibracat"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的虚拟运营商",

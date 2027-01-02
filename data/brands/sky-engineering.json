@@ -1,7 +1,7 @@
 {
-  "name": "Sky Engineering",
-  "zh": "Sky Engineering",
-  "zhHant": "Sky Engineering",
+  "names": {
+    "en": "Sky Engineering"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Free France",
-  "zh": "Free 法国",
-  "zhHant": "Free 法國",
+  "names": {
+    "en": "Free France",
+    "zh-Hans": "Free 法国",
+    "zh-Hant": "Free 法國"
+  },
   "owner": "iliad-group",
   "category": "lifestyle",
   "type": "telecom",

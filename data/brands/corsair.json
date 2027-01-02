@@ -1,7 +1,9 @@
 {
-  "name": "Corsair",
-  "zh": "海盗船",
-  "zhHant": "海盜船",
+  "names": {
+    "en": "Corsair",
+    "zh-Hans": "海盗船",
+    "zh-Hant": "海盜船"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "电脑配件",

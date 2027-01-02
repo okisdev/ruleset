@@ -1,7 +1,9 @@
 {
-  "name": "Linksys",
-  "zh": "领势",
-  "zhHant": "領勢",
+  "names": {
+    "en": "Linksys",
+    "zh-Hans": "领势",
+    "zh-Hant": "領勢"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "路由器",

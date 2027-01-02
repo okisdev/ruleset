@@ -1,7 +1,9 @@
 {
-  "name": "Suishenban",
-  "zh": "随申办",
-  "zhHant": "隨申辦",
+  "names": {
+    "en": "Suishenban",
+    "zh-Hans": "随申办",
+    "zh-Hant": "隨申辦"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "上海的政务",

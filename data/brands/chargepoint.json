@@ -1,7 +1,7 @@
 {
-  "name": "ChargePoint",
-  "zh": "ChargePoint",
-  "zhHant": "ChargePoint",
+  "names": {
+    "en": "ChargePoint"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "美国的电动车充电",

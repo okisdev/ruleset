@@ -1,7 +1,7 @@
 {
-  "name": "yallo",
-  "zh": "yallo",
-  "zhHant": "yallo",
+  "names": {
+    "en": "yallo"
+  },
   "owner": "sunrise-group",
   "category": "lifestyle",
   "type": "telecom",

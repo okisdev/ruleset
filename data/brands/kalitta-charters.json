@@ -1,7 +1,7 @@
 {
-  "name": "Kalitta Charters",
-  "zh": "Kalitta Charters",
-  "zhHant": "Kalitta Charters",
+  "names": {
+    "en": "Kalitta Charters"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

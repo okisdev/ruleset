@@ -1,7 +1,7 @@
 {
-  "name": "Carvana",
-  "zh": "Carvana",
-  "zhHant": "Carvana",
+  "names": {
+    "en": "Carvana"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "美国的二手车",

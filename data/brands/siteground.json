@@ -1,7 +1,7 @@
 {
-  "name": "SiteGround",
-  "zh": "SiteGround",
-  "zhHant": "SiteGround",
+  "names": {
+    "en": "SiteGround"
+  },
   "category": "cloud",
   "type": "software",
   "about": "虚拟主机",

@@ -1,7 +1,9 @@
 {
-  "name": "Citibank",
-  "zh": "花旗银行",
-  "zhHant": "花旗銀行",
+  "names": {
+    "en": "Citibank",
+    "zh-Hans": "花旗银行",
+    "zh-Hant": "花旗銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

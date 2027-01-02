@@ -1,7 +1,7 @@
 {
-  "name": "HelloToby",
-  "zh": "HelloToby",
-  "zhHant": "HelloToby",
+  "names": {
+    "en": "HelloToby"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "香港的生活服务",

@@ -1,7 +1,9 @@
 {
-  "name": "Linsy",
-  "zh": "林氏家居",
-  "zhHant": "林氏家居",
+  "names": {
+    "en": "Linsy",
+    "zh-Hans": "林氏家居",
+    "zh-Hant": "林氏家居"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "网售家具",

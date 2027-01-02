@@ -1,7 +1,9 @@
 {
-  "name": "Splendid China Folk Village",
-  "zh": "锦绣中华民俗村",
-  "zhHant": "錦繡中華民俗村",
+  "names": {
+    "en": "Splendid China Folk Village",
+    "zh-Hans": "锦绣中华民俗村",
+    "zh-Hant": "錦繡中華民俗村"
+  },
   "owner": "oct",
   "category": "lifestyle",
   "type": "attraction",

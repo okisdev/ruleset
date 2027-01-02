@@ -1,7 +1,9 @@
 {
-  "name": "HKeToll",
-  "zh": "易通行",
-  "zhHant": "易通行",
+  "names": {
+    "en": "HKeToll",
+    "zh-Hans": "易通行",
+    "zh-Hant": "易通行"
+  },
   "owner": "hk-government-group",
   "category": "lifestyle",
   "type": "parking",

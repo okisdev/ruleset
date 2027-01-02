@@ -1,7 +1,9 @@
 {
-  "name": "Novatel Slovenia",
-  "zh": "Novatel 斯洛文尼亚",
-  "zhHant": "Novatel 斯洛文尼亞",
+  "names": {
+    "en": "Novatel Slovenia",
+    "zh-Hans": "Novatel 斯洛文尼亚",
+    "zh-Hant": "Novatel 斯洛文尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯洛文尼亚的虚拟运营商",

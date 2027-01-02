@@ -1,7 +1,9 @@
 {
-  "name": "Connect Liberia",
-  "zh": "Connect 利比里亚",
-  "zhHant": "Connect 利比里亞",
+  "names": {
+    "en": "Connect Liberia",
+    "zh-Hans": "Connect 利比里亚",
+    "zh-Hant": "Connect 利比里亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "利比里亚的宽带",

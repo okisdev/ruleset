@@ -1,7 +1,9 @@
 {
-  "name": "DR",
-  "zh": "DR 钻戒",
-  "zhHant": "DR 鑽戒",
+  "names": {
+    "en": "DR",
+    "zh-Hans": "DR 钻戒",
+    "zh-Hant": "DR 鑽戒"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "钻戒",

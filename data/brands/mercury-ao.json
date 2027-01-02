@@ -1,7 +1,9 @@
 {
-  "name": "Mercury Angola",
-  "zh": "Mercury 安哥拉",
-  "zhHant": "Mercury 安哥拉",
+  "names": {
+    "en": "Mercury Angola",
+    "zh-Hans": "Mercury 安哥拉",
+    "zh-Hant": "Mercury 安哥拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "安哥拉的卫星宽带",

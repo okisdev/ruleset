@@ -1,7 +1,7 @@
 {
-  "name": "Express Telecomunicaciones",
-  "zh": "Express Telecomunicaciones",
-  "zhHant": "Express Telecomunicaciones",
+  "names": {
+    "en": "Express Telecomunicaciones"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿根廷的宽带",

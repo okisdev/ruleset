@@ -1,7 +1,7 @@
 {
-  "name": "Start.ca",
-  "zh": "Start.ca",
-  "zhHant": "Start.ca",
+  "names": {
+    "en": "Start.ca"
+  },
   "owner": "telus",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Sistema Abkhazia",
-  "zh": "Sistema Abkhazia",
-  "zhHant": "Sistema Abkhazia",
+  "names": {
+    "en": "Sistema Abkhazia"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的宽带",

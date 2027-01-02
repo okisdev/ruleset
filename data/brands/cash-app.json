@@ -1,7 +1,7 @@
 {
-  "name": "Cash App",
-  "zh": "Cash App",
-  "zhHant": "Cash App",
+  "names": {
+    "en": "Cash App"
+  },
   "owner": "block",
   "category": "finance",
   "type": "payment",

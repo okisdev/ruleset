@@ -1,7 +1,9 @@
 {
-  "name": "Xianfeng Fruit",
-  "zh": "鲜丰水果",
-  "zhHant": "鮮豐水果",
+  "names": {
+    "en": "Xianfeng Fruit",
+    "zh-Hans": "鲜丰水果",
+    "zh-Hant": "鮮豐水果"
+  },
   "category": "shopping",
   "type": "fresh-food",
   "about": "水果连锁",

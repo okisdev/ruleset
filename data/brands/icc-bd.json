@@ -1,7 +1,7 @@
 {
-  "name": "ICC Communication",
-  "zh": "ICC Communication",
-  "zhHant": "ICC Communication",
+  "names": {
+    "en": "ICC Communication"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

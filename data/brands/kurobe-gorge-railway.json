@@ -1,7 +1,9 @@
 {
-  "name": "Kurobe Gorge Railway",
-  "zh": "黑部峡谷铁道",
-  "zhHant": "黑部峽谷鐵道",
+  "names": {
+    "en": "Kurobe Gorge Railway",
+    "zh-Hans": "黑部峡谷铁道",
+    "zh-Hant": "黑部峽谷鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

@@ -1,7 +1,7 @@
 {
-  "name": "Mid Airlines",
-  "zh": "Mid Airlines",
-  "zhHant": "Mid Airlines",
+  "names": {
+    "en": "Mid Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "苏丹的航空公司",

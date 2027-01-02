@@ -1,7 +1,9 @@
 {
-  "name": "Toyo Rapid Railway",
-  "zh": "东叶高速铁道",
-  "zhHant": "東葉高速鐵道",
+  "names": {
+    "en": "Toyo Rapid Railway",
+    "zh-Hans": "东叶高速铁道",
+    "zh-Hant": "東葉高速鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

@@ -1,7 +1,9 @@
 {
-  "name": "U Mobile Ukraine",
-  "zh": "U Mobile 乌克兰",
-  "zhHant": "U Mobile 烏克蘭",
+  "names": {
+    "en": "U Mobile Ukraine",
+    "zh-Hans": "U Mobile 乌克兰",
+    "zh-Hant": "U Mobile 烏克蘭"
+  },
   "owner": "ukrtelecom",
   "category": "lifestyle",
   "type": "telecom",

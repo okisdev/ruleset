@@ -1,7 +1,7 @@
 {
-  "name": "VSCO",
-  "zh": "VSCO",
-  "zhHant": "VSCO",
+  "names": {
+    "en": "VSCO"
+  },
   "category": "productivity",
   "type": "software",
   "about": "修图",

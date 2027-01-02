@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Sanatorium & Hospital",
-  "zh": "养和医院",
-  "zhHant": "養和醫院",
+  "names": {
+    "en": "Hong Kong Sanatorium & Hospital",
+    "zh-Hans": "养和医院",
+    "zh-Hant": "養和醫院"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "香港的私立医院",

@@ -1,7 +1,7 @@
 {
-  "name": "Metronet",
-  "zh": "Metronet",
-  "zhHant": "Metronet",
+  "names": {
+    "en": "Metronet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

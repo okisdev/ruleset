@@ -1,7 +1,7 @@
 {
-  "name": "KB Liiv Mobile",
-  "zh": "KB Liiv Mobile",
-  "zhHant": "KB Liiv Mobile",
+  "names": {
+    "en": "KB Liiv Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "韩国的虚拟运营商",

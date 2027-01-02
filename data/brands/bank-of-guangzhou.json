@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Guangzhou",
-  "zh": "广州银行",
-  "zhHant": "廣州銀行",
+  "names": {
+    "en": "Bank of Guangzhou",
+    "zh-Hans": "广州银行",
+    "zh-Hant": "廣州銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

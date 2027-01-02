@@ -1,7 +1,7 @@
 {
-  "name": "KATV1",
-  "zh": "KATV1",
-  "zhHant": "KATV1",
+  "names": {
+    "en": "KATV1"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "BCLan",
-  "zh": "BCLan",
-  "zhHant": "BCLan",
+  "names": {
+    "en": "BCLan"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

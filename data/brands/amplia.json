@@ -1,7 +1,7 @@
 {
-  "name": "Amplia",
-  "zh": "Amplia",
-  "zhHant": "Amplia",
+  "names": {
+    "en": "Amplia"
+  },
   "owner": "tstt",
   "category": "lifestyle",
   "type": "telecom",

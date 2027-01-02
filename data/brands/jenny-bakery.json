@@ -1,7 +1,9 @@
 {
-  "name": "Jenny Bakery",
-  "zh": "珍妮曲奇",
-  "zhHant": "珍妮曲奇",
+  "names": {
+    "en": "Jenny Bakery",
+    "zh-Hans": "珍妮曲奇",
+    "zh-Hant": "珍妮曲奇"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "香港的曲奇",

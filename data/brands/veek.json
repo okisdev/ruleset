@@ -1,7 +1,7 @@
 {
-  "name": "Veek",
-  "zh": "Veek",
-  "zhHant": "Veek",
+  "names": {
+    "en": "Veek"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的虚拟运营商",

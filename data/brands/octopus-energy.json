@@ -1,7 +1,7 @@
 {
-  "name": "Octopus Energy",
-  "zh": "Octopus Energy",
-  "zhHant": "Octopus Energy",
+  "names": {
+    "en": "Octopus Energy"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "英国的能源",

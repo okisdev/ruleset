@@ -1,7 +1,7 @@
 {
-  "name": "Zalora",
-  "zh": "Zalora",
-  "zhHant": "Zalora",
+  "names": {
+    "en": "Zalora"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "东南亚的服装电商",

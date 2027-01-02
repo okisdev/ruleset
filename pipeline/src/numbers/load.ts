@@ -2,21 +2,21 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parsePhoneNumberFromString } from 'libphonenumber-js/max';
 import { callingCodes } from '../directory/phones.ts';
-import { type Checks, isText } from '../directory/validation.ts';
-import type { Carrier, Names, NumberChunk } from '../formats.ts';
+import { type Checks, pairError } from '../directory/validation.ts';
+import type { Carrier, Named, NumberChunk } from '../formats.ts';
+import { titleOf } from '../languages.ts';
 
-type Written = Pick<Names, 'name'> & Partial<Omit<Names, 'name'>>;
 /** What `generated/numbers/` holds for a calling code, before the cities and brands of the directory are matched. */
 export interface RawNumbers extends Pick<NumberChunk, 'prefixes'> {
-  places: Written[];
-  carriers: Written[];
+  places: Named[];
+  carriers: Named[];
 }
 /** The start of a number and who and where it belongs to, in the order of the digits. */
 export interface NumberStart {
   digits: string;
   region?: string;
-  place?: Written;
-  carrier?: Written;
+  place?: Named;
+  carrier?: Named;
 }
 export interface Numbers {
   starts: Map<string, NumberStart[]>;
@@ -70,15 +70,17 @@ export function loadNumbers(directory: string, carriers: Carrier[], checks: Chec
   for (const file of readdirSync(folder)) {
     const code = file.slice(0, -'.json'.length);
     const { places, carriers: names, prefixes }: RawNumbers = JSON.parse(readFileSync(join(folder, file), 'utf8'));
-    for (const written of [...places, ...names])
-      if (!Object.values(written).every(isText)) fail(`numbers ${code}: ${written.name} is not one line of text`);
+    for (const written of [...places, ...names]) {
+      const error = pairError(written.names);
+      if (error) fail(`numbers ${code}: ${titleOf(written, 'en')}: ${error}`);
+    }
     const listed = Object.entries(prefixes).map(([digits, [place, carrier]]): NumberStart => {
       if (!digits.startsWith(code) || !/^\d+$/.test(digits))
         fail(`numbers ${code}: ${digits} is not a start of its own`);
       if ((place !== null && !places[place]) || (carrier !== null && !names[carrier]))
         fail(`numbers ${code}: ${digits} names nothing`);
       const region = territoryOf(digits);
-      if (region && carrier !== null) seen.add(carrierKey(region, names[carrier].name));
+      if (region && carrier !== null) seen.add(carrierKey(region, titleOf(names[carrier], 'en')));
       return {
         digits,
         ...(region ? { region } : {}),

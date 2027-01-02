@@ -1,7 +1,7 @@
 {
-  "name": "Algar Telecom",
-  "zh": "Algar Telecom",
-  "zhHant": "Algar Telecom",
+  "names": {
+    "en": "Algar Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "SF Best",
-  "zh": "顺丰优选",
-  "zhHant": "順豐優選",
+  "names": {
+    "en": "SF Best",
+    "zh-Hans": "顺丰优选",
+    "zh-Hant": "順豐優選"
+  },
   "owner": "sf-holding",
   "category": "shopping",
   "type": "online-shopping",

@@ -1,7 +1,9 @@
 {
-  "name": "PetroChina",
-  "zh": "中国石油",
-  "zhHant": "中國石油",
+  "names": {
+    "en": "PetroChina",
+    "zh-Hans": "中国石油",
+    "zh-Hant": "中國石油"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

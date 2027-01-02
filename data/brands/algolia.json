@@ -1,7 +1,7 @@
 {
-  "name": "Algolia",
-  "zh": "Algolia",
-  "zhHant": "Algolia",
+  "names": {
+    "en": "Algolia"
+  },
   "category": "developer",
   "type": "software",
   "about": "搜索",

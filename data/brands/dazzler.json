@@ -1,7 +1,7 @@
 {
-  "name": "Dazzler",
-  "zh": "Dazzler",
-  "zhHant": "Dazzler",
+  "names": {
+    "en": "Dazzler"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

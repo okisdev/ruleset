@@ -1,7 +1,7 @@
 {
-  "name": "Ruby Hotels",
-  "zh": "Ruby Hotels",
-  "zhHant": "Ruby Hotels",
+  "names": {
+    "en": "Ruby Hotels"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

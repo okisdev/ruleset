@@ -1,7 +1,7 @@
 {
-  "name": "Gentle Monster",
-  "zh": "Gentle Monster",
-  "zhHant": "Gentle Monster",
+  "names": {
+    "en": "Gentle Monster"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "韩国的眼镜",

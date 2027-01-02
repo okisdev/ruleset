@@ -1,7 +1,7 @@
 {
-  "name": "Aerogaviota",
-  "zh": "Aerogaviota",
-  "zhHant": "Aerogaviota",
+  "names": {
+    "en": "Aerogaviota"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "古巴的航空公司"

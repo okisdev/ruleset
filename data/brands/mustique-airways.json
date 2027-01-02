@@ -1,7 +1,7 @@
 {
-  "name": "Mustique Airways",
-  "zh": "Mustique Airways",
-  "zhHant": "Mustique Airways",
+  "names": {
+    "en": "Mustique Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "圣文森特和格林纳丁斯的航空公司",

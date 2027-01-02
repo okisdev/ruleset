@@ -1,7 +1,7 @@
 {
-  "name": "Watch Communications",
-  "zh": "Watch Communications",
-  "zhHant": "Watch Communications",
+  "names": {
+    "en": "Watch Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

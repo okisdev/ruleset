@@ -1,7 +1,9 @@
 {
-  "name": "ZEISS",
-  "zh": "蔡司",
-  "zhHant": "蔡司",
+  "names": {
+    "en": "ZEISS",
+    "zh-Hans": "蔡司",
+    "zh-Hant": "蔡司"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "镜片",

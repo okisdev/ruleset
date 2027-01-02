@@ -1,11 +1,11 @@
 {
-  "AFGBAFKA": {"name":"DA AFGHANISTAN BANK","local":"د افغانستان بانک","lei":"254900CXHOOX57T4KP49"},
-  "AFGUAFKA": {"name":"Afghan United Bank","lei":"9845008C8F0FE80Q2B21"},
-  "AFIBAFKA": {"name":"Afghanistan International Bank","local":"بانک بین المللی افغانستان","lei":"254900EVG96LS9VH5329"},
-  "ALFHAFKA": {"name":"Bank Alfalah Limited","lei":"25490030MB3LJ3S8TQ65"},
-  "AZBAAFKA": {"name":"AZIZI BANK","lei":"549300MDIZUYGHP7D340"},
-  "GHBKAFKA": {"name":"Ghazanfar Bank","lei":"254900Y3EY4IX3ZVRH77"},
-  "IBAFAFKA": {"name":"Islamic Bank of Afghanistan","local":"د افغانستان اسلامي بانک","lei":"984500FFFE69A7776E73"},
-  "MWBKAFKA": {"name":"Maiwand Bank","lei":"9845008A984B8ADF9691"},
-  "NBPAAFKA": {"name":"National Bank of Pakistan","lei":"391200B8N7KWZADUJM27"}
+  "AFGBAFKA": {"names":{"en":"DA AFGHANISTAN BANK","fa":"د افغانستان بانک"},"lei":"254900CXHOOX57T4KP49"},
+  "AFGUAFKA": {"names":{"en":"Afghan United Bank"},"lei":"9845008C8F0FE80Q2B21"},
+  "AFIBAFKA": {"names":{"en":"Afghanistan International Bank","fa":"بانک بین المللی افغانستان"},"lei":"254900EVG96LS9VH5329"},
+  "ALFHAFKA": {"names":{"en":"Bank Alfalah Limited"},"lei":"25490030MB3LJ3S8TQ65"},
+  "AZBAAFKA": {"names":{"en":"AZIZI BANK"},"lei":"549300MDIZUYGHP7D340"},
+  "GHBKAFKA": {"names":{"en":"Ghazanfar Bank"},"lei":"254900Y3EY4IX3ZVRH77"},
+  "IBAFAFKA": {"names":{"en":"Islamic Bank of Afghanistan","fa":"د افغانستان اسلامي بانک"},"lei":"984500FFFE69A7776E73"},
+  "MWBKAFKA": {"names":{"en":"Maiwand Bank"},"lei":"9845008A984B8ADF9691"},
+  "NBPAAFKA": {"names":{"en":"National Bank of Pakistan"},"lei":"391200B8N7KWZADUJM27"}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "Kaufland mobil",
-  "zh": "Kaufland mobil",
-  "zhHant": "Kaufland mobil",
+  "names": {
+    "en": "Kaufland mobil"
+  },
   "owner": "schwarz-group",
   "category": "lifestyle",
   "type": "telecom",

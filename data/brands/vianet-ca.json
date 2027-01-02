@@ -1,7 +1,9 @@
 {
-  "name": "Vianet Canada",
-  "zh": "Vianet 加拿大",
-  "zhHant": "Vianet 加拿大",
+  "names": {
+    "en": "Vianet Canada",
+    "zh-Hans": "Vianet 加拿大",
+    "zh-Hant": "Vianet 加拿大"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

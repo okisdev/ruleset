@@ -1,7 +1,7 @@
 {
-  "name": "Ediya Coffee",
-  "zh": "Ediya Coffee",
-  "zhHant": "Ediya Coffee",
+  "names": {
+    "en": "Ediya Coffee"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "韩国的咖啡",

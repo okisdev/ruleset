@@ -1,7 +1,7 @@
 {
-  "name": "Crypto.com",
-  "zh": "Crypto.com",
-  "zhHant": "Crypto.com",
+  "names": {
+    "en": "Crypto.com"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "交易所与信用卡",

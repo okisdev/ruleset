@@ -1,7 +1,9 @@
 {
-  "name": "Longbridge",
-  "zh": "长桥",
-  "zhHant": "長橋",
+  "names": {
+    "en": "Longbridge",
+    "zh-Hans": "长桥",
+    "zh-Hant": "長橋"
+  },
   "category": "finance",
   "type": "broker",
   "domains": [

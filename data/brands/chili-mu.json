@@ -1,7 +1,9 @@
 {
-  "name": "CHiLi Mauritius",
-  "zh": "CHiLi 毛里求斯",
-  "zhHant": "CHiLi 毛里裘斯",
+  "names": {
+    "en": "CHiLi Mauritius",
+    "zh-Hans": "CHiLi 毛里求斯",
+    "zh-Hant": "CHiLi 毛里裘斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "毛里求斯的运营商",

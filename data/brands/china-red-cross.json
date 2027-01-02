@@ -1,7 +1,9 @@
 {
-  "name": "Red Cross Society of China",
-  "zh": "中国红十字会",
-  "zhHant": "中國紅十字會",
+  "names": {
+    "en": "Red Cross Society of China",
+    "zh-Hans": "中国红十字会",
+    "zh-Hant": "中國紅十字會"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "救灾",

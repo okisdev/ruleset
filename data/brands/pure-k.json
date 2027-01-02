@@ -1,7 +1,9 @@
 {
-  "name": "Pure K",
-  "zh": "纯 K",
-  "zhHant": "純 K",
+  "names": {
+    "en": "Pure K",
+    "zh-Hans": "纯 K",
+    "zh-Hant": "純 K"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "KTV",

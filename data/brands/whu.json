@@ -1,7 +1,9 @@
 {
-  "name": "Wuhan University",
-  "zh": "武汉大学",
-  "zhHant": "武漢大學",
+  "names": {
+    "en": "Wuhan University",
+    "zh-Hans": "武汉大学",
+    "zh-Hant": "武漢大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

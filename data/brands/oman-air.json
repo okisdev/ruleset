@@ -1,7 +1,9 @@
 {
-  "name": "Oman Air",
-  "zh": "阿曼航空",
-  "zhHant": "阿曼航空",
+  "names": {
+    "en": "Oman Air",
+    "zh-Hans": "阿曼航空",
+    "zh-Hant": "阿曼航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿曼的航空公司",

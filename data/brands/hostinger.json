@@ -1,7 +1,7 @@
 {
-  "name": "Hostinger",
-  "zh": "Hostinger",
-  "zhHant": "Hostinger",
+  "names": {
+    "en": "Hostinger"
+  },
   "category": "cloud",
   "type": "software",
   "about": "虚拟主机",

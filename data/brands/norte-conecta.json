@@ -1,7 +1,7 @@
 {
-  "name": "Norte Conecta",
-  "zh": "Norte Conecta",
-  "zhHant": "Norte Conecta",
+  "names": {
+    "en": "Norte Conecta"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

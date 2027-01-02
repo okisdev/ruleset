@@ -1,7 +1,7 @@
 {
-  "name": "Superbuy",
-  "zh": "Superbuy",
-  "zhHant": "Superbuy",
+  "names": {
+    "en": "Superbuy"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "中国的代购",

@@ -1,7 +1,9 @@
 {
-  "name": "Belle",
-  "zh": "百丽",
-  "zhHant": "百麗",
+  "names": {
+    "en": "Belle",
+    "zh-Hans": "百丽",
+    "zh-Hant": "百麗"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "女鞋",

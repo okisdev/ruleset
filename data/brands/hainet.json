@@ -1,7 +1,7 @@
 {
-  "name": "Hainet",
-  "zh": "Hainet",
-  "zhHant": "Hainet",
+  "names": {
+    "en": "Hainet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "海地的宽带",

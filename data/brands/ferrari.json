@@ -1,7 +1,9 @@
 {
-  "name": "Ferrari",
-  "zh": "法拉利",
-  "zhHant": "法拉利",
+  "names": {
+    "en": "Ferrari",
+    "zh-Hans": "法拉利",
+    "zh-Hant": "法拉利"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

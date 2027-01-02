@@ -1,7 +1,9 @@
 {
-  "name": "China Film Cinemas",
-  "zh": "中影国际影城",
-  "zhHant": "中影國際影城",
+  "names": {
+    "en": "China Film Cinemas",
+    "zh-Hans": "中影国际影城",
+    "zh-Hant": "中影國際影城"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "影院",

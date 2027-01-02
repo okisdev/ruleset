@@ -1,7 +1,9 @@
 {
-  "name": "Transavia",
-  "zh": "泛航航空",
-  "zhHant": "泛航航空",
+  "names": {
+    "en": "Transavia",
+    "zh-Hans": "泛航航空",
+    "zh-Hant": "泛航航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "荷兰的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Wightman",
-  "zh": "Wightman",
-  "zhHant": "Wightman",
+  "names": {
+    "en": "Wightman"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

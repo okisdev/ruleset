@@ -1,7 +1,9 @@
 {
-  "name": "Bic Camera",
-  "zh": "必酷",
-  "zhHant": "必酷",
+  "names": {
+    "en": "Bic Camera",
+    "zh-Hans": "必酷",
+    "zh-Hant": "必酷"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "日本的电器连锁",

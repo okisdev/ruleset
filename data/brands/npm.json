@@ -1,7 +1,7 @@
 {
-  "name": "npm",
-  "zh": "npm",
-  "zhHant": "npm",
+  "names": {
+    "en": "npm"
+  },
   "owner": "microsoft",
   "category": "developer",
   "type": "software",

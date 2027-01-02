@@ -1,7 +1,7 @@
 {
-  "name": "Gelephu Digital Network",
-  "zh": "Gelephu Digital Network",
-  "zhHant": "Gelephu Digital Network",
+  "names": {
+    "en": "Gelephu Digital Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "不丹的宽带",

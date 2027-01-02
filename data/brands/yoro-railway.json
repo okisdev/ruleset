@@ -1,7 +1,9 @@
 {
-  "name": "Yoro Railway",
-  "zh": "养老铁道",
-  "zhHant": "養老鐵道",
+  "names": {
+    "en": "Yoro Railway",
+    "zh-Hans": "养老铁道",
+    "zh-Hant": "養老鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

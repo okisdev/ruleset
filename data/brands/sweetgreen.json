@@ -1,7 +1,7 @@
 {
-  "name": "Sweetgreen",
-  "zh": "Sweetgreen",
-  "zhHant": "Sweetgreen",
+  "names": {
+    "en": "Sweetgreen"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的沙拉",

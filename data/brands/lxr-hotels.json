@@ -1,7 +1,7 @@
 {
-  "name": "LXR Hotels & Resorts",
-  "zh": "LXR Hotels & Resorts",
-  "zhHant": "LXR Hotels & Resorts",
+  "names": {
+    "en": "LXR Hotels & Resorts"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

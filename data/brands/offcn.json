@@ -1,7 +1,9 @@
 {
-  "name": "Offcn",
-  "zh": "中公教育",
-  "zhHant": "中公教育",
+  "names": {
+    "en": "Offcn",
+    "zh-Hans": "中公教育",
+    "zh-Hant": "中公教育"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "公考培训",

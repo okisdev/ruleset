@@ -1,7 +1,9 @@
 {
-  "name": "SCTV Vietnam",
-  "zh": "SCTV 越南",
-  "zhHant": "SCTV 越南",
+  "names": {
+    "en": "SCTV Vietnam",
+    "zh-Hans": "SCTV 越南",
+    "zh-Hant": "SCTV 越南"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的宽带",

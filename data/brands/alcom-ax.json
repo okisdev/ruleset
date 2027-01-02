@@ -1,7 +1,7 @@
 {
-  "name": "Ålcom",
-  "zh": "Ålcom",
-  "zhHant": "Ålcom",
+  "names": {
+    "en": "Ålcom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "奥兰群岛的运营商",

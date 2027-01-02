@@ -1,7 +1,9 @@
 {
-  "name": "Tujia",
-  "zh": "途家",
-  "zhHant": "途家",
+  "names": {
+    "en": "Tujia",
+    "zh-Hans": "途家",
+    "zh-Hant": "途家"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "民宿预订",

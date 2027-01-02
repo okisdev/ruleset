@@ -1,7 +1,7 @@
 {
-  "name": "Dragon Internet",
-  "zh": "Dragon Internet",
-  "zhHant": "Dragon Internet",
+  "names": {
+    "en": "Dragon Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Intelvision",
-  "zh": "Intelvision",
-  "zhHant": "Intelvision",
+  "names": {
+    "en": "Intelvision"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塞舌尔的宽带",

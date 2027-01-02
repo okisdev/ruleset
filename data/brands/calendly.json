@@ -1,7 +1,7 @@
 {
-  "name": "Calendly",
-  "zh": "Calendly",
-  "zhHant": "Calendly",
+  "names": {
+    "en": "Calendly"
+  },
   "category": "productivity",
   "type": "software",
   "about": "日程预约",

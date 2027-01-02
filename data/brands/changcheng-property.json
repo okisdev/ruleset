@@ -1,7 +1,9 @@
 {
-  "name": "Changcheng Property",
-  "zh": "长城物业",
-  "zhHant": "長城物業",
+  "names": {
+    "en": "Changcheng Property",
+    "zh-Hans": "长城物业",
+    "zh-Hant": "長城物業"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业服务",

@@ -1,7 +1,7 @@
 {
-  "name": "BLS International",
-  "zh": "BLS International",
-  "zhHant": "BLS International",
+  "names": {
+    "en": "BLS International"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "签证中心",

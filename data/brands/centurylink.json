@@ -1,7 +1,7 @@
 {
-  "name": "CenturyLink",
-  "zh": "CenturyLink",
-  "zhHant": "CenturyLink",
+  "names": {
+    "en": "CenturyLink"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

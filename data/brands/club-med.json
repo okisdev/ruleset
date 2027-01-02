@@ -1,7 +1,9 @@
 {
-  "name": "Club Med",
-  "zh": "地中海俱乐部",
-  "zhHant": "地中海俱樂部",
+  "names": {
+    "en": "Club Med",
+    "zh-Hans": "地中海俱乐部",
+    "zh-Hant": "地中海俱樂部"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "一价全包度假村",

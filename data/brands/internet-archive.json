@@ -1,7 +1,9 @@
 {
-  "name": "Internet Archive",
-  "zh": "互联网档案馆",
-  "zhHant": "互聯網檔案館",
+  "names": {
+    "en": "Internet Archive",
+    "zh-Hans": "互联网档案馆",
+    "zh-Hant": "互聯網檔案館"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "数字图书馆",

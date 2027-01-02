@@ -1,7 +1,7 @@
 {
-  "name": "PENNY MOBIL",
-  "zh": "PENNY MOBIL",
-  "zhHant": "PENNY MOBIL",
+  "names": {
+    "en": "PENNY MOBIL"
+  },
   "owner": "rewe-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Oigawa Railway",
-  "zh": "大井川铁道",
-  "zhHant": "大井川鐵道",
+  "names": {
+    "en": "Oigawa Railway",
+    "zh-Hans": "大井川铁道",
+    "zh-Hant": "大井川鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

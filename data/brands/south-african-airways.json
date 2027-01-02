@@ -1,7 +1,9 @@
 {
-  "name": "South African Airways",
-  "zh": "南非航空",
-  "zhHant": "南非航空",
+  "names": {
+    "en": "South African Airways",
+    "zh-Hans": "南非航空",
+    "zh-Hant": "南非航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "南非的航空公司",

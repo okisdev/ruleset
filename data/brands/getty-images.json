@@ -1,7 +1,9 @@
 {
-  "name": "Getty Images",
-  "zh": "盖蒂图片社",
-  "zhHant": "蓋蒂圖片社",
+  "names": {
+    "en": "Getty Images",
+    "zh-Hans": "盖蒂图片社",
+    "zh-Hant": "蓋蒂圖片社"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "图片素材",

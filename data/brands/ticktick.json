@@ -1,7 +1,9 @@
 {
-  "name": "TickTick",
-  "zh": "滴答清单",
-  "zhHant": "滴答清單",
+  "names": {
+    "en": "TickTick",
+    "zh-Hans": "滴答清单",
+    "zh-Hant": "滴答清單"
+  },
   "category": "productivity",
   "type": "software",
   "about": "待办",

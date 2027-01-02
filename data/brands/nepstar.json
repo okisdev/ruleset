@@ -1,7 +1,9 @@
 {
-  "name": "Nepstar",
-  "zh": "海王星辰",
-  "zhHant": "海王星辰",
+  "names": {
+    "en": "Nepstar",
+    "zh-Hans": "海王星辰",
+    "zh-Hant": "海王星辰"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "连锁药店",

@@ -1,7 +1,7 @@
 {
-  "name": "LOV Mobile",
-  "zh": "LOV Mobile",
-  "zhHant": "LOV Mobile",
+  "names": {
+    "en": "LOV Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的虚拟运营商",

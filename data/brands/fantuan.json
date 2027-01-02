@@ -1,7 +1,9 @@
 {
-  "name": "Fantuan",
-  "zh": "饭团外卖",
-  "zhHant": "飯糰外賣",
+  "names": {
+    "en": "Fantuan",
+    "zh-Hans": "饭团外卖",
+    "zh-Hant": "飯糰外賣"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "北美的中餐外卖",

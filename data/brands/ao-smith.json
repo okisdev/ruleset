@@ -1,7 +1,9 @@
 {
-  "name": "A. O. Smith",
-  "zh": "A.O.史密斯",
-  "zhHant": "A.O.史密斯",
+  "names": {
+    "en": "A. O. Smith",
+    "zh-Hans": "A.O.史密斯",
+    "zh-Hant": "A.O.史密斯"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "热水器与净水器",

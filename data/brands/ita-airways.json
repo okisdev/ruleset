@@ -1,7 +1,9 @@
 {
-  "name": "ITA Airways",
-  "zh": "意大利航空",
-  "zhHant": "意大利航空",
+  "names": {
+    "en": "ITA Airways",
+    "zh-Hans": "意大利航空",
+    "zh-Hant": "意大利航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "意大利的航空公司",

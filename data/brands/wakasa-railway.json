@@ -1,7 +1,9 @@
 {
-  "name": "Wakasa Railway",
-  "zh": "若樱铁道",
-  "zhHant": "若櫻鐵道",
+  "names": {
+    "en": "Wakasa Railway",
+    "zh-Hans": "若樱铁道",
+    "zh-Hant": "若櫻鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

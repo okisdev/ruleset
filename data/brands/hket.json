@@ -1,7 +1,9 @@
 {
-  "name": "HKET",
-  "zh": "香港经济日报",
-  "zhHant": "香港經濟日報",
+  "names": {
+    "en": "HKET",
+    "zh-Hans": "香港经济日报",
+    "zh-Hant": "香港經濟日報"
+  },
   "category": "news",
   "type": "news",
   "about": "香港的报纸",

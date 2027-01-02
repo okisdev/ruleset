@@ -1,7 +1,9 @@
 {
-  "name": "Qiniu",
-  "zh": "七牛云",
-  "zhHant": "七牛雲",
+  "names": {
+    "en": "Qiniu",
+    "zh-Hans": "七牛云",
+    "zh-Hant": "七牛雲"
+  },
   "category": "cloud",
   "type": "software",
   "domains": [

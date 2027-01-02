@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong University of Science and Technology",
-  "zh": "香港科技大学",
-  "zhHant": "香港科技大學",
+  "names": {
+    "en": "Hong Kong University of Science and Technology",
+    "zh-Hans": "香港科技大学",
+    "zh-Hant": "香港科技大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

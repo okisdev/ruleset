@@ -1,7 +1,7 @@
 {
-  "name": "Lowi",
-  "zh": "Lowi",
-  "zhHant": "Lowi",
+  "names": {
+    "en": "Lowi"
+  },
   "owner": "zegona",
   "category": "lifestyle",
   "type": "telecom",

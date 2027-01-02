@@ -1,7 +1,9 @@
 {
-  "name": "O2 Czech Republic",
-  "zh": "O2 捷克",
-  "zhHant": "O2 捷克",
+  "names": {
+    "en": "O2 Czech Republic",
+    "zh-Hans": "O2 捷克",
+    "zh-Hant": "O2 捷克"
+  },
   "owner": "ppf-group",
   "category": "lifestyle",
   "type": "telecom",

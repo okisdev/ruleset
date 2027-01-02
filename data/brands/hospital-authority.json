@@ -1,7 +1,9 @@
 {
-  "name": "Hospital Authority",
-  "zh": "医院管理局",
-  "zhHant": "醫院管理局",
+  "names": {
+    "en": "Hospital Authority",
+    "zh-Hans": "医院管理局",
+    "zh-Hant": "醫院管理局"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "香港的公立医院",

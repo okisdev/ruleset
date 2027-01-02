@@ -1,7 +1,9 @@
 {
-  "name": "Ultra Net Myanmar",
-  "zh": "Ultra Net 缅甸",
-  "zhHant": "Ultra Net 緬甸",
+  "names": {
+    "en": "Ultra Net Myanmar",
+    "zh-Hans": "Ultra Net 缅甸",
+    "zh-Hant": "Ultra Net 緬甸"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的宽带",

@@ -1,8 +1,8 @@
 {
-  "harry-mwanga-nkumbula-international-airport": {"iata":"LVI","icao":"FLHN","type":"large","name":"Harry Mwanga Nkumbula International Airport","zh":"利文斯通机场","zhHant":"利文斯通機場","city":"zm-livingstone","timezone":"Africa/Lusaka","position":[25.8196,-17.8215]},
-  "kasama-airport": {"iata":"KAA","icao":"FLKS","type":"small","name":"Kasama Airport","zh":"卡萨马机场","zhHant":"卡薩馬機場","city":"zm-kasama","timezone":"Africa/Lusaka","position":[31.123,-10.2102]},
-  "kenneth-kaunda-international-airport": {"iata":"LUN","icao":"FLKK","type":"large","name":"Kenneth Kaunda International Airport","zh":"肯尼思·卡翁达国际机场","zhHant":"肯尼思·卡翁達國際機場","city":"zm-lusaka","timezone":"Africa/Lusaka","position":[28.4527,-15.3308]},
-  "mfuwe-international-airport": {"iata":"MFU","icao":"FLMF","type":"large","name":"Mfuwe International Airport","zh":"姆富韦机场","zhHant":"姆富韋機場","city":"zm-mfuwe","timezone":"Africa/Lusaka","position":[31.9366,-13.2589]},
-  "simon-mwansa-kapwepwe-international-airport": {"iata":"NLA","icao":"FLSK","type":"large","name":"Simon Mwansa Kapwepwe International Airport","zh":"恩多拉机场","zhHant":"恩多拉機場","city":"zm-ndola","timezone":"Africa/Lusaka","position":[28.5156,-12.9651]},
-  "solwesi-airport": {"iata":"SLI","icao":"FLSW","type":"small","name":"Solwesi Airport","zh":"索卢韦齐机场","zhHant":"索盧韋齊機場","city":"zm-solwezi","timezone":"Africa/Lusaka","position":[26.3651,-12.1737]}
+  "harry-mwanga-nkumbula-international-airport": {"iata":"LVI","icao":"FLHN","type":"large","names":{"en":"Harry Mwanga Nkumbula International Airport","zh-Hans":"利文斯通机场","zh-Hant":"利文斯通機場"},"city":"zm-livingstone","timezone":"Africa/Lusaka","position":[25.8196,-17.8215]},
+  "kasama-airport": {"iata":"KAA","icao":"FLKS","type":"small","names":{"en":"Kasama Airport","zh-Hans":"卡萨马机场","zh-Hant":"卡薩馬機場"},"city":"zm-kasama","timezone":"Africa/Lusaka","position":[31.123,-10.2102]},
+  "kenneth-kaunda-international-airport": {"iata":"LUN","icao":"FLKK","type":"large","names":{"en":"Kenneth Kaunda International Airport","zh-Hans":"肯尼思·卡翁达国际机场","zh-Hant":"肯尼思·卡翁達國際機場"},"city":"zm-lusaka","timezone":"Africa/Lusaka","position":[28.4527,-15.3308]},
+  "mfuwe-international-airport": {"iata":"MFU","icao":"FLMF","type":"large","names":{"en":"Mfuwe International Airport","zh-Hans":"姆富韦机场","zh-Hant":"姆富韋機場"},"city":"zm-mfuwe","timezone":"Africa/Lusaka","position":[31.9366,-13.2589]},
+  "simon-mwansa-kapwepwe-international-airport": {"iata":"NLA","icao":"FLSK","type":"large","names":{"en":"Simon Mwansa Kapwepwe International Airport","zh-Hans":"恩多拉机场","zh-Hant":"恩多拉機場"},"city":"zm-ndola","timezone":"Africa/Lusaka","position":[28.5156,-12.9651]},
+  "solwesi-airport": {"iata":"SLI","icao":"FLSW","type":"small","names":{"en":"Solwesi Airport","zh-Hans":"索卢韦齐机场","zh-Hant":"索盧韋齊機場"},"city":"zm-solwezi","timezone":"Africa/Lusaka","position":[26.3651,-12.1737]}
 }

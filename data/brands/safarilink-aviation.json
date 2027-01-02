@@ -1,7 +1,7 @@
 {
-  "name": "Safarilink Aviation",
-  "zh": "Safarilink Aviation",
-  "zhHant": "Safarilink Aviation",
+  "names": {
+    "en": "Safarilink Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "肯尼亚的航空公司",

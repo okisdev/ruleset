@@ -1,7 +1,7 @@
 {
-  "name": "Netvision Infocomm",
-  "zh": "Netvision Infocomm",
-  "zhHant": "Netvision Infocomm",
+  "names": {
+    "en": "Netvision Infocomm"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "不丹的宽带"

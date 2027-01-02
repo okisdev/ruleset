@@ -1,7 +1,7 @@
 {
-  "02v6ptf51": {"name":"Khoula Hospital","local":"مستشفى خولة","place":"Muscat","position":[58.4078,23.5841],"near":true,"domains":["moh.gov.om"],"url":"https://www.moh.gov.om/en_US/web/khoula-hospital/about-us","established":1974,"links":0},
-  "0353zfd89": {"name":"Sultan Qaboos Hospital","local":"مستشفى السلطان قابوس","place":"Salalah","position":[54.0553,17.0056],"domains":["moh.gov.om"],"url":"https://www.moh.gov.om/en/web/sultan-qaboos-hospital","established":1979,"links":3},
-  "03cht9689": {"name":"Royal Hospital","place":"Muscat","position":[58.4078,23.5841],"near":true,"domains":["royalhospitaloman.com"],"url":"https://www.royalhospitaloman.com/","established":1987,"links":0},
-  "049xx5c95": {"name":"Sultan Qaboos University Hospital","local":"مستشفى جامعة السلطان قابوس","aliases":["SQUH"],"place":"Muscat","position":[58.1722,23.5913],"domains":["squh.edu.om"],"url":"https://www.squh.edu.om/","established":1990,"links":0},
-  "04x16yc34": {"name":"Al Nahdha Hospital","local":"مستشفى النهضة","place":"Muscat","position":[58.4078,23.5841],"near":true,"links":0}
+  "02v6ptf51": {"names":{"en":"Khoula Hospital","ar":"مستشفى خولة"},"place":"Muscat","position":[58.4078,23.5841],"near":true,"domains":["moh.gov.om"],"url":"https://www.moh.gov.om/en_US/web/khoula-hospital/about-us","established":1974,"links":0},
+  "0353zfd89": {"names":{"en":"Sultan Qaboos Hospital","ar":"مستشفى السلطان قابوس"},"place":"Salalah","position":[54.0553,17.0056],"domains":["moh.gov.om"],"url":"https://www.moh.gov.om/en/web/sultan-qaboos-hospital","established":1979,"links":3},
+  "03cht9689": {"names":{"en":"Royal Hospital"},"place":"Muscat","position":[58.4078,23.5841],"near":true,"domains":["royalhospitaloman.com"],"url":"https://www.royalhospitaloman.com/","established":1987,"links":0},
+  "049xx5c95": {"names":{"en":"Sultan Qaboos University Hospital","ar":"مستشفى جامعة السلطان قابوس"},"aliases":["SQUH"],"place":"Muscat","position":[58.1722,23.5913],"domains":["squh.edu.om"],"url":"https://www.squh.edu.om/","established":1990,"links":0},
+  "04x16yc34": {"names":{"en":"Al Nahdha Hospital","ar":"مستشفى النهضة"},"place":"Muscat","position":[58.4078,23.5841],"near":true,"links":0}
 }

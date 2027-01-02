@@ -1,7 +1,9 @@
 {
-  "name": "Waldorf Astoria",
-  "zh": "华尔道夫酒店",
-  "zhHant": "華爾道夫酒店",
+  "names": {
+    "en": "Waldorf Astoria",
+    "zh-Hans": "华尔道夫酒店",
+    "zh-Hant": "華爾道夫酒店"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

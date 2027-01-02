@@ -1,7 +1,7 @@
 {
-  "name": "Kohl's",
-  "zh": "Kohl's",
-  "zhHant": "Kohl's",
+  "names": {
+    "en": "Kohl's"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "美国的百货公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Christine",
-  "zh": "克莉丝汀",
-  "zhHant": "克莉絲汀",
+  "names": {
+    "en": "Christine",
+    "zh-Hans": "克莉丝汀",
+    "zh-Hant": "克莉絲汀"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "蛋糕",

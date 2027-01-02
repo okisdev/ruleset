@@ -1,7 +1,7 @@
 {
-  "name": "VSP Vision Care",
-  "zh": "VSP Vision Care",
-  "zhHant": "VSP Vision Care",
+  "names": {
+    "en": "VSP Vision Care"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的眼科保险",

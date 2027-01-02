@@ -1,7 +1,9 @@
 {
-  "name": "AIRSIM",
-  "zh": "无国界上网卡",
-  "zhHant": "無國界上網卡",
+  "names": {
+    "en": "AIRSIM",
+    "zh-Hans": "无国界上网卡",
+    "zh-Hant": "無國界上網卡"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

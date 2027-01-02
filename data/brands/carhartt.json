@@ -1,7 +1,9 @@
 {
-  "name": "Carhartt",
-  "zh": "卡哈特",
-  "zhHant": "卡哈特",
+  "names": {
+    "en": "Carhartt",
+    "zh-Hans": "卡哈特",
+    "zh-Hant": "卡哈特"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "工装",

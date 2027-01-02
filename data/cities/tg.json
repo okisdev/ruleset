@@ -1,9 +1,9 @@
 {
-  "atakpame": {"name":"Atakpamé","zh":"阿塔帕梅","zhHant":"阿塔帕梅","subdivision":"P","position":[1.12,7.53],"timezone":"Africa/Lome","population":81000,"wikidata":"Q126124"},
-  "bassar": {"name":"Bassar","zh":"巴萨","zhHant":"巴薩","subdivision":"K","position":[0.789,9.261],"timezone":"Africa/Lome","population":62000,"wikidata":"Q810474"},
-  "kpalime": {"name":"Kpalimé","zh":"帕利梅","zhHant":"帕利梅","subdivision":"P","position":[0.63,6.9004],"timezone":"Africa/Lome","population":100000,"wikidata":"Q995413"},
-  "lome": {"name":"Lomé","zh":"洛美","zhHant":"洛美","subdivision":"M","position":[1.2208,6.1339],"timezone":"Africa/Lome","population":1500000,"wikidata":"Q3792"},
-  "mango": {"name":"Mango","zh":"曼戈","zhHant":"曼戈","subdivision":"S","position":[0.4708,10.3596],"timezone":"Africa/Lome","population":43000,"wikidata":"Q1392195"},
-  "sokode": {"name":"Sokodé","zh":"索科德","zhHant":"索科德","subdivision":"C","position":[1.15,8.9905],"timezone":"Africa/Lome","population":120000,"wikidata":"Q845097"},
-  "sotouboua": {"name":"Sotouboua","zh":"索图布阿","zhHant":"索圖布阿","subdivision":"C","position":[0.985,8.557],"timezone":"Africa/Lome","population":21000,"wikidata":"Q1120978"}
+  "atakpame": {"names":{"en":"Atakpamé","zh-Hans":"阿塔帕梅","zh-Hant":"阿塔帕梅"},"subdivision":"P","position":[1.12,7.53],"timezone":"Africa/Lome","population":81000,"wikidata":"Q126124"},
+  "bassar": {"names":{"en":"Bassar","zh-Hans":"巴萨","zh-Hant":"巴薩"},"subdivision":"K","position":[0.789,9.261],"timezone":"Africa/Lome","population":62000,"wikidata":"Q810474"},
+  "kpalime": {"names":{"en":"Kpalimé","zh-Hans":"帕利梅","zh-Hant":"帕利梅"},"subdivision":"P","position":[0.63,6.9004],"timezone":"Africa/Lome","population":100000,"wikidata":"Q995413"},
+  "lome": {"names":{"en":"Lomé","zh-Hans":"洛美","zh-Hant":"洛美"},"subdivision":"M","position":[1.2208,6.1339],"timezone":"Africa/Lome","population":1500000,"wikidata":"Q3792"},
+  "mango": {"names":{"en":"Mango","zh-Hans":"曼戈","zh-Hant":"曼戈"},"subdivision":"S","position":[0.4708,10.3596],"timezone":"Africa/Lome","population":43000,"wikidata":"Q1392195"},
+  "sokode": {"names":{"en":"Sokodé","zh-Hans":"索科德","zh-Hant":"索科德"},"subdivision":"C","position":[1.15,8.9905],"timezone":"Africa/Lome","population":120000,"wikidata":"Q845097"},
+  "sotouboua": {"names":{"en":"Sotouboua","zh-Hans":"索图布阿","zh-Hant":"索圖布阿"},"subdivision":"C","position":[0.985,8.557],"timezone":"Africa/Lome","population":21000,"wikidata":"Q1120978"}
 }

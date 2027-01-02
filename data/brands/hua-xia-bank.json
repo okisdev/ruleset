@@ -1,7 +1,9 @@
 {
-  "name": "Hua Xia Bank",
-  "zh": "华夏银行",
-  "zhHant": "華夏銀行",
+  "names": {
+    "en": "Hua Xia Bank",
+    "zh-Hans": "华夏银行",
+    "zh-Hant": "華夏銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

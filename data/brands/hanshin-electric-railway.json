@@ -1,7 +1,9 @@
 {
-  "name": "Hanshin Electric Railway",
-  "zh": "阪神电气铁道",
-  "zhHant": "阪神電氣鐵道",
+  "names": {
+    "en": "Hanshin Electric Railway",
+    "zh-Hans": "阪神电气铁道",
+    "zh-Hant": "阪神電氣鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

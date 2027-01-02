@@ -1,7 +1,7 @@
 {
-  "name": "NYX",
-  "zh": "NYX",
-  "zhHant": "NYX",
+  "names": {
+    "en": "NYX"
+  },
   "owner": "loreal",
   "category": "shopping",
   "type": "health-beauty",

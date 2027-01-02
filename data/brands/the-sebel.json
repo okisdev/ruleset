@@ -1,7 +1,7 @@
 {
-  "name": "The Sebel",
-  "zh": "The Sebel",
-  "zhHant": "The Sebel",
+  "names": {
+    "en": "The Sebel"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

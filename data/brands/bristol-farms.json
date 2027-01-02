@@ -1,7 +1,7 @@
 {
-  "name": "Bristol Farms",
-  "zh": "Bristol Farms",
-  "zhHant": "Bristol Farms",
+  "names": {
+    "en": "Bristol Farms"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "加州的超市",

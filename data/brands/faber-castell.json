@@ -1,7 +1,9 @@
 {
-  "name": "Faber-Castell",
-  "zh": "辉柏嘉",
-  "zhHant": "輝柏嘉",
+  "names": {
+    "en": "Faber-Castell",
+    "zh-Hans": "辉柏嘉",
+    "zh-Hant": "輝柏嘉"
+  },
   "category": "shopping",
   "type": "books",
   "about": "画材",

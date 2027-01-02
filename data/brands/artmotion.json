@@ -1,7 +1,7 @@
 {
-  "name": "Artmotion",
-  "zh": "Artmotion",
-  "zhHant": "Artmotion",
+  "names": {
+    "en": "Artmotion"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "科索沃的宽带",

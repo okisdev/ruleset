@@ -1,7 +1,7 @@
 {
-  "name": "Club Sim",
-  "zh": "Club Sim",
-  "zhHant": "Club Sim",
+  "names": {
+    "en": "Club Sim"
+  },
   "owner": "pccw",
   "category": "lifestyle",
   "type": "telecom",

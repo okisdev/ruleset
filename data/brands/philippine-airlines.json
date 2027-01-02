@@ -1,7 +1,9 @@
 {
-  "name": "Philippine Airlines",
-  "zh": "菲律宾航空",
-  "zhHant": "菲律賓航空",
+  "names": {
+    "en": "Philippine Airlines",
+    "zh-Hans": "菲律宾航空",
+    "zh-Hant": "菲律賓航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

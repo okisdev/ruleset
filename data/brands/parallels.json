@@ -1,7 +1,7 @@
 {
-  "name": "Parallels",
-  "zh": "Parallels",
-  "zhHant": "Parallels",
+  "names": {
+    "en": "Parallels"
+  },
   "category": "productivity",
   "type": "software",
   "about": "虚拟机",

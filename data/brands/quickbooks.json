@@ -1,7 +1,7 @@
 {
-  "name": "QuickBooks",
-  "zh": "QuickBooks",
-  "zhHant": "QuickBooks",
+  "names": {
+    "en": "QuickBooks"
+  },
   "owner": "intuit",
   "category": "finance",
   "type": "professional-service",

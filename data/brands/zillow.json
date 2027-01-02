@@ -1,7 +1,7 @@
 {
-  "name": "Zillow",
-  "zh": "Zillow",
-  "zhHant": "Zillow",
+  "names": {
+    "en": "Zillow"
+  },
   "owner": "zillow-group",
   "category": "lifestyle",
   "type": "rental",

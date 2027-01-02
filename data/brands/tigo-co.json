@@ -1,7 +1,9 @@
 {
-  "name": "Tigo Colombia",
-  "zh": "Tigo 哥伦比亚",
-  "zhHant": "Tigo 哥倫比亞",
+  "names": {
+    "en": "Tigo Colombia",
+    "zh-Hans": "Tigo 哥伦比亚",
+    "zh-Hant": "Tigo 哥倫比亞"
+  },
   "owner": "millicom",
   "category": "lifestyle",
   "type": "telecom",

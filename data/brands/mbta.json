@@ -1,7 +1,7 @@
 {
-  "name": "MBTA",
-  "zh": "MBTA",
-  "zhHant": "MBTA",
+  "names": {
+    "en": "MBTA"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "波士顿的公交地铁",

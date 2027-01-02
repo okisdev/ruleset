@@ -3,19 +3,21 @@ import test from 'node:test';
 import { loadSource } from '../src/load.ts';
 import { data } from '../src/paths.ts';
 import { load, sample } from './sample.ts';
+import { called } from './transport-sample.ts';
 
 const hongKong = () => sample()['cities/hk.json']['hong-kong'];
 
 test('an airport carries the names of the city it refers to', () => {
   const { cities, airports } = load(sample()).subjects;
   assert.equal(cities[0].id, 'hk-hong-kong');
-  assert.deepEqual(airports[0].city, { id: 'hk-hong-kong', name: 'Hong Kong', zh: '香港', zhHant: '香港' });
+  assert.deepEqual(airports[0].city, { id: 'hk-hong-kong', ...called('Hong Kong', '香港') });
 });
 
 test('an airport may name a city that is not listed', () => {
   const files = sample();
-  files['airports/hk.json']['hong-kong-airport'].city = { name: 'Lantau', zh: '大屿山', zhHant: '大嶼山' };
-  assert.deepEqual(load(files).subjects.airports[0].city, { name: 'Lantau', zh: '大屿山', zhHant: '大嶼山' });
+  const lantau = called('Lantau', '大屿山', '大嶼山');
+  files['airports/hk.json']['hong-kong-airport'].city = lantau;
+  assert.deepEqual(load(files).subjects.airports[0].city, lantau);
 });
 
 for (const [name, change, message] of [
@@ -59,9 +61,8 @@ for (const [name, change, message] of [
 
 test('a Traditional name keeps the characters that places are written with', () => {
   const { cities } = loadSource(data).subjects;
-  const converted = cities.filter(({ zhHant }) => /[鬆裏裡佈巖羣峯佔]/.test(zhHant));
-  assert.deepEqual(
-    converted.map(({ id, zhHant }) => `${id} ${zhHant}`),
-    [],
+  const converted = cities.flatMap(({ id, names }) =>
+    /[鬆裏裡佈巖羣峯佔]/.test(names['zh-Hant'] ?? '') ? [`${id} ${names['zh-Hant']}`] : [],
   );
+  assert.deepEqual(converted, []);
 });

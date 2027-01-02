@@ -1,7 +1,7 @@
 {
-  "name": "Monzo",
-  "zh": "Monzo",
-  "zhHant": "Monzo",
+  "names": {
+    "en": "Monzo"
+  },
   "category": "finance",
   "type": "bank",
   "about": "英国的数字银行",

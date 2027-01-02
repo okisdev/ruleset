@@ -1,7 +1,7 @@
 {
-  "name": "Raising Cane's",
-  "zh": "Raising Cane's",
-  "zhHant": "Raising Cane's",
+  "names": {
+    "en": "Raising Cane's"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的炸鸡",

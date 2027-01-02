@@ -1,7 +1,7 @@
 {
-  "name": "TN-Network",
-  "zh": "TN-Network",
-  "zhHant": "TN-Network",
+  "names": {
+    "en": "TN-Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的运营商",

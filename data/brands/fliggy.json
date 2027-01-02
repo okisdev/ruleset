@@ -1,7 +1,9 @@
 {
-  "name": "Fliggy",
-  "zh": "飞猪",
-  "zhHant": "飛豬",
+  "names": {
+    "en": "Fliggy",
+    "zh-Hans": "飞猪",
+    "zh-Hant": "飛豬"
+  },
   "owner": "alibaba",
   "category": "lifestyle",
   "type": "travel",

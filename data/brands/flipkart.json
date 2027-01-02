@@ -1,7 +1,7 @@
 {
-  "name": "Flipkart",
-  "zh": "Flipkart",
-  "zhHant": "Flipkart",
+  "names": {
+    "en": "Flipkart"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "印度的网购",

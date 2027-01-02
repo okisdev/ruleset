@@ -1,7 +1,9 @@
 {
-  "name": "WIN Peru",
-  "zh": "WIN 秘鲁",
-  "zhHant": "WIN 秘魯",
+  "names": {
+    "en": "WIN Peru",
+    "zh-Hans": "WIN 秘鲁",
+    "zh-Hant": "WIN 秘魯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

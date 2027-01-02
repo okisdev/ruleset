@@ -1,7 +1,7 @@
 {
-  "name": "Floor & Decor",
-  "zh": "Floor & Decor",
-  "zhHant": "Floor & Decor",
+  "names": {
+    "en": "Floor & Decor"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "美国的地板店",

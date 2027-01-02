@@ -1,7 +1,9 @@
 {
-  "name": "VIA Rail",
-  "zh": "维亚铁路",
-  "zhHant": "維亞鐵路",
+  "names": {
+    "en": "VIA Rail",
+    "zh-Hans": "维亚铁路",
+    "zh-Hant": "維亞鐵路"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "加拿大的铁路",

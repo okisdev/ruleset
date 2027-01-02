@@ -1,7 +1,9 @@
 {
-  "name": "CPJobs",
-  "zh": "才库",
-  "zhHant": "才庫",
+  "names": {
+    "en": "CPJobs",
+    "zh-Hans": "才库",
+    "zh-Hant": "才庫"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "香港的招聘",

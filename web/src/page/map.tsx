@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import {
   Map as MapLibre,
@@ -12,7 +13,7 @@ import {
 } from 'maplibre-gl';
 import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { Airport, Names, PageCity } from 'atlas-pipeline/formats';
+import type { Airport, Named, PageCity } from 'atlas-pipeline/formats';
 import { placeName } from './directory.ts';
 import { canPreload } from './loading.ts';
 import { registerBasemap, watchBasemap, type MapStatus } from './basemap.ts';
@@ -59,7 +60,7 @@ function padMap(map: MapLibre, padding: ReturnType<typeof room>) {
   map.setCenter(center);
 }
 
-export interface Spot extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
+export interface Spot extends Named {
   position: [longitude: number, latitude: number];
   approximate?: boolean;
 }
@@ -129,13 +130,13 @@ function pointsOf(totals: Map<string, number>, counted: boolean, words: Words): 
   };
 }
 
-const spotOf = (spot: Spot | undefined): GeoJSON.FeatureCollection => ({
+const spotOf = (spot: Spot | undefined, { tag }: Words): GeoJSON.FeatureCollection => ({
   type: 'FeatureCollection',
   features: spot
     ? [
         {
           type: 'Feature',
-          properties: { name: spot.name, zh: spot.zh, zhHant: spot.zhHant, approximate: Boolean(spot.approximate) },
+          properties: { title: titleOf(spot, tag), approximate: Boolean(spot.approximate) },
           geometry: { type: 'Point', coordinates: spot.position },
         },
       ]
@@ -365,7 +366,7 @@ export default function WorldMap({
           choices.set(key, {
             key,
             type: 'station',
-            name: feature.properties[words.field] ?? feature.properties.name,
+            name: feature.properties.title,
             open: () => latest.current.onStop(code),
           });
         } else if (feature.source === 'points') {
@@ -374,16 +375,21 @@ export default function WorldMap({
             choices.set(key, {
               key,
               type: point.type,
-              name: point[words.field] ?? point.name,
+              name: titleOf(point, words.tag),
               open: () => onPoint(point),
             });
         } else if (feature.source === 'airports') {
           const airport = airports.find(({ id }) => id === code);
           if (airport)
-            choices.set(key, { key, type: 'airport', name: airport[words.field], open: () => onAirport(airport) });
+            choices.set(key, {
+              key,
+              type: 'airport',
+              name: titleOf(airport, words.tag),
+              open: () => onAirport(airport),
+            });
         } else if (feature.source === 'cities') {
           const city = cities.find((c) => c.id === code);
-          if (city) choices.set(key, { key, type: 'city', name: city[words.field], open: () => onCity(city) });
+          if (city) choices.set(key, { key, type: 'city', name: titleOf(city, words.tag), open: () => onCity(city) });
         }
       }
       return [...choices.values()];
@@ -516,11 +522,11 @@ export default function WorldMap({
   }, []);
 
   useEffect(() => {
-    if (ready) void map?.getSource<GeoJSONSource>('airports')?.setData(airportsOf(airports));
-  }, [map, ready, airports]);
+    if (ready) void map?.getSource<GeoJSONSource>('airports')?.setData(airportsOf(airports, words));
+  }, [map, ready, airports, words]);
   useEffect(() => {
-    if (ready) void map?.getSource<GeoJSONSource>('cities')?.setData(citiesOf(cities));
-  }, [map, ready, cities]);
+    if (ready) void map?.getSource<GeoJSONSource>('cities')?.setData(citiesOf(cities, words));
+  }, [map, ready, cities, words]);
   useEffect(() => {
     if (ready) void map!.getSource<GeoJSONSource>('places')?.setData(pointsOf(totals, counted, words));
   }, [map, ready, totals, counted, words]);
@@ -566,16 +572,16 @@ export default function WorldMap({
     if (ready && map?.getSource('flights')) map.setGlobalStateProperty('leg', focus);
   }, [map, ready, focus]);
   useEffect(() => {
-    if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(spotOf(spot));
-  }, [map, ready, spot]);
+    if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(spotOf(spot, words));
+  }, [map, ready, spot, words]);
   useEffect(() => {
     setChoices([]);
-    if (ready) void map!.getSource<GeoJSONSource>('points')?.setData(locationsOf(points));
-  }, [map, ready, points]);
+    if (ready) void map!.getSource<GeoJSONSource>('points')?.setData(locationsOf(points, words));
+  }, [map, ready, points, words]);
 
   useEffect(() => {
-    if (ready) void map?.getSource<GeoJSONSource>('areas')?.setData(areasForMap(areas));
-  }, [map, ready, areas]);
+    if (ready) void map?.getSource<GeoJSONSource>('areas')?.setData(areasForMap(areas, words));
+  }, [map, ready, areas, words]);
   useEffect(() => {
     if (ready && map?.getSource('areas')) map.setGlobalStateProperty('area', area ?? '');
   }, [map, ready, area]);

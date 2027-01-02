@@ -1,7 +1,7 @@
 {
-  "name": "Coinstar",
-  "zh": "Coinstar",
-  "zhHant": "Coinstar",
+  "names": {
+    "en": "Coinstar"
+  },
   "category": "shopping",
   "type": "vending",
   "about": "硬币兑换",

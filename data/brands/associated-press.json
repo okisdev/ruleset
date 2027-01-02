@@ -1,7 +1,9 @@
 {
-  "name": "Associated Press",
-  "zh": "美联社",
-  "zhHant": "美聯社",
+  "names": {
+    "en": "Associated Press",
+    "zh-Hans": "美联社",
+    "zh-Hant": "美聯社"
+  },
   "category": "news",
   "type": "news",
   "about": "通讯社",

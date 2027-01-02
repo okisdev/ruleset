@@ -1,7 +1,9 @@
 {
-  "name": "ifanr",
-  "zh": "爱范儿",
-  "zhHant": "愛范兒",
+  "names": {
+    "en": "ifanr",
+    "zh-Hans": "爱范儿",
+    "zh-Hant": "愛范兒"
+  },
   "category": "news",
   "type": "news",
   "domains": [

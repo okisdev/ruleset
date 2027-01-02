@@ -1,7 +1,9 @@
 {
-  "name": "Kurama-dera Cable Car",
-  "zh": "鞍马寺缆车",
-  "zhHant": "鞍馬寺纜車",
+  "names": {
+    "en": "Kurama-dera Cable Car",
+    "zh-Hans": "鞍马寺缆车",
+    "zh-Hant": "鞍馬寺纜車"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

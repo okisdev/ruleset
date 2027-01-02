@@ -1,7 +1,7 @@
 {
-  "name": "Wireless City Planning",
-  "zh": "Wireless City Planning",
-  "zhHant": "Wireless City Planning",
+  "names": {
+    "en": "Wireless City Planning"
+  },
   "owner": "softbank",
   "category": "lifestyle",
   "type": "telecom",

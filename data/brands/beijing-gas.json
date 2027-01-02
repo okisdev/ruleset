@@ -1,7 +1,9 @@
 {
-  "name": "Beijing Gas",
-  "zh": "北京燃气",
-  "zhHant": "北京燃氣",
+  "names": {
+    "en": "Beijing Gas",
+    "zh-Hans": "北京燃气",
+    "zh-Hant": "北京燃氣"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "北京的燃气",

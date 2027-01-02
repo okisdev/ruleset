@@ -1,7 +1,7 @@
 {
-  "name": "Cargo Air",
-  "zh": "Cargo Air",
-  "zhHant": "Cargo Air",
+  "names": {
+    "en": "Cargo Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "保加利亚的货运航空公司",

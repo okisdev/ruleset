@@ -1,7 +1,7 @@
 {
-  "name": "Apartment Collection by Hilton",
-  "zh": "Apartment Collection by Hilton",
-  "zhHant": "Apartment Collection by Hilton",
+  "names": {
+    "en": "Apartment Collection by Hilton"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

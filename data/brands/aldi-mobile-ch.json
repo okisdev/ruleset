@@ -1,7 +1,9 @@
 {
-  "name": "ALDI MOBILE Switzerland",
-  "zh": "ALDI MOBILE 瑞士",
-  "zhHant": "ALDI MOBILE 瑞士",
+  "names": {
+    "en": "ALDI MOBILE Switzerland",
+    "zh-Hans": "ALDI MOBILE 瑞士",
+    "zh-Hant": "ALDI MOBILE 瑞士"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

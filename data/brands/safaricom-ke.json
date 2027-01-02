@@ -1,7 +1,9 @@
 {
-  "name": "Safaricom Kenya",
-  "zh": "Safaricom 肯尼亚",
-  "zhHant": "Safaricom 肯尼亞",
+  "names": {
+    "en": "Safaricom Kenya",
+    "zh-Hans": "Safaricom 肯尼亚",
+    "zh-Hant": "Safaricom 肯尼亞"
+  },
   "owner": "safaricom",
   "category": "lifestyle",
   "type": "telecom",

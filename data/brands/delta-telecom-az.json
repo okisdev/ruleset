@@ -1,7 +1,9 @@
 {
-  "name": "Delta Telecom Azerbaijan",
-  "zh": "Delta Telecom 阿塞拜疆",
-  "zhHant": "Delta Telecom 亞塞拜疆",
+  "names": {
+    "en": "Delta Telecom Azerbaijan",
+    "zh-Hans": "Delta Telecom 阿塞拜疆",
+    "zh-Hant": "Delta Telecom 亞塞拜疆"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

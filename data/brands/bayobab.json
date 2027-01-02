@@ -1,7 +1,7 @@
 {
-  "name": "Bayobab",
-  "zh": "Bayobab",
-  "zhHant": "Bayobab",
+  "names": {
+    "en": "Bayobab"
+  },
   "owner": "mtn-group",
   "category": "lifestyle",
   "type": "telecom",

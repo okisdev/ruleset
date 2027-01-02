@@ -1,7 +1,9 @@
 {
-  "name": "National Grid",
-  "zh": "英国国家电网",
-  "zhHant": "英國國家電網",
+  "names": {
+    "en": "National Grid",
+    "zh-Hans": "英国国家电网",
+    "zh-Hant": "英國國家電網"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "英美的电网",

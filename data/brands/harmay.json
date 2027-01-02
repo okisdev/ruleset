@@ -1,7 +1,9 @@
 {
-  "name": "HARMAY",
-  "zh": "话梅",
-  "zhHant": "話梅",
+  "names": {
+    "en": "HARMAY",
+    "zh-Hans": "话梅",
+    "zh-Hant": "話梅"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "化妆品集合店",

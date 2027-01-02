@@ -1,7 +1,7 @@
 {
-  "name": "congstar",
-  "zh": "congstar",
-  "zhHant": "congstar",
+  "names": {
+    "en": "congstar"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

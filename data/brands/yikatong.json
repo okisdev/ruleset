@@ -1,7 +1,9 @@
 {
-  "name": "Yikatong",
-  "zh": "北京一卡通",
-  "zhHant": "北京一卡通",
+  "names": {
+    "en": "Yikatong",
+    "zh-Hans": "北京一卡通",
+    "zh-Hant": "北京一卡通"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "北京的交通卡",

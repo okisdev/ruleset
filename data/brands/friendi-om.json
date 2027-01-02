@@ -1,7 +1,9 @@
 {
-  "name": "FRiENDi Mobile Oman",
-  "zh": "FRiENDi Mobile 阿曼",
-  "zhHant": "FRiENDi Mobile 阿曼",
+  "names": {
+    "en": "FRiENDi Mobile Oman",
+    "zh-Hans": "FRiENDi Mobile 阿曼",
+    "zh-Hant": "FRiENDi Mobile 阿曼"
+  },
   "owner": "beyond-one",
   "category": "lifestyle",
   "type": "telecom",

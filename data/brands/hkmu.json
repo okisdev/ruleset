@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Metropolitan University",
-  "zh": "香港都会大学",
-  "zhHant": "香港都會大學",
+  "names": {
+    "en": "Hong Kong Metropolitan University",
+    "zh-Hans": "香港都会大学",
+    "zh-Hant": "香港都會大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

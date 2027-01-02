@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Singapore",
-  "zh": "新加坡银行",
-  "zhHant": "新加坡銀行",
+  "names": {
+    "en": "Bank of Singapore",
+    "zh-Hans": "新加坡银行",
+    "zh-Hant": "新加坡銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "私人银行",

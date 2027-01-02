@@ -1,7 +1,9 @@
 {
-  "name": "Rimowa",
-  "zh": "日默瓦",
-  "zhHant": "日默瓦",
+  "names": {
+    "en": "Rimowa",
+    "zh-Hans": "日默瓦",
+    "zh-Hant": "日默瓦"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

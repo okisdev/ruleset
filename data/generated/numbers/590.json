@@ -1,13 +1,13 @@
 {
   "places": [],
   "carriers": [
-    {"name":"SFR/Rife"},
-    {"name":"Digicel"},
-    {"name":"UTS"},
-    {"name":"Dauphin Telecom"},
-    {"name":"Orange"},
-    {"name":"Free Caraïbe"},
-    {"name":"Outremer Telecom"}
+    {"names":{"en":"SFR/Rife"}},
+    {"names":{"en":"Digicel"}},
+    {"names":{"en":"UTS"}},
+    {"names":{"en":"Dauphin Telecom"}},
+    {"names":{"en":"Orange"}},
+    {"names":{"en":"Free Caraïbe"}},
+    {"names":{"en":"Outremer Telecom"}}
   ],
   "prefixes": {
     "59069000": [null,0],

@@ -1,7 +1,7 @@
 {
-  "name": "Kaya Airlines",
-  "zh": "Kaya Airlines",
-  "zhHant": "Kaya Airlines",
+  "names": {
+    "en": "Kaya Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "莫桑比克的航空公司"

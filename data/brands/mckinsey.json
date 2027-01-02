@@ -1,7 +1,9 @@
 {
-  "name": "McKinsey",
-  "zh": "麦肯锡",
-  "zhHant": "麥肯錫",
+  "names": {
+    "en": "McKinsey",
+    "zh-Hans": "麦肯锡",
+    "zh-Hant": "麥肯錫"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "咨询",

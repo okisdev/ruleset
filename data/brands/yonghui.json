@@ -1,7 +1,9 @@
 {
-  "name": "Yonghui",
-  "zh": "永辉超市",
-  "zhHant": "永輝超市",
+  "names": {
+    "en": "Yonghui",
+    "zh-Hans": "永辉超市",
+    "zh-Hant": "永輝超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "连锁超市",

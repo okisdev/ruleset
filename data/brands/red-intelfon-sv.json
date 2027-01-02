@@ -1,7 +1,9 @@
 {
-  "name": "RED Intelfon El Salvador",
-  "zh": "RED Intelfon 萨尔瓦多",
-  "zhHant": "RED Intelfon 薩爾瓦多",
+  "names": {
+    "en": "RED Intelfon El Salvador",
+    "zh-Hans": "RED Intelfon 萨尔瓦多",
+    "zh-Hant": "RED Intelfon 薩爾瓦多"
+  },
   "owner": "intelfon",
   "category": "lifestyle",
   "type": "telecom",

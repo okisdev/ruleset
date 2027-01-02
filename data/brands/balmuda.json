@@ -1,7 +1,9 @@
 {
-  "name": "Balmuda",
-  "zh": "巴慕达",
-  "zhHant": "巴慕達",
+  "names": {
+    "en": "Balmuda",
+    "zh-Hans": "巴慕达",
+    "zh-Hant": "巴慕達"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "日本的小家电",

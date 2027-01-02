@@ -1,7 +1,7 @@
 {
-  "name": "Somos Internet",
-  "zh": "Somos Internet",
-  "zhHant": "Somos Internet",
+  "names": {
+    "en": "Somos Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的宽带",

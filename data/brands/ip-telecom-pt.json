@@ -1,7 +1,9 @@
 {
-  "name": "IP Telecom Portugal",
-  "zh": "IP Telecom 葡萄牙",
-  "zhHant": "IP Telecom 葡萄牙",
+  "names": {
+    "en": "IP Telecom Portugal",
+    "zh-Hans": "IP Telecom 葡萄牙",
+    "zh-Hant": "IP Telecom 葡萄牙"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "葡萄牙的宽带",

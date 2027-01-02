@@ -1,7 +1,7 @@
 {
-  "name": "Penguin+",
-  "zh": "Penguin+",
-  "zhHant": "Penguin+",
+  "names": {
+    "en": "Penguin+"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "泰国的虚拟运营商",

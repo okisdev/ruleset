@@ -1,7 +1,9 @@
 {
-  "name": "New World Development",
-  "zh": "新世界发展",
-  "zhHant": "新世界發展",
+  "names": {
+    "en": "New World Development",
+    "zh-Hans": "新世界发展",
+    "zh-Hant": "新世界發展"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的开发商",

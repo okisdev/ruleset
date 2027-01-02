@@ -1,7 +1,9 @@
 {
-  "name": "Triumph",
-  "zh": "黛安芬",
-  "zhHant": "黛安芬",
+  "names": {
+    "en": "Triumph",
+    "zh-Hans": "黛安芬",
+    "zh-Hant": "黛安芬"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "内衣",

@@ -1,7 +1,7 @@
 {
-  "name": "Miro",
-  "zh": "Miro",
-  "zhHant": "Miro",
+  "names": {
+    "en": "Miro"
+  },
   "category": "productivity",
   "type": "software",
   "about": "白板",

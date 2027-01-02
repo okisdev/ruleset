@@ -1,7 +1,7 @@
 {
-  "name": "Ticketflap",
-  "zh": "Ticketflap",
-  "zhHant": "Ticketflap",
+  "names": {
+    "en": "Ticketflap"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "香港的演出票",

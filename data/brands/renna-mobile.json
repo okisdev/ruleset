@@ -1,7 +1,7 @@
 {
-  "name": "Renna Mobile",
-  "zh": "Renna Mobile",
-  "zhHant": "Renna Mobile",
+  "names": {
+    "en": "Renna Mobile"
+  },
   "owner": "majan-telecommunications",
   "category": "lifestyle",
   "type": "telecom",

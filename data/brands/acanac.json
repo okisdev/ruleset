@@ -1,7 +1,7 @@
 {
-  "name": "Acanac",
-  "zh": "Acanac",
-  "zhHant": "Acanac",
+  "names": {
+    "en": "Acanac"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

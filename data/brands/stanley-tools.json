@@ -1,7 +1,9 @@
 {
-  "name": "Stanley Tools",
-  "zh": "史丹利工具",
-  "zhHant": "史丹利工具",
+  "names": {
+    "en": "Stanley Tools",
+    "zh-Hans": "史丹利工具",
+    "zh-Hant": "史丹利工具"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "手动工具",

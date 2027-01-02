@@ -1,7 +1,9 @@
 {
-  "name": "Renault",
-  "zh": "雷诺",
-  "zhHant": "雷諾",
+  "names": {
+    "en": "Renault",
+    "zh-Hans": "雷诺",
+    "zh-Hant": "雷諾"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

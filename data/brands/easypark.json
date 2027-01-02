@@ -1,7 +1,7 @@
 {
-  "name": "EasyPark",
-  "zh": "EasyPark",
-  "zhHant": "EasyPark",
+  "names": {
+    "en": "EasyPark"
+  },
   "owner": "easypark",
   "category": "lifestyle",
   "type": "parking",

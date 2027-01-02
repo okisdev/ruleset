@@ -1,7 +1,7 @@
 {
-  "name": "Tramontina",
-  "zh": "Tramontina",
-  "zhHant": "Tramontina",
+  "names": {
+    "en": "Tramontina"
+  },
   "category": "shopping",
   "type": "household",
   "about": "锅具",

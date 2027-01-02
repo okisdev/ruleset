@@ -1,7 +1,9 @@
 {
-  "name": "Stargate Communications Bangladesh",
-  "zh": "Stargate Communications 孟加拉国",
-  "zhHant": "Stargate Communications 孟加拉",
+  "names": {
+    "en": "Stargate Communications Bangladesh",
+    "zh-Hans": "Stargate Communications 孟加拉国",
+    "zh-Hant": "Stargate Communications 孟加拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Haoledi",
-  "zh": "好乐迪",
-  "zhHant": "好樂迪",
+  "names": {
+    "en": "Haoledi",
+    "zh-Hans": "好乐迪",
+    "zh-Hant": "好樂迪"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "KTV",

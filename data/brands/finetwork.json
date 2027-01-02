@@ -1,7 +1,7 @@
 {
-  "name": "Finetwork",
-  "zh": "Finetwork",
-  "zhHant": "Finetwork",
+  "names": {
+    "en": "Finetwork"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的虚拟运营商",

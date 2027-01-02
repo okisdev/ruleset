@@ -1,7 +1,9 @@
 {
-  "name": "American Express",
-  "zh": "美国运通",
-  "zhHant": "美國運通",
+  "names": {
+    "en": "American Express",
+    "zh-Hans": "美国运通",
+    "zh-Hant": "美國運通"
+  },
   "category": "finance",
   "type": "bank",
   "aliases": [

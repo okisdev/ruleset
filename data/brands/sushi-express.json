@@ -1,7 +1,9 @@
 {
-  "name": "Sushi Express",
-  "zh": "争鲜",
-  "zhHant": "爭鮮",
+  "names": {
+    "en": "Sushi Express",
+    "zh-Hans": "争鲜",
+    "zh-Hant": "爭鮮"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "回转寿司",

@@ -1,7 +1,7 @@
 {
-  "name": "ArCa",
-  "zh": "ArCa",
-  "zhHant": "ArCa",
+  "names": {
+    "en": "ArCa"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

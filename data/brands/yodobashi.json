@@ -1,7 +1,9 @@
 {
-  "name": "Yodobashi Camera",
-  "zh": "友都八喜",
-  "zhHant": "友都八喜",
+  "names": {
+    "en": "Yodobashi Camera",
+    "zh-Hans": "友都八喜",
+    "zh-Hant": "友都八喜"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "日本的电器连锁",

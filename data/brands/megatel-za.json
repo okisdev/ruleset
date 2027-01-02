@@ -1,7 +1,9 @@
 {
-  "name": "Megatel South Africa",
-  "zh": "Megatel 南非",
-  "zhHant": "Megatel 南非",
+  "names": {
+    "en": "Megatel South Africa",
+    "zh-Hans": "Megatel 南非",
+    "zh-Hant": "Megatel 南非"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的虚拟运营商",

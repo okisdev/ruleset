@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Greece",
-  "zh": "Vodafone 希腊",
-  "zhHant": "Vodafone 希臘",
+  "names": {
+    "en": "Vodafone Greece",
+    "zh-Hans": "Vodafone 希腊",
+    "zh-Hant": "Vodafone 希臘"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

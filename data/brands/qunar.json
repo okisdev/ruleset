@@ -1,7 +1,9 @@
 {
-  "name": "Qunar",
-  "zh": "去哪儿",
-  "zhHant": "去哪兒",
+  "names": {
+    "en": "Qunar",
+    "zh-Hans": "去哪儿",
+    "zh-Hant": "去哪兒"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "旅行平台",

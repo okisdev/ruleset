@@ -1,7 +1,9 @@
 {
-  "name": "SFR Mayotte",
-  "zh": "SFR 马约特",
-  "zhHant": "SFR 馬約特",
+  "names": {
+    "en": "SFR Mayotte",
+    "zh-Hans": "SFR 马约特",
+    "zh-Hant": "SFR 馬約特"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

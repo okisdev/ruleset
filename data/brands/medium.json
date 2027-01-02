@@ -1,7 +1,7 @@
 {
-  "name": "Medium",
-  "zh": "Medium",
-  "zhHant": "Medium",
+  "names": {
+    "en": "Medium"
+  },
   "category": "news",
   "type": "news",
   "about": "付费文章",

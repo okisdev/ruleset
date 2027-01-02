@@ -1,7 +1,7 @@
 {
-  "name": "Qeshm Air",
-  "zh": "Qeshm Air",
-  "zhHant": "Qeshm Air",
+  "names": {
+    "en": "Qeshm Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Biznet",
-  "zh": "Biznet",
-  "zhHant": "Biznet",
+  "names": {
+    "en": "Biznet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

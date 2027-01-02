@@ -1,7 +1,9 @@
 {
-  "name": "Sincere",
-  "zh": "先施百货",
-  "zhHant": "先施百貨",
+  "names": {
+    "en": "Sincere",
+    "zh-Hans": "先施百货",
+    "zh-Hant": "先施百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的百货",

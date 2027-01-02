@@ -1,7 +1,7 @@
 {
-  "name": "Asman Airlines",
-  "zh": "Asman Airlines",
-  "zhHant": "Asman Airlines",
+  "names": {
+    "en": "Asman Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "吉尔吉斯斯坦的航空公司"

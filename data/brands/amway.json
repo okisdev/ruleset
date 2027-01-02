@@ -1,7 +1,9 @@
 {
-  "name": "Amway",
-  "zh": "安利",
-  "zhHant": "安利",
+  "names": {
+    "en": "Amway",
+    "zh-Hans": "安利",
+    "zh-Hant": "安利"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "直销",

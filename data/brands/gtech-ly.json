@@ -1,7 +1,9 @@
 {
-  "name": "GTech Libya",
-  "zh": "GTech 利比亚",
-  "zhHant": "GTech 利比亞",
+  "names": {
+    "en": "GTech Libya",
+    "zh-Hans": "GTech 利比亚",
+    "zh-Hant": "GTech 利比亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "利比亚的宽带",

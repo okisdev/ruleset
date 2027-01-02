@@ -1,7 +1,7 @@
 {
-  "name": "SprintAir",
-  "zh": "SprintAir",
-  "zhHant": "SprintAir",
+  "names": {
+    "en": "SprintAir"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "波兰的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Barbosa Chip",
-  "zh": "Barbosa Chip",
-  "zhHant": "Barbosa Chip",
+  "names": {
+    "en": "Barbosa Chip"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

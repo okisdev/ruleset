@@ -1,7 +1,9 @@
 {
-  "name": "Lyca Mobile Australia",
-  "zh": "Lyca Mobile 澳大利亚",
-  "zhHant": "Lyca Mobile 澳洲",
+  "names": {
+    "en": "Lyca Mobile Australia",
+    "zh-Hans": "Lyca Mobile 澳大利亚",
+    "zh-Hant": "Lyca Mobile 澳洲"
+  },
   "owner": "lycamobile-group",
   "category": "lifestyle",
   "type": "telecom",

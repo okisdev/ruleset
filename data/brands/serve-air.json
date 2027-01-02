@@ -1,7 +1,7 @@
 {
-  "name": "Serve Air",
-  "zh": "Serve Air",
-  "zhHant": "Serve Air",
+  "names": {
+    "en": "Serve Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "刚果金的货运航空公司"

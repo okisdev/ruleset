@@ -1,7 +1,9 @@
 {
-  "name": "Nayuki",
-  "zh": "奈雪的茶",
-  "zhHant": "奈雪的茶",
+  "names": {
+    "en": "Nayuki",
+    "zh-Hans": "奈雪的茶",
+    "zh-Hant": "奈雪的茶"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "新式茶饮",

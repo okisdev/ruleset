@@ -1,7 +1,9 @@
 {
-  "name": "Nongshim",
-  "zh": "农心",
-  "zhHant": "農心",
+  "names": {
+    "en": "Nongshim",
+    "zh-Hans": "农心",
+    "zh-Hant": "農心"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "方便面",

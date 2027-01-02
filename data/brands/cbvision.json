@@ -1,7 +1,7 @@
 {
-  "name": "CBvisión",
-  "zh": "CBvisión",
-  "zhHant": "CBvisión",
+  "names": {
+    "en": "CBvisión"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "厄瓜多尔的宽带",

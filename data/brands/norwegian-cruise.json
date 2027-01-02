@@ -1,7 +1,9 @@
 {
-  "name": "Norwegian Cruise Line",
-  "zh": "诺唯真邮轮",
-  "zhHant": "諾唯真郵輪",
+  "names": {
+    "en": "Norwegian Cruise Line",
+    "zh-Hans": "诺唯真邮轮",
+    "zh-Hant": "諾唯真郵輪"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

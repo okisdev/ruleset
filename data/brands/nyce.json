@@ -1,7 +1,7 @@
 {
-  "name": "NYCE",
-  "zh": "NYCE",
-  "zhHant": "NYCE",
+  "names": {
+    "en": "NYCE"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

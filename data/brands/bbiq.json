@@ -1,7 +1,7 @@
 {
-  "name": "BBIQ",
-  "zh": "BBIQ",
-  "zhHant": "BBIQ",
+  "names": {
+    "en": "BBIQ"
+  },
   "owner": "qtnet",
   "category": "lifestyle",
   "type": "telecom",

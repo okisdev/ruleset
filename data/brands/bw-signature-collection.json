@@ -1,7 +1,7 @@
 {
-  "name": "BW Signature Collection",
-  "zh": "BW Signature Collection",
-  "zhHant": "BW Signature Collection",
+  "names": {
+    "en": "BW Signature Collection"
+  },
   "owner": "best-western",
   "category": "lifestyle",
   "type": "lodging",

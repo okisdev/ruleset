@@ -1,7 +1,9 @@
 {
-  "name": "Harman Kardon",
-  "zh": "哈曼卡顿",
-  "zhHant": "哈曼卡頓",
+  "names": {
+    "en": "Harman Kardon",
+    "zh-Hans": "哈曼卡顿",
+    "zh-Hant": "哈曼卡頓"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "音箱",

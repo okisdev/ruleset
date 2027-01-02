@@ -1,7 +1,9 @@
 {
-  "name": "Page One",
-  "zh": "叶壹堂",
-  "zhHant": "葉壹堂",
+  "names": {
+    "en": "Page One",
+    "zh-Hans": "叶壹堂",
+    "zh-Hant": "葉壹堂"
+  },
   "category": "shopping",
   "type": "books",
   "about": "书店",

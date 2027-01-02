@@ -1,7 +1,7 @@
 {
-  "name": "Azercell",
-  "zh": "Azercell",
-  "zhHant": "Azercell",
+  "names": {
+    "en": "Azercell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的运营商",

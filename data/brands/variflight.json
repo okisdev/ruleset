@@ -1,7 +1,9 @@
 {
-  "name": "VariFlight",
-  "zh": "飞常准",
-  "zhHant": "飛常準",
+  "names": {
+    "en": "VariFlight",
+    "zh-Hans": "飞常准",
+    "zh-Hant": "飛常準"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "航班信息",

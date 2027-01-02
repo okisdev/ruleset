@@ -1,7 +1,7 @@
 {
-  "name": "Van Leeuwen",
-  "zh": "Van Leeuwen",
-  "zhHant": "Van Leeuwen",
+  "names": {
+    "en": "Van Leeuwen"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "冰淇淋",

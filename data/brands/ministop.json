@@ -1,7 +1,9 @@
 {
-  "name": "Ministop",
-  "zh": "迷你岛",
-  "zhHant": "迷你島",
+  "names": {
+    "en": "Ministop",
+    "zh-Hans": "迷你岛",
+    "zh-Hant": "迷你島"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "日系连锁便利店",

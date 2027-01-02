@@ -1,3 +1,4 @@
+import { textIn, titleOf } from 'atlas-pipeline/languages';
 import { modes, type Line, type NamedOperator, type Place } from 'atlas-pipeline/transport/model';
 import { useMemo, useState } from 'react';
 import { readIndex } from '../../transport/data.ts';
@@ -28,10 +29,10 @@ const inOrder = (a: Line, b: Line) =>
   modes.indexOf(a.mode) - modes.indexOf(b.mode) ||
   Number(!a.sign) - Number(!b.sign) ||
   sequence.compare(a.sign ?? '', b.sign ?? '') ||
-  sequence.compare(a.name, b.name);
+  sequence.compare(titleOf(a, 'en'), titleOf(b, 'en'));
 
 function Lines({ lines, ...props }: Props & { lines: Line[] }) {
-  const { transport: l } = useWords();
+  const { transport: l, tag } = useWords();
   const { view, route, go } = props;
   const { net, picks } = view;
   const { shown, more } = useMore(lines.length);
@@ -55,8 +56,8 @@ function Lines({ lines, ...props }: Props & { lines: Line[] }) {
               {line.role !== 'corridor' && (
                 <button
                   type="button"
-                  title={l.compare(line.sign ?? line.name)}
-                  aria-label={l.compare(line.sign ?? line.name)}
+                  title={l.compare(line.sign ?? titleOf(line, tag))}
+                  aria-label={l.compare(line.sign ?? titleOf(line, tag))}
                   aria-pressed={picked}
                   disabled={ids.length >= mostPicks && !picked}
                   onClick={() => toggle(line.id)}
@@ -110,7 +111,7 @@ function Places({ places, riding, ...props }: Props & { places: Place[]; riding?
 }
 
 function Operators({ operators, view, route, go }: Props & { operators: NamedOperator[] }) {
-  const { field, transport: l } = useWords();
+  const { transport: l, tag } = useWords();
   const { net } = view;
   const counts = useMemo(() => {
     const found = new Map<string, number>();
@@ -125,7 +126,7 @@ function Operators({ operators, view, route, go }: Props & { operators: NamedOpe
         {operators.slice(0, shown).map((operator) => (
           <li key={operator.id}>
             <Go go={go} to={within(route, { operator: operator.id })}>
-              <b>{operator[field]}</b>
+              <b>{titleOf(operator, tag)}</b>
               {counts.get(operator.id) && <small>{l.lineCount(counts.get(operator.id)!)}</small>}
             </Go>
           </li>
@@ -139,7 +140,7 @@ function Operators({ operators, view, route, go }: Props & { operators: NamedOpe
 /** The whole network in the view that is open: its lines, or what else its data can tell. */
 export function Home(props: Props & { open: string }) {
   const words = useWords();
-  const { transport: l, field } = words;
+  const { transport: l, tag } = words;
   const { view, route, go, open } = props;
   const { net, picks } = view;
   const [region, choose] = useState('');
@@ -180,7 +181,7 @@ export function Home(props: Props & { open: string }) {
             {...props}
             operators={[...net.operators.values()]
               .filter(({ subdivisions }) => !region || subdivisions?.includes(region))
-              .sort((a, b) => names.compare(a[field], b[field]))}
+              .sort((a, b) => names.compare(titleOf(a, tag), titleOf(b, tag)))}
           />
         );
       }
@@ -244,7 +245,7 @@ export function Home(props: Props & { open: string }) {
               <option value="">{l.everywhere}</option>
               {regions.map(([id, count]) => (
                 <option key={id} value={id}>
-                  {index.value?.subdivisions[id]?.[field] ?? id.toUpperCase()} ({count})
+                  {textIn(index.value?.subdivisions[id], tag) ?? id.toUpperCase()} ({count})
                 </option>
               ))}
             </select>
@@ -253,13 +254,13 @@ export function Home(props: Props & { open: string }) {
             <button
               key={line.id}
               type="button"
-              aria-label={l.remove(line.sign ?? line[field])}
+              aria-label={l.remove(line.sign ?? titleOf(line, tag))}
               onClick={() => {
                 const rest = picks.filter(({ id }) => id !== line.id).map(({ id }) => id);
                 go({ ...route, lines: rest.join(',') || undefined });
               }}
             >
-              {line.sign ?? line[field]} ×
+              {line.sign ?? titleOf(line, tag)} ×
             </button>
           ))}
           {picks.length > 0 && (

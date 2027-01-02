@@ -1,7 +1,9 @@
 {
-  "name": "Hertz",
-  "zh": "赫兹",
-  "zhHant": "赫茲",
+  "names": {
+    "en": "Hertz",
+    "zh-Hans": "赫兹",
+    "zh-Hant": "赫茲"
+  },
   "owner": "hertz-global",
   "category": "lifestyle",
   "type": "car-rental",

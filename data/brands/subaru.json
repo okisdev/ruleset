@@ -1,7 +1,9 @@
 {
-  "name": "Subaru",
-  "zh": "斯巴鲁",
-  "zhHant": "富士",
+  "names": {
+    "en": "Subaru",
+    "zh-Hans": "斯巴鲁",
+    "zh-Hant": "富士"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

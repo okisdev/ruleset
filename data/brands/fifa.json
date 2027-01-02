@@ -1,7 +1,9 @@
 {
-  "name": "FIFA",
-  "zh": "国际足联",
-  "zhHant": "國際足聯",
+  "names": {
+    "en": "FIFA",
+    "zh-Hans": "国际足联",
+    "zh-Hant": "國際足聯"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "足球",

@@ -1,7 +1,7 @@
 {
-  "name": "Copper Valley Telecom",
-  "zh": "Copper Valley Telecom",
-  "zhHant": "Copper Valley Telecom",
+  "names": {
+    "en": "Copper Valley Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Hokkaido Air System",
-  "zh": "北海道空中系统",
-  "zhHant": "北海道空中系統",
+  "names": {
+    "en": "Hokkaido Air System",
+    "zh-Hans": "北海道空中系统",
+    "zh-Hant": "北海道空中系統"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

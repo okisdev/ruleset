@@ -1,7 +1,9 @@
 {
-  "name": "Momo Dim Sum Bureau",
-  "zh": "墨茉点心局",
-  "zhHant": "墨茉點心局",
+  "names": {
+    "en": "Momo Dim Sum Bureau",
+    "zh-Hans": "墨茉点心局",
+    "zh-Hant": "墨茉點心局"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "烘焙甜品",

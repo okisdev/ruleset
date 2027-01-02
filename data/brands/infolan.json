@@ -1,7 +1,7 @@
 {
-  "name": "Infolan",
-  "zh": "Infolan",
-  "zhHant": "Infolan",
+  "names": {
+    "en": "Infolan"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

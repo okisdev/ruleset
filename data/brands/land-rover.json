@@ -1,7 +1,9 @@
 {
-  "name": "Land Rover",
-  "zh": "路虎",
-  "zhHant": "越野路華",
+  "names": {
+    "en": "Land Rover",
+    "zh-Hans": "路虎",
+    "zh-Hant": "越野路華"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

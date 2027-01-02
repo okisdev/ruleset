@@ -1,22 +1,22 @@
 {
   "places": [
-    {"name":"Maputo"},
-    {"name":"Beira"},
-    {"name":"Quelimane"},
-    {"name":"Manica"},
-    {"name":"Tete"},
-    {"name":"Nampula"},
-    {"name":"Lichinga"},
-    {"name":"Pemba"},
-    {"name":"Chokwe"},
-    {"name":"Xai-Xai"},
-    {"name":"Inhambane"}
+    {"names":{"en":"Maputo"}},
+    {"names":{"en":"Beira"}},
+    {"names":{"en":"Quelimane"}},
+    {"names":{"en":"Manica"}},
+    {"names":{"en":"Tete"}},
+    {"names":{"en":"Nampula"}},
+    {"names":{"en":"Lichinga"}},
+    {"names":{"en":"Pemba"}},
+    {"names":{"en":"Chokwe"}},
+    {"names":{"en":"Xai-Xai"}},
+    {"names":{"en":"Inhambane"}}
   ],
   "carriers": [
-    {"name":"mcel"},
-    {"name":"Vodacom"},
-    {"name":"Movitel"},
-    {"name":"GMPCS"}
+    {"names":{"en":"mcel"}},
+    {"names":{"en":"Vodacom"}},
+    {"names":{"en":"Movitel"}},
+    {"names":{"en":"GMPCS"}}
   ],
   "prefixes": {
     "25821": [0,null],

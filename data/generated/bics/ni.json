@@ -1,6 +1,6 @@
 {
-  "BAPRNIMA": {"name":"Banco de la Producción, S.A.","lei":"254900YY4H6ZAAKG3X82"},
-  "BCIENIM1": {"name":"Banco Centroamericano de Integración Económica","lei":"549300OLDAMXBPSHIC05"},
-  "BUNONIMA": {"name":"BANCO FICOHSA NICARAGUA S.A","lei":"549300V1W1Z43VU1Q688"},
-  "PRCBNIMA": {"name":"Banco ProCredit S.A.","lei":"529900PZZEGMY5Q19119"}
+  "BAPRNIMA": {"names":{"en":"Banco de la Producción, S.A."},"lei":"254900YY4H6ZAAKG3X82"},
+  "BCIENIM1": {"names":{"en":"Banco Centroamericano de Integración Económica"},"lei":"549300OLDAMXBPSHIC05"},
+  "BUNONIMA": {"names":{"en":"BANCO FICOHSA NICARAGUA S.A"},"lei":"549300V1W1Z43VU1Q688"},
+  "PRCBNIMA": {"names":{"en":"Banco ProCredit S.A."},"lei":"529900PZZEGMY5Q19119"}
 }

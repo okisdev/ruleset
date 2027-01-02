@@ -1,7 +1,9 @@
 {
-  "name": "Bangkok Airways",
-  "zh": "曼谷航空",
-  "zhHant": "曼谷航空",
+  "names": {
+    "en": "Bangkok Airways",
+    "zh-Hans": "曼谷航空",
+    "zh-Hant": "曼谷航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

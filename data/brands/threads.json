@@ -1,7 +1,7 @@
 {
-  "name": "Threads",
-  "zh": "Threads",
-  "zhHant": "Threads",
+  "names": {
+    "en": "Threads"
+  },
   "owner": "meta",
   "category": "social",
   "type": "social",

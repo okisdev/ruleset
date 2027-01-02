@@ -1,4 +1,4 @@
 {
-  "BNPAHTP1": {"name":"BNP PARIBAS","lei":"R0MUWSFPU8MPRO8K5P83"},
-  "CITIHTP1": {"name":"Citibank, National Association","lei":"E57ODZWZ7FF32TWEFA76"}
+  "BNPAHTP1": {"names":{"en":"BNP PARIBAS"},"lei":"R0MUWSFPU8MPRO8K5P83"},
+  "CITIHTP1": {"names":{"en":"Citibank, National Association"},"lei":"E57ODZWZ7FF32TWEFA76"}
 }

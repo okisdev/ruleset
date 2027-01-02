@@ -1,7 +1,9 @@
 {
-  "name": "Trans-Island Limousine",
-  "zh": "环岛中港通",
-  "zhHant": "環島中港通",
+  "names": {
+    "en": "Trans-Island Limousine",
+    "zh-Hans": "环岛中港通",
+    "zh-Hant": "環島中港通"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "香港与内地的跨境巴士",

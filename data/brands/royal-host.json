@@ -1,7 +1,7 @@
 {
-  "name": "Royal Host",
-  "zh": "Royal Host",
-  "zhHant": "Royal Host",
+  "names": {
+    "en": "Royal Host"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "日本的家庭餐厅",

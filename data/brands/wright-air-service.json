@@ -1,7 +1,7 @@
 {
-  "name": "Wright Air Service",
-  "zh": "Wright Air Service",
-  "zhHant": "Wright Air Service",
+  "names": {
+    "en": "Wright Air Service"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

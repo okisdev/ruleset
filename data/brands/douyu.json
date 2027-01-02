@@ -1,7 +1,9 @@
 {
-  "name": "Douyu",
-  "zh": "斗鱼",
-  "zhHant": "鬥魚",
+  "names": {
+    "en": "Douyu",
+    "zh-Hans": "斗鱼",
+    "zh-Hant": "鬥魚"
+  },
   "category": "social",
   "type": "streaming",
   "about": "游戏直播",

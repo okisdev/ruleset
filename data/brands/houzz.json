@@ -1,7 +1,7 @@
 {
-  "name": "Houzz",
-  "zh": "Houzz",
-  "zhHant": "Houzz",
+  "names": {
+    "en": "Houzz"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "装修设计平台",

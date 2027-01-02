@@ -1,7 +1,9 @@
 {
-  "name": "FlexNET Azerbaijan",
-  "zh": "FlexNET 阿塞拜疆",
-  "zhHant": "FlexNET 亞塞拜疆",
+  "names": {
+    "en": "FlexNET Azerbaijan",
+    "zh-Hans": "FlexNET 阿塞拜疆",
+    "zh-Hant": "FlexNET 亞塞拜疆"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

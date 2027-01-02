@@ -1,7 +1,7 @@
 {
-  "name": "Blackmagic Design",
-  "zh": "Blackmagic Design",
-  "zhHant": "Blackmagic Design",
+  "names": {
+    "en": "Blackmagic Design"
+  },
   "category": "productivity",
   "type": "software",
   "about": "视频剪辑与摄影机",

@@ -1,7 +1,7 @@
 {
-  "name": "Datora",
-  "zh": "Datora",
-  "zhHant": "Datora",
+  "names": {
+    "en": "Datora"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的虚拟运营商",

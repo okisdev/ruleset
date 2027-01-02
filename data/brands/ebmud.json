@@ -1,7 +1,7 @@
 {
-  "name": "EBMUD",
-  "zh": "EBMUD",
-  "zhHant": "EBMUD",
+  "names": {
+    "en": "EBMUD"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "东湾的水务",

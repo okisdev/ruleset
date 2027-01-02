@@ -1,7 +1,9 @@
 {
-  "name": "Huggies",
-  "zh": "好奇",
-  "zhHant": "好奇",
+  "names": {
+    "en": "Huggies",
+    "zh-Hans": "好奇",
+    "zh-Hant": "好奇"
+  },
   "owner": "kimberly-clark",
   "category": "shopping",
   "type": "baby",

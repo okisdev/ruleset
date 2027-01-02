@@ -1,7 +1,9 @@
 {
-  "name": "MetLife",
-  "zh": "大都会人寿",
-  "zhHant": "大都會人壽",
+  "names": {
+    "en": "MetLife",
+    "zh-Hans": "大都会人寿",
+    "zh-Hant": "大都會人壽"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "人寿保险",

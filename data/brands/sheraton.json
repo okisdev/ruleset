@@ -1,7 +1,9 @@
 {
-  "name": "Sheraton",
-  "zh": "喜来登酒店",
-  "zhHant": "喜來登酒店",
+  "names": {
+    "en": "Sheraton",
+    "zh-Hans": "喜来登酒店",
+    "zh-Hant": "喜來登酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

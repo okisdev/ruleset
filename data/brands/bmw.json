@@ -1,7 +1,9 @@
 {
-  "name": "BMW",
-  "zh": "宝马",
-  "zhHant": "寶馬",
+  "names": {
+    "en": "BMW",
+    "zh-Hans": "宝马",
+    "zh-Hant": "寶馬"
+  },
   "owner": "bmw-group",
   "category": "lifestyle",
   "type": "automaker",

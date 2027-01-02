@@ -1,7 +1,9 @@
 {
-  "name": "Tigo Bolivia",
-  "zh": "Tigo 玻利维亚",
-  "zhHant": "Tigo 玻利維亞",
+  "names": {
+    "en": "Tigo Bolivia",
+    "zh-Hans": "Tigo 玻利维亚",
+    "zh-Hant": "Tigo 玻利維亞"
+  },
   "owner": "millicom",
   "category": "lifestyle",
   "type": "telecom",

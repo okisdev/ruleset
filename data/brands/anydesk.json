@@ -1,7 +1,7 @@
 {
-  "name": "AnyDesk",
-  "zh": "AnyDesk",
-  "zhHant": "AnyDesk",
+  "names": {
+    "en": "AnyDesk"
+  },
   "category": "productivity",
   "type": "software",
   "about": "远程控制",

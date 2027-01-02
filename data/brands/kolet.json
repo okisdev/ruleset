@@ -1,7 +1,7 @@
 {
-  "name": "Kolet",
-  "zh": "Kolet",
-  "zhHant": "Kolet",
+  "names": {
+    "en": "Kolet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

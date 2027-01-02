@@ -1,7 +1,9 @@
 {
-  "name": "Yue Hwa",
-  "zh": "裕华国货",
-  "zhHant": "裕華國貨",
+  "names": {
+    "en": "Yue Hwa",
+    "zh-Hans": "裕华国货",
+    "zh-Hant": "裕華國貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的百货",

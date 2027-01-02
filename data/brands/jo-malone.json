@@ -1,7 +1,9 @@
 {
-  "name": "Jo Malone",
-  "zh": "祖玛珑",
-  "zhHant": "祖瑪瓏",
+  "names": {
+    "en": "Jo Malone",
+    "zh-Hans": "祖玛珑",
+    "zh-Hant": "祖瑪瓏"
+  },
   "owner": "estee-lauder-companies",
   "category": "shopping",
   "type": "household",

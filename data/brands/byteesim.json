@@ -1,7 +1,7 @@
 {
-  "name": "ByteSIM",
-  "zh": "ByteSIM",
-  "zhHant": "ByteSIM",
+  "names": {
+    "en": "ByteSIM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

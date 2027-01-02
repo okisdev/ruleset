@@ -1,7 +1,9 @@
 {
-  "name": "MegaFon Tajikistan",
-  "zh": "MegaFon 塔吉克斯坦",
-  "zhHant": "MegaFon 塔吉克",
+  "names": {
+    "en": "MegaFon Tajikistan",
+    "zh-Hans": "MegaFon 塔吉克斯坦",
+    "zh-Hant": "MegaFon 塔吉克"
+  },
   "owner": "megafon",
   "category": "lifestyle",
   "type": "telecom",

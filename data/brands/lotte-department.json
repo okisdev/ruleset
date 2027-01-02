@@ -1,7 +1,9 @@
 {
-  "name": "Lotte Department Store",
-  "zh": "乐天百货",
-  "zhHant": "樂天百貨",
+  "names": {
+    "en": "Lotte Department Store",
+    "zh-Hans": "乐天百货",
+    "zh-Hant": "樂天百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "韩国的百货",

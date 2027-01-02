@@ -1,7 +1,9 @@
 {
-  "name": "Cornell University",
-  "zh": "康奈尔大学",
-  "zhHant": "康奈爾大學",
+  "names": {
+    "en": "Cornell University",
+    "zh-Hans": "康奈尔大学",
+    "zh-Hant": "康奈爾大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

@@ -1,7 +1,9 @@
 {
-  "name": "Dingdang Health",
-  "zh": "叮当快药",
-  "zhHant": "叮噹快藥",
+  "names": {
+    "en": "Dingdang Health",
+    "zh-Hans": "叮当快药",
+    "zh-Hant": "叮噹快藥"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "送药上门",

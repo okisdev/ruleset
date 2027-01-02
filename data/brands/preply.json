@@ -1,7 +1,7 @@
 {
-  "name": "Preply",
-  "zh": "Preply",
-  "zhHant": "Preply",
+  "names": {
+    "en": "Preply"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "语言外教",

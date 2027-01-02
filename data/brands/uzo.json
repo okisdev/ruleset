@@ -1,7 +1,7 @@
 {
-  "name": "UZO",
-  "zh": "UZO",
-  "zhHant": "UZO",
+  "names": {
+    "en": "UZO"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

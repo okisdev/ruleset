@@ -1,7 +1,9 @@
 {
-  "name": "Google",
-  "zh": "谷歌",
-  "zhHant": "谷歌",
+  "names": {
+    "en": "Google",
+    "zh-Hans": "谷歌",
+    "zh-Hant": "谷歌"
+  },
   "owner": "google",
   "category": "platform",
   "type": "software",

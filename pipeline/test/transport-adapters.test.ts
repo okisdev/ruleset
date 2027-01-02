@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import type { Station } from '../src/formats.ts';
 import type { AdapterContext } from '../src/transport/adapters/common.ts';
-import { at, city, fill, finished, sandbox, temporary } from './transport-sample.ts';
+import { at, called, city, fill, finished, sandbox, temporary } from './transport-sample.ts';
 
 await sandbox();
 const { cr } = await import('../src/transport/adapters/cr.ts');
@@ -16,9 +16,7 @@ const station = (id: string, zh: string, position: Station['position'], rest: Pa
   id,
   region: id.slice(0, 2),
   type: 'railway',
-  name: `${id.slice(3)} Station`,
-  zh,
-  zhHant: zh,
+  ...called(`${id.slice(3)} Station`, zh),
   position,
   ...rest,
 });
@@ -169,14 +167,17 @@ test('each Chinese station is one place, whatever the codes and names of its edi
   const codes = (key: string) => found.get(key)!.codes!.map(({ value }) => value);
   assert.deepEqual(codes('JGK'), ['JGK', 'EII']);
   assert.deepEqual(codes('UUH'), ['UUH']);
-  assert.deepEqual([found.get('VNP')!.zh, found.get('VNP')!.aliases], ['北京南站', ['永定门站']]);
+  assert.deepEqual([found.get('VNP')!.names['zh-Hans'], found.get('VNP')!.aliases], ['北京南站', ['永定门站']]);
   assert.deepEqual([proposals.get('VNP'), proposals.get('UUH')], ['=cn-vnp', '=cn-uuh']);
 });
 
 test('a name alone joins no stations and gives no position', () => {
   const found = byId(chinaFrom().places);
   const [a, b] = [found.get('AAA')!, found.get('BBB')!];
-  assert.deepEqual([a.zh, b.zh, a.position, b.position], ['春山站', '春山站', undefined, undefined]);
+  assert.deepEqual(
+    [a.names['zh-Hans'], b.names['zh-Hans'], a.position, b.position],
+    ['春山站', '春山站', undefined, undefined],
+  );
   assert.equal(found.get('UUH')!.position![0], at(2)[0]);
 });
 
@@ -369,7 +370,7 @@ const hongkong = (): Record<string, any> => ({
   'release.json.gz': {
     version: '2027-01-02',
     facilities: {
-      categories: { VJ1: ['Guide Paths', '引导径'] },
+      categories: { VJ1: ['Guide Paths', '引導徑'] },
       stations: { 40: [['VJ1', 'Concourse', '大堂']], 99: [] },
     },
     sources: {},
@@ -435,7 +436,10 @@ test('fares of Hong Kong keep their groups, and a product that is not sold has n
   const { products, rates } = fares.get('airport')!;
   assert.equal(rates![0][products.indexOf('student-card')], null);
   assert.deepEqual(fares.get('tram')!.boarding, { 'hk-tram-route-4001': [330] });
-  assert.deepEqual(network.facilities!.places, { 'hk-kow': [['VJ1', 'Concourse', '大堂']] });
+  assert.deepEqual(network.facilities, {
+    kinds: { VJ1: { en: 'Guide Paths', 'zh-Hant': '引導徑' } },
+    places: { 'hk-kow': [['VJ1', { en: 'Concourse', 'zh-Hant': '大堂' }]] },
+  });
 });
 
 test('trams have posted intervals and no trips that nobody announced', () => {
@@ -489,13 +493,13 @@ fill(join(kept, 'jp-mini'), {
   },
   'holidays.json': { to: '2027-12-31', dates: ['2027-01-11', '2027-02-11'] },
   'names.json': {
-    kinds: { Local: jp('Local', '普通') },
-    stations: { '東鉄道/二': jp('Ni Station', '二站') },
+    kinds: { Local: called('Local', '普通').names },
+    stations: { '東鉄道/二': called('Ni Station', '二站').names },
     hubs: {},
     lines: {},
-    services: { r9: jp('Express Line', '特急线') },
+    services: { r9: called('Express Line', '特急线', '特急線').names },
     routes: {},
-    calendars: { Weekday: jp('Weekdays', '平日'), Holiday: jp('Holidays', '假日') },
+    calendars: { Weekday: called('Weekdays', '平日').names, Holiday: called('Holidays', '假日').names },
   },
 });
 const east = (n: number, local: string, x: number, rest: object = {}) => ({
@@ -658,14 +662,18 @@ const japan = (): Record<string, any> => ({
     { from: 'e5', to: 'w7', metres: 900, minutes: 15, source: 'hand', separateGates: false },
   ],
 });
+const japanese = (id: string, zh: string, ja: string, position: Station['position'], rest?: Partial<Station>) => {
+  const { names, ...entry } = station(id, zh, position, rest);
+  return { ...entry, names: { ...names, ja }, local: ['ja'] };
+};
 const japanFrom = () => {
   const folder = temporary();
   fill(folder, japan());
   return finished(
     mlit('jp-mini', folder, {
       stations: [
-        station('jp-san', '三站', at(2.05), { local: '三駅', city: 'jp-tokyo' }),
-        station('jp-ichi', '一站', at(0), { local: '一駅' }),
+        japanese('jp-san', '三站', '三駅', at(2.05), { city: 'jp-tokyo' }),
+        japanese('jp-ichi', '一站', '一駅', at(0)),
       ],
       cities: [],
     } as unknown as AdapterContext),
@@ -688,7 +696,7 @@ test('stations of two operators under one name are parts of the directory statio
   assert.deepEqual([ids.get('e1'), places.get('jp-ichi')!.parent], ['jp-ichi', undefined]);
   assert.deepEqual(places.get('jp-ichi')!.riders, { year: 2024, daily: 500 });
   assert.deepEqual(network.labels, { 'jp-ichi': { reading: 'いち', codes: [{ scheme: 'sign', value: 'E01' }] } });
-  assert.equal(places.get(ids.get('e2')!)!.name, 'Ni Station');
+  assert.deepEqual(places.get(ids.get('e2')!)!.names, { ...called('Ni Station', '二站').names, ja: '二駅' });
 });
 
 test('a service calls at the stations of its own operator, in the order of the track', () => {
@@ -696,7 +704,7 @@ test('a service calls at the stations of its own operator, in the order of the t
   const calls = (id: string) => network.patterns.find((pattern) => pattern.id === `${ids.get('svc-east-r1')}.${id}`)!;
   const along = ['e1', 'e2', 'e3', 'e4', 'e5'].map((key) => ids.get(key)!);
   assert.deepEqual(calls('1').calls, along);
-  assert.deepEqual([calls('2').name, calls('2').calls], ['Rapid', [along[0], along[2], along[4]]]);
+  assert.deepEqual([calls('2').names!.en, calls('2').calls], ['Rapid', [along[0], along[2], along[4]]]);
   const track = network.lines.find(({ id }) => id === ids.get('east:main'))!;
   assert.deepEqual(track.places!.toSorted(), along.toSorted());
   assert.ok([along.join(), along.toReversed().join()].includes(track.places!.join()));
@@ -722,14 +730,16 @@ test('freight lines are no service, and a name by hand stands in for one in kana
     tunnel: true,
   });
   assert.equal(network.overview!.length, 1);
-  assert.equal(network.lines.find(({ id }) => id === ids.get('svc-east-r9'))!.name, 'Express Line');
+  const { names, local } = network.lines.find(({ id }) => id === ids.get('svc-east-r9'))!;
+  assert.deepEqual(names, { ...called('Express Line', '特急线', '特急線').names, ja: '特急線' });
+  assert.deepEqual(local, ['ja']);
 });
 
 test('a Japanese timetable knows holidays, a wait at a platform and trains without a number', () => {
   const { network, ids } = japanFrom();
   const [{ calendars, patterns, profiles, trips, kinds, only }] = network.timetables as any[];
   assert.deepEqual(
-    calendars.map(({ name, days, added, removed }) => [name, days.filter(Boolean).length, added, removed]),
+    calendars.map(({ names, days, added, removed }) => [names.en, days.filter(Boolean).length, added, removed]),
     [
       ['Weekdays', 5, undefined, ['2027-01-11', '2027-02-11']],
       ['Holidays', 2, ['2027-01-11', '2027-02-11'], undefined],
@@ -756,7 +766,7 @@ test('Japanese walks, doors and fares say what is known and nothing more', () =>
     { from: id('e5'), to: id('w7'), kind: 'transfer', metres: 900, seconds: 900, paid: true, estimated: true },
   ]);
   assert.deepEqual(network.exits, [
-    { place: 'jp-ichi', position: at(0, 0.1), ref: 'A1', local: '北口', stepFree: false, lift: true },
+    { place: 'jp-ichi', position: at(0, 0.1), ref: 'A1', names: { ja: '北口' }, stepFree: false, lift: true },
   ]);
   const [fare] = network.fares;
   assert.deepEqual([fare.products, fare.from], [['ticket', 'ic'], '2026-10-01']);
@@ -780,9 +790,7 @@ const ferries = (): Record<string, any> => ({
     {
       id: 'xx-ferry',
       mode: 'ferry',
-      name: 'Pier Ferry',
-      zh: '码头渡轮',
-      zhHant: '碼頭渡輪',
+      ...called('Pier Ferry', '码头渡轮', '碼頭渡輪'),
       operator: 'ferry-co',
       color: '#00888A',
       calls: ['xx-pier', 'xx-port'],
@@ -794,9 +802,7 @@ const ferries = (): Record<string, any> => ({
     {
       id: 'xx-train',
       mode: 'rail',
-      name: 'Airport Train',
-      zh: '机场列车',
-      zhHant: '機場列車',
+      ...called('Airport Train', '机场列车', '機場列車'),
       operator: 'ferry-co',
       calls: ['xx-main', 'xx-stop', 'xx-pier'],
       partial: true,
@@ -806,9 +812,9 @@ const ferries = (): Record<string, any> => ({
     },
   ],
   'places.json': {
-    'xx-pier': { kind: 'port', name: 'Pier', zh: '码头', zhHant: '碼頭', position: at(1) },
-    'xx-port': { kind: 'port', name: 'Port', zh: '港口', zhHant: '港口' },
-    'xx-stop': { kind: 'stop', name: 'Stop', zh: '车站', zhHant: '車站', position: at(0.5) },
+    'xx-pier': { kind: 'port', ...called('Pier', '码头', '碼頭'), position: at(1) },
+    'xx-port': { kind: 'port', ...called('Port', '港口') },
+    'xx-stop': { kind: 'stop', ...called('Stop', '车站', '車站'), position: at(0.5) },
   },
   'links.json': [['xx-main', 'xx-pier']],
 });
@@ -826,7 +832,7 @@ test('a network kept by hand has its identifiers from the files, and its station
   const { network, ids } = finished(byHand());
   assert.ok([...ids].every(([key, id]) => key === id));
   assert.deepEqual(
-    network.places.map(({ id, kind, name, city: where, position }) => [id, kind, name, where, position]),
+    network.places.map(({ id, kind, names, city: where, position }) => [id, kind, names.en, where, position]),
     [
       ['xx-pier', 'port', 'Pier', undefined, at(1)],
       ['xx-port', 'port', 'Port', undefined, undefined],

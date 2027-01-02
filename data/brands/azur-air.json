@@ -1,7 +1,7 @@
 {
-  "name": "Azur Air",
-  "zh": "Azur Air",
-  "zhHant": "Azur Air",
+  "names": {
+    "en": "Azur Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司"

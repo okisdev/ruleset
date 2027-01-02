@@ -1,7 +1,7 @@
 {
-  "name": "Nilo FiberNet",
-  "zh": "Nilo FiberNet",
-  "zhHant": "Nilo FiberNet",
+  "names": {
+    "en": "Nilo FiberNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "不丹的宽带"

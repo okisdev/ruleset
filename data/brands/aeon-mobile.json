@@ -1,7 +1,7 @@
 {
-  "name": "AEON Mobile",
-  "zh": "AEON Mobile",
-  "zhHant": "AEON Mobile",
+  "names": {
+    "en": "AEON Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

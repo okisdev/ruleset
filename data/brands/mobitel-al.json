@@ -1,7 +1,9 @@
 {
-  "name": "Mobitel Albania",
-  "zh": "Mobitel 阿尔巴尼亚",
-  "zhHant": "Mobitel 阿爾巴尼亞",
+  "names": {
+    "en": "Mobitel Albania",
+    "zh-Hans": "Mobitel 阿尔巴尼亚",
+    "zh-Hant": "Mobitel 阿爾巴尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿尔巴尼亚的宽带",

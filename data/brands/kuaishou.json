@@ -1,7 +1,9 @@
 {
-  "name": "Kuaishou",
-  "zh": "快手",
-  "zhHant": "快手",
+  "names": {
+    "en": "Kuaishou",
+    "zh-Hans": "快手",
+    "zh-Hant": "快手"
+  },
   "category": "video",
   "type": "streaming",
   "domains": [

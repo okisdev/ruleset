@@ -1,7 +1,9 @@
 {
-  "name": "Suica",
-  "zh": "西瓜卡",
-  "zhHant": "西瓜卡",
+  "names": {
+    "en": "Suica",
+    "zh-Hans": "西瓜卡",
+    "zh-Hant": "西瓜卡"
+  },
   "owner": "jr-east",
   "category": "finance",
   "type": "public-transport",

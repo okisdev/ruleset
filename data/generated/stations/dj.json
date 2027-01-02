@@ -1,3 +1,3 @@
 {
-  "q28532741": {"type":"railway","name":"Nagad railway station","zh":"纳加德车站","zhHant":"納加德車站","local":"Nagâd","position":[43.1275,11.5233],"links":5}
+  "q28532741": {"type":"railway","names":{"en":"Nagad railway station","zh-Hans":"纳加德车站","zh-Hant":"納加德車站","fr":"Nagâd"},"position":[43.1275,11.5233],"links":5}
 }

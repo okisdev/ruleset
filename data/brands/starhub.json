@@ -1,7 +1,9 @@
 {
-  "name": "StarHub",
-  "zh": "星和",
-  "zhHant": "星和",
+  "names": {
+    "en": "StarHub",
+    "zh-Hans": "星和",
+    "zh-Hant": "星和"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新加坡的运营商",

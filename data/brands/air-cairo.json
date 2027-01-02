@@ -1,7 +1,9 @@
 {
-  "name": "Air Cairo",
-  "zh": "开罗航空",
-  "zhHant": "開羅航空",
+  "names": {
+    "en": "Air Cairo",
+    "zh-Hans": "开罗航空",
+    "zh-Hant": "開羅航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "埃及的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "iRobot",
-  "zh": "iRobot",
-  "zhHant": "iRobot",
+  "names": {
+    "en": "iRobot"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "扫地机器人",

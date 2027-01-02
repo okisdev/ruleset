@@ -1,7 +1,7 @@
 {
-  "name": "eo Hikari",
-  "zh": "eo Hikari",
-  "zhHant": "eo Hikari",
+  "names": {
+    "en": "eo Hikari"
+  },
   "owner": "optage",
   "category": "lifestyle",
   "type": "telecom",

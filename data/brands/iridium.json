@@ -1,7 +1,9 @@
 {
-  "name": "Iridium",
-  "zh": "铱星",
-  "zhHant": "銥星",
+  "names": {
+    "en": "Iridium",
+    "zh-Hans": "铱星",
+    "zh-Hant": "銥星"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的卫星通信",

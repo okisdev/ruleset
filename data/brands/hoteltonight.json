@@ -1,7 +1,7 @@
 {
-  "name": "HotelTonight",
-  "zh": "HotelTonight",
-  "zhHant": "HotelTonight",
+  "names": {
+    "en": "HotelTonight"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "当晚酒店",

@@ -1,7 +1,9 @@
 {
-  "name": "Shinsegae Duty Free",
-  "zh": "新世界免税店",
-  "zhHant": "新世界免税店",
+  "names": {
+    "en": "Shinsegae Duty Free",
+    "zh-Hans": "新世界免税店",
+    "zh-Hant": "新世界免税店"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "韩国的免税店",

@@ -1,7 +1,9 @@
 {
-  "name": "Dajia Insurance",
-  "zh": "大家保险",
-  "zhHant": "大家保險",
+  "names": {
+    "en": "Dajia Insurance",
+    "zh-Hans": "大家保险",
+    "zh-Hant": "大家保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险",

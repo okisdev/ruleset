@@ -1,7 +1,9 @@
 {
-  "name": "Pirelli",
-  "zh": "倍耐力",
-  "zhHant": "倍耐力",
+  "names": {
+    "en": "Pirelli",
+    "zh-Hans": "倍耐力",
+    "zh-Hant": "倍耐力"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "轮胎",

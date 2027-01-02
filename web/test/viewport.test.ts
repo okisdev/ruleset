@@ -1,12 +1,13 @@
 import assert from 'node:assert/strict';
 import test, { type TestContext } from 'node:test';
 import type { MapCell, MapPoint, Viewport } from 'atlas-pipeline/formats';
+import { called } from '../../pipeline/test/transport-sample.ts';
 import { viewportReader } from '../src/search/viewport.ts';
 
 const directory = {
   brands: [
-    { id: 'tea', type: 'cafe', name: 'Tea', zh: '茶', zhHant: '茶', domains: [], regions: ['hk'] },
-    { id: 'inn', type: 'lodging', name: 'Inn', zh: '旅店', zhHant: '旅店', domains: [], regions: ['hk'] },
+    { id: 'tea', type: 'cafe', ...called('Tea', '茶'), domains: [], regions: ['hk'] },
+    { id: 'inn', type: 'lodging', ...called('Inn', '旅店'), domains: [], regions: ['hk'] },
   ],
   stores: { tea: { hk: 1 } },
   hotels: { inn: { hk: 1 } },
@@ -15,7 +16,7 @@ const directory = {
 const view: Viewport = { west: 113, east: 115, north: 23, south: 21, zoom: 12 };
 const landmark: MapCell = { id: '0000000000000001', layer: 'landmarks', west: 114, east: 114, north: 22, south: 22 };
 const business: MapCell = { ...landmark, id: '0000000000000002', layer: 'businesses' };
-const train: MapPoint = { id: 'hk-1', region: 'hk', type: 'metro', name: 'Central', position: [114, 22] };
+const train: MapPoint = { id: 'hk-1', region: 'hk', type: 'metro', ...called('Central'), position: [114, 22] };
 const signal = new AbortController().signal;
 const reader = () => viewportReader(directory, 'https://example.org');
 function serve(t: TestContext, files: Record<string, unknown>) {
@@ -38,7 +39,7 @@ test('a map asks only for visible cells, respects category and brand, and reuses
       { ...train, near: true },
     ],
     [business.id]: [
-      { ...train, id: 'cafe', type: 'store', brand: 'tea', name: 'North' },
+      { ...train, id: 'cafe', type: 'store', brand: 'tea', ...called('North') },
       { ...train, id: 'hotel', type: 'hotel', brand: 'inn' },
       { ...train, id: 'south', type: 'hotel', brand: 'inn', position: [114, 20] },
       { ...train, id: 'macau', type: 'store', region: 'mo', brand: 'tea' },
@@ -60,7 +61,7 @@ test('a map asks only for visible cells, respects category and brand, and reuses
   assert.deepEqual(await ids({ id: 'inn', hotel: 'hotel' }), ['hk-1', 'hotel']);
   assert.deepEqual(await ids({ place: 'hk' }), ['hk-1', 'clinic', 'school', 'cafe', 'hotel']);
   const [shop] = (await read({ ...view, west: 114 }, { id: 'tea', place: 'hk' }, signal))!;
-  assert.equal(shop.zh, '茶 · North');
+  assert.deepEqual(shop.names, called('Tea · North', '茶 · North').names);
   assert.deepEqual(paths, ['index', landmark.id, business.id]);
 });
 

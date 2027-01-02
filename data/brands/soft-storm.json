@@ -1,7 +1,7 @@
 {
-  "name": "Soft Storm Technology",
-  "zh": "Soft Storm Technology",
-  "zhHant": "Soft Storm Technology",
+  "names": {
+    "en": "Soft Storm Technology"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的宽带",

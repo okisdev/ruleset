@@ -1,7 +1,9 @@
 {
-  "name": "Nikkei",
-  "zh": "日本经济新闻",
-  "zhHant": "日本經濟新聞",
+  "names": {
+    "en": "Nikkei",
+    "zh-Hans": "日本经济新闻",
+    "zh-Hant": "日本經濟新聞"
+  },
   "category": "news",
   "type": "news",
   "about": "报纸",

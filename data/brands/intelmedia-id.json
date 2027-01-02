@@ -1,7 +1,7 @@
 {
-  "name": "Intelmedia",
-  "zh": "Intelmedia",
-  "zhHant": "Intelmedia",
+  "names": {
+    "en": "Intelmedia"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

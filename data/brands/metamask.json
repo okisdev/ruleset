@@ -1,7 +1,9 @@
 {
-  "name": "MetaMask",
-  "zh": "小狐狸钱包",
-  "zhHant": "小狐狸錢包",
+  "names": {
+    "en": "MetaMask",
+    "zh-Hans": "小狐狸钱包",
+    "zh-Hant": "小狐狸錢包"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "钱包",

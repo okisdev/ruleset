@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import type { Pattern, Point, Section } from 'atlas-pipeline/transport/model';
 import type { Journey } from 'atlas-pipeline/transport/plan';
-import { at, line, netOf, place } from '../../pipeline/test/transport-sample.ts';
+import { at, called, line, netOf, place } from '../../pipeline/test/transport-sample.ts';
 import { openNetwork, sectionsOf } from '../src/transport/data.ts';
 import {
   atHour,
@@ -36,7 +36,7 @@ interface Drawn {
   sketch?: boolean;
   code?: string;
   rank?: number;
-  zhHant?: string;
+  title?: string;
 }
 const pathsIn = (features: Feature[]): (Drawn & { path: GeoJSON.Position[] })[] =>
   features.flatMap(({ geometry, properties }) =>
@@ -57,7 +57,7 @@ const branch: Pattern = { id: 'red.3', lines: ['red'], calls: ['a', 'b', 'e'] };
 const bus: Pattern = { id: 'blue.1', lines: ['blue'], calls: ['b', 'e'], color: '#0000ff' };
 const net = netOf({
   places: [
-    place('whole', 1, 0, { kind: 'complex', name: 'Central Railway Station' }),
+    place('whole', 1, 0, { kind: 'complex', ...called('Central Railway Station') }),
     place('a', 0),
     place('b', 1, 0, { parent: 'whole', codes: ['R2', 'B1'].map((value) => ({ scheme: 'sign', value })) }),
     place('c', 2),
@@ -91,7 +91,7 @@ test('a section is drawn in the direction of travel, and an unknown one is none'
 });
 
 test('a line follows its track and is a sketch where nobody knows the track', () => {
-  const drawn = drawStretches(net, [{ line: red, pattern: there, calls: there.calls }], sections);
+  const drawn = drawStretches(net, [{ line: red, pattern: there, calls: there.calls }], sections, 'zh-Hant');
   assert.deepEqual(pathsIn(drawn), [
     {
       line: 'red',
@@ -104,7 +104,7 @@ test('a line follows its track and is a sketch where nobody knows the track', ()
   ]);
   const pins = pinsIn(drawn);
   assert.deepEqual(
-    pins.map(({ code, rank, zhHant }) => [code, rank, zhHant]),
+    pins.map(({ code, rank, title }) => [code, rank, title]),
     [
       ['a', 0, '某站'],
       ['b', 1, '某站'],
@@ -116,17 +116,17 @@ test('a line follows its track and is a sketch where nobody knows the track', ()
 
 test('lines to compare lie side by side in their own colors', () => {
   const stretches = [red, blue].map((service) => ({ line: service, calls: ['a', 'b'] }));
-  const [first, second] = pathsIn(drawStretches(net, stretches, sections, true));
+  const [first, second] = pathsIn(drawStretches(net, stretches, sections, 'en', true));
   assert.deepEqual([first.offset, second.offset], [-1.5, 1.5]);
   assert.equal(first.color, '#ff0000');
   assert.ok(/^#[0-9a-f]{6}$/.test(second.color!) && second.color !== first.color);
-  const [own] = pathsIn(drawStretches(net, [{ line: blue, pattern: bus, calls: bus.calls }], sections));
+  const [own] = pathsIn(drawStretches(net, [{ line: blue, pattern: bus, calls: bus.calls }], sections, 'en'));
   assert.equal(own.color, '#0000ff');
 });
 
 test('a place that nobody can put on the map breaks the line', () => {
   const draw = (...calls: string[]) =>
-    pathsIn(drawStretches(net, [{ line: red, calls }], sections)).map(({ path }) => path);
+    pathsIn(drawStretches(net, [{ line: red, calls }], sections, 'en')).map(({ path }) => path);
   assert.deepEqual(draw('a', 'lost', 'c'), []);
   assert.deepEqual(draw('a', 'b', 'lost'), [[at(0), at(1)]]);
   assert.deepEqual(draw('a', 'b', 'lost', 'c', 'd'), [
@@ -145,7 +145,7 @@ test('a journey has its rides in the colors of their lines and its walks in none
     rides: 1,
   };
   assert.deepEqual(stretchesOf(net, journey), [{ line: red, pattern: there, calls: ['a', 'b', 'c'] }]);
-  const paths = pathsIn(drawJourney(net, journey, sections));
+  const paths = pathsIn(drawJourney(net, journey, sections, 'en'));
   assert.deepEqual(
     paths.map(({ line: id, sketch, path }) => [id, sketch, path.length]),
     [
@@ -156,7 +156,7 @@ test('a journey has its rides in the colors of their lines and its walks in none
 });
 
 test('a trip leaves out the parts whose track is unknown', () => {
-  const { features } = drawTrip(net, { ...there, calls: ['a', 'b', 'lost', 'd'], path: [0, null, 9] }, sections);
+  const { features } = drawTrip(net, { ...there, calls: ['a', 'b', 'lost', 'd'], path: [0, null, 9] }, sections, 'en');
   assert.deepEqual(
     pathsIn(features).map(({ path }) => path),
     [sections.get(0)!.path],
@@ -206,7 +206,7 @@ test('the picture from afar and the tracks close by show the same lines', () => 
 });
 
 test('a hub counts the lines of all its stations once, and no corridor', () => {
-  const hubs = drawHubs(net, () => true, false).map(({ properties }) => properties);
+  const hubs = drawHubs(net, () => true, 'en', false).map(({ properties }) => properties);
   assert.deepEqual(
     hubs.map((hub) => [hub?.code, hub?.rank]),
     [
@@ -216,8 +216,8 @@ test('a hub counts the lines of all its stations once, and no corridor', () => {
       ['e', -2],
     ],
   );
-  assert.equal(hubs[0]?.name, 'Central');
-  const alone = drawHubs(net, (id) => id === 'blue', true).map(({ properties }) => properties?.code);
+  assert.equal(hubs[0]?.title, 'Central');
+  const alone = drawHubs(net, (id) => id === 'blue', 'en', true).map(({ properties }) => properties?.code);
   assert.deepEqual(new Set(alone), new Set(['e', 'whole']));
 });
 
@@ -227,12 +227,13 @@ test('passengers are counted by hour for both kinds of day, and an empty place h
     ['a', 33],
     ['b', 0],
   ]);
-  const drawn = drawVolume(net, [
+  const counts: [string, number][] = [
     ['a', 33],
     ['b', 0],
     ['lost', 5],
     ['nobody', 5],
-  ]);
+  ];
+  const drawn = drawVolume(net, counts, 'en');
   assert.deepEqual(
     drawn.map(({ properties }) => [properties?.code, properties?.count]),
     [['a', 33]],
@@ -324,13 +325,13 @@ test('the map leaves out buses and lines that do not run at present until they a
 test('a walk is a line to its other end, which says how far it is', () => {
   const net = netOf({ places: [place('a', 0), place('b', 1), place('lost', 0, 0, { position: undefined })] });
   const walks = ['b', 'lost', 'nobody'].map((to) => ({ from: 'a', to, metres: 120 }));
-  const drawn = drawWalks(net, walks, (metres) => `${metres} m`);
+  const drawn = drawWalks(net, walks, 'zh-Hant', (metres) => `${metres} m`);
   assert.deepEqual(
     pathsIn(drawn).map(({ path, sketch }) => [path, sketch]),
     [[[at(0), at(1)], true]],
   );
   assert.deepEqual(
-    pinsIn(drawn).map(({ code, zhHant, position }) => [code, zhHant?.endsWith(' 120 m'), position]),
-    [['b', true, at(1)]],
+    pinsIn(drawn).map(({ code, title, position }) => [code, title, position]),
+    [['b', '某站 120 m', at(1)]],
   );
 });

@@ -1,7 +1,9 @@
 {
-  "name": "Hurtigruten",
-  "zh": "海达路德",
-  "zhHant": "海達路德",
+  "names": {
+    "en": "Hurtigruten",
+    "zh-Hans": "海达路德",
+    "zh-Hant": "海達路德"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

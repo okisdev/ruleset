@@ -1,7 +1,9 @@
 {
-  "name": "Godiva",
-  "zh": "歌帝梵",
-  "zhHant": "歌帝梵",
+  "names": {
+    "en": "Godiva",
+    "zh-Hans": "歌帝梵",
+    "zh-Hant": "歌帝梵"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "巧克力",

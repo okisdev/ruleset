@@ -1,7 +1,9 @@
 {
-  "name": "Grand Hyatt",
-  "zh": "君悦酒店",
-  "zhHant": "君悦酒店",
+  "names": {
+    "en": "Grand Hyatt",
+    "zh-Hans": "君悦酒店",
+    "zh-Hant": "君悦酒店"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

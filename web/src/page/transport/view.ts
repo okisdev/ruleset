@@ -1,4 +1,5 @@
-import type { Viewport } from 'atlas-pipeline/formats';
+import type { Named, Viewport } from 'atlas-pipeline/formats';
+import { titleOf } from 'atlas-pipeline/languages';
 import { serviceTime } from 'atlas-pipeline/service-day';
 import type { LiveBoard, LiveCall, LiveStatus, LiveTrains } from 'atlas-pipeline/transport/live';
 import type { Line, Link, LiveKind, Mode, NetworkEntry, Point } from 'atlas-pipeline/transport/model';
@@ -116,7 +117,7 @@ export const minutesTo = ({ time, stopped }: Pick<LiveCall, 'time' | 'stopped'>,
 
 /** Everything that the panel and the map show of the open network. */
 export function useTransport(route: Route, viewport?: Viewport) {
-  const { transport: l } = useWords();
+  const { transport: l, tag } = useWords();
   const id = route.network;
   const opened = useAsked(id, openNetwork);
   const net = opened.value;
@@ -232,20 +233,21 @@ export function useTransport(route: Route, viewport?: Viewport) {
 
   const base = useMemo(() => {
     if (!net) return;
-    if (counting && home) return demand.value && collect(drawVolume(net, atHour(demand.value, hour)));
+    if (counting && home) return demand.value && collect(drawVolume(net, atHour(demand.value, hour), tag));
     if (layer === 'riders' && home)
       return collect(
         drawVolume(
           net,
           net.places.map(({ id, riders }) => [id, riders?.daily ?? 0]),
+          tag,
           1000,
         ),
       );
-    if (journey) return drawn && collect(drawJourney(net, journey, drawn));
-    if (stretches.length) return drawn && collect(drawStretches(net, stretches, drawn, picks.length > 1));
+    if (journey) return drawn && collect(drawJourney(net, journey, drawn, tag));
+    if (stretches.length) return drawn && collect(drawStretches(net, stretches, drawn, tag, picks.length > 1));
     if (near.value) return collect(drawTracks(net, near.value, limited ? shown : undefined));
     if (!general || !overview.value) return;
-    return collect([...drawOverview(overview.value, shown), ...drawHubs(net, shown, !!line)]);
+    return collect([...drawOverview(overview.value, shown), ...drawHubs(net, shown, tag, !!line)]);
   }, [
     net,
     counting,
@@ -263,19 +265,20 @@ export function useTransport(route: Route, viewport?: Viewport) {
     general,
     overview.value,
     line,
+    tag,
   ]);
   const tracks = useMemo(() => {
     if (!net || !(pointed.length || walks?.length)) return base;
     const way = pointed.length && (laid.value || !pointedAt.length) ? (laid.value ?? empty) : undefined;
     return collect([
       ...(base?.features ?? []),
-      ...(way ? drawStretches(net, pointed, way) : []),
-      ...(walks ? drawWalks(net, walks, l.metres) : []),
+      ...(way ? drawStretches(net, pointed, way, tag) : []),
+      ...(walks ? drawWalks(net, walks, tag, l.metres) : []),
     ]);
-  }, [net, base, pointed, pointedAt, laid.value, walks, l]);
+  }, [net, base, pointed, pointedAt, laid.value, walks, l, tag]);
   const trip = useMemo(
-    () => (net && found && drawn ? drawTrip(net, found.pattern, drawn) : undefined),
-    [net, found, drawn],
+    () => (net && found && drawn ? drawTrip(net, found.pattern, drawn, tag) : undefined),
+    [net, found, drawn, tag],
   );
   const limits = !!(line || picks.length || operator);
   const bounds = useMemo(() => {
@@ -341,14 +344,18 @@ export function useTransport(route: Route, viewport?: Viewport) {
           region,
           type: isBus(net, place.id) ? 'bus' : 'metro',
         });
-    for (const { ref, name, position } of doors.slice(0, 60)) {
-      const label = ref ?? name ?? '';
-      list.push({ id: label, position, region, type: 'entrance', name: label, zh: label, zhHant: label });
-    }
+    for (const { ref, names = {}, position } of doors.slice(0, 60))
+      list.push({
+        id: ref ?? titleOf({ names }, 'en'),
+        position,
+        region,
+        type: 'entrance',
+        names: ref ? { en: ref } : names,
+      });
     if (viewport.zoom >= 11 && !stop)
-      for (const { id: key, kind, position, ...names } of spots.value ?? [])
+      for (const { id: key, kind, position, ...spotted } of spots.value ?? [])
         if (kind !== 'station' && inView(position, viewport))
-          list.push({ ...names, network: net.entry.id, id: String(key), position, region, type: 'spot' });
+          list.push({ ...spotted, network: net.entry.id, id: String(key), position, region, type: 'spot' });
     return list;
   }, [
     net,
@@ -368,15 +375,14 @@ export function useTransport(route: Route, viewport?: Viewport) {
     spots.value,
   ]);
 
-  const focus = useMemo((): (Partial<MapPoint> & { name: string; position: Point }) | undefined => {
-    if (door) return { name: door.ref ?? door.name ?? '', position: door.position };
+  const focus = useMemo((): (Named & { position: Point }) | undefined => {
+    if (door) return { names: door.ref ? { en: door.ref } : (door.names ?? {}), position: door.position };
     if (trip || journey) return;
     const shownPlace = stop ?? spot;
     return (
       shownPlace?.position && {
-        name: shownPlace.name,
-        zh: shownPlace.zh,
-        zhHant: shownPlace.zhHant,
+        names: shownPlace.names,
+        local: shownPlace.local,
         position: shownPlace.position,
       }
     );

@@ -1,4 +1,4 @@
 {
-  "023d4z626": {"name":"University Hospital of Oran","local":"مستشفى وهران الجامعي","place":"Oran","position":[-0.639,35.6933],"links":4},
-  "056yje678": {"name":"Hôpital Mustapha Pacha","aliases":["CHUMA"],"place":"Algiers","position":[3.0875,36.7323],"near":true,"domains":["chu-mustapha.dz"],"url":"https://www.chu-mustapha.dz/","established":1854,"links":0}
+  "023d4z626": {"names":{"en":"University Hospital of Oran","ar":"مستشفى وهران الجامعي"},"place":"Oran","position":[-0.639,35.6933],"links":4},
+  "056yje678": {"names":{"en":"Hôpital Mustapha Pacha"},"aliases":["CHUMA"],"place":"Algiers","position":[3.0875,36.7323],"near":true,"domains":["chu-mustapha.dz"],"url":"https://www.chu-mustapha.dz/","established":1854,"links":0}
 }

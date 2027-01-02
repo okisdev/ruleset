@@ -1,5 +1,5 @@
 {
-  "kaunas-international-airport": {"iata":"KUN","icao":"EYKA","type":"large","name":"Kaunas International Airport","zh":"考纳斯机场","zhHant":"考納斯機場","city":"lt-kaunas","timezone":"Europe/Vilnius","position":[24.0858,54.964]},
-  "palanga-international-airport": {"iata":"PLQ","icao":"EYPA","type":"large","name":"Palanga International Airport","zh":"帕兰加国际机场","zhHant":"帕蘭加國際機場","city":"lt-palanga","timezone":"Europe/Vilnius","position":[21.0939,55.9732]},
-  "vilnius-international-airport": {"iata":"VNO","icao":"EYVI","type":"large","name":"Vilnius International Airport","zh":"维尔纽斯国际机场","zhHant":"維爾紐斯國際機場","city":"lt-vilnius","timezone":"Europe/Vilnius","position":[25.2858,54.6341]}
+  "kaunas-international-airport": {"iata":"KUN","icao":"EYKA","type":"large","names":{"en":"Kaunas International Airport","zh-Hans":"考纳斯机场","zh-Hant":"考納斯機場"},"city":"lt-kaunas","timezone":"Europe/Vilnius","position":[24.0858,54.964]},
+  "palanga-international-airport": {"iata":"PLQ","icao":"EYPA","type":"large","names":{"en":"Palanga International Airport","zh-Hans":"帕兰加国际机场","zh-Hant":"帕蘭加國際機場"},"city":"lt-palanga","timezone":"Europe/Vilnius","position":[21.0939,55.9732]},
+  "vilnius-international-airport": {"iata":"VNO","icao":"EYVI","type":"large","names":{"en":"Vilnius International Airport","zh-Hans":"维尔纽斯国际机场","zh-Hant":"維爾紐斯國際機場"},"city":"lt-vilnius","timezone":"Europe/Vilnius","position":[25.2858,54.6341]}
 }

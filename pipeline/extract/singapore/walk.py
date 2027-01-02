@@ -81,7 +81,7 @@ def match_stops(buses, platforms, entrances, names, blocked):
     stations = json.loads((ROOT / "data/generated/stations/sg.json").read_text())
     catalog = defaultdict(set)
     for key, station in stations.items():
-        catalog[station_name(station["name"])].add(key)
+        catalog[station_name(station["names"]["en"])].add(key)
     for node, (point, surface) in entrances.items():
         matches = {key for name in names[node] for key in catalog[name]}
         if node not in blocked and len(matches) == 1:

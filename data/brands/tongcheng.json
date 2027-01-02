@@ -1,7 +1,9 @@
 {
-  "name": "Tongcheng Travel",
-  "zh": "同程旅行",
-  "zhHant": "同程旅行",
+  "names": {
+    "en": "Tongcheng Travel",
+    "zh-Hans": "同程旅行",
+    "zh-Hant": "同程旅行"
+  },
   "owner": "tongcheng",
   "category": "lifestyle",
   "type": "travel",

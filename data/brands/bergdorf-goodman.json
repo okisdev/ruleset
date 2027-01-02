@@ -1,7 +1,9 @@
 {
-  "name": "Bergdorf Goodman",
-  "zh": "波道夫·古德曼",
-  "zhHant": "波道夫·古德曼",
+  "names": {
+    "en": "Bergdorf Goodman",
+    "zh-Hans": "波道夫·古德曼",
+    "zh-Hant": "波道夫·古德曼"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "纽约的百货",

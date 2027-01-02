@@ -1,4 +1,4 @@
 {
-  "dominica": {"name":"Dominica","zh":"多米尼克","zhHant":"多米尼克","subdivision":"06","position":[-61.3333,15.4167],"timezone":"America/Dominica","wikidata":"Q4165857"},
-  "roseau": {"name":"Roseau","zh":"罗索","zhHant":"羅梭","subdivision":"04","position":[-61.387,15.301],"timezone":"America/Dominica","population":23000,"wikidata":"Q36281"}
+  "dominica": {"names":{"en":"Dominica","zh-Hans":"多米尼克","zh-Hant":"多米尼克"},"subdivision":"06","position":[-61.3333,15.4167],"timezone":"America/Dominica","wikidata":"Q4165857"},
+  "roseau": {"names":{"en":"Roseau","zh-Hans":"罗索","zh-Hant":"羅梭"},"subdivision":"04","position":[-61.387,15.301],"timezone":"America/Dominica","population":23000,"wikidata":"Q36281"}
 }

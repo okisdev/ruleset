@@ -1,7 +1,7 @@
 {
-  "name": "Waterstones",
-  "zh": "Waterstones",
-  "zhHant": "Waterstones",
+  "names": {
+    "en": "Waterstones"
+  },
   "category": "shopping",
   "type": "books",
   "about": "英国的书店",

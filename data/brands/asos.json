@@ -1,7 +1,7 @@
 {
-  "name": "ASOS",
-  "zh": "ASOS",
-  "zhHant": "ASOS",
+  "names": {
+    "en": "ASOS"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "网售服装",

@@ -1,5 +1,5 @@
 {
-  "dakhla-airport": {"iata":"VIL","icao":"GMMH","type":"large","name":"Dakhla Airport","zh":"达赫拉机场","zhHant":"達赫拉機場","city":"eh-dakhla","timezone":"Africa/El_Aaiun","position":[-15.932,23.7183]},
-  "laayoune-hassan-i-international-airport": {"iata":"EUN","icao":"GMML","type":"large","name":"Laayoune Hassan I International Airport","zh":"哈斯桑一世机场","zhHant":"哈斯桑一世機場","city":"eh-laayoune","timezone":"Africa/El_Aaiun","position":[-13.2249,27.1425]},
-  "smara-airport": {"iata":"SMW","icao":"GMMA","type":"medium","name":"Smara Airport","zh":"斯马拉机场","zhHant":"斯馬拉機場","city":"eh-smara","timezone":"Africa/El_Aaiun","position":[-11.6837,26.732]}
+  "dakhla-airport": {"iata":"VIL","icao":"GMMH","type":"large","names":{"en":"Dakhla Airport","zh-Hans":"达赫拉机场","zh-Hant":"達赫拉機場"},"city":"eh-dakhla","timezone":"Africa/El_Aaiun","position":[-15.932,23.7183]},
+  "laayoune-hassan-i-international-airport": {"iata":"EUN","icao":"GMML","type":"large","names":{"en":"Laayoune Hassan I International Airport","zh-Hans":"哈斯桑一世机场","zh-Hant":"哈斯桑一世機場"},"city":"eh-laayoune","timezone":"Africa/El_Aaiun","position":[-13.2249,27.1425]},
+  "smara-airport": {"iata":"SMW","icao":"GMMA","type":"medium","names":{"en":"Smara Airport","zh-Hans":"斯马拉机场","zh-Hant":"斯馬拉機場"},"city":"eh-smara","timezone":"Africa/El_Aaiun","position":[-11.6837,26.732]}
 }

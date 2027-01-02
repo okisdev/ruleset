@@ -1,7 +1,7 @@
 {
-  "name": "Venezolana",
-  "zh": "Venezolana",
-  "zhHant": "Venezolana",
+  "names": {
+    "en": "Venezolana"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "委内瑞拉的航空公司",

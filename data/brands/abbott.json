@@ -1,7 +1,9 @@
 {
-  "name": "Abbott",
-  "zh": "雅培",
-  "zhHant": "雅培",
+  "names": {
+    "en": "Abbott",
+    "zh-Hans": "雅培",
+    "zh-Hant": "雅培"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药与奶粉",

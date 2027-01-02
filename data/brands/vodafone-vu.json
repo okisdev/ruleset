@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Vanuatu",
-  "zh": "Vodafone 瓦努阿图",
-  "zhHant": "Vodafone 瓦努阿圖",
+  "names": {
+    "en": "Vodafone Vanuatu",
+    "zh-Hans": "Vodafone 瓦努阿图",
+    "zh-Hant": "Vodafone 瓦努阿圖"
+  },
   "owner": "ath",
   "category": "lifestyle",
   "type": "telecom",

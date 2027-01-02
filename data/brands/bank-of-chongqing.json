@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Chongqing",
-  "zh": "重庆银行",
-  "zhHant": "重慶銀行",
+  "names": {
+    "en": "Bank of Chongqing",
+    "zh-Hans": "重庆银行",
+    "zh-Hant": "重慶銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

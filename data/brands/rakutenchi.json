@@ -1,7 +1,9 @@
 {
-  "name": "Rakutenchi",
-  "zh": "乐天地",
-  "zhHant": "樂天地",
+  "names": {
+    "en": "Rakutenchi",
+    "zh-Hans": "乐天地",
+    "zh-Hant": "樂天地"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

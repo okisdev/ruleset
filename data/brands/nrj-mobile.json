@@ -1,7 +1,7 @@
 {
-  "name": "NRJ Mobile",
-  "zh": "NRJ Mobile",
-  "zhHant": "NRJ Mobile",
+  "names": {
+    "en": "NRJ Mobile"
+  },
   "owner": "bouygues",
   "category": "lifestyle",
   "type": "telecom",

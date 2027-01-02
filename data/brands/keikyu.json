@@ -1,7 +1,9 @@
 {
-  "name": "Keikyu",
-  "zh": "京滨急行电铁",
-  "zhHant": "京濱急行電鐵",
+  "names": {
+    "en": "Keikyu",
+    "zh-Hans": "京滨急行电铁",
+    "zh-Hant": "京濱急行電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

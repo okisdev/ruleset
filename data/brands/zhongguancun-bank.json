@@ -1,7 +1,9 @@
 {
-  "name": "Z-Bank",
-  "zh": "中关村银行",
-  "zhHant": "中關村銀行",
+  "names": {
+    "en": "Z-Bank",
+    "zh-Hans": "中关村银行",
+    "zh-Hant": "中關村銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

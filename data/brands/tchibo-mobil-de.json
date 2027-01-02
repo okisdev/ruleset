@@ -1,7 +1,9 @@
 {
-  "name": "Tchibo MOBIL Germany",
-  "zh": "Tchibo MOBIL 德国",
-  "zhHant": "Tchibo MOBIL 德國",
+  "names": {
+    "en": "Tchibo MOBIL Germany",
+    "zh-Hans": "Tchibo MOBIL 德国",
+    "zh-Hant": "Tchibo MOBIL 德國"
+  },
   "owner": "tchibo",
   "category": "lifestyle",
   "type": "telecom",

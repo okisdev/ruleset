@@ -1,7 +1,7 @@
 {
-  "name": "JCB",
-  "zh": "JCB",
-  "zhHant": "JCB",
+  "names": {
+    "en": "JCB"
+  },
   "category": "finance",
   "type": "payment",
   "about": "卡组织",

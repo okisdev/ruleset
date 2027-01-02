@@ -1,7 +1,7 @@
 {
-  "name": "Salt & Straw",
-  "zh": "Salt & Straw",
-  "zhHant": "Salt & Straw",
+  "names": {
+    "en": "Salt & Straw"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "冰淇淋",

@@ -1,7 +1,7 @@
 {
-  "name": "Tussa",
-  "zh": "Tussa",
-  "zhHant": "Tussa",
+  "names": {
+    "en": "Tussa"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "挪威的宽带",

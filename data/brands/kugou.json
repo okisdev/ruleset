@@ -1,7 +1,9 @@
 {
-  "name": "Kugou",
-  "zh": "酷狗音乐",
-  "zhHant": "酷狗音樂",
+  "names": {
+    "en": "Kugou",
+    "zh-Hans": "酷狗音乐",
+    "zh-Hant": "酷狗音樂"
+  },
   "owner": "tencent",
   "category": "music",
   "type": "streaming",

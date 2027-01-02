@@ -1,7 +1,9 @@
 {
-  "name": "General Electric",
-  "zh": "通用电气",
-  "zhHant": "通用電氣",
+  "names": {
+    "en": "General Electric",
+    "zh-Hans": "通用电气",
+    "zh-Hant": "通用電氣"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "工业集团",

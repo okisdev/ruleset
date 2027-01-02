@@ -1,7 +1,9 @@
 {
-  "name": "Okay Airways",
-  "zh": "奥凯航空",
-  "zhHant": "奧凱航空",
+  "names": {
+    "en": "Okay Airways",
+    "zh-Hans": "奥凯航空",
+    "zh-Hant": "奧凱航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

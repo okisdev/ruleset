@@ -1,7 +1,7 @@
 {
-  "name": "Country Inn & Suites",
-  "zh": "Country Inn & Suites",
-  "zhHant": "Country Inn & Suites",
+  "names": {
+    "en": "Country Inn & Suites"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

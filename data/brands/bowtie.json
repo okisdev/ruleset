@@ -1,7 +1,9 @@
 {
-  "name": "Bowtie",
-  "zh": "保泰人寿",
-  "zhHant": "保泰人壽",
+  "names": {
+    "en": "Bowtie",
+    "zh-Hans": "保泰人寿",
+    "zh-Hant": "保泰人壽"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "香港的线上保险",

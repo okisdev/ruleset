@@ -1,7 +1,9 @@
 {
-  "name": "Blancpain",
-  "zh": "宝珀",
-  "zhHant": "寶珀",
+  "names": {
+    "en": "Blancpain",
+    "zh-Hans": "宝珀",
+    "zh-Hant": "寶珀"
+  },
   "owner": "swatch-group",
   "category": "shopping",
   "type": "jewelry",

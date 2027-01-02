@@ -1,7 +1,9 @@
 {
-  "name": "Yunda Express",
-  "zh": "韵达快递",
-  "zhHant": "韻達快遞",
+  "names": {
+    "en": "Yunda Express",
+    "zh-Hans": "韵达快递",
+    "zh-Hant": "韻達快遞"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递",

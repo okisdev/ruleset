@@ -1,7 +1,7 @@
 {
-  "name": "Digiweb",
-  "zh": "Digiweb",
-  "zhHant": "Digiweb",
+  "names": {
+    "en": "Digiweb"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱尔兰的宽带",

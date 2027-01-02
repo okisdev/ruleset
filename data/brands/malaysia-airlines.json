@@ -1,7 +1,9 @@
 {
-  "name": "Malaysia Airlines",
-  "zh": "马来西亚航空",
-  "zhHant": "馬來西亞航空",
+  "names": {
+    "en": "Malaysia Airlines",
+    "zh-Hans": "马来西亚航空",
+    "zh-Hant": "馬來西亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

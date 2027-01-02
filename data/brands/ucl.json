@@ -1,7 +1,9 @@
 {
-  "name": "University College London",
-  "zh": "伦敦大学学院",
-  "zhHant": "倫敦大學學院",
+  "names": {
+    "en": "University College London",
+    "zh-Hans": "伦敦大学学院",
+    "zh-Hant": "倫敦大學學院"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

@@ -1,7 +1,9 @@
 {
-  "name": "Salesforce",
-  "zh": "赛富时",
-  "zhHant": "賽富時",
+  "names": {
+    "en": "Salesforce",
+    "zh-Hans": "赛富时",
+    "zh-Hant": "賽富時"
+  },
   "category": "productivity",
   "type": "software",
   "about": "客户管理",

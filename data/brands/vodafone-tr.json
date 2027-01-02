@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Turkey",
-  "zh": "Vodafone 土耳其",
-  "zhHant": "Vodafone 土耳其",
+  "names": {
+    "en": "Vodafone Turkey",
+    "zh-Hans": "Vodafone 土耳其",
+    "zh-Hant": "Vodafone 土耳其"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

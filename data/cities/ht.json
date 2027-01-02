@@ -1,11 +1,11 @@
 {
-  "cap-haitien": {"name":"Cap-Haitien","zh":"海地角","zhHant":"海地角","subdivision":"ND","position":[-72.2125,19.7592],"timezone":"America/Port-au-Prince","population":280000,"wikidata":"Q216835"},
-  "fort-liberte": {"name":"Fort-Liberté","zh":"利贝泰堡","zhHant":"利貝泰堡","subdivision":"NE","position":[-71.8448,19.6656],"timezone":"America/Port-au-Prince","population":11000,"wikidata":"Q983788"},
-  "gonaives": {"name":"Gonaïves","zh":"戈纳伊夫","zhHant":"戈納伊夫","subdivision":"AR","position":[-72.6832,19.4504],"timezone":"America/Port-au-Prince","population":170000,"wikidata":"Q852550"},
-  "hinche": {"name":"Hinche","zh":"安什","zhHant":"安什","subdivision":"CE","position":[-72.004,19.143],"timezone":"America/Port-au-Prince","population":19000,"wikidata":"Q993851"},
-  "jacmel": {"name":"Jacmel","zh":"雅克梅勒","zhHant":"雅克梅勒","subdivision":"SE","position":[-72.537,18.235],"timezone":"America/Port-au-Prince","population":34000,"wikidata":"Q923362"},
-  "jeremie": {"name":"Jeremie","zh":"热雷米","zhHant":"熱雷米","subdivision":"GA","position":[-74.1184,18.6339],"timezone":"America/Port-au-Prince","population":31000,"wikidata":"Q986301"},
-  "les-cayes": {"name":"Les Cayes","zh":"莱凯","zhHant":"萊凱","subdivision":"SD","position":[-73.75,18.2004],"timezone":"America/Port-au-Prince","population":180000,"wikidata":"Q984786"},
-  "port-au-prince": {"name":"Port-au-Prince","zh":"太子港","zhHant":"太子港","subdivision":"OU","position":[-72.338,18.543],"timezone":"America/Port-au-Prince","population":2000000,"wikidata":"Q34261"},
-  "port-de-paix": {"name":"Port-De-Paix","zh":"和平港","zhHant":"和平港","subdivision":"NO","position":[-72.8295,19.9318],"timezone":"America/Port-au-Prince","population":35000,"wikidata":"Q951602"}
+  "cap-haitien": {"names":{"en":"Cap-Haitien","zh-Hans":"海地角","zh-Hant":"海地角"},"subdivision":"ND","position":[-72.2125,19.7592],"timezone":"America/Port-au-Prince","population":280000,"wikidata":"Q216835"},
+  "fort-liberte": {"names":{"en":"Fort-Liberté","zh-Hans":"利贝泰堡","zh-Hant":"利貝泰堡"},"subdivision":"NE","position":[-71.8448,19.6656],"timezone":"America/Port-au-Prince","population":11000,"wikidata":"Q983788"},
+  "gonaives": {"names":{"en":"Gonaïves","zh-Hans":"戈纳伊夫","zh-Hant":"戈納伊夫"},"subdivision":"AR","position":[-72.6832,19.4504],"timezone":"America/Port-au-Prince","population":170000,"wikidata":"Q852550"},
+  "hinche": {"names":{"en":"Hinche","zh-Hans":"安什","zh-Hant":"安什"},"subdivision":"CE","position":[-72.004,19.143],"timezone":"America/Port-au-Prince","population":19000,"wikidata":"Q993851"},
+  "jacmel": {"names":{"en":"Jacmel","zh-Hans":"雅克梅勒","zh-Hant":"雅克梅勒"},"subdivision":"SE","position":[-72.537,18.235],"timezone":"America/Port-au-Prince","population":34000,"wikidata":"Q923362"},
+  "jeremie": {"names":{"en":"Jeremie","zh-Hans":"热雷米","zh-Hant":"熱雷米"},"subdivision":"GA","position":[-74.1184,18.6339],"timezone":"America/Port-au-Prince","population":31000,"wikidata":"Q986301"},
+  "les-cayes": {"names":{"en":"Les Cayes","zh-Hans":"莱凯","zh-Hant":"萊凱"},"subdivision":"SD","position":[-73.75,18.2004],"timezone":"America/Port-au-Prince","population":180000,"wikidata":"Q984786"},
+  "port-au-prince": {"names":{"en":"Port-au-Prince","zh-Hans":"太子港","zh-Hant":"太子港"},"subdivision":"OU","position":[-72.338,18.543],"timezone":"America/Port-au-Prince","population":2000000,"wikidata":"Q34261"},
+  "port-de-paix": {"names":{"en":"Port-De-Paix","zh-Hans":"和平港","zh-Hant":"和平港"},"subdivision":"NO","position":[-72.8295,19.9318],"timezone":"America/Port-au-Prince","population":35000,"wikidata":"Q951602"}
 }

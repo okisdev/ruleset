@@ -1,7 +1,7 @@
 {
-  "name": "eight Telecom",
-  "zh": "eight Telecom",
-  "zhHant": "eight Telecom",
+  "names": {
+    "en": "eight Telecom"
+  },
   "owner": "starhub",
   "category": "lifestyle",
   "type": "telecom",

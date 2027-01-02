@@ -1,13 +1,13 @@
 {
   "places": [
-    {"name":"Balés,Banwa,Kossi,Mouhoun,Nayala,Sourou,Comoé,Léraba,Houet,Kénédougou,Tuy,Bougouriba,Loba,Noumbiel,Poni,Boulkiemdé,Sanguié,Sissili,Ziro"},
-    {"name":"Boulgou,Koulpélogo,Kouritenga,Gnagna,Gourma,Komandjari,Kompienga,Tapoa,Ganzourgou,Bam,Namentenga,Sanmatenga,Loroum,Passoré,Yatenga,Zondoma,Oudalan,Séno,Soum,Yagha"},
-    {"name":"Kadiogo,Bazèga,Nahouri,Zoundwéogo,Kourwéogo,Oubritenga"}
+    {"names":{"en":"Balés,Banwa,Kossi,Mouhoun,Nayala,Sourou,Comoé,Léraba,Houet,Kénédougou,Tuy,Bougouriba,Loba,Noumbiel,Poni,Boulkiemdé,Sanguié,Sissili,Ziro"}},
+    {"names":{"en":"Boulgou,Koulpélogo,Kouritenga,Gnagna,Gourma,Komandjari,Kompienga,Tapoa,Ganzourgou,Bam,Namentenga,Sanmatenga,Loroum,Passoré,Yatenga,Zondoma,Oudalan,Séno,Soum,Yagha"}},
+    {"names":{"en":"Kadiogo,Bazèga,Nahouri,Zoundwéogo,Kourwéogo,Oubritenga"}}
   ],
   "carriers": [
-    {"name":"Moov Africa"},
-    {"name":"Orange"},
-    {"name":"Telecel Faso"}
+    {"names":{"en":"Moov Africa"}},
+    {"names":{"en":"Orange"}},
+    {"names":{"en":"Telecel Faso"}}
   ],
   "prefixes": {
     "22601": [null,0],

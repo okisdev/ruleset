@@ -1,7 +1,7 @@
 {
-  "name": "Blue Apron",
-  "zh": "Blue Apron",
-  "zhHant": "Blue Apron",
+  "names": {
+    "en": "Blue Apron"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "净菜配送",

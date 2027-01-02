@@ -1,7 +1,7 @@
 {
-  "name": "Triple Play Broadband",
-  "zh": "Triple Play Broadband",
-  "zhHant": "Triple Play Broadband",
+  "names": {
+    "en": "Triple Play Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

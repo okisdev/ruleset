@@ -1,7 +1,7 @@
 {
-  "name": "CANALBOX Caraïbes",
-  "zh": "CANALBOX Caraïbes",
-  "zhHant": "CANALBOX Caraïbes",
+  "names": {
+    "en": "CANALBOX Caraïbes"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多国的宽带",

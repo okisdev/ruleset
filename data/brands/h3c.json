@@ -1,7 +1,9 @@
 {
-  "name": "H3C",
-  "zh": "新华三",
-  "zhHant": "新華三",
+  "names": {
+    "en": "H3C",
+    "zh-Hans": "新华三",
+    "zh-Hant": "新華三"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "网络设备",

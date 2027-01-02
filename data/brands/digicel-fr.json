@@ -1,7 +1,7 @@
 {
-  "name": "Digicel Antilles Guyane",
-  "zh": "Digicel Antilles Guyane",
-  "zhHant": "Digicel Antilles Guyane",
+  "names": {
+    "en": "Digicel Antilles Guyane"
+  },
   "owner": "digicel-group",
   "category": "lifestyle",
   "type": "telecom",

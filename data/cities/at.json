@@ -1,11 +1,11 @@
 {
-  "bregenz": {"name":"Bregenz","zh":"布雷根茨","zhHant":"布雷根茨","subdivision":"8","position":[9.7667,47.5167],"timezone":"Europe/Vienna","population":27000,"wikidata":"Q1737"},
-  "eisenstadt": {"name":"Eisenstadt","zh":"艾森斯塔特","zhHant":"艾森斯塔特","subdivision":"1","position":[16.5333,47.8333],"timezone":"Europe/Vienna","population":13000,"wikidata":"Q126321"},
-  "graz": {"name":"Graz","zh":"格拉茨","zhHant":"格拉茨","subdivision":"6","position":[15.41,47.0778],"timezone":"Europe/Vienna","population":260000,"wikidata":"Q13298"},
-  "innsbruck": {"name":"Innsbruck","zh":"因斯布鲁克","zhHant":"茵斯布魯克","subdivision":"7","position":[11.41,47.2804],"timezone":"Europe/Vienna","population":160000,"wikidata":"Q1735"},
-  "klagenfurt-am-worthersee": {"name":"Klagenfurt am Wörthersee","zh":"克拉根福","zhHant":"克拉根福","subdivision":"2","position":[14.31,46.6203],"timezone":"Europe/Vienna","population":91000,"wikidata":"Q41753"},
-  "linz": {"name":"Linz","zh":"林茨","zhHant":"連茲","subdivision":"4","position":[14.2888,48.3192],"timezone":"Europe/Vienna","population":350000,"wikidata":"Q41329"},
-  "salzburg": {"name":"Salzburg","zh":"萨尔茨堡","zhHant":"薩爾茨堡","subdivision":"5","position":[13.04,47.8105],"timezone":"Europe/Vienna","population":210000,"wikidata":"Q34713"},
-  "vienna": {"name":"Vienna","zh":"维也纳","zhHant":"維也納","subdivision":"9","position":[16.3647,48.202],"timezone":"Europe/Vienna","population":2400000,"wikidata":"Q1741"},
-  "wiener-neustadt": {"name":"Wiener Neustadt","zh":"维也纳新城","zhHant":"維也納新城","subdivision":"3","position":[16.25,47.816],"timezone":"Europe/Vienna","population":83000,"wikidata":"Q131612"}
+  "bregenz": {"names":{"en":"Bregenz","zh-Hans":"布雷根茨","zh-Hant":"布雷根茨"},"subdivision":"8","position":[9.7667,47.5167],"timezone":"Europe/Vienna","population":27000,"wikidata":"Q1737"},
+  "eisenstadt": {"names":{"en":"Eisenstadt","zh-Hans":"艾森斯塔特","zh-Hant":"艾森斯塔特"},"subdivision":"1","position":[16.5333,47.8333],"timezone":"Europe/Vienna","population":13000,"wikidata":"Q126321"},
+  "graz": {"names":{"en":"Graz","zh-Hans":"格拉茨","zh-Hant":"格拉茨"},"subdivision":"6","position":[15.41,47.0778],"timezone":"Europe/Vienna","population":260000,"wikidata":"Q13298"},
+  "innsbruck": {"names":{"en":"Innsbruck","zh-Hans":"因斯布鲁克","zh-Hant":"茵斯布魯克"},"subdivision":"7","position":[11.41,47.2804],"timezone":"Europe/Vienna","population":160000,"wikidata":"Q1735"},
+  "klagenfurt-am-worthersee": {"names":{"en":"Klagenfurt am Wörthersee","zh-Hans":"克拉根福","zh-Hant":"克拉根福"},"subdivision":"2","position":[14.31,46.6203],"timezone":"Europe/Vienna","population":91000,"wikidata":"Q41753"},
+  "linz": {"names":{"en":"Linz","zh-Hans":"林茨","zh-Hant":"連茲"},"subdivision":"4","position":[14.2888,48.3192],"timezone":"Europe/Vienna","population":350000,"wikidata":"Q41329"},
+  "salzburg": {"names":{"en":"Salzburg","zh-Hans":"萨尔茨堡","zh-Hant":"薩爾茨堡"},"subdivision":"5","position":[13.04,47.8105],"timezone":"Europe/Vienna","population":210000,"wikidata":"Q34713"},
+  "vienna": {"names":{"en":"Vienna","zh-Hans":"维也纳","zh-Hant":"維也納"},"subdivision":"9","position":[16.3647,48.202],"timezone":"Europe/Vienna","population":2400000,"wikidata":"Q1741"},
+  "wiener-neustadt": {"names":{"en":"Wiener Neustadt","zh-Hans":"维也纳新城","zh-Hant":"維也納新城"},"subdivision":"3","position":[16.25,47.816],"timezone":"Europe/Vienna","population":83000,"wikidata":"Q131612"}
 }

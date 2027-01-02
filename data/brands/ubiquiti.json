@@ -1,7 +1,9 @@
 {
-  "name": "Ubiquiti",
-  "zh": "优倍快",
-  "zhHant": "優倍快",
+  "names": {
+    "en": "Ubiquiti",
+    "zh-Hans": "优倍快",
+    "zh-Hant": "優倍快"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "网络设备",

@@ -1,7 +1,9 @@
 {
-  "name": "999",
-  "zh": "三九药业",
-  "zhHant": "三九藥業",
+  "names": {
+    "en": "999",
+    "zh-Hans": "三九药业",
+    "zh-Hant": "三九藥業"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "感冒灵等药品",

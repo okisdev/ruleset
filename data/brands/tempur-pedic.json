@@ -1,7 +1,9 @@
 {
-  "name": "Tempur-Pedic",
-  "zh": "泰普尔",
-  "zhHant": "泰普爾",
+  "names": {
+    "en": "Tempur-Pedic",
+    "zh-Hans": "泰普尔",
+    "zh-Hant": "泰普爾"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "床垫",

@@ -1,14 +1,14 @@
 {
-  "BARCBWGX": {"name":"Absa Bank Botswana Limited","lei":"549300NGP68ESFZN6010"},
-  "BATSBW21": {"name":"BRITISH AMERICAN TOBACCO BOTSWANA PROPRIETARY LIMITED","lei":"213800HRR5TJL8BV2R18"},
-  "BBOTBWGX": {"name":"Bank of Botswana","lei":"9OHRLVP761BPMNU1LB96"},
-  "BIFMBWGA": {"name":"Botswana Insurance Fund Management Limited","lei":"254900XZZG8BK9ZCA648"},
-  "FIRNBWGX": {"name":"First National Bank Botswana Limited","lei":"254900YHIYL96MQAN669"},
-  "FMBZBWGA": {"name":"Access Bank Botswana Limited","lei":"549300WF5C22WL5IE637"},
-  "FRCGBWGA": {"name":"First Capital Bank Limited","lei":"254900FAGLCIFUKMNS41"},
-  "MOSYBWG1": {"name":"Motswedi Securities Proprietary Limited","lei":"254900H6V9SBGVVG4G43"},
-  "PCPYBWG1": {"name":"PAA CAPITAL (PROPRIETARY) LIMITED","lei":"529900A1989GF4C72K37"},
-  "SBICBWGX": {"name":"Stanbic Bank Botswana Limited","lei":"254900CFACP5V9H8W758"},
-  "SCHBBWGX": {"name":"STANDARD CHARTERED BANK BOTSWANA LIMITED","lei":"5493007VY27WWF8FF542"},
-  "STOOBWG1": {"name":"STOCKBROKERS BOTSWANA LIMITED","lei":"213800P7ACFS66ZLR993"}
+  "BARCBWGX": {"names":{"en":"Absa Bank Botswana Limited"},"lei":"549300NGP68ESFZN6010"},
+  "BATSBW21": {"names":{"en":"BRITISH AMERICAN TOBACCO BOTSWANA PROPRIETARY LIMITED"},"lei":"213800HRR5TJL8BV2R18"},
+  "BBOTBWGX": {"names":{"en":"Bank of Botswana"},"lei":"9OHRLVP761BPMNU1LB96"},
+  "BIFMBWGA": {"names":{"en":"Botswana Insurance Fund Management Limited"},"lei":"254900XZZG8BK9ZCA648"},
+  "FIRNBWGX": {"names":{"en":"First National Bank Botswana Limited"},"lei":"254900YHIYL96MQAN669"},
+  "FMBZBWGA": {"names":{"en":"Access Bank Botswana Limited"},"lei":"549300WF5C22WL5IE637"},
+  "FRCGBWGA": {"names":{"en":"First Capital Bank Limited"},"lei":"254900FAGLCIFUKMNS41"},
+  "MOSYBWG1": {"names":{"en":"Motswedi Securities Proprietary Limited"},"lei":"254900H6V9SBGVVG4G43"},
+  "PCPYBWG1": {"names":{"en":"PAA CAPITAL (PROPRIETARY) LIMITED"},"lei":"529900A1989GF4C72K37"},
+  "SBICBWGX": {"names":{"en":"Stanbic Bank Botswana Limited"},"lei":"254900CFACP5V9H8W758"},
+  "SCHBBWGX": {"names":{"en":"STANDARD CHARTERED BANK BOTSWANA LIMITED"},"lei":"5493007VY27WWF8FF542"},
+  "STOOBWG1": {"names":{"en":"STOCKBROKERS BOTSWANA LIMITED"},"lei":"213800P7ACFS66ZLR993"}
 }

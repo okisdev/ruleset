@@ -1,7 +1,9 @@
 {
-  "name": "OnStar",
-  "zh": "安吉星",
-  "zhHant": "安吉星",
+  "names": {
+    "en": "OnStar",
+    "zh-Hans": "安吉星",
+    "zh-Hant": "安吉星"
+  },
   "owner": "general-motors",
   "category": "lifestyle",
   "type": "automaker",

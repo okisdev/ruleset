@@ -1,7 +1,9 @@
 {
-  "name": "Tigo Guatemala",
-  "zh": "Tigo 危地马拉",
-  "zhHant": "Tigo 危地馬拉",
+  "names": {
+    "en": "Tigo Guatemala",
+    "zh-Hans": "Tigo 危地马拉",
+    "zh-Hant": "Tigo 危地馬拉"
+  },
   "owner": "millicom",
   "category": "lifestyle",
   "type": "telecom",

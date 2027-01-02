@@ -1,7 +1,9 @@
 {
-  "name": "German Pool",
-  "zh": "德国宝",
-  "zhHant": "德國寶",
+  "names": {
+    "en": "German Pool",
+    "zh-Hans": "德国宝",
+    "zh-Hant": "德國寶"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "香港的家电",

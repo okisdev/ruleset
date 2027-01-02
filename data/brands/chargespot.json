@@ -1,7 +1,7 @@
 {
-  "name": "ChargeSPOT",
-  "zh": "ChargeSPOT",
-  "zhHant": "ChargeSPOT",
+  "names": {
+    "en": "ChargeSPOT"
+  },
   "category": "lifestyle",
   "type": "power-bank",
   "about": "日本和香港的共享充电宝",

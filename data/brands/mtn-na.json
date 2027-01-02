@@ -1,7 +1,9 @@
 {
-  "name": "MTN Business Namibia",
-  "zh": "MTN Business 纳米比亚",
-  "zhHant": "MTN Business 納米比亞",
+  "names": {
+    "en": "MTN Business Namibia",
+    "zh-Hans": "MTN Business 纳米比亚",
+    "zh-Hant": "MTN Business 納米比亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "纳米比亚的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Christian Louboutin",
-  "zh": "克里斯提·鲁布托",
-  "zhHant": "克里斯提·魯布托",
+  "names": {
+    "en": "Christian Louboutin",
+    "zh-Hans": "克里斯提·鲁布托",
+    "zh-Hant": "克里斯提·魯布托"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "鞋履",

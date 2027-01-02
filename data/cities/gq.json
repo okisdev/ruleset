@@ -1,10 +1,10 @@
 {
-  "bata": {"name":"Bata","zh":"巴塔","zhHant":"巴塔","subdivision":"LI","position":[9.77,1.87],"timezone":"Africa/Malabo","population":170000,"wikidata":"Q320792"},
-  "calatrava": {"name":"Calatrava","zh":"卡拉特拉瓦","zhHant":"卡拉特拉瓦","subdivision":"LI","position":[9.4186,1.1164],"timezone":"Africa/Malabo"},
-  "corisco-island": {"name":"Corisco Island","zh":"科里斯科岛","zhHant":"科里斯科島","position":[9.3333,0.9167],"timezone":"Africa/Malabo","wikidata":"Q749561"},
-  "evinayong": {"name":"Evinayong","zh":"埃维纳永","zhHant":"埃維納永","subdivision":"CS","position":[10.5667,1.45],"timezone":"Africa/Malabo","population":8500,"wikidata":"Q1988320"},
-  "luba": {"name":"Luba","zh":"卢巴","zhHant":"盧巴","subdivision":"BS","position":[8.55,3.45],"timezone":"Africa/Malabo","population":8700,"wikidata":"Q985548"},
-  "malabo": {"name":"Malabo","zh":"马拉博","zhHant":"馬拉博","subdivision":"BN","position":[8.7833,3.75],"timezone":"Africa/Malabo","population":160000,"wikidata":"Q3818"},
-  "mongomo": {"name":"Mongomo","zh":"蒙戈莫","zhHant":"蒙戈莫","subdivision":"WN","position":[11.3166,1.6337],"timezone":"Africa/Malabo","population":6600,"wikidata":"Q526539"},
-  "san-antonio-de-pale": {"name":"San Antonio de Palé","zh":"圣安东尼奥-德帕莱","zhHant":"聖安東尼奧-德帕萊","position":[5.6322,-1.4043],"timezone":"Africa/Malabo","wikidata":"Q1001897"}
+  "bata": {"names":{"en":"Bata","zh-Hans":"巴塔","zh-Hant":"巴塔"},"subdivision":"LI","position":[9.77,1.87],"timezone":"Africa/Malabo","population":170000,"wikidata":"Q320792"},
+  "calatrava": {"names":{"en":"Calatrava","zh-Hans":"卡拉特拉瓦","zh-Hant":"卡拉特拉瓦"},"subdivision":"LI","position":[9.4186,1.1164],"timezone":"Africa/Malabo"},
+  "corisco-island": {"names":{"en":"Corisco Island","zh-Hans":"科里斯科岛","zh-Hant":"科里斯科島"},"position":[9.3333,0.9167],"timezone":"Africa/Malabo","wikidata":"Q749561"},
+  "evinayong": {"names":{"en":"Evinayong","zh-Hans":"埃维纳永","zh-Hant":"埃維納永"},"subdivision":"CS","position":[10.5667,1.45],"timezone":"Africa/Malabo","population":8500,"wikidata":"Q1988320"},
+  "luba": {"names":{"en":"Luba","zh-Hans":"卢巴","zh-Hant":"盧巴"},"subdivision":"BS","position":[8.55,3.45],"timezone":"Africa/Malabo","population":8700,"wikidata":"Q985548"},
+  "malabo": {"names":{"en":"Malabo","zh-Hans":"马拉博","zh-Hant":"馬拉博"},"subdivision":"BN","position":[8.7833,3.75],"timezone":"Africa/Malabo","population":160000,"wikidata":"Q3818"},
+  "mongomo": {"names":{"en":"Mongomo","zh-Hans":"蒙戈莫","zh-Hant":"蒙戈莫"},"subdivision":"WN","position":[11.3166,1.6337],"timezone":"Africa/Malabo","population":6600,"wikidata":"Q526539"},
+  "san-antonio-de-pale": {"names":{"en":"San Antonio de Palé","zh-Hans":"圣安东尼奥-德帕莱","zh-Hant":"聖安東尼奧-德帕萊"},"position":[5.6322,-1.4043],"timezone":"Africa/Malabo","wikidata":"Q1001897"}
 }

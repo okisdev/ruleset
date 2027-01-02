@@ -1,7 +1,7 @@
 {
-  "name": "Meetup",
-  "zh": "Meetup",
-  "zhHant": "Meetup",
+  "names": {
+    "en": "Meetup"
+  },
   "category": "social",
   "type": "social",
   "about": "线下活动",

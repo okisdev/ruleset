@@ -1,7 +1,7 @@
 {
-  "name": "Breathless Resorts & Spas",
-  "zh": "Breathless Resorts & Spas",
-  "zhHant": "Breathless Resorts & Spas",
+  "names": {
+    "en": "Breathless Resorts & Spas"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

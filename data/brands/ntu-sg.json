@@ -1,7 +1,9 @@
 {
-  "name": "Nanyang Technological University",
-  "zh": "南洋理工大学",
-  "zhHant": "南洋理工大學",
+  "names": {
+    "en": "Nanyang Technological University",
+    "zh-Hans": "南洋理工大学",
+    "zh-Hant": "南洋理工大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

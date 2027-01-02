@@ -1,7 +1,7 @@
 {
-  "name": "Compass",
-  "zh": "Compass",
-  "zhHant": "Compass",
+  "names": {
+    "en": "Compass"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "美国的地产代理",

@@ -1,7 +1,7 @@
 {
-  "name": "Vala",
-  "zh": "Vala",
-  "zhHant": "Vala",
+  "names": {
+    "en": "Vala"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "科索沃的运营商",

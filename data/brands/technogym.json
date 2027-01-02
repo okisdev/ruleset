@@ -1,7 +1,9 @@
 {
-  "name": "Technogym",
-  "zh": "泰诺健",
-  "zhHant": "泰諾健",
+  "names": {
+    "en": "Technogym",
+    "zh-Hans": "泰诺健",
+    "zh-Hant": "泰諾健"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "健身器材",

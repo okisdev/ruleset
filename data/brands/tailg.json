@@ -1,7 +1,9 @@
 {
-  "name": "Tailg",
-  "zh": "台铃",
-  "zhHant": "台鈴",
+  "names": {
+    "en": "Tailg",
+    "zh-Hans": "台铃",
+    "zh-Hant": "台鈴"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "电动车",

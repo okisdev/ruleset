@@ -1,7 +1,7 @@
 {
-  "name": "xAI",
-  "zh": "xAI",
-  "zhHant": "xAI",
+  "names": {
+    "en": "xAI"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

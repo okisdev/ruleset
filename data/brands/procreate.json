@@ -1,7 +1,7 @@
 {
-  "name": "Procreate",
-  "zh": "Procreate",
-  "zhHant": "Procreate",
+  "names": {
+    "en": "Procreate"
+  },
   "category": "productivity",
   "type": "software",
   "about": "绘画",

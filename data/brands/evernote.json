@@ -1,7 +1,7 @@
 {
-  "name": "Evernote",
-  "zh": "Evernote",
-  "zhHant": "Evernote",
+  "names": {
+    "en": "Evernote"
+  },
   "category": "productivity",
   "type": "software",
   "about": "笔记",

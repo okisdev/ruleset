@@ -1,7 +1,7 @@
 {
-  "name": "Djibouti Telecom",
-  "zh": "Djibouti Telecom",
-  "zhHant": "Djibouti Telecom",
+  "names": {
+    "en": "Djibouti Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "吉布提的运营商",

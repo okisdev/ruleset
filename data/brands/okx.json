@@ -1,7 +1,9 @@
 {
-  "name": "OKX",
-  "zh": "欧易",
-  "zhHant": "歐易",
+  "names": {
+    "en": "OKX",
+    "zh-Hans": "欧易",
+    "zh-Hant": "歐易"
+  },
   "category": "finance",
   "type": "crypto",
   "domains": [

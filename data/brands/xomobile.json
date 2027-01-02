@@ -1,7 +1,7 @@
 {
-  "name": "XOmobile",
-  "zh": "XOmobile",
-  "zhHant": "XOmobile",
+  "names": {
+    "en": "XOmobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "拉脱维亚的虚拟运营商",

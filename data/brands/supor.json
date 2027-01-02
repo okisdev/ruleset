@@ -1,7 +1,9 @@
 {
-  "name": "Supor",
-  "zh": "苏泊尔",
-  "zhHant": "蘇泊爾",
+  "names": {
+    "en": "Supor",
+    "zh-Hans": "苏泊尔",
+    "zh-Hant": "蘇泊爾"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "炊具与小家电",

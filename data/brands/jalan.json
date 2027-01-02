@@ -1,7 +1,7 @@
 {
-  "name": "Jalan",
-  "zh": "Jalan",
-  "zhHant": "Jalan",
+  "names": {
+    "en": "Jalan"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "日本的酒店预订",

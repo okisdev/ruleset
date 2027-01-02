@@ -1,7 +1,7 @@
 {
-  "name": "IFTTT",
-  "zh": "IFTTT",
-  "zhHant": "IFTTT",
+  "names": {
+    "en": "IFTTT"
+  },
   "category": "productivity",
   "type": "software",
   "about": "自动化",

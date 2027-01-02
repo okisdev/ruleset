@@ -1,7 +1,9 @@
 {
-  "name": "Air Hong Kong",
-  "zh": "香港华民航空",
-  "zhHant": "香港華民航空",
+  "names": {
+    "en": "Air Hong Kong",
+    "zh-Hans": "香港华民航空",
+    "zh-Hant": "香港華民航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "香港的货运航空公司",

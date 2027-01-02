@@ -1,7 +1,9 @@
 {
-  "name": "Wacoal",
-  "zh": "华歌尔",
-  "zhHant": "華歌爾",
+  "names": {
+    "en": "Wacoal",
+    "zh-Hans": "华歌尔",
+    "zh-Hant": "華歌爾"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "内衣",

@@ -1,7 +1,9 @@
 {
-  "name": "Watsons",
-  "zh": "屈臣氏",
-  "zhHant": "屈臣氏",
+  "names": {
+    "en": "Watsons",
+    "zh-Hans": "屈臣氏",
+    "zh-Hant": "屈臣氏"
+  },
   "owner": "as-watson",
   "category": "shopping",
   "type": "health-beauty",

@@ -1,7 +1,9 @@
 {
-  "name": "Pull&Bear",
-  "zh": "普安倍尔",
-  "zhHant": "普安倍爾",
+  "names": {
+    "en": "Pull&Bear",
+    "zh-Hans": "普安倍尔",
+    "zh-Hant": "普安倍爾"
+  },
   "owner": "inditex",
   "category": "shopping",
   "type": "clothing",

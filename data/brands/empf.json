@@ -1,7 +1,9 @@
 {
-  "name": "eMPF",
-  "zh": "积金易",
-  "zhHant": "積金易",
+  "names": {
+    "en": "eMPF",
+    "zh-Hans": "积金易",
+    "zh-Hant": "積金易"
+  },
   "category": "finance",
   "type": "fund",
   "about": "香港的强积金平台",

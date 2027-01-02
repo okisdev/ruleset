@@ -1,7 +1,9 @@
 {
-  "name": "DigiKey",
-  "zh": "得捷电子",
-  "zhHant": "得捷電子",
+  "names": {
+    "en": "DigiKey",
+    "zh-Hans": "得捷电子",
+    "zh-Hant": "得捷電子"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电子元件",

@@ -1,7 +1,7 @@
 {
-  "name": "ServiceNow",
-  "zh": "ServiceNow",
-  "zhHant": "ServiceNow",
+  "names": {
+    "en": "ServiceNow"
+  },
   "category": "productivity",
   "type": "software",
   "about": "企业流程",

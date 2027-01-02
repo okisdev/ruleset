@@ -1,7 +1,9 @@
 {
-  "name": "HNA Telecom",
-  "zh": "海航通信",
-  "zhHant": "海航通信",
+  "names": {
+    "en": "HNA Telecom",
+    "zh-Hans": "海航通信",
+    "zh-Hant": "海航通信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的虚拟运营商",

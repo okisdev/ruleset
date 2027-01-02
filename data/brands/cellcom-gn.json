@@ -1,7 +1,9 @@
 {
-  "name": "Cellcom Guinea",
-  "zh": "Cellcom 几内亚",
-  "zhHant": "Cellcom 幾內亞",
+  "names": {
+    "en": "Cellcom Guinea",
+    "zh-Hans": "Cellcom 几内亚",
+    "zh-Hant": "Cellcom 幾內亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "几内亚的运营商",

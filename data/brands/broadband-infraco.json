@@ -1,7 +1,7 @@
 {
-  "name": "Broadband Infraco",
-  "zh": "Broadband Infraco",
-  "zhHant": "Broadband Infraco",
+  "names": {
+    "en": "Broadband Infraco"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

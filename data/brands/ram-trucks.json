@@ -1,7 +1,7 @@
 {
-  "name": "Ram",
-  "zh": "Ram",
-  "zhHant": "Ram",
+  "names": {
+    "en": "Ram"
+  },
   "owner": "stellantis",
   "category": "lifestyle",
   "type": "automaker",

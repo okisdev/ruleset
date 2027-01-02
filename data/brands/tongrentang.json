@@ -1,7 +1,9 @@
 {
-  "name": "Tong Ren Tang",
-  "zh": "同仁堂",
-  "zhHant": "同仁堂",
+  "names": {
+    "en": "Tong Ren Tang",
+    "zh-Hans": "同仁堂",
+    "zh-Hant": "同仁堂"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "中药",

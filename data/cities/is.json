@@ -1,14 +1,14 @@
 {
-  "akureyri": {"name":"Akureyri","zh":"阿克雷里","zhHant":"阿克雷里","subdivision":"6","position":[-18.1,65.6666],"timezone":"Atlantic/Reykjavik","population":17000,"wikidata":"Q29042"},
-  "borgarnes": {"name":"Borgarnes","zh":"博尔加内斯","zhHant":"博爾加內斯","subdivision":"3","position":[-21.8623,64.5695],"timezone":"Atlantic/Reykjavik","population":1800,"wikidata":"Q276537"},
-  "egilsstadir": {"name":"Egilsstaðir","zh":"埃伊尔斯塔济","zhHant":"埃伊爾斯塔濟","subdivision":"7","position":[-14.395,65.2674],"timezone":"Atlantic/Reykjavik","population":2300,"wikidata":"Q14453"},
-  "grimsey": {"name":"Grímsey","zh":"格里姆塞岛","zhHant":"格里姆塞島","subdivision":"6","position":[-18.005,66.5465],"timezone":"Atlantic/Reykjavik","wikidata":"Q213707"},
-  "hofn": {"name":"Höfn","zh":"赫本","zhHant":"赫本","subdivision":"7","position":[-15.2139,64.2723],"timezone":"Atlantic/Reykjavik","population":1700,"wikidata":"Q817118"},
-  "isafjordur": {"name":"Ísafjörður","zh":"伊萨菲厄泽","zhHant":"伊薩菲厄澤","subdivision":"4","position":[-23.15,66.0833],"timezone":"Atlantic/Reykjavik","population":2500,"wikidata":"Q106896"},
-  "keflavik": {"name":"Keflavík","zh":"凯夫拉维克","zhHant":"凱夫拉維克","subdivision":"2","position":[-22.5666,64.0166],"timezone":"Atlantic/Reykjavik","population":7900,"wikidata":"Q170693"},
-  "orshofn": {"name":"Þórshöfn","zh":"索尔斯港","zhHant":"索爾斯港","position":[-15.3333,66.2],"timezone":"Atlantic/Reykjavik","wikidata":"Q923224"},
-  "reykjavik": {"name":"Reykjavík","zh":"雷克雅未克","zhHant":"雷克雅未克","subdivision":"0","position":[-21.95,64.15],"timezone":"Atlantic/Reykjavik","population":170000,"wikidata":"Q1764"},
-  "saudarkrokur": {"name":"Sauðárkrókur","zh":"瑟伊藻克罗屈尔","zhHant":"瑟伊藻克羅屈爾","subdivision":"5","position":[-19.639,65.7464],"timezone":"Atlantic/Reykjavik","population":2700,"wikidata":"Q831718"},
-  "selfoss": {"name":"Selfoss","zh":"塞尔福斯","zhHant":"塞爾福斯","subdivision":"8","position":[-20.9969,63.9334],"timezone":"Atlantic/Reykjavik","population":6300,"wikidata":"Q192898"},
-  "vopnafjordur": {"name":"Vopnafjörður","zh":"沃普纳菲厄泽","zhHant":"沃普納菲厄澤","subdivision":"7","position":[-14.85,65.75],"timezone":"Atlantic/Reykjavik","wikidata":"Q925686"}
+  "akureyri": {"names":{"en":"Akureyri","zh-Hans":"阿克雷里","zh-Hant":"阿克雷里"},"subdivision":"6","position":[-18.1,65.6666],"timezone":"Atlantic/Reykjavik","population":17000,"wikidata":"Q29042"},
+  "borgarnes": {"names":{"en":"Borgarnes","zh-Hans":"博尔加内斯","zh-Hant":"博爾加內斯"},"subdivision":"3","position":[-21.8623,64.5695],"timezone":"Atlantic/Reykjavik","population":1800,"wikidata":"Q276537"},
+  "egilsstadir": {"names":{"en":"Egilsstaðir","zh-Hans":"埃伊尔斯塔济","zh-Hant":"埃伊爾斯塔濟"},"subdivision":"7","position":[-14.395,65.2674],"timezone":"Atlantic/Reykjavik","population":2300,"wikidata":"Q14453"},
+  "grimsey": {"names":{"en":"Grímsey","zh-Hans":"格里姆塞岛","zh-Hant":"格里姆塞島"},"subdivision":"6","position":[-18.005,66.5465],"timezone":"Atlantic/Reykjavik","wikidata":"Q213707"},
+  "hofn": {"names":{"en":"Höfn","zh-Hans":"赫本","zh-Hant":"赫本"},"subdivision":"7","position":[-15.2139,64.2723],"timezone":"Atlantic/Reykjavik","population":1700,"wikidata":"Q817118"},
+  "isafjordur": {"names":{"en":"Ísafjörður","zh-Hans":"伊萨菲厄泽","zh-Hant":"伊薩菲厄澤"},"subdivision":"4","position":[-23.15,66.0833],"timezone":"Atlantic/Reykjavik","population":2500,"wikidata":"Q106896"},
+  "keflavik": {"names":{"en":"Keflavík","zh-Hans":"凯夫拉维克","zh-Hant":"凱夫拉維克"},"subdivision":"2","position":[-22.5666,64.0166],"timezone":"Atlantic/Reykjavik","population":7900,"wikidata":"Q170693"},
+  "orshofn": {"names":{"en":"Þórshöfn","zh-Hans":"索尔斯港","zh-Hant":"索爾斯港"},"position":[-15.3333,66.2],"timezone":"Atlantic/Reykjavik","wikidata":"Q923224"},
+  "reykjavik": {"names":{"en":"Reykjavík","zh-Hans":"雷克雅未克","zh-Hant":"雷克雅未克"},"subdivision":"0","position":[-21.95,64.15],"timezone":"Atlantic/Reykjavik","population":170000,"wikidata":"Q1764"},
+  "saudarkrokur": {"names":{"en":"Sauðárkrókur","zh-Hans":"瑟伊藻克罗屈尔","zh-Hant":"瑟伊藻克羅屈爾"},"subdivision":"5","position":[-19.639,65.7464],"timezone":"Atlantic/Reykjavik","population":2700,"wikidata":"Q831718"},
+  "selfoss": {"names":{"en":"Selfoss","zh-Hans":"塞尔福斯","zh-Hant":"塞爾福斯"},"subdivision":"8","position":[-20.9969,63.9334],"timezone":"Atlantic/Reykjavik","population":6300,"wikidata":"Q192898"},
+  "vopnafjordur": {"names":{"en":"Vopnafjörður","zh-Hans":"沃普纳菲厄泽","zh-Hant":"沃普納菲厄澤"},"subdivision":"7","position":[-14.85,65.75],"timezone":"Atlantic/Reykjavik","wikidata":"Q925686"}
 }

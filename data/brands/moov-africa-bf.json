@@ -1,7 +1,9 @@
 {
-  "name": "Moov Africa Burkina Faso",
-  "zh": "Moov Africa 布基纳法索",
-  "zhHant": "Moov Africa 布基納法索",
+  "names": {
+    "en": "Moov Africa Burkina Faso",
+    "zh-Hans": "Moov Africa 布基纳法索",
+    "zh-Hant": "Moov Africa 布基納法索"
+  },
   "owner": "maroc-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

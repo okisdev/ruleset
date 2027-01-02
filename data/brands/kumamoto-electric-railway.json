@@ -1,7 +1,9 @@
 {
-  "name": "Kumamoto Electric Railway",
-  "zh": "熊本电气铁道",
-  "zhHant": "熊本電氣鐵道",
+  "names": {
+    "en": "Kumamoto Electric Railway",
+    "zh-Hans": "熊本电气铁道",
+    "zh-Hant": "熊本電氣鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

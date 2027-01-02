@@ -1,7 +1,9 @@
 {
-  "name": "New World Hotels",
-  "zh": "新世界酒店",
-  "zhHant": "新世界酒店",
+  "names": {
+    "en": "New World Hotels",
+    "zh-Hans": "新世界酒店",
+    "zh-Hant": "新世界酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "酒店",

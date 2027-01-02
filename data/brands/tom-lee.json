@@ -1,7 +1,9 @@
 {
-  "name": "Tom Lee Music",
-  "zh": "通利琴行",
-  "zhHant": "通利琴行",
+  "names": {
+    "en": "Tom Lee Music",
+    "zh-Hans": "通利琴行",
+    "zh-Hant": "通利琴行"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "香港的琴行",

@@ -81,7 +81,7 @@ export function storesOf(
   crawls: Map<string, Feature[]>,
   fits: ReturnType<typeof placeChecker>,
 ) {
-  const places = new Map<string, Store[]>();
+  const places = new Map<string, StoreLine['stores']>();
   const ids = new Set<string>();
   const spots = new Map<string, Store['position'][]>();
   let left = 0;

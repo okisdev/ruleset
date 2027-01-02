@@ -1,6 +1,6 @@
 {
-  "01jswq303": {"name":"Spartan Health Sciences University","aliases":["SHSU"],"place":"Vieux Fort","position":[-60.9716,13.7484],"domains":["spartanmed.org"],"url":"https://www.spartanmed.org/","established":1980,"links":6},
-  "026f02s60": {"name":"Sir Arthur Lewis Community College","aliases":["SALCC"],"place":"Castries","position":[-60.9949,13.9978],"domains":["salcc.edu.lc"],"url":"https://www.salcc.edu.lc/","established":1985,"links":3},
-  "02ad2pb06": {"name":"International American University","aliases":["IAU","IAUCOM"],"place":"Vieux Fort","position":[-60.9506,13.7306],"domains":["iau.edu.lc"],"url":"https://iau.edu.lc/","established":2003,"links":1},
-  "04qc5fv62": {"name":"American International Medical University","aliases":["AIMU"],"place":"Gros Islet","position":[-60.9397,14.0775],"domains":["aimu.us"],"url":"https://www.aimu.us/","established":1997,"links":1}
+  "01jswq303": {"names":{"en":"Spartan Health Sciences University"},"aliases":["SHSU"],"place":"Vieux Fort","position":[-60.9716,13.7484],"domains":["spartanmed.org"],"url":"https://www.spartanmed.org/","established":1980,"links":6},
+  "026f02s60": {"names":{"en":"Sir Arthur Lewis Community College"},"aliases":["SALCC"],"place":"Castries","position":[-60.9949,13.9978],"domains":["salcc.edu.lc"],"url":"https://www.salcc.edu.lc/","established":1985,"links":3},
+  "02ad2pb06": {"names":{"en":"International American University"},"aliases":["IAU","IAUCOM"],"place":"Vieux Fort","position":[-60.9506,13.7306],"domains":["iau.edu.lc"],"url":"https://iau.edu.lc/","established":2003,"links":1},
+  "04qc5fv62": {"names":{"en":"American International Medical University"},"aliases":["AIMU"],"place":"Gros Islet","position":[-60.9397,14.0775],"domains":["aimu.us"],"url":"https://www.aimu.us/","established":1997,"links":1}
 }

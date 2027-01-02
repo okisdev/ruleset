@@ -1,7 +1,9 @@
 {
-  "name": "Tory Burch",
-  "zh": "汤丽柏琦",
-  "zhHant": "湯麗柏琦",
+  "names": {
+    "en": "Tory Burch",
+    "zh-Hans": "汤丽柏琦",
+    "zh-Hant": "湯麗柏琦"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "箱包",

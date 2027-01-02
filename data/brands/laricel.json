@@ -1,7 +1,7 @@
 {
-  "name": "LariCel",
-  "zh": "LariCel",
-  "zhHant": "LariCel",
+  "names": {
+    "en": "LariCel"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

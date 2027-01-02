@@ -1,7 +1,9 @@
 {
-  "name": "Telenor Denmark",
-  "zh": "Telenor 丹麦",
-  "zhHant": "Telenor 丹麥",
+  "names": {
+    "en": "Telenor Denmark",
+    "zh-Hans": "Telenor 丹麦",
+    "zh-Hant": "Telenor 丹麥"
+  },
   "owner": "telenor-group",
   "category": "lifestyle",
   "type": "telecom",

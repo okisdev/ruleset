@@ -1,7 +1,9 @@
 {
-  "name": "InCity",
-  "zh": "印象城",
-  "zhHant": "印象城",
+  "names": {
+    "en": "InCity",
+    "zh-Hans": "印象城",
+    "zh-Hant": "印象城"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "商场",

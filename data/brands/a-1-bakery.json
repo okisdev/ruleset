@@ -1,7 +1,7 @@
 {
-  "name": "A-1 Bakery",
-  "zh": "A-1 Bakery",
-  "zhHant": "A-1 Bakery",
+  "names": {
+    "en": "A-1 Bakery"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "香港的面包",

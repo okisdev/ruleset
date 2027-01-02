@@ -1,7 +1,7 @@
 {
-  "name": "Windscribe",
-  "zh": "Windscribe",
-  "zhHant": "Windscribe",
+  "names": {
+    "en": "Windscribe"
+  },
   "category": "productivity",
   "type": "software",
   "about": "网络加密",

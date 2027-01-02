@@ -1,24 +1,24 @@
 {
   "places": [
-    {"name":"Niamey"},
-    {"name":"Maradi"},
-    {"name":"Agadez"},
-    {"name":"Arlit"},
-    {"name":"Zinder"},
-    {"name":"Diffa"},
-    {"name":"Tahoua"},
-    {"name":"Konni"},
-    {"name":"Dosso"},
-    {"name":"Gaya"},
-    {"name":"Tillabéry"},
-    {"name":"Filingué"},
-    {"name":"Say"}
+    {"names":{"en":"Niamey"}},
+    {"names":{"en":"Maradi"}},
+    {"names":{"en":"Agadez"}},
+    {"names":{"en":"Arlit"}},
+    {"names":{"en":"Zinder"}},
+    {"names":{"en":"Diffa"}},
+    {"names":{"en":"Tahoua"}},
+    {"names":{"en":"Konni"}},
+    {"names":{"en":"Dosso"}},
+    {"names":{"en":"Gaya"}},
+    {"names":{"en":"Tillabéry"}},
+    {"names":{"en":"Filingué"}},
+    {"names":{"en":"Say"}}
   ],
   "carriers": [
-    {"name":"Orange"},
-    {"name":"Moov"},
-    {"name":"Airtel"},
-    {"name":"Niger Telecoms"}
+    {"names":{"en":"Orange"}},
+    {"names":{"en":"Moov"}},
+    {"names":{"en":"Airtel"}},
+    {"names":{"en":"Niger Telecoms"}}
   ],
   "prefixes": {
     "227202": [0,null],

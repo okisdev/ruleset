@@ -1,7 +1,7 @@
 {
-  "name": "RGTN",
-  "zh": "RGTN",
-  "zhHant": "RGTN",
+  "names": {
+    "en": "RGTN"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "荷兰的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "HIS Mobile",
-  "zh": "HIS Mobile",
-  "zhHant": "HIS Mobile",
+  "names": {
+    "en": "HIS Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

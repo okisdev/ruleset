@@ -1,7 +1,7 @@
 {
-  "name": "Orangetheory",
-  "zh": "Orangetheory",
-  "zhHant": "Orangetheory",
+  "names": {
+    "en": "Orangetheory"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "美国的团课",

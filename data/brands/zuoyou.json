@@ -1,7 +1,9 @@
 {
-  "name": "Zuoyou Sofa",
-  "zh": "左右沙发",
-  "zhHant": "左右沙發",
+  "names": {
+    "en": "Zuoyou Sofa",
+    "zh-Hans": "左右沙发",
+    "zh-Hant": "左右沙發"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "沙发",

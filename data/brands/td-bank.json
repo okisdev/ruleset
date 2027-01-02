@@ -1,7 +1,9 @@
 {
-  "name": "TD Bank",
-  "zh": "道明银行",
-  "zhHant": "道明銀行",
+  "names": {
+    "en": "TD Bank",
+    "zh-Hans": "道明银行",
+    "zh-Hant": "道明銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "北美的银行",

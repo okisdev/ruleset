@@ -1,7 +1,9 @@
 {
-  "name": "Shenzhen Duty Free",
-  "zh": "深圳免税",
-  "zhHant": "深圳免稅",
+  "names": {
+    "en": "Shenzhen Duty Free",
+    "zh-Hans": "深圳免税",
+    "zh-Hant": "深圳免稅"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "深圳的口岸免税店",

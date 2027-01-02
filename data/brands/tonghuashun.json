@@ -1,7 +1,9 @@
 {
-  "name": "Hithink RoyalFlush",
-  "zh": "同花顺",
-  "zhHant": "同花順",
+  "names": {
+    "en": "Hithink RoyalFlush",
+    "zh-Hans": "同花顺",
+    "zh-Hant": "同花順"
+  },
   "category": "finance",
   "type": "broker",
   "about": "行情软件",

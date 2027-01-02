@@ -1,7 +1,9 @@
 {
-  "name": "teamLab",
-  "zh": "teamLab 无界美术馆",
-  "zhHant": "teamLab 無界美術館",
+  "names": {
+    "en": "teamLab",
+    "zh-Hans": "teamLab 无界美术馆",
+    "zh-Hant": "teamLab 無界美術館"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "数字艺术",

@@ -1,7 +1,9 @@
 {
-  "name": "Juewei Duck Neck",
-  "zh": "绝味鸭脖",
-  "zhHant": "絕味鴨脖",
+  "names": {
+    "en": "Juewei Duck Neck",
+    "zh-Hans": "绝味鸭脖",
+    "zh-Hant": "絕味鴨脖"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "卤味",

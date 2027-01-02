@@ -1,7 +1,7 @@
 {
-  "name": "Shree Airlines",
-  "zh": "Shree Airlines",
-  "zhHant": "Shree Airlines",
+  "names": {
+    "en": "Shree Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "尼泊尔的航空公司",

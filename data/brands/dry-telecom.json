@@ -1,7 +1,7 @@
 {
-  "name": "Dry Telecom",
-  "zh": "Dry Telecom",
-  "zhHant": "Dry Telecom",
+  "names": {
+    "en": "Dry Telecom"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

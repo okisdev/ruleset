@@ -1,7 +1,7 @@
 {
-  "name": "Etherscan",
-  "zh": "Etherscan",
-  "zhHant": "Etherscan",
+  "names": {
+    "en": "Etherscan"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "区块浏览器",

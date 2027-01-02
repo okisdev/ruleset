@@ -1,7 +1,9 @@
 {
-  "name": "Zhongshuge",
-  "zh": "钟书阁",
-  "zhHant": "鍾書閣",
+  "names": {
+    "en": "Zhongshuge",
+    "zh-Hans": "钟书阁",
+    "zh-Hant": "鍾書閣"
+  },
   "category": "shopping",
   "type": "books",
   "about": "书店",

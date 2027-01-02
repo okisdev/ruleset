@@ -1,7 +1,9 @@
 {
-  "name": "CanalBox Gabon",
-  "zh": "CanalBox 加蓬",
-  "zhHant": "CanalBox 加蓬",
+  "names": {
+    "en": "CanalBox Gabon",
+    "zh-Hans": "CanalBox 加蓬",
+    "zh-Hant": "CanalBox 加蓬"
+  },
   "owner": "canal-plus",
   "category": "lifestyle",
   "type": "telecom",

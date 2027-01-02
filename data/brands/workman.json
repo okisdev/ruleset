@@ -1,7 +1,9 @@
 {
-  "name": "Workman",
-  "zh": "沃客曼",
-  "zhHant": "沃客曼",
+  "names": {
+    "en": "Workman",
+    "zh-Hans": "沃客曼",
+    "zh-Hant": "沃客曼"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "日本的工装",

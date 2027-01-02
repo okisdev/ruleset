@@ -1,7 +1,9 @@
 {
-  "name": "oxio Canada",
-  "zh": "oxio 加拿大",
-  "zhHant": "oxio 加拿大",
+  "names": {
+    "en": "oxio Canada",
+    "zh-Hans": "oxio 加拿大",
+    "zh-Hant": "oxio 加拿大"
+  },
   "owner": "cogeco",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Telair",
-  "zh": "Telair",
-  "zhHant": "Telair",
+  "names": {
+    "en": "Telair"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的宽带",

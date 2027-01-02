@@ -1,7 +1,9 @@
 {
-  "name": "Expresso Senegal",
-  "zh": "Expresso 塞内加尔",
-  "zhHant": "Expresso 塞內加爾",
+  "names": {
+    "en": "Expresso Senegal",
+    "zh-Hans": "Expresso 塞内加尔",
+    "zh-Hant": "Expresso 塞內加爾"
+  },
   "owner": "sudatel",
   "category": "lifestyle",
   "type": "telecom",

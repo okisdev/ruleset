@@ -1,7 +1,9 @@
 {
-  "name": "Marmot",
-  "zh": "土拨鼠",
-  "zhHant": "土撥鼠",
+  "names": {
+    "en": "Marmot",
+    "zh-Hans": "土拨鼠",
+    "zh-Hant": "土撥鼠"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "户外服装",

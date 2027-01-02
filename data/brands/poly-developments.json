@@ -1,7 +1,9 @@
 {
-  "name": "Poly Developments",
-  "zh": "保利发展",
-  "zhHant": "保利發展",
+  "names": {
+    "en": "Poly Developments",
+    "zh-Hans": "保利发展",
+    "zh-Hant": "保利發展"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "开发商",

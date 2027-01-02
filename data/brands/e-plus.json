@@ -1,7 +1,7 @@
 {
-  "name": "eplus",
-  "zh": "eplus",
-  "zhHant": "eplus",
+  "names": {
+    "en": "eplus"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "日本的演出票",

@@ -1,7 +1,9 @@
 {
-  "name": "Maoyan",
-  "zh": "猫眼",
-  "zhHant": "貓眼",
+  "names": {
+    "en": "Maoyan",
+    "zh-Hans": "猫眼",
+    "zh-Hant": "貓眼"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "电影和演出票",

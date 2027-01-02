@@ -1,7 +1,9 @@
 {
-  "name": "Lynk & Co",
-  "zh": "领克",
-  "zhHant": "領克",
+  "names": {
+    "en": "Lynk & Co",
+    "zh-Hans": "领克",
+    "zh-Hant": "領克"
+  },
   "owner": "geely",
   "category": "lifestyle",
   "type": "automaker",

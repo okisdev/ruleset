@@ -1,7 +1,7 @@
 {
-  "name": "Depop",
-  "zh": "Depop",
-  "zhHant": "Depop",
+  "names": {
+    "en": "Depop"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "二手服装",

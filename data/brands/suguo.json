@@ -1,7 +1,9 @@
 {
-  "name": "Suguo",
-  "zh": "苏果超市",
-  "zhHant": "蘇果超市",
+  "names": {
+    "en": "Suguo",
+    "zh-Hans": "苏果超市",
+    "zh-Hant": "蘇果超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "江苏的超市",

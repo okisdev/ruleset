@@ -1,7 +1,7 @@
 {
-  "name": "Hispasat",
-  "zh": "Hispasat",
-  "zhHant": "Hispasat",
+  "names": {
+    "en": "Hispasat"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的卫星通信",

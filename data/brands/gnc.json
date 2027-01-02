@@ -1,7 +1,9 @@
 {
-  "name": "GNC",
-  "zh": "健安喜",
-  "zhHant": "健安喜",
+  "names": {
+    "en": "GNC",
+    "zh-Hans": "健安喜",
+    "zh-Hant": "健安喜"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "保健品",

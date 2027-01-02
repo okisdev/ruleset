@@ -1,7 +1,7 @@
 {
-  "name": "H.I.S.",
-  "zh": "H.I.S.",
-  "zhHant": "H.I.S.",
+  "names": {
+    "en": "H.I.S."
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "日本的旅行社",

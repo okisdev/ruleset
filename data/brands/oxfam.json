@@ -1,7 +1,9 @@
 {
-  "name": "Oxfam",
-  "zh": "乐施会",
-  "zhHant": "樂施會",
+  "names": {
+    "en": "Oxfam",
+    "zh-Hans": "乐施会",
+    "zh-Hant": "樂施會"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "扶贫",

@@ -1,7 +1,9 @@
 {
-  "name": "Instinct",
-  "zh": "百利",
-  "zhHant": "百利",
+  "names": {
+    "en": "Instinct",
+    "zh-Hans": "百利",
+    "zh-Hant": "百利"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "宠物粮",

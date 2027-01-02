@@ -1,7 +1,9 @@
 {
-  "name": "Steinway & Sons",
-  "zh": "施坦威",
-  "zhHant": "施坦威",
+  "names": {
+    "en": "Steinway & Sons",
+    "zh-Hans": "施坦威",
+    "zh-Hant": "施坦威"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "钢琴",

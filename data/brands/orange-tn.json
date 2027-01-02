@@ -1,7 +1,9 @@
 {
-  "name": "Orange Tunisia",
-  "zh": "Orange 突尼斯",
-  "zhHant": "Orange 突尼西亞",
+  "names": {
+    "en": "Orange Tunisia",
+    "zh-Hans": "Orange 突尼斯",
+    "zh-Hant": "Orange 突尼西亞"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Mexicana",
-  "zh": "Mexicana",
-  "zhHant": "Mexicana",
+  "names": {
+    "en": "Mexicana"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "墨西哥的航空公司",

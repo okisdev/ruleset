@@ -1,7 +1,9 @@
 {
-  "name": "BCG",
-  "zh": "波士顿咨询",
-  "zhHant": "波士頓諮詢",
+  "names": {
+    "en": "BCG",
+    "zh-Hans": "波士顿咨询",
+    "zh-Hant": "波士頓諮詢"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "咨询",

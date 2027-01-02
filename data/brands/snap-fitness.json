@@ -1,7 +1,7 @@
 {
-  "name": "Snap Fitness",
-  "zh": "Snap Fitness",
-  "zhHant": "Snap Fitness",
+  "names": {
+    "en": "Snap Fitness"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "健身房",

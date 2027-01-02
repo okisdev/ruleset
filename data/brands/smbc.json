@@ -1,7 +1,9 @@
 {
-  "name": "SMBC",
-  "zh": "三井住友银行",
-  "zhHant": "三井住友銀行",
+  "names": {
+    "en": "SMBC",
+    "zh-Hans": "三井住友银行",
+    "zh-Hant": "三井住友銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "日本的银行",

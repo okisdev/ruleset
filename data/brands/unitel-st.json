@@ -1,7 +1,7 @@
 {
-  "name": "Unitel STP",
-  "zh": "Unitel STP",
-  "zhHant": "Unitel STP",
+  "names": {
+    "en": "Unitel STP"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "圣多美和普林西比的运营商",

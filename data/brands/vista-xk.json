@@ -1,7 +1,9 @@
 {
-  "name": "Vista Kosovo",
-  "zh": "Vista 科索沃",
-  "zhHant": "Vista 科索沃",
+  "names": {
+    "en": "Vista Kosovo",
+    "zh-Hans": "Vista 科索沃",
+    "zh-Hant": "Vista 科索沃"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "科索沃的宽带",

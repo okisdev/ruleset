@@ -1,7 +1,7 @@
 {
-  "name": "C3 Pure Fibre",
-  "zh": "C3 Pure Fibre",
-  "zhHant": "C3 Pure Fibre",
+  "names": {
+    "en": "C3 Pure Fibre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "开曼群岛的宽带",

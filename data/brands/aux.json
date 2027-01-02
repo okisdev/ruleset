@@ -1,7 +1,9 @@
 {
-  "name": "AUX",
-  "zh": "奥克斯",
-  "zhHant": "奧克斯",
+  "names": {
+    "en": "AUX",
+    "zh-Hans": "奥克斯",
+    "zh-Hant": "奧克斯"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "空调",

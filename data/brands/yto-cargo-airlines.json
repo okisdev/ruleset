@@ -1,7 +1,9 @@
 {
-  "name": "YTO Cargo Airlines",
-  "zh": "圆通航空",
-  "zhHant": "圓通航空",
+  "names": {
+    "en": "YTO Cargo Airlines",
+    "zh-Hans": "圆通航空",
+    "zh-Hant": "圓通航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的货运航空公司"

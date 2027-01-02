@@ -1,7 +1,9 @@
 {
-  "name": "Electrolux",
-  "zh": "伊莱克斯",
-  "zhHant": "伊萊克斯",
+  "names": {
+    "en": "Electrolux",
+    "zh-Hans": "伊莱克斯",
+    "zh-Hant": "伊萊克斯"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "瑞典的家电",

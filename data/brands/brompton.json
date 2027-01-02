@@ -1,7 +1,9 @@
 {
-  "name": "Brompton",
-  "zh": "小布",
-  "zhHant": "小布",
+  "names": {
+    "en": "Brompton",
+    "zh-Hans": "小布",
+    "zh-Hant": "小布"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "折叠车",

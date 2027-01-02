@@ -1,7 +1,7 @@
 {
-  "amsterdam-airport": {"iata":"AMS","icao":"EHAM","type":"hub","name":"Amsterdam Airport","zh":"阿姆斯特丹史基浦机场","zhHant":"阿姆斯特丹史基浦機場","city":"nl-amsterdam","timezone":"Europe/Amsterdam","position":[4.7639,52.3086]},
-  "eindhoven-airport": {"iata":"EIN","icao":"EHEH","type":"large","name":"Eindhoven Airport","zh":"埃因霍温机场","zhHant":"燕豪芬機場","city":"nl-eindhoven","timezone":"Europe/Amsterdam","position":[5.3745,51.4501]},
-  "groningen-airport": {"iata":"GRQ","icao":"EHGG","type":"large","name":"Groningen Airport","zh":"格罗宁根机场","zhHant":"格羅寧根機場","city":"nl-groningen","timezone":"Europe/Amsterdam","position":[6.5777,53.1191]},
-  "maastricht-aachen-airport": {"iata":"MST","icao":"EHBK","type":"large","name":"Maastricht Aachen Airport","zh":"马斯特里赫特机场","zhHant":"馬斯特里赫特/亞琛機場","city":"nl-maastricht","timezone":"Europe/Amsterdam","position":[5.7694,50.9111]},
-  "rotterdam-the-hague-airport": {"iata":"RTM","icao":"EHRD","type":"large","name":"Rotterdam The Hague Airport","zh":"鹿特丹海牙机场","zhHant":"鹿特丹海牙機場","city":"nl-rotterdam","timezone":"Europe/Amsterdam","position":[4.4372,51.9569]}
+  "amsterdam-airport": {"iata":"AMS","icao":"EHAM","type":"hub","names":{"en":"Amsterdam Airport","zh-Hans":"阿姆斯特丹史基浦机场","zh-Hant":"阿姆斯特丹史基浦機場"},"city":"nl-amsterdam","timezone":"Europe/Amsterdam","position":[4.7639,52.3086]},
+  "eindhoven-airport": {"iata":"EIN","icao":"EHEH","type":"large","names":{"en":"Eindhoven Airport","zh-Hans":"埃因霍温机场","zh-Hant":"燕豪芬機場"},"city":"nl-eindhoven","timezone":"Europe/Amsterdam","position":[5.3745,51.4501]},
+  "groningen-airport": {"iata":"GRQ","icao":"EHGG","type":"large","names":{"en":"Groningen Airport","zh-Hans":"格罗宁根机场","zh-Hant":"格羅寧根機場"},"city":"nl-groningen","timezone":"Europe/Amsterdam","position":[6.5777,53.1191]},
+  "maastricht-aachen-airport": {"iata":"MST","icao":"EHBK","type":"large","names":{"en":"Maastricht Aachen Airport","zh-Hans":"马斯特里赫特机场","zh-Hant":"馬斯特里赫特/亞琛機場"},"city":"nl-maastricht","timezone":"Europe/Amsterdam","position":[5.7694,50.9111]},
+  "rotterdam-the-hague-airport": {"iata":"RTM","icao":"EHRD","type":"large","names":{"en":"Rotterdam The Hague Airport","zh-Hans":"鹿特丹海牙机场","zh-Hant":"鹿特丹海牙機場"},"city":"nl-rotterdam","timezone":"Europe/Amsterdam","position":[4.4372,51.9569]}
 }

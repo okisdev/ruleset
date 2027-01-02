@@ -1,7 +1,9 @@
 {
-  "name": "Wanshifu",
-  "zh": "万师傅",
-  "zhHant": "萬師傅",
+  "names": {
+    "en": "Wanshifu",
+    "zh-Hans": "万师傅",
+    "zh-Hant": "萬師傅"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "安装维修",

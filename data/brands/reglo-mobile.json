@@ -1,7 +1,7 @@
 {
-  "name": "Réglo Mobile",
-  "zh": "Réglo Mobile",
-  "zhHant": "Réglo Mobile",
+  "names": {
+    "en": "Réglo Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "法国的虚拟运营商",

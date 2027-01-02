@@ -1,7 +1,9 @@
 {
-  "name": "Guangzhou Rural Commercial Bank",
-  "zh": "广州农商银行",
-  "zhHant": "廣州農商銀行",
+  "names": {
+    "en": "Guangzhou Rural Commercial Bank",
+    "zh-Hans": "广州农商银行",
+    "zh-Hant": "廣州農商銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

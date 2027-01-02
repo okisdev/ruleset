@@ -1,7 +1,9 @@
 {
-  "name": "Volcano Engine",
-  "zh": "火山引擎",
-  "zhHant": "火山引擎",
+  "names": {
+    "en": "Volcano Engine",
+    "zh-Hans": "火山引擎",
+    "zh-Hant": "火山引擎"
+  },
   "owner": "bytedance",
   "category": "cloud",
   "type": "software",

@@ -1,7 +1,7 @@
 {
-  "name": "Kenmore Air",
-  "zh": "Kenmore Air",
-  "zhHant": "Kenmore Air",
+  "names": {
+    "en": "Kenmore Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

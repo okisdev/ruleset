@@ -1,7 +1,7 @@
 {
-  "name": "AngelList",
-  "zh": "AngelList",
-  "zhHant": "AngelList",
+  "names": {
+    "en": "AngelList"
+  },
   "category": "finance",
   "type": "fund",
   "about": "创业投资",

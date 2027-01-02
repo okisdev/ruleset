@@ -1,7 +1,7 @@
 {
-  "name": "EriTel",
-  "zh": "EriTel",
-  "zhHant": "EriTel",
+  "names": {
+    "en": "EriTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "厄立特里亚的运营商",

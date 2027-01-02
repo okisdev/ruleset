@@ -1,7 +1,9 @@
 {
-  "name": "ASICS",
-  "zh": "亚瑟士",
-  "zhHant": "亞瑟士",
+  "names": {
+    "en": "ASICS",
+    "zh-Hans": "亚瑟士",
+    "zh-Hant": "亞瑟士"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋",

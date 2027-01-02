@@ -1,7 +1,7 @@
 {
-  "name": "NBN",
-  "zh": "NBN",
-  "zhHant": "NBN",
+  "names": {
+    "en": "NBN"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的卫星宽带",

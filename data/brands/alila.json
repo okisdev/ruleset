@@ -1,7 +1,9 @@
 {
-  "name": "Alila",
-  "zh": "阿丽拉酒店",
-  "zhHant": "阿麗拉酒店",
+  "names": {
+    "en": "Alila",
+    "zh-Hans": "阿丽拉酒店",
+    "zh-Hant": "阿麗拉酒店"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "Renaissance Hotels",
-  "zh": "万丽酒店",
-  "zhHant": "萬麗酒店",
+  "names": {
+    "en": "Renaissance Hotels",
+    "zh-Hans": "万丽酒店",
+    "zh-Hant": "萬麗酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

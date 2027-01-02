@@ -1,7 +1,9 @@
 {
-  "name": "Pegasus Airlines",
-  "zh": "飞马航空",
-  "zhHant": "飛馬航空",
+  "names": {
+    "en": "Pegasus Airlines",
+    "zh-Hans": "飞马航空",
+    "zh-Hant": "飛馬航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "土耳其的航空公司",

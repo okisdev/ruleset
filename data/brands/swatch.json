@@ -1,7 +1,9 @@
 {
-  "name": "Swatch",
-  "zh": "斯沃琪",
-  "zhHant": "斯沃琪",
+  "names": {
+    "en": "Swatch",
+    "zh-Hans": "斯沃琪",
+    "zh-Hant": "斯沃琪"
+  },
   "owner": "swatch-group",
   "category": "shopping",
   "type": "jewelry",

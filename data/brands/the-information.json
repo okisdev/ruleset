@@ -1,7 +1,7 @@
 {
-  "name": "The Information",
-  "zh": "The Information",
-  "zhHant": "The Information",
+  "names": {
+    "en": "The Information"
+  },
   "category": "news",
   "type": "news",
   "about": "科技新闻",

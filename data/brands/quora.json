@@ -1,7 +1,7 @@
 {
-  "name": "Quora",
-  "zh": "Quora",
-  "zhHant": "Quora",
+  "names": {
+    "en": "Quora"
+  },
   "category": "social",
   "type": "social",
   "about": "问答社区",

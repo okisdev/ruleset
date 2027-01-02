@@ -1,7 +1,9 @@
 {
-  "name": "NetEase Cloud Music",
-  "zh": "网易云音乐",
-  "zhHant": "網易雲音樂",
+  "names": {
+    "en": "NetEase Cloud Music",
+    "zh-Hans": "网易云音乐",
+    "zh-Hant": "網易雲音樂"
+  },
   "owner": "netease",
   "category": "music",
   "type": "streaming",

@@ -1,7 +1,7 @@
 {
-  "name": "Convex",
-  "zh": "Convex",
-  "zhHant": "Convex",
+  "names": {
+    "en": "Convex"
+  },
   "category": "developer",
   "type": "software",
   "about": "后端平台",

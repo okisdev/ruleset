@@ -1,7 +1,9 @@
 {
-  "name": "Givenchy",
-  "zh": "纪梵希",
-  "zhHant": "紀梵希",
+  "names": {
+    "en": "Givenchy",
+    "zh-Hans": "纪梵希",
+    "zh-Hant": "紀梵希"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

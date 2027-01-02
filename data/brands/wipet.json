@@ -1,7 +1,7 @@
 {
-  "name": "Wipet",
-  "zh": "Wipet",
-  "zhHant": "Wipet",
+  "names": {
+    "en": "Wipet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴拿马的宽带",

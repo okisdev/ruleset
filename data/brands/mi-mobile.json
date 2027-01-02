@@ -1,7 +1,9 @@
 {
-  "name": "Xiaomi Mobile",
-  "zh": "小米移动",
-  "zhHant": "小米移動",
+  "names": {
+    "en": "Xiaomi Mobile",
+    "zh-Hans": "小米移动",
+    "zh-Hant": "小米移動"
+  },
   "owner": "xiaomi",
   "category": "lifestyle",
   "type": "telecom",

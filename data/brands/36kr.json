@@ -1,7 +1,9 @@
 {
-  "name": "36Kr",
-  "zh": "36 氪",
-  "zhHant": "36 氪",
+  "names": {
+    "en": "36Kr",
+    "zh-Hans": "36 氪",
+    "zh-Hant": "36 氪"
+  },
   "category": "news",
   "type": "news",
   "about": "科技新闻",

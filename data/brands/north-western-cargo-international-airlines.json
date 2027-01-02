@@ -1,7 +1,9 @@
 {
-  "name": "North-Western Cargo International Airlines",
-  "zh": "西北国际货运航空",
-  "zhHant": "西北國際貨運航空",
+  "names": {
+    "en": "North-Western Cargo International Airlines",
+    "zh-Hans": "西北国际货运航空",
+    "zh-Hant": "西北國際貨運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的货运航空公司",

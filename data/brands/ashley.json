@@ -1,7 +1,9 @@
 {
-  "name": "Ashley Furniture",
-  "zh": "爱室丽",
-  "zhHant": "愛室麗",
+  "names": {
+    "en": "Ashley Furniture",
+    "zh-Hans": "爱室丽",
+    "zh-Hant": "愛室麗"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "美国的家具",

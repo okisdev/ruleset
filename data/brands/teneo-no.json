@@ -1,7 +1,7 @@
 {
-  "name": "Teneo",
-  "zh": "Teneo",
-  "zhHant": "Teneo",
+  "names": {
+    "en": "Teneo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "挪威的宽带",

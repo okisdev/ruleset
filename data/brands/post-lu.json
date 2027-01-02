@@ -1,7 +1,9 @@
 {
-  "name": "POST Luxembourg",
-  "zh": "POST 卢森堡",
-  "zhHant": "POST 盧森堡",
+  "names": {
+    "en": "POST Luxembourg",
+    "zh-Hans": "POST 卢森堡",
+    "zh-Hant": "POST 盧森堡"
+  },
   "owner": "post-lu",
   "category": "lifestyle",
   "type": "telecom",

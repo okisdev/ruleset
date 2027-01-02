@@ -1,7 +1,7 @@
 {
-  "name": "Teknotel",
-  "zh": "Teknotel",
-  "zhHant": "Teknotel",
+  "names": {
+    "en": "Teknotel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的宽带",

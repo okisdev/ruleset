@@ -1,7 +1,9 @@
 {
-  "name": "Sanrio",
-  "zh": "三丽鸥",
-  "zhHant": "三麗鷗",
+  "names": {
+    "en": "Sanrio",
+    "zh-Hans": "三丽鸥",
+    "zh-Hant": "三麗鷗"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "三丽鸥周边",

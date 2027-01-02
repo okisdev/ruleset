@@ -1,7 +1,7 @@
 {
-  "name": "Sleep Inn",
-  "zh": "Sleep Inn",
-  "zhHant": "Sleep Inn",
+  "names": {
+    "en": "Sleep Inn"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

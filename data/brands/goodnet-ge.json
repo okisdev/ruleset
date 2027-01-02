@@ -1,7 +1,7 @@
 {
-  "name": "GoodNet Abkhazia",
-  "zh": "GoodNet Abkhazia",
-  "zhHant": "GoodNet Abkhazia",
+  "names": {
+    "en": "GoodNet Abkhazia"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的宽带",

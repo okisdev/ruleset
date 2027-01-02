@@ -1,7 +1,9 @@
 {
-  "name": "Happy Telecom",
-  "zh": "开心电讯",
-  "zhHant": "開心電訊",
+  "names": {
+    "en": "Happy Telecom",
+    "zh-Hans": "开心电讯",
+    "zh-Hant": "開心電訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

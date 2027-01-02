@@ -1,7 +1,9 @@
 {
-  "name": "trivago",
-  "zh": "优栈网",
-  "zhHant": "優棧網",
+  "names": {
+    "en": "trivago",
+    "zh-Hans": "优栈网",
+    "zh-Hant": "優棧網"
+  },
   "owner": "expedia-group",
   "category": "lifestyle",
   "type": "travel",

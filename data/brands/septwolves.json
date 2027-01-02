@@ -1,7 +1,9 @@
 {
-  "name": "Septwolves",
-  "zh": "七匹狼",
-  "zhHant": "七匹狼",
+  "names": {
+    "en": "Septwolves",
+    "zh-Hans": "七匹狼",
+    "zh-Hant": "七匹狼"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "男装",

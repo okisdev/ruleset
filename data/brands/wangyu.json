@@ -1,7 +1,9 @@
 {
-  "name": "Wangyu",
-  "zh": "网鱼网咖",
-  "zhHant": "網魚網咖",
+  "names": {
+    "en": "Wangyu",
+    "zh-Hans": "网鱼网咖",
+    "zh-Hant": "網魚網咖"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "网吧",

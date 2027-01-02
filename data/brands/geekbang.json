@@ -1,7 +1,9 @@
 {
-  "name": "Geekbang",
-  "zh": "极客时间",
-  "zhHant": "極客時間",
+  "names": {
+    "en": "Geekbang",
+    "zh-Hans": "极客时间",
+    "zh-Hant": "極客時間"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "技术课程",

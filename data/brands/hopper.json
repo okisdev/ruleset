@@ -1,7 +1,7 @@
 {
-  "name": "Hopper",
-  "zh": "Hopper",
-  "zhHant": "Hopper",
+  "names": {
+    "en": "Hopper"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "机票预订",

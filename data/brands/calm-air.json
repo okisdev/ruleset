@@ -1,7 +1,7 @@
 {
-  "name": "Calm Air",
-  "zh": "Calm Air",
-  "zhHant": "Calm Air",
+  "names": {
+    "en": "Calm Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

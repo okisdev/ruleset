@@ -1,7 +1,9 @@
 {
-  "name": "Fairwood",
-  "zh": "大快活",
-  "zhHant": "大快活",
+  "names": {
+    "en": "Fairwood",
+    "zh-Hans": "大快活",
+    "zh-Hant": "大快活"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "香港的快餐",

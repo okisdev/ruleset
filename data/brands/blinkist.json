@@ -1,7 +1,7 @@
 {
-  "name": "Blinkist",
-  "zh": "Blinkist",
-  "zhHant": "Blinkist",
+  "names": {
+    "en": "Blinkist"
+  },
   "category": "video",
   "type": "streaming",
   "about": "书摘",

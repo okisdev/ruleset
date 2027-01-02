@@ -1,7 +1,9 @@
 {
-  "name": "AirAsia",
-  "zh": "亚洲航空",
-  "zhHant": "亞洲航空",
+  "names": {
+    "en": "AirAsia",
+    "zh-Hans": "亚洲航空",
+    "zh-Hant": "亞洲航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "廉价航空",

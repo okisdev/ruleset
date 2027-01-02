@@ -1,7 +1,9 @@
 {
-  "name": "Shin Kong Mitsukoshi",
-  "zh": "新光三越",
-  "zhHant": "新光三越",
+  "names": {
+    "en": "Shin Kong Mitsukoshi",
+    "zh-Hans": "新光三越",
+    "zh-Hant": "新光三越"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "台湾的百货",

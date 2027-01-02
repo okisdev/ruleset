@@ -1,7 +1,7 @@
 {
-  "name": "Newroz Telecom",
-  "zh": "Newroz Telecom",
-  "zhHant": "Newroz Telecom",
+  "names": {
+    "en": "Newroz Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的宽带",

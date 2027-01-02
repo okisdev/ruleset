@@ -1,7 +1,9 @@
 {
-  "name": "Toyohashi Railroad",
-  "zh": "丰桥铁道",
-  "zhHant": "豐橋鐵道",
+  "names": {
+    "en": "Toyohashi Railroad",
+    "zh-Hans": "丰桥铁道",
+    "zh-Hant": "豐橋鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

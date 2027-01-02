@@ -1,7 +1,7 @@
 {
-  "name": "Inalan",
-  "zh": "Inalan",
-  "zhHant": "Inalan",
+  "names": {
+    "en": "Inalan"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "希腊的宽带",

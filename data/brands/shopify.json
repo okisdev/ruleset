@@ -1,7 +1,7 @@
 {
-  "name": "Shopify",
-  "zh": "Shopify",
-  "zhHant": "Shopify",
+  "names": {
+    "en": "Shopify"
+  },
   "category": "productivity",
   "type": "software",
   "about": "开店工具",

@@ -1,7 +1,7 @@
 {
-  "name": "giftee",
-  "zh": "giftee",
-  "zhHant": "giftee",
+  "names": {
+    "en": "giftee"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "日本的电子礼券",

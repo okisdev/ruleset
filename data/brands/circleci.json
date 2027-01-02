@@ -1,7 +1,7 @@
 {
-  "name": "CircleCI",
-  "zh": "CircleCI",
-  "zhHant": "CircleCI",
+  "names": {
+    "en": "CircleCI"
+  },
   "category": "developer",
   "type": "software",
   "about": "持续集成",

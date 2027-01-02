@@ -1,7 +1,9 @@
 {
-  "name": "Louvre Museum",
-  "zh": "卢浮宫",
-  "zhHant": "盧浮宮",
+  "names": {
+    "en": "Louvre Museum",
+    "zh-Hans": "卢浮宫",
+    "zh-Hant": "盧浮宮"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "巴黎的博物馆",

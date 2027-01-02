@@ -1,7 +1,9 @@
 {
-  "name": "St. Paul's Hospital",
-  "zh": "圣保禄医院",
-  "zhHant": "聖保祿醫院",
+  "names": {
+    "en": "St. Paul's Hospital",
+    "zh-Hans": "圣保禄医院",
+    "zh-Hant": "聖保祿醫院"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "香港的私立医院",

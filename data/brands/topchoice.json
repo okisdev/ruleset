@@ -1,7 +1,9 @@
 {
-  "name": "Topchoice Medical",
-  "zh": "通策医疗",
-  "zhHant": "通策醫療",
+  "names": {
+    "en": "Topchoice Medical",
+    "zh-Hans": "通策医疗",
+    "zh-Hant": "通策醫療"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "牙科连锁",

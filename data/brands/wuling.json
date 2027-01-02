@@ -1,7 +1,9 @@
 {
-  "name": "Wuling",
-  "zh": "五菱",
-  "zhHant": "五菱",
+  "names": {
+    "en": "Wuling",
+    "zh-Hans": "五菱",
+    "zh-Hant": "五菱"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

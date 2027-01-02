@@ -1,7 +1,7 @@
 {
-  "name": "beCloud",
-  "zh": "beCloud",
-  "zhHant": "beCloud",
+  "names": {
+    "en": "beCloud"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "白俄罗斯的运营商",

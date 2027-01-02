@@ -1,7 +1,9 @@
 {
-  "name": "Yokohama Tire",
-  "zh": "优科豪马",
-  "zhHant": "橫濱輪胎",
+  "names": {
+    "en": "Yokohama Tire",
+    "zh-Hans": "优科豪马",
+    "zh-Hant": "橫濱輪胎"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "轮胎",

@@ -1,7 +1,9 @@
 {
-  "name": "Hilton Grand Vacations",
-  "zh": "希尔顿分时度假",
-  "zhHant": "希爾頓分時度假",
+  "names": {
+    "en": "Hilton Grand Vacations",
+    "zh-Hans": "希尔顿分时度假",
+    "zh-Hant": "希爾頓分時度假"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

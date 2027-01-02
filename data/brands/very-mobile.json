@@ -1,7 +1,7 @@
 {
-  "name": "Very Mobile",
-  "zh": "Very Mobile",
-  "zhHant": "Very Mobile",
+  "names": {
+    "en": "Very Mobile"
+  },
   "owner": "ck-hutchison",
   "category": "lifestyle",
   "type": "telecom",

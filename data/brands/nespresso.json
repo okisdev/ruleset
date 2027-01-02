@@ -1,7 +1,9 @@
 {
-  "name": "Nespresso",
-  "zh": "奈斯派索",
-  "zhHant": "奈斯派索",
+  "names": {
+    "en": "Nespresso",
+    "zh-Hans": "奈斯派索",
+    "zh-Hant": "奈斯派索"
+  },
   "owner": "nestle",
   "category": "shopping",
   "type": "food-beverage",

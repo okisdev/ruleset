@@ -1,7 +1,9 @@
 {
-  "name": "Lincoln",
-  "zh": "林肯",
-  "zhHant": "林肯",
+  "names": {
+    "en": "Lincoln",
+    "zh-Hans": "林肯",
+    "zh-Hant": "林肯"
+  },
   "owner": "ford-motor",
   "category": "lifestyle",
   "type": "automaker",

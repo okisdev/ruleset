@@ -1,7 +1,7 @@
 {
-  "name": "Ice Wireless",
-  "zh": "Ice Wireless",
-  "zhHant": "Ice Wireless",
+  "names": {
+    "en": "Ice Wireless"
+  },
   "owner": "iristel",
   "category": "lifestyle",
   "type": "telecom",

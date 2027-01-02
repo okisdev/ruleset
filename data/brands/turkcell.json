@@ -1,7 +1,7 @@
 {
-  "name": "Turkcell",
-  "zh": "Turkcell",
-  "zhHant": "Turkcell",
+  "names": {
+    "en": "Turkcell"
+  },
   "owner": "turkcell",
   "category": "lifestyle",
   "type": "telecom",

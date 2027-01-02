@@ -1,7 +1,9 @@
 {
-  "name": "Bama Tea",
-  "zh": "八马茶业",
-  "zhHant": "八馬茶業",
+  "names": {
+    "en": "Bama Tea",
+    "zh-Hans": "八马茶业",
+    "zh-Hant": "八馬茶業"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "茶叶",

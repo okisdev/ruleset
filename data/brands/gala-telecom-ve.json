@@ -1,7 +1,7 @@
 {
-  "name": "Gala Telecom",
-  "zh": "Gala Telecom",
-  "zhHant": "Gala Telecom",
+  "names": {
+    "en": "Gala Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

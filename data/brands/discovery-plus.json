@@ -1,7 +1,9 @@
 {
-  "name": "discovery+",
-  "zh": "探索频道",
-  "zhHant": "探索頻道",
+  "names": {
+    "en": "discovery+",
+    "zh-Hans": "探索频道",
+    "zh-Hant": "探索頻道"
+  },
   "category": "video",
   "type": "streaming",
   "about": "纪录片",

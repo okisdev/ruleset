@@ -1,7 +1,7 @@
 {
-  "name": "AVONET",
-  "zh": "AVONET",
-  "zhHant": "AVONET",
+  "names": {
+    "en": "AVONET"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的虚拟运营商",

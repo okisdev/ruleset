@@ -1,7 +1,9 @@
 {
-  "name": "American Airlines",
-  "zh": "美国航空",
-  "zhHant": "美國航空",
+  "names": {
+    "en": "American Airlines",
+    "zh-Hans": "美国航空",
+    "zh-Hant": "美國航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

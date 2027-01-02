@@ -1,7 +1,9 @@
 {
-  "name": "Orange Cameroon",
-  "zh": "Orange 喀麦隆",
-  "zhHant": "Orange 喀麥隆",
+  "names": {
+    "en": "Orange Cameroon",
+    "zh-Hans": "Orange 喀麦隆",
+    "zh-Hant": "Orange 喀麥隆"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

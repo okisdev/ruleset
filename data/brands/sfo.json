@@ -1,7 +1,9 @@
 {
-  "name": "San Francisco International Airport",
-  "zh": "旧金山国际机场",
-  "zhHant": "三藩市國際機場",
+  "names": {
+    "en": "San Francisco International Airport",
+    "zh-Hans": "旧金山国际机场",
+    "zh-Hant": "三藩市國際機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "美国的机场",

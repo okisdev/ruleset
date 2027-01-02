@@ -1,7 +1,7 @@
 {
-  "name": "Sky Lease Cargo",
-  "zh": "Sky Lease Cargo",
-  "zhHant": "Sky Lease Cargo",
+  "names": {
+    "en": "Sky Lease Cargo"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

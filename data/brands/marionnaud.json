@@ -1,7 +1,7 @@
 {
-  "name": "Marionnaud",
-  "zh": "Marionnaud",
-  "zhHant": "Marionnaud",
+  "names": {
+    "en": "Marionnaud"
+  },
   "owner": "as-watson",
   "category": "shopping",
   "type": "health-beauty",

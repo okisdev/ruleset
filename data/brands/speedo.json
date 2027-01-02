@@ -1,7 +1,9 @@
 {
-  "name": "Speedo",
-  "zh": "速比涛",
-  "zhHant": "速比濤",
+  "names": {
+    "en": "Speedo",
+    "zh-Hans": "速比涛",
+    "zh-Hant": "速比濤"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "泳衣",

@@ -1,7 +1,9 @@
 {
-  "name": "Dessmann",
-  "zh": "德施曼",
-  "zhHant": "德施曼",
+  "names": {
+    "en": "Dessmann",
+    "zh-Hans": "德施曼",
+    "zh-Hant": "德施曼"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "智能门锁",

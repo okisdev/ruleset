@@ -1,7 +1,9 @@
 {
-  "name": "Tencent",
-  "zh": "腾讯",
-  "zhHant": "騰訊",
+  "names": {
+    "en": "Tencent",
+    "zh-Hans": "腾讯",
+    "zh-Hant": "騰訊"
+  },
   "owner": "tencent",
   "category": "platform",
   "type": "software",

@@ -1,7 +1,7 @@
 {
-  "name": "Supernova Bosnia and Herzegovina",
-  "zh": "Supernova Bosnia and Herzegovina",
-  "zhHant": "Supernova Bosnia and Herzegovina",
+  "names": {
+    "en": "Supernova Bosnia and Herzegovina"
+  },
   "owner": "telekom-srbija",
   "category": "lifestyle",
   "type": "telecom",

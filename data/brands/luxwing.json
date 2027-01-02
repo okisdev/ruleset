@@ -1,7 +1,7 @@
 {
-  "name": "Luxwing",
-  "zh": "Luxwing",
-  "zhHant": "Luxwing",
+  "names": {
+    "en": "Luxwing"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马耳他的航空公司",

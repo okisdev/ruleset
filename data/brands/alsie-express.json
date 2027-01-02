@@ -1,7 +1,7 @@
 {
-  "name": "Alsie Express",
-  "zh": "Alsie Express",
-  "zhHant": "Alsie Express",
+  "names": {
+    "en": "Alsie Express"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "丹麦的航空公司",

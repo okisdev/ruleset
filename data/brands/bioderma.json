@@ -1,7 +1,9 @@
 {
-  "name": "Bioderma",
-  "zh": "贝德玛",
-  "zhHant": "貝德瑪",
+  "names": {
+    "en": "Bioderma",
+    "zh-Hans": "贝德玛",
+    "zh-Hant": "貝德瑪"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

@@ -1,13 +1,13 @@
 {
   "places": [
-    {"name":"Brunei Muara"},
-    {"name":"Beliat"},
-    {"name":"Tutong"},
-    {"name":"Temburong"}
+    {"names":{"en":"Brunei Muara"}},
+    {"names":{"en":"Beliat"}},
+    {"names":{"en":"Tutong"}},
+    {"names":{"en":"Temburong"}}
   ],
   "carriers": [
-    {"name":"DSTCom"},
-    {"name":"UNN"}
+    {"names":{"en":"DSTCom"}},
+    {"names":{"en":"UNN"}}
   ],
   "prefixes": {
     "67320": [0,null],

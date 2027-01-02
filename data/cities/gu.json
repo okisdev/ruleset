@@ -1,4 +1,4 @@
 {
-  "agana": {"name":"Agana","zh":"阿加尼亚","zhHant":"阿加尼亞","position":[144.75,13.47],"timezone":"Pacific/Guam","population":120000,"wikidata":"Q30988"},
-  "guam": {"name":"Guam","zh":"关岛","zhHant":"關島","position":[144.8,13.5],"timezone":"Pacific/Guam","wikidata":"Q16635"}
+  "agana": {"names":{"en":"Agana","zh-Hans":"阿加尼亚","zh-Hant":"阿加尼亞"},"position":[144.75,13.47],"timezone":"Pacific/Guam","population":120000,"wikidata":"Q30988"},
+  "guam": {"names":{"en":"Guam","zh-Hans":"关岛","zh-Hant":"關島"},"position":[144.8,13.5],"timezone":"Pacific/Guam","wikidata":"Q16635"}
 }

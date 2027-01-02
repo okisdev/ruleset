@@ -1,7 +1,7 @@
 {
-  "name": "GibFibre",
-  "zh": "GibFibre",
-  "zhHant": "GibFibre",
+  "names": {
+    "en": "GibFibre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "直布罗陀的宽带",

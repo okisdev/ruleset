@@ -1,7 +1,9 @@
 {
-  "name": "Emperor Cinemas",
-  "zh": "英皇电影城",
-  "zhHant": "英皇戲院",
+  "names": {
+    "en": "Emperor Cinemas",
+    "zh-Hans": "英皇电影城",
+    "zh-Hant": "英皇戲院"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "影院",

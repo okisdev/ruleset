@@ -1,7 +1,7 @@
 {
-  "name": "Don Don Donki",
-  "zh": "Don Don Donki",
-  "zhHant": "Don Don Donki",
+  "names": {
+    "en": "Don Don Donki"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "日系折扣店",

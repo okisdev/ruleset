@@ -1,7 +1,7 @@
 {
-  "name": "AP FiberNet",
-  "zh": "AP FiberNet",
-  "zhHant": "AP FiberNet",
+  "names": {
+    "en": "AP FiberNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

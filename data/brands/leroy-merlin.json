@@ -1,7 +1,9 @@
 {
-  "name": "Leroy Merlin",
-  "zh": "乐华梅兰",
-  "zhHant": "樂華梅蘭",
+  "names": {
+    "en": "Leroy Merlin",
+    "zh-Hans": "乐华梅兰",
+    "zh-Hant": "樂華梅蘭"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "欧洲的家装卖场",

@@ -1,7 +1,7 @@
 {
-  "name": "500px",
-  "zh": "500px",
-  "zhHant": "500px",
+  "names": {
+    "en": "500px"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "摄影社区",

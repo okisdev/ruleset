@@ -1,14 +1,15 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import type { PageBrand as Brand } from 'atlas-pipeline/formats';
 import type { ReactNode } from 'react';
 import { useWords } from './language.ts';
 
 export function Mark({ brand, size }: { brand: Brand; size: number }) {
-  const { field } = useWords();
+  const { tag } = useWords();
   const box = { inlineSize: `${size}px`, blockSize: `${size}px` };
   if (!brand.icon)
     return (
       <span className="mark" style={box} aria-hidden>
-        {Array.from(brand[field])[0]}
+        {Array.from(titleOf(brand, tag))[0]}
       </span>
     );
   if (brand.icon.endsWith('.mono.svg'))

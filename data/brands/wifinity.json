@@ -1,7 +1,7 @@
 {
-  "name": "Wifinity",
-  "zh": "Wifinity",
-  "zhHant": "Wifinity",
+  "names": {
+    "en": "Wifinity"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

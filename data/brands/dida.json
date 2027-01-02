@@ -1,7 +1,9 @@
 {
-  "name": "Dida",
-  "zh": "嘀嗒出行",
-  "zhHant": "嘀嗒出行",
+  "names": {
+    "en": "Dida",
+    "zh-Hans": "嘀嗒出行",
+    "zh-Hant": "嘀嗒出行"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "顺风车",

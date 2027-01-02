@@ -1,7 +1,7 @@
 {
-  "name": "ZERO2",
-  "zh": "ZERO2",
-  "zhHant": "ZERO2",
+  "names": {
+    "en": "ZERO2"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马拉维的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Valentino",
-  "zh": "华伦天奴",
-  "zhHant": "華倫天奴",
+  "names": {
+    "en": "Valentino",
+    "zh-Hans": "华伦天奴",
+    "zh-Hant": "華倫天奴"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

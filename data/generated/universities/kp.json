@@ -1,12 +1,12 @@
 {
-  "000vgrb22": {"name":"Pyongyang University of Science and Technology","zh":"平壤科学技术大学","zhHant":"平壤科學技術大學","local":"평양과학기술대학","aliases":["PUST"],"place":"Pyongyang","position":[125.7011,38.9543],"domains":["pust.co"],"url":"https://pust.co/","established":2010,"links":15},
-  "00fq58w87": {"name":"Huichon University of Telecommunications","zh":"熙川工业大学","zhHant":"熙川工業大學","local":"희천 공업 대학","place":"Hŭich’ŏn-si","position":[126.2431,40.1905],"established":1995,"links":10},
-  "00wtvt142": {"name":"Koryo Songgyungwan University","zh":"高丽成均馆大学","zhHant":"高麗成均館大學","local":"고려성균관","place":"Kaesong","position":[126.5686,37.9911],"links":8},
-  "01zxpj864": {"name":"Kim Il-Sung Military University","zh":"金日成军事综合大学","zhHant":"金日成綜合軍事大學","local":"김일성군사종합대학","place":"Pyongyang","position":[125.6667,39.0019],"links":18},
-  "02k98xb21": {"name":"Kim Il-sung University","zh":"金日成综合大学","zhHant":"金日成綜合大學","local":"김일성종합대학","place":"Pyongyang","position":[125.7683,39.0581],"domains":["ryongnamsan.edu.kp"],"url":"https://www.ryongnamsan.edu.kp","established":1946,"links":50},
-  "03nbxaq37": {"name":"Pyongyang University of Music and Dance","zh":"平壤金元均音乐大学","zhHant":"平壤金元均音樂大學","local":"김원균평양음악대학","place":"Pyongyang","position":[125.79,39.0194],"links":9},
-  "04vew1z32": {"name":"Kim Chaek University of Technology","zh":"金策工业综合大学","zhHant":"金策工業綜合大學","local":"김책공업종합대학","aliases":["Pyongyang College of Technology"],"place":"Pyongyang","position":[125.7464,39.0028],"domains":["kut.edu.kp"],"url":"https://www.kut.edu.kp/","established":1951,"links":19},
-  "052w7db62": {"name":"Hamhŭng University of Chemical Industry","zh":"咸兴化学工业大学","zhHant":"咸興化學工業大學","local":"함흥화학공업대학","place":"Hamhung","position":[127.5364,39.9183],"near":true,"established":1947,"links":4},
-  "05e8t3y83": {"name":"Rajin University of Marine Transport","local":"나진해운대학 만들기","place":"Rason","position":[130.3664,42.3361],"near":true,"established":1968,"links":3},
-  "05wkq5518": {"name":"Pyongyang Medical University","zh":"平壤医学大学","zhHant":"平壤醫學大學","local":"평양의학대학","place":"Pyongyang","position":[125.743,39.0102],"established":1948,"links":10}
+  "000vgrb22": {"names":{"en":"Pyongyang University of Science and Technology","zh-Hans":"平壤科学技术大学","zh-Hant":"平壤科學技術大學","ko":"평양과학기술대학"},"aliases":["PUST"],"place":"Pyongyang","position":[125.7011,38.9543],"domains":["pust.co"],"url":"https://pust.co/","established":2010,"links":15},
+  "00fq58w87": {"names":{"en":"Huichon University of Telecommunications","zh-Hans":"熙川工业大学","zh-Hant":"熙川工業大學","ko":"희천 공업 대학"},"place":"Hŭich’ŏn-si","position":[126.2431,40.1905],"established":1995,"links":10},
+  "00wtvt142": {"names":{"en":"Koryo Songgyungwan University","zh-Hans":"高丽成均馆大学","zh-Hant":"高麗成均館大學","ko":"고려성균관"},"place":"Kaesong","position":[126.5686,37.9911],"links":8},
+  "01zxpj864": {"names":{"en":"Kim Il-Sung Military University","zh-Hans":"金日成军事综合大学","zh-Hant":"金日成綜合軍事大學","ko":"김일성군사종합대학"},"place":"Pyongyang","position":[125.6667,39.0019],"links":18},
+  "02k98xb21": {"names":{"en":"Kim Il-sung University","zh-Hans":"金日成综合大学","zh-Hant":"金日成綜合大學","ko":"김일성종합대학"},"place":"Pyongyang","position":[125.7683,39.0581],"domains":["ryongnamsan.edu.kp"],"url":"https://www.ryongnamsan.edu.kp","established":1946,"links":50},
+  "03nbxaq37": {"names":{"en":"Pyongyang University of Music and Dance","zh-Hans":"平壤金元均音乐大学","zh-Hant":"平壤金元均音樂大學","ko":"김원균평양음악대학"},"place":"Pyongyang","position":[125.79,39.0194],"links":9},
+  "04vew1z32": {"names":{"en":"Kim Chaek University of Technology","zh-Hans":"金策工业综合大学","zh-Hant":"金策工業綜合大學","ko":"김책공업종합대학"},"aliases":["Pyongyang College of Technology"],"place":"Pyongyang","position":[125.7464,39.0028],"domains":["kut.edu.kp"],"url":"https://www.kut.edu.kp/","established":1951,"links":19},
+  "052w7db62": {"names":{"en":"Hamhŭng University of Chemical Industry","zh-Hans":"咸兴化学工业大学","zh-Hant":"咸興化學工業大學","ko":"함흥화학공업대학"},"place":"Hamhung","position":[127.5364,39.9183],"near":true,"established":1947,"links":4},
+  "05e8t3y83": {"names":{"en":"Rajin University of Marine Transport","ko":"나진해운대학 만들기"},"place":"Rason","position":[130.3664,42.3361],"near":true,"established":1968,"links":3},
+  "05wkq5518": {"names":{"en":"Pyongyang Medical University","zh-Hans":"平壤医学大学","zh-Hant":"平壤醫學大學","ko":"평양의학대학"},"place":"Pyongyang","position":[125.743,39.0102],"established":1948,"links":10}
 }

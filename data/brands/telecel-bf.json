@@ -1,7 +1,7 @@
 {
-  "name": "Telecel Faso",
-  "zh": "Telecel Faso",
-  "zhHant": "Telecel Faso",
+  "names": {
+    "en": "Telecel Faso"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "布基纳法索的运营商",

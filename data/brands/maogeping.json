@@ -1,7 +1,9 @@
 {
-  "name": "Maogeping",
-  "zh": "毛戈平",
-  "zhHant": "毛戈平",
+  "names": {
+    "en": "Maogeping",
+    "zh-Hans": "毛戈平",
+    "zh-Hant": "毛戈平"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "彩妆",

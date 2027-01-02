@@ -1,7 +1,7 @@
 {
-  "name": "Hetzner",
-  "zh": "Hetzner",
-  "zhHant": "Hetzner",
+  "names": {
+    "en": "Hetzner"
+  },
   "category": "cloud",
   "type": "software",
   "about": "云服务器",

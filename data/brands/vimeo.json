@@ -1,7 +1,7 @@
 {
-  "name": "Vimeo",
-  "zh": "Vimeo",
-  "zhHant": "Vimeo",
+  "names": {
+    "en": "Vimeo"
+  },
   "category": "video",
   "type": "streaming",
   "about": "视频托管",

@@ -1,7 +1,7 @@
 {
-  "name": "VinFast",
-  "zh": "VinFast",
-  "zhHant": "VinFast",
+  "names": {
+    "en": "VinFast"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

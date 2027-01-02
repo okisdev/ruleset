@@ -1,7 +1,7 @@
 {
-  "name": "tastytrade",
-  "zh": "tastytrade",
-  "zhHant": "tastytrade",
+  "names": {
+    "en": "tastytrade"
+  },
   "category": "finance",
   "type": "broker",
   "about": "美国的期权券商",

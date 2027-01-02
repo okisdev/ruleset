@@ -1,7 +1,9 @@
 {
-  "name": "Mobile Vikings Belgium",
-  "zh": "Mobile Vikings 比利时",
-  "zhHant": "Mobile Vikings 比利時",
+  "names": {
+    "en": "Mobile Vikings Belgium",
+    "zh-Hans": "Mobile Vikings 比利时",
+    "zh-Hant": "Mobile Vikings 比利時"
+  },
   "owner": "proximus-group",
   "category": "lifestyle",
   "type": "telecom",

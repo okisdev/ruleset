@@ -1,7 +1,7 @@
 {
-  "name": "1688",
-  "zh": "1688",
-  "zhHant": "1688",
+  "names": {
+    "en": "1688"
+  },
   "owner": "alibaba",
   "category": "shopping",
   "type": "online-shopping",

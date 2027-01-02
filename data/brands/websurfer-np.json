@@ -1,7 +1,9 @@
 {
-  "name": "Websurfer Nepal",
-  "zh": "Websurfer 尼泊尔",
-  "zhHant": "Websurfer 尼泊爾",
+  "names": {
+    "en": "Websurfer Nepal",
+    "zh-Hans": "Websurfer 尼泊尔",
+    "zh-Hant": "Websurfer 尼泊爾"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼泊尔的宽带",

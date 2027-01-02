@@ -1,7 +1,9 @@
 {
-  "name": "USPTO",
-  "zh": "美国专利商标局",
-  "zhHant": "美國專利商標局",
+  "names": {
+    "en": "USPTO",
+    "zh-Hans": "美国专利商标局",
+    "zh-Hant": "美國專利商標局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "专利商标",

@@ -1,7 +1,9 @@
 {
-  "name": "Tribute Portfolio",
-  "zh": "臻品之选酒店",
-  "zhHant": "臻品之選酒店",
+  "names": {
+    "en": "Tribute Portfolio",
+    "zh-Hans": "臻品之选酒店",
+    "zh-Hant": "臻品之選酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

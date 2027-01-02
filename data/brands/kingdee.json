@@ -1,7 +1,9 @@
 {
-  "name": "Kingdee",
-  "zh": "金蝶",
-  "zhHant": "金蝶",
+  "names": {
+    "en": "Kingdee",
+    "zh-Hans": "金蝶",
+    "zh-Hant": "金蝶"
+  },
   "category": "productivity",
   "type": "software",
   "about": "财务软件",

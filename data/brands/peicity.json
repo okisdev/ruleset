@@ -1,7 +1,9 @@
 {
-  "name": "Peicity Digital Cable Television",
-  "zh": "北都数位有线电视",
-  "zhHant": "北都數位有線電視",
+  "names": {
+    "en": "Peicity Digital Cable Television",
+    "zh-Hans": "北都数位有线电视",
+    "zh-Hant": "北都數位有線電視"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的宽带",

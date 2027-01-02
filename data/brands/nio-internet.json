@@ -1,7 +1,7 @@
 {
-  "name": "Nio",
-  "zh": "Nio",
-  "zhHant": "Nio",
+  "names": {
+    "en": "Nio"
+  },
   "owner": "vtal",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "U-Haul",
-  "zh": "U-Haul",
-  "zhHant": "U-Haul",
+  "names": {
+    "en": "U-Haul"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "美国的搬家卡车",

@@ -1,7 +1,9 @@
 {
-  "name": "Hokuso Railway",
-  "zh": "北总铁道",
-  "zhHant": "北總鐵道",
+  "names": {
+    "en": "Hokuso Railway",
+    "zh-Hans": "北总铁道",
+    "zh-Hant": "北總鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

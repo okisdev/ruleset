@@ -1,7 +1,9 @@
 {
-  "name": "Stone Island",
-  "zh": "石头岛",
-  "zhHant": "石頭島",
+  "names": {
+    "en": "Stone Island",
+    "zh-Hans": "石头岛",
+    "zh-Hant": "石頭島"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

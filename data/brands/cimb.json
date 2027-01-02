@@ -1,7 +1,9 @@
 {
-  "name": "CIMB",
-  "zh": "联昌国际银行",
-  "zhHant": "聯昌國際銀行",
+  "names": {
+    "en": "CIMB",
+    "zh-Hans": "联昌国际银行",
+    "zh-Hant": "聯昌國際銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "马来西亚的银行",

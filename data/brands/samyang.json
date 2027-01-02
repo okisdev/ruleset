@@ -1,7 +1,9 @@
 {
-  "name": "Samyang",
-  "zh": "三养",
-  "zhHant": "三養",
+  "names": {
+    "en": "Samyang",
+    "zh-Hans": "三养",
+    "zh-Hant": "三養"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "方便面",

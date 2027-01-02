@@ -1,3 +1,3 @@
 {
-  "brunei-international-airport": {"iata":"BWN","icao":"WBSB","type":"large","name":"Brunei International Airport","zh":"文莱国际机场","zhHant":"汶萊國際機場","city":"bn-bandar-seri-begawan","timezone":"Asia/Brunei","position":[114.928,4.9442]}
+  "brunei-international-airport": {"iata":"BWN","icao":"WBSB","type":"large","names":{"en":"Brunei International Airport","zh-Hans":"文莱国际机场","zh-Hant":"汶萊國際機場"},"city":"bn-bandar-seri-begawan","timezone":"Asia/Brunei","position":[114.928,4.9442]}
 }

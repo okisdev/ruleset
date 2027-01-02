@@ -1,7 +1,7 @@
 {
-  "name": "Loom",
-  "zh": "Loom",
-  "zhHant": "Loom",
+  "names": {
+    "en": "Loom"
+  },
   "category": "productivity",
   "type": "software",
   "about": "录屏",

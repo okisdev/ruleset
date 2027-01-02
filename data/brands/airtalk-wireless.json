@@ -1,7 +1,7 @@
 {
-  "name": "AirTalk Wireless",
-  "zh": "AirTalk Wireless",
-  "zhHant": "AirTalk Wireless",
+  "names": {
+    "en": "AirTalk Wireless"
+  },
   "owner": "hth-communications",
   "category": "lifestyle",
   "type": "telecom",

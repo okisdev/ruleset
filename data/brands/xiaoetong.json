@@ -1,7 +1,9 @@
 {
-  "name": "Xiaoetong",
-  "zh": "小鹅通",
-  "zhHant": "小鵝通",
+  "names": {
+    "en": "Xiaoetong",
+    "zh-Hans": "小鹅通",
+    "zh-Hant": "小鵝通"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "知识付费",

@@ -1,7 +1,9 @@
 {
-  "name": "Zhihu",
-  "zh": "知乎",
-  "zhHant": "知乎",
+  "names": {
+    "en": "Zhihu",
+    "zh-Hans": "知乎",
+    "zh-Hant": "知乎"
+  },
   "category": "lifestyle",
   "type": "social",
   "about": "问答社区",

@@ -1,7 +1,9 @@
 {
-  "name": "Sulwhasoo",
-  "zh": "雪花秀",
-  "zhHant": "雪花秀",
+  "names": {
+    "en": "Sulwhasoo",
+    "zh-Hans": "雪花秀",
+    "zh-Hant": "雪花秀"
+  },
   "owner": "amorepacific",
   "category": "shopping",
   "type": "health-beauty",

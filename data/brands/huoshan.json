@@ -1,7 +1,9 @@
 {
-  "name": "Douyin Huoshan",
-  "zh": "抖音火山版",
-  "zhHant": "抖音火山版",
+  "names": {
+    "en": "Douyin Huoshan",
+    "zh-Hans": "抖音火山版",
+    "zh-Hant": "抖音火山版"
+  },
   "owner": "bytedance",
   "category": "video",
   "type": "streaming",

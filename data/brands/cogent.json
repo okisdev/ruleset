@@ -1,7 +1,7 @@
 {
-  "name": "Cogent Communications",
-  "zh": "Cogent Communications",
-  "zhHant": "Cogent Communications",
+  "names": {
+    "en": "Cogent Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国、加拿大的宽带",

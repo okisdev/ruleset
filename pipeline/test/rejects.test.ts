@@ -73,17 +73,33 @@ for (const [name, path, change, message] of [
     'a missing Traditional Chinese name',
     'brands/ikea.json',
     (value) => {
-      delete value.zhHant;
+      delete value.names['zh-Hant'];
     },
-    /zhHant are each required/,
+    /zh-Hans and zh-Hant come together/,
   ],
   [
     'a Chinese word in the English name',
     'brands/ikea.json',
     (value) => {
-      value.name = 'IKEA 宜家';
+      value.names.en = 'IKEA 宜家';
     },
-    /name is in English/,
+    /the name under en is in English/,
+  ],
+  [
+    'a Chinese name that repeats the English one',
+    'brands/ikea.json',
+    (value) => {
+      Object.assign(value.names, { 'zh-Hans': 'IKEA', 'zh-Hant': 'IKEA' });
+    },
+    /leave out a Chinese name that repeats the English one/,
+  ],
+  [
+    'a brand without names',
+    'brands/ikea.json',
+    (value) => {
+      value.names = {};
+    },
+    /needs names/,
   ],
   [
     'an alias that repeats a name',
@@ -399,7 +415,7 @@ for (const [name, path, change, message] of [
   [
     'a brand nothing identifies',
     'brands/nobody.json',
-    () => ({ name: 'Nobody', zh: 'Nobody', zhHant: 'Nobody', category: 'lifestyle' }),
+    () => ({ names: { en: 'Nobody' }, category: 'lifestyle' }),
     /nobody: needs a domain/,
   ],
   ['a file that is not named after an id', 'brands/No Body.json', () => ({}), /must be named <id>.json/],
@@ -407,9 +423,9 @@ for (const [name, path, change, message] of [
     'an unknown field',
     'brands/ikea.json',
     (value) => {
-      value.names = ['ikea.example'];
+      value.name = 'IKEA';
     },
-    /unknown key names/,
+    /unknown key name/,
   ],
   [
     'an unknown category',

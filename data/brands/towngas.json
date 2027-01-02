@@ -1,7 +1,9 @@
 {
-  "name": "Towngas",
-  "zh": "中华煤气",
-  "zhHant": "中華煤氣",
+  "names": {
+    "en": "Towngas",
+    "zh-Hans": "中华煤气",
+    "zh-Hant": "中華煤氣"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "香港的煤气公司",

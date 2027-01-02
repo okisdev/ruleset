@@ -1,7 +1,7 @@
 {
-  "name": "Virgin Plus",
-  "zh": "Virgin Plus",
-  "zhHant": "Virgin Plus",
+  "names": {
+    "en": "Virgin Plus"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

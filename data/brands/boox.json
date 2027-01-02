@@ -1,7 +1,9 @@
 {
-  "name": "BOOX",
-  "zh": "文石",
-  "zhHant": "文石",
+  "names": {
+    "en": "BOOX",
+    "zh-Hans": "文石",
+    "zh-Hant": "文石"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "电纸书",

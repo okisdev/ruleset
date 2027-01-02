@@ -1,7 +1,9 @@
 {
-  "name": "Today",
-  "zh": "Today 便利店",
-  "zhHant": "Today 便利店",
+  "names": {
+    "en": "Today",
+    "zh-Hans": "Today 便利店",
+    "zh-Hant": "Today 便利店"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "武汉的便利店",

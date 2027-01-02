@@ -1,7 +1,7 @@
 {
-  "name": "WOW!",
-  "zh": "WOW!",
-  "zhHant": "WOW!",
+  "names": {
+    "en": "WOW!"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

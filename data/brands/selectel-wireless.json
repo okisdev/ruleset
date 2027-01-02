@@ -1,7 +1,7 @@
 {
-  "name": "Selectel Wireless",
-  "zh": "Selectel Wireless",
-  "zhHant": "Selectel Wireless",
+  "names": {
+    "en": "Selectel Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

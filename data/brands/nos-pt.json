@@ -1,7 +1,9 @@
 {
-  "name": "NOS Portugal",
-  "zh": "NOS 葡萄牙",
-  "zhHant": "NOS 葡萄牙",
+  "names": {
+    "en": "NOS Portugal",
+    "zh-Hans": "NOS 葡萄牙",
+    "zh-Hant": "NOS 葡萄牙"
+  },
   "owner": "nos-group",
   "category": "lifestyle",
   "type": "telecom",

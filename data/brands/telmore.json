@@ -1,7 +1,7 @@
 {
-  "name": "Telmore",
-  "zh": "Telmore",
-  "zhHant": "Telmore",
+  "names": {
+    "en": "Telmore"
+  },
   "owner": "tdc-group",
   "category": "lifestyle",
   "type": "telecom",

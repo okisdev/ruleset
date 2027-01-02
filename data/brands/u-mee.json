@@ -1,7 +1,7 @@
 {
-  "name": "u-mee",
-  "zh": "u-mee",
-  "zhHant": "u-mee",
+  "names": {
+    "en": "u-mee"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "直布罗陀的宽带",

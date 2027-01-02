@@ -1,7 +1,7 @@
 {
-  "name": "Grailed",
-  "zh": "Grailed",
-  "zhHant": "Grailed",
+  "names": {
+    "en": "Grailed"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "二手男装",

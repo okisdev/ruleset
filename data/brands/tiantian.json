@@ -1,7 +1,9 @@
 {
-  "name": "Tiantian Lexue",
-  "zh": "天天乐学",
-  "zhHant": "天天樂學",
+  "names": {
+    "en": "Tiantian Lexue",
+    "zh-Hans": "天天乐学",
+    "zh-Hant": "天天樂學"
+  },
   "category": "lifestyle",
   "type": "education",
   "domains": [

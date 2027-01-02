@@ -1,7 +1,9 @@
 {
-  "name": "Audi",
-  "zh": "奥迪",
-  "zhHant": "奧迪",
+  "names": {
+    "en": "Audi",
+    "zh-Hans": "奥迪",
+    "zh-Hant": "奧迪"
+  },
   "owner": "volkswagen-group",
   "category": "lifestyle",
   "type": "automaker",

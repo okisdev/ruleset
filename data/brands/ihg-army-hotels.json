@@ -1,7 +1,7 @@
 {
-  "name": "IHG Army Hotels",
-  "zh": "IHG Army Hotels",
-  "zhHant": "IHG Army Hotels",
+  "names": {
+    "en": "IHG Army Hotels"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

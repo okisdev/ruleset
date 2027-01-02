@@ -1,7 +1,9 @@
 {
-  "name": "Movistar Argentina",
-  "zh": "Movistar 阿根廷",
-  "zhHant": "Movistar 阿根廷",
+  "names": {
+    "en": "Movistar Argentina",
+    "zh-Hans": "Movistar 阿根廷",
+    "zh-Hant": "Movistar 阿根廷"
+  },
   "owner": "telecom-argentina",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Owala",
-  "zh": "Owala",
-  "zhHant": "Owala",
+  "names": {
+    "en": "Owala"
+  },
   "category": "shopping",
   "type": "household",
   "about": "水杯",

@@ -1,7 +1,7 @@
 {
-  "name": "amaysim",
-  "zh": "amaysim",
-  "zhHant": "amaysim",
+  "names": {
+    "en": "amaysim"
+  },
   "owner": "singtel",
   "category": "lifestyle",
   "type": "telecom",

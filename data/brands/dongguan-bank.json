@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Dongguan",
-  "zh": "东莞银行",
-  "zhHant": "東莞銀行",
+  "names": {
+    "en": "Bank of Dongguan",
+    "zh-Hans": "东莞银行",
+    "zh-Hant": "東莞銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

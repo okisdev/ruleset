@@ -1,7 +1,9 @@
 {
-  "name": "Lanzou",
-  "zh": "蓝奏云",
-  "zhHant": "藍奏雲",
+  "names": {
+    "en": "Lanzou",
+    "zh-Hans": "蓝奏云",
+    "zh-Hant": "藍奏雲"
+  },
   "category": "storage",
   "type": "software",
   "domains": [

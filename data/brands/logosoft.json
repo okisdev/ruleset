@@ -1,7 +1,7 @@
 {
-  "name": "Logosoft",
-  "zh": "Logosoft",
-  "zhHant": "Logosoft",
+  "names": {
+    "en": "Logosoft"
+  },
   "owner": "telekom-srbija",
   "category": "lifestyle",
   "type": "telecom",

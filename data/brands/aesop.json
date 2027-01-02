@@ -1,7 +1,9 @@
 {
-  "name": "Aesop",
-  "zh": "伊索",
-  "zhHant": "伊索",
+  "names": {
+    "en": "Aesop",
+    "zh-Hans": "伊索",
+    "zh-Hant": "伊索"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "澳洲的护肤品",

@@ -1,7 +1,9 @@
 {
-  "name": "Songcheng",
-  "zh": "宋城演艺",
-  "zhHant": "宋城演藝",
+  "names": {
+    "en": "Songcheng",
+    "zh-Hans": "宋城演艺",
+    "zh-Hant": "宋城演藝"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "演艺景区",

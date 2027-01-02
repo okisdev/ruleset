@@ -1,7 +1,7 @@
 {
-  "name": "Mojoenet",
-  "zh": "Mojoenet",
-  "zhHant": "Mojoenet",
+  "names": {
+    "en": "Mojoenet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的宽带",

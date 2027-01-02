@@ -1,7 +1,9 @@
 {
-  "name": "Taipan Bakery",
-  "zh": "大班面包西饼",
-  "zhHant": "大班麵包西餅",
+  "names": {
+    "en": "Taipan Bakery",
+    "zh-Hans": "大班面包西饼",
+    "zh-Hant": "大班麵包西餅"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "香港的冰皮月饼",

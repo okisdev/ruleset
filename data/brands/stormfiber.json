@@ -1,7 +1,7 @@
 {
-  "name": "StormFiber",
-  "zh": "StormFiber",
-  "zhHant": "StormFiber",
+  "names": {
+    "en": "StormFiber"
+  },
   "owner": "lakson-group",
   "category": "lifestyle",
   "type": "telecom",

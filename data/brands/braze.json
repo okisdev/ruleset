@@ -1,7 +1,7 @@
 {
-  "name": "Braze",
-  "zh": "Braze",
-  "zhHant": "Braze",
+  "names": {
+    "en": "Braze"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

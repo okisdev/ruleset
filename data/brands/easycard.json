@@ -1,7 +1,9 @@
 {
-  "name": "EasyCard",
-  "zh": "悠游卡",
-  "zhHant": "悠遊卡",
+  "names": {
+    "en": "EasyCard",
+    "zh-Hans": "悠游卡",
+    "zh-Hant": "悠遊卡"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "台湾的交通卡",

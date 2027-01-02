@@ -1,7 +1,9 @@
 {
-  "name": "Pechoin",
-  "zh": "百雀羚",
-  "zhHant": "百雀羚",
+  "names": {
+    "en": "Pechoin",
+    "zh-Hans": "百雀羚",
+    "zh-Hant": "百雀羚"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

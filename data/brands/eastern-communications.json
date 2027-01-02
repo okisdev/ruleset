@@ -1,7 +1,7 @@
 {
-  "name": "Eastern Communications",
-  "zh": "Eastern Communications",
-  "zhHant": "Eastern Communications",
+  "names": {
+    "en": "Eastern Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

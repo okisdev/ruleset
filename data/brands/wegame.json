@@ -1,7 +1,7 @@
 {
-  "name": "WeGame",
-  "zh": "WeGame",
-  "zhHant": "WeGame",
+  "names": {
+    "en": "WeGame"
+  },
   "owner": "tencent",
   "category": "gaming",
   "type": "gaming",

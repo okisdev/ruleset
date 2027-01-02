@@ -1,7 +1,7 @@
 {
-  "name": "Fibramas",
-  "zh": "Fibramas",
-  "zhHant": "Fibramas",
+  "names": {
+    "en": "Fibramas"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

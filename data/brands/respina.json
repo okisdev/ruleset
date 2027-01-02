@@ -1,7 +1,7 @@
 {
-  "name": "Respina",
-  "zh": "Respina",
-  "zhHant": "Respina",
+  "names": {
+    "en": "Respina"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的宽带",

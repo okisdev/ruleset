@@ -1,7 +1,7 @@
 {
-  "name": "Telsur",
-  "zh": "Telsur",
-  "zhHant": "Telsur",
+  "names": {
+    "en": "Telsur"
+  },
   "owner": "grupo-gtd",
   "category": "lifestyle",
   "type": "telecom",

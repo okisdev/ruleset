@@ -1,7 +1,7 @@
 {
-  "name": "Metropolis",
-  "zh": "Metropolis",
-  "zhHant": "Metropolis",
+  "names": {
+    "en": "Metropolis"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "美国的停车场",

@@ -1,7 +1,9 @@
 {
-  "name": "ISTV Uzbekistan",
-  "zh": "ISTV 乌兹别克斯坦",
-  "zhHant": "ISTV 烏茲別克",
+  "names": {
+    "en": "ISTV Uzbekistan",
+    "zh-Hans": "ISTV 乌兹别克斯坦",
+    "zh-Hant": "ISTV 烏茲別克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌兹别克斯坦的宽带",

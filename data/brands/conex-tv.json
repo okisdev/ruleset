@@ -1,7 +1,7 @@
 {
-  "name": "Conex TV",
-  "zh": "Conex TV",
-  "zhHant": "Conex TV",
+  "names": {
+    "en": "Conex TV"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

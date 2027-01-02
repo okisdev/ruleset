@@ -1,7 +1,9 @@
 {
-  "name": "Wukong",
-  "zh": "悟空租车",
-  "zhHant": "悟空租車",
+  "names": {
+    "en": "Wukong",
+    "zh-Hans": "悟空租车",
+    "zh-Hant": "悟空租車"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "租车",

@@ -1,7 +1,9 @@
 {
-  "name": "Lion Air",
-  "zh": "狮子航空",
-  "zhHant": "獅子航空",
+  "names": {
+    "en": "Lion Air",
+    "zh-Hans": "狮子航空",
+    "zh-Hant": "獅子航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Nivea",
-  "zh": "妮维雅",
-  "zhHant": "妮維雅",
+  "names": {
+    "en": "Nivea",
+    "zh-Hans": "妮维雅",
+    "zh-Hant": "妮維雅"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

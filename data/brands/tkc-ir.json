@@ -1,7 +1,7 @@
 {
-  "name": "Telecommunication Kish Company",
-  "zh": "Telecommunication Kish Company",
-  "zhHant": "Telecommunication Kish Company",
+  "names": {
+    "en": "Telecommunication Kish Company"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的运营商",

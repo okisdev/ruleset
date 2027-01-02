@@ -1,7 +1,7 @@
 {
-  "name": "LAZ Parking",
-  "zh": "LAZ Parking",
-  "zhHant": "LAZ Parking",
+  "names": {
+    "en": "LAZ Parking"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "美国的停车场",

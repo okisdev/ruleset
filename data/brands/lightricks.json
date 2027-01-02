@@ -1,7 +1,7 @@
 {
-  "name": "Lightricks",
-  "zh": "Lightricks",
-  "zhHant": "Lightricks",
+  "names": {
+    "en": "Lightricks"
+  },
   "category": "productivity",
   "type": "software",
   "about": "修图",

@@ -1,7 +1,9 @@
 {
-  "name": "eSign",
-  "zh": "e 签宝",
-  "zhHant": "e 籤寶",
+  "names": {
+    "en": "eSign",
+    "zh-Hans": "e 签宝",
+    "zh-Hant": "e 籤寶"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "电子签名",

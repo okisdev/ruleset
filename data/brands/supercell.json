@@ -1,7 +1,9 @@
 {
-  "name": "Supercell",
-  "zh": "超级细胞",
-  "zhHant": "超級細胞",
+  "names": {
+    "en": "Supercell",
+    "zh-Hans": "超级细胞",
+    "zh-Hant": "超級細胞"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "部落冲突",

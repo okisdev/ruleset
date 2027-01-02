@@ -1,7 +1,9 @@
 {
-  "name": "MPFA",
-  "zh": "积金局",
-  "zhHant": "積金局",
+  "names": {
+    "en": "MPFA",
+    "zh-Hans": "积金局",
+    "zh-Hant": "積金局"
+  },
   "category": "finance",
   "type": "fund",
   "about": "香港的强积金监管",

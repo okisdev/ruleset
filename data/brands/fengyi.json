@@ -1,7 +1,9 @@
 {
-  "name": "Fengyi Zushi",
-  "zh": "丰 e 足食",
-  "zhHant": "豐 e 足食",
+  "names": {
+    "en": "Fengyi Zushi",
+    "zh-Hans": "丰 e 足食",
+    "zh-Hant": "豐 e 足食"
+  },
   "owner": "sf-holding",
   "category": "shopping",
   "type": "vending",

@@ -1,7 +1,9 @@
 {
-  "name": "roseonly",
-  "zh": "诺誓",
-  "zhHant": "諾誓",
+  "names": {
+    "en": "roseonly",
+    "zh-Hans": "诺誓",
+    "zh-Hant": "諾誓"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "鲜花",

@@ -1,7 +1,7 @@
 {
-  "name": "Zoff",
-  "zh": "Zoff",
-  "zhHant": "Zoff",
+  "names": {
+    "en": "Zoff"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "日本的眼镜",

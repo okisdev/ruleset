@@ -1,7 +1,9 @@
 {
-  "name": "Morgan Stanley",
-  "zh": "摩根士丹利",
-  "zhHant": "摩根士丹利",
+  "names": {
+    "en": "Morgan Stanley",
+    "zh-Hans": "摩根士丹利",
+    "zh-Hant": "摩根士丹利"
+  },
   "category": "finance",
   "type": "bank",
   "about": "投资银行",

@@ -1,7 +1,9 @@
 {
-  "name": "Yettel Bulgaria",
-  "zh": "Yettel 保加利亚",
-  "zhHant": "Yettel 保加利亞",
+  "names": {
+    "en": "Yettel Bulgaria",
+    "zh-Hans": "Yettel 保加利亚",
+    "zh-Hant": "Yettel 保加利亞"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

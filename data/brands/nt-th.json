@@ -1,7 +1,9 @@
 {
-  "name": "National Telecom Thailand",
-  "zh": "National Telecom 泰国",
-  "zhHant": "National Telecom 泰國",
+  "names": {
+    "en": "National Telecom Thailand",
+    "zh-Hans": "National Telecom 泰国",
+    "zh-Hant": "National Telecom 泰國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "泰国的运营商",

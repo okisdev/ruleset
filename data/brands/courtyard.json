@@ -1,7 +1,9 @@
 {
-  "name": "Courtyard by Marriott",
-  "zh": "万怡酒店",
-  "zhHant": "萬怡酒店",
+  "names": {
+    "en": "Courtyard by Marriott",
+    "zh-Hans": "万怡酒店",
+    "zh-Hant": "萬怡酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

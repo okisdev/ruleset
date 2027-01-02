@@ -1,7 +1,7 @@
 {
-  "name": "Cabo Verde Express",
-  "zh": "Cabo Verde Express",
-  "zhHant": "Cabo Verde Express",
+  "names": {
+    "en": "Cabo Verde Express"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "佛得角的航空公司",

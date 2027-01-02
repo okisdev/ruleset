@@ -1,7 +1,7 @@
 {
-  "name": "ReelShort",
-  "zh": "ReelShort",
-  "zhHant": "ReelShort",
+  "names": {
+    "en": "ReelShort"
+  },
   "category": "video",
   "type": "streaming",
   "about": "短剧",

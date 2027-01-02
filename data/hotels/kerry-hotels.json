@@ -1,5 +1,5 @@
 {
-  "kerry-hotel-beijing": {"region":"cn","name":"Kerry Hotel, Beijing","city":"Beijing","address":"18F Kerry Hotel, 100020","phone":"+861065618833","url":"https://www.shangri-la.com/beijing/kerry","position":[116.4522,39.9125],"source":"https://overturemaps.org/","checked":"2026-12-28"},
-  "kerry-hotel-hong-kong": {"region":"hk","name":"Kerry Hotel, Hong Kong","city":"Hong Kong","address":"38 Hung Ling St","phone":"+85222525888","url":"https://www.shangri-la.com/hongkong/kerry","position":[114.1839,22.3056],"source":"https://overturemaps.org/","checked":"2026-12-28"},
-  "kerry-hotel-pudong-shanghai": {"region":"cn","name":"Kerry Hotel Pudong, Shanghai","city":"Shanghai","address":"花木路，浦东","phone":"+862161698888","url":"https://www.shangri-la.com/shanghai/kerryhotelpudong","position":[121.5593,31.2152],"source":"https://overturemaps.org/","checked":"2026-12-28"}
+  "kerry-hotel-beijing": {"region":"cn","names":{"en":"Kerry Hotel, Beijing"},"city":"Beijing","address":"18F Kerry Hotel, 100020","phone":"+861065618833","url":"https://www.shangri-la.com/beijing/kerry","position":[116.4522,39.9125],"source":"https://overturemaps.org/","checked":"2026-12-28"},
+  "kerry-hotel-hong-kong": {"region":"hk","names":{"en":"Kerry Hotel, Hong Kong"},"city":"Hong Kong","address":"38 Hung Ling St","phone":"+85222525888","url":"https://www.shangri-la.com/hongkong/kerry","position":[114.1839,22.3056],"source":"https://overturemaps.org/","checked":"2026-12-28"},
+  "kerry-hotel-pudong-shanghai": {"region":"cn","names":{"en":"Kerry Hotel Pudong, Shanghai"},"city":"Shanghai","address":"花木路，浦东","phone":"+862161698888","url":"https://www.shangri-la.com/shanghai/kerryhotelpudong","position":[121.5593,31.2152],"source":"https://overturemaps.org/","checked":"2026-12-28"}
 }

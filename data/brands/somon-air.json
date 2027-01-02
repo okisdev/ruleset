@@ -1,7 +1,9 @@
 {
-  "name": "Somon Air",
-  "zh": "索蒙航空",
-  "zhHant": "索蒙航空",
+  "names": {
+    "en": "Somon Air",
+    "zh-Hans": "索蒙航空",
+    "zh-Hant": "索蒙航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "塔吉克斯坦的航空公司",

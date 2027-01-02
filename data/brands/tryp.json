@@ -1,7 +1,9 @@
 {
-  "name": "TRYP by Wyndham",
-  "zh": "爵怡温德姆酒店",
-  "zhHant": "爵怡溫德姆酒店",
+  "names": {
+    "en": "TRYP by Wyndham",
+    "zh-Hans": "爵怡温德姆酒店",
+    "zh-Hant": "爵怡溫德姆酒店"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

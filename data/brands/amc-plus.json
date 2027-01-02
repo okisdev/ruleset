@@ -1,7 +1,7 @@
 {
-  "name": "AMC+",
-  "zh": "AMC+",
-  "zhHant": "AMC+",
+  "names": {
+    "en": "AMC+"
+  },
   "category": "video",
   "type": "streaming",
   "about": "影视会员",

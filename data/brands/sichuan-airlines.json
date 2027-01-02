@@ -1,7 +1,9 @@
 {
-  "name": "Sichuan Airlines",
-  "zh": "四川航空",
-  "zhHant": "四川航空",
+  "names": {
+    "en": "Sichuan Airlines",
+    "zh-Hans": "四川航空",
+    "zh-Hant": "四川航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

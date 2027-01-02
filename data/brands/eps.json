@@ -1,7 +1,9 @@
 {
-  "name": "EPS",
-  "zh": "易办事",
-  "zhHant": "易辦事",
+  "names": {
+    "en": "EPS",
+    "zh-Hans": "易办事",
+    "zh-Hant": "易辦事"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

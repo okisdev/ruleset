@@ -1,7 +1,7 @@
 {
-  "name": "Smartfren",
-  "zh": "Smartfren",
-  "zhHant": "Smartfren",
+  "names": {
+    "en": "Smartfren"
+  },
   "owner": "xlsmart",
   "category": "lifestyle",
   "type": "telecom",

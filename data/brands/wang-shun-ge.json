@@ -1,7 +1,9 @@
 {
-  "name": "Wang Shun Ge",
-  "zh": "旺顺阁",
-  "zhHant": "旺順閣",
+  "names": {
+    "en": "Wang Shun Ge",
+    "zh-Hans": "旺顺阁",
+    "zh-Hant": "旺順閣"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "鱼头",

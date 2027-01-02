@@ -1,7 +1,9 @@
 {
-  "name": "Haojue",
-  "zh": "豪爵",
-  "zhHant": "豪爵",
+  "names": {
+    "en": "Haojue",
+    "zh-Hans": "豪爵",
+    "zh-Hant": "豪爵"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "摩托车",

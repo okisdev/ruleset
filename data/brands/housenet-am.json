@@ -1,7 +1,9 @@
 {
-  "name": "HouseNet Armenia",
-  "zh": "HouseNet 亚美尼亚",
-  "zhHant": "HouseNet 亞美尼亞",
+  "names": {
+    "en": "HouseNet Armenia",
+    "zh-Hans": "HouseNet 亚美尼亚",
+    "zh-Hant": "HouseNet 亞美尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的宽带",

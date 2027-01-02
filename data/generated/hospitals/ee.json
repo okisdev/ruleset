@@ -1,4 +1,4 @@
 {
-  "00wpg5z42": {"name":"East Tallinn Central Hospital","aliases":["Ida-Tallinna Keskhaigla"],"place":"Tallinn","position":[24.7535,59.437],"near":true,"domains":["itk.ee"],"url":"https://www.itk.ee/en","established":1785,"links":0},
-  "01dm91j21": {"name":"Tartu University Hospital","zh":"塔尔图大学诊所","zhHant":"塔爾圖大學診所","local":"Tartu Ülikooli Kliinikum","aliases":["Tartu Hospital","Tartu University Clinic"],"place":"Tartu","position":[26.7,58.37],"domains":["kliinikum.ee"],"url":"https://www.kliinikum.ee","established":1804,"links":8}
+  "00wpg5z42": {"names":{"en":"East Tallinn Central Hospital"},"aliases":["Ida-Tallinna Keskhaigla"],"place":"Tallinn","position":[24.7535,59.437],"near":true,"domains":["itk.ee"],"url":"https://www.itk.ee/en","established":1785,"links":0},
+  "01dm91j21": {"names":{"en":"Tartu University Hospital","zh-Hans":"塔尔图大学诊所","zh-Hant":"塔爾圖大學診所","et":"Tartu Ülikooli Kliinikum"},"aliases":["Tartu Hospital","Tartu University Clinic"],"place":"Tartu","position":[26.7,58.37],"domains":["kliinikum.ee"],"url":"https://www.kliinikum.ee","established":1804,"links":8}
 }

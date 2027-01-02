@@ -1,7 +1,7 @@
 {
-  "name": "Vilcom Networks",
-  "zh": "Vilcom Networks",
-  "zhHant": "Vilcom Networks",
+  "names": {
+    "en": "Vilcom Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的宽带",

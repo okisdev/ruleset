@@ -1,7 +1,9 @@
 {
-  "name": "HEAD",
-  "zh": "海德",
-  "zhHant": "海德",
+  "names": {
+    "en": "HEAD",
+    "zh-Hans": "海德",
+    "zh-Hant": "海德"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "网球与滑雪",

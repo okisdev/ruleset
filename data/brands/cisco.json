@@ -1,7 +1,9 @@
 {
-  "name": "Cisco",
-  "zh": "思科",
-  "zhHant": "思科",
+  "names": {
+    "en": "Cisco",
+    "zh-Hans": "思科",
+    "zh-Hant": "思科"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "网络设备",

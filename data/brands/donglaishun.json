@@ -1,7 +1,9 @@
 {
-  "name": "Donglaishun",
-  "zh": "东来顺",
-  "zhHant": "東來順",
+  "names": {
+    "en": "Donglaishun",
+    "zh-Hans": "东来顺",
+    "zh-Hant": "東來順"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "涮羊肉",

@@ -1,7 +1,7 @@
 {
-  "name": "REI",
-  "zh": "REI",
-  "zhHant": "REI",
+  "names": {
+    "en": "REI"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "美国的户外用品",

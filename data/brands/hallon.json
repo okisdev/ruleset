@@ -1,7 +1,7 @@
 {
-  "name": "Hallon",
-  "zh": "Hallon",
-  "zhHant": "Hallon",
+  "names": {
+    "en": "Hallon"
+  },
   "owner": "ck-hutchison",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Ritual",
-  "zh": "Ritual",
-  "zhHant": "Ritual",
+  "names": {
+    "en": "Ritual"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "维生素",

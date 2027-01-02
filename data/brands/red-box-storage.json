@@ -1,7 +1,9 @@
 {
-  "name": "Red Box Storage",
-  "zh": "红盒迷你仓",
-  "zhHant": "紅盒迷你倉",
+  "names": {
+    "en": "Red Box Storage",
+    "zh-Hans": "红盒迷你仓",
+    "zh-Hant": "紅盒迷你倉"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "香港的迷你仓",

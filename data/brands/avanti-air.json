@@ -1,7 +1,7 @@
 {
-  "name": "Avanti Air",
-  "zh": "Avanti Air",
-  "zhHant": "Avanti Air",
+  "names": {
+    "en": "Avanti Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "德国的航空公司",

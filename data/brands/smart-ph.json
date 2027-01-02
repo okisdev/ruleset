@@ -1,7 +1,9 @@
 {
-  "name": "Smart Philippines",
-  "zh": "Smart 菲律宾",
-  "zhHant": "Smart 菲律賓",
+  "names": {
+    "en": "Smart Philippines",
+    "zh-Hans": "Smart 菲律宾",
+    "zh-Hant": "Smart 菲律賓"
+  },
   "owner": "pldt",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Zambia Airways",
-  "zh": "赞比亚航空",
-  "zhHant": "贊比亞航空",
+  "names": {
+    "en": "Zambia Airways",
+    "zh-Hans": "赞比亚航空",
+    "zh-Hant": "贊比亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "赞比亚的航空公司"

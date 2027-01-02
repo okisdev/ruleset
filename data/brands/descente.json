@@ -1,7 +1,9 @@
 {
-  "name": "Descente",
-  "zh": "迪桑特",
-  "zhHant": "迪桑特",
+  "names": {
+    "en": "Descente",
+    "zh-Hans": "迪桑特",
+    "zh-Hant": "迪桑特"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动服",

@@ -1,7 +1,9 @@
 {
-  "name": "TamJai SamGor",
-  "zh": "谭仔三哥米线",
-  "zhHant": "譚仔三哥米線",
+  "names": {
+    "en": "TamJai SamGor",
+    "zh-Hans": "谭仔三哥米线",
+    "zh-Hant": "譚仔三哥米線"
+  },
   "owner": "tam-jai-international",
   "category": "lifestyle",
   "type": "restaurant",

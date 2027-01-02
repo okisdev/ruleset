@@ -1,7 +1,7 @@
 {
-  "name": "Fitness First",
-  "zh": "Fitness First",
-  "zhHant": "Fitness First",
+  "names": {
+    "en": "Fitness First"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "健身房",

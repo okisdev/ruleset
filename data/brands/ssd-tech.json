@@ -1,7 +1,7 @@
 {
-  "name": "SSD-Tech",
-  "zh": "SSD-Tech",
-  "zhHant": "SSD-Tech",
+  "names": {
+    "en": "SSD-Tech"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

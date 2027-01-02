@@ -1,7 +1,7 @@
 {
-  "name": "Elektrosvyaz Dagestan",
-  "zh": "Elektrosvyaz Dagestan",
-  "zhHant": "Elektrosvyaz Dagestan",
+  "names": {
+    "en": "Elektrosvyaz Dagestan"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

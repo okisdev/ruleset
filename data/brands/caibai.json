@@ -1,7 +1,9 @@
 {
-  "name": "Caibai",
-  "zh": "菜百首饰",
-  "zhHant": "菜百首飾",
+  "names": {
+    "en": "Caibai",
+    "zh-Hans": "菜百首饰",
+    "zh-Hant": "菜百首飾"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "金饰",

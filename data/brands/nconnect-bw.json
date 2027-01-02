@@ -1,7 +1,9 @@
 {
-  "name": "NConnect Botswana",
-  "zh": "NConnect 博茨瓦纳",
-  "zhHant": "NConnect 博茨瓦納",
+  "names": {
+    "en": "NConnect Botswana",
+    "zh-Hans": "NConnect 博茨瓦纳",
+    "zh-Hant": "NConnect 博茨瓦納"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "博茨瓦纳的宽带",

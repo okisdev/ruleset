@@ -1,7 +1,9 @@
 {
-  "name": "Maruetsu",
-  "zh": "丸悦",
-  "zhHant": "丸悦",
+  "names": {
+    "en": "Maruetsu",
+    "zh-Hans": "丸悦",
+    "zh-Hant": "丸悦"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "日本的超市",

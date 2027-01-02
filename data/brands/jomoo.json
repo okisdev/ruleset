@@ -1,7 +1,9 @@
 {
-  "name": "Jomoo",
-  "zh": "九牧",
-  "zhHant": "九牧",
+  "names": {
+    "en": "Jomoo",
+    "zh-Hans": "九牧",
+    "zh-Hant": "九牧"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

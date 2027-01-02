@@ -1,7 +1,7 @@
 {
-  "name": "StudioRes",
-  "zh": "StudioRes",
-  "zhHant": "StudioRes",
+  "names": {
+    "en": "StudioRes"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

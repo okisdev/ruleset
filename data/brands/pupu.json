@@ -1,7 +1,9 @@
 {
-  "name": "Pupu",
-  "zh": "朴朴超市",
-  "zhHant": "樸樸超市",
+  "names": {
+    "en": "Pupu",
+    "zh-Hans": "朴朴超市",
+    "zh-Hant": "樸樸超市"
+  },
   "category": "shopping",
   "type": "fresh-food",
   "about": "即时生鲜",

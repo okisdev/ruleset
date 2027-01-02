@@ -1,7 +1,9 @@
 {
-  "name": "Bona Cinemas",
-  "zh": "博纳国际影城",
-  "zhHant": "博納國際影城",
+  "names": {
+    "en": "Bona Cinemas",
+    "zh-Hans": "博纳国际影城",
+    "zh-Hant": "博納國際影城"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "影院",

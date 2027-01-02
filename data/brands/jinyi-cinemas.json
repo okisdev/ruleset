@@ -1,7 +1,9 @@
 {
-  "name": "Jinyi Cinemas",
-  "zh": "金逸影城",
-  "zhHant": "金逸影城",
+  "names": {
+    "en": "Jinyi Cinemas",
+    "zh-Hans": "金逸影城",
+    "zh-Hant": "金逸影城"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "影院",

@@ -1,7 +1,7 @@
 {
-  "name": "Sepehran Airlines",
-  "zh": "Sepehran Airlines",
-  "zhHant": "Sepehran Airlines",
+  "names": {
+    "en": "Sepehran Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司",

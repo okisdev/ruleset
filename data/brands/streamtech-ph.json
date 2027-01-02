@@ -1,7 +1,7 @@
 {
-  "name": "Streamtech",
-  "zh": "Streamtech",
-  "zhHant": "Streamtech",
+  "names": {
+    "en": "Streamtech"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

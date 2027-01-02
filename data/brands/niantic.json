@@ -1,7 +1,7 @@
 {
-  "name": "Niantic",
-  "zh": "Niantic",
-  "zhHant": "Niantic",
+  "names": {
+    "en": "Niantic"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "宝可梦 GO",

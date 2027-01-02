@@ -1,7 +1,9 @@
 {
-  "name": "UNHCR",
-  "zh": "联合国难民署",
-  "zhHant": "聯合國難民署",
+  "names": {
+    "en": "UNHCR",
+    "zh-Hans": "联合国难民署",
+    "zh-Hant": "聯合國難民署"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "难民",

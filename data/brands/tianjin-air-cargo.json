@@ -1,7 +1,9 @@
 {
-  "name": "Tianjin Air Cargo",
-  "zh": "天津货运航空",
-  "zhHant": "天津貨運航空",
+  "names": {
+    "en": "Tianjin Air Cargo",
+    "zh-Hans": "天津货运航空",
+    "zh-Hant": "天津貨運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的货运航空公司"

@@ -1,7 +1,9 @@
 {
-  "name": "Moncler",
-  "zh": "盟可睐",
-  "zhHant": "盟可睞",
+  "names": {
+    "en": "Moncler",
+    "zh-Hans": "盟可睐",
+    "zh-Hant": "盟可睞"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "羽绒服",

@@ -1,7 +1,9 @@
 {
-  "name": "NHS",
-  "zh": "英国国民保健署",
-  "zhHant": "英國國民保健署",
+  "names": {
+    "en": "NHS",
+    "zh-Hans": "英国国民保健署",
+    "zh-Hant": "英國國民保健署"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "英国的公立医疗",

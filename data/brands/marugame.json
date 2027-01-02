@@ -1,7 +1,9 @@
 {
-  "name": "Marugame Udon",
-  "zh": "丸龟制面",
-  "zhHant": "丸龜製麵",
+  "names": {
+    "en": "Marugame Udon",
+    "zh-Hans": "丸龟制面",
+    "zh-Hant": "丸龜製麵"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "乌冬",

@@ -1,7 +1,7 @@
 {
-  "name": "DMM",
-  "zh": "DMM",
-  "zhHant": "DMM",
+  "names": {
+    "en": "DMM"
+  },
   "category": "video",
   "type": "streaming",
   "about": "日本的数字内容",

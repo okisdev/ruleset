@@ -1,7 +1,9 @@
 {
-  "name": "Telemach Montenegro",
-  "zh": "Telemach 黑山",
-  "zhHant": "Telemach 黑山",
+  "names": {
+    "en": "Telemach Montenegro",
+    "zh-Hans": "Telemach 黑山",
+    "zh-Hant": "Telemach 黑山"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "黑山的宽带",

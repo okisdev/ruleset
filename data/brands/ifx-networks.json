@@ -1,7 +1,7 @@
 {
-  "name": "IFX Networks",
-  "zh": "IFX Networks",
-  "zhHant": "IFX Networks",
+  "names": {
+    "en": "IFX Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多国的宽带",

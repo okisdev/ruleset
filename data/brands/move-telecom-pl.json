@@ -1,7 +1,9 @@
 {
-  "name": "Move Telecom Poland",
-  "zh": "Move Telecom 波兰",
-  "zhHant": "Move Telecom 波蘭",
+  "names": {
+    "en": "Move Telecom Poland",
+    "zh-Hans": "Move Telecom 波兰",
+    "zh-Hant": "Move Telecom 波蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "London Eye",
-  "zh": "伦敦眼",
-  "zhHant": "倫敦眼",
+  "names": {
+    "en": "London Eye",
+    "zh-Hans": "伦敦眼",
+    "zh-Hant": "倫敦眼"
+  },
   "owner": "merlin",
   "category": "lifestyle",
   "type": "attraction",

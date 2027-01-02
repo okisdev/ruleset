@@ -1,7 +1,9 @@
 {
-  "name": "GlobalCell Georgia",
-  "zh": "GlobalCell 格鲁吉亚",
-  "zhHant": "GlobalCell 格魯吉亞",
+  "names": {
+    "en": "GlobalCell Georgia",
+    "zh-Hans": "GlobalCell 格鲁吉亚",
+    "zh-Hant": "GlobalCell 格魯吉亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的虚拟运营商",

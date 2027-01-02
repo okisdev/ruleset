@@ -1,7 +1,9 @@
 {
-  "name": "Xingfu Xibing",
-  "zh": "幸福西饼",
-  "zhHant": "幸福西餅",
+  "names": {
+    "en": "Xingfu Xibing",
+    "zh-Hans": "幸福西饼",
+    "zh-Hant": "幸福西餅"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "蛋糕",

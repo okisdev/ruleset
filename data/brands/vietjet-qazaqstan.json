@@ -1,7 +1,7 @@
 {
-  "name": "Vietjet Qazaqstan",
-  "zh": "Vietjet Qazaqstan",
-  "zhHant": "Vietjet Qazaqstan",
+  "names": {
+    "en": "Vietjet Qazaqstan"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "哈萨克斯坦的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Eslite",
-  "zh": "诚品",
-  "zhHant": "誠品",
+  "names": {
+    "en": "Eslite",
+    "zh-Hans": "诚品",
+    "zh-Hant": "誠品"
+  },
   "category": "shopping",
   "type": "books",
   "about": "书店和生活百货",

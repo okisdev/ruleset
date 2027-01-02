@@ -1,7 +1,7 @@
 {
-  "name": "The Habit Burger Grill",
-  "zh": "The Habit Burger Grill",
-  "zhHant": "The Habit Burger Grill",
+  "names": {
+    "en": "The Habit Burger Grill"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "西岸的汉堡",

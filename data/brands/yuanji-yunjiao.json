@@ -1,7 +1,9 @@
 {
-  "name": "Yuanji Yunjiao",
-  "zh": "袁记云饺",
-  "zhHant": "袁記雲餃",
+  "names": {
+    "en": "Yuanji Yunjiao",
+    "zh-Hans": "袁记云饺",
+    "zh-Hant": "袁記雲餃"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "云吞饺子",

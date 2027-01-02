@@ -1,7 +1,9 @@
 {
-  "name": "Raffles Hotels",
-  "zh": "莱佛士酒店",
-  "zhHant": "萊佛士酒店",
+  "names": {
+    "en": "Raffles Hotels",
+    "zh-Hans": "莱佛士酒店",
+    "zh-Hant": "萊佛士酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

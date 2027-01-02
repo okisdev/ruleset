@@ -1,7 +1,7 @@
 {
-  "name": "OVIO",
-  "zh": "OVIO",
-  "zhHant": "OVIO",
+  "names": {
+    "en": "OVIO"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的宽带",

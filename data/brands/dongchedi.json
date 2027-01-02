@@ -1,7 +1,9 @@
 {
-  "name": "Dongchedi",
-  "zh": "懂车帝",
-  "zhHant": "懂車帝",
+  "names": {
+    "en": "Dongchedi",
+    "zh-Hans": "懂车帝",
+    "zh-Hant": "懂車帝"
+  },
   "owner": "bytedance",
   "category": "lifestyle",
   "type": "car-dealer",

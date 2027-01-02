@@ -1,7 +1,7 @@
 {
-  "name": "Kayak",
-  "zh": "Kayak",
-  "zhHant": "Kayak",
+  "names": {
+    "en": "Kayak"
+  },
   "owner": "booking-holdings",
   "category": "lifestyle",
   "type": "travel",

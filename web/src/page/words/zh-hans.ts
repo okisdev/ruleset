@@ -6,7 +6,6 @@ const number = new Intl.NumberFormat('zh-Hans');
 export const zhHans: Words = {
   tag: 'zh-Hans',
   self: '简体中文',
-  field: 'zh',
   fonts: () => Promise.all([import('@mokiea/fonts-cjk/sc/400.css'), import('@mokiea/fonts-cjk/sc/600.css')]),
   stack: ['Mokiea Sans', 'Mokiea Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'sans-serif'],
   description: '在地图上看各个国家和地区的品牌、运营商、航空公司和机场，查一个域名、号码、网络代码或 IP 地址属于谁。',

@@ -1,7 +1,9 @@
 {
-  "name": "DIGI Portugal",
-  "zh": "DIGI 葡萄牙",
-  "zhHant": "DIGI 葡萄牙",
+  "names": {
+    "en": "DIGI Portugal",
+    "zh-Hans": "DIGI 葡萄牙",
+    "zh-Hant": "DIGI 葡萄牙"
+  },
   "owner": "digi-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Sohu",
-  "zh": "搜狐",
-  "zhHant": "搜狐",
+  "names": {
+    "en": "Sohu",
+    "zh-Hans": "搜狐",
+    "zh-Hant": "搜狐"
+  },
   "category": "news",
   "type": "news",
   "domains": [

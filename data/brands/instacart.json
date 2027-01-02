@@ -1,7 +1,7 @@
 {
-  "name": "Instacart",
-  "zh": "Instacart",
-  "zhHant": "Instacart",
+  "names": {
+    "en": "Instacart"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的超市代购配送",

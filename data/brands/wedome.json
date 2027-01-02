@@ -1,7 +1,9 @@
 {
-  "name": "Wedome",
-  "zh": "味多美",
-  "zhHant": "味多美",
+  "names": {
+    "en": "Wedome",
+    "zh-Hans": "味多美",
+    "zh-Hant": "味多美"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "蛋糕",

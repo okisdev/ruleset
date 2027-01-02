@@ -176,7 +176,7 @@ test('light rail shows special trains, minutes, words instead of a time, and tra
   const platform = (platform_id, ...route_list) => ({ platform_id, route_list });
   const board = (...platform_list) =>
     read('pearl/boards/LR-600', { status: 1, system_time: stamp, platform_list: platform_list });
-  const towards = { name: 'Siu Hong', zhHant: '兆康' };
+  const towards = { en: 'Siu Hong', 'zh-Hant': '兆康' };
   const { rows } = await board(
     platform(
       3,
@@ -196,14 +196,14 @@ test('light rail shows special trains, minutes, words instead of a time, and tra
     { platform_id: 1, end_service_status: 1 },
   );
   assert.deepEqual(rows, [
-    { line: '751', platform: '2', towards, label: { name: '-', zhHant: '-' }, stopped: true },
+    { line: '751', platform: '2', towards, label: { en: '-', 'zh-Hant': '-' }, stopped: true },
     {
       line: '751P*',
       platform: '3',
       towards,
-      label: { name: 'Departing', zhHant: '正在離開' },
+      label: { en: 'Departing', 'zh-Hant': '正在離開' },
       cars: 2,
-      remark: { name: 'To Tin Yat', zhHant: '往天逸' },
+      remark: { en: 'To Tin Yat', 'zh-Hant': '往天逸' },
       special: true,
     },
     { line: '751', platform: '3', towards, time: morning + 480_000, cars: 1, arrives: true },
@@ -227,13 +227,13 @@ test('traffic news counts when it is about the railways or trams, and for a day'
   assert.deepEqual(await notices(news('MTR &amp; bus service change', '港鐵服務更改', '2027-01-02T09:00:00')), [
     {
       kind: 'service',
-      text: { name: 'MTR & bus service change', zhHant: '港鐵服務更改' },
+      text: { en: 'MTR & bus service change', 'zh-Hant': '港鐵服務更改' },
       published: Date.parse('2027-01-02T09:00:00+08:00'),
     },
   ]);
   for (const en of ['Light Rail', 'East Rail Line', 'Airport Express train', 'Hong Kong Tramways'])
     assert.equal((await notices(news(en))).length, 1, en);
-  assert.deepEqual((await notices(news('', '電車服務受阻')))[0].text, { zhHant: '電車服務受阻' });
+  assert.deepEqual((await notices(news('', '電車服務受阻')))[0].text, { 'zh-Hant': '電車服務受阻' });
   assert.deepEqual(await notices(news('Road closed near the airport', '道路封閉')), []);
   assert.equal((await notices(news('MTR'), morning + 86_400_000)).length, 1);
   assert.deepEqual(await notices(news('MTR'), morning + 86_401_000), []);
@@ -270,9 +270,9 @@ test('a line in normal service is told from one with a delay, and an old status 
     {
       updated: Date.parse(made['dc:date']),
       notices: [
-        { kind: 'service', lines: ['JR-East.Yamanote'], normal: true, text: { local: calm.ja }, published },
-        { kind: 'service', lines: ['Toei.Asakusa'], normal: true, text: { local: calm.ja }, published },
-        { kind: 'service', lines: ['Toei.Oedo'], text: { local: delay.ja, name: delay.en }, published },
+        { kind: 'service', lines: ['JR-East.Yamanote'], normal: true, text: { ja: calm.ja }, published },
+        { kind: 'service', lines: ['Toei.Asakusa'], normal: true, text: { ja: calm.ja }, published },
+        { kind: 'service', lines: ['Toei.Oedo'], text: { ja: delay.ja, en: delay.en }, published },
       ],
     },
   );
@@ -284,7 +284,7 @@ test('a line in normal service is told from one with a delay, and an old status 
     kind: 'service',
     lines: ['Toei.Mita'],
     normal: true,
-    text: { local: '平常運転' },
+    text: { ja: '平常運転' },
     published,
   });
 

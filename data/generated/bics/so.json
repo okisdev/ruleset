@@ -1,4 +1,4 @@
 {
-  "BMISSOSM": {"name":"Banque Misr S.A.E.","local":"بنك مصر ش.م.م.","lei":"549300ZW0H9ORV7CWL52"},
-  "SSBMSOSM": {"name":"SALAAM SOMALI BANK","lei":"549300SD749BZ9F3DJ64"}
+  "BMISSOSM": {"names":{"en":"Banque Misr S.A.E.","ar":"بنك مصر ش.م.م."},"lei":"549300ZW0H9ORV7CWL52"},
+  "SSBMSOSM": {"names":{"en":"SALAAM SOMALI BANK"},"lei":"549300SD749BZ9F3DJ64"}
 }

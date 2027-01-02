@@ -1,7 +1,9 @@
 {
-  "name": "Telekabel Bulgaria",
-  "zh": "Telekabel 保加利亚",
-  "zhHant": "Telekabel 保加利亞",
+  "names": {
+    "en": "Telekabel Bulgaria",
+    "zh-Hans": "Telekabel 保加利亚",
+    "zh-Hant": "Telekabel 保加利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "保加利亚的宽带",

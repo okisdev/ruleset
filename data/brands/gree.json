@@ -1,7 +1,9 @@
 {
-  "name": "Gree",
-  "zh": "格力",
-  "zhHant": "格力",
+  "names": {
+    "en": "Gree",
+    "zh-Hans": "格力",
+    "zh-Hant": "格力"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "空调",

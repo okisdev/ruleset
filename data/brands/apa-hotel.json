@@ -1,7 +1,9 @@
 {
-  "name": "APA Hotel",
-  "zh": "APA 酒店",
-  "zhHant": "APA 酒店",
+  "names": {
+    "en": "APA Hotel",
+    "zh-Hans": "APA 酒店",
+    "zh-Hant": "APA 酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "日本的商务酒店",

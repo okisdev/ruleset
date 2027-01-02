@@ -1,7 +1,9 @@
 {
-  "name": "Watsons Water",
-  "zh": "屈臣氏蒸馏水",
-  "zhHant": "屈臣氏蒸餾水",
+  "names": {
+    "en": "Watsons Water",
+    "zh-Hans": "屈臣氏蒸馏水",
+    "zh-Hant": "屈臣氏蒸餾水"
+  },
   "owner": "as-watson",
   "category": "shopping",
   "type": "food-beverage",

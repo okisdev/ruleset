@@ -1,7 +1,7 @@
 {
-  "name": "MiniMax",
-  "zh": "MiniMax",
-  "zhHant": "MiniMax",
+  "names": {
+    "en": "MiniMax"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

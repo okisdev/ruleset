@@ -1,7 +1,7 @@
 {
-  "name": "Udio",
-  "zh": "Udio",
-  "zhHant": "Udio",
+  "names": {
+    "en": "Udio"
+  },
   "category": "ai",
   "type": "ai",
   "about": "音乐生成",

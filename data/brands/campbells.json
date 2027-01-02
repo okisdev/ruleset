@@ -1,7 +1,9 @@
 {
-  "name": "Campbell's",
-  "zh": "金宝汤",
-  "zhHant": "金寶湯",
+  "names": {
+    "en": "Campbell's",
+    "zh-Hans": "金宝汤",
+    "zh-Hant": "金寶湯"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "汤罐头",

@@ -1,7 +1,9 @@
 {
-  "name": "Bright Smart Securities",
-  "zh": "耀才证券",
-  "zhHant": "耀才證券",
+  "names": {
+    "en": "Bright Smart Securities",
+    "zh-Hans": "耀才证券",
+    "zh-Hant": "耀才證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "香港的券商",

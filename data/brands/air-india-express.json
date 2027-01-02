@@ -1,7 +1,9 @@
 {
-  "name": "Air India Express",
-  "zh": "印度快运航空",
-  "zhHant": "印度快運航空",
+  "names": {
+    "en": "Air India Express",
+    "zh-Hans": "印度快运航空",
+    "zh-Hant": "印度快運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度的航空公司",

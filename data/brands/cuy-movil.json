@@ -1,7 +1,7 @@
 {
-  "name": "Cuy Móvil",
-  "zh": "Cuy Móvil",
-  "zhHant": "Cuy Móvil",
+  "names": {
+    "en": "Cuy Móvil"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的虚拟运营商",

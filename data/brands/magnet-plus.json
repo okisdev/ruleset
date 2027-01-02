@@ -1,7 +1,7 @@
 {
-  "name": "Magnet Plus",
-  "zh": "Magnet Plus",
-  "zhHant": "Magnet Plus",
+  "names": {
+    "en": "Magnet Plus"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱尔兰的宽带",

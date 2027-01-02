@@ -1,7 +1,7 @@
 {
-  "name": "Northern Thunderbird Air",
-  "zh": "Northern Thunderbird Air",
-  "zhHant": "Northern Thunderbird Air",
+  "names": {
+    "en": "Northern Thunderbird Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

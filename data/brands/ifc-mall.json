@@ -1,7 +1,9 @@
 {
-  "name": "ifc mall",
-  "zh": "国际金融中心商场",
-  "zhHant": "國際金融中心商場",
+  "names": {
+    "en": "ifc mall",
+    "zh-Hans": "国际金融中心商场",
+    "zh-Hant": "國際金融中心商場"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

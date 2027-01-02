@@ -1,7 +1,7 @@
 {
-  "name": "Amazone Airlines",
-  "zh": "Amazone Airlines",
-  "zhHant": "Amazone Airlines",
+  "names": {
+    "en": "Amazone Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "贝宁的航空公司"

@@ -1,7 +1,7 @@
 {
-  "CEBBBZBZ": {"name":"CENTRAL BANK OF BELIZE","lei":"213800V9HH3WP51GWK07"},
-  "CFADBZB1": {"name":"Comfin, S.A.","lei":"549300GD54M5D18LKU62"},
-  "CHOIBZB1": {"name":"Choice Bank Ltd","lei":"549300ZAV8QQ3E3OVB85"},
-  "FFBRBZB1": {"name":"Freedom Securities Trading Inc.","lei":"549300TYFZ43STXGE267"},
-  "ITREBZB1": {"name":"FX PULSE LTD","lei":"213800EVYSBI2KAA8R59"}
+  "CEBBBZBZ": {"names":{"en":"CENTRAL BANK OF BELIZE"},"lei":"213800V9HH3WP51GWK07"},
+  "CFADBZB1": {"names":{"en":"Comfin, S.A."},"lei":"549300GD54M5D18LKU62"},
+  "CHOIBZB1": {"names":{"en":"Choice Bank Ltd"},"lei":"549300ZAV8QQ3E3OVB85"},
+  "FFBRBZB1": {"names":{"en":"Freedom Securities Trading Inc."},"lei":"549300TYFZ43STXGE267"},
+  "ITREBZB1": {"names":{"en":"FX PULSE LTD"},"lei":"213800EVYSBI2KAA8R59"}
 }

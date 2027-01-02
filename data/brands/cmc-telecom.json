@@ -1,7 +1,7 @@
 {
-  "name": "CMC Telecom",
-  "zh": "CMC Telecom",
-  "zhHant": "CMC Telecom",
+  "names": {
+    "en": "CMC Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的宽带",

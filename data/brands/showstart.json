@@ -1,7 +1,9 @@
 {
-  "name": "Showstart",
-  "zh": "秀动",
-  "zhHant": "秀動",
+  "names": {
+    "en": "Showstart",
+    "zh-Hans": "秀动",
+    "zh-Hant": "秀動"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "演出票务",

@@ -1,7 +1,7 @@
 {
-  "name": "ORCA",
-  "zh": "ORCA",
-  "zhHant": "ORCA",
+  "names": {
+    "en": "ORCA"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "西雅图的交通卡",

@@ -1,7 +1,7 @@
 {
-  "name": "Embou",
-  "zh": "Embou",
-  "zhHant": "Embou",
+  "names": {
+    "en": "Embou"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

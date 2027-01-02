@@ -1,7 +1,9 @@
 {
-  "name": "Funde Sino Life",
-  "zh": "富德生命人寿",
-  "zhHant": "富德生命人壽",
+  "names": {
+    "en": "Funde Sino Life",
+    "zh-Hans": "富德生命人寿",
+    "zh-Hant": "富德生命人壽"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险",

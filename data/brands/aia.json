@@ -1,7 +1,9 @@
 {
-  "name": "AIA",
-  "zh": "友邦保险",
-  "zhHant": "友邦保險",
+  "names": {
+    "en": "AIA",
+    "zh-Hans": "友邦保险",
+    "zh-Hant": "友邦保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "人身保险",

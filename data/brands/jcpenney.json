@@ -1,7 +1,9 @@
 {
-  "name": "JCPenney",
-  "zh": "杰西潘尼",
-  "zhHant": "傑西潘尼",
+  "names": {
+    "en": "JCPenney",
+    "zh-Hans": "杰西潘尼",
+    "zh-Hant": "傑西潘尼"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "美国的百货",

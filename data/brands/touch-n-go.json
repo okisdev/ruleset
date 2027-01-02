@@ -1,7 +1,9 @@
 {
-  "name": "Touch 'n Go",
-  "zh": "一触即通",
-  "zhHant": "一觸即通",
+  "names": {
+    "en": "Touch 'n Go",
+    "zh-Hans": "一触即通",
+    "zh-Hant": "一觸即通"
+  },
   "category": "finance",
   "type": "payment",
   "about": "马来西亚的支付",

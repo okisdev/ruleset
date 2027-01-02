@@ -1,7 +1,9 @@
 {
-  "name": "East West Bank",
-  "zh": "华美银行",
-  "zhHant": "華美銀行",
+  "names": {
+    "en": "East West Bank",
+    "zh-Hans": "华美银行",
+    "zh-Hant": "華美銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的华资银行",

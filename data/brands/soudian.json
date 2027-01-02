@@ -1,7 +1,9 @@
 {
-  "name": "Soudian",
-  "zh": "搜电",
-  "zhHant": "搜電",
+  "names": {
+    "en": "Soudian",
+    "zh-Hans": "搜电",
+    "zh-Hant": "搜電"
+  },
   "category": "lifestyle",
   "type": "power-bank",
   "about": "共享充电宝",

@@ -1,7 +1,9 @@
 {
-  "name": "STARLUX",
-  "zh": "星宇航空",
-  "zhHant": "星宇航空",
+  "names": {
+    "en": "STARLUX",
+    "zh-Hans": "星宇航空",
+    "zh-Hant": "星宇航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "台湾的航空公司",

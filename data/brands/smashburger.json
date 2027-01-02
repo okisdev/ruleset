@@ -1,7 +1,7 @@
 {
-  "name": "Smashburger",
-  "zh": "Smashburger",
-  "zhHant": "Smashburger",
+  "names": {
+    "en": "Smashburger"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的汉堡",

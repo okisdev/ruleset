@@ -1,7 +1,7 @@
 {
-  "name": "Telkomsat",
-  "zh": "Telkomsat",
-  "zhHant": "Telkomsat",
+  "names": {
+    "en": "Telkomsat"
+  },
   "owner": "telkom-indonesia",
   "category": "lifestyle",
   "type": "telecom",

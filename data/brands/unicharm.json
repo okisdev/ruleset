@@ -1,7 +1,9 @@
 {
-  "name": "Unicharm",
-  "zh": "尤妮佳",
-  "zhHant": "尤妮佳",
+  "names": {
+    "en": "Unicharm",
+    "zh-Hans": "尤妮佳",
+    "zh-Hant": "尤妮佳"
+  },
   "category": "shopping",
   "type": "household",
   "about": "卫生用品",

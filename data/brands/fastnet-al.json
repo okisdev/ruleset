@@ -1,7 +1,9 @@
 {
-  "name": "Fastnet Albania",
-  "zh": "Fastnet 阿尔巴尼亚",
-  "zhHant": "Fastnet 阿爾巴尼亞",
+  "names": {
+    "en": "Fastnet Albania",
+    "zh-Hans": "Fastnet 阿尔巴尼亚",
+    "zh-Hant": "Fastnet 阿爾巴尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿尔巴尼亚的宽带",

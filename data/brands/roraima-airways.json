@@ -1,7 +1,7 @@
 {
-  "name": "Roraima Airways",
-  "zh": "Roraima Airways",
-  "zhHant": "Roraima Airways",
+  "names": {
+    "en": "Roraima Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "圭亚那的航空公司",

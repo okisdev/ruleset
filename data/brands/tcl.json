@@ -1,7 +1,7 @@
 {
-  "name": "TCL",
-  "zh": "TCL",
-  "zhHant": "TCL",
+  "names": {
+    "en": "TCL"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "电视与家电",

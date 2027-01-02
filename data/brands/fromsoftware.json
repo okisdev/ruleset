@@ -1,7 +1,7 @@
 {
-  "name": "FromSoftware",
-  "zh": "FromSoftware",
-  "zhHant": "FromSoftware",
+  "names": {
+    "en": "FromSoftware"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "艾尔登法环",

@@ -1,7 +1,9 @@
 {
-  "name": "Wanchai Ferry",
-  "zh": "湾仔码头",
-  "zhHant": "灣仔碼頭",
+  "names": {
+    "en": "Wanchai Ferry",
+    "zh-Hans": "湾仔码头",
+    "zh-Hant": "灣仔碼頭"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "速冻水饺",

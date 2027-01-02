@@ -1,7 +1,9 @@
 {
-  "name": "HKMC",
-  "zh": "按揭证券公司",
-  "zhHant": "按揭證券公司",
+  "names": {
+    "en": "HKMC",
+    "zh-Hans": "按揭证券公司",
+    "zh-Hant": "按揭證券公司"
+  },
   "category": "finance",
   "type": "credit",
   "about": "香港的按揭",

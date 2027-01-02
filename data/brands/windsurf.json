@@ -1,7 +1,7 @@
 {
-  "name": "Windsurf",
-  "zh": "Windsurf",
-  "zhHant": "Windsurf",
+  "names": {
+    "en": "Windsurf"
+  },
   "owner": "cognition",
   "category": "ai",
   "type": "software",

@@ -1,7 +1,9 @@
 {
-  "name": "Chopard",
-  "zh": "萧邦",
-  "zhHant": "蕭邦",
+  "names": {
+    "en": "Chopard",
+    "zh-Hans": "萧邦",
+    "zh-Hant": "蕭邦"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "珠宝与腕表",

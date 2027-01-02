@@ -1,7 +1,9 @@
 {
-  "name": "Steelcase",
-  "zh": "世楷",
-  "zhHant": "世楷",
+  "names": {
+    "en": "Steelcase",
+    "zh-Hans": "世楷",
+    "zh-Hant": "世楷"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "办公家具",

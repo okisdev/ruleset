@@ -1,7 +1,7 @@
 {
-  "name": "Sigma Internet Service",
-  "zh": "Sigma Internet Service",
-  "zhHant": "Sigma Internet Service",
+  "names": {
+    "en": "Sigma Internet Service"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "不丹的宽带",

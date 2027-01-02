@@ -1,7 +1,7 @@
 {
-  "name": "Aerotranscargo",
-  "zh": "Aerotranscargo",
-  "zhHant": "Aerotranscargo",
+  "names": {
+    "en": "Aerotranscargo"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "摩尔多瓦的货运航空公司",

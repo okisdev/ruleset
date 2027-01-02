@@ -1,7 +1,7 @@
 {
-  "name": "House730",
-  "zh": "House730",
-  "zhHant": "House730",
+  "names": {
+    "en": "House730"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的房产平台",

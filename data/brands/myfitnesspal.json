@@ -1,7 +1,7 @@
 {
-  "name": "MyFitnessPal",
-  "zh": "MyFitnessPal",
-  "zhHant": "MyFitnessPal",
+  "names": {
+    "en": "MyFitnessPal"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "饮食记录",

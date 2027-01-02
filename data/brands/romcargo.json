@@ -1,7 +1,7 @@
 {
-  "name": "Romcargo Airlines",
-  "zh": "Romcargo Airlines",
-  "zhHant": "Romcargo Airlines",
+  "names": {
+    "en": "Romcargo Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "罗马尼亚的货运航空公司"

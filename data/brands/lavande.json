@@ -1,7 +1,9 @@
 {
-  "name": "Lavande Hotels",
-  "zh": "丽枫酒店",
-  "zhHant": "麗楓酒店",
+  "names": {
+    "en": "Lavande Hotels",
+    "zh-Hans": "丽枫酒店",
+    "zh-Hant": "麗楓酒店"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

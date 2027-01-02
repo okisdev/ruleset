@@ -1,7 +1,9 @@
 {
-  "name": "Bao's Pastry",
-  "zh": "鲍师傅糕点",
-  "zhHant": "鮑師傅糕點",
+  "names": {
+    "en": "Bao's Pastry",
+    "zh-Hans": "鲍师傅糕点",
+    "zh-Hant": "鮑師傅糕點"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "糕点",

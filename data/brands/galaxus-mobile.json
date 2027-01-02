@@ -1,7 +1,7 @@
 {
-  "name": "Galaxus Mobile",
-  "zh": "Galaxus Mobile",
-  "zhHant": "Galaxus Mobile",
+  "names": {
+    "en": "Galaxus Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

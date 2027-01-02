@@ -1,7 +1,9 @@
 {
-  "name": "JD Health",
-  "zh": "京东健康",
-  "zhHant": "京東健康",
+  "names": {
+    "en": "JD Health",
+    "zh-Hans": "京东健康",
+    "zh-Hant": "京東健康"
+  },
   "owner": "jd",
   "category": "lifestyle",
   "type": "healthcare",

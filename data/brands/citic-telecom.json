@@ -1,7 +1,9 @@
 {
-  "name": "CITIC Telecom International",
-  "zh": "中信国际电讯",
-  "zhHant": "中信國際電訊",
+  "names": {
+    "en": "CITIC Telecom International",
+    "zh-Hans": "中信国际电讯",
+    "zh-Hant": "中信國際電訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

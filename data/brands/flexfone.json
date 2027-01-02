@@ -1,7 +1,7 @@
 {
-  "name": "Flexfone",
-  "zh": "Flexfone",
-  "zhHant": "Flexfone",
+  "names": {
+    "en": "Flexfone"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的虚拟运营商",

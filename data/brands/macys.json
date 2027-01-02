@@ -1,7 +1,9 @@
 {
-  "name": "Macy's",
-  "zh": "梅西百货",
-  "zhHant": "梅西百貨",
+  "names": {
+    "en": "Macy's",
+    "zh-Hans": "梅西百货",
+    "zh-Hant": "梅西百貨"
+  },
   "owner": "macys",
   "category": "shopping",
   "type": "mall",

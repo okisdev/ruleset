@@ -1,7 +1,9 @@
 {
-  "name": "Frontier Airlines",
-  "zh": "边疆航空",
-  "zhHant": "邊疆航空",
+  "names": {
+    "en": "Frontier Airlines",
+    "zh-Hans": "边疆航空",
+    "zh-Hant": "邊疆航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的廉价航空",

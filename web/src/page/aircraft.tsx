@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import type { Profiles } from 'atlas-pipeline/formats';
 import { airframeAge, airframeAt, airframesByOperator } from 'atlas-pipeline/airframes';
 import { PlaneIcon } from '@mokiea/react/icon';
@@ -61,15 +62,15 @@ export function FleetLink({ brand, directory, go }: LinkProps & { brand: string 
 }
 
 function Cabins({ fleet, directory, go }: LinkProps & { fleet: Fleet }) {
-  const { plane: w, field, comma } = useWords();
+  const { plane: w, comma, tag } = useWords();
   const brand = directory.brands.find((b) => b.id === fleet.airline);
   return (
     <details className="cabins">
       <summary>
-        {brand?.[field]} · {w.versions(fleet.versions.length)}
+        {titleOf(brand, tag)} · {w.versions(fleet.versions.length)}
       </summary>
       <Go to={{ id: fleet.airline }} go={go}>
-        {brand?.[field]}
+        {titleOf(brand, tag)}
       </Go>
       {fleet.fleet && (
         <p>
@@ -114,7 +115,7 @@ function Cabins({ fleet, directory, go }: LinkProps & { fleet: Fleet }) {
 }
 
 function History({ airframe, directory, go, route }: Shared & { airframe: Airframe }) {
-  const { field, plane: w } = useWords();
+  const { plane: w, tag } = useWords();
   const type = directory.equipment.find((m) => m.id === airframe.aircraftType);
   const date = route.day ?? airframe.checked;
   const age = airframeAge(airframe, date);
@@ -124,7 +125,10 @@ function History({ airframe, directory, go, route }: Shared & { airframe: Airfra
     [r.start && w.since(r.start), r.end && w.before(r.end)].filter(Boolean).join(' · ');
   const operator = (id: string) => (
     <Go go={go} to={{ id }}>
-      {directory.brands.find((b) => b.id === id)?.[field] ?? id}
+      {titleOf(
+        directory.brands.find((b) => b.id === id),
+        tag,
+      ) ?? id}
     </Go>
   );
   return (

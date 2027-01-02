@@ -6,7 +6,6 @@ const number = new Intl.NumberFormat('zh-Hant-HK');
 export const zhHant: Words = {
   tag: 'zh-Hant-HK',
   self: '繁體中文',
-  field: 'zhHant',
   fonts: () => Promise.all([import('@mokiea/fonts-cjk/hk/400.css'), import('@mokiea/fonts-cjk/hk/600.css')]),
   stack: [
     'Mokiea Sans',

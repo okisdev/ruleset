@@ -1,7 +1,7 @@
 {
-  "name": "Omio",
-  "zh": "Omio",
-  "zhHant": "Omio",
+  "names": {
+    "en": "Omio"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "欧洲的火车大巴",

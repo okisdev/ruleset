@@ -1,7 +1,7 @@
 {
-  "name": "Phillips 66",
-  "zh": "Phillips 66",
-  "zhHant": "Phillips 66",
+  "names": {
+    "en": "Phillips 66"
+  },
   "owner": "phillips-66",
   "category": "lifestyle",
   "type": "charging",

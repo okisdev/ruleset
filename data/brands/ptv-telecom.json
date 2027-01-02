@@ -1,7 +1,7 @@
 {
-  "name": "PTV Telecom",
-  "zh": "PTV Telecom",
-  "zhHant": "PTV Telecom",
+  "names": {
+    "en": "PTV Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的虚拟运营商",

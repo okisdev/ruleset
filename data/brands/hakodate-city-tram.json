@@ -1,7 +1,9 @@
 {
-  "name": "Hakodate City Tram",
-  "zh": "函馆市电",
-  "zhHant": "函館市電",
+  "names": {
+    "en": "Hakodate City Tram",
+    "zh-Hans": "函馆市电",
+    "zh-Hant": "函館市電"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的电车",

@@ -1,7 +1,7 @@
 {
-  "name": "Intelligentsia Coffee",
-  "zh": "Intelligentsia Coffee",
-  "zhHant": "Intelligentsia Coffee",
+  "names": {
+    "en": "Intelligentsia Coffee"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "咖啡",

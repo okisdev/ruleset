@@ -1,7 +1,9 @@
 {
-  "name": "Zkungfu",
-  "zh": "真功夫",
-  "zhHant": "真功夫",
+  "names": {
+    "en": "Zkungfu",
+    "zh-Hans": "真功夫",
+    "zh-Hant": "真功夫"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "中式快餐",

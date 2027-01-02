@@ -1,7 +1,7 @@
 {
-  "name": "net+",
-  "zh": "net+",
-  "zhHant": "net+",
+  "names": {
+    "en": "net+"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

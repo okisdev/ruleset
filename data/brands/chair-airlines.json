@@ -1,7 +1,7 @@
 {
-  "name": "Chair Airlines",
-  "zh": "Chair Airlines",
-  "zhHant": "Chair Airlines",
+  "names": {
+    "en": "Chair Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "瑞士的航空公司",

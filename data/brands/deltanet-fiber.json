@@ -1,7 +1,7 @@
 {
-  "name": "DeltaNet Fiber",
-  "zh": "DeltaNet Fiber",
-  "zhHant": "DeltaNet Fiber",
+  "names": {
+    "en": "DeltaNet Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南苏丹的宽带",

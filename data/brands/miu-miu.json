@@ -1,7 +1,9 @@
 {
-  "name": "Miu Miu",
-  "zh": "缪缪",
-  "zhHant": "繆繆",
+  "names": {
+    "en": "Miu Miu",
+    "zh-Hans": "缪缪",
+    "zh-Hant": "繆繆"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

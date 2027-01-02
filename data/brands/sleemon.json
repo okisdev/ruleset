@@ -1,7 +1,9 @@
 {
-  "name": "Sleemon",
-  "zh": "喜临门",
-  "zhHant": "喜臨門",
+  "names": {
+    "en": "Sleemon",
+    "zh-Hans": "喜临门",
+    "zh-Hant": "喜臨門"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "床垫",

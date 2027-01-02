@@ -1,7 +1,9 @@
 {
-  "name": "Shopee",
-  "zh": "虾皮",
-  "zhHant": "蝦皮",
+  "names": {
+    "en": "Shopee",
+    "zh-Hans": "虾皮",
+    "zh-Hant": "蝦皮"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "东南亚的综合电商",

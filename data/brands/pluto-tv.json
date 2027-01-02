@@ -1,7 +1,7 @@
 {
-  "name": "Pluto TV",
-  "zh": "Pluto TV",
-  "zhHant": "Pluto TV",
+  "names": {
+    "en": "Pluto TV"
+  },
   "owner": "paramount",
   "category": "video",
   "type": "streaming",

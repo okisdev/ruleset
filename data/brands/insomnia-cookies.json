@@ -1,7 +1,7 @@
 {
-  "name": "Insomnia Cookies",
-  "zh": "Insomnia Cookies",
-  "zhHant": "Insomnia Cookies",
+  "names": {
+    "en": "Insomnia Cookies"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "饼干",

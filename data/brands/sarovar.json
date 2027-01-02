@@ -1,7 +1,7 @@
 {
-  "name": "Sarovar Hotels",
-  "zh": "Sarovar Hotels",
-  "zhHant": "Sarovar Hotels",
+  "names": {
+    "en": "Sarovar Hotels"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

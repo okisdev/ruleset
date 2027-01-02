@@ -1,7 +1,9 @@
 {
-  "name": "Seibu",
-  "zh": "西武百货",
-  "zhHant": "西武百貨",
+  "names": {
+    "en": "Seibu",
+    "zh-Hans": "西武百货",
+    "zh-Hant": "西武百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "日本的百货",

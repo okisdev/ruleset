@@ -1,7 +1,7 @@
 {
-  "name": "Gogo Inflight",
-  "zh": "Gogo Inflight",
-  "zhHant": "Gogo Inflight",
+  "names": {
+    "en": "Gogo Inflight"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "机上无线网",

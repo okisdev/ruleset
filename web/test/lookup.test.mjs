@@ -41,7 +41,7 @@ const table6 = JSON.stringify({
 const located = new Map([
   ...files,
   ...placeFiles(`${table4}\n${table6}\n`, [
-    { id: 'hk-hong-kong', region: 'hk', name: 'Hong Kong', zh: '香港', zhHant: '香港', position: [114.1831, 22.3069] },
+    { id: 'hk-hong-kong', region: 'hk', names: { en: 'Hong Kong' }, position: [114.1831, 22.3069] },
   ]),
 ]);
 

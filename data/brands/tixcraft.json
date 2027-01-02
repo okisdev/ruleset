@@ -1,7 +1,9 @@
 {
-  "name": "tixCraft",
-  "zh": "拓元售票",
-  "zhHant": "拓元售票",
+  "names": {
+    "en": "tixCraft",
+    "zh-Hans": "拓元售票",
+    "zh-Hant": "拓元售票"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "台湾的演出票",

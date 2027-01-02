@@ -1,7 +1,7 @@
 {
-  "name": "PChome",
-  "zh": "PChome",
-  "zhHant": "PChome",
+  "names": {
+    "en": "PChome"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "台湾的网购",

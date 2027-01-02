@@ -1,7 +1,7 @@
 {
-  "name": "Warby Parker",
-  "zh": "Warby Parker",
-  "zhHant": "Warby Parker",
+  "names": {
+    "en": "Warby Parker"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "美国的眼镜",

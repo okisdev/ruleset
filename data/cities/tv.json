@@ -1,3 +1,3 @@
 {
-  "funafuti": {"name":"Funafuti","zh":"富纳富提","zhHant":"富納富提","position":[179.2166,-8.5167],"timezone":"Pacific/Funafuti","population":4700,"wikidata":"Q34126"}
+  "funafuti": {"names":{"en":"Funafuti","zh-Hans":"富纳富提","zh-Hant":"富納富提"},"position":[179.2166,-8.5167],"timezone":"Pacific/Funafuti","population":4700,"wikidata":"Q34126"}
 }

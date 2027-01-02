@@ -1,7 +1,9 @@
 {
-  "name": "Telenor Norway",
-  "zh": "Telenor 挪威",
-  "zhHant": "Telenor 挪威",
+  "names": {
+    "en": "Telenor Norway",
+    "zh-Hans": "Telenor 挪威",
+    "zh-Hant": "Telenor 挪威"
+  },
   "owner": "telenor-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Mercedes-Benz",
-  "zh": "奔驰",
-  "zhHant": "平治",
+  "names": {
+    "en": "Mercedes-Benz",
+    "zh-Hans": "奔驰",
+    "zh-Hant": "平治"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

@@ -1,7 +1,9 @@
 {
-  "name": "Whole Foods Market",
-  "zh": "全食超市",
-  "zhHant": "全食超市",
+  "names": {
+    "en": "Whole Foods Market",
+    "zh-Hans": "全食超市",
+    "zh-Hant": "全食超市"
+  },
   "owner": "amazon",
   "category": "shopping",
   "type": "supermarket",

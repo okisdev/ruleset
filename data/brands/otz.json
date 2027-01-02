@@ -1,7 +1,7 @@
 {
-  "name": "OTZ",
-  "zh": "OTZ",
-  "zhHant": "OTZ",
+  "names": {
+    "en": "OTZ"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Lazer Telecom",
-  "zh": "Lazer Telecom",
-  "zhHant": "Lazer Telecom",
+  "names": {
+    "en": "Lazer Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "葡萄牙的宽带",

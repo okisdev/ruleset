@@ -1,7 +1,9 @@
 {
-  "name": "LETSVAN",
-  "zh": "奇梦岛",
-  "zhHant": "奇夢島",
+  "names": {
+    "en": "LETSVAN",
+    "zh-Hans": "奇梦岛",
+    "zh-Hant": "奇夢島"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "潮玩",

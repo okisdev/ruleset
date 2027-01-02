@@ -1,7 +1,7 @@
 {
-  "name": "Casavisión",
-  "zh": "Casavisión",
-  "zhHant": "Casavisión",
+  "names": {
+    "en": "Casavisión"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼加拉瓜的宽带",

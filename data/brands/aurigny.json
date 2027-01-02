@@ -1,7 +1,9 @@
 {
-  "name": "Aurigny",
-  "zh": "奥里尼航空",
-  "zhHant": "奧里尼航空",
+  "names": {
+    "en": "Aurigny",
+    "zh-Hans": "奥里尼航空",
+    "zh-Hant": "奧里尼航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "英国的航空公司",

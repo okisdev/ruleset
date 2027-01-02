@@ -1,7 +1,9 @@
 {
-  "name": "Maersk",
-  "zh": "马士基",
-  "zhHant": "馬士基",
+  "names": {
+    "en": "Maersk",
+    "zh-Hans": "马士基",
+    "zh-Hant": "馬士基"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "海运",

@@ -1,7 +1,9 @@
 {
-  "name": "Volkswagen",
-  "zh": "大众汽车",
-  "zhHant": "福士汽車",
+  "names": {
+    "en": "Volkswagen",
+    "zh-Hans": "大众汽车",
+    "zh-Hant": "福士汽車"
+  },
   "owner": "volkswagen-group",
   "category": "lifestyle",
   "type": "automaker",

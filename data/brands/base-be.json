@@ -1,7 +1,9 @@
 {
-  "name": "BASE Belgium",
-  "zh": "BASE 比利时",
-  "zhHant": "BASE 比利時",
+  "names": {
+    "en": "BASE Belgium",
+    "zh-Hans": "BASE 比利时",
+    "zh-Hant": "BASE 比利時"
+  },
   "owner": "liberty-global",
   "category": "lifestyle",
   "type": "telecom",

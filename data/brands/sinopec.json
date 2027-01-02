@@ -1,7 +1,9 @@
 {
-  "name": "Sinopec",
-  "zh": "中国石化",
-  "zhHant": "中國石化",
+  "names": {
+    "en": "Sinopec",
+    "zh-Hans": "中国石化",
+    "zh-Hant": "中國石化"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

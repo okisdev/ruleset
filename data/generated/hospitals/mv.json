@@ -1,5 +1,5 @@
 {
-  "01x5tzy43": {"name":"ADK Hospital","place":"Malé","position":[73.5153,4.175],"domains":["adkhospital.mv"],"url":"https://www.adkhospital.mv/","established":1987,"links":4},
-  "01yq3x543": {"name":"Indira Gandhi Memorial Hospital","zh":"英迪拉·甘地纪念医院","zhHant":"英迪拉·甘地紀念醫院","aliases":["IGMH"],"place":"Malé","position":[73.5014,4.1734],"domains":["igmh.gov.mv"],"url":"https://www.igmh.gov.mv/","established":1995,"links":6},
-  "03eem3b66": {"name":"Faafu Atoll Hospital","place":"Malé","position":[73.5092,4.1752],"near":true,"domains":["fah.gov.mv"],"url":"https://www.fah.gov.mv/","established":2006,"links":3}
+  "01x5tzy43": {"names":{"en":"ADK Hospital"},"place":"Malé","position":[73.5153,4.175],"domains":["adkhospital.mv"],"url":"https://www.adkhospital.mv/","established":1987,"links":4},
+  "01yq3x543": {"names":{"en":"Indira Gandhi Memorial Hospital","zh-Hans":"英迪拉·甘地纪念医院","zh-Hant":"英迪拉·甘地紀念醫院"},"aliases":["IGMH"],"place":"Malé","position":[73.5014,4.1734],"domains":["igmh.gov.mv"],"url":"https://www.igmh.gov.mv/","established":1995,"links":6},
+  "03eem3b66": {"names":{"en":"Faafu Atoll Hospital"},"place":"Malé","position":[73.5092,4.1752],"near":true,"domains":["fah.gov.mv"],"url":"https://www.fah.gov.mv/","established":2006,"links":3}
 }

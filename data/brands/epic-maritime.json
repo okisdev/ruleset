@@ -1,7 +1,7 @@
 {
-  "name": "Epic Maritime",
-  "zh": "Epic Maritime",
-  "zhHant": "Epic Maritime",
+  "names": {
+    "en": "Epic Maritime"
+  },
   "owner": "monaco-telecom",
   "category": "lifestyle",
   "type": "telecom",

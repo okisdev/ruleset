@@ -1,7 +1,7 @@
 {
-  "name": "PayMe",
-  "zh": "PayMe",
-  "zhHant": "PayMe",
+  "names": {
+    "en": "PayMe"
+  },
   "owner": "hsbc",
   "category": "finance",
   "type": "payment",

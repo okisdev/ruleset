@@ -1,7 +1,9 @@
 {
-  "name": "Forever Bicycles",
-  "zh": "永久自行车",
-  "zhHant": "永久自行車",
+  "names": {
+    "en": "Forever Bicycles",
+    "zh-Hans": "永久自行车",
+    "zh-Hant": "永久自行車"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "自行车",

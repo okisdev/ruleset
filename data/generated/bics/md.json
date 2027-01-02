@@ -1,13 +1,13 @@
 {
-  "AGRNMD2X": {"name":"Banca Comerciala\"MOLDOVA-AGROINDBANK\"S.A.","lei":"254900B52ULZDEBJ3043"},
-  "CMTBMD2X": {"name":"Banca Comerciala \"COMERTBANK\" S.A.","lei":"253400VXM2X52M4JS131"},
-  "ECBMMD2X": {"name":"Banca Comerciala \"EuroCreditBank\" S.A.","lei":"254900U6NPCKHT2T7P30"},
-  "ENEGMD22": {"name":"Banca Comercială,,ENERGBANK'' S.A.","lei":"2549008NO122MY7STH18"},
-  "EXMMMD22": {"name":"INTESA SANPAOLO BANK SOCIETATE PE ACTIUNI","lei":"5493006UY56V4KORVP94"},
-  "FTMDMD2X": {"name":"Banca De Finante Si Comert S.A.","lei":"254900KI7Q1RQDUXM686"},
-  "MOBBMD22": {"name":"OTP BANK S.A.","lei":"5493009LC5RTMFRLIJ89"},
-  "MOLDMD2X": {"name":"Commercial Bank ''Moldindconbank'' S.A.","lei":"48510000JUIJ1GQT2P10"},
-  "NBMDMD2X": {"name":"Banca Nationala a Moldovei","lei":"254900DCNILW1K20KF93"},
-  "PRCBMD22": {"name":"B.C. \"ProCredit Bank\" S.A.","lei":"529900UUEJRTK2FUKK65"},
-  "VICBMD2X": {"name":"Banca Commercială \"Victoriabank\" S.A.","lei":"254900FGU9MREK4IMG41"}
+  "AGRNMD2X": {"names":{"en":"Banca Comerciala\"MOLDOVA-AGROINDBANK\"S.A."},"lei":"254900B52ULZDEBJ3043"},
+  "CMTBMD2X": {"names":{"en":"Banca Comerciala \"COMERTBANK\" S.A."},"lei":"253400VXM2X52M4JS131"},
+  "ECBMMD2X": {"names":{"en":"Banca Comerciala \"EuroCreditBank\" S.A."},"lei":"254900U6NPCKHT2T7P30"},
+  "ENEGMD22": {"names":{"en":"Banca Comercială,,ENERGBANK'' S.A."},"lei":"2549008NO122MY7STH18"},
+  "EXMMMD22": {"names":{"en":"INTESA SANPAOLO BANK SOCIETATE PE ACTIUNI"},"lei":"5493006UY56V4KORVP94"},
+  "FTMDMD2X": {"names":{"en":"Banca De Finante Si Comert S.A."},"lei":"254900KI7Q1RQDUXM686"},
+  "MOBBMD22": {"names":{"en":"OTP BANK S.A."},"lei":"5493009LC5RTMFRLIJ89"},
+  "MOLDMD2X": {"names":{"en":"Commercial Bank ''Moldindconbank'' S.A."},"lei":"48510000JUIJ1GQT2P10"},
+  "NBMDMD2X": {"names":{"en":"Banca Nationala a Moldovei"},"lei":"254900DCNILW1K20KF93"},
+  "PRCBMD22": {"names":{"en":"B.C. \"ProCredit Bank\" S.A."},"lei":"529900UUEJRTK2FUKK65"},
+  "VICBMD2X": {"names":{"en":"Banca Commercială \"Victoriabank\" S.A."},"lei":"254900FGU9MREK4IMG41"}
 }

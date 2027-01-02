@@ -1,7 +1,7 @@
 {
-  "name": "U-NEXT",
-  "zh": "U-NEXT",
-  "zhHant": "U-NEXT",
+  "names": {
+    "en": "U-NEXT"
+  },
   "category": "video",
   "type": "streaming",
   "about": "日本的影视会员",

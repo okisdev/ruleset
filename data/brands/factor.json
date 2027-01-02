@@ -1,7 +1,7 @@
 {
-  "name": "Factor",
-  "zh": "Factor",
-  "zhHant": "Factor",
+  "names": {
+    "en": "Factor"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "健身餐配送",

@@ -1,7 +1,9 @@
 {
-  "name": "Wufangzhai",
-  "zh": "五芳斋",
-  "zhHant": "五芳齋",
+  "names": {
+    "en": "Wufangzhai",
+    "zh-Hans": "五芳斋",
+    "zh-Hant": "五芳齋"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "粽子",

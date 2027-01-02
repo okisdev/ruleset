@@ -1,7 +1,7 @@
 {
-  "name": "Codashop",
-  "zh": "Codashop",
-  "zhHant": "Codashop",
+  "names": {
+    "en": "Codashop"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏充值",

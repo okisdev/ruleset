@@ -1,7 +1,7 @@
 {
-  "name": "FREENOW",
-  "zh": "FREENOW",
-  "zhHant": "FREENOW",
+  "names": {
+    "en": "FREENOW"
+  },
   "owner": "lyft",
   "category": "lifestyle",
   "type": "ride-hailing",

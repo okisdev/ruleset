@@ -1,7 +1,9 @@
 {
-  "name": "SatLink Maldives",
-  "zh": "SatLink 马尔代夫",
-  "zhHant": "SatLink 馬爾代夫",
+  "names": {
+    "en": "SatLink Maldives",
+    "zh-Hans": "SatLink 马尔代夫",
+    "zh-Hant": "SatLink 馬爾代夫"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马尔代夫的宽带",

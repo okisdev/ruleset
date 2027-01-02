@@ -1,7 +1,9 @@
 {
-  "name": "Delixi Electric",
-  "zh": "德力西电气",
-  "zhHant": "德力西電氣",
+  "names": {
+    "en": "Delixi Electric",
+    "zh-Hans": "德力西电气",
+    "zh-Hant": "德力西電氣"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "低压电器",

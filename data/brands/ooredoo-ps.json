@@ -1,7 +1,9 @@
 {
-  "name": "Ooredoo Palestine",
-  "zh": "Ooredoo 巴勒斯坦",
-  "zhHant": "Ooredoo 巴勒斯坦",
+  "names": {
+    "en": "Ooredoo Palestine",
+    "zh-Hans": "Ooredoo 巴勒斯坦",
+    "zh-Hant": "Ooredoo 巴勒斯坦"
+  },
   "owner": "ooredoo-group",
   "category": "lifestyle",
   "type": "telecom",

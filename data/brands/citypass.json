@@ -1,7 +1,7 @@
 {
-  "name": "CityPASS",
-  "zh": "CityPASS",
-  "zhHant": "CityPASS",
+  "names": {
+    "en": "CityPASS"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "景点通票",

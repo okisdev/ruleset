@@ -1,7 +1,9 @@
 {
-  "name": "HSBC China",
-  "zh": "汇丰中国",
-  "zhHant": "滙豐中國",
+  "names": {
+    "en": "HSBC China",
+    "zh-Hans": "汇丰中国",
+    "zh-Hant": "滙豐中國"
+  },
   "owner": "hsbc",
   "category": "finance",
   "type": "bank",

@@ -1,7 +1,9 @@
 {
-  "name": "Matsuura Railway",
-  "zh": "松浦铁道",
-  "zhHant": "松浦鐵道",
+  "names": {
+    "en": "Matsuura Railway",
+    "zh-Hans": "松浦铁道",
+    "zh-Hant": "松浦鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

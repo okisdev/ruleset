@@ -1,7 +1,9 @@
 {
-  "name": "FM Mobile Poland",
-  "zh": "FM Mobile 波兰",
-  "zhHant": "FM Mobile 波蘭",
+  "names": {
+    "en": "FM Mobile Poland",
+    "zh-Hans": "FM Mobile 波兰",
+    "zh-Hant": "FM Mobile 波蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的虚拟运营商",

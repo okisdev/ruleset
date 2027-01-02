@@ -1,7 +1,9 @@
 {
-  "name": "Citizen",
-  "zh": "西铁城",
-  "zhHant": "星辰表",
+  "names": {
+    "en": "Citizen",
+    "zh-Hans": "西铁城",
+    "zh-Hant": "星辰表"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "腕表",

@@ -1,7 +1,7 @@
 {
-  "name": "Poyraz WiFi",
-  "zh": "Poyraz WiFi",
-  "zhHant": "Poyraz WiFi",
+  "names": {
+    "en": "Poyraz WiFi"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的宽带",

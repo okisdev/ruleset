@@ -1,7 +1,7 @@
 {
-  "name": "React Native",
-  "zh": "React Native",
-  "zhHant": "React Native",
+  "names": {
+    "en": "React Native"
+  },
   "owner": "meta",
   "category": "developer",
   "type": "software",

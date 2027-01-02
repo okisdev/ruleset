@@ -1,7 +1,7 @@
 {
-  "name": "Adorama",
-  "zh": "Adorama",
-  "zhHant": "Adorama",
+  "names": {
+    "en": "Adorama"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "美国的相机店",

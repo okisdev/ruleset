@@ -1,7 +1,9 @@
 {
-  "name": "Jumeirah",
-  "zh": "卓美亚酒店",
-  "zhHant": "卓美亞酒店",
+  "names": {
+    "en": "Jumeirah",
+    "zh-Hans": "卓美亚酒店",
+    "zh-Hant": "卓美亞酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "迪拜的奢华酒店",

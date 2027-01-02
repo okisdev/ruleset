@@ -1,7 +1,9 @@
 {
-  "name": "Boxer Sweden",
-  "zh": "Boxer 瑞典",
-  "zhHant": "Boxer 瑞典",
+  "names": {
+    "en": "Boxer Sweden",
+    "zh-Hans": "Boxer 瑞典",
+    "zh-Hant": "Boxer 瑞典"
+  },
   "owner": "tele2-group",
   "category": "lifestyle",
   "type": "telecom",

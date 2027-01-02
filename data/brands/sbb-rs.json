@@ -1,7 +1,9 @@
 {
-  "name": "SBB Serbia",
-  "zh": "SBB 塞尔维亚",
-  "zhHant": "SBB 塞爾維亞",
+  "names": {
+    "en": "SBB Serbia",
+    "zh-Hans": "SBB 塞尔维亚",
+    "zh-Hant": "SBB 塞爾維亞"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

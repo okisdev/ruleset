@@ -1,7 +1,7 @@
 {
-  "name": "Jubba Airways",
-  "zh": "Jubba Airways",
-  "zhHant": "Jubba Airways",
+  "names": {
+    "en": "Jubba Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "索马里的航空公司",

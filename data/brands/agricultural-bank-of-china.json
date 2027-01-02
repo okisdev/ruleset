@@ -1,7 +1,9 @@
 {
-  "name": "Agricultural Bank of China",
-  "zh": "农业银行",
-  "zhHant": "農業銀行",
+  "names": {
+    "en": "Agricultural Bank of China",
+    "zh-Hans": "农业银行",
+    "zh-Hant": "農業銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

@@ -1,7 +1,7 @@
 {
-  "name": "Birlink",
-  "zh": "Birlink",
-  "zhHant": "Birlink",
+  "names": {
+    "en": "Birlink"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

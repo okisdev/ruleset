@@ -1,7 +1,7 @@
 {
-  "name": "Nasstec Airnet",
-  "zh": "Nasstec Airnet",
-  "zhHant": "Nasstec Airnet",
+  "names": {
+    "en": "Nasstec Airnet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Union Hospital Hong Kong",
-  "zh": "仁安医院",
-  "zhHant": "仁安醫院",
+  "names": {
+    "en": "Union Hospital Hong Kong",
+    "zh-Hans": "仁安医院",
+    "zh-Hant": "仁安醫院"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "香港的私立医院",

@@ -1,7 +1,9 @@
 {
-  "name": "Morningstar",
-  "zh": "晨星",
-  "zhHant": "晨星",
+  "names": {
+    "en": "Morningstar",
+    "zh-Hans": "晨星",
+    "zh-Hant": "晨星"
+  },
   "category": "finance",
   "type": "broker",
   "about": "基金评级",

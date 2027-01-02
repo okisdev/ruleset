@@ -1,7 +1,7 @@
 {
-  "name": "Overcast",
-  "zh": "Overcast",
-  "zhHant": "Overcast",
+  "names": {
+    "en": "Overcast"
+  },
   "category": "music",
   "type": "streaming",
   "about": "播客",

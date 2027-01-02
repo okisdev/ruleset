@@ -1,7 +1,7 @@
 {
-  "name": "Checkout.com",
-  "zh": "Checkout.com",
-  "zhHant": "Checkout.com",
+  "names": {
+    "en": "Checkout.com"
+  },
   "category": "finance",
   "type": "payment",
   "about": "收单",

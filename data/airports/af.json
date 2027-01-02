@@ -1,8 +1,8 @@
 {
-  "ahmad-shah-baba-international-airport": {"iata":"KDH","icao":"OAKN","type":"large","name":"Ahmad Shah Baba International Airport","zh":"坎大哈国际机场","zhHant":"坎大哈國際機場","city":"af-kandahar","timezone":"Asia/Kabul","position":[65.848,31.5058]},
-  "fayzabad-airport": {"iata":"FBD","icao":"OAFZ","type":"small","name":"Fayzabad Airport","zh":"法扎巴德机场","zhHant":"法扎巴德機場","city":"af-fayzabad","timezone":"Asia/Kabul","position":[70.5201,37.1221]},
-  "herat-khwaja-abdullah-ansari-international-airport": {"iata":"HEA","icao":"OAHR","type":"large","name":"Herat - Khwaja Abdullah Ansari International Airport","zh":"赫拉特机场","zhHant":"赫拉特機場","city":"af-herat","timezone":"Asia/Kabul","position":[62.2283,34.21]},
-  "kabul-international-airport": {"iata":"KBL","icao":"OAKB","type":"large","name":"Kabul International Airport","zh":"喀布尔国际机场","zhHant":"喀布爾國際機場","city":"af-kabul","timezone":"Asia/Kabul","position":[69.2123,34.5659]},
-  "khost-international-airport": {"iata":"KHT","icao":"OAKS","type":"medium","name":"Khost International Airport","zh":"霍斯特机场","zhHant":"霍斯特機場","city":"af-khost","timezone":"Asia/Kabul","position":[69.8073,33.2846]},
-  "mazar-i-sharif-international-airport": {"iata":"MZR","icao":"OAMS","type":"large","name":"Mazar-i-Sharif International Airport","zh":"马扎里沙里夫机场","zhHant":"馬紮里沙里夫機場","city":"af-mazar-i-sharif","timezone":"Asia/Kabul","position":[67.2105,36.7041]}
+  "ahmad-shah-baba-international-airport": {"iata":"KDH","icao":"OAKN","type":"large","names":{"en":"Ahmad Shah Baba International Airport","zh-Hans":"坎大哈国际机场","zh-Hant":"坎大哈國際機場"},"city":"af-kandahar","timezone":"Asia/Kabul","position":[65.848,31.5058]},
+  "fayzabad-airport": {"iata":"FBD","icao":"OAFZ","type":"small","names":{"en":"Fayzabad Airport","zh-Hans":"法扎巴德机场","zh-Hant":"法扎巴德機場"},"city":"af-fayzabad","timezone":"Asia/Kabul","position":[70.5201,37.1221]},
+  "herat-khwaja-abdullah-ansari-international-airport": {"iata":"HEA","icao":"OAHR","type":"large","names":{"en":"Herat - Khwaja Abdullah Ansari International Airport","zh-Hans":"赫拉特机场","zh-Hant":"赫拉特機場"},"city":"af-herat","timezone":"Asia/Kabul","position":[62.2283,34.21]},
+  "kabul-international-airport": {"iata":"KBL","icao":"OAKB","type":"large","names":{"en":"Kabul International Airport","zh-Hans":"喀布尔国际机场","zh-Hant":"喀布爾國際機場"},"city":"af-kabul","timezone":"Asia/Kabul","position":[69.2123,34.5659]},
+  "khost-international-airport": {"iata":"KHT","icao":"OAKS","type":"medium","names":{"en":"Khost International Airport","zh-Hans":"霍斯特机场","zh-Hant":"霍斯特機場"},"city":"af-khost","timezone":"Asia/Kabul","position":[69.8073,33.2846]},
+  "mazar-i-sharif-international-airport": {"iata":"MZR","icao":"OAMS","type":"large","names":{"en":"Mazar-i-Sharif International Airport","zh-Hans":"马扎里沙里夫机场","zh-Hant":"馬紮里沙里夫機場"},"city":"af-mazar-i-sharif","timezone":"Asia/Kabul","position":[67.2105,36.7041]}
 }

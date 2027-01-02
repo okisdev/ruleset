@@ -1,7 +1,9 @@
 {
-  "name": "CapitaLand",
-  "zh": "凯德集团",
-  "zhHant": "凱德集團",
+  "names": {
+    "en": "CapitaLand",
+    "zh-Hans": "凯德集团",
+    "zh-Hant": "凱德集團"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "新加坡的开发商",

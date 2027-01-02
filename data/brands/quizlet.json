@@ -1,7 +1,7 @@
 {
-  "name": "Quizlet",
-  "zh": "Quizlet",
-  "zhHant": "Quizlet",
+  "names": {
+    "en": "Quizlet"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "单词卡",

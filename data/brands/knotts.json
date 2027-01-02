@@ -1,7 +1,7 @@
 {
-  "name": "Knott's Berry Farm",
-  "zh": "Knott's Berry Farm",
-  "zhHant": "Knott's Berry Farm",
+  "names": {
+    "en": "Knott's Berry Farm"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "加州的乐园",

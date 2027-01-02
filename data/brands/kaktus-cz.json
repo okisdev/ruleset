@@ -1,7 +1,7 @@
 {
-  "name": "Kaktus",
-  "zh": "Kaktus",
-  "zhHant": "Kaktus",
+  "names": {
+    "en": "Kaktus"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Novus",
-  "zh": "Novus",
-  "zhHant": "Novus",
+  "names": {
+    "en": "Novus"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

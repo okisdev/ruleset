@@ -1,7 +1,9 @@
 {
-  "name": "State Grid",
-  "zh": "国家电网",
-  "zhHant": "國家電網",
+  "names": {
+    "en": "State Grid",
+    "zh-Hans": "国家电网",
+    "zh-Hant": "國家電網"
+  },
   "owner": "state-grid",
   "category": "lifestyle",
   "type": "utility",

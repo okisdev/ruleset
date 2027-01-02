@@ -1,7 +1,7 @@
 {
-  "name": "YaltaNet",
-  "zh": "YaltaNet",
-  "zhHant": "YaltaNet",
+  "names": {
+    "en": "YaltaNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

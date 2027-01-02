@@ -1,7 +1,7 @@
 {
-  "name": "Miraval",
-  "zh": "Miraval",
-  "zhHant": "Miraval",
+  "names": {
+    "en": "Miraval"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

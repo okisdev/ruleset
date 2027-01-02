@@ -1,7 +1,9 @@
 {
-  "name": "Cable Visión Peru",
-  "zh": "Cable Visión 秘鲁",
-  "zhHant": "Cable Visión 秘魯",
+  "names": {
+    "en": "Cable Visión Peru",
+    "zh-Hans": "Cable Visión 秘鲁",
+    "zh-Hant": "Cable Visión 秘魯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

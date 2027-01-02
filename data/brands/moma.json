@@ -1,7 +1,9 @@
 {
-  "name": "MoMA",
-  "zh": "纽约现代艺术博物馆",
-  "zhHant": "紐約現代藝術博物館",
+  "names": {
+    "en": "MoMA",
+    "zh-Hans": "纽约现代艺术博物馆",
+    "zh-Hant": "紐約現代藝術博物館"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "纽约的美术馆",

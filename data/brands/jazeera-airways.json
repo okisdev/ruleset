@@ -1,7 +1,9 @@
 {
-  "name": "Jazeera Airways",
-  "zh": "半岛航空",
-  "zhHant": "半島航空",
+  "names": {
+    "en": "Jazeera Airways",
+    "zh-Hans": "半岛航空",
+    "zh-Hant": "半島航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "科威特的航空公司",

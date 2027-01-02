@@ -1,7 +1,7 @@
 {
-  "name": "Superhuman",
-  "zh": "Superhuman",
-  "zhHant": "Superhuman",
+  "names": {
+    "en": "Superhuman"
+  },
   "category": "productivity",
   "type": "software",
   "about": "邮件",

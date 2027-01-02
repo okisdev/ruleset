@@ -1,4 +1,4 @@
 {
-  "00h25hq08": {"name":"Universitat Carlemany","aliases":["UCMA"],"place":"Sant Julià de Lòria","position":[1.4913,42.4637],"near":true,"domains":["docente.ucarlemany.com","universitatcarlemany.com"],"url":"https://www.universitatcarlemany.com/ca/","established":2020,"links":0},
-  "00w7mf142": {"name":"University of Andorra","zh":"安道尔大学","zhHant":"安道爾大學","local":"Universitat d'Andorra","place":"Sant Julià de Lòria","position":[1.4906,42.465],"domains":["uda.ad"],"url":"https://www.uda.ad","established":1988,"links":32}
+  "00h25hq08": {"names":{"en":"Universitat Carlemany"},"aliases":["UCMA"],"place":"Sant Julià de Lòria","position":[1.4913,42.4637],"near":true,"domains":["docente.ucarlemany.com","universitatcarlemany.com"],"url":"https://www.universitatcarlemany.com/ca/","established":2020,"links":0},
+  "00w7mf142": {"names":{"en":"University of Andorra","zh-Hans":"安道尔大学","zh-Hant":"安道爾大學","ca":"Universitat d'Andorra"},"place":"Sant Julià de Lòria","position":[1.4906,42.465],"domains":["uda.ad"],"url":"https://www.uda.ad","established":1988,"links":32}
 }

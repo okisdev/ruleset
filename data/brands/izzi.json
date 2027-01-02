@@ -1,7 +1,7 @@
 {
-  "name": "izzi",
-  "zh": "izzi",
-  "zhHant": "izzi",
+  "names": {
+    "en": "izzi"
+  },
   "owner": "grupo-televisa",
   "category": "lifestyle",
   "type": "telecom",

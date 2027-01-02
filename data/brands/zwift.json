@@ -1,7 +1,7 @@
 {
-  "name": "Zwift",
-  "zh": "Zwift",
-  "zhHant": "Zwift",
+  "names": {
+    "en": "Zwift"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "骑行平台",

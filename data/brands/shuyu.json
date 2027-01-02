@@ -1,7 +1,9 @@
 {
-  "name": "Shuyu Civilian",
-  "zh": "漱玉平民大药房",
-  "zhHant": "漱玉平民大藥房",
+  "names": {
+    "en": "Shuyu Civilian",
+    "zh-Hans": "漱玉平民大药房",
+    "zh-Hant": "漱玉平民大藥房"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "药店",

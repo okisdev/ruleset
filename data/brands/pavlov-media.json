@@ -1,7 +1,7 @@
 {
-  "name": "Pavlov Media",
-  "zh": "Pavlov Media",
-  "zhHant": "Pavlov Media",
+  "names": {
+    "en": "Pavlov Media"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

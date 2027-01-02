@@ -1,7 +1,9 @@
 {
-  "name": "Roca",
-  "zh": "乐家",
-  "zhHant": "樂家",
+  "names": {
+    "en": "Roca",
+    "zh-Hans": "乐家",
+    "zh-Hant": "樂家"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

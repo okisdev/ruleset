@@ -1,7 +1,7 @@
 {
-  "name": "Clarion",
-  "zh": "Clarion",
-  "zhHant": "Clarion",
+  "names": {
+    "en": "Clarion"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

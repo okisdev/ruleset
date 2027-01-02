@@ -1,7 +1,7 @@
 {
-  "name": "evo",
-  "zh": "evo",
-  "zhHant": "evo",
+  "names": {
+    "en": "evo"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "美国的滑雪用品",

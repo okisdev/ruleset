@@ -1,7 +1,7 @@
 {
-  "name": "Valletta Airlines",
-  "zh": "Valletta Airlines",
-  "zhHant": "Valletta Airlines",
+  "names": {
+    "en": "Valletta Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马耳他的航空公司",

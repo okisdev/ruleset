@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Oman",
-  "zh": "Vodafone 阿曼",
-  "zhHant": "Vodafone 阿曼",
+  "names": {
+    "en": "Vodafone Oman",
+    "zh-Hans": "Vodafone 阿曼",
+    "zh-Hant": "Vodafone 阿曼"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿曼的运营商",

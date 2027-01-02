@@ -1,7 +1,9 @@
 {
-  "name": "Dmall",
-  "zh": "多点",
-  "zhHant": "多點",
+  "names": {
+    "en": "Dmall",
+    "zh-Hans": "多点",
+    "zh-Hant": "多點"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "超市配送",

@@ -1,7 +1,7 @@
 {
-  "name": "DoorDash",
-  "zh": "DoorDash",
-  "zhHant": "DoorDash",
+  "names": {
+    "en": "DoorDash"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "美国外卖平台",

@@ -1,7 +1,9 @@
 {
-  "name": "Lao Gan Ma",
-  "zh": "老干妈",
-  "zhHant": "老乾媽",
+  "names": {
+    "en": "Lao Gan Ma",
+    "zh-Hans": "老干妈",
+    "zh-Hant": "老乾媽"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "辣酱",

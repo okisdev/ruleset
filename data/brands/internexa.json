@@ -1,7 +1,7 @@
 {
-  "name": "InterNexa",
-  "zh": "InterNexa",
-  "zhHant": "InterNexa",
+  "names": {
+    "en": "InterNexa"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多国的宽带",

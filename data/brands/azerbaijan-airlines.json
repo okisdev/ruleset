@@ -1,7 +1,9 @@
 {
-  "name": "Azerbaijan Airlines",
-  "zh": "阿塞拜疆航空",
-  "zhHant": "阿塞拜疆航空",
+  "names": {
+    "en": "Azerbaijan Airlines",
+    "zh-Hans": "阿塞拜疆航空",
+    "zh-Hant": "阿塞拜疆航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿塞拜疆的航空公司",

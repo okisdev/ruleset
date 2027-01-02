@@ -1,7 +1,7 @@
 {
-  "name": "eazy",
-  "zh": "eazy",
-  "zhHant": "eazy",
+  "names": {
+    "en": "eazy"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的宽带",

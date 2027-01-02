@@ -1,7 +1,9 @@
 {
-  "name": "Wuzhen",
-  "zh": "乌镇",
-  "zhHant": "烏鎮",
+  "names": {
+    "en": "Wuzhen",
+    "zh-Hans": "乌镇",
+    "zh-Hant": "烏鎮"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "古镇景区",

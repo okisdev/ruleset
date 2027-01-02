@@ -1,7 +1,9 @@
 {
-  "name": "Henkel",
-  "zh": "汉高",
-  "zhHant": "漢高",
+  "names": {
+    "en": "Henkel",
+    "zh-Hans": "汉高",
+    "zh-Hant": "漢高"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "胶粘剂与日化",

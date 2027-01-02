@@ -3,6 +3,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { loadSource } from '../src/load.ts';
 import { noticeOf } from '../src/subjects/bics.ts';
+import { called } from './transport-sample.ts';
 
 /** Every file of a data folder by its path. Text and buffers are written as they are, anything else as JSON. */
 export type Files = Record<string, any>;
@@ -95,10 +96,8 @@ export const phone = (number: string, rest = {}) => ({
 export const airline = (rest = {}) => ({ iata: ['ZZ'], ...evidence, ...rest });
 export const carrier = (rest = {}) => ({ access: ['mobile'], ...evidence, ...rest });
 
-const brand = (type: string, name: string, zh = name, zhHant = zh) => ({
-  name,
-  zh,
-  zhHant,
+const brand = (type: string, ...names: Parameters<typeof called>) => ({
+  ...called(...names),
   category: 'lifestyle',
   type,
 });
@@ -108,11 +107,9 @@ export const sample = (): Files => ({
   ...empty(),
   'types.json': ['shop', 'telecom', 'airline', 'airport', 'bank', 'payment', 'app'].map((id) => ({
     id,
-    name: id,
-    zh: id,
-    zhHant: id,
+    ...called(id),
   })),
-  'owners.json': { uber: { name: 'Uber', zh: '优步', zhHant: '優步' } },
+  'owners.json': { uber: called('Uber', '优步', '優步') },
   'trades.json': { 家具: 'Furniture' },
   'brands/ikea.json': {
     ...brand('shop', 'IKEA', '宜家'),
@@ -152,15 +149,13 @@ export const sample = (): Files => ({
     hk: { currencies: ['HKD'], emergency: [{ number: '999' }], plugs: ['G'], voltage: 220, drives: 'left' },
   },
   'cities/hk.json': {
-    'hong-kong': { name: 'Hong Kong', zh: '香港', zhHant: '香港', position: [114.1831, 22.3069], wikidata: 'Q8646' },
+    'hong-kong': { ...called('Hong Kong', '香港'), position: [114.1831, 22.3069], wikidata: 'Q8646' },
   },
   'stations/hk.json': {
     adm: {
       code: 'ADM',
       type: 'metro',
-      name: 'Admiralty Station',
-      zh: '金钟站',
-      zhHant: '金鐘站',
+      ...called('Admiralty Station', '金钟站', '金鐘站'),
       city: 'hk-hong-kong',
       position: [114.1646, 22.2789],
     },
@@ -171,16 +166,14 @@ export const sample = (): Files => ({
       icao: 'VHHH',
       timezone: 'Asia/Hong_Kong',
       type: 'hub',
-      name: 'Hong Kong Airport',
-      zh: '香港机场',
-      zhHant: '香港機場',
+      ...called('Hong Kong Airport', '香港机场', '香港機場'),
       city: 'hk-hong-kong',
       position: [113.9145, 22.3089],
       brand: 'hkia',
     },
   },
   'generated/bics.json': { date: '2026-12-25', notice: noticeOf('2026-12-25') },
-  'generated/bics/hk.json': { HSBCHKHH: { name: 'HSBC', lei: '2HI3YI5320L3RW6NJ957' } },
+  'generated/bics/hk.json': { HSBCHKHH: { ...called('HSBC'), lei: '2HI3YI5320L3RW6NJ957' } },
   'banks.json': { 'hsbc-hk': { bics: ['HSBCHKHH'] } },
   'card-networks.json': { unionpay: { regions: ['cn'], ...evidence } },
   'routing/lists.json': [{ path: 'Bank.list', title: 'Banks', kind: 'region', subcategory: 'bank', header: [] }],

@@ -1,10 +1,10 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Satsol"},
-    {"name":"Solomon Telekom"},
-    {"name":"BMobile"},
-    {"name":"Smile"}
+    {"names":{"en":"Satsol"}},
+    {"names":{"en":"Solomon Telekom"}},
+    {"names":{"en":"BMobile"}},
+    {"names":{"en":"Smile"}}
   ],
   "prefixes": {
     "67768": [null,0],

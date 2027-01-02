@@ -1,6 +1,7 @@
 import { kilometers } from '../distance.ts';
 import type { City, Place, PlaceChunk, PlaceRow } from '../formats.ts';
 import type { Family, Range } from './ranges.ts';
+import { titleOf } from '../languages.ts';
 import { hex, tableFiles } from './files.ts';
 
 /** A place as its source names it, before the cities of the directory are matched. */
@@ -69,13 +70,13 @@ export function* rawChunks(ranges: Iterable<Range & { place?: RawPlace }>): Gene
 
 const radians = Math.PI / 180;
 /** Finds the city of the directory that a place is, or is part of. A small town elsewhere has none, however near a large city is. */
-export function cityReader(cities: Pick<City, 'id' | 'region' | 'name' | 'position'>[]) {
+export function cityReader(cities: Pick<City, 'id' | 'region' | 'names' | 'position'>[]) {
   const cells = new Map<string, { id: string; name: string; position: [number, number] }[]>();
   const cellOf = (region: string, x: number, y: number) => `${region} ${x} ${y}`;
-  for (const { id, region, name, position } of cities) {
+  for (const { id, region, names, position } of cities) {
     const cell = cellOf(region, Math.floor(position[0]), Math.floor(position[1]));
     if (!cells.has(cell)) cells.set(cell, []);
-    cells.get(cell)!.push({ id, name: plainName(name), position });
+    cells.get(cell)!.push({ id, name: plainName(titleOf({ names }, 'en')), position });
   }
   return (region: string, name: string, position: [number, number]) => {
     const [x, y] = position.map(Math.floor);

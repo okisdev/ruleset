@@ -1,7 +1,7 @@
 {
-  "name": "Buraq Air",
-  "zh": "Buraq Air",
-  "zhHant": "Buraq Air",
+  "names": {
+    "en": "Buraq Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "利比亚的航空公司",

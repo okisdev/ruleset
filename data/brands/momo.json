@@ -1,7 +1,9 @@
 {
-  "name": "Momo",
-  "zh": "陌陌",
-  "zhHant": "陌陌",
+  "names": {
+    "en": "Momo",
+    "zh-Hans": "陌陌",
+    "zh-Hant": "陌陌"
+  },
   "category": "social",
   "type": "dating",
   "about": "交友",

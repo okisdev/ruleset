@@ -1,7 +1,7 @@
 {
-  "name": "maXXim",
-  "zh": "maXXim",
-  "zhHant": "maXXim",
+  "names": {
+    "en": "maXXim"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,3 +1,3 @@
 {
-  "funafuti-international-airport": {"iata":"FUN","icao":"NGFU","type":"medium","name":"Funafuti International Airport","zh":"富纳富提国际机场","zhHant":"富納富提國際機場","city":"tv-funafuti","timezone":"Pacific/Funafuti","position":[179.197,-8.5239]}
+  "funafuti-international-airport": {"iata":"FUN","icao":"NGFU","type":"medium","names":{"en":"Funafuti International Airport","zh-Hans":"富纳富提国际机场","zh-Hant":"富納富提國際機場"},"city":"tv-funafuti","timezone":"Pacific/Funafuti","position":[179.197,-8.5239]}
 }

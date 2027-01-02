@@ -1,7 +1,7 @@
 {
-  "name": "Logon Broadband",
-  "zh": "Logon Broadband",
-  "zhHant": "Logon Broadband",
+  "names": {
+    "en": "Logon Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

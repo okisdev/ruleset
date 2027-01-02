@@ -1,7 +1,7 @@
 {
-  "name": "SoundCloud",
-  "zh": "SoundCloud",
-  "zhHant": "SoundCloud",
+  "names": {
+    "en": "SoundCloud"
+  },
   "category": "music",
   "type": "streaming",
   "about": "音乐社区",

@@ -1,7 +1,9 @@
 {
-  "name": "Quaker Oats",
-  "zh": "桂格",
-  "zhHant": "桂格",
+  "names": {
+    "en": "Quaker Oats",
+    "zh-Hans": "桂格",
+    "zh-Hant": "桂格"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "麦片",

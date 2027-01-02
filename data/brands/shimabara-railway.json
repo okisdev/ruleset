@@ -1,7 +1,9 @@
 {
-  "name": "Shimabara Railway",
-  "zh": "岛原铁道",
-  "zhHant": "島原鐵道",
+  "names": {
+    "en": "Shimabara Railway",
+    "zh-Hans": "岛原铁道",
+    "zh-Hant": "島原鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

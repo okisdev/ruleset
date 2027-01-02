@@ -1,7 +1,7 @@
 {
-  "name": "Copy.ai",
-  "zh": "Copy.ai",
-  "zhHant": "Copy.ai",
+  "names": {
+    "en": "Copy.ai"
+  },
   "category": "ai",
   "type": "ai",
   "about": "文案写作",

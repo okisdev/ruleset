@@ -1,7 +1,7 @@
 {
-  "name": "Hyperoptic",
-  "zh": "Hyperoptic",
-  "zhHant": "Hyperoptic",
+  "names": {
+    "en": "Hyperoptic"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

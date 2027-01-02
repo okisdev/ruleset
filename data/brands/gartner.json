@@ -1,7 +1,9 @@
 {
-  "name": "Gartner",
-  "zh": "高德纳",
-  "zhHant": "高德納",
+  "names": {
+    "en": "Gartner",
+    "zh-Hans": "高德纳",
+    "zh-Hant": "高德納"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "市场研究",

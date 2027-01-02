@@ -1,5 +1,5 @@
 {
-  "03f5y6y22": {"name":"Hospital Regional de Occidente","aliases":["HRO"],"place":"Santa Rosa de Copán","position":[-88.7756,14.7739],"near":true,"domains":["es.camo.org"],"url":"https://es.camo.org/servicios/hospital-regional-de-occidente-hro","established":1993,"links":0},
-  "04b33vw28": {"name":"Hospital Escuela Universitario","place":"Tegucigalpa","position":[-87.1973,14.0892],"domains":["hospitalescuela.hn"],"url":"https://hospitalescuela.hn","links":2},
-  "05fg97241": {"name":"Hospital General San Felipe","aliases":["Hospital San Felipe","Hospital de Especialidades San Felipe"],"place":"Tegucigalpa","position":[-87.2068,14.0818],"near":true,"established":1882,"links":1}
+  "03f5y6y22": {"names":{"en":"Hospital Regional de Occidente"},"aliases":["HRO"],"place":"Santa Rosa de Copán","position":[-88.7756,14.7739],"near":true,"domains":["es.camo.org"],"url":"https://es.camo.org/servicios/hospital-regional-de-occidente-hro","established":1993,"links":0},
+  "04b33vw28": {"names":{"en":"Hospital Escuela Universitario"},"place":"Tegucigalpa","position":[-87.1973,14.0892],"domains":["hospitalescuela.hn"],"url":"https://hospitalescuela.hn","links":2},
+  "05fg97241": {"names":{"en":"Hospital General San Felipe"},"aliases":["Hospital San Felipe","Hospital de Especialidades San Felipe"],"place":"Tegucigalpa","position":[-87.2068,14.0818],"near":true,"established":1882,"links":1}
 }

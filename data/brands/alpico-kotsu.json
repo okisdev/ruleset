@@ -1,7 +1,9 @@
 {
-  "name": "Alpico Kotsu",
-  "zh": "ALPICO交通",
-  "zhHant": "ALPICO交通",
+  "names": {
+    "en": "Alpico Kotsu",
+    "zh-Hans": "ALPICO交通",
+    "zh-Hant": "ALPICO交通"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

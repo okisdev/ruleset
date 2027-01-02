@@ -1,7 +1,9 @@
 {
-  "name": "Mitsui Garden Hotels",
-  "zh": "三井花园酒店",
-  "zhHant": "三井花園酒店",
+  "names": {
+    "en": "Mitsui Garden Hotels",
+    "zh-Hans": "三井花园酒店",
+    "zh-Hant": "三井花園酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "日本的酒店",

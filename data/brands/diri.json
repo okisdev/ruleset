@@ -1,7 +1,7 @@
 {
-  "name": "Diri Móvil",
-  "zh": "Diri Móvil",
-  "zhHant": "Diri Móvil",
+  "names": {
+    "en": "Diri Móvil"
+  },
   "owner": "diri-telecom",
   "category": "lifestyle",
   "type": "telecom",

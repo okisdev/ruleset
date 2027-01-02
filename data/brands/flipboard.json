@@ -1,7 +1,9 @@
 {
-  "name": "Flipboard",
-  "zh": "红板报",
-  "zhHant": "紅板報",
+  "names": {
+    "en": "Flipboard",
+    "zh-Hans": "红板报",
+    "zh-Hant": "紅板報"
+  },
   "category": "news",
   "type": "news",
   "about": "新闻聚合",

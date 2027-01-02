@@ -1,7 +1,7 @@
 {
-  "name": "Multimedia Polska",
-  "zh": "Multimedia Polska",
-  "zhHant": "Multimedia Polska",
+  "names": {
+    "en": "Multimedia Polska"
+  },
   "owner": "vectra-group",
   "category": "lifestyle",
   "type": "telecom",

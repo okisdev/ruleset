@@ -1,7 +1,7 @@
 {
-  "name": "Bombas",
-  "zh": "Bombas",
-  "zhHant": "Bombas",
+  "names": {
+    "en": "Bombas"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "袜子",

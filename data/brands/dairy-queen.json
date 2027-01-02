@@ -1,7 +1,9 @@
 {
-  "name": "Dairy Queen",
-  "zh": "冰雪皇后",
-  "zhHant": "冰雪皇后",
+  "names": {
+    "en": "Dairy Queen",
+    "zh-Hans": "冰雪皇后",
+    "zh-Hant": "冰雪皇后"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "冰淇淋和汉堡",

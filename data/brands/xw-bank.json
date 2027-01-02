@@ -1,7 +1,9 @@
 {
-  "name": "XW Bank",
-  "zh": "新网银行",
-  "zhHant": "新網銀行",
+  "names": {
+    "en": "XW Bank",
+    "zh-Hans": "新网银行",
+    "zh-Hant": "新網銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

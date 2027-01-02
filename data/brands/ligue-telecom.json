@@ -1,7 +1,7 @@
 {
-  "name": "Ligue Telecom",
-  "zh": "Ligue Telecom",
-  "zhHant": "Ligue Telecom",
+  "names": {
+    "en": "Ligue Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的运营商",

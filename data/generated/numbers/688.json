@@ -1,17 +1,17 @@
 {
   "places": [
-    {"name":"Funafuti"},
-    {"name":"Niulakita"},
-    {"name":"Nui"},
-    {"name":"Nukufetau"},
-    {"name":"Nukulaelae"},
-    {"name":"Nanumea"},
-    {"name":"Nanumaga"},
-    {"name":"Niutao"},
-    {"name":"Vaitupu"}
+    {"names":{"en":"Funafuti"}},
+    {"names":{"en":"Niulakita"}},
+    {"names":{"en":"Nui"}},
+    {"names":{"en":"Nukufetau"}},
+    {"names":{"en":"Nukulaelae"}},
+    {"names":{"en":"Nanumea"}},
+    {"names":{"en":"Nanumaga"}},
+    {"names":{"en":"Niutao"}},
+    {"names":{"en":"Vaitupu"}}
   ],
   "carriers": [
-    {"name":"Tuvalu Telecom"}
+    {"names":{"en":"Tuvalu Telecom"}}
   ],
   "prefixes": {
     "68820": [0,null],

@@ -1,7 +1,9 @@
 {
-  "name": "Yuri Kogen Railway",
-  "zh": "由利高原铁道",
-  "zhHant": "由利高原鐵道",
+  "names": {
+    "en": "Yuri Kogen Railway",
+    "zh-Hans": "由利高原铁道",
+    "zh-Hant": "由利高原鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

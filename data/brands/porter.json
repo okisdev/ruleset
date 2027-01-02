@@ -1,7 +1,9 @@
 {
-  "name": "Porter Airlines",
-  "zh": "波特航空",
-  "zhHant": "波特航空",
+  "names": {
+    "en": "Porter Airlines",
+    "zh-Hans": "波特航空",
+    "zh-Hant": "波特航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

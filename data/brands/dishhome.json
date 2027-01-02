@@ -1,7 +1,7 @@
 {
-  "name": "DishHome",
-  "zh": "DishHome",
-  "zhHant": "DishHome",
+  "names": {
+    "en": "DishHome"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼泊尔的宽带",

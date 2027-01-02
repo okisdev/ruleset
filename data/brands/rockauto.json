@@ -1,7 +1,7 @@
 {
-  "name": "RockAuto",
-  "zh": "RockAuto",
-  "zhHant": "RockAuto",
+  "names": {
+    "en": "RockAuto"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "网售汽配",

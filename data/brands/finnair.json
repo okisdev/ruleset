@@ -1,7 +1,9 @@
 {
-  "name": "Finnair",
-  "zh": "芬兰航空",
-  "zhHant": "芬蘭航空",
+  "names": {
+    "en": "Finnair",
+    "zh-Hans": "芬兰航空",
+    "zh-Hant": "芬蘭航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "GSLine",
-  "zh": "GSLine",
-  "zhHant": "GSLine",
+  "names": {
+    "en": "GSLine"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的宽带",

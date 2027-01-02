@@ -1,7 +1,7 @@
 {
-  "name": "Kuzey Kıbrıs Turkcell",
-  "zh": "Kuzey Kıbrıs Turkcell",
-  "zhHant": "Kuzey Kıbrıs Turkcell",
+  "names": {
+    "en": "Kuzey Kıbrıs Turkcell"
+  },
   "owner": "turkcell",
   "category": "lifestyle",
   "type": "telecom",

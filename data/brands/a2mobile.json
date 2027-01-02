@@ -1,7 +1,7 @@
 {
-  "name": "a2mobile",
-  "zh": "a2mobile",
-  "zhHant": "a2mobile",
+  "names": {
+    "en": "a2mobile"
+  },
   "owner": "polsat-plus",
   "category": "lifestyle",
   "type": "telecom",

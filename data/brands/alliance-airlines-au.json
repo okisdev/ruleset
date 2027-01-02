@@ -1,7 +1,9 @@
 {
-  "name": "Alliance Airlines",
-  "zh": "联盟航空公司",
-  "zhHant": "聯盟航空公司",
+  "names": {
+    "en": "Alliance Airlines",
+    "zh-Hans": "联盟航空公司",
+    "zh-Hant": "聯盟航空公司"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "澳大利亚的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "SETAR",
-  "zh": "SETAR",
-  "zhHant": "SETAR",
+  "names": {
+    "en": "SETAR"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿鲁巴的运营商",

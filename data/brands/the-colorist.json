@@ -1,7 +1,9 @@
 {
-  "name": "The Colorist",
-  "zh": "调色师",
-  "zhHant": "調色師",
+  "names": {
+    "en": "The Colorist",
+    "zh-Hans": "调色师",
+    "zh-Hant": "調色師"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "彩妆集合店",

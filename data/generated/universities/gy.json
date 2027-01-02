@@ -1,6 +1,6 @@
 {
-  "01jtz8t69": {"name":"Gemsville Technical University","place":"Georgetown","position":[-58.1553,6.8045],"near":true,"domains":["gtech.university"],"url":"https://www.gtech.university/","established":2006,"links":0},
-  "051qp9k68": {"name":"Texila American University","aliases":["TAU"],"place":"Georgetown","position":[-58.1738,6.7588],"domains":["tauedu.org"],"url":"https://www.tauedu.org/","established":2010,"links":1},
-  "05d8pm274": {"name":"University of Guyana","zh":"圭亚那大学","zhHant":"蓋亞那大學","place":"Georgetown","position":[-58.1171,6.8123],"domains":["uog.edu.gy"],"url":"https://www.uog.edu.gy/","established":1963,"links":18},
-  "05xwhfa95": {"name":"Guyana School of Agriculture","aliases":["GSA"],"place":"Georgetown","position":[-58.0594,6.7903],"domains":["gsa.edu.gy"],"url":"https://gsa.edu.gy/","established":1963,"links":1}
+  "01jtz8t69": {"names":{"en":"Gemsville Technical University"},"place":"Georgetown","position":[-58.1553,6.8045],"near":true,"domains":["gtech.university"],"url":"https://www.gtech.university/","established":2006,"links":0},
+  "051qp9k68": {"names":{"en":"Texila American University"},"aliases":["TAU"],"place":"Georgetown","position":[-58.1738,6.7588],"domains":["tauedu.org"],"url":"https://www.tauedu.org/","established":2010,"links":1},
+  "05d8pm274": {"names":{"en":"University of Guyana","zh-Hans":"圭亚那大学","zh-Hant":"蓋亞那大學"},"place":"Georgetown","position":[-58.1171,6.8123],"domains":["uog.edu.gy"],"url":"https://www.uog.edu.gy/","established":1963,"links":18},
+  "05xwhfa95": {"names":{"en":"Guyana School of Agriculture"},"aliases":["GSA"],"place":"Georgetown","position":[-58.0594,6.7903],"domains":["gsa.edu.gy"],"url":"https://gsa.edu.gy/","established":1963,"links":1}
 }

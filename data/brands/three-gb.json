@@ -1,7 +1,9 @@
 {
-  "name": "Three UK",
-  "zh": "Three 英国",
-  "zhHant": "Three 英國",
+  "names": {
+    "en": "Three UK",
+    "zh-Hans": "Three 英国",
+    "zh-Hant": "Three 英國"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

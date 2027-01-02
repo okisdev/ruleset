@@ -1,7 +1,9 @@
 {
-  "name": "SF Express",
-  "zh": "顺丰速运",
-  "zhHant": "順豐速運",
+  "names": {
+    "en": "SF Express",
+    "zh-Hans": "顺丰速运",
+    "zh-Hant": "順豐速運"
+  },
   "owner": "sf-holding",
   "category": "lifestyle",
   "type": "courier",

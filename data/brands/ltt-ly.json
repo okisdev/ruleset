@@ -1,7 +1,7 @@
 {
-  "name": "Libya Telecom & Technology",
-  "zh": "Libya Telecom & Technology",
-  "zhHant": "Libya Telecom & Technology",
+  "names": {
+    "en": "Libya Telecom & Technology"
+  },
   "owner": "lptic",
   "category": "lifestyle",
   "type": "telecom",

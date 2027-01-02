@@ -1,4 +1,4 @@
 {
-  "003mpgw14": {"name":"St. Elisabeth Hospital","place":"Willemstad","position":[-68.8864,12.1225],"near":true,"domains":["sehos.cw"],"url":"https://www.sehos.cw/","established":1855,"links":0},
-  "02acpdc95": {"name":"Curaçao Medical Center","aliases":["CMC","SEHOS","Sint-Elisabeth Hospital"],"place":"Willemstad","position":[-68.9424,12.1098],"domains":["cmc.cw"],"url":"https://cmc.cw","established":2019,"links":4}
+  "003mpgw14": {"names":{"en":"St. Elisabeth Hospital"},"place":"Willemstad","position":[-68.8864,12.1225],"near":true,"domains":["sehos.cw"],"url":"https://www.sehos.cw/","established":1855,"links":0},
+  "02acpdc95": {"names":{"en":"Curaçao Medical Center"},"aliases":["CMC","SEHOS","Sint-Elisabeth Hospital"],"place":"Willemstad","position":[-68.9424,12.1098],"domains":["cmc.cw"],"url":"https://cmc.cw","established":2019,"links":4}
 }

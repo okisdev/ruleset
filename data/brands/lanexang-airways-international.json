@@ -1,7 +1,9 @@
 {
-  "name": "Lanexang Airways International",
-  "zh": "澜沧国际航空",
-  "zhHant": "瀾滄國際航空",
+  "names": {
+    "en": "Lanexang Airways International",
+    "zh-Hans": "澜沧国际航空",
+    "zh-Hant": "瀾滄國際航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "老挝的航空公司",

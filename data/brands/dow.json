@@ -1,7 +1,9 @@
 {
-  "name": "Dow",
-  "zh": "陶氏",
-  "zhHant": "陶氏",
+  "names": {
+    "en": "Dow",
+    "zh-Hans": "陶氏",
+    "zh-Hant": "陶氏"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "化工",

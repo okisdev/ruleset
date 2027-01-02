@@ -1,4 +1,4 @@
 {
-  "00zgv2r34": {"name":"AKFA Medline University Hospital","aliases":["AKFA Medline","AKFA Medline Hospital","AMUH"],"place":"Tashkent","position":[69.2163,41.2647],"near":true,"domains":["akfamedline.uz","akfamedline.com"],"url":"https://akfamedline.com","established":2017,"links":4},
-  "01ga8zd22": {"name":"Andijan State Medical Institute","local":"Andijon Davlat Tibbiyot Instituti","aliases":["ADTI"],"place":"Andijan","position":[72.3284,40.8114],"domains":["adti.uz"],"url":"https://adti.uz","established":1955,"links":3}
+  "00zgv2r34": {"names":{"en":"AKFA Medline University Hospital"},"aliases":["AKFA Medline","AKFA Medline Hospital","AMUH"],"place":"Tashkent","position":[69.2163,41.2647],"near":true,"domains":["akfamedline.uz","akfamedline.com"],"url":"https://akfamedline.com","established":2017,"links":4},
+  "01ga8zd22": {"names":{"en":"Andijan State Medical Institute","uz":"Andijon Davlat Tibbiyot Instituti"},"aliases":["ADTI"],"place":"Andijan","position":[72.3284,40.8114],"domains":["adti.uz"],"url":"https://adti.uz","established":1955,"links":3}
 }

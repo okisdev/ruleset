@@ -1,7 +1,9 @@
 {
-  "name": "Startelecom Paraguay",
-  "zh": "Startelecom 巴拉圭",
-  "zhHant": "Startelecom 巴拉圭",
+  "names": {
+    "en": "Startelecom Paraguay",
+    "zh-Hans": "Startelecom 巴拉圭",
+    "zh-Hant": "Startelecom 巴拉圭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴拉圭的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "QCell Sierra Leone",
-  "zh": "QCell 塞拉利昂",
-  "zhHant": "QCell 塞拉利昂",
+  "names": {
+    "en": "QCell Sierra Leone",
+    "zh-Hans": "QCell 塞拉利昂",
+    "zh-Hant": "QCell 塞拉利昂"
+  },
   "owner": "qgroup",
   "category": "lifestyle",
   "type": "telecom",

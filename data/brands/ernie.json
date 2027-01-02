@@ -1,7 +1,9 @@
 {
-  "name": "ERNIE Bot",
-  "zh": "文心一言",
-  "zhHant": "文心一言",
+  "names": {
+    "en": "ERNIE Bot",
+    "zh-Hans": "文心一言",
+    "zh-Hant": "文心一言"
+  },
   "owner": "baidu",
   "category": "ai",
   "type": "ai",

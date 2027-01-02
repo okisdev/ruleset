@@ -1,7 +1,9 @@
 {
-  "name": "CanalBox Rwanda",
-  "zh": "CanalBox 卢旺达",
-  "zhHant": "CanalBox 盧旺達",
+  "names": {
+    "en": "CanalBox Rwanda",
+    "zh-Hans": "CanalBox 卢旺达",
+    "zh-Hant": "CanalBox 盧旺達"
+  },
   "owner": "canal-plus",
   "category": "lifestyle",
   "type": "telecom",

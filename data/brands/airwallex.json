@@ -1,7 +1,9 @@
 {
-  "name": "Airwallex",
-  "zh": "空中云汇",
-  "zhHant": "空中雲匯",
+  "names": {
+    "en": "Airwallex",
+    "zh-Hans": "空中云汇",
+    "zh-Hant": "空中雲匯"
+  },
   "category": "finance",
   "type": "payment",
   "about": "跨境收付",

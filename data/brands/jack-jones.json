@@ -1,7 +1,9 @@
 {
-  "name": "Jack & Jones",
-  "zh": "杰克琼斯",
-  "zhHant": "傑克瓊斯",
+  "names": {
+    "en": "Jack & Jones",
+    "zh-Hans": "杰克琼斯",
+    "zh-Hant": "傑克瓊斯"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "男装",

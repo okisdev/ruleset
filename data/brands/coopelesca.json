@@ -1,7 +1,7 @@
 {
-  "name": "Coopelesca",
-  "zh": "Coopelesca",
-  "zhHant": "Coopelesca",
+  "names": {
+    "en": "Coopelesca"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "哥斯达黎加的能源公司，兼营宽带",

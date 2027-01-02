@@ -1,7 +1,7 @@
 {
-  "name": "Bitdefender",
-  "zh": "Bitdefender",
-  "zhHant": "Bitdefender",
+  "names": {
+    "en": "Bitdefender"
+  },
   "category": "productivity",
   "type": "software",
   "about": "杀毒",

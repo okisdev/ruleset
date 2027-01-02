@@ -1,7 +1,7 @@
 {
-  "name": "SpringHill Suites",
-  "zh": "SpringHill Suites",
-  "zhHant": "SpringHill Suites",
+  "names": {
+    "en": "SpringHill Suites"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

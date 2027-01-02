@@ -1,7 +1,9 @@
 {
-  "name": "ZBOM",
-  "zh": "志邦家居",
-  "zhHant": "志邦家居",
+  "names": {
+    "en": "ZBOM",
+    "zh-Hans": "志邦家居",
+    "zh-Hant": "志邦家居"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "定制橱柜",

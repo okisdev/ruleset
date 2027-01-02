@@ -1,7 +1,7 @@
 {
-  "name": "Give Gift Boutique",
-  "zh": "Give Gift Boutique",
-  "zhHant": "Give Gift Boutique",
+  "names": {
+    "en": "Give Gift Boutique"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "香港的花店",

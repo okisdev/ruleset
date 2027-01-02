@@ -1,7 +1,7 @@
 {
-  "name": "Unscripted by Hyatt",
-  "zh": "Unscripted by Hyatt",
-  "zhHant": "Unscripted by Hyatt",
+  "names": {
+    "en": "Unscripted by Hyatt"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "New Balance",
-  "zh": "新百伦",
-  "zhHant": "新百倫",
+  "names": {
+    "en": "New Balance",
+    "zh-Hans": "新百伦",
+    "zh-Hant": "新百倫"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋服",

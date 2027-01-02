@@ -1,7 +1,7 @@
 {
-  "name": "Fenty Beauty",
-  "zh": "Fenty Beauty",
-  "zhHant": "Fenty Beauty",
+  "names": {
+    "en": "Fenty Beauty"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "health-beauty",

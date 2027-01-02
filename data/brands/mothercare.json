@@ -1,7 +1,7 @@
 {
-  "name": "Mothercare",
-  "zh": "Mothercare",
-  "zhHant": "Mothercare",
+  "names": {
+    "en": "Mothercare"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "母婴连锁",

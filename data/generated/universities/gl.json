@@ -1,3 +1,3 @@
 {
-  "00t5j6b61": {"name":"University of Greenland","zh":"格陵兰大学","zhHant":"格陵蘭大學","local":"Ilisimatusarfik","aliases":["Ilisimatusarfik Kalaallit Nunaat"],"place":"Nuuk","position":[-51.6961,64.1908],"domains":["uni.gl"],"url":"https://www.uni.gl/","established":1987,"links":38}
+  "00t5j6b61": {"names":{"en":"University of Greenland","zh-Hans":"格陵兰大学","zh-Hant":"格陵蘭大學","kl":"Ilisimatusarfik"},"aliases":["Ilisimatusarfik Kalaallit Nunaat"],"place":"Nuuk","position":[-51.6961,64.1908],"domains":["uni.gl"],"url":"https://www.uni.gl/","established":1987,"links":38}
 }

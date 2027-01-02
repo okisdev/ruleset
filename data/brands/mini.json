@@ -1,7 +1,9 @@
 {
-  "name": "MINI",
-  "zh": "迷你",
-  "zhHant": "迷你",
+  "names": {
+    "en": "MINI",
+    "zh-Hans": "迷你",
+    "zh-Hant": "迷你"
+  },
   "owner": "bmw-group",
   "category": "lifestyle",
   "type": "automaker",

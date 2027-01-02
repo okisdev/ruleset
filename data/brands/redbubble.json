@@ -1,7 +1,7 @@
 {
-  "name": "Redbubble",
-  "zh": "Redbubble",
-  "zhHant": "Redbubble",
+  "names": {
+    "en": "Redbubble"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "设计周边",

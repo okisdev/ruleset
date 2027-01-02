@@ -1,7 +1,7 @@
 {
-  "name": "Framer",
-  "zh": "Framer",
-  "zhHant": "Framer",
+  "names": {
+    "en": "Framer"
+  },
   "category": "productivity",
   "type": "software",
   "about": "建站",

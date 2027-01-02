@@ -1,13 +1,13 @@
 {
   "places": [
-    {"name":"Bioko"},
-    {"name":"Continental Region"},
-    {"name":"Centro-Sur/Kié-Ntem/Wele-Nzás"},
-    {"name":"Litoral/Annobón"}
+    {"names":{"en":"Bioko"}},
+    {"names":{"en":"Continental Region"}},
+    {"names":{"en":"Centro-Sur/Kié-Ntem/Wele-Nzás"}},
+    {"names":{"en":"Litoral/Annobón"}}
   ],
   "carriers": [
-    {"name":"GETESA"},
-    {"name":"Muni"}
+    {"names":{"en":"GETESA"}},
+    {"names":{"en":"Muni"}}
   ],
   "prefixes": {
     "2402": [null,0],

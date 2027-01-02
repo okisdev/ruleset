@@ -1,7 +1,7 @@
 {
-  "name": "PlayStation",
-  "zh": "PlayStation",
-  "zhHant": "PlayStation",
+  "names": {
+    "en": "PlayStation"
+  },
   "category": "gaming",
   "type": "gaming",
   "domains": [

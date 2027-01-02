@@ -1,7 +1,9 @@
 {
-  "name": "Gakunan Electric Train",
-  "zh": "岳南电车",
-  "zhHant": "岳南電車",
+  "names": {
+    "en": "Gakunan Electric Train",
+    "zh-Hans": "岳南电车",
+    "zh-Hant": "岳南電車"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

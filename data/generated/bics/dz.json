@@ -1,9 +1,9 @@
 {
-  "ARABDZAL": {"name":"ARAB BANK","local":"البنك العربي","lei":"5493001JH4LYPQTBQP79"},
-  "BALGDZAL": {"name":"BANQUE D'ALGERIE","lei":"549300KAEVZKDQHG7R87"},
-  "BEXADZAL": {"name":"Banque Extérieure d'Algérie","lei":"254900K9Y78MO2WNOP22"},
-  "BNPADZAL": {"name":"BNP PARIBAS EL DJAZAÏR","lei":"2138009IVDK5K9E6X944"},
-  "CITIDZAL": {"name":"Citibank, National Association","lei":"E57ODZWZ7FF32TWEFA76"},
-  "SOGEDZAL": {"name":"SOCIÉTÉ GÉNÉRALE ALGÉRIE","lei":"5493002XQ4RI0KBY2J28"},
-  "TCZBDZAL": {"name":"TÜRKIYE CUMHURIYETI ZIRAAT BANKASI ANONIM ŞIRKETI","lei":"213800K5KTZFSUS8MR51"}
+  "ARABDZAL": {"names":{"en":"ARAB BANK","ar":"البنك العربي"},"lei":"5493001JH4LYPQTBQP79"},
+  "BALGDZAL": {"names":{"en":"BANQUE D'ALGERIE"},"lei":"549300KAEVZKDQHG7R87"},
+  "BEXADZAL": {"names":{"en":"Banque Extérieure d'Algérie"},"lei":"254900K9Y78MO2WNOP22"},
+  "BNPADZAL": {"names":{"en":"BNP PARIBAS EL DJAZAÏR"},"lei":"2138009IVDK5K9E6X944"},
+  "CITIDZAL": {"names":{"en":"Citibank, National Association"},"lei":"E57ODZWZ7FF32TWEFA76"},
+  "SOGEDZAL": {"names":{"en":"SOCIÉTÉ GÉNÉRALE ALGÉRIE"},"lei":"5493002XQ4RI0KBY2J28"},
+  "TCZBDZAL": {"names":{"en":"TÜRKIYE CUMHURIYETI ZIRAAT BANKASI ANONIM ŞIRKETI"},"lei":"213800K5KTZFSUS8MR51"}
 }

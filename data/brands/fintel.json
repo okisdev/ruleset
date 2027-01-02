@@ -1,7 +1,7 @@
 {
-  "name": "FINTEL",
-  "zh": "FINTEL",
-  "zhHant": "FINTEL",
+  "names": {
+    "en": "FINTEL"
+  },
   "owner": "ath",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Visa",
-  "zh": "Visa",
-  "zhHant": "Visa",
+  "names": {
+    "en": "Visa"
+  },
   "category": "finance",
   "type": "payment",
   "about": "卡组织",

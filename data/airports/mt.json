@@ -1,3 +1,3 @@
 {
-  "malta-international-airport": {"iata":"MLA","icao":"LMML","type":"large","name":"Malta International Airport","zh":"马耳他国际机场","zhHant":"馬耳他國際機場","city":"mt-malta","timezone":"Europe/Malta","position":[14.4915,35.8459]}
+  "malta-international-airport": {"iata":"MLA","icao":"LMML","type":"large","names":{"en":"Malta International Airport","zh-Hans":"马耳他国际机场","zh-Hant":"馬耳他國際機場"},"city":"mt-malta","timezone":"Europe/Malta","position":[14.4915,35.8459]}
 }

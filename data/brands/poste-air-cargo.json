@@ -1,7 +1,7 @@
 {
-  "name": "Poste Air Cargo",
-  "zh": "Poste Air Cargo",
-  "zhHant": "Poste Air Cargo",
+  "names": {
+    "en": "Poste Air Cargo"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "意大利的货运航空公司",

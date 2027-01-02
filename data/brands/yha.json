@@ -1,7 +1,9 @@
 {
-  "name": "YHA",
-  "zh": "国际青年旅舍",
-  "zhHant": "國際青年旅舍",
+  "names": {
+    "en": "YHA",
+    "zh-Hans": "国际青年旅舍",
+    "zh-Hant": "國際青年旅舍"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "青年旅舍",

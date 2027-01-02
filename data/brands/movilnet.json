@@ -1,7 +1,7 @@
 {
-  "name": "Movilnet",
-  "zh": "Movilnet",
-  "zhHant": "Movilnet",
+  "names": {
+    "en": "Movilnet"
+  },
   "owner": "cantv",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Moov Africa Niger",
-  "zh": "Moov Africa 尼日尔",
-  "zhHant": "Moov Africa 尼日爾",
+  "names": {
+    "en": "Moov Africa Niger",
+    "zh-Hans": "Moov Africa 尼日尔",
+    "zh-Hant": "Moov Africa 尼日爾"
+  },
   "owner": "maroc-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

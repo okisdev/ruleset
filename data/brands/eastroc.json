@@ -1,7 +1,9 @@
 {
-  "name": "Eastroc",
-  "zh": "东鹏饮料",
-  "zhHant": "東鵬飲料",
+  "names": {
+    "en": "Eastroc",
+    "zh-Hans": "东鹏饮料",
+    "zh-Hant": "東鵬飲料"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "能量饮料",

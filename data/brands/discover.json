@@ -1,7 +1,9 @@
 {
-  "name": "Discover",
-  "zh": "发现卡",
-  "zhHant": "發現卡",
+  "names": {
+    "en": "Discover",
+    "zh-Hans": "发现卡",
+    "zh-Hant": "發現卡"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "Caocao",
-  "zh": "曹操出行",
-  "zhHant": "曹操出行",
+  "names": {
+    "en": "Caocao",
+    "zh-Hans": "曹操出行",
+    "zh-Hant": "曹操出行"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "网约车",

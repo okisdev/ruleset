@@ -1,7 +1,9 @@
 {
-  "name": "Apple Notarization",
-  "zh": "Apple 公证",
-  "zhHant": "Apple 公證",
+  "names": {
+    "en": "Apple Notarization",
+    "zh-Hans": "Apple 公证",
+    "zh-Hant": "Apple 公證"
+  },
   "owner": "apple",
   "category": "developer",
   "type": "software",

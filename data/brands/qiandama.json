@@ -1,7 +1,9 @@
 {
-  "name": "Qiandama",
-  "zh": "钱大妈",
-  "zhHant": "錢大媽",
+  "names": {
+    "en": "Qiandama",
+    "zh-Hans": "钱大妈",
+    "zh-Hant": "錢大媽"
+  },
   "category": "shopping",
   "type": "fresh-food",
   "about": "社区生鲜",

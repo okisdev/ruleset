@@ -1,7 +1,9 @@
 {
-  "name": "Tesco Mobile Czech Republic",
-  "zh": "Tesco Mobile 捷克",
-  "zhHant": "Tesco Mobile 捷克",
+  "names": {
+    "en": "Tesco Mobile Czech Republic",
+    "zh-Hans": "Tesco Mobile 捷克",
+    "zh-Hant": "Tesco Mobile 捷克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的虚拟运营商",

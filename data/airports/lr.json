@@ -1,4 +1,4 @@
 {
-  "roberts-international-airport": {"iata":"ROB","icao":"GLRB","type":"large","name":"Roberts International Airport","zh":"罗伯茨国际机场","zhHant":"羅伯茨國際機場","city":"lr-monrovia","timezone":"Africa/Monrovia","position":[-10.3623,6.2338]},
-  "spriggs-payne-airport": {"iata":"MLW","icao":"GLMR","type":"medium","name":"Spriggs Payne Airport","zh":"Spriggs Payne Airport","zhHant":"Spriggs Payne Airport","city":"lr-monrovia","timezone":"Africa/Monrovia","position":[-10.7587,6.2891]}
+  "roberts-international-airport": {"iata":"ROB","icao":"GLRB","type":"large","names":{"en":"Roberts International Airport","zh-Hans":"罗伯茨国际机场","zh-Hant":"羅伯茨國際機場"},"city":"lr-monrovia","timezone":"Africa/Monrovia","position":[-10.3623,6.2338]},
+  "spriggs-payne-airport": {"iata":"MLW","icao":"GLMR","type":"medium","names":{"en":"Spriggs Payne Airport"},"city":"lr-monrovia","timezone":"Africa/Monrovia","position":[-10.7587,6.2891]}
 }

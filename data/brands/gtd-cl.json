@@ -1,7 +1,9 @@
 {
-  "name": "Gtd Chile",
-  "zh": "Gtd 智利",
-  "zhHant": "Gtd 智利",
+  "names": {
+    "en": "Gtd Chile",
+    "zh-Hans": "Gtd 智利",
+    "zh-Hant": "Gtd 智利"
+  },
   "owner": "grupo-gtd",
   "category": "lifestyle",
   "type": "telecom",

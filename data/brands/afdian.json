@@ -1,7 +1,9 @@
 {
-  "name": "Afdian",
-  "zh": "爱发电",
-  "zhHant": "愛發電",
+  "names": {
+    "en": "Afdian",
+    "zh-Hans": "爱发电",
+    "zh-Hant": "愛發電"
+  },
   "category": "productivity",
   "type": "social",
   "about": "创作者赞助",

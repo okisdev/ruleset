@@ -1,7 +1,7 @@
 {
-  "name": "GreenSpeak",
-  "zh": "GreenSpeak",
-  "zhHant": "GreenSpeak",
+  "names": {
+    "en": "GreenSpeak"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的虚拟运营商",

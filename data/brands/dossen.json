@@ -1,7 +1,9 @@
 {
-  "name": "Dossen",
-  "zh": "东呈集团",
-  "zhHant": "東呈集團",
+  "names": {
+    "en": "Dossen",
+    "zh-Hans": "东呈集团",
+    "zh-Hant": "東呈集團"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "城市便捷等酒店",

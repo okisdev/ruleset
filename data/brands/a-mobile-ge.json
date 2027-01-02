@@ -1,7 +1,7 @@
 {
-  "name": "A-Mobile",
-  "zh": "A-Mobile",
-  "zhHant": "A-Mobile",
+  "names": {
+    "en": "A-Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Genki Sushi",
-  "zh": "元气寿司",
-  "zhHant": "元氣壽司",
+  "names": {
+    "en": "Genki Sushi",
+    "zh-Hans": "元气寿司",
+    "zh-Hant": "元氣壽司"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "回转寿司",

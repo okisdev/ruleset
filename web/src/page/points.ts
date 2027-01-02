@@ -1,7 +1,9 @@
 import type { Airport, MapPoint as DirectoryPoint, PageCity } from 'atlas-pipeline/formats';
+import { titleOf } from 'atlas-pipeline/languages';
 import type { AccessPoint } from '../access.ts';
 import { sizeOf } from './directory.ts';
 import type { Route } from './route.ts';
+import type { Words } from './words/en.ts';
 
 export type { Viewport } from 'atlas-pipeline/formats';
 export type MapPoint = Omit<DirectoryPoint, 'type'> & {
@@ -20,42 +22,42 @@ export function pointRoute({ network, type, region, brand, id }: MapPoint): Rout
 
 export const pointKey = ({ type, region, brand, id }: MapPoint) => [type, region, brand, id].join('/');
 
-export function locationsOf(points: MapPoint[]): GeoJSON.FeatureCollection<GeoJSON.Point> {
+type Reader = Pick<Words, 'tag'>;
+export function locationsOf(points: MapPoint[], { tag }: Reader): GeoJSON.FeatureCollection<GeoJSON.Point> {
   return {
     type: 'FeatureCollection',
     features: points
       .filter((point) => !point.near)
       .map((point) => {
-        const { type, name, zh, zhHant, position } = point;
         return {
           type: 'Feature',
-          properties: { code: pointKey(point), type, name, zh, zhHant },
-          geometry: { type: 'Point', coordinates: position },
+          properties: { code: pointKey(point), type: point.type, title: titleOf(point, tag) },
+          geometry: { type: 'Point', coordinates: point.position },
         };
       }),
   };
 }
 
-export function citiesOf(cities: PageCity[]): GeoJSON.FeatureCollection<GeoJSON.Point> {
+export function citiesOf(cities: PageCity[], { tag }: Reader): GeoJSON.FeatureCollection<GeoJSON.Point> {
   return {
     type: 'FeatureCollection',
-    features: cities.map(({ id, name, zh, zhHant, population = 0, position }) => ({
+    features: cities.map((city) => ({
       type: 'Feature',
-      properties: { code: id, name, zh, zhHant, population },
-      geometry: { type: 'Point', coordinates: position },
+      properties: { code: city.id, title: titleOf(city, tag), population: city.population ?? 0 },
+      geometry: { type: 'Point', coordinates: city.position },
     })),
   };
 }
 
 /** An airport goes by its IATA code from afar, and by its name when it has none. */
-export function airportsOf(airports: Airport[]): GeoJSON.FeatureCollection<GeoJSON.Point> {
+export function airportsOf(airports: Airport[], { tag }: Reader): GeoJSON.FeatureCollection<GeoJSON.Point> {
   return {
     type: 'FeatureCollection',
     features: airports.map((airport) => {
-      const { id, iata, name, zh, zhHant, position } = airport;
+      const { id, iata, position } = airport;
       return {
         type: 'Feature',
-        properties: { code: id, ...(iata ? { iata } : {}), name, zh, zhHant, rank: sizeOf(airport) },
+        properties: { code: id, ...(iata ? { iata } : {}), title: titleOf(airport, tag), rank: sizeOf(airport) },
         geometry: { type: 'Point', coordinates: position },
       };
     }),

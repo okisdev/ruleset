@@ -1,7 +1,9 @@
 {
-  "name": "Minecraft",
-  "zh": "我的世界",
-  "zhHant": "我的世界",
+  "names": {
+    "en": "Minecraft",
+    "zh-Hans": "我的世界",
+    "zh-Hant": "我的世界"
+  },
   "owner": "microsoft",
   "category": "gaming",
   "type": "gaming",

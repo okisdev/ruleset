@@ -1,7 +1,9 @@
 {
-  "name": "DST Brunei",
-  "zh": "DST 文莱",
-  "zhHant": "DST 汶萊",
+  "names": {
+    "en": "DST Brunei",
+    "zh-Hans": "DST 文莱",
+    "zh-Hant": "DST 汶萊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "文莱的虚拟运营商",

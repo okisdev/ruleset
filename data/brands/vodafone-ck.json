@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Cook Islands",
-  "zh": "Vodafone 库克群岛",
-  "zhHant": "Vodafone 庫克群島",
+  "names": {
+    "en": "Vodafone Cook Islands",
+    "zh-Hans": "Vodafone 库克群岛",
+    "zh-Hant": "Vodafone 庫克群島"
+  },
   "owner": "ath",
   "category": "lifestyle",
   "type": "telecom",

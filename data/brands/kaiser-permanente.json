@@ -1,7 +1,9 @@
 {
-  "name": "Kaiser Permanente",
-  "zh": "凯萨医疗",
-  "zhHant": "凱薩醫療",
+  "names": {
+    "en": "Kaiser Permanente",
+    "zh-Hans": "凯萨医疗",
+    "zh-Hant": "凱薩醫療"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的医疗和保险",

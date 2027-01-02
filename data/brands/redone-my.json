@@ -1,7 +1,9 @@
 {
-  "name": "redONE Malaysia",
-  "zh": "redONE 马来西亚",
-  "zhHant": "redONE 馬來西亞",
+  "names": {
+    "en": "redONE Malaysia",
+    "zh-Hans": "redONE 马来西亚",
+    "zh-Hant": "redONE 馬來西亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的虚拟运营商",

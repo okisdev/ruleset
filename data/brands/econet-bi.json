@@ -1,7 +1,9 @@
 {
-  "name": "Econet Burundi",
-  "zh": "Econet 布隆迪",
-  "zhHant": "Econet 布隆迪",
+  "names": {
+    "en": "Econet Burundi",
+    "zh-Hans": "Econet 布隆迪",
+    "zh-Hant": "Econet 布隆迪"
+  },
   "owner": "econet-group",
   "category": "lifestyle",
   "type": "telecom",

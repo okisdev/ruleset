@@ -1,7 +1,9 @@
 {
-  "name": "Orannge Libya",
-  "zh": "Orannge 利比亚",
-  "zhHant": "Orannge 利比亞",
+  "names": {
+    "en": "Orannge Libya",
+    "zh-Hans": "Orannge 利比亚",
+    "zh-Hant": "Orannge 利比亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "利比亚的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Volia",
-  "zh": "Volia",
-  "zhHant": "Volia",
+  "names": {
+    "en": "Volia"
+  },
   "owner": "dvl-telecom",
   "category": "lifestyle",
   "type": "telecom",

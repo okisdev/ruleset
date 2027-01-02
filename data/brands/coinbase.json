@@ -1,7 +1,7 @@
 {
-  "name": "Coinbase",
-  "zh": "Coinbase",
-  "zhHant": "Coinbase",
+  "names": {
+    "en": "Coinbase"
+  },
   "category": "finance",
   "type": "crypto",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "Personal Paraguay",
-  "zh": "Personal 巴拉圭",
-  "zhHant": "Personal 巴拉圭",
+  "names": {
+    "en": "Personal Paraguay",
+    "zh-Hans": "Personal 巴拉圭",
+    "zh-Hant": "Personal 巴拉圭"
+  },
   "owner": "telecom-argentina",
   "category": "lifestyle",
   "type": "telecom",

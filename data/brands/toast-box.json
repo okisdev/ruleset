@@ -1,7 +1,9 @@
 {
-  "name": "Toast Box",
-  "zh": "土司工坊",
-  "zhHant": "土司工坊",
+  "names": {
+    "en": "Toast Box",
+    "zh-Hans": "土司工坊",
+    "zh-Hant": "土司工坊"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "新加坡的早餐",

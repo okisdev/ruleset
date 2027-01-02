@@ -1,7 +1,7 @@
 {
-  "name": "BC Card",
-  "zh": "BC Card",
-  "zhHant": "BC Card",
+  "names": {
+    "en": "BC Card"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

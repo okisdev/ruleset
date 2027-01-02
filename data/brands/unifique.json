@@ -1,7 +1,7 @@
 {
-  "name": "Unifique",
-  "zh": "Unifique",
-  "zhHant": "Unifique",
+  "names": {
+    "en": "Unifique"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的运营商",

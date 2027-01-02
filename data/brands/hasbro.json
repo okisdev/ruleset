@@ -1,7 +1,9 @@
 {
-  "name": "Hasbro",
-  "zh": "孩之宝",
-  "zhHant": "孩之寶",
+  "names": {
+    "en": "Hasbro",
+    "zh-Hans": "孩之宝",
+    "zh-Hant": "孩之寶"
+  },
   "owner": "hasbro",
   "category": "shopping",
   "type": "toys",

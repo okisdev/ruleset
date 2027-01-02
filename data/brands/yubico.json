@@ -1,7 +1,7 @@
 {
-  "name": "Yubico",
-  "zh": "Yubico",
-  "zhHant": "Yubico",
+  "names": {
+    "en": "Yubico"
+  },
   "category": "productivity",
   "type": "electronics",
   "about": "安全密钥",

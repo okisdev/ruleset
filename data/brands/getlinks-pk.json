@@ -1,7 +1,9 @@
 {
-  "name": "Getlinks Pakistan",
-  "zh": "Getlinks 巴基斯坦",
-  "zhHant": "Getlinks 巴基斯坦",
+  "names": {
+    "en": "Getlinks Pakistan",
+    "zh-Hans": "Getlinks 巴基斯坦",
+    "zh-Hant": "Getlinks 巴基斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

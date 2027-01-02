@@ -1,7 +1,9 @@
 {
-  "name": "Chunyu Doctor",
-  "zh": "春雨医生",
-  "zhHant": "春雨醫生",
+  "names": {
+    "en": "Chunyu Doctor",
+    "zh-Hans": "春雨医生",
+    "zh-Hant": "春雨醫生"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "网上问诊",

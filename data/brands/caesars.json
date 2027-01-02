@@ -1,7 +1,9 @@
 {
-  "name": "Caesars Entertainment",
-  "zh": "凯撒娱乐",
-  "zhHant": "凱撒娛樂",
+  "names": {
+    "en": "Caesars Entertainment",
+    "zh-Hans": "凯撒娱乐",
+    "zh-Hant": "凱撒娛樂"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "美国的酒店娱乐",

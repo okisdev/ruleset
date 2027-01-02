@@ -1,7 +1,9 @@
 {
-  "name": "Tigo Panama",
-  "zh": "Tigo 巴拿马",
-  "zhHant": "Tigo 巴拿馬",
+  "names": {
+    "en": "Tigo Panama",
+    "zh-Hans": "Tigo 巴拿马",
+    "zh-Hant": "Tigo 巴拿馬"
+  },
   "owner": "millicom",
   "category": "lifestyle",
   "type": "telecom",

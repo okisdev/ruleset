@@ -1,7 +1,9 @@
 {
-  "name": "Shuanghui",
-  "zh": "双汇",
-  "zhHant": "雙匯",
+  "names": {
+    "en": "Shuanghui",
+    "zh-Hans": "双汇",
+    "zh-Hant": "雙匯"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "肉制品",

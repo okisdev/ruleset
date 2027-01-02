@@ -1,7 +1,7 @@
 {
-  "name": "GEENET",
-  "zh": "GEENET",
-  "zhHant": "GEENET",
+  "names": {
+    "en": "GEENET"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新加坡的宽带",

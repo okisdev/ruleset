@@ -1,7 +1,9 @@
 {
-  "name": "Zhipu AI",
-  "zh": "智谱",
-  "zhHant": "智譜",
+  "names": {
+    "en": "Zhipu AI",
+    "zh-Hans": "智谱",
+    "zh-Hant": "智譜"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

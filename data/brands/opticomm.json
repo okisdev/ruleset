@@ -1,7 +1,7 @@
 {
-  "name": "Opticomm",
-  "zh": "Opticomm",
-  "zhHant": "Opticomm",
+  "names": {
+    "en": "Opticomm"
+  },
   "owner": "uniti-group-au",
   "category": "lifestyle",
   "type": "telecom",

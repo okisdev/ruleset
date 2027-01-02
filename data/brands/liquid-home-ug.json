@@ -1,7 +1,9 @@
 {
-  "name": "Liquid Home Uganda",
-  "zh": "Liquid Home 乌干达",
-  "zhHant": "Liquid Home 烏干達",
+  "names": {
+    "en": "Liquid Home Uganda",
+    "zh-Hans": "Liquid Home 乌干达",
+    "zh-Hant": "Liquid Home 烏干達"
+  },
   "owner": "cassava-technologies",
   "category": "lifestyle",
   "type": "telecom",

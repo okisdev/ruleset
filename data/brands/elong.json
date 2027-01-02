@@ -1,7 +1,9 @@
 {
-  "name": "eLong",
-  "zh": "艺龙",
-  "zhHant": "藝龍",
+  "names": {
+    "en": "eLong",
+    "zh-Hans": "艺龙",
+    "zh-Hant": "藝龍"
+  },
   "owner": "tongcheng",
   "category": "lifestyle",
   "type": "travel",

@@ -1,7 +1,9 @@
 {
-  "name": "Massimo Dutti",
-  "zh": "麦丝玛拉迪",
-  "zhHant": "麥絲瑪拉迪",
+  "names": {
+    "en": "Massimo Dutti",
+    "zh-Hans": "麦丝玛拉迪",
+    "zh-Hant": "麥絲瑪拉迪"
+  },
   "owner": "inditex",
   "category": "shopping",
   "type": "clothing",

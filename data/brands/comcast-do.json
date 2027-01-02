@@ -1,7 +1,7 @@
 {
-  "name": "Comcast SRL",
-  "zh": "Comcast SRL",
-  "zhHant": "Comcast SRL",
+  "names": {
+    "en": "Comcast SRL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

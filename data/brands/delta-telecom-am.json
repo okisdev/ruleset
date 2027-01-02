@@ -1,7 +1,9 @@
 {
-  "name": "Delta Telecom Armenia",
-  "zh": "Delta Telecom 亚美尼亚",
-  "zhHant": "Delta Telecom 亞美尼亞",
+  "names": {
+    "en": "Delta Telecom Armenia",
+    "zh-Hans": "Delta Telecom 亚美尼亚",
+    "zh-Hant": "Delta Telecom 亞美尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的宽带",

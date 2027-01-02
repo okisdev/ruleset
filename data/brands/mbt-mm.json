@@ -1,7 +1,7 @@
 {
-  "name": "Myanmar Broadband Telecom",
-  "zh": "Myanmar Broadband Telecom",
-  "zhHant": "Myanmar Broadband Telecom",
+  "names": {
+    "en": "Myanmar Broadband Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的宽带",

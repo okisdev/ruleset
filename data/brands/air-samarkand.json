@@ -1,7 +1,9 @@
 {
-  "name": "Air Samarkand",
-  "zh": "撒马尔罕航空",
-  "zhHant": "撒馬爾罕航空",
+  "names": {
+    "en": "Air Samarkand",
+    "zh-Hans": "撒马尔罕航空",
+    "zh-Hant": "撒馬爾罕航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌兹别克斯坦的航空公司"

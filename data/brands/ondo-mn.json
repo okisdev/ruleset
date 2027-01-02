@@ -1,7 +1,7 @@
 {
-  "name": "ONDO",
-  "zh": "ONDO",
-  "zhHant": "ONDO",
+  "names": {
+    "en": "ONDO"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "蒙古的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Newtel Jersey",
-  "zh": "Newtel 泽西岛",
-  "zhHant": "Newtel 澤西島",
+  "names": {
+    "en": "Newtel Jersey",
+    "zh-Hans": "Newtel 泽西岛",
+    "zh-Hant": "Newtel 澤西島"
+  },
   "owner": "newtel",
   "category": "lifestyle",
   "type": "telecom",

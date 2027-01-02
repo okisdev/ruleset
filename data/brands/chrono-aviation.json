@@ -1,7 +1,7 @@
 {
-  "name": "Chrono Aviation",
-  "zh": "Chrono Aviation",
-  "zhHant": "Chrono Aviation",
+  "names": {
+    "en": "Chrono Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

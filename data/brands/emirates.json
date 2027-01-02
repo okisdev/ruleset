@@ -1,7 +1,9 @@
 {
-  "name": "Emirates",
-  "zh": "阿联酋航空",
-  "zhHant": "阿聯酋航空",
+  "names": {
+    "en": "Emirates",
+    "zh-Hans": "阿联酋航空",
+    "zh-Hant": "阿聯酋航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "迪拜的航空公司",

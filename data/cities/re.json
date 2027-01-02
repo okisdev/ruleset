@@ -1,5 +1,5 @@
 {
-  "saint-denis": {"name":"Saint-Denis","zh":"圣但尼","zhHant":"聖但尼","position":[55.4481,-20.8789],"timezone":"Indian/Reunion","population":190000,"wikidata":"Q47045"},
-  "saint-pierre": {"name":"Saint-Pierre","zh":"圣皮埃尔","zhHant":"聖皮埃爾","position":[55.4778,-21.3419],"timezone":"Indian/Reunion","wikidata":"Q249884"},
-  "st-benoit": {"name":"St.-Benoit","zh":"圣伯努瓦","zhHant":"聖伯努瓦","position":[55.7128,-21.0335],"timezone":"Indian/Reunion","population":35000,"wikidata":"Q478215"}
+  "saint-denis": {"names":{"en":"Saint-Denis","zh-Hans":"圣但尼","zh-Hant":"聖但尼"},"position":[55.4481,-20.8789],"timezone":"Indian/Reunion","population":190000,"wikidata":"Q47045"},
+  "saint-pierre": {"names":{"en":"Saint-Pierre","zh-Hans":"圣皮埃尔","zh-Hant":"聖皮埃爾"},"position":[55.4778,-21.3419],"timezone":"Indian/Reunion","wikidata":"Q249884"},
+  "st-benoit": {"names":{"en":"St.-Benoit","zh-Hans":"圣伯努瓦","zh-Hant":"聖伯努瓦"},"position":[55.7128,-21.0335],"timezone":"Indian/Reunion","population":35000,"wikidata":"Q478215"}
 }

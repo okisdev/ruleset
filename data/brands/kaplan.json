@@ -1,7 +1,7 @@
 {
-  "name": "Kaplan",
-  "zh": "Kaplan",
-  "zhHant": "Kaplan",
+  "names": {
+    "en": "Kaplan"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "考试培训",

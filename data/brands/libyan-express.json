@@ -1,7 +1,7 @@
 {
-  "name": "Libyan Express",
-  "zh": "Libyan Express",
-  "zhHant": "Libyan Express",
+  "names": {
+    "en": "Libyan Express"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "利比亚的航空公司"

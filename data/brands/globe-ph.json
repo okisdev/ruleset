@@ -1,7 +1,7 @@
 {
-  "name": "Globe Telecom",
-  "zh": "Globe Telecom",
-  "zhHant": "Globe Telecom",
+  "names": {
+    "en": "Globe Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的运营商",

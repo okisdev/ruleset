@@ -1,7 +1,9 @@
 {
-  "name": "BB.Q Chicken",
-  "zh": "BBQ 炸鸡",
-  "zhHant": "BBQ 炸雞",
+  "names": {
+    "en": "BB.Q Chicken",
+    "zh-Hans": "BBQ 炸鸡",
+    "zh-Hant": "BBQ 炸雞"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "韩式炸鸡",

@@ -1,7 +1,7 @@
 {
-  "name": "Signal",
-  "zh": "Signal",
-  "zhHant": "Signal",
+  "names": {
+    "en": "Signal"
+  },
   "category": "social",
   "type": "social",
   "about": "加密通讯",

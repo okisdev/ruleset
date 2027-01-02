@@ -1,7 +1,7 @@
 {
-  "name": "Pluralsight",
-  "zh": "Pluralsight",
-  "zhHant": "Pluralsight",
+  "names": {
+    "en": "Pluralsight"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "技术课程",

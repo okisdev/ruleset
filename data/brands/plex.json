@@ -1,7 +1,7 @@
 {
-  "name": "Plex",
-  "zh": "Plex",
-  "zhHant": "Plex",
+  "names": {
+    "en": "Plex"
+  },
   "category": "video",
   "type": "streaming",
   "about": "媒体服务器",

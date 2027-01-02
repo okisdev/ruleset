@@ -1,7 +1,7 @@
 {
-  "name": "An Post Mobile",
-  "zh": "An Post Mobile",
-  "zhHant": "An Post Mobile",
+  "names": {
+    "en": "An Post Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱尔兰的虚拟运营商",

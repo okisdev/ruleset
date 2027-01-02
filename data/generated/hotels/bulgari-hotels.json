@@ -1,11 +1,11 @@
 {
-  "bjsbg": {"region":"cn","name":"Bvlgari Hotel Beijing","city":"Beijing","address":"Building 2 Courtyard No 8 Xinyuan South Road, Chaoyang District, 100027","phone":"+86 10 8555 8555","url":"https://www.marriott.com/BJSBG","position":[116.4573,39.9484]},
-  "dpsbg": {"region":"id","name":"Bvlgari Resort Bali","city":"Uluwatu Bali","address":"Jalan Goa Lempeh Banjar Dinas Kangin, 80364","phone":"+62 361 8471000","url":"https://www.marriott.com/DPSBG","position":[115.1217,-8.8435]},
-  "dxbbg": {"region":"ae","name":"Bvlgari Resort Dubai","city":"Dubai","address":"Jumeirah Bay Island, 72223","phone":"+971 4 777 5555","url":"https://www.marriott.com/DXBBG","position":[55.2347,25.211]},
-  "lonbg": {"region":"gb","name":"Bvlgari Hotel London","city":"London","address":"171 Knightsbridge, SW7 1DW","phone":"+44 20 7151 1010","url":"https://www.marriott.com/LONBG","position":[-0.1628,51.5012]},
-  "milbg": {"region":"it","name":"Bvlgari Hotel Milano","city":"Milan","address":"Via Privata Fratelli Gabba 7b, 20121","phone":"+39 02 805 8051","url":"https://www.marriott.com/MILBG","position":[9.1895,45.47]},
-  "parbg": {"region":"fr","name":"Bvlgari Hotel Paris","city":"Paris","address":"30 Avenue George V, 75008","phone":"+33 1 81 72 10 00","url":"https://www.marriott.com/PARBG","position":[2.3015,48.8682]},
-  "rombg": {"region":"it","name":"Bvlgari Hotel Roma","city":"Rome","address":"Piazza Augusto Imperatore 10, 00186","phone":"+39 06 3608 0400","url":"https://www.marriott.com/ROMBG","position":[12.4762,41.9069]},
-  "shabg": {"region":"cn","name":"Bvlgari Hotel Shanghai","city":"Shanghai","address":"Lane 108 North Shanxi Road, 200085","phone":"+86 21 3606 7788","url":"https://www.marriott.com/SHABG","position":[121.4772,31.2447]},
-  "tyobt": {"region":"jp","name":"Bvlgari Hotel Tokyo","city":"Tokyo","address":"2-2-1 Yaesu, Chuo-ku, 104-0028","phone":"+81 3-6262-3333","url":"https://www.marriott.com/TYOBT","position":[139.7683,35.6788]}
+  "bjsbg": {"region":"cn","names":{"en":"Bvlgari Hotel Beijing"},"city":"Beijing","address":"Building 2 Courtyard No 8 Xinyuan South Road, Chaoyang District, 100027","phone":"+86 10 8555 8555","url":"https://www.marriott.com/BJSBG","position":[116.4573,39.9484]},
+  "dpsbg": {"region":"id","names":{"en":"Bvlgari Resort Bali"},"city":"Uluwatu Bali","address":"Jalan Goa Lempeh Banjar Dinas Kangin, 80364","phone":"+62 361 8471000","url":"https://www.marriott.com/DPSBG","position":[115.1217,-8.8435]},
+  "dxbbg": {"region":"ae","names":{"en":"Bvlgari Resort Dubai"},"city":"Dubai","address":"Jumeirah Bay Island, 72223","phone":"+971 4 777 5555","url":"https://www.marriott.com/DXBBG","position":[55.2347,25.211]},
+  "lonbg": {"region":"gb","names":{"en":"Bvlgari Hotel London"},"city":"London","address":"171 Knightsbridge, SW7 1DW","phone":"+44 20 7151 1010","url":"https://www.marriott.com/LONBG","position":[-0.1628,51.5012]},
+  "milbg": {"region":"it","names":{"en":"Bvlgari Hotel Milano"},"city":"Milan","address":"Via Privata Fratelli Gabba 7b, 20121","phone":"+39 02 805 8051","url":"https://www.marriott.com/MILBG","position":[9.1895,45.47]},
+  "parbg": {"region":"fr","names":{"en":"Bvlgari Hotel Paris"},"city":"Paris","address":"30 Avenue George V, 75008","phone":"+33 1 81 72 10 00","url":"https://www.marriott.com/PARBG","position":[2.3015,48.8682]},
+  "rombg": {"region":"it","names":{"en":"Bvlgari Hotel Roma"},"city":"Rome","address":"Piazza Augusto Imperatore 10, 00186","phone":"+39 06 3608 0400","url":"https://www.marriott.com/ROMBG","position":[12.4762,41.9069]},
+  "shabg": {"region":"cn","names":{"en":"Bvlgari Hotel Shanghai"},"city":"Shanghai","address":"Lane 108 North Shanxi Road, 200085","phone":"+86 21 3606 7788","url":"https://www.marriott.com/SHABG","position":[121.4772,31.2447]},
+  "tyobt": {"region":"jp","names":{"en":"Bvlgari Hotel Tokyo"},"city":"Tokyo","address":"2-2-1 Yaesu, Chuo-ku, 104-0028","phone":"+81 3-6262-3333","url":"https://www.marriott.com/TYOBT","position":[139.7683,35.6788]}
 }

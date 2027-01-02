@@ -1,7 +1,7 @@
 {
-  "name": "LINEMO",
-  "zh": "LINEMO",
-  "zhHant": "LINEMO",
+  "names": {
+    "en": "LINEMO"
+  },
   "owner": "softbank",
   "category": "lifestyle",
   "type": "telecom",

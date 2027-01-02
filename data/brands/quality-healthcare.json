@@ -1,7 +1,9 @@
 {
-  "name": "Quality HealthCare",
-  "zh": "卓健医疗",
-  "zhHant": "卓健醫療",
+  "names": {
+    "en": "Quality HealthCare",
+    "zh-Hans": "卓健医疗",
+    "zh-Hant": "卓健醫療"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "香港的诊所",

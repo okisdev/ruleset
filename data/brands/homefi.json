@@ -1,7 +1,7 @@
 {
-  "name": "HomeFi",
-  "zh": "HomeFi",
-  "zhHant": "HomeFi",
+  "names": {
+    "en": "HomeFi"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

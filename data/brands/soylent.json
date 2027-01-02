@@ -1,7 +1,7 @@
 {
-  "name": "Soylent",
-  "zh": "Soylent",
-  "zhHant": "Soylent",
+  "names": {
+    "en": "Soylent"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "代餐",

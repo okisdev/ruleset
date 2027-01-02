@@ -1,23 +1,23 @@
 {
   "places": [
-    {"name":"Nouakchott"},
-    {"name":"Néma"},
-    {"name":"Aioun"},
-    {"name":"Kaédi"},
-    {"name":"Sélibaby"},
-    {"name":"Aleg"},
-    {"name":"Zouérat"},
-    {"name":"Atar"},
-    {"name":"Boghé"},
-    {"name":"Kiffa"},
-    {"name":"Rosso/Tidjikja"},
-    {"name":"Nouadhibou"}
+    {"names":{"en":"Nouakchott"}},
+    {"names":{"en":"Néma"}},
+    {"names":{"en":"Aioun"}},
+    {"names":{"en":"Kaédi"}},
+    {"names":{"en":"Sélibaby"}},
+    {"names":{"en":"Aleg"}},
+    {"names":{"en":"Zouérat"}},
+    {"names":{"en":"Atar"}},
+    {"names":{"en":"Boghé"}},
+    {"names":{"en":"Kiffa"}},
+    {"names":{"en":"Rosso/Tidjikja"}},
+    {"names":{"en":"Nouadhibou"}}
   ],
   "carriers": [
-    {"name":"Chinguitel"},
-    {"name":"Mattel"},
-    {"name":"Mauritel"},
-    {"name":"Rimatel"}
+    {"names":{"en":"Chinguitel"}},
+    {"names":{"en":"Mattel"}},
+    {"names":{"en":"Mauritel"}},
+    {"names":{"en":"Rimatel"}}
   ],
   "prefixes": {
     "22220": [null,0],

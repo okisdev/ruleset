@@ -1,7 +1,7 @@
 {
-  "name": "Pelita Air Service",
-  "zh": "Pelita Air Service",
-  "zhHant": "Pelita Air Service",
+  "names": {
+    "en": "Pelita Air Service"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的航空公司",

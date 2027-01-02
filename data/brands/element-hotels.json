@@ -1,7 +1,9 @@
 {
-  "name": "Element Hotels",
-  "zh": "源宿酒店",
-  "zhHant": "源宿酒店",
+  "names": {
+    "en": "Element Hotels",
+    "zh-Hans": "源宿酒店",
+    "zh-Hant": "源宿酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

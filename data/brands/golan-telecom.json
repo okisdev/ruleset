@@ -1,7 +1,7 @@
 {
-  "name": "Golan Telecom",
-  "zh": "Golan Telecom",
-  "zhHant": "Golan Telecom",
+  "names": {
+    "en": "Golan Telecom"
+  },
   "owner": "cellcom-il",
   "category": "lifestyle",
   "type": "telecom",

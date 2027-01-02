@@ -1,7 +1,9 @@
 {
-  "name": "Yoxo Morocco",
-  "zh": "Yoxo 摩洛哥",
-  "zhHant": "Yoxo 摩洛哥",
+  "names": {
+    "en": "Yoxo Morocco",
+    "zh-Hans": "Yoxo 摩洛哥",
+    "zh-Hant": "Yoxo 摩洛哥"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

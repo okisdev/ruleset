@@ -1,7 +1,7 @@
 {
-  "name": "Fasttel Broadband",
-  "zh": "Fasttel Broadband",
-  "zhHant": "Fasttel Broadband",
+  "names": {
+    "en": "Fasttel Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

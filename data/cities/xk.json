@@ -1,5 +1,5 @@
 {
-  "pec": {"name":"Pec","zh":"佩奇","zhHant":"佩奇","position":[20.3107,42.6603],"timezone":"Europe/Belgrade","population":110000,"wikidata":"Q112657"},
-  "pristina": {"name":"Pristina","zh":"普里什蒂纳","zhHant":"普里什蒂納","position":[21.166,42.6667],"timezone":"Europe/Belgrade","population":470000,"wikidata":"Q25270"},
-  "prizren": {"name":"Prizren","zh":"普里兹伦","zhHant":"普里茲倫","position":[20.7501,42.2293],"timezone":"Europe/Belgrade","population":170000,"wikidata":"Q200061"}
+  "pec": {"names":{"en":"Pec","zh-Hans":"佩奇","zh-Hant":"佩奇"},"position":[20.3107,42.6603],"timezone":"Europe/Belgrade","population":110000,"wikidata":"Q112657"},
+  "pristina": {"names":{"en":"Pristina","zh-Hans":"普里什蒂纳","zh-Hant":"普里什蒂納"},"position":[21.166,42.6667],"timezone":"Europe/Belgrade","population":470000,"wikidata":"Q25270"},
+  "prizren": {"names":{"en":"Prizren","zh-Hans":"普里兹伦","zh-Hant":"普里茲倫"},"position":[20.7501,42.2293],"timezone":"Europe/Belgrade","population":170000,"wikidata":"Q200061"}
 }

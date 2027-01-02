@@ -1,7 +1,7 @@
 {
-  "name": "2degrees",
-  "zh": "2degrees",
-  "zhHant": "2degrees",
+  "names": {
+    "en": "2degrees"
+  },
   "owner": "2degrees",
   "category": "lifestyle",
   "type": "telecom",

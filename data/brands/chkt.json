@@ -1,7 +1,9 @@
 {
-  "name": "China-Hong Kong Telecom",
-  "zh": "中港通电讯",
-  "zhHant": "中港通電訊",
+  "names": {
+    "en": "China-Hong Kong Telecom",
+    "zh-Hans": "中港通电讯",
+    "zh-Hant": "中港通電訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

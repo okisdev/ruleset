@@ -1,7 +1,7 @@
 {
-  "name": "hey! telecom",
-  "zh": "hey! telecom",
-  "zhHant": "hey! telecom",
+  "names": {
+    "en": "hey! telecom"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Affirm",
-  "zh": "Affirm",
-  "zhHant": "Affirm",
+  "names": {
+    "en": "Affirm"
+  },
   "category": "finance",
   "type": "payment",
   "about": "美国的分期付款",

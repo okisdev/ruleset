@@ -1,7 +1,7 @@
 {
-  "name": "Colombia Más TV",
-  "zh": "Colombia Más TV",
-  "zhHant": "Colombia Más TV",
+  "names": {
+    "en": "Colombia Más TV"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的宽带",

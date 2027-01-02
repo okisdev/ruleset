@@ -1,4 +1,4 @@
 {
-  "tortola": {"name":"Tortola","zh":"托尔托拉岛","zhHant":"托爾托拉島","position":[-64.5833,18.4167],"timezone":"America/Tortola","wikidata":"Q827604"},
-  "virgin-gorda": {"name":"Virgin Gorda","zh":"维尔京戈尔达岛","zhHant":"維爾京戈爾達島","position":[-64.4,18.47],"timezone":"America/Tortola","wikidata":"Q1139293"}
+  "tortola": {"names":{"en":"Tortola","zh-Hans":"托尔托拉岛","zh-Hant":"托爾托拉島"},"position":[-64.5833,18.4167],"timezone":"America/Tortola","wikidata":"Q827604"},
+  "virgin-gorda": {"names":{"en":"Virgin Gorda","zh-Hans":"维尔京戈尔达岛","zh-Hant":"維爾京戈爾達島"},"position":[-64.4,18.47],"timezone":"America/Tortola","wikidata":"Q1139293"}
 }

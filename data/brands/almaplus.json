@@ -1,7 +1,7 @@
 {
-  "name": "almaPLUS",
-  "zh": "almaPLUS",
-  "zhHant": "almaPLUS",
+  "names": {
+    "en": "almaPLUS"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哈萨克斯坦的虚拟运营商",

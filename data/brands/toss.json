@@ -1,7 +1,7 @@
 {
-  "name": "Toss",
-  "zh": "Toss",
-  "zhHant": "Toss",
+  "names": {
+    "en": "Toss"
+  },
   "category": "finance",
   "type": "payment",
   "about": "韩国的支付",

@@ -1,7 +1,7 @@
 {
-  "name": "Uniti Internet",
-  "zh": "Uniti Internet",
-  "zhHant": "Uniti Internet",
+  "names": {
+    "en": "Uniti Internet"
+  },
   "owner": "uniti-group-au",
   "category": "lifestyle",
   "type": "telecom",

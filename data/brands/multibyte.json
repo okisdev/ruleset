@@ -1,7 +1,9 @@
 {
-  "name": "Multibyte",
-  "zh": "博元讯息",
-  "zhHant": "博元訊息",
+  "names": {
+    "en": "Multibyte",
+    "zh-Hans": "博元讯息",
+    "zh-Hant": "博元訊息"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

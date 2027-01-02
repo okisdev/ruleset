@@ -1,7 +1,9 @@
 {
-  "name": "Apple Developer",
-  "zh": "Apple 开发者",
-  "zhHant": "Apple 開發者",
+  "names": {
+    "en": "Apple Developer",
+    "zh-Hans": "Apple 开发者",
+    "zh-Hant": "Apple 開發者"
+  },
   "owner": "apple",
   "category": "developer",
   "type": "software",

@@ -1,7 +1,7 @@
 {
-  "name": "Everts Air",
-  "zh": "Everts Air",
-  "zhHant": "Everts Air",
+  "names": {
+    "en": "Everts Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

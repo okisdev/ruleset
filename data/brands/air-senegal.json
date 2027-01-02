@@ -1,7 +1,9 @@
 {
-  "name": "Air Senegal",
-  "zh": "塞内加尔航空",
-  "zhHant": "塞內加爾航空",
+  "names": {
+    "en": "Air Senegal",
+    "zh-Hans": "塞内加尔航空",
+    "zh-Hant": "塞內加爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "塞内加尔的航空公司",

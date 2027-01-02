@@ -1,7 +1,7 @@
 {
-  "name": "Elcart",
-  "zh": "Elcart",
-  "zhHant": "Elcart",
+  "names": {
+    "en": "Elcart"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

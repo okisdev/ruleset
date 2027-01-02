@@ -1,7 +1,7 @@
 {
-  "name": "AfriGo",
-  "zh": "AfriGo",
-  "zhHant": "AfriGo",
+  "names": {
+    "en": "AfriGo"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

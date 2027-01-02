@@ -1,7 +1,9 @@
 {
-  "name": "MUJI",
-  "zh": "无印良品",
-  "zhHant": "無印良品",
+  "names": {
+    "en": "MUJI",
+    "zh-Hans": "无印良品",
+    "zh-Hant": "無印良品"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日系生活用品",

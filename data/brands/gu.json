@@ -1,7 +1,9 @@
 {
-  "name": "GU",
-  "zh": "极优",
-  "zhHant": "極優",
+  "names": {
+    "en": "GU",
+    "zh-Hans": "极优",
+    "zh-Hant": "極優"
+  },
   "owner": "fast-retailing",
   "category": "shopping",
   "type": "clothing",

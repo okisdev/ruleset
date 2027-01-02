@@ -1,4 +1,4 @@
 {
-  "05a01hn31": {"name":"Mater Dei Hospital","zh":"圣母医院","zhHant":"聖母醫院","aliases":["MDH"],"place":"Msida","position":[14.4767,35.9018],"domains":["health.gov.mt"],"url":"https://health.gov.mt/en/MDH/Pages/Home.aspx","established":2007,"links":13},
-  "05j5y0r89": {"name":"Sir Paul Boffa Hospital","place":"Floriana","position":[14.5083,35.8958],"near":true,"domains":["health.gov.mt"],"url":"https://health.gov.mt/en/ahcs/Pages/physiotherapy/spbhphysio.aspx","established":1922,"links":0}
+  "05a01hn31": {"names":{"en":"Mater Dei Hospital","zh-Hans":"圣母医院","zh-Hant":"聖母醫院"},"aliases":["MDH"],"place":"Msida","position":[14.4767,35.9018],"domains":["health.gov.mt"],"url":"https://health.gov.mt/en/MDH/Pages/Home.aspx","established":2007,"links":13},
+  "05j5y0r89": {"names":{"en":"Sir Paul Boffa Hospital"},"place":"Floriana","position":[14.5083,35.8958],"near":true,"domains":["health.gov.mt"],"url":"https://health.gov.mt/en/ahcs/Pages/physiotherapy/spbhphysio.aspx","established":1922,"links":0}
 }

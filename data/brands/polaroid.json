@@ -1,7 +1,9 @@
 {
-  "name": "Polaroid",
-  "zh": "宝丽来",
-  "zhHant": "寶麗來",
+  "names": {
+    "en": "Polaroid",
+    "zh-Hans": "宝丽来",
+    "zh-Hant": "寶麗來"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "拍立得",

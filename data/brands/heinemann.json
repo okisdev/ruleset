@@ -1,7 +1,9 @@
 {
-  "name": "Heinemann Duty Free",
-  "zh": "海内曼",
-  "zhHant": "海內曼",
+  "names": {
+    "en": "Heinemann Duty Free",
+    "zh-Hans": "海内曼",
+    "zh-Hant": "海內曼"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "机场免税店",

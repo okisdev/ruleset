@@ -1,7 +1,9 @@
 {
-  "name": "Harley-Davidson",
-  "zh": "哈雷戴维森",
-  "zhHant": "哈雷戴維森",
+  "names": {
+    "en": "Harley-Davidson",
+    "zh-Hans": "哈雷戴维森",
+    "zh-Hant": "哈雷戴維森"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "摩托车",

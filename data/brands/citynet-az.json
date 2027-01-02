@@ -1,7 +1,9 @@
 {
-  "name": "CityNet Azerbaijan",
-  "zh": "CityNet 阿塞拜疆",
-  "zhHant": "CityNet 亞塞拜疆",
+  "names": {
+    "en": "CityNet Azerbaijan",
+    "zh-Hans": "CityNet 阿塞拜疆",
+    "zh-Hant": "CityNet 亞塞拜疆"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

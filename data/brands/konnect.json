@@ -1,7 +1,7 @@
 {
-  "name": "Eutelsat Konnect",
-  "zh": "Eutelsat Konnect",
-  "zhHant": "Eutelsat Konnect",
+  "names": {
+    "en": "Eutelsat Konnect"
+  },
   "owner": "eutelsat-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import { DoorOpenIcon, CircleInfoIcon, MapPinIcon, PlaneIcon, TicketIcon } from '@mokiea/react/icon';
 import type { Viewport } from 'atlas-pipeline/formats';
 import { accessBounds, type AccessFile, type AccessPoint } from '../access.ts';
@@ -43,7 +44,7 @@ export function AccessLinks({ points, go, region }: Pick<Shared, 'go'> & { point
   const list = points.toSorted(
     (a, b) =>
       (a.terminal ?? '').localeCompare(b.terminal ?? '', words.tag, { numeric: true }) ||
-      a[words.field].localeCompare(b[words.field], words.tag, { numeric: true }),
+      titleOf(a, words.tag).localeCompare(titleOf(b, words.tag), words.tag, { numeric: true }),
   );
   const { shown, more } = useMore(list.length);
   return (
@@ -56,7 +57,7 @@ export function AccessLinks({ points, go, region }: Pick<Shared, 'go'> & { point
               <i aria-hidden>
                 <Icon />
               </i>
-              <b>{p[words.field]}</b>
+              <b>{titleOf(p, words.tag)}</b>
               {p.terminal && <small>{p.terminal}</small>}
             </Go>
           </li>
@@ -90,8 +91,8 @@ export function AccessCard({
   return (
     <>
       <Head
-        title={point?.[words.field] ?? words.map}
-        note={[airport && (airport.iata ?? airport[words.field]), point?.terminal].filter(Boolean).join(' · ')}
+        title={titleOf(point, words.tag) ?? words.map}
+        note={[airport && (airport.iata ?? titleOf(airport, words.tag)), point?.terminal].filter(Boolean).join(' · ')}
         mark={
           <Sign>
             <Icon />
@@ -113,7 +114,7 @@ export function AccessCard({
           {network && (
             <nav className="chips">
               <Go go={go} to={{ network: network.id, stop: point.station, exit: point.ref }}>
-                {network[words.field]} · {point.ref}
+                {titleOf(network, words.tag)} · {point.ref}
               </Go>
             </nav>
           )}
@@ -122,7 +123,7 @@ export function AccessCard({
               <li>
                 <Go go={go} to={back}>
                   <i aria-hidden>{airport ? <PlaneIcon /> : <DoorOpenIcon />}</i>
-                  <b>{airport ? airport[words.field] : (station?.[words.field] ?? words.station)}</b>
+                  <b>{airport ? titleOf(airport, words.tag) : (titleOf(station, words.tag) ?? words.station)}</b>
                 </Go>
               </li>
             </ul>

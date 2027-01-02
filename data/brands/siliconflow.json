@@ -1,7 +1,9 @@
 {
-  "name": "SiliconFlow",
-  "zh": "硅基流动",
-  "zhHant": "硅基流動",
+  "names": {
+    "en": "SiliconFlow",
+    "zh-Hans": "硅基流动",
+    "zh-Hant": "硅基流動"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

@@ -1,7 +1,7 @@
 {
-  "name": "Dynadot",
-  "zh": "Dynadot",
-  "zhHant": "Dynadot",
+  "names": {
+    "en": "Dynadot"
+  },
   "category": "cloud",
   "type": "software",
   "about": "域名",

@@ -1,7 +1,9 @@
 {
-  "name": "Kimpton",
-  "zh": "金普顿酒店",
-  "zhHant": "金普頓酒店",
+  "names": {
+    "en": "Kimpton",
+    "zh-Hans": "金普顿酒店",
+    "zh-Hant": "金普頓酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

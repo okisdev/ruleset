@@ -1,7 +1,7 @@
 {
-  "name": "Herkim",
-  "zh": "Herkim",
-  "zhHant": "Herkim",
+  "names": {
+    "en": "Herkim"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴拉圭的宽带",

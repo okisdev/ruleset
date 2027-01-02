@@ -1,7 +1,9 @@
 {
-  "name": "Bailian",
-  "zh": "百联集团",
-  "zhHant": "百聯集團",
+  "names": {
+    "en": "Bailian",
+    "zh-Hans": "百联集团",
+    "zh-Hant": "百聯集團"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "上海的百货与奥特莱斯",

@@ -1,7 +1,7 @@
 {
-  "name": "Uztelecom",
-  "zh": "Uztelecom",
-  "zhHant": "Uztelecom",
+  "names": {
+    "en": "Uztelecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌兹别克斯坦的运营商",

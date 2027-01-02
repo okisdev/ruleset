@@ -1,7 +1,7 @@
 {
-  "name": "Fill Networks",
-  "zh": "Fill Networks",
-  "zhHant": "Fill Networks",
+  "names": {
+    "en": "Fill Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱沙尼亚的宽带",

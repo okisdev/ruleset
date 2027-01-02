@@ -1,7 +1,7 @@
 {
-  "name": "GuineaNet",
-  "zh": "GuineaNet",
-  "zhHant": "GuineaNet",
+  "names": {
+    "en": "GuineaNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "赤道几内亚的宽带",

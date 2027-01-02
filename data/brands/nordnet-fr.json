@@ -1,7 +1,9 @@
 {
-  "name": "Nordnet France",
-  "zh": "Nordnet 法国",
-  "zhHant": "Nordnet 法國",
+  "names": {
+    "en": "Nordnet France",
+    "zh-Hans": "Nordnet 法国",
+    "zh-Hant": "Nordnet 法國"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

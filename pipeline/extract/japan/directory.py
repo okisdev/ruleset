@@ -766,7 +766,7 @@ def load_atlas_jp_stations():
     for k, v in manual.items():
         items.append(("jp-" + k, v, True))
     for k, v in gen.items():
-        if not v.get("name"):
+        if not v.get("names"):
             continue
         if k.upper() in manual_wd:
             continue
@@ -945,7 +945,7 @@ def build(input_dir: Path, version: str, folder: Path) -> None:
     atlas_grid: dict[tuple[int, int], list[tuple[str, dict, bool, str]]] = collections.defaultdict(list)
     for aid, av, is_manual in atlas_items:
         lng, lat = av["position"]
-        atlas_grid[(int(lng * 20), int(lat * 20))].append((aid, av, is_manual, norm_ja(av.get("local"))))
+        atlas_grid[(int(lng * 20), int(lat * 20))].append((aid, av, is_manual, norm_ja(av["names"].get("ja"))))
 
     def find_prefecture(pos: tuple[float, float]) -> str:
         pt = Point(pos[0], pos[1])
@@ -997,7 +997,7 @@ def build(input_dir: Path, version: str, folder: Path) -> None:
                         partial = bool(nname and aname and (nname in aname or aname in nname))
                         if exact or partial or d <= 200.0:
                             # Prefer operator-specific match if present, then manual Shinkansen/Haneda, then exact name, then links
-                            op_match = op_ja[:2] in (av.get("local") or "") or op_by_ja[op_ja]["name"].split()[0].lower() in (av.get("name") or "").lower()
+                            op_match = op_ja[:2] in av["names"].get("ja", "") or op_by_ja[op_ja]["name"].split()[0].lower() in av["names"].get("en", "").lower()
                             score = (
                                 0 if (exact and op_match) else 1 if exact else 2 if (partial and op_match) else 3 if partial else 4,
                                 0 if is_manual else 1,
@@ -1016,10 +1016,10 @@ def build(input_dir: Path, version: str, folder: Path) -> None:
             directory_id = best_id
             # Pick clean English/Chinese names from the matched Wikidata/manual station when name matches
             if name_ok:
-                en_name = best_v["name"]
-                if best_v.get("zh"):
-                    zh_name = best_v["zh"]
-                    zht_name = best_v.get("zhHant") or S2HK.convert(zh_name)
+                names = best_v["names"]
+                en_name = names.get("en") or st_ja
+                if names.get("zh-Hans"):
+                    zh_name, zht_name = names["zh-Hans"], names["zh-Hant"]
             # Collect additional matching Atlas directory IDs (e.g. operator-split Wikidata duplicates)
             for _, d, aid, _, n_ok in cands[1:]:
                 if n_ok and d <= 450.0 and aid != directory_id:

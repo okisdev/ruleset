@@ -1,7 +1,9 @@
 {
-  "name": "China Telecom",
-  "zh": "中国电信",
-  "zhHant": "中國電信",
+  "names": {
+    "en": "China Telecom",
+    "zh-Hans": "中国电信",
+    "zh-Hant": "中國電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "运营商",

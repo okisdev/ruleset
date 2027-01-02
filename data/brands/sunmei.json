@@ -1,7 +1,9 @@
 {
-  "name": "Sunmei",
-  "zh": "尚美数智",
-  "zhHant": "尚美數智",
+  "names": {
+    "en": "Sunmei",
+    "zh-Hans": "尚美数智",
+    "zh-Hant": "尚美數智"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "尚客优等酒店",

@@ -1,5 +1,5 @@
 {
-  "001fphc23": {"name":"University of Cape Verde","zh":"佛得角大学","zhHant":"佛得角大學","local":"Universidade de Cabo Verde","place":"Praia","position":[-23.5484,14.9229],"domains":["unicv.edu.cv"],"url":"https://www.unicv.edu.cv/","established":2006,"links":13},
-  "004y9tt39": {"name":"Instituto Superior de Ciências Económicas e Empresariais","aliases":["ISCEE"],"place":"Mindelo","position":[-24.9856,16.8898],"domains":["iscee.edu.cv"],"url":"https://www.iscee.edu.cv/","established":1991,"links":0},
-  "036gt0m92": {"name":"Jean Piaget University of Cape Verde","local":"Universidade Jean Piaget de Cabo Verde","place":"Praia","position":[-23.5384,14.9218],"domains":["unipiaget.cv"],"url":"https://www.unipiaget.cv/","established":2001,"links":11}
+  "001fphc23": {"names":{"en":"University of Cape Verde","zh-Hans":"佛得角大学","zh-Hant":"佛得角大學","pt":"Universidade de Cabo Verde"},"place":"Praia","position":[-23.5484,14.9229],"domains":["unicv.edu.cv"],"url":"https://www.unicv.edu.cv/","established":2006,"links":13},
+  "004y9tt39": {"names":{"en":"Instituto Superior de Ciências Económicas e Empresariais"},"aliases":["ISCEE"],"place":"Mindelo","position":[-24.9856,16.8898],"domains":["iscee.edu.cv"],"url":"https://www.iscee.edu.cv/","established":1991,"links":0},
+  "036gt0m92": {"names":{"en":"Jean Piaget University of Cape Verde","pt":"Universidade Jean Piaget de Cabo Verde"},"place":"Praia","position":[-23.5384,14.9218],"domains":["unipiaget.cv"],"url":"https://www.unipiaget.cv/","established":2001,"links":11}
 }

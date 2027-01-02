@@ -1,7 +1,9 @@
 {
-  "name": "Qatar Airways Cargo",
-  "zh": "卡塔尔航空货运",
-  "zhHant": "卡塔爾航空貨運",
+  "names": {
+    "en": "Qatar Airways Cargo",
+    "zh-Hans": "卡塔尔航空货运",
+    "zh-Hant": "卡塔爾航空貨運"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "卡塔尔的货运航空公司",

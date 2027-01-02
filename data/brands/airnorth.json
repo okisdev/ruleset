@@ -1,7 +1,7 @@
 {
-  "name": "Airnorth",
-  "zh": "Airnorth",
-  "zhHant": "Airnorth",
+  "names": {
+    "en": "Airnorth"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "澳大利亚的航空公司",

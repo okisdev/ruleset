@@ -1,7 +1,7 @@
 {
-  "name": "Sport Clips",
-  "zh": "Sport Clips",
-  "zhHant": "Sport Clips",
+  "names": {
+    "en": "Sport Clips"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美国的理发",

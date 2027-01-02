@@ -1,7 +1,7 @@
 {
-  "name": "Alpine Air Express",
-  "zh": "Alpine Air Express",
-  "zhHant": "Alpine Air Express",
+  "names": {
+    "en": "Alpine Air Express"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

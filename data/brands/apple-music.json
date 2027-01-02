@@ -1,7 +1,7 @@
 {
-  "name": "Apple Music",
-  "zh": "Apple Music",
-  "zhHant": "Apple Music",
+  "names": {
+    "en": "Apple Music"
+  },
   "owner": "apple",
   "category": "music",
   "type": "streaming",

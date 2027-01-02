@@ -1,7 +1,7 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Telecom Niue"}
+    {"names":{"en":"Telecom Niue"}}
   ],
   "prefixes": {
     "6835": [null,0],

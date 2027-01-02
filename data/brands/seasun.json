@@ -1,7 +1,9 @@
 {
-  "name": "Seasun",
-  "zh": "西山居",
-  "zhHant": "西山居",
+  "names": {
+    "en": "Seasun",
+    "zh-Hans": "西山居",
+    "zh-Hant": "西山居"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "剑网 3",

@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Tianjin",
-  "zh": "天津银行",
-  "zhHant": "天津銀行",
+  "names": {
+    "en": "Bank of Tianjin",
+    "zh-Hans": "天津银行",
+    "zh-Hant": "天津銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

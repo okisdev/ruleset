@@ -1,7 +1,9 @@
 {
-  "name": "Yongpu Coffee",
-  "zh": "永璞咖啡",
-  "zhHant": "永璞咖啡",
+  "names": {
+    "en": "Yongpu Coffee",
+    "zh-Hans": "永璞咖啡",
+    "zh-Hant": "永璞咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "咖啡",

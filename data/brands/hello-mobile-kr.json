@@ -1,7 +1,7 @@
 {
-  "name": "Hello Mobile Korea",
-  "zh": "Hello Mobile Korea",
-  "zhHant": "Hello Mobile Korea",
+  "names": {
+    "en": "Hello Mobile Korea"
+  },
   "owner": "lg-uplus",
   "category": "lifestyle",
   "type": "telecom",

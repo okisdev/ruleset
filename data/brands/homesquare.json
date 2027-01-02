@@ -1,7 +1,7 @@
 {
-  "name": "HomeSquare",
-  "zh": "HomeSquare",
-  "zhHant": "HomeSquare",
+  "names": {
+    "en": "HomeSquare"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "香港的家居商场",

@@ -1,7 +1,9 @@
 {
-  "name": "Green Mobile North Macedonia",
-  "zh": "Green Mobile 北马其顿",
-  "zhHant": "Green Mobile 北馬其頓",
+  "names": {
+    "en": "Green Mobile North Macedonia",
+    "zh-Hans": "Green Mobile 北马其顿",
+    "zh-Hant": "Green Mobile 北馬其頓"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "北马其顿的虚拟运营商",

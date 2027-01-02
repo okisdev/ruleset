@@ -1,7 +1,9 @@
 {
-  "name": "Xunlong Shipping",
-  "zh": "迅隆船务",
-  "zhHant": "迅隆船務",
+  "names": {
+    "en": "Xunlong Shipping",
+    "zh-Hans": "迅隆船务",
+    "zh-Hant": "迅隆船務"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "深圳往返香港和澳门的渡轮",

@@ -1,7 +1,7 @@
 {
-  "name": "Wasabi",
-  "zh": "Wasabi",
-  "zhHant": "Wasabi",
+  "names": {
+    "en": "Wasabi"
+  },
   "category": "storage",
   "type": "software",
   "about": "对象存储",

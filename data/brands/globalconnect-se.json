@@ -1,7 +1,9 @@
 {
-  "name": "GlobalConnect Sweden",
-  "zh": "GlobalConnect 瑞典",
-  "zhHant": "GlobalConnect 瑞典",
+  "names": {
+    "en": "GlobalConnect Sweden",
+    "zh-Hans": "GlobalConnect 瑞典",
+    "zh-Hant": "GlobalConnect 瑞典"
+  },
   "owner": "globalconnect",
   "category": "lifestyle",
   "type": "telecom",

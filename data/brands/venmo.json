@@ -1,7 +1,7 @@
 {
-  "name": "Venmo",
-  "zh": "Venmo",
-  "zhHant": "Venmo",
+  "names": {
+    "en": "Venmo"
+  },
   "owner": "paypal-holdings",
   "category": "finance",
   "type": "payment",

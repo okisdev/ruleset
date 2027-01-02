@@ -1,7 +1,7 @@
 {
-  "name": "Happy SIM",
-  "zh": "Happy SIM",
-  "zhHant": "Happy SIM",
+  "names": {
+    "en": "Happy SIM"
+  },
   "owner": "freenet-group",
   "category": "lifestyle",
   "type": "telecom",

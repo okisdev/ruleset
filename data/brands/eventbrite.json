@@ -1,7 +1,7 @@
 {
-  "name": "Eventbrite",
-  "zh": "Eventbrite",
-  "zhHant": "Eventbrite",
+  "names": {
+    "en": "Eventbrite"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "活动报名",

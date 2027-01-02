@@ -1,7 +1,9 @@
 {
-  "name": "Amap",
-  "zh": "高德地图",
-  "zhHant": "高德地圖",
+  "names": {
+    "en": "Amap",
+    "zh-Hans": "高德地图",
+    "zh-Hant": "高德地圖"
+  },
   "owner": "alibaba",
   "category": "lifestyle",
   "type": "ride-hailing",

@@ -1,7 +1,7 @@
 {
-  "name": "Overland Airways",
-  "zh": "Overland Airways",
-  "zhHant": "Overland Airways",
+  "names": {
+    "en": "Overland Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "尼日利亚的航空公司",

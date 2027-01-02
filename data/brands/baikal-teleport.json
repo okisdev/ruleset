@@ -1,7 +1,7 @@
 {
-  "name": "Baikal Teleport",
-  "zh": "Baikal Teleport",
-  "zhHant": "Baikal Teleport",
+  "names": {
+    "en": "Baikal Teleport"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Mars",
-  "zh": "玛氏",
-  "zhHant": "瑪氏",
+  "names": {
+    "en": "Mars",
+    "zh-Hans": "玛氏",
+    "zh-Hant": "瑪氏"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "巧克力与宠物粮",

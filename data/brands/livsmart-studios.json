@@ -1,7 +1,7 @@
 {
-  "name": "LivSmart Studios",
-  "zh": "LivSmart Studios",
-  "zhHant": "LivSmart Studios",
+  "names": {
+    "en": "LivSmart Studios"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

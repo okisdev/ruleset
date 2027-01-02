@@ -1,7 +1,7 @@
 {
-  "name": "Mweb",
-  "zh": "Mweb",
-  "zhHant": "Mweb",
+  "names": {
+    "en": "Mweb"
+  },
   "owner": "webafrica",
   "category": "lifestyle",
   "type": "telecom",

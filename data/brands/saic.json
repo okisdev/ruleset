@@ -1,7 +1,9 @@
 {
-  "name": "SAIC Motor",
-  "zh": "上汽集团",
-  "zhHant": "上汽集團",
+  "names": {
+    "en": "SAIC Motor",
+    "zh-Hans": "上汽集团",
+    "zh-Hant": "上汽集團"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

@@ -1,7 +1,9 @@
 {
-  "name": "Metrocom Costa Rica",
-  "zh": "Metrocom 哥斯达黎加",
-  "zhHant": "Metrocom 哥斯達黎加",
+  "names": {
+    "en": "Metrocom Costa Rica",
+    "zh-Hans": "Metrocom 哥斯达黎加",
+    "zh-Hant": "Metrocom 哥斯達黎加"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥斯达黎加的宽带",

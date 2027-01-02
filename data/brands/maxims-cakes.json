@@ -1,7 +1,9 @@
 {
-  "name": "Maxim's Cakes",
-  "zh": "美心西饼",
-  "zhHant": "美心西餅",
+  "names": {
+    "en": "Maxim's Cakes",
+    "zh-Hans": "美心西饼",
+    "zh-Hant": "美心西餅"
+  },
   "owner": "maxims",
   "category": "lifestyle",
   "type": "bakery",

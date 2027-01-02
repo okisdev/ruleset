@@ -1,5 +1,5 @@
 {
-  "DTKEBIBI": {"name":"Diamond Trust Bank Burundi","lei":"2549003V10SLVLYDH587"},
-  "ECOCBIBI": {"name":"ECOBANK BURUNDI","lei":"254900D9X7329TL2L994"},
-  "FIKNBIBI": {"name":"FINBANK S.A","lei":"2138005FD9MF6EWMPQ38"}
+  "DTKEBIBI": {"names":{"en":"Diamond Trust Bank Burundi"},"lei":"2549003V10SLVLYDH587"},
+  "ECOCBIBI": {"names":{"en":"ECOBANK BURUNDI"},"lei":"254900D9X7329TL2L994"},
+  "FIKNBIBI": {"names":{"en":"FINBANK S.A"},"lei":"2138005FD9MF6EWMPQ38"}
 }

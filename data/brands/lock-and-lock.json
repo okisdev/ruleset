@@ -1,7 +1,9 @@
 {
-  "name": "LocknLock",
-  "zh": "乐扣乐扣",
-  "zhHant": "樂扣樂扣",
+  "names": {
+    "en": "LocknLock",
+    "zh-Hans": "乐扣乐扣",
+    "zh-Hant": "樂扣樂扣"
+  },
   "category": "shopping",
   "type": "household",
   "about": "保鲜盒",

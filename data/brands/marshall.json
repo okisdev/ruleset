@@ -1,7 +1,9 @@
 {
-  "name": "Marshall",
-  "zh": "马歇尔",
-  "zhHant": "馬歇爾",
+  "names": {
+    "en": "Marshall",
+    "zh-Hans": "马歇尔",
+    "zh-Hant": "馬歇爾"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "音箱",

@@ -1,7 +1,9 @@
 {
-  "name": "Okayama Electric Tramway",
-  "zh": "冈山电气轨道",
-  "zhHant": "岡山電氣軌道",
+  "names": {
+    "en": "Okayama Electric Tramway",
+    "zh-Hans": "冈山电气轨道",
+    "zh-Hant": "岡山電氣軌道"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的电车",

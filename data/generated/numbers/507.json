@@ -1,11 +1,11 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Claro"},
-    {"name":"Cable & Wireless"},
-    {"name":"Telefónica Móviles"},
-    {"name":"Digicel"},
-    {"name":"Mobilphone"}
+    {"names":{"en":"Claro"}},
+    {"names":{"en":"Cable & Wireless"}},
+    {"names":{"en":"Telefónica Móviles"}},
+    {"names":{"en":"Digicel"}},
+    {"names":{"en":"Mobilphone"}}
   ],
   "prefixes": {
     "507111": [null,0],

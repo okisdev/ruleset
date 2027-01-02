@@ -1,7 +1,9 @@
 {
-  "name": "NIO",
-  "zh": "蔚来",
-  "zhHant": "蔚來",
+  "names": {
+    "en": "NIO",
+    "zh-Hans": "蔚来",
+    "zh-Hant": "蔚來"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "电动车和换电",

@@ -1,7 +1,9 @@
 {
-  "name": "Etisalat Afghanistan",
-  "zh": "Etisalat 阿富汗",
-  "zhHant": "Etisalat 阿富汗",
+  "names": {
+    "en": "Etisalat Afghanistan",
+    "zh-Hans": "Etisalat 阿富汗",
+    "zh-Hant": "Etisalat 阿富汗"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

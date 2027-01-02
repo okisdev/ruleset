@@ -1,3 +1,3 @@
 {
-  "saint-martin": {"name":"Saint Martin","zh":"圣马丁岛","zhHant":"聖馬丁島","position":[-63.05,18.06],"timezone":"America/Marigot","wikidata":"Q25596"}
+  "saint-martin": {"names":{"en":"Saint Martin","zh-Hans":"圣马丁岛","zh-Hant":"聖馬丁島"},"position":[-63.05,18.06],"timezone":"America/Marigot","wikidata":"Q25596"}
 }

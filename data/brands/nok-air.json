@@ -1,7 +1,9 @@
 {
-  "name": "Nok Air",
-  "zh": "皇雀航空",
-  "zhHant": "皇雀航空",
+  "names": {
+    "en": "Nok Air",
+    "zh-Hans": "皇雀航空",
+    "zh-Hant": "皇雀航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Roamingo",
-  "zh": "Roamingo",
-  "zhHant": "Roamingo",
+  "names": {
+    "en": "Roamingo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的虚拟运营商",

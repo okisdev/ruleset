@@ -1,7 +1,9 @@
 {
-  "name": "JR Hokkaido",
-  "zh": "JR 北海道",
-  "zhHant": "JR 北海道",
+  "names": {
+    "en": "JR Hokkaido",
+    "zh-Hans": "JR 北海道",
+    "zh-Hant": "JR 北海道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的铁路",

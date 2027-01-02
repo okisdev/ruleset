@@ -1,7 +1,9 @@
 {
-  "name": "Lao Skyway",
-  "zh": "老挝天空航空",
-  "zhHant": "老撾天空航空",
+  "names": {
+    "en": "Lao Skyway",
+    "zh-Hans": "老挝天空航空",
+    "zh-Hant": "老撾天空航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "老挝的航空公司",

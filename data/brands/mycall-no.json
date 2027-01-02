@@ -1,7 +1,7 @@
 {
-  "name": "MyCall",
-  "zh": "MyCall",
-  "zhHant": "MyCall",
+  "names": {
+    "en": "MyCall"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

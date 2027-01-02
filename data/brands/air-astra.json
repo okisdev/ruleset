@@ -1,7 +1,7 @@
 {
-  "name": "Air Astra",
-  "zh": "Air Astra",
-  "zhHant": "Air Astra",
+  "names": {
+    "en": "Air Astra"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "孟加拉国的航空公司",

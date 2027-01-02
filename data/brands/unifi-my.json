@@ -1,7 +1,9 @@
 {
-  "name": "Unifi Malaysia",
-  "zh": "Unifi 马来西亚",
-  "zhHant": "Unifi 馬來西亞",
+  "names": {
+    "en": "Unifi Malaysia",
+    "zh-Hans": "Unifi 马来西亚",
+    "zh-Hant": "Unifi 馬來西亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的运营商",

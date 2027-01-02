@@ -1,7 +1,7 @@
 {
-  "name": "Brex",
-  "zh": "Brex",
-  "zhHant": "Brex",
+  "names": {
+    "en": "Brex"
+  },
   "category": "finance",
   "type": "bank",
   "about": "企业卡",

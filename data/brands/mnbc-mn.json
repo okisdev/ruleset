@@ -1,7 +1,7 @@
 {
-  "name": "MNBC",
-  "zh": "MNBC",
-  "zhHant": "MNBC",
+  "names": {
+    "en": "MNBC"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "蒙古的宽带",

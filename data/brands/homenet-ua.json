@@ -1,7 +1,9 @@
 {
-  "name": "HomeNet Ukraine",
-  "zh": "HomeNet 乌克兰",
-  "zhHant": "HomeNet 烏克蘭",
+  "names": {
+    "en": "HomeNet Ukraine",
+    "zh-Hans": "HomeNet 乌克兰",
+    "zh-Hant": "HomeNet 烏克蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

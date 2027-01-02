@@ -1,7 +1,9 @@
 {
-  "name": "YY",
-  "zh": "YY 语音",
-  "zhHant": "YY 語音",
+  "names": {
+    "en": "YY",
+    "zh-Hans": "YY 语音",
+    "zh-Hant": "YY 語音"
+  },
   "category": "social",
   "type": "streaming",
   "about": "直播",

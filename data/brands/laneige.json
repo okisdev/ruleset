@@ -1,7 +1,9 @@
 {
-  "name": "Laneige",
-  "zh": "兰芝",
-  "zhHant": "蘭芝",
+  "names": {
+    "en": "Laneige",
+    "zh-Hans": "兰芝",
+    "zh-Hant": "蘭芝"
+  },
   "owner": "amorepacific",
   "category": "shopping",
   "type": "health-beauty",

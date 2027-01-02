@@ -1,7 +1,9 @@
 {
-  "name": "Sky Shuttle",
-  "zh": "空中快线直升机",
-  "zhHant": "空中快線直升機",
+  "names": {
+    "en": "Sky Shuttle",
+    "zh-Hans": "空中快线直升机",
+    "zh-Hant": "空中快線直升機"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "香港的航空公司",

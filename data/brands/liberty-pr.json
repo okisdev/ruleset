@@ -1,7 +1,9 @@
 {
-  "name": "Liberty Puerto Rico",
-  "zh": "Liberty 波多黎各",
-  "zhHant": "Liberty 波多黎各",
+  "names": {
+    "en": "Liberty Puerto Rico",
+    "zh-Hans": "Liberty 波多黎各",
+    "zh-Hant": "Liberty 波多黎各"
+  },
   "owner": "liberty-latin-america",
   "category": "lifestyle",
   "type": "telecom",

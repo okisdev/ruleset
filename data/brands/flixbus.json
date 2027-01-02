@@ -1,7 +1,7 @@
 {
-  "name": "FlixBus",
-  "zh": "FlixBus",
-  "zhHant": "FlixBus",
+  "names": {
+    "en": "FlixBus"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "长途大巴",

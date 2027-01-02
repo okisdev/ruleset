@@ -1,7 +1,9 @@
 {
-  "name": "British Airways",
-  "zh": "英国航空",
-  "zhHant": "英國航空",
+  "names": {
+    "en": "British Airways",
+    "zh-Hans": "英国航空",
+    "zh-Hant": "英國航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "英国的航空公司",

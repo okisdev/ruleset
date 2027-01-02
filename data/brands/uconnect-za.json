@@ -1,7 +1,7 @@
 {
-  "name": "uConnect Mobile",
-  "zh": "uConnect Mobile",
-  "zhHant": "uConnect Mobile",
+  "names": {
+    "en": "uConnect Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "FANCL",
-  "zh": "芳珂",
-  "zhHant": "芳珂",
+  "names": {
+    "en": "FANCL",
+    "zh-Hans": "芳珂",
+    "zh-Hant": "芳珂"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

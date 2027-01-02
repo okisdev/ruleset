@@ -1,7 +1,7 @@
 {
-  "name": "Terra Avia",
-  "zh": "Terra Avia",
-  "zhHant": "Terra Avia",
+  "names": {
+    "en": "Terra Avia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "摩尔多瓦的货运航空公司"

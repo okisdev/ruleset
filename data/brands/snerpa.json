@@ -1,7 +1,7 @@
 {
-  "name": "Snerpa",
-  "zh": "Snerpa",
-  "zhHant": "Snerpa",
+  "names": {
+    "en": "Snerpa"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "冰岛的虚拟运营商",

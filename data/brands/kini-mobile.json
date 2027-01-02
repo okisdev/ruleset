@@ -1,7 +1,7 @@
 {
-  "name": "kini mobile",
-  "zh": "kini mobile",
-  "zhHant": "kini mobile",
+  "names": {
+    "en": "kini mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的虚拟运营商",

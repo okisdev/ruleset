@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Companies Registry",
-  "zh": "香港公司注册处",
-  "zhHant": "香港公司註冊處",
+  "names": {
+    "en": "Hong Kong Companies Registry",
+    "zh-Hans": "香港公司注册处",
+    "zh-Hant": "香港公司註冊處"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "公司注册",

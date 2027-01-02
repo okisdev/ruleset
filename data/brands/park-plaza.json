@@ -1,7 +1,9 @@
 {
-  "name": "Park Plaza",
-  "zh": "丽亭酒店",
-  "zhHant": "麗亭酒店",
+  "names": {
+    "en": "Park Plaza",
+    "zh-Hans": "丽亭酒店",
+    "zh-Hant": "麗亭酒店"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

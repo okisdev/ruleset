@@ -1,7 +1,7 @@
 {
-  "name": "tiket.com",
-  "zh": "tiket.com",
-  "zhHant": "tiket.com",
+  "names": {
+    "en": "tiket.com"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "印尼的机酒预订",

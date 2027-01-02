@@ -1,7 +1,7 @@
 {
-  "name": "LobeHub",
-  "zh": "LobeHub",
-  "zhHant": "LobeHub",
+  "names": {
+    "en": "LobeHub"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

@@ -1,7 +1,7 @@
 {
-  "name": "G Adventures",
-  "zh": "G Adventures",
-  "zhHant": "G Adventures",
+  "names": {
+    "en": "G Adventures"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "小团旅行",

@@ -1,7 +1,7 @@
 {
-  "name": "Voyager Internet",
-  "zh": "Voyager Internet",
-  "zhHant": "Voyager Internet",
+  "names": {
+    "en": "Voyager Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

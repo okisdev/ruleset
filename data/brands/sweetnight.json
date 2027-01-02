@@ -1,7 +1,9 @@
 {
-  "name": "Sweetnight",
-  "zh": "穗宝床垫",
-  "zhHant": "穗寶牀墊",
+  "names": {
+    "en": "Sweetnight",
+    "zh-Hans": "穗宝床垫",
+    "zh-Hant": "穗寶牀墊"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "床垫"

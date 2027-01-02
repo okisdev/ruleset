@@ -1,7 +1,7 @@
 {
-  "name": "Viasat",
-  "zh": "Viasat",
-  "zhHant": "Viasat",
+  "names": {
+    "en": "Viasat"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "卫星宽带",

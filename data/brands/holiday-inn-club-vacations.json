@@ -1,7 +1,7 @@
 {
-  "name": "Holiday Inn Club Vacations",
-  "zh": "Holiday Inn Club Vacations",
-  "zhHant": "Holiday Inn Club Vacations",
+  "names": {
+    "en": "Holiday Inn Club Vacations"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

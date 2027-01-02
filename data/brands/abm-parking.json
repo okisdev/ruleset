@@ -1,7 +1,7 @@
 {
-  "name": "ABM Parking",
-  "zh": "ABM Parking",
-  "zhHant": "ABM Parking",
+  "names": {
+    "en": "ABM Parking"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "美国的停车场",

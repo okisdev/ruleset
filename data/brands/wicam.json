@@ -1,7 +1,7 @@
 {
-  "name": "WiCAM",
-  "zh": "WiCAM",
-  "zhHant": "WiCAM",
+  "names": {
+    "en": "WiCAM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "柬埔寨的宽带",

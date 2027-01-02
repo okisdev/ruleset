@@ -1,7 +1,7 @@
 {
-  "name": "Burundi Backbone System",
-  "zh": "Burundi Backbone System",
-  "zhHant": "Burundi Backbone System",
+  "names": {
+    "en": "Burundi Backbone System"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "布隆迪的宽带",

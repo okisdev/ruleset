@@ -1,7 +1,7 @@
 {
-  "name": "Klarna",
-  "zh": "Klarna",
-  "zhHant": "Klarna",
+  "names": {
+    "en": "Klarna"
+  },
   "category": "finance",
   "type": "payment",
   "about": "分期付款",

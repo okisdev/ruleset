@@ -1,3 +1,4 @@
+import { textsOf } from 'atlas-pipeline/languages';
 import { BuildingIcon, IdBadgeIcon, LandmarkIcon } from '@mokiea/react/icon';
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { bicIn } from '../search/live.ts';
@@ -44,11 +45,7 @@ export function Institution({
         <None>{words.unknownCode}</None>
       ) : (
         <dl className="facts">
-          <Fact
-            sign={<BuildingIcon />}
-            label={words.legalName}
-            values={[entry.name, ...(entry.local ? [entry.local] : [])]}
-          />
+          <Fact sign={<BuildingIcon />} label={words.legalName} values={textsOf(entry)} />
           <Fact sign={<IdBadgeIcon />} label="LEI" values={[entry.lei]} />
         </dl>
       )}

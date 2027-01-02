@@ -1,7 +1,7 @@
 {
-  "name": "Cosmos Wireless",
-  "zh": "Cosmos Wireless",
-  "zhHant": "Cosmos Wireless",
+  "names": {
+    "en": "Cosmos Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塞浦路斯的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Mozilla",
-  "zh": "Mozilla",
-  "zhHant": "Mozilla",
+  "names": {
+    "en": "Mozilla"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "浏览器与公益",

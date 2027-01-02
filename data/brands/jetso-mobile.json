@@ -1,7 +1,9 @@
 {
-  "name": "Jetso Mobile",
-  "zh": "着数电讯",
-  "zhHant": "著數電訊",
+  "names": {
+    "en": "Jetso Mobile",
+    "zh-Hans": "着数电讯",
+    "zh-Hant": "著數電訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

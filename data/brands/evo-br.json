@@ -1,7 +1,9 @@
 {
-  "name": "Evo Brazil",
-  "zh": "Evo 巴西",
-  "zhHant": "Evo 巴西",
+  "names": {
+    "en": "Evo Brazil",
+    "zh-Hans": "Evo 巴西",
+    "zh-Hant": "Evo 巴西"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的宽带",

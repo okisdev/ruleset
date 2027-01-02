@@ -1,7 +1,7 @@
 {
-  "name": "Air Nunavut",
-  "zh": "Air Nunavut",
-  "zhHant": "Air Nunavut",
+  "names": {
+    "en": "Air Nunavut"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

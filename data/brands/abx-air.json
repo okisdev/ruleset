@@ -1,7 +1,7 @@
 {
-  "name": "ABX Air",
-  "zh": "ABX Air",
-  "zhHant": "ABX Air",
+  "names": {
+    "en": "ABX Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "AutoDL",
-  "zh": "AutoDL",
-  "zhHant": "AutoDL",
+  "names": {
+    "en": "AutoDL"
+  },
   "category": "cloud",
   "type": "software",
   "about": "显卡租用",

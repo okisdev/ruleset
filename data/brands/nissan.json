@@ -1,7 +1,9 @@
 {
-  "name": "Nissan",
-  "zh": "日产",
-  "zhHant": "日產",
+  "names": {
+    "en": "Nissan",
+    "zh-Hans": "日产",
+    "zh-Hant": "日產"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

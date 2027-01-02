@@ -1,7 +1,7 @@
 {
-  "name": "DataCamp",
-  "zh": "DataCamp",
-  "zhHant": "DataCamp",
+  "names": {
+    "en": "DataCamp"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "数据课程",

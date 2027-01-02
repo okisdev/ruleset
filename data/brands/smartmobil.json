@@ -1,7 +1,7 @@
 {
-  "name": "smartmobil.de",
-  "zh": "smartmobil.de",
-  "zhHant": "smartmobil.de",
+  "names": {
+    "en": "smartmobil.de"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

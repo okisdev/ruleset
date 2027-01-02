@@ -1,7 +1,7 @@
 {
-  "name": "Gazprom Space Systems",
-  "zh": "Gazprom Space Systems",
-  "zhHant": "Gazprom Space Systems",
+  "names": {
+    "en": "Gazprom Space Systems"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的卫星通信",

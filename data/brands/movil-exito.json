@@ -1,7 +1,7 @@
 {
-  "name": "Móvil Éxito",
-  "zh": "Móvil Éxito",
-  "zhHant": "Móvil Éxito",
+  "names": {
+    "en": "Móvil Éxito"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Claro Guatemala",
-  "zh": "Claro 危地马拉",
-  "zhHant": "Claro 危地馬拉",
+  "names": {
+    "en": "Claro Guatemala",
+    "zh-Hans": "Claro 危地马拉",
+    "zh-Hant": "Claro 危地馬拉"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

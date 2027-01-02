@@ -1,7 +1,9 @@
 {
-  "name": "Lumière Pavilions",
-  "zh": "卢米埃影城",
-  "zhHant": "盧米埃影城",
+  "names": {
+    "en": "Lumière Pavilions",
+    "zh-Hans": "卢米埃影城",
+    "zh-Hant": "盧米埃影城"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "影院",

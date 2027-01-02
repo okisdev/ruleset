@@ -1,7 +1,7 @@
 {
-  "name": "skitto",
-  "zh": "skitto",
-  "zhHant": "skitto",
+  "names": {
+    "en": "skitto"
+  },
   "owner": "telenor-group",
   "category": "lifestyle",
   "type": "telecom",

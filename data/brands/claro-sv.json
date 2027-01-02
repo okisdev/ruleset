@@ -1,7 +1,9 @@
 {
-  "name": "Claro El Salvador",
-  "zh": "Claro 萨尔瓦多",
-  "zhHant": "Claro 薩爾瓦多",
+  "names": {
+    "en": "Claro El Salvador",
+    "zh-Hans": "Claro 萨尔瓦多",
+    "zh-Hant": "Claro 薩爾瓦多"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

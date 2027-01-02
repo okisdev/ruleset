@@ -1,7 +1,7 @@
 {
-  "ali-sabih": {"name":"Ali Sabih","zh":"阿里萨比耶","zhHant":"阿里薩比耶","subdivision":"AS","position":[42.7125,11.1562],"timezone":"Africa/Djibouti","population":40000,"wikidata":"Q842854"},
-  "dikhil": {"name":"Dikhil","zh":"迪基勒","zhHant":"迪基勒","subdivision":"DI","position":[42.372,11.104],"timezone":"Africa/Djibouti","population":12000,"wikidata":"Q620625"},
-  "djibouti": {"name":"Djibouti","zh":"吉布提","zhHant":"吉布提","subdivision":"DJ","position":[43.148,11.595],"timezone":"Africa/Djibouti","population":920000,"wikidata":"Q3604"},
-  "obock": {"name":"Obock","zh":"奥博克","zhHant":"奧博克","subdivision":"OB","position":[43.2856,11.9734],"timezone":"Africa/Djibouti","population":18000,"wikidata":"Q860179"},
-  "tadjoura": {"name":"Tadjoura","zh":"塔朱拉","zhHant":"塔朱拉","subdivision":"TA","position":[42.9,11.7833],"timezone":"Africa/Djibouti","population":22000,"wikidata":"Q820972"}
+  "ali-sabih": {"names":{"en":"Ali Sabih","zh-Hans":"阿里萨比耶","zh-Hant":"阿里薩比耶"},"subdivision":"AS","position":[42.7125,11.1562],"timezone":"Africa/Djibouti","population":40000,"wikidata":"Q842854"},
+  "dikhil": {"names":{"en":"Dikhil","zh-Hans":"迪基勒","zh-Hant":"迪基勒"},"subdivision":"DI","position":[42.372,11.104],"timezone":"Africa/Djibouti","population":12000,"wikidata":"Q620625"},
+  "djibouti": {"names":{"en":"Djibouti","zh-Hans":"吉布提","zh-Hant":"吉布提"},"subdivision":"DJ","position":[43.148,11.595],"timezone":"Africa/Djibouti","population":920000,"wikidata":"Q3604"},
+  "obock": {"names":{"en":"Obock","zh-Hans":"奥博克","zh-Hant":"奧博克"},"subdivision":"OB","position":[43.2856,11.9734],"timezone":"Africa/Djibouti","population":18000,"wikidata":"Q860179"},
+  "tadjoura": {"names":{"en":"Tadjoura","zh-Hans":"塔朱拉","zh-Hant":"塔朱拉"},"subdivision":"TA","position":[42.9,11.7833],"timezone":"Africa/Djibouti","population":22000,"wikidata":"Q820972"}
 }

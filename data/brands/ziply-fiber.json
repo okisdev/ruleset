@@ -1,7 +1,7 @@
 {
-  "name": "Ziply Fiber",
-  "zh": "Ziply Fiber",
-  "zhHant": "Ziply Fiber",
+  "names": {
+    "en": "Ziply Fiber"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

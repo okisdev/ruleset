@@ -1,7 +1,7 @@
 {
-  "name": "OneDrive",
-  "zh": "OneDrive",
-  "zhHant": "OneDrive",
+  "names": {
+    "en": "OneDrive"
+  },
   "owner": "microsoft",
   "category": "storage",
   "type": "software",

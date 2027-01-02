@@ -1,7 +1,7 @@
 {
-  "name": "TashiCell",
-  "zh": "TashiCell",
-  "zhHant": "TashiCell",
+  "names": {
+    "en": "TashiCell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "不丹的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Under Armour",
-  "zh": "安德玛",
-  "zhHant": "安德瑪",
+  "names": {
+    "en": "Under Armour",
+    "zh-Hans": "安德玛",
+    "zh-Hant": "安德瑪"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动服",

@@ -1,7 +1,7 @@
 {
-  "name": "Init7",
-  "zh": "Init7",
-  "zhHant": "Init7",
+  "names": {
+    "en": "Init7"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的宽带",

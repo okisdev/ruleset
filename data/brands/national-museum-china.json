@@ -1,7 +1,9 @@
 {
-  "name": "National Museum of China",
-  "zh": "中国国家博物馆",
-  "zhHant": "中國國家博物館",
+  "names": {
+    "en": "National Museum of China",
+    "zh-Hans": "中国国家博物馆",
+    "zh-Hant": "中國國家博物館"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "北京的博物馆",

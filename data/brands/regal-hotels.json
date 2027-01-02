@@ -1,7 +1,9 @@
 {
-  "name": "Regal Hotels",
-  "zh": "富豪酒店",
-  "zhHant": "富豪酒店",
+  "names": {
+    "en": "Regal Hotels",
+    "zh-Hans": "富豪酒店",
+    "zh-Hant": "富豪酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "香港的酒店",

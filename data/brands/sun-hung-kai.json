@@ -1,7 +1,9 @@
 {
-  "name": "Sun Hung Kai Properties",
-  "zh": "新鸿基地产",
-  "zhHant": "新鴻基地產",
+  "names": {
+    "en": "Sun Hung Kai Properties",
+    "zh-Hans": "新鸿基地产",
+    "zh-Hant": "新鴻基地產"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的开发商",

@@ -1,7 +1,7 @@
 {
-  "name": "CusterTel",
-  "zh": "CusterTel",
-  "zhHant": "CusterTel",
+  "names": {
+    "en": "CusterTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

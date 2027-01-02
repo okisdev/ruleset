@@ -1,3 +1,3 @@
 {
-  "03ay59x86": {"name":"University of French Polynesia","zh":"法属波利尼西亚大学","zhHant":"法屬波利尼西亞大學","local":"Université de la polynésie française","aliases":["French Pacific University"],"place":"Punaauia","position":[-149.6092,-17.5769],"domains":["upf.pf"],"url":"https://www.upf.pf","established":1987,"links":14}
+  "03ay59x86": {"names":{"en":"University of French Polynesia","zh-Hans":"法属波利尼西亚大学","zh-Hant":"法屬波利尼西亞大學","fr":"Université de la polynésie française"},"aliases":["French Pacific University"],"place":"Punaauia","position":[-149.6092,-17.5769],"domains":["upf.pf"],"url":"https://www.upf.pf","established":1987,"links":14}
 }

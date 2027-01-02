@@ -1,7 +1,7 @@
 {
-  "name": "Farmside",
-  "zh": "Farmside",
-  "zhHant": "Farmside",
+  "names": {
+    "en": "Farmside"
+  },
   "owner": "one-nz",
   "category": "lifestyle",
   "type": "telecom",

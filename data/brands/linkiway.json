@@ -1,7 +1,7 @@
 {
-  "name": "LinkiWay",
-  "zh": "LinkiWay",
-  "zhHant": "LinkiWay",
+  "names": {
+    "en": "LinkiWay"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的宽带",

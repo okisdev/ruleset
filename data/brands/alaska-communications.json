@@ -1,7 +1,7 @@
 {
-  "name": "Alaska Communications",
-  "zh": "Alaska Communications",
-  "zhHant": "Alaska Communications",
+  "names": {
+    "en": "Alaska Communications"
+  },
   "owner": "atn-international",
   "category": "lifestyle",
   "type": "telecom",

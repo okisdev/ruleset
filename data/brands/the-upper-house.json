@@ -1,7 +1,9 @@
 {
-  "name": "The Upper House",
-  "zh": "奕居",
-  "zhHant": "奕居",
+  "names": {
+    "en": "The Upper House",
+    "zh-Hans": "奕居",
+    "zh-Hant": "奕居"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "太古的奢华酒店",

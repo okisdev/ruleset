@@ -1,7 +1,7 @@
 {
-  "name": "FiberPRO",
-  "zh": "FiberPRO",
-  "zhHant": "FiberPRO",
+  "names": {
+    "en": "FiberPRO"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

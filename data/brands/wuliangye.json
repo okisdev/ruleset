@@ -1,7 +1,9 @@
 {
-  "name": "Wuliangye",
-  "zh": "五粮液",
-  "zhHant": "五糧液",
+  "names": {
+    "en": "Wuliangye",
+    "zh-Hans": "五粮液",
+    "zh-Hant": "五糧液"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "白酒",

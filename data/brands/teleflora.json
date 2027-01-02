@@ -1,7 +1,7 @@
 {
-  "name": "Teleflora",
-  "zh": "Teleflora",
-  "zhHant": "Teleflora",
+  "names": {
+    "en": "Teleflora"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "美国的鲜花",

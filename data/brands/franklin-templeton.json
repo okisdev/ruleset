@@ -1,7 +1,9 @@
 {
-  "name": "Franklin Templeton",
-  "zh": "富兰克林邓普顿",
-  "zhHant": "富蘭克林鄧普頓",
+  "names": {
+    "en": "Franklin Templeton",
+    "zh-Hans": "富兰克林邓普顿",
+    "zh-Hant": "富蘭克林鄧普頓"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金公司",

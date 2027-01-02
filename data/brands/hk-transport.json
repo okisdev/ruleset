@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Transport Department",
-  "zh": "香港运输署",
-  "zhHant": "香港運輸署",
+  "names": {
+    "en": "Hong Kong Transport Department",
+    "zh-Hans": "香港运输署",
+    "zh-Hant": "香港運輸署"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "驾照与车辆牌照",

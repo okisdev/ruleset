@@ -1,7 +1,7 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Service des Postes et Télécommunications"}
+    {"names":{"en":"Service des Postes et Télécommunications"}}
   ],
   "prefixes": {
     "6817": [null,0],

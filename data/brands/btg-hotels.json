@@ -1,7 +1,9 @@
 {
-  "name": "BTG Hotels",
-  "zh": "首旅酒店",
-  "zhHant": "首旅酒店",
+  "names": {
+    "en": "BTG Hotels",
+    "zh-Hans": "首旅酒店",
+    "zh-Hant": "首旅酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "酒店集团",

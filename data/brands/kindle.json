@@ -1,7 +1,7 @@
 {
-  "name": "Kindle",
-  "zh": "Kindle",
-  "zhHant": "Kindle",
+  "names": {
+    "en": "Kindle"
+  },
   "owner": "amazon",
   "category": "shopping",
   "type": "books",

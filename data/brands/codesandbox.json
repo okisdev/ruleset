@@ -1,7 +1,7 @@
 {
-  "name": "CodeSandbox",
-  "zh": "CodeSandbox",
-  "zhHant": "CodeSandbox",
+  "names": {
+    "en": "CodeSandbox"
+  },
   "category": "developer",
   "type": "software",
   "about": "在线编程",

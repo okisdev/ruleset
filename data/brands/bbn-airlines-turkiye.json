@@ -1,7 +1,7 @@
 {
-  "name": "BBN Airlines Türkiye",
-  "zh": "BBN Airlines Türkiye",
-  "zhHant": "BBN Airlines Türkiye",
+  "names": {
+    "en": "BBN Airlines Türkiye"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "土耳其的航空公司",

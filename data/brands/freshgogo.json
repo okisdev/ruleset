@@ -1,7 +1,9 @@
 {
-  "name": "Freshgogo",
-  "zh": "鲜来购",
-  "zhHant": "鮮來購",
+  "names": {
+    "en": "Freshgogo",
+    "zh-Hans": "鲜来购",
+    "zh-Hant": "鮮來購"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "纽约的亚洲生鲜电商",

@@ -1,7 +1,7 @@
 {
-  "name": "Rinse",
-  "zh": "Rinse",
-  "zhHant": "Rinse",
+  "names": {
+    "en": "Rinse"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "美国的洗衣",

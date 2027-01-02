@@ -1,7 +1,7 @@
 {
-  "name": "PlanetScale",
-  "zh": "PlanetScale",
-  "zhHant": "PlanetScale",
+  "names": {
+    "en": "PlanetScale"
+  },
   "category": "cloud",
   "type": "software",
   "domains": [

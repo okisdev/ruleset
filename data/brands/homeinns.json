@@ -1,7 +1,9 @@
 {
-  "name": "BTG Homeinns",
-  "zh": "首旅如家",
-  "zhHant": "首旅如家",
+  "names": {
+    "en": "BTG Homeinns",
+    "zh-Hans": "首旅如家",
+    "zh-Hant": "首旅如家"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "如家等酒店",

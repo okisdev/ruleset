@@ -1,6 +1,6 @@
 {
-  "BCBATCGP": {"name":"BRITISH CARIBBEAN BANK LIMITED","lei":"213800CGBTEUT6NCVR66"},
-  "BIBTTCG1": {"name":"Bordier Bank (TCI) Ltd.","lei":"549300JZCEAE9IY7LR48"},
-  "NOSCTCGP": {"name":"Scotiabank (Turks and Caicos) Ltd.","lei":"549300530YFI9Z89LF66"},
-  "TCBCTCGP": {"name":"Turks and Caicos Banking Company Limited","lei":"254900ER0HT9AN48NU13"}
+  "BCBATCGP": {"names":{"en":"BRITISH CARIBBEAN BANK LIMITED"},"lei":"213800CGBTEUT6NCVR66"},
+  "BIBTTCG1": {"names":{"en":"Bordier Bank (TCI) Ltd."},"lei":"549300JZCEAE9IY7LR48"},
+  "NOSCTCGP": {"names":{"en":"Scotiabank (Turks and Caicos) Ltd."},"lei":"549300530YFI9Z89LF66"},
+  "TCBCTCGP": {"names":{"en":"Turks and Caicos Banking Company Limited"},"lei":"254900ER0HT9AN48NU13"}
 }

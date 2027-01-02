@@ -1,7 +1,9 @@
 {
-  "name": "China Merchants Bank",
-  "zh": "招商银行",
-  "zhHant": "招商銀行",
+  "names": {
+    "en": "China Merchants Bank",
+    "zh-Hans": "招商银行",
+    "zh-Hant": "招商銀行"
+  },
   "owner": "cmb",
   "category": "finance",
   "type": "bank",

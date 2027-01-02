@@ -1,7 +1,7 @@
 {
-  "name": "C Spire",
-  "zh": "C Spire",
-  "zhHant": "C Spire",
+  "names": {
+    "en": "C Spire"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Nestlé",
-  "zh": "雀巢",
-  "zhHant": "雀巢",
+  "names": {
+    "en": "Nestlé",
+    "zh-Hans": "雀巢",
+    "zh-Hant": "雀巢"
+  },
   "owner": "nestle",
   "category": "shopping",
   "type": "food-beverage",

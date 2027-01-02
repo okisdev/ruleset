@@ -1,7 +1,7 @@
 {
-  "name": "Skylo",
-  "zh": "Skylo",
-  "zhHant": "Skylo",
+  "names": {
+    "en": "Skylo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的卫星通信",

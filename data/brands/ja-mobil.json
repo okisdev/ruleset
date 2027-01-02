@@ -1,7 +1,7 @@
 {
-  "name": "ja! mobil",
-  "zh": "ja! mobil",
-  "zhHant": "ja! mobil",
+  "names": {
+    "en": "ja! mobil"
+  },
   "owner": "rewe-group",
   "category": "lifestyle",
   "type": "telecom",

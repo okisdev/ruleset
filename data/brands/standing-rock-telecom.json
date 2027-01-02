@@ -1,7 +1,7 @@
 {
-  "name": "Standing Rock Telecom",
-  "zh": "Standing Rock Telecom",
-  "zhHant": "Standing Rock Telecom",
+  "names": {
+    "en": "Standing Rock Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

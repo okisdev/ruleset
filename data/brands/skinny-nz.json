@@ -1,7 +1,7 @@
 {
-  "name": "Skinny",
-  "zh": "Skinny",
-  "zhHant": "Skinny",
+  "names": {
+    "en": "Skinny"
+  },
   "owner": "spark-nz",
   "category": "lifestyle",
   "type": "telecom",

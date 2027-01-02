@@ -1,7 +1,7 @@
 {
-  "name": "Astral Aviation",
-  "zh": "Astral Aviation",
-  "zhHant": "Astral Aviation",
+  "names": {
+    "en": "Astral Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "肯尼亚的货运航空公司",

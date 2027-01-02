@@ -1,7 +1,9 @@
 {
-  "name": "Yanjing",
-  "zh": "燕京啤酒",
-  "zhHant": "燕京啤酒",
+  "names": {
+    "en": "Yanjing",
+    "zh-Hans": "燕京啤酒",
+    "zh-Hant": "燕京啤酒"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "啤酒",

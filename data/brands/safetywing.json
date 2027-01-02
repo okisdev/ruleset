@@ -1,7 +1,7 @@
 {
-  "name": "SafetyWing",
-  "zh": "SafetyWing",
-  "zhHant": "SafetyWing",
+  "names": {
+    "en": "SafetyWing"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "旅居保险",

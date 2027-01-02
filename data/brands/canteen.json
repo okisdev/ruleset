@@ -1,7 +1,7 @@
 {
-  "name": "Canteen",
-  "zh": "Canteen",
-  "zhHant": "Canteen",
+  "names": {
+    "en": "Canteen"
+  },
   "category": "shopping",
   "type": "vending",
   "about": "美国的自动售货",

@@ -1,7 +1,9 @@
 {
-  "name": "Ecovacs",
-  "zh": "科沃斯",
-  "zhHant": "科沃斯",
+  "names": {
+    "en": "Ecovacs",
+    "zh-Hans": "科沃斯",
+    "zh-Hant": "科沃斯"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "扫地机器人",

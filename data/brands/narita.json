@@ -1,7 +1,9 @@
 {
-  "name": "Narita Airport",
-  "zh": "成田机场",
-  "zhHant": "成田機場",
+  "names": {
+    "en": "Narita Airport",
+    "zh-Hans": "成田机场",
+    "zh-Hant": "成田機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "日本的机场",

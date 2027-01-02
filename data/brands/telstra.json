@@ -1,7 +1,9 @@
 {
-  "name": "Telstra",
-  "zh": "澳大利亚电信",
-  "zhHant": "澳洲電訊",
+  "names": {
+    "en": "Telstra",
+    "zh-Hans": "澳大利亚电信",
+    "zh-Hant": "澳洲電訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的运营商",

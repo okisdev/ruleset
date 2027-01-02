@@ -1,7 +1,7 @@
 {
-  "name": "Guuk",
-  "zh": "Guuk",
-  "zhHant": "Guuk",
+  "names": {
+    "en": "Guuk"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

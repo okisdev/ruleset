@@ -1,7 +1,7 @@
 {
-  "name": "Bending Spoons",
-  "zh": "Bending Spoons",
-  "zhHant": "Bending Spoons",
+  "names": {
+    "en": "Bending Spoons"
+  },
   "category": "productivity",
   "type": "software",
   "about": "Remini 等应用",

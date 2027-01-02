@@ -1,7 +1,9 @@
 {
-  "name": "RS Components",
-  "zh": "欧时电子",
-  "zhHant": "歐時電子",
+  "names": {
+    "en": "RS Components",
+    "zh-Hans": "欧时电子",
+    "zh-Hant": "歐時電子"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电子元件",

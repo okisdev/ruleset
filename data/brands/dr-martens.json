@@ -1,7 +1,9 @@
 {
-  "name": "Dr. Martens",
-  "zh": "马丁靴",
-  "zhHant": "馬丁靴",
+  "names": {
+    "en": "Dr. Martens",
+    "zh-Hans": "马丁靴",
+    "zh-Hant": "馬丁靴"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "鞋靴",

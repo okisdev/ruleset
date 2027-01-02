@@ -1,5 +1,5 @@
 {
-  "02dpa2319": {"name":"Cornwall Regional Hospital","aliases":["CRH"],"place":"Montego Bay","position":[-77.9188,18.4712],"near":true,"domains":["cornwallregionalhospital.com"],"url":"https://cornwallregionalhospital.com/","links":0},
-  "034qv1p48": {"name":"Heart Institute of the Caribbean","aliases":["HIC"],"place":"Kingston","position":[-76.7936,17.997],"near":true,"domains":["caribbeanheart.com"],"url":"https://caribbeanheart.com/","established":2005,"links":1},
-  "04r006569": {"name":"Mandeville Regional Hospital","aliases":["MRH"],"place":"Mandeville","position":[-77.5071,18.0417],"near":true,"domains":["srha.gov.jm"],"url":"https://www.srha.gov.jm/mrh.php","established":1877,"links":0}
+  "02dpa2319": {"names":{"en":"Cornwall Regional Hospital"},"aliases":["CRH"],"place":"Montego Bay","position":[-77.9188,18.4712],"near":true,"domains":["cornwallregionalhospital.com"],"url":"https://cornwallregionalhospital.com/","links":0},
+  "034qv1p48": {"names":{"en":"Heart Institute of the Caribbean"},"aliases":["HIC"],"place":"Kingston","position":[-76.7936,17.997],"near":true,"domains":["caribbeanheart.com"],"url":"https://caribbeanheart.com/","established":2005,"links":1},
+  "04r006569": {"names":{"en":"Mandeville Regional Hospital"},"aliases":["MRH"],"place":"Mandeville","position":[-77.5071,18.0417],"near":true,"domains":["srha.gov.jm"],"url":"https://www.srha.gov.jm/mrh.php","established":1877,"links":0}
 }

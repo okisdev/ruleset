@@ -1,7 +1,9 @@
 {
-  "name": "Mustafa Centre",
-  "zh": "慕达发中心",
-  "zhHant": "慕達發中心",
+  "names": {
+    "en": "Mustafa Centre",
+    "zh-Hans": "慕达发中心",
+    "zh-Hant": "慕達發中心"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "新加坡的商场",

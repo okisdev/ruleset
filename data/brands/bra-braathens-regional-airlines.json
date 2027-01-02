@@ -1,7 +1,7 @@
 {
-  "name": "BRA Braathens Regional Airlines",
-  "zh": "BRA Braathens Regional Airlines",
-  "zhHant": "BRA Braathens Regional Airlines",
+  "names": {
+    "en": "BRA Braathens Regional Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "瑞典的航空公司",

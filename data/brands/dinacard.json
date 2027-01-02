@@ -1,7 +1,7 @@
 {
-  "name": "DinaCard",
-  "zh": "DinaCard",
-  "zhHant": "DinaCard",
+  "names": {
+    "en": "DinaCard"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

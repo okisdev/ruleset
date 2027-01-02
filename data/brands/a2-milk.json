@@ -1,7 +1,9 @@
 {
-  "name": "a2 Milk",
-  "zh": "a2 牛奶",
-  "zhHant": "a2 牛奶",
+  "names": {
+    "en": "a2 Milk",
+    "zh-Hans": "a2 牛奶",
+    "zh-Hant": "a2 牛奶"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "奶粉",

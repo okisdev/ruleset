@@ -1,7 +1,7 @@
 {
-  "name": "Servimast",
-  "zh": "Servimast",
-  "zhHant": "Servimast",
+  "names": {
+    "en": "Servimast"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

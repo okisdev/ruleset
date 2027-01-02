@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { isDate, isId, isList, isTravelUrl, isText, validation } from '../directory/validation.ts';
+import { isDate, isId, isList, isTravelUrl, isText, nameError, validation } from '../directory/validation.ts';
+import type { Named } from '../formats.ts';
 
 export interface AirlineLinks {
   manageBooking: string;
@@ -14,11 +15,8 @@ export interface AirlineApps {
   android?: string;
 }
 
-export interface AirlineLoyalty {
+export interface AirlineLoyalty extends Named {
   id: string;
-  name: string;
-  zh?: string;
-  zhHant?: string;
   currency: string;
   url: string;
 }
@@ -34,7 +32,7 @@ export interface AirlineService {
 
 const linkKeys = ['manageBooking', 'checkIn', 'flightStatus', 'contact'] as const;
 const appKeys = ['ios', 'android'];
-const loyaltyKeys = ['id', 'name', 'zh', 'zhHant', 'currency', 'url'];
+const loyaltyKeys = ['id', 'names', 'currency', 'url'];
 const iosAppId = /^\d{6,12}$/;
 const androidAppId = /^[a-zA-Z][a-zA-Z0-9_]*(\.[a-zA-Z][a-zA-Z0-9_]*)+$/;
 
@@ -84,11 +82,11 @@ export function checkAirlineServices(rows: AirlineService[], brands: Set<string>
     }
 
     if (row.loyalty !== undefined && keys(row.loyalty, loyaltyKeys, `${label} loyalty`)) {
-      const { id, name, zh, zhHant, currency, url } = row.loyalty;
+      const { id, names, currency, url } = row.loyalty;
+      const error = nameError({ names });
+      const name = names?.en;
       if (!isId(id)) fail(`${label}: invalid loyalty id`);
-      if (!isText(name)) fail(`${label}: loyalty needs a name`);
-      if (zh !== undefined && !isText(zh)) fail(`${label}: invalid loyalty zh`);
-      if (zhHant !== undefined && !isText(zhHant)) fail(`${label}: invalid loyalty zhHant`);
+      if (error) fail(`${label}: loyalty ${error}`);
       if (!isText(currency)) fail(`${label}: loyalty needs a currency`);
       if (!isTravelUrl(url)) {
         fail(`${label}: loyalty.url must be a direct https URL without credentials or iata.org`);

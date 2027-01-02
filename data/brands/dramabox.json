@@ -1,7 +1,7 @@
 {
-  "name": "DramaBox",
-  "zh": "DramaBox",
-  "zhHant": "DramaBox",
+  "names": {
+    "en": "DramaBox"
+  },
   "category": "video",
   "type": "streaming",
   "about": "短剧",

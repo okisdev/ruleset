@@ -1,7 +1,7 @@
 {
-  "name": "WP Engine",
-  "zh": "WP Engine",
-  "zhHant": "WP Engine",
+  "names": {
+    "en": "WP Engine"
+  },
   "category": "cloud",
   "type": "software",
   "about": "WordPress 托管",

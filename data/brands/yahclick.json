@@ -1,7 +1,7 @@
 {
-  "name": "YahClick",
-  "zh": "YahClick",
-  "zhHant": "YahClick",
+  "names": {
+    "en": "YahClick"
+  },
   "owner": "space42",
   "category": "lifestyle",
   "type": "telecom",

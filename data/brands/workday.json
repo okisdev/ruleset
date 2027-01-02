@@ -1,7 +1,7 @@
 {
-  "name": "Workday",
-  "zh": "Workday",
-  "zhHant": "Workday",
+  "names": {
+    "en": "Workday"
+  },
   "category": "productivity",
   "type": "software",
   "about": "人事",

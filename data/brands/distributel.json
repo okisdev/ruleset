@@ -1,7 +1,7 @@
 {
-  "name": "Distributel",
-  "zh": "Distributel",
-  "zhHant": "Distributel",
+  "names": {
+    "en": "Distributel"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

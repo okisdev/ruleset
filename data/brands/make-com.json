@@ -1,7 +1,7 @@
 {
-  "name": "Make",
-  "zh": "Make",
-  "zhHant": "Make",
+  "names": {
+    "en": "Make"
+  },
   "category": "productivity",
   "type": "software",
   "about": "自动化",

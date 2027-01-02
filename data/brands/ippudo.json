@@ -1,7 +1,9 @@
 {
-  "name": "Ippudo",
-  "zh": "一风堂",
-  "zhHant": "一風堂",
+  "names": {
+    "en": "Ippudo",
+    "zh-Hans": "一风堂",
+    "zh-Hant": "一風堂"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "拉面",

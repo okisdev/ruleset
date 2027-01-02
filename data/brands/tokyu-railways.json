@@ -1,7 +1,9 @@
 {
-  "name": "Tokyu Railways",
-  "zh": "东急电铁",
-  "zhHant": "東急電鐵",
+  "names": {
+    "en": "Tokyu Railways",
+    "zh-Hans": "东急电铁",
+    "zh-Hant": "東急電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

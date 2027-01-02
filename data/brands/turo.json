@@ -1,7 +1,7 @@
 {
-  "name": "Turo",
-  "zh": "Turo",
-  "zhHant": "Turo",
+  "names": {
+    "en": "Turo"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "私家车租赁",

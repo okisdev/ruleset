@@ -1,7 +1,7 @@
 {
-  "name": "Race Online",
-  "zh": "Race Online",
-  "zhHant": "Race Online",
+  "names": {
+    "en": "Race Online"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "UGREEN",
-  "zh": "绿联",
-  "zhHant": "綠聯",
+  "names": {
+    "en": "UGREEN",
+    "zh-Hans": "绿联",
+    "zh-Hant": "綠聯"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "充电和连接配件",

@@ -1,7 +1,9 @@
 {
-  "name": "Bank of China (Hong Kong)",
-  "zh": "中银香港",
-  "zhHant": "中銀香港",
+  "names": {
+    "en": "Bank of China (Hong Kong)",
+    "zh-Hans": "中银香港",
+    "zh-Hant": "中銀香港"
+  },
   "owner": "boc",
   "category": "finance",
   "type": "bank",

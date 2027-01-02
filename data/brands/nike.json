@@ -1,7 +1,9 @@
 {
-  "name": "Nike",
-  "zh": "耐克",
-  "zhHant": "耐克",
+  "names": {
+    "en": "Nike",
+    "zh-Hans": "耐克",
+    "zh-Hant": "耐克"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋服",

@@ -1,3 +1,4 @@
+import { textIn, titleOf } from 'atlas-pipeline/languages';
 import { Button, IconButton } from '@mokiea/react/button';
 import { ChevronLeftIcon, ChevronRightIcon, PlayIcon } from '@mokiea/react/icon';
 import { Popover } from '@mokiea/react/popover';
@@ -134,19 +135,20 @@ const SpotPage = ({ spot: { code, position } }: { spot: Spot }) => (
 /** What the open route names, or nothing where the network does not know it. */
 function useSubject(props: Props) {
   const words = useWords();
-  const { transport: l, field } = words;
+  const { transport: l, tag } = words;
   const { view, route } = props;
   const { net, home, stop, to, line, pattern, operator, spot, spots, trips, found } = view;
   const network = within(route);
   if (route.trip) {
     const ends =
-      found && [found.pattern.calls[0], found.pattern.calls.at(-1)!].map((id) => net.place(id)?.[field] ?? id);
+      found && [found.pattern.calls[0], found.pattern.calls.at(-1)!].map((id) => titleOf(net.place(id), tag) ?? id);
     const own = found && net.line(found.pattern.lines[0]);
     const [, , , , , numbers, kind] = found?.trip ?? [];
-    const named = kind && found?.book.table.kinds?.[kind]?.[field];
+    const named = kind && textIn(found?.book.table.kinds?.[kind], tag);
     return {
-      title: numbers?.join(' / ') ?? (own ? [own.sign ?? own[field], named].filter(Boolean).join(' · ') : route.trip),
-      note: ends ? ends.join(' → ') : trips.value ? undefined : net.entry[field],
+      title:
+        numbers?.join(' / ') ?? (own ? [own.sign ?? titleOf(own, tag), named].filter(Boolean).join(' · ') : route.trip),
+      note: ends ? ends.join(' → ') : trips.value ? undefined : titleOf(net.entry, tag),
       mark: own && <LineMark line={own} />,
       back: stop ? within(route, { stop: stop.id }) : network,
       known: true,
@@ -154,14 +156,14 @@ function useSubject(props: Props) {
   }
   if (stop && to)
     return {
-      title: `${stop[field]} → ${to[field]}`,
-      note: net.entry[field],
+      title: `${titleOf(stop, tag)} → ${titleOf(to, tag)}`,
+      note: titleOf(net.entry, tag),
       back: within(route, { stop: stop.id }),
       known: true,
     };
   if (route.stop || route.to)
     return {
-      title: stop?.[field] ?? route.stop ?? '',
+      title: titleOf(stop, tag) ?? route.stop ?? '',
       note:
         stop &&
         [
@@ -197,20 +199,20 @@ function useSubject(props: Props) {
     };
   if (route.operator)
     return {
-      title: operator?.[field] ?? route.operator,
+      title: titleOf(operator, tag) ?? route.operator,
       note: operator && (localOf(operator, words) ?? l.operator),
       back: { ...network, layer: 'operators' },
       known: !!operator,
     };
   if (route.spot)
     return {
-      title: spot?.[field] ?? route.spot,
+      title: titleOf(spot, tag) ?? route.spot,
       note: spot && l.spots[spot.kind],
       back: network,
       known: !!spot || !spots.value,
     };
   return {
-    title: net.entry[field],
+    title: titleOf(net.entry, tag),
     note: l.count(net.entry.counts.places, net.lines.filter(({ role }) => role !== 'corridor').length),
     back: route.layer || route.lines ? network : { place: net.entry.regions[0] },
     known: home,
@@ -311,7 +313,7 @@ export function TransportPanel({ view, ...props }: Omit<Props, 'view'> & PanelPr
   if (net) return <Opened {...props} view={{ ...view, net }} />;
   return (
     <>
-      <Head title={known?.[words.field] ?? words.transport.network} go={go} back={{}} wide />
+      <Head title={titleOf(known, words.tag) ?? words.transport.network} go={go} back={{}} wide />
       {known ? <Waiting {...opened} /> : <None>{words.missing}</None>}
     </>
   );

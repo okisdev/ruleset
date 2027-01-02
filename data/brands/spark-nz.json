@@ -1,7 +1,9 @@
 {
-  "name": "Spark New Zealand",
-  "zh": "Spark 新西兰",
-  "zhHant": "Spark 紐西蘭",
+  "names": {
+    "en": "Spark New Zealand",
+    "zh-Hans": "Spark 新西兰",
+    "zh-Hant": "Spark 紐西蘭"
+  },
   "owner": "spark-nz",
   "category": "lifestyle",
   "type": "telecom",

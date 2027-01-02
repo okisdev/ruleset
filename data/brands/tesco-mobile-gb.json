@@ -1,7 +1,9 @@
 {
-  "name": "Tesco Mobile UK",
-  "zh": "Tesco Mobile 英国",
-  "zhHant": "Tesco Mobile 英國",
+  "names": {
+    "en": "Tesco Mobile UK",
+    "zh-Hans": "Tesco Mobile 英国",
+    "zh-Hant": "Tesco Mobile 英國"
+  },
   "owner": "tesco",
   "category": "lifestyle",
   "type": "telecom",

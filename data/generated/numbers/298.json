@@ -1,8 +1,8 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Faroese Telecom"},
-    {"name":"Vodafone"}
+    {"names":{"en":"Faroese Telecom"}},
+    {"names":{"en":"Vodafone"}}
   ],
   "prefixes": {
     "29821": [null,0],

@@ -1,7 +1,7 @@
 {
-  "name": "Bolignet",
-  "zh": "Bolignet",
-  "zhHant": "Bolignet",
+  "names": {
+    "en": "Bolignet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

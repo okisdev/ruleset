@@ -1,7 +1,7 @@
 {
-  "name": "ASL Airlines Australia",
-  "zh": "ASL Airlines Australia",
-  "zhHant": "ASL Airlines Australia",
+  "names": {
+    "en": "ASL Airlines Australia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "澳大利亚的货运航空公司",

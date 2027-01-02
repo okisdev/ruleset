@@ -1,7 +1,9 @@
 {
-  "name": "Castrol",
-  "zh": "嘉实多",
-  "zhHant": "嘉實多",
+  "names": {
+    "en": "Castrol",
+    "zh-Hans": "嘉实多",
+    "zh-Hant": "嘉實多"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "机油",

@@ -1,7 +1,7 @@
 {
-  "name": "Stamps.com",
-  "zh": "Stamps.com",
-  "zhHant": "Stamps.com",
+  "names": {
+    "en": "Stamps.com"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "网上邮票",

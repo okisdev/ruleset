@@ -1,7 +1,7 @@
 {
-  "name": "Salaam",
-  "zh": "Salaam",
-  "zhHant": "Salaam",
+  "names": {
+    "en": "Salaam"
+  },
   "owner": "afghan-telecom",
   "category": "lifestyle",
   "type": "telecom",

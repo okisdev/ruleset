@@ -1,7 +1,7 @@
 {
-  "name": "Air Inuit",
-  "zh": "Air Inuit",
-  "zhHant": "Air Inuit",
+  "names": {
+    "en": "Air Inuit"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

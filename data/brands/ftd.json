@@ -1,7 +1,7 @@
 {
-  "name": "FTD",
-  "zh": "FTD",
-  "zhHant": "FTD",
+  "names": {
+    "en": "FTD"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "美国的鲜花",

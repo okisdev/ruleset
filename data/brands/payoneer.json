@@ -1,7 +1,9 @@
 {
-  "name": "Payoneer",
-  "zh": "派安盈",
-  "zhHant": "派安盈",
+  "names": {
+    "en": "Payoneer",
+    "zh-Hans": "派安盈",
+    "zh-Hant": "派安盈"
+  },
   "category": "finance",
   "type": "payment",
   "about": "跨境收付",

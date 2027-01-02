@@ -1,5 +1,5 @@
 {
-  "ercan-international-airport": {"iata":"ECN","icao":"LCEN","type":"large","name":"Ercan International Airport","zh":"埃尔詹国际机场","zhHant":"埃爾詹國際機場","city":{"name":"Ercan","zh":"埃尔詹","zhHant":"埃爾詹"},"timezone":"Asia/Famagusta","position":[33.5074,35.1531]},
-  "larnaca-international-airport": {"iata":"LCA","icao":"LCLK","type":"large","name":"Larnaca International Airport","zh":"拉纳卡国际机场","zhHant":"拉納卡國際機場","city":"cy-larnaca","timezone":"Asia/Nicosia","position":[33.6249,34.8751]},
-  "paphos-international-airport": {"iata":"PFO","icao":"LCPH","type":"large","name":"Paphos International Airport","zh":"帕福斯国际机场","zhHant":"帕福士國際機場","city":"cy-paphos","timezone":"Asia/Nicosia","position":[32.4857,34.718]}
+  "ercan-international-airport": {"iata":"ECN","icao":"LCEN","type":"large","names":{"en":"Ercan International Airport","zh-Hans":"埃尔詹国际机场","zh-Hant":"埃爾詹國際機場"},"city":{"names":{"en":"Ercan","zh-Hans":"埃尔詹","zh-Hant":"埃爾詹"}},"timezone":"Asia/Famagusta","position":[33.5074,35.1531]},
+  "larnaca-international-airport": {"iata":"LCA","icao":"LCLK","type":"large","names":{"en":"Larnaca International Airport","zh-Hans":"拉纳卡国际机场","zh-Hant":"拉納卡國際機場"},"city":"cy-larnaca","timezone":"Asia/Nicosia","position":[33.6249,34.8751]},
+  "paphos-international-airport": {"iata":"PFO","icao":"LCPH","type":"large","names":{"en":"Paphos International Airport","zh-Hans":"帕福斯国际机场","zh-Hant":"帕福士國際機場"},"city":"cy-paphos","timezone":"Asia/Nicosia","position":[32.4857,34.718]}
 }

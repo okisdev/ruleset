@@ -1,7 +1,9 @@
 {
-  "name": "Guangzhou Gas",
-  "zh": "广州燃气",
-  "zhHant": "廣州燃氣",
+  "names": {
+    "en": "Guangzhou Gas",
+    "zh-Hans": "广州燃气",
+    "zh-Hant": "廣州燃氣"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "广州的燃气",

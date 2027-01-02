@@ -1,7 +1,7 @@
 {
-  "name": "Southern Phone",
-  "zh": "Southern Phone",
-  "zhHant": "Southern Phone",
+  "names": {
+    "en": "Southern Phone"
+  },
   "owner": "agl-energy",
   "category": "lifestyle",
   "type": "telecom",

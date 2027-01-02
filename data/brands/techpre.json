@@ -1,7 +1,7 @@
 {
-  "name": "Techpre",
-  "zh": "Techpre",
-  "zhHant": "Techpre",
+  "names": {
+    "en": "Techpre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

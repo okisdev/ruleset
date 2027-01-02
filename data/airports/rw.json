@@ -1,4 +1,4 @@
 {
-  "kamembe-airport": {"iata":"KME","icao":"HRZA","type":"medium","name":"Kamembe Airport","zh":"尚古古机场","zhHant":"尚古古機場","city":"rw-cyangugu","timezone":"Africa/Kigali","position":[28.9079,-2.4622]},
-  "kigali-international-airport": {"iata":"KGL","icao":"HRYR","type":"large","name":"Kigali International Airport","zh":"基加利国际机场","zhHant":"基加利國際機場","city":"rw-kigali","timezone":"Africa/Kigali","position":[30.1395,-1.9686]}
+  "kamembe-airport": {"iata":"KME","icao":"HRZA","type":"medium","names":{"en":"Kamembe Airport","zh-Hans":"尚古古机场","zh-Hant":"尚古古機場"},"city":"rw-cyangugu","timezone":"Africa/Kigali","position":[28.9079,-2.4622]},
+  "kigali-international-airport": {"iata":"KGL","icao":"HRYR","type":"large","names":{"en":"Kigali International Airport","zh-Hans":"基加利国际机场","zh-Hant":"基加利國際機場"},"city":"rw-kigali","timezone":"Africa/Kigali","position":[30.1395,-1.9686]}
 }

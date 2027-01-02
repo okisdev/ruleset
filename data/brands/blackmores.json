@@ -1,7 +1,9 @@
 {
-  "name": "Blackmores",
-  "zh": "澳佳宝",
-  "zhHant": "澳佳寶",
+  "names": {
+    "en": "Blackmores",
+    "zh-Hans": "澳佳宝",
+    "zh-Hant": "澳佳寶"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "保健品",

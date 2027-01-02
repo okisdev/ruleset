@@ -1,4 +1,4 @@
 {
-  "035sts487": {"name":"Charles Harwood Memorial Hospital","place":"St Croix","position":[-64.7145,17.7453],"domains":["gotostcroix.com"],"url":"https://www.gotostcroix.com/emergency-care/charles-harwood-memorial-hospital/","links":0},
-  "04jc47g48": {"name":"Governor Juan F. Luis Hospital & Medical Center","aliases":["JFL"],"place":"St Croix","position":[-64.747,17.7275],"near":true,"domains":["jflusvi.org"],"url":"https://jflusvi.org/","established":1994,"links":0}
+  "035sts487": {"names":{"en":"Charles Harwood Memorial Hospital"},"place":"St Croix","position":[-64.7145,17.7453],"domains":["gotostcroix.com"],"url":"https://www.gotostcroix.com/emergency-care/charles-harwood-memorial-hospital/","links":0},
+  "04jc47g48": {"names":{"en":"Governor Juan F. Luis Hospital & Medical Center"},"aliases":["JFL"],"place":"St Croix","position":[-64.747,17.7275],"near":true,"domains":["jflusvi.org"],"url":"https://jflusvi.org/","established":1994,"links":0}
 }

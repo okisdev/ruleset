@@ -1,7 +1,9 @@
 {
-  "name": "GF Securities",
-  "zh": "广发证券",
-  "zhHant": "廣發證券",
+  "names": {
+    "en": "GF Securities",
+    "zh-Hans": "广发证券",
+    "zh-Hant": "廣發證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "券商",

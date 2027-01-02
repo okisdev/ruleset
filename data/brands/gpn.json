@@ -1,7 +1,7 @@
 {
-  "name": "GPN",
-  "zh": "GPN",
-  "zhHant": "GPN",
+  "names": {
+    "en": "GPN"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

@@ -1,7 +1,9 @@
 {
-  "name": "On",
-  "zh": "昂跑",
-  "zhHant": "昂跑",
+  "names": {
+    "en": "On",
+    "zh-Hans": "昂跑",
+    "zh-Hant": "昂跑"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "跑鞋",

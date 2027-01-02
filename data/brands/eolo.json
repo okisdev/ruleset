@@ -1,7 +1,7 @@
 {
-  "name": "EOLO",
-  "zh": "EOLO",
-  "zhHant": "EOLO",
+  "names": {
+    "en": "EOLO"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Rosewood Hotels",
-  "zh": "瑰丽酒店",
-  "zhHant": "瑰麗酒店",
+  "names": {
+    "en": "Rosewood Hotels",
+    "zh-Hans": "瑰丽酒店",
+    "zh-Hant": "瑰麗酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "奢华酒店集团",

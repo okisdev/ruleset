@@ -1,7 +1,9 @@
 {
-  "name": "Western Digital",
-  "zh": "西部数据",
-  "zhHant": "西部數據",
+  "names": {
+    "en": "Western Digital",
+    "zh-Hans": "西部数据",
+    "zh-Hant": "西部數據"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "硬盘",

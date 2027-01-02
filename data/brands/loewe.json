@@ -1,7 +1,9 @@
 {
-  "name": "Loewe",
-  "zh": "罗意威",
-  "zhHant": "羅意威",
+  "names": {
+    "en": "Loewe",
+    "zh-Hans": "罗意威",
+    "zh-Hant": "羅意威"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

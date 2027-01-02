@@ -1,7 +1,9 @@
 {
-  "name": "Telecom Cambodia",
-  "zh": "Telecom 柬埔寨",
-  "zhHant": "Telecom 柬埔寨",
+  "names": {
+    "en": "Telecom Cambodia",
+    "zh-Hans": "Telecom 柬埔寨",
+    "zh-Hant": "Telecom 柬埔寨"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "柬埔寨的宽带",

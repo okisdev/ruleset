@@ -1,7 +1,7 @@
 {
-  "name": "CrowdStrike",
-  "zh": "CrowdStrike",
-  "zhHant": "CrowdStrike",
+  "names": {
+    "en": "CrowdStrike"
+  },
   "category": "productivity",
   "type": "software",
   "about": "企业安全",

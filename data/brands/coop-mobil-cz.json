@@ -1,7 +1,9 @@
 {
-  "name": "COOP Mobil Czech Republic",
-  "zh": "COOP Mobil 捷克",
-  "zhHant": "COOP Mobil 捷克",
+  "names": {
+    "en": "COOP Mobil Czech Republic",
+    "zh-Hans": "COOP Mobil 捷克",
+    "zh-Hant": "COOP Mobil 捷克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的虚拟运营商",

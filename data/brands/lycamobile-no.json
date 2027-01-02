@@ -1,7 +1,9 @@
 {
-  "name": "Lyca Mobile Norway",
-  "zh": "Lyca Mobile 挪威",
-  "zhHant": "Lyca Mobile 挪威",
+  "names": {
+    "en": "Lyca Mobile Norway",
+    "zh-Hans": "Lyca Mobile 挪威",
+    "zh-Hant": "Lyca Mobile 挪威"
+  },
   "owner": "lycamobile-group",
   "category": "lifestyle",
   "type": "telecom",

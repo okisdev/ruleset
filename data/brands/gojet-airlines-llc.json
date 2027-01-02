@@ -1,7 +1,7 @@
 {
-  "name": "GoJet Airlines LLC",
-  "zh": "GoJet Airlines LLC",
-  "zhHant": "GoJet Airlines LLC",
+  "names": {
+    "en": "GoJet Airlines LLC"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "BVG",
-  "zh": "柏林运输",
-  "zhHant": "柏林運輸",
+  "names": {
+    "en": "BVG",
+    "zh-Hans": "柏林运输",
+    "zh-Hant": "柏林運輸"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "柏林的公交地铁",

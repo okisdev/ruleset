@@ -1,7 +1,7 @@
 {
-  "name": "Stitch Fix",
-  "zh": "Stitch Fix",
-  "zhHant": "Stitch Fix",
+  "names": {
+    "en": "Stitch Fix"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装订阅",

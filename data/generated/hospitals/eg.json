@@ -1,14 +1,14 @@
 {
-  "005gf6j43": {"name":"Tanta University Hospital","place":"Tanta","position":[31.0019,30.7885],"near":true,"domains":["hospitals.tanta.edu.eg"],"url":"https://hospitals.tanta.edu.eg/index.php?lang=en","established":1936,"links":0},
-  "005wpyn57": {"name":"Children's Hospital Mansoura University","place":"Al Mansurah","position":[31.3807,31.0364],"near":true,"domains":["much.mans.edu.eg"],"url":"https://much.mans.edu.eg/en/","established":1984,"links":0},
-  "00c8rjz37": {"name":"Mansoura University Hospital","place":"Al Mansurah","position":[31.3807,31.0364],"near":true,"domains":["muh.mans.edu.eg"],"url":"https://muh.mans.edu.eg/en/","links":0},
-  "00p59qs14": {"name":"Ain Shams University Hospital","place":"Cairo","position":[31.2497,30.0626],"near":true,"domains":["hospitals.asu.edu.eg"],"url":"https://hospitals.asu.edu.eg//english/article.php?action=show&id=94#.WfGKHI-CzIU","links":0},
-  "00p7m6v63": {"name":"Al Nas Hospital","aliases":["Al-Nas Hospital","مستشفى الناس"],"place":"Cairo","position":[31.2497,30.0626],"near":true,"domains":["alnas-hospital.com"],"url":"https://alnas-hospital.com","established":2019,"links":0},
-  "03sq8r703": {"name":"Menoufia University Hospitals","local":"مستشفيات جامعة المنوفية","place":"Shibīn al Kawm","position":[31.009,30.5526],"near":true,"established":1984,"links":2},
-  "03z5qqj48": {"name":"Adam International Hospital","place":"Giza","position":[31.2086,30.0094],"near":true,"domains":["adamhospital.com"],"url":"https://www.adamhospital.com","established":2003,"links":0},
-  "04jqt3k72": {"name":"Minia University Hospital","local":"دليل الصحة المصري","place":"Minya","position":[30.7581,28.0919],"near":true,"domains":["mn.minia.edu.eg"],"url":"https://mn.minia.edu.eg/arabic/hospitals/hos/pages/default.aspx.htm","links":0},
-  "04xkx8s32": {"name":"Nasser Institute hospital","place":"Cairo","position":[31.2497,30.0626],"near":true,"domains":["nasserinstitute.com"],"url":"https://www.nasserinstitute.com/","links":0},
-  "054dhw748": {"name":"Children Cancer Hospital","local":"لمؤسسة مستشفى سرطان الأطفال","place":"Cairo","position":[31.2336,30.0189],"domains":["57357.org"],"url":"https://www.57357.org","established":2007,"links":8},
-  "0576xfs30": {"name":"Behman Hospital","place":"Helwan","position":[31.3008,29.8414],"near":true,"domains":["behman.com"],"url":"https://www.behman.com/","established":1940,"links":0},
-  "05q5t9h95": {"name":"Shebin Teaching Hospital","place":"Shibīn al Kawm","position":[31.009,30.5526],"near":true,"links":1}
+  "005gf6j43": {"names":{"en":"Tanta University Hospital"},"place":"Tanta","position":[31.0019,30.7885],"near":true,"domains":["hospitals.tanta.edu.eg"],"url":"https://hospitals.tanta.edu.eg/index.php?lang=en","established":1936,"links":0},
+  "005wpyn57": {"names":{"en":"Children's Hospital Mansoura University"},"place":"Al Mansurah","position":[31.3807,31.0364],"near":true,"domains":["much.mans.edu.eg"],"url":"https://much.mans.edu.eg/en/","established":1984,"links":0},
+  "00c8rjz37": {"names":{"en":"Mansoura University Hospital"},"place":"Al Mansurah","position":[31.3807,31.0364],"near":true,"domains":["muh.mans.edu.eg"],"url":"https://muh.mans.edu.eg/en/","links":0},
+  "00p59qs14": {"names":{"en":"Ain Shams University Hospital"},"place":"Cairo","position":[31.2497,30.0626],"near":true,"domains":["hospitals.asu.edu.eg"],"url":"https://hospitals.asu.edu.eg//english/article.php?action=show&id=94#.WfGKHI-CzIU","links":0},
+  "00p7m6v63": {"names":{"en":"Al Nas Hospital"},"aliases":["Al-Nas Hospital","مستشفى الناس"],"place":"Cairo","position":[31.2497,30.0626],"near":true,"domains":["alnas-hospital.com"],"url":"https://alnas-hospital.com","established":2019,"links":0},
+  "03sq8r703": {"names":{"en":"Menoufia University Hospitals","ar":"مستشفيات جامعة المنوفية"},"place":"Shibīn al Kawm","position":[31.009,30.5526],"near":true,"established":1984,"links":2},
+  "03z5qqj48": {"names":{"en":"Adam International Hospital"},"place":"Giza","position":[31.2086,30.0094],"near":true,"domains":["adamhospital.com"],"url":"https://www.adamhospital.com","established":2003,"links":0},
+  "04jqt3k72": {"names":{"en":"Minia University Hospital","ar":"دليل الصحة المصري"},"place":"Minya","position":[30.7581,28.0919],"near":true,"domains":["mn.minia.edu.eg"],"url":"https://mn.minia.edu.eg/arabic/hospitals/hos/pages/default.aspx.htm","links":0},
+  "04xkx8s32": {"names":{"en":"Nasser Institute hospital"},"place":"Cairo","position":[31.2497,30.0626],"near":true,"domains":["nasserinstitute.com"],"url":"https://www.nasserinstitute.com/","links":0},
+  "054dhw748": {"names":{"en":"Children Cancer Hospital","ar":"لمؤسسة مستشفى سرطان الأطفال"},"place":"Cairo","position":[31.2336,30.0189],"domains":["57357.org"],"url":"https://www.57357.org","established":2007,"links":8},
+  "0576xfs30": {"names":{"en":"Behman Hospital"},"place":"Helwan","position":[31.3008,29.8414],"near":true,"domains":["behman.com"],"url":"https://www.behman.com/","established":1940,"links":0},
+  "05q5t9h95": {"names":{"en":"Shebin Teaching Hospital"},"place":"Shibīn al Kawm","position":[31.009,30.5526],"near":true,"links":1}
 }

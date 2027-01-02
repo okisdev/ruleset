@@ -1,7 +1,7 @@
 {
-  "name": "Ubras",
-  "zh": "Ubras",
-  "zhHant": "Ubras",
+  "names": {
+    "en": "Ubras"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "内衣",

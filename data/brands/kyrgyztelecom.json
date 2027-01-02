@@ -1,7 +1,7 @@
 {
-  "name": "Kyrgyztelecom",
-  "zh": "Kyrgyztelecom",
-  "zhHant": "Kyrgyztelecom",
+  "names": {
+    "en": "Kyrgyztelecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "吉尔吉斯斯坦的宽带",

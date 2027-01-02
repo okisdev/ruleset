@@ -1,7 +1,9 @@
 {
-  "name": "KT",
-  "zh": "韩国电信",
-  "zhHant": "韓國電信",
+  "names": {
+    "en": "KT",
+    "zh-Hans": "韩国电信",
+    "zh-Hant": "韓國電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "韩国的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Claro Ecuador",
-  "zh": "Claro 厄瓜多尔",
-  "zhHant": "Claro 厄瓜多爾",
+  "names": {
+    "en": "Claro Ecuador",
+    "zh-Hans": "Claro 厄瓜多尔",
+    "zh-Hant": "Claro 厄瓜多爾"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

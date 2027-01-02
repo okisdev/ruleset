@@ -1,7 +1,9 @@
 {
-  "name": "John Deere",
-  "zh": "约翰迪尔",
-  "zhHant": "約翰迪爾",
+  "names": {
+    "en": "John Deere",
+    "zh-Hans": "约翰迪尔",
+    "zh-Hant": "約翰迪爾"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "农业机械",

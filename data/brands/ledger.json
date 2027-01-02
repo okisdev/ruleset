@@ -1,7 +1,7 @@
 {
-  "name": "Ledger",
-  "zh": "Ledger",
-  "zhHant": "Ledger",
+  "names": {
+    "en": "Ledger"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "硬件钱包",

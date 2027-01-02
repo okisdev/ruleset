@@ -1,7 +1,9 @@
 {
-  "name": "Asiatech Iran",
-  "zh": "Asiatech 伊朗",
-  "zhHant": "Asiatech 伊朗",
+  "names": {
+    "en": "Asiatech Iran",
+    "zh-Hans": "Asiatech 伊朗",
+    "zh-Hant": "Asiatech 伊朗"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的宽带",

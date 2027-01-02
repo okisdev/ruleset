@@ -1,7 +1,7 @@
 {
-  "name": "Warbelow's Air Ventures",
-  "zh": "Warbelow's Air Ventures",
-  "zhHant": "Warbelow's Air Ventures",
+  "names": {
+    "en": "Warbelow's Air Ventures"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

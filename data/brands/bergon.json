@@ -1,7 +1,7 @@
 {
-  "name": "Bergon",
-  "zh": "Bergon",
-  "zhHant": "Bergon",
+  "names": {
+    "en": "Bergon"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "保加利亚的宽带",

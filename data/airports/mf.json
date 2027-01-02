@@ -1,3 +1,3 @@
 {
-  "grand-case-lesperance-airport": {"iata":"SFG","icao":"TFFG","type":"medium","name":"Grand Case-l'Espérance Airport","zh":"圣马丁岛机场","zhHant":"聖馬丁島機場","city":"mf-saint-martin","timezone":"America/Marigot","position":[-63.0474,18.1001]}
+  "grand-case-lesperance-airport": {"iata":"SFG","icao":"TFFG","type":"medium","names":{"en":"Grand Case-l'Espérance Airport","zh-Hans":"圣马丁岛机场","zh-Hant":"聖馬丁島機場"},"city":"mf-saint-martin","timezone":"America/Marigot","position":[-63.0474,18.1001]}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Sonos",
-  "zh": "搜诺思",
-  "zhHant": "搜諾思",
+  "names": {
+    "en": "Sonos",
+    "zh-Hans": "搜诺思",
+    "zh-Hant": "搜諾思"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "音箱",

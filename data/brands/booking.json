@@ -1,7 +1,9 @@
 {
-  "name": "Booking.com",
-  "zh": "缤客",
-  "zhHant": "繽客",
+  "names": {
+    "en": "Booking.com",
+    "zh-Hans": "缤客",
+    "zh-Hant": "繽客"
+  },
   "owner": "booking-holdings",
   "category": "lifestyle",
   "type": "travel",

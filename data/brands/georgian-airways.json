@@ -1,7 +1,9 @@
 {
-  "name": "Georgian Airways",
-  "zh": "格鲁吉亚航空",
-  "zhHant": "格魯吉亞航空",
+  "names": {
+    "en": "Georgian Airways",
+    "zh-Hans": "格鲁吉亚航空",
+    "zh-Hant": "格魯吉亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "格鲁吉亚的航空公司",

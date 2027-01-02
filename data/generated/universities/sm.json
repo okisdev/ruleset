@@ -1,3 +1,3 @@
 {
-  "02c8cxz64": {"name":"University of the Republic of San Marino","zh":"圣马利诺共和国大学","zhHant":"聖馬利諾共和國大學","local":"Università degli Studi della Repubblica di San Marino","aliases":["UNIRSM"],"place":"City of San Marino","position":[12.446,43.9364],"domains":["unirsm.sm"],"url":"https://www.unirsm.sm","established":1985,"links":21}
+  "02c8cxz64": {"names":{"en":"University of the Republic of San Marino","zh-Hans":"圣马利诺共和国大学","zh-Hant":"聖馬利諾共和國大學","it":"Università degli Studi della Repubblica di San Marino"},"aliases":["UNIRSM"],"place":"City of San Marino","position":[12.446,43.9364],"domains":["unirsm.sm"],"url":"https://www.unirsm.sm","established":1985,"links":21}
 }

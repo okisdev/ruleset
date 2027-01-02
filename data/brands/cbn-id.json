@@ -1,7 +1,7 @@
 {
-  "name": "CBN",
-  "zh": "CBN",
-  "zhHant": "CBN",
+  "names": {
+    "en": "CBN"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

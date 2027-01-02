@@ -1,7 +1,7 @@
 {
-  "name": "seats.aero",
-  "zh": "seats.aero",
-  "zhHant": "seats.aero",
+  "names": {
+    "en": "seats.aero"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "里程票查询",

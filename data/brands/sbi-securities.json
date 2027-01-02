@@ -1,7 +1,9 @@
 {
-  "name": "SBI Securities",
-  "zh": "SBI 证券",
-  "zhHant": "SBI 證券",
+  "names": {
+    "en": "SBI Securities",
+    "zh-Hans": "SBI 证券",
+    "zh-Hant": "SBI 證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "日本的券商",

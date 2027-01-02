@@ -1,7 +1,9 @@
 {
-  "name": "Rossmann",
-  "zh": "罗斯曼",
-  "zhHant": "羅斯曼",
+  "names": {
+    "en": "Rossmann",
+    "zh-Hans": "罗斯曼",
+    "zh-Hant": "羅斯曼"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "德国的药妆",

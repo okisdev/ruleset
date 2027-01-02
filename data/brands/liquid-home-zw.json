@@ -1,7 +1,9 @@
 {
-  "name": "Liquid Home Zimbabwe",
-  "zh": "Liquid Home 津巴布韦",
-  "zhHant": "Liquid Home 津巴布韋",
+  "names": {
+    "en": "Liquid Home Zimbabwe",
+    "zh-Hans": "Liquid Home 津巴布韦",
+    "zh-Hant": "Liquid Home 津巴布韋"
+  },
   "owner": "cassava-technologies",
   "category": "lifestyle",
   "type": "telecom",

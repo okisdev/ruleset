@@ -1,7 +1,7 @@
 {
-  "name": "Bitstamp",
-  "zh": "Bitstamp",
-  "zhHant": "Bitstamp",
+  "names": {
+    "en": "Bitstamp"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "欧洲的交易所",

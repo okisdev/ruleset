@@ -1,7 +1,7 @@
 {
-  "name": "Meta AI",
-  "zh": "Meta AI",
-  "zhHant": "Meta AI",
+  "names": {
+    "en": "Meta AI"
+  },
   "owner": "meta",
   "category": "ai",
   "type": "ai",

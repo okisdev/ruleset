@@ -1,7 +1,7 @@
 {
-  "name": "TNT",
-  "zh": "TNT",
-  "zhHant": "TNT",
+  "names": {
+    "en": "TNT"
+  },
   "owner": "fedex",
   "category": "lifestyle",
   "type": "courier",

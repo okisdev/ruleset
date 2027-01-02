@@ -1,7 +1,9 @@
 {
-  "name": "Arctic Telecom Russia",
-  "zh": "Arctic Telecom 俄罗斯",
-  "zhHant": "Arctic Telecom 俄羅斯",
+  "names": {
+    "en": "Arctic Telecom Russia",
+    "zh-Hans": "Arctic Telecom 俄罗斯",
+    "zh-Hant": "Arctic Telecom 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

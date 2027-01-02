@@ -1,7 +1,7 @@
 {
-  "name": "Bluebird Airways",
-  "zh": "Bluebird Airways",
-  "zhHant": "Bluebird Airways",
+  "names": {
+    "en": "Bluebird Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "希腊的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "SteelSeries",
-  "zh": "赛睿",
-  "zhHant": "賽睿",
+  "names": {
+    "en": "SteelSeries",
+    "zh-Hans": "赛睿",
+    "zh-Hant": "賽睿"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "游戏外设",

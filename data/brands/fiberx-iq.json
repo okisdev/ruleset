@@ -1,7 +1,9 @@
 {
-  "name": "FiberX Iraq",
-  "zh": "FiberX 伊拉克",
-  "zhHant": "FiberX 伊拉克",
+  "names": {
+    "en": "FiberX Iraq",
+    "zh-Hans": "FiberX 伊拉克",
+    "zh-Hant": "FiberX 伊拉克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的宽带",

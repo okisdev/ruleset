@@ -1,7 +1,9 @@
 {
-  "name": "HSBC Hong Kong",
-  "zh": "汇丰香港",
-  "zhHant": "滙豐香港",
+  "names": {
+    "en": "HSBC Hong Kong",
+    "zh-Hans": "汇丰香港",
+    "zh-Hant": "滙豐香港"
+  },
   "owner": "hsbc",
   "category": "finance",
   "type": "bank",

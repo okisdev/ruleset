@@ -1,7 +1,9 @@
 {
-  "name": "C'estbon",
-  "zh": "怡宝",
-  "zhHant": "怡寶",
+  "names": {
+    "en": "C'estbon",
+    "zh-Hans": "怡宝",
+    "zh-Hant": "怡寶"
+  },
   "owner": "china-resources",
   "category": "shopping",
   "type": "food-beverage",

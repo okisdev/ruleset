@@ -1,7 +1,7 @@
 {
-  "name": "Guyane Express Fly",
-  "zh": "Guyane Express Fly",
-  "zhHant": "Guyane Express Fly",
+  "names": {
+    "en": "Guyane Express Fly"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "法属圭亚那的航空公司"

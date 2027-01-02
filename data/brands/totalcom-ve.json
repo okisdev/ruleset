@@ -1,7 +1,9 @@
 {
-  "name": "TotalCom Venezuela",
-  "zh": "TotalCom 委内瑞拉",
-  "zhHant": "TotalCom 委內瑞拉",
+  "names": {
+    "en": "TotalCom Venezuela",
+    "zh-Hans": "TotalCom 委内瑞拉",
+    "zh-Hant": "TotalCom 委內瑞拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

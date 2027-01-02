@@ -1,7 +1,9 @@
 {
-  "name": "Sun Life",
-  "zh": "永明金融",
-  "zhHant": "永明金融",
+  "names": {
+    "en": "Sun Life",
+    "zh-Hans": "永明金融",
+    "zh-Hant": "永明金融"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "人寿保险",

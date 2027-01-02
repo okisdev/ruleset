@@ -1,7 +1,7 @@
 {
-  "name": "MULTIBANCO",
-  "zh": "MULTIBANCO",
-  "zhHant": "MULTIBANCO",
+  "names": {
+    "en": "MULTIBANCO"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

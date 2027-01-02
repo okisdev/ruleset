@@ -1,7 +1,9 @@
 {
-  "name": "CanalBox Réunion",
-  "zh": "CanalBox 留尼汪",
-  "zhHant": "CanalBox 留尼旺",
+  "names": {
+    "en": "CanalBox Réunion",
+    "zh-Hans": "CanalBox 留尼汪",
+    "zh-Hant": "CanalBox 留尼旺"
+  },
   "owner": "canal-plus",
   "category": "lifestyle",
   "type": "telecom",

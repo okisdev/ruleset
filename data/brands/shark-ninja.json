@@ -1,7 +1,7 @@
 {
-  "name": "SharkNinja",
-  "zh": "SharkNinja",
-  "zhHant": "SharkNinja",
+  "names": {
+    "en": "SharkNinja"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "吸尘器与厨房电器",

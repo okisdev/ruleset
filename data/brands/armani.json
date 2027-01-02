@@ -1,7 +1,9 @@
 {
-  "name": "Armani",
-  "zh": "阿玛尼",
-  "zhHant": "阿瑪尼",
+  "names": {
+    "en": "Armani",
+    "zh-Hans": "阿玛尼",
+    "zh-Hant": "阿瑪尼"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

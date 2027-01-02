@@ -1,7 +1,7 @@
 {
-  "name": "MGTS",
-  "zh": "MGTS",
-  "zhHant": "MGTS",
+  "names": {
+    "en": "MGTS"
+  },
   "owner": "mts-group",
   "category": "lifestyle",
   "type": "telecom",

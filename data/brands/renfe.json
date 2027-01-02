@@ -1,7 +1,9 @@
 {
-  "name": "Renfe",
-  "zh": "西班牙国铁",
-  "zhHant": "西班牙國鐵",
+  "names": {
+    "en": "Renfe",
+    "zh-Hans": "西班牙国铁",
+    "zh-Hant": "西班牙國鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "西班牙的铁路",

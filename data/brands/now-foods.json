@@ -1,7 +1,9 @@
 {
-  "name": "NOW Foods",
-  "zh": "诺奥",
-  "zhHant": "諾奧",
+  "names": {
+    "en": "NOW Foods",
+    "zh-Hans": "诺奥",
+    "zh-Hant": "諾奧"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "保健品",

@@ -1,7 +1,9 @@
 {
-  "name": "Sushiro",
-  "zh": "寿司郎",
-  "zhHant": "壽司郎",
+  "names": {
+    "en": "Sushiro",
+    "zh-Hans": "寿司郎",
+    "zh-Hant": "壽司郎"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "回转寿司",

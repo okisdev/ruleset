@@ -1,7 +1,9 @@
 {
-  "name": "Iberia",
-  "zh": "伊比利亚航空",
-  "zhHant": "伊比利亞航空",
+  "names": {
+    "en": "Iberia",
+    "zh-Hans": "伊比利亚航空",
+    "zh-Hant": "伊比利亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

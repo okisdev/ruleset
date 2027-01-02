@@ -1,7 +1,9 @@
 {
-  "name": "Far Eastern Department Stores",
-  "zh": "远东百货",
-  "zhHant": "遠東百貨",
+  "names": {
+    "en": "Far Eastern Department Stores",
+    "zh-Hans": "远东百货",
+    "zh-Hant": "遠東百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "台湾的百货",

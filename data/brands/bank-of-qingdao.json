@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Qingdao",
-  "zh": "青岛银行",
-  "zhHant": "青島銀行",
+  "names": {
+    "en": "Bank of Qingdao",
+    "zh-Hans": "青岛银行",
+    "zh-Hant": "青島銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

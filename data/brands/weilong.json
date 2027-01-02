@@ -1,7 +1,9 @@
 {
-  "name": "Weilong",
-  "zh": "卫龙",
-  "zhHant": "衞龍",
+  "names": {
+    "en": "Weilong",
+    "zh-Hans": "卫龙",
+    "zh-Hant": "衞龍"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "辣条",

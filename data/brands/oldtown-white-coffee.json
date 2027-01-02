@@ -1,7 +1,9 @@
 {
-  "name": "Oldtown White Coffee",
-  "zh": "旧街场白咖啡",
-  "zhHant": "舊街場白咖啡",
+  "names": {
+    "en": "Oldtown White Coffee",
+    "zh-Hans": "旧街场白咖啡",
+    "zh-Hant": "舊街場白咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "马来西亚的咖啡",

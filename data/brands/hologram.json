@@ -1,7 +1,7 @@
 {
-  "name": "Hologram",
-  "zh": "Hologram",
-  "zhHant": "Hologram",
+  "names": {
+    "en": "Hologram"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

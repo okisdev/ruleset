@@ -1,7 +1,7 @@
 {
-  "name": "Shetab",
-  "zh": "Shetab",
-  "zhHant": "Shetab",
+  "names": {
+    "en": "Shetab"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

@@ -1,7 +1,9 @@
 {
-  "name": "JPush",
-  "zh": "极光推送",
-  "zhHant": "極光推送",
+  "names": {
+    "en": "JPush",
+    "zh-Hans": "极光推送",
+    "zh-Hant": "極光推送"
+  },
   "category": "platform",
   "type": "software",
   "about": "推送服务",

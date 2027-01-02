@@ -1,7 +1,7 @@
 {
-  "name": "Air Haifa",
-  "zh": "Air Haifa",
-  "zhHant": "Air Haifa",
+  "names": {
+    "en": "Air Haifa"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "以色列的航空公司",

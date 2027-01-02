@@ -1,7 +1,7 @@
 {
-  "name": "Cyta",
-  "zh": "Cyta",
-  "zhHant": "Cyta",
+  "names": {
+    "en": "Cyta"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塞浦路斯的运营商",

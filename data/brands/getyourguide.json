@@ -1,7 +1,7 @@
 {
-  "name": "GetYourGuide",
-  "zh": "GetYourGuide",
-  "zhHant": "GetYourGuide",
+  "names": {
+    "en": "GetYourGuide"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "当地游玩",

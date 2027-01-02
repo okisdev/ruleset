@@ -1,7 +1,7 @@
 {
-  "name": "Indiegogo",
-  "zh": "Indiegogo",
-  "zhHant": "Indiegogo",
+  "names": {
+    "en": "Indiegogo"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "众筹",

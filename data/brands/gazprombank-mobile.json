@@ -1,7 +1,7 @@
 {
-  "name": "Gazprombank Mobile",
-  "zh": "Gazprombank Mobile",
-  "zhHant": "Gazprombank Mobile",
+  "names": {
+    "en": "Gazprombank Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "S-BUDGET MOBILE",
-  "zh": "S-BUDGET MOBILE",
-  "zhHant": "S-BUDGET MOBILE",
+  "names": {
+    "en": "S-BUDGET MOBILE"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "奥地利的虚拟运营商",

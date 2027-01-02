@@ -1,7 +1,7 @@
 {
-  "name": "MEGA EGG",
-  "zh": "MEGA EGG",
-  "zhHant": "MEGA EGG",
+  "names": {
+    "en": "MEGA EGG"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的宽带",

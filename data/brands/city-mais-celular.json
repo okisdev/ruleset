@@ -1,7 +1,7 @@
 {
-  "name": "City Mais Celular",
-  "zh": "City Mais Celular",
-  "zhHant": "City Mais Celular",
+  "names": {
+    "en": "City Mais Celular"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

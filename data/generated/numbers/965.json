@@ -1,11 +1,11 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Virgin mobile"},
-    {"name":"VIVA"},
-    {"name":"STC"},
-    {"name":"Ooredoo"},
-    {"name":"Zain"}
+    {"names":{"en":"Virgin mobile"}},
+    {"names":{"en":"VIVA"}},
+    {"names":{"en":"STC"}},
+    {"names":{"en":"Ooredoo"}},
+    {"names":{"en":"Zain"}}
   ],
   "prefixes": {
     "9654": [null,0],

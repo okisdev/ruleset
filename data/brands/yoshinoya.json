@@ -1,7 +1,9 @@
 {
-  "name": "Yoshinoya",
-  "zh": "吉野家",
-  "zhHant": "吉野家",
+  "names": {
+    "en": "Yoshinoya",
+    "zh-Hans": "吉野家",
+    "zh-Hant": "吉野家"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "牛肉饭",

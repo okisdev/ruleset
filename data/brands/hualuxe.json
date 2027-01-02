@@ -1,7 +1,9 @@
 {
-  "name": "HUALUXE",
-  "zh": "华邑酒店",
-  "zhHant": "華邑酒店",
+  "names": {
+    "en": "HUALUXE",
+    "zh-Hans": "华邑酒店",
+    "zh-Hant": "華邑酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

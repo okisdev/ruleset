@@ -1,7 +1,9 @@
 {
-  "name": "Reebok",
-  "zh": "锐步",
-  "zhHant": "鋭步",
+  "names": {
+    "en": "Reebok",
+    "zh-Hans": "锐步",
+    "zh-Hant": "鋭步"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋",

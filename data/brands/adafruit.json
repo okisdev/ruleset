@@ -1,7 +1,7 @@
 {
-  "name": "Adafruit",
-  "zh": "Adafruit",
-  "zhHant": "Adafruit",
+  "names": {
+    "en": "Adafruit"
+  },
   "category": "developer",
   "type": "electronics",
   "about": "电子模块",

@@ -1,7 +1,9 @@
 {
-  "name": "Callaway",
-  "zh": "卡拉威",
-  "zhHant": "卡拉威",
+  "names": {
+    "en": "Callaway",
+    "zh-Hans": "卡拉威",
+    "zh-Hant": "卡拉威"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "高尔夫",

@@ -1,7 +1,7 @@
 {
-  "name": "Outset Collection",
-  "zh": "Outset Collection",
-  "zhHant": "Outset Collection",
+  "names": {
+    "en": "Outset Collection"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

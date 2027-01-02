@@ -61,9 +61,9 @@ test('each chunk starts with the place it was cut in', () => {
 
 test('a place is a city by its name or by being inside it, and never the nearest large one', () => {
   const at = cityReader([
-    { id: 'kr-ansan', region: 'kr', name: 'Ansan', position: [126.84, 37.33] },
-    { id: 'hk-hong-kong', region: 'hk', name: 'Hong Kong', position: [114.1831, 22.3069] },
-    { id: 'fj-labasa', region: 'fj', name: 'Labasa', position: [179.9, -16.4] },
+    { id: 'kr-ansan', region: 'kr', names: { en: 'Ansan' }, position: [126.84, 37.33] },
+    { id: 'hk-hong-kong', region: 'hk', names: { en: 'Hong Kong' }, position: [114.1831, 22.3069] },
+    { id: 'fj-labasa', region: 'fj', names: { en: 'Labasa' }, position: [179.9, -16.4] },
   ]);
   assert.equal(at('kr', 'Anyang-si (Deokcheon-ro)', [126.936, 37.3881]), undefined);
   assert.equal(at('kr', 'Ansan (Danwon)', [126.74, 37.3]), 'kr-ansan');

@@ -1,7 +1,7 @@
 {
-  "name": "AbeBooks",
-  "zh": "AbeBooks",
-  "zhHant": "AbeBooks",
+  "names": {
+    "en": "AbeBooks"
+  },
   "owner": "amazon",
   "category": "shopping",
   "type": "books",

@@ -1,7 +1,9 @@
 {
-  "name": "Personal Argentina",
-  "zh": "Personal 阿根廷",
-  "zhHant": "Personal 阿根廷",
+  "names": {
+    "en": "Personal Argentina",
+    "zh-Hans": "Personal 阿根廷",
+    "zh-Hant": "Personal 阿根廷"
+  },
   "owner": "telecom-argentina",
   "category": "lifestyle",
   "type": "telecom",

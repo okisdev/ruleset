@@ -1,7 +1,7 @@
 {
-  "name": "Genius",
-  "zh": "Genius",
-  "zhHant": "Genius",
+  "names": {
+    "en": "Genius"
+  },
   "category": "music",
   "type": "streaming",
   "about": "歌词",

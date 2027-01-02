@@ -1,7 +1,7 @@
 {
-  "name": "Adagio",
-  "zh": "Adagio",
-  "zhHant": "Adagio",
+  "names": {
+    "en": "Adagio"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

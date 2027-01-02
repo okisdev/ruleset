@@ -1,7 +1,7 @@
 {
-  "name": "The Hoxton",
-  "zh": "The Hoxton",
-  "zhHant": "The Hoxton",
+  "names": {
+    "en": "The Hoxton"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "Linktree",
-  "zh": "Linktree",
-  "zhHant": "Linktree",
+  "names": {
+    "en": "Linktree"
+  },
   "category": "social",
   "type": "social",
   "about": "个人主页",

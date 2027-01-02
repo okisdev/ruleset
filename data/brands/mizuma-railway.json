@@ -1,7 +1,9 @@
 {
-  "name": "Mizuma Railway",
-  "zh": "水间铁道",
-  "zhHant": "水間鐵道",
+  "names": {
+    "en": "Mizuma Railway",
+    "zh-Hans": "水间铁道",
+    "zh-Hant": "水間鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

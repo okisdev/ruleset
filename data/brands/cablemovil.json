@@ -1,7 +1,7 @@
 {
-  "name": "Cablemóvil",
-  "zh": "Cablemóvil",
-  "zhHant": "Cablemóvil",
+  "names": {
+    "en": "Cablemóvil"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的虚拟运营商",

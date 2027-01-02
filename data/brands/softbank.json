@@ -1,7 +1,9 @@
 {
-  "name": "SoftBank",
-  "zh": "软银",
-  "zhHant": "軟銀",
+  "names": {
+    "en": "SoftBank",
+    "zh-Hans": "软银",
+    "zh-Hant": "軟銀"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的运营商",

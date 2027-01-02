@@ -1,7 +1,9 @@
 {
-  "name": "P.F. Chang's",
-  "zh": "华馆",
-  "zhHant": "華館",
+  "names": {
+    "en": "P.F. Chang's",
+    "zh-Hans": "华馆",
+    "zh-Hant": "華館"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美式中餐",

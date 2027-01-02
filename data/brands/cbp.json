@@ -1,7 +1,9 @@
 {
-  "name": "U.S. Customs and Border Protection",
-  "zh": "美国海关与边境保护局",
-  "zhHant": "美國海關與邊境保護局",
+  "names": {
+    "en": "U.S. Customs and Border Protection",
+    "zh-Hans": "美国海关与边境保护局",
+    "zh-Hant": "美國海關與邊境保護局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "入境与 Global Entry",

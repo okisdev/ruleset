@@ -1,8 +1,8 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Telesur"},
-    {"name":"Digicel"}
+    {"names":{"en":"Telesur"}},
+    {"names":{"en":"Digicel"}}
   ],
   "prefixes": {
     "5976": [null,0],

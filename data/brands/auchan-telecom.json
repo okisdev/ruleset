@@ -1,7 +1,7 @@
 {
-  "name": "Auchan Telecom",
-  "zh": "Auchan Telecom",
-  "zhHant": "Auchan Telecom",
+  "names": {
+    "en": "Auchan Telecom"
+  },
   "owner": "bouygues",
   "category": "lifestyle",
   "type": "telecom",

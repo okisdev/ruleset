@@ -1,7 +1,9 @@
 {
-  "name": "Hankook",
-  "zh": "韩泰轮胎",
-  "zhHant": "韓泰輪胎",
+  "names": {
+    "en": "Hankook",
+    "zh-Hans": "韩泰轮胎",
+    "zh-Hant": "韓泰輪胎"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "轮胎",

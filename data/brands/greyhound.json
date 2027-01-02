@@ -1,7 +1,9 @@
 {
-  "name": "Greyhound",
-  "zh": "灰狗巴士",
-  "zhHant": "灰狗巴士",
+  "names": {
+    "en": "Greyhound",
+    "zh-Hans": "灰狗巴士",
+    "zh-Hant": "灰狗巴士"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "美国的长途巴士",

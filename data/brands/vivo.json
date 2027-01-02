@@ -1,7 +1,7 @@
 {
-  "name": "vivo",
-  "zh": "vivo",
-  "zhHant": "vivo",
+  "names": {
+    "en": "vivo"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "手机",

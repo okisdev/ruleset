@@ -1,7 +1,9 @@
 {
-  "name": "Seiko",
-  "zh": "精工",
-  "zhHant": "精工",
+  "names": {
+    "en": "Seiko",
+    "zh-Hans": "精工",
+    "zh-Hant": "精工"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "腕表",

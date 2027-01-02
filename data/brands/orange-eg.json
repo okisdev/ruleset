@@ -1,7 +1,9 @@
 {
-  "name": "Orange Egypt",
-  "zh": "Orange 埃及",
-  "zhHant": "Orange 埃及",
+  "names": {
+    "en": "Orange Egypt",
+    "zh-Hans": "Orange 埃及",
+    "zh-Hant": "Orange 埃及"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

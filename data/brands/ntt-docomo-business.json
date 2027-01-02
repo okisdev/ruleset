@@ -1,7 +1,7 @@
 {
-  "name": "NTT DOCOMO BUSINESS",
-  "zh": "NTT DOCOMO BUSINESS",
-  "zhHant": "NTT DOCOMO BUSINESS",
+  "names": {
+    "en": "NTT DOCOMO BUSINESS"
+  },
   "owner": "ntt-docomo",
   "category": "lifestyle",
   "type": "telecom",

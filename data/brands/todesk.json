@@ -1,7 +1,7 @@
 {
-  "name": "ToDesk",
-  "zh": "ToDesk",
-  "zhHant": "ToDesk",
+  "names": {
+    "en": "ToDesk"
+  },
   "category": "productivity",
   "type": "software",
   "about": "远程控制",

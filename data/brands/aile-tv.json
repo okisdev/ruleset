@@ -1,7 +1,7 @@
 {
-  "name": "Aile TV",
-  "zh": "Aile TV",
-  "zhHant": "Aile TV",
+  "names": {
+    "en": "Aile TV"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿塞拜疆的宽带",

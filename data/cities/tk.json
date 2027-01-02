@@ -1,3 +1,3 @@
 {
-  "atafu": {"name":"Atafu","zh":"阿塔富环礁","zhHant":"阿塔富環礁","position":[-172.4977,-8.5486],"timezone":"Pacific/Fakaofo","population":520,"wikidata":"Q642787"}
+  "atafu": {"names":{"en":"Atafu","zh-Hans":"阿塔富环礁","zh-Hant":"阿塔富環礁"},"position":[-172.4977,-8.5486],"timezone":"Pacific/Fakaofo","population":520,"wikidata":"Q642787"}
 }

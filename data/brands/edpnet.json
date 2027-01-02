@@ -1,7 +1,7 @@
 {
-  "name": "edpnet",
-  "zh": "edpnet",
-  "zhHant": "edpnet",
+  "names": {
+    "en": "edpnet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "比利时的虚拟运营商",

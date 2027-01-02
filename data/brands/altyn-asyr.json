@@ -1,7 +1,7 @@
 {
-  "name": "Altyn Asyr Card",
-  "zh": "Altyn Asyr Card",
-  "zhHant": "Altyn Asyr Card",
+  "names": {
+    "en": "Altyn Asyr Card"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

@@ -1,7 +1,7 @@
 {
-  "name": "Satellite Net Com",
-  "zh": "Satellite Net Com",
-  "zhHant": "Satellite Net Com",
+  "names": {
+    "en": "Satellite Net Com"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

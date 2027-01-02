@@ -1,7 +1,9 @@
 {
-  "name": "Prince Hotels",
-  "zh": "王子酒店",
-  "zhHant": "王子酒店",
+  "names": {
+    "en": "Prince Hotels",
+    "zh-Hans": "王子酒店",
+    "zh-Hant": "王子酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "日本的酒店",

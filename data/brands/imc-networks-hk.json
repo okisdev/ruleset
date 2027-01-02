@@ -1,7 +1,7 @@
 {
-  "name": "IMC Networks",
-  "zh": "IMC Networks",
-  "zhHant": "IMC Networks",
+  "names": {
+    "en": "IMC Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

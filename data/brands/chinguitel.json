@@ -1,7 +1,7 @@
 {
-  "name": "Chinguitel",
-  "zh": "Chinguitel",
-  "zhHant": "Chinguitel",
+  "names": {
+    "en": "Chinguitel"
+  },
   "owner": "sudatel",
   "category": "lifestyle",
   "type": "telecom",

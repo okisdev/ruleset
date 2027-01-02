@@ -1,7 +1,9 @@
 {
-  "name": "Distinct Healthcare",
-  "zh": "卓正医疗",
-  "zhHant": "卓正醫療",
+  "names": {
+    "en": "Distinct Healthcare",
+    "zh-Hans": "卓正医疗",
+    "zh-Hant": "卓正醫療"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "私立诊所",

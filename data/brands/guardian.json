@@ -1,7 +1,9 @@
 {
-  "name": "Guardian Health",
-  "zh": "佳宁",
-  "zhHant": "佳寧",
+  "names": {
+    "en": "Guardian Health",
+    "zh-Hans": "佳宁",
+    "zh-Hant": "佳寧"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "新加坡的药店",

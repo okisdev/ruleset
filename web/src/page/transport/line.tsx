@@ -1,3 +1,4 @@
+import { textIn, titleOf } from 'atlas-pipeline/languages';
 import type { Line, ListedTrains, Pattern } from 'atlas-pipeline/transport/model';
 import { hoursAt, intervalsOn } from 'atlas-pipeline/transport/timetable';
 import { type ReactNode, useMemo } from 'react';
@@ -49,7 +50,7 @@ function Lines({ title, lines, notes, view, route, go }: Props & { title?: strin
 /** Where its trains are now, as far as the source tells. */
 function Trains({ view, route, go }: Props) {
   const words = useWords();
-  const { transport: l, field } = words;
+  const { transport: l, tag } = words;
   const { net, line, trains } = view;
   if (!trains.value || !line) return null;
   const { trains: list } = trains.value;
@@ -63,8 +64,12 @@ function Trains({ view, route, go }: Props) {
           <>
             <Badge color={line.color}>{number}</Badge>
             <b>
-              {at(destination)?.[field] ?? kind}
-              <em>{[kind, [place?.[field], next?.[field]].filter(Boolean).join(' → ')].filter(Boolean).join(' · ')}</em>
+              {titleOf(at(destination), tag) ?? kind}
+              <em>
+                {[kind, [titleOf(place, tag), titleOf(next, tag)].filter(Boolean).join(' → ')]
+                  .filter(Boolean)
+                  .join(' · ')}
+              </em>
             </b>
             {delay >= 60 && <small>{l.delayed(Math.round(delay / 60))}</small>}
           </>
@@ -140,11 +145,11 @@ const shownPattern = ({ net, pattern }: OpenView, line: Line) => pattern ?? bran
 
 /** Which way the line goes, and where it does not stop. */
 function Direction({ view, route, go, line, children }: Props & { line: Line; children?: ReactNode }) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const { net } = view;
   const pattern = shownPattern(view, line);
   const choices = net.patternsOf(line.id);
-  const title = (id: string) => net.place(id)?.[field] ?? id;
+  const title = (id: string) => titleOf(net.place(id), tag) ?? id;
   return (
     <div className="tools">
       {choices.length > 1 && (
@@ -155,7 +160,7 @@ function Direction({ view, route, go, line, children }: Props & { line: Line; ch
         >
           {choices.map((choice) => (
             <option key={choice.id} value={choice.id}>
-              {choice[field] && choice[field] !== line[field] && `${choice[field]} · `}
+              {choice.names && textIn(choice.names, tag) !== titleOf(line, tag) && `${textIn(choice.names, tag)} · `}
               {title(choice.calls[0])} {choice.both ? '↔' : '→'} {title(choice.calls.at(-1)!)} ({choice.calls.length})
             </option>
           ))}
@@ -169,7 +174,7 @@ function Direction({ view, route, go, line, children }: Props & { line: Line; ch
 /** The stops in their order with the first and the last departure, and the trains between them. */
 function Stops(props: Props & { line: Line; pattern: Pattern }) {
   const words = useWords();
-  const { transport: l, field } = words;
+  const { transport: l, tag } = words;
   const { view, route, go, line, pattern } = props;
   const { net, trains } = view;
   const { timed, asked, rows, bands } = useHours(view, pattern);
@@ -194,7 +199,7 @@ function Stops(props: Props & { line: Line; pattern: Pattern }) {
     posted && `${l.posted} ${posted}`,
     gaps.length && l.interval(Math.min(...gaps) / 60, Math.max(...gaps) / 60),
     pattern.partial && words.guide.partial,
-    pattern.bound && `${l.runsThrough} ${net.place(pattern.bound)?.[field] ?? pattern.bound}`,
+    pattern.bound && `${l.runsThrough} ${titleOf(net.place(pattern.bound), tag) ?? pattern.bound}`,
   ].filter(Boolean);
   return (
     <>
@@ -233,11 +238,11 @@ function Stops(props: Props & { line: Line; pattern: Pattern }) {
 
 /** How often it runs through the day, and the numbers of its trains. */
 function Frequency(props: Props & { line: Line; pattern: Pattern }) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const { view, pattern } = props;
   const { net } = view;
   const { asked, bands } = useHours(view, pattern);
-  const title = (id: string) => net.place(id)?.[field] ?? id;
+  const title = (id: string) => titleOf(net.place(id), tag) ?? id;
   return (
     <>
       <Direction {...props} />
@@ -339,7 +344,7 @@ export function LinePage(props: Props & { line: Line; open: string }) {
             const operator = net.operators.get(id);
             return operator ? (
               <Go key={id} go={go} to={within(route, { operator: id })}>
-                {operator[words.field]}
+                {titleOf(operator, words.tag)}
               </Go>
             ) : (
               []

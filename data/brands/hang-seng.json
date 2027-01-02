@@ -1,7 +1,9 @@
 {
-  "name": "Hang Seng Bank",
-  "zh": "恒生银行",
-  "zhHant": "恒生銀行",
+  "names": {
+    "en": "Hang Seng Bank",
+    "zh-Hans": "恒生银行",
+    "zh-Hant": "恒生銀行"
+  },
   "owner": "hsbc",
   "category": "finance",
   "type": "bank",

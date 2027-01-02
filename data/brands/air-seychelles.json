@@ -1,7 +1,9 @@
 {
-  "name": "Air Seychelles",
-  "zh": "塞舌尔航空",
-  "zhHant": "塞舌爾航空",
+  "names": {
+    "en": "Air Seychelles",
+    "zh-Hans": "塞舌尔航空",
+    "zh-Hant": "塞舌爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "塞舌尔的航空公司",

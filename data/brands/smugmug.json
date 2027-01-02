@@ -1,7 +1,7 @@
 {
-  "name": "SmugMug",
-  "zh": "SmugMug",
-  "zhHant": "SmugMug",
+  "names": {
+    "en": "SmugMug"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "照片托管",

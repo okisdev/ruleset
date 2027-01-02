@@ -1,7 +1,7 @@
 {
-  "name": "Pel-Air",
-  "zh": "Pel-Air",
-  "zhHant": "Pel-Air",
+  "names": {
+    "en": "Pel-Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "澳大利亚的航空公司",

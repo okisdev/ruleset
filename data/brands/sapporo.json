@@ -1,7 +1,9 @@
 {
-  "name": "Sapporo Beer",
-  "zh": "札幌啤酒",
-  "zhHant": "札幌啤酒",
+  "names": {
+    "en": "Sapporo Beer",
+    "zh-Hans": "札幌啤酒",
+    "zh-Hant": "札幌啤酒"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "啤酒",

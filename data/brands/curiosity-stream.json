@@ -1,7 +1,7 @@
 {
-  "name": "CuriosityStream",
-  "zh": "CuriosityStream",
-  "zhHant": "CuriosityStream",
+  "names": {
+    "en": "CuriosityStream"
+  },
   "category": "video",
   "type": "streaming",
   "about": "纪录片",

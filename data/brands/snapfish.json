@@ -1,7 +1,7 @@
 {
-  "name": "Snapfish",
-  "zh": "Snapfish",
-  "zhHant": "Snapfish",
+  "names": {
+    "en": "Snapfish"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "照片冲印",

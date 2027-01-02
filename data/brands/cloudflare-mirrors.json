@@ -1,7 +1,9 @@
 {
-  "name": "Cloudflare Mirrors",
-  "zh": "Cloudflare 镜像",
-  "zhHant": "Cloudflare 鏡像",
+  "names": {
+    "en": "Cloudflare Mirrors",
+    "zh-Hans": "Cloudflare 镜像",
+    "zh-Hant": "Cloudflare 鏡像"
+  },
   "category": "cloud",
   "type": "software",
   "about": "软件源",

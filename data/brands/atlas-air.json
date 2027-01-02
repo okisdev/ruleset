@@ -1,7 +1,9 @@
 {
-  "name": "Atlas Air",
-  "zh": "亚特拉斯航空",
-  "zhHant": "亞特拉斯航空",
+  "names": {
+    "en": "Atlas Air",
+    "zh-Hans": "亚特拉斯航空",
+    "zh-Hant": "亞特拉斯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

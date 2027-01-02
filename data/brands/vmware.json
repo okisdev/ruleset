@@ -1,7 +1,9 @@
 {
-  "name": "VMware",
-  "zh": "威睿",
-  "zhHant": "威睿",
+  "names": {
+    "en": "VMware",
+    "zh-Hans": "威睿",
+    "zh-Hant": "威睿"
+  },
   "category": "productivity",
   "type": "software",
   "about": "虚拟机",

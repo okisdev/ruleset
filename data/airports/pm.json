@@ -1,4 +1,4 @@
 {
-  "miquelon-airport": {"iata":"MQC","icao":"LFVM","type":"small","name":"Miquelon Airport","zh":"密克隆-朗格拉德机场","zhHant":"密克隆-朗格拉德機場","city":"pm-miquelon","timezone":"America/Miquelon","position":[-56.3803,47.0955]},
-  "saint-pierre-pointe-blanche-airport": {"iata":"FSP","icao":"LFVP","type":"medium","name":"Saint-Pierre Pointe-Blanche Airport","zh":"圣皮埃尔机场","zhHant":"聖皮埃爾機場","city":"pm-saint-pierre","timezone":"America/Miquelon","position":[-56.175,46.7627]}
+  "miquelon-airport": {"iata":"MQC","icao":"LFVM","type":"small","names":{"en":"Miquelon Airport","zh-Hans":"密克隆-朗格拉德机场","zh-Hant":"密克隆-朗格拉德機場"},"city":"pm-miquelon","timezone":"America/Miquelon","position":[-56.3803,47.0955]},
+  "saint-pierre-pointe-blanche-airport": {"iata":"FSP","icao":"LFVP","type":"medium","names":{"en":"Saint-Pierre Pointe-Blanche Airport","zh-Hans":"圣皮埃尔机场","zh-Hant":"聖皮埃爾機場"},"city":"pm-saint-pierre","timezone":"America/Miquelon","position":[-56.175,46.7627]}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "KRAFTON",
-  "zh": "KRAFTON",
-  "zhHant": "KRAFTON",
+  "names": {
+    "en": "KRAFTON"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "绝地求生",

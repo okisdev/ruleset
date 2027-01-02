@@ -1,7 +1,9 @@
 {
-  "name": "PETKIT",
-  "zh": "小佩",
-  "zhHant": "小佩",
+  "names": {
+    "en": "PETKIT",
+    "zh-Hans": "小佩",
+    "zh-Hant": "小佩"
+  },
   "category": "lifestyle",
   "type": "pet",
   "about": "智能宠物用品",

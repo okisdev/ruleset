@@ -1,7 +1,7 @@
 {
-  "name": "Barry's",
-  "zh": "Barry's",
-  "zhHant": "Barry's",
+  "names": {
+    "en": "Barry's"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "团课",

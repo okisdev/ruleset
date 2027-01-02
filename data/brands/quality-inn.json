@@ -1,7 +1,9 @@
 {
-  "name": "Quality Inn",
-  "zh": "品质酒店",
-  "zhHant": "品質酒店",
+  "names": {
+    "en": "Quality Inn",
+    "zh-Hans": "品质酒店",
+    "zh-Hant": "品質酒店"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

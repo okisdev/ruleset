@@ -1,7 +1,9 @@
 {
-  "name": "Zwilling",
-  "zh": "双立人",
-  "zhHant": "雙立人",
+  "names": {
+    "en": "Zwilling",
+    "zh-Hans": "双立人",
+    "zh-Hant": "雙立人"
+  },
   "category": "shopping",
   "type": "household",
   "about": "刀具",

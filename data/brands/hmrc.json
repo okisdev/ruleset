@@ -1,7 +1,9 @@
 {
-  "name": "HMRC",
-  "zh": "英国税务海关总署",
-  "zhHant": "英國税務海關總署",
+  "names": {
+    "en": "HMRC",
+    "zh-Hans": "英国税务海关总署",
+    "zh-Hant": "英國税務海關總署"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "英国的税务",

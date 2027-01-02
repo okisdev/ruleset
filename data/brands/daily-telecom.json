@@ -1,7 +1,7 @@
 {
-  "name": "Daily Telecom Mobile",
-  "zh": "Daily Telecom Mobile",
-  "zhHant": "Daily Telecom Mobile",
+  "names": {
+    "en": "Daily Telecom Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "NEP Telephone",
-  "zh": "NEP Telephone",
-  "zhHant": "NEP Telephone",
+  "names": {
+    "en": "NEP Telephone"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

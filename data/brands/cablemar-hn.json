@@ -1,7 +1,7 @@
 {
-  "name": "Cablemar",
-  "zh": "Cablemar",
-  "zhHant": "Cablemar",
+  "names": {
+    "en": "Cablemar"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

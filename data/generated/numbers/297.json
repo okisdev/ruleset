@@ -1,9 +1,9 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Digicel"},
-    {"name":"SETAR"},
-    {"name":"MIO Wireless"}
+    {"names":{"en":"Digicel"}},
+    {"names":{"en":"SETAR"}},
+    {"names":{"en":"MIO Wireless"}}
   ],
   "prefixes": {
     "29729": [null,0],

@@ -1,7 +1,7 @@
 {
-  "name": "Woot",
-  "zh": "Woot",
-  "zhHant": "Woot",
+  "names": {
+    "en": "Woot"
+  },
   "owner": "amazon",
   "category": "shopping",
   "type": "online-shopping",

@@ -1,7 +1,7 @@
 {
-  "name": "Hipcamp",
-  "zh": "Hipcamp",
-  "zhHant": "Hipcamp",
+  "names": {
+    "en": "Hipcamp"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "露营地预订",

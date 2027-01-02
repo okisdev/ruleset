@@ -1,7 +1,7 @@
 {
-  "name": "Tru by Hilton",
-  "zh": "Tru by Hilton",
-  "zhHant": "Tru by Hilton",
+  "names": {
+    "en": "Tru by Hilton"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

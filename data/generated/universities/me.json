@@ -1,5 +1,5 @@
 {
-  "00pz8ca62": {"name":"University of Donja Gorica","local":"Универзитет Доња Горица","aliases":["UDG"],"place":"Podgorica","position":[19.2636,42.4411],"near":true,"domains":["udg.edu.me"],"url":"https://www.udg.edu.me/","established":2007,"links":0},
-  "02drrjp49": {"name":"University of Montenegro","zh":"蒙特内哥罗大学","zhHant":"蒙特內哥羅大學","local":"Универзитет Црне Горе","aliases":["Univerzitet Crne Gore"],"place":"Podgorica","position":[19.2431,42.4431],"domains":["ucg.ac.me"],"url":"https://www.ucg.ac.me","established":1974,"links":30},
-  "03tsjvt68": {"name":"Mediterranean University","zh":"地中海大学","zhHant":"地中海大學","local":"Univerzitet Mediteran","place":"Podgorica","position":[19.2617,42.4483],"domains":["unimediteran.net"],"url":"https://unimediteran.net","established":2006,"links":10}
+  "00pz8ca62": {"names":{"en":"University of Donja Gorica","sr":"Универзитет Доња Горица"},"aliases":["UDG"],"place":"Podgorica","position":[19.2636,42.4411],"near":true,"domains":["udg.edu.me"],"url":"https://www.udg.edu.me/","established":2007,"links":0},
+  "02drrjp49": {"names":{"en":"University of Montenegro","zh-Hans":"蒙特内哥罗大学","zh-Hant":"蒙特內哥羅大學","sr":"Универзитет Црне Горе"},"aliases":["Univerzitet Crne Gore"],"place":"Podgorica","position":[19.2431,42.4431],"domains":["ucg.ac.me"],"url":"https://www.ucg.ac.me","established":1974,"links":30},
+  "03tsjvt68": {"names":{"en":"Mediterranean University","zh-Hans":"地中海大学","zh-Hant":"地中海大學","sr":"Univerzitet Mediteran"},"place":"Podgorica","position":[19.2617,42.4483],"domains":["unimediteran.net"],"url":"https://unimediteran.net","established":2006,"links":10}
 }

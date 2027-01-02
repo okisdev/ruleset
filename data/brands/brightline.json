@@ -1,7 +1,7 @@
 {
-  "name": "Brightline",
-  "zh": "Brightline",
-  "zhHant": "Brightline",
+  "names": {
+    "en": "Brightline"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "佛罗里达的火车",

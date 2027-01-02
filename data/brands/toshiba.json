@@ -1,7 +1,9 @@
 {
-  "name": "Toshiba",
-  "zh": "东芝",
-  "zhHant": "東芝",
+  "names": {
+    "en": "Toshiba",
+    "zh-Hans": "东芝",
+    "zh-Hant": "東芝"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家电",

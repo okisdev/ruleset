@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Qatar",
-  "zh": "Vodafone 卡塔尔",
-  "zhHant": "Vodafone 卡塔爾",
+  "names": {
+    "en": "Vodafone Qatar",
+    "zh-Hans": "Vodafone 卡塔尔",
+    "zh-Hant": "Vodafone 卡塔爾"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "卡塔尔的运营商",

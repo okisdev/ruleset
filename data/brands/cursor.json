@@ -1,7 +1,7 @@
 {
-  "name": "Cursor",
-  "zh": "Cursor",
-  "zhHant": "Cursor",
+  "names": {
+    "en": "Cursor"
+  },
   "owner": "anysphere",
   "category": "ai",
   "type": "software",

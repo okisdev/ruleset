@@ -1,7 +1,9 @@
 {
-  "name": "Fukushima Transportation",
-  "zh": "福岛交通",
-  "zhHant": "福島交通",
+  "names": {
+    "en": "Fukushima Transportation",
+    "zh-Hans": "福岛交通",
+    "zh-Hant": "福島交通"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

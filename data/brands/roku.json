@@ -1,7 +1,7 @@
 {
-  "name": "Roku",
-  "zh": "Roku",
-  "zhHant": "Roku",
+  "names": {
+    "en": "Roku"
+  },
   "category": "video",
   "type": "streaming",
   "about": "电视盒与频道",

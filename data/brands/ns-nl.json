@@ -1,7 +1,9 @@
 {
-  "name": "NS",
-  "zh": "荷兰铁路",
-  "zhHant": "荷蘭鐵路",
+  "names": {
+    "en": "NS",
+    "zh-Hans": "荷兰铁路",
+    "zh-Hant": "荷蘭鐵路"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "荷兰的铁路",

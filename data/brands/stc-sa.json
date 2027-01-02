@@ -1,7 +1,9 @@
 {
-  "name": "stc Saudi Arabia",
-  "zh": "沙特电信",
-  "zhHant": "沙烏地電信",
+  "names": {
+    "en": "stc Saudi Arabia",
+    "zh-Hans": "沙特电信",
+    "zh-Hant": "沙烏地電信"
+  },
   "owner": "stc-group",
   "category": "lifestyle",
   "type": "telecom",

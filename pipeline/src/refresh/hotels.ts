@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync } from 'node:f
 import { join } from 'node:path';
 import { download } from '../download.ts';
 import type { Hotel } from '../formats.ts';
+import { namesOf } from '../spelling.ts';
 import { data } from '../paths.ts';
 import type { Hotels } from '../subjects/hotels.ts';
 import { type Feature, fileOf, type Properties, recentRuns, regionOf, round } from './crawl.ts';
@@ -469,7 +470,7 @@ export function hotelsOf(
     placed = {},
   }: Omit<Group, 'spider' | 'least'>,
 ) {
-  const found = new Map<string, { brand: string; hotel: Hotel }>();
+  const found = new Map<string, { brand: string; hotel: Omit<Hotel, 'names'> & { name: string } }>();
   const unknown = new Set<string>();
   const unread: string[] = [];
   for (const { properties, geometry } of features) {
@@ -518,8 +519,10 @@ export function hotelsOf(
   for (const { hotel } of [...names.values()].filter(({ length }) => length > 1).flat())
     if (!hotel.name.includes(hotel.city.split(',')[0])) hotel.name += ` ${hotel.city}`;
   const hotels: Hotels = new Map();
-  for (const { brand, hotel } of [...found.values()].sort((a, b) => a.hotel.id.localeCompare(b.hotel.id, 'en')))
-    hotels.set(brand, [...(hotels.get(brand) ?? []), hotel]);
+  for (const { brand, hotel } of [...found.values()].sort((a, b) => a.hotel.id.localeCompare(b.hotel.id, 'en'))) {
+    const { id, region, name, ...rest } = hotel;
+    hotels.set(brand, [...(hotels.get(brand) ?? []), { id, region, names: namesOf({ name }, region), ...rest }]);
+  }
   return { hotels, unknown: [...unknown], unread };
 }
 

@@ -1,7 +1,9 @@
 {
-  "name": "Arawana",
-  "zh": "金龙鱼",
-  "zhHant": "金龍魚",
+  "names": {
+    "en": "Arawana",
+    "zh-Hans": "金龙鱼",
+    "zh-Hant": "金龍魚"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "粮油",

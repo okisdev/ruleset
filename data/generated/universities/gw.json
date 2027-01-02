@@ -1,4 +1,4 @@
 {
-  "03aam4v69": {"name":"Universidade Colinas de Boé","aliases":["UCB"],"place":"Bissau","position":[-15.6407,11.8815],"established":2003,"links":8},
-  "0496dtf02": {"name":"Universidade Lusófona da Guiné","place":"Bissau","position":[-15.5977,11.8636],"near":true,"domains":["ulusofona.gw"],"url":"https://ulusofona.gw","links":0}
+  "03aam4v69": {"names":{"en":"Universidade Colinas de Boé"},"aliases":["UCB"],"place":"Bissau","position":[-15.6407,11.8815],"established":2003,"links":8},
+  "0496dtf02": {"names":{"en":"Universidade Lusófona da Guiné"},"place":"Bissau","position":[-15.5977,11.8636],"near":true,"domains":["ulusofona.gw"],"url":"https://ulusofona.gw","links":0}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "BAIT",
-  "zh": "BAIT",
-  "zhHant": "BAIT",
+  "names": {
+    "en": "BAIT"
+  },
   "owner": "walmart",
   "category": "lifestyle",
   "type": "telecom",

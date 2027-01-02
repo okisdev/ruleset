@@ -1,7 +1,9 @@
 {
-  "name": "Bybo Dental",
-  "zh": "拜博口腔",
-  "zhHant": "拜博口腔",
+  "names": {
+    "en": "Bybo Dental",
+    "zh-Hans": "拜博口腔",
+    "zh-Hant": "拜博口腔"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "牙科连锁",

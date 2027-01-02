@@ -1,7 +1,9 @@
 {
-  "name": "Aeroméxico",
-  "zh": "墨西哥航空",
-  "zhHant": "墨西哥航空",
+  "names": {
+    "en": "Aeroméxico",
+    "zh-Hans": "墨西哥航空",
+    "zh-Hant": "墨西哥航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

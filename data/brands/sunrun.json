@@ -1,7 +1,7 @@
 {
-  "name": "Sunrun",
-  "zh": "Sunrun",
-  "zhHant": "Sunrun",
+  "names": {
+    "en": "Sunrun"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "家用太阳能",

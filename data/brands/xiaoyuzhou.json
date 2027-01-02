@@ -1,7 +1,9 @@
 {
-  "name": "Xiaoyuzhou",
-  "zh": "小宇宙",
-  "zhHant": "小宇宙",
+  "names": {
+    "en": "Xiaoyuzhou",
+    "zh-Hans": "小宇宙",
+    "zh-Hant": "小宇宙"
+  },
   "category": "music",
   "type": "streaming",
   "about": "播客",

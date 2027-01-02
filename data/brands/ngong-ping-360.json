@@ -1,7 +1,9 @@
 {
-  "name": "Ngong Ping 360",
-  "zh": "昂坪 360",
-  "zhHant": "昂坪 360",
+  "names": {
+    "en": "Ngong Ping 360",
+    "zh-Hans": "昂坪 360",
+    "zh-Hant": "昂坪 360"
+  },
   "owner": "mtr-group",
   "category": "lifestyle",
   "type": "attraction",

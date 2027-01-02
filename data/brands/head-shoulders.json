@@ -1,7 +1,9 @@
 {
-  "name": "Head & Shoulders",
-  "zh": "海飞丝",
-  "zhHant": "海飛絲",
+  "names": {
+    "en": "Head & Shoulders",
+    "zh-Hans": "海飞丝",
+    "zh-Hant": "海飛絲"
+  },
   "owner": "procter-gamble",
   "category": "shopping",
   "type": "health-beauty",

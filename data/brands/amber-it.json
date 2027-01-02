@@ -1,7 +1,7 @@
 {
-  "name": "Amber IT",
-  "zh": "Amber IT",
-  "zhHant": "Amber IT",
+  "names": {
+    "en": "Amber IT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Flip Australia",
-  "zh": "Flip 澳大利亚",
-  "zhHant": "Flip 澳洲",
+  "names": {
+    "en": "Flip Australia",
+    "zh-Hans": "Flip 澳大利亚",
+    "zh-Hant": "Flip 澳洲"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

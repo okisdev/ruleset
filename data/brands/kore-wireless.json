@@ -1,7 +1,7 @@
 {
-  "name": "KORE Wireless",
-  "zh": "KORE Wireless",
-  "zhHant": "KORE Wireless",
+  "names": {
+    "en": "KORE Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

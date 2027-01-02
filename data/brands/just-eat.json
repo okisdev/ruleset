@@ -1,7 +1,7 @@
 {
-  "name": "Just Eat",
-  "zh": "Just Eat",
-  "zhHant": "Just Eat",
+  "names": {
+    "en": "Just Eat"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "欧洲的外卖",

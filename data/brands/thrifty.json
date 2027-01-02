@@ -1,7 +1,7 @@
 {
-  "name": "Thrifty",
-  "zh": "Thrifty",
-  "zhHant": "Thrifty",
+  "names": {
+    "en": "Thrifty"
+  },
   "owner": "hertz-global",
   "category": "lifestyle",
   "type": "car-rental",

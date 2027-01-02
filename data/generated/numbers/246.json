@@ -1,7 +1,7 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Sure Ltd"}
+    {"names":{"en":"Sure Ltd"}}
   ],
   "prefixes": {
     "24638": [null,0]

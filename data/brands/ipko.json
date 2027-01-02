@@ -1,7 +1,7 @@
 {
-  "name": "IPKO",
-  "zh": "IPKO",
-  "zhHant": "IPKO",
+  "names": {
+    "en": "IPKO"
+  },
   "owner": "telekom-slovenije",
   "category": "lifestyle",
   "type": "telecom",

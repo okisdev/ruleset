@@ -1,7 +1,9 @@
 {
-  "name": "Zuzuche",
-  "zh": "租租车",
-  "zhHant": "租租車",
+  "names": {
+    "en": "Zuzuche",
+    "zh-Hans": "租租车",
+    "zh-Hant": "租租車"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "境外租车",

@@ -1,7 +1,7 @@
 {
-  "name": "Naked Mobile",
-  "zh": "Naked Mobile",
-  "zhHant": "Naked Mobile",
+  "names": {
+    "en": "Naked Mobile"
+  },
   "owner": "smith-bagley",
   "category": "lifestyle",
   "type": "telecom",

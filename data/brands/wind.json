@@ -1,7 +1,9 @@
 {
-  "name": "Wind",
-  "zh": "万得",
-  "zhHant": "萬得",
+  "names": {
+    "en": "Wind",
+    "zh-Hans": "万得",
+    "zh-Hant": "萬得"
+  },
   "category": "finance",
   "type": "broker",
   "about": "金融终端",

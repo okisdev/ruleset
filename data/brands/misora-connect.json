@@ -1,7 +1,7 @@
 {
-  "name": "Misora Connect",
-  "zh": "Misora Connect",
-  "zhHant": "Misora Connect",
+  "names": {
+    "en": "Misora Connect"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

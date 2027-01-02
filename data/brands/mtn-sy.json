@@ -1,7 +1,9 @@
 {
-  "name": "MTN Syria",
-  "zh": "MTN 叙利亚",
-  "zhHant": "MTN 敘利亞",
+  "names": {
+    "en": "MTN Syria",
+    "zh-Hans": "MTN 叙利亚",
+    "zh-Hant": "MTN 敘利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "叙利亚的运营商",

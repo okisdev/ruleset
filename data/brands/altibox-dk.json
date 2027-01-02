@@ -1,7 +1,9 @@
 {
-  "name": "Altibox Denmark",
-  "zh": "Altibox 丹麦",
-  "zhHant": "Altibox 丹麥",
+  "names": {
+    "en": "Altibox Denmark",
+    "zh-Hans": "Altibox 丹麦",
+    "zh-Hant": "Altibox 丹麥"
+  },
   "owner": "lyse",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "ipify",
-  "zh": "ipify",
-  "zhHant": "ipify",
+  "names": {
+    "en": "ipify"
+  },
   "category": "developer",
   "type": "software",
   "about": "开发工具",

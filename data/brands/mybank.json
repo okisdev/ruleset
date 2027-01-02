@@ -1,7 +1,9 @@
 {
-  "name": "MYbank",
-  "zh": "网商银行",
-  "zhHant": "網商銀行",
+  "names": {
+    "en": "MYbank",
+    "zh-Hans": "网商银行",
+    "zh-Hant": "網商銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

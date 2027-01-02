@@ -1,7 +1,9 @@
 {
-  "name": "More Mobile",
-  "zh": "现代移动",
-  "zhHant": "現代移動",
+  "names": {
+    "en": "More Mobile",
+    "zh-Hans": "现代移动",
+    "zh-Hant": "現代移動"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

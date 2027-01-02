@@ -1,7 +1,7 @@
 {
-  "name": "Teknosacell",
-  "zh": "Teknosacell",
-  "zhHant": "Teknosacell",
+  "names": {
+    "en": "Teknosacell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的虚拟运营商",

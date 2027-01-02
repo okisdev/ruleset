@@ -1,7 +1,7 @@
 {
-  "name": "Westman Communications Group",
-  "zh": "Westman Communications Group",
-  "zhHant": "Westman Communications Group",
+  "names": {
+    "en": "Westman Communications Group"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

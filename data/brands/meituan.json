@@ -1,7 +1,9 @@
 {
-  "name": "Meituan",
-  "zh": "美团",
-  "zhHant": "美團",
+  "names": {
+    "en": "Meituan",
+    "zh-Hans": "美团",
+    "zh-Hant": "美團"
+  },
   "owner": "meituan",
   "category": "lifestyle",
   "type": "food-delivery",

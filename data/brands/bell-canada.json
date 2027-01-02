@@ -1,7 +1,9 @@
 {
-  "name": "Bell Canada",
-  "zh": "加拿大贝尔",
-  "zhHant": "加拿大貝爾",
+  "names": {
+    "en": "Bell Canada",
+    "zh-Hans": "加拿大贝尔",
+    "zh-Hant": "加拿大貝爾"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的运营商",

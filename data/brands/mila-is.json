@@ -1,7 +1,7 @@
 {
-  "name": "Míla",
-  "zh": "Míla",
-  "zhHant": "Míla",
+  "names": {
+    "en": "Míla"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "冰岛的宽带",

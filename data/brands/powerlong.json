@@ -1,7 +1,9 @@
 {
-  "name": "Powerlong",
-  "zh": "宝龙广场",
-  "zhHant": "寶龍廣場",
+  "names": {
+    "en": "Powerlong",
+    "zh-Hans": "宝龙广场",
+    "zh-Hant": "寶龍廣場"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "商场",

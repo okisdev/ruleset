@@ -1,7 +1,9 @@
 {
-  "name": "China Mobile International",
-  "zh": "中国移动国际",
-  "zhHant": "中國移動國際",
+  "names": {
+    "en": "China Mobile International",
+    "zh-Hans": "中国移动国际",
+    "zh-Hant": "中國移動國際"
+  },
   "owner": "china-mobile",
   "category": "lifestyle",
   "type": "telecom",

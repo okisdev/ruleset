@@ -1,11 +1,11 @@
 {
-  "00cbm0437": {"name":"Bridge University","aliases":["Christian Worship Center","TBU"],"place":"Juba","position":[31.6,4.835],"domains":["bridgeuniversity.net"],"url":"https://bridgeuniversity.net","established":2009,"links":4},
-  "017fqwn34": {"name":"Upper Nile University","zh":"上尼罗大学","zhHant":"上尼羅大學","aliases":["UNU"],"place":"Malakal","position":[31.6583,9.55],"domains":["unu.ac.ss"],"url":"https://www.unu.ac.ss/","established":1991,"links":10},
-  "018r78t52": {"name":"Rumbek University","place":"Rumbek","position":[29.6774,6.8062],"near":true,"links":0},
-  "021bqge38": {"name":"St. Mary's University in Juba","place":"Juba","position":[31.6067,4.8459],"links":5},
-  "029e8g588": {"name":"Akobo Heritage and Memorial University","aliases":["AHMU"],"place":"Akobo","position":[32.9859,7.777],"links":2},
-  "02f1kft51": {"name":"University of Juba","zh":"朱巴大学","zhHant":"朱巴大學","aliases":["Juba National University"],"place":"Juba","position":[31.5899,4.841],"domains":["uoj.edu.ss"],"url":"https://uoj.edu.ss","established":1977,"links":31},
-  "02y1frf83": {"name":"John Garang Memorial University of Science and Technology","aliases":["JGU"],"place":"Juba","position":[31.5825,4.8517],"near":true,"domains":["jgmu.ac.ss"],"url":"https://www.jgmu.ac.ss/","established":2006,"links":5},
-  "02zrvx577": {"name":"University of Bahr El-Ghazal","aliases":["UBG"],"place":"Wau","position":[27.9914,7.7345],"established":1991,"links":5},
-  "0552kp582": {"name":"Catholic University of South Sudan","aliases":["CUofSS"],"place":"Juba","position":[31.5825,4.8517],"near":true,"domains":["cuofss.org"],"url":"https://www.cuofss.org/","established":2008,"links":8}
+  "00cbm0437": {"names":{"en":"Bridge University"},"aliases":["Christian Worship Center","TBU"],"place":"Juba","position":[31.6,4.835],"domains":["bridgeuniversity.net"],"url":"https://bridgeuniversity.net","established":2009,"links":4},
+  "017fqwn34": {"names":{"en":"Upper Nile University","zh-Hans":"上尼罗大学","zh-Hant":"上尼羅大學"},"aliases":["UNU"],"place":"Malakal","position":[31.6583,9.55],"domains":["unu.ac.ss"],"url":"https://www.unu.ac.ss/","established":1991,"links":10},
+  "018r78t52": {"names":{"en":"Rumbek University"},"place":"Rumbek","position":[29.6774,6.8062],"near":true,"links":0},
+  "021bqge38": {"names":{"en":"St. Mary's University in Juba"},"place":"Juba","position":[31.6067,4.8459],"links":5},
+  "029e8g588": {"names":{"en":"Akobo Heritage and Memorial University"},"aliases":["AHMU"],"place":"Akobo","position":[32.9859,7.777],"links":2},
+  "02f1kft51": {"names":{"en":"University of Juba","zh-Hans":"朱巴大学","zh-Hant":"朱巴大學"},"aliases":["Juba National University"],"place":"Juba","position":[31.5899,4.841],"domains":["uoj.edu.ss"],"url":"https://uoj.edu.ss","established":1977,"links":31},
+  "02y1frf83": {"names":{"en":"John Garang Memorial University of Science and Technology"},"aliases":["JGU"],"place":"Juba","position":[31.5825,4.8517],"near":true,"domains":["jgmu.ac.ss"],"url":"https://www.jgmu.ac.ss/","established":2006,"links":5},
+  "02zrvx577": {"names":{"en":"University of Bahr El-Ghazal"},"aliases":["UBG"],"place":"Wau","position":[27.9914,7.7345],"established":1991,"links":5},
+  "0552kp582": {"names":{"en":"Catholic University of South Sudan"},"aliases":["CUofSS"],"place":"Juba","position":[31.5825,4.8517],"near":true,"domains":["cuofss.org"],"url":"https://www.cuofss.org/","established":2008,"links":8}
 }

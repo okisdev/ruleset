@@ -1,7 +1,9 @@
 {
-  "name": "Philips",
-  "zh": "飞利浦",
-  "zhHant": "飛利浦",
+  "names": {
+    "en": "Philips",
+    "zh-Hans": "飞利浦",
+    "zh-Hant": "飛利浦"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "小家电与照明",

@@ -1,7 +1,9 @@
 {
-  "name": "Daikin",
-  "zh": "大金空调",
-  "zhHant": "大金空調",
+  "names": {
+    "en": "Daikin",
+    "zh-Hans": "大金空调",
+    "zh-Hant": "大金空調"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "空调",

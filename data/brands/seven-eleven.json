@@ -1,7 +1,7 @@
 {
-  "name": "7-Eleven",
-  "zh": "7-Eleven",
-  "zhHant": "7-Eleven",
+  "names": {
+    "en": "7-Eleven"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "连锁便利店",

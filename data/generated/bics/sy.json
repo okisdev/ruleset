@@ -1,4 +1,4 @@
 {
-  "BSOMSYDA": {"name":"بنك سورية والمهجر ش م م ع","lei":"549300OMC8R4W0GLBW81"},
-  "QNBASYDA": {"name":"QATAR NATIONAL BANK (Q.P.S.C.)","lei":"549300FFSRVBS0SQXY75"}
+  "BSOMSYDA": {"names":{"ar":"بنك سورية والمهجر ش م م ع"},"lei":"549300OMC8R4W0GLBW81"},
+  "QNBASYDA": {"names":{"en":"QATAR NATIONAL BANK (Q.P.S.C.)"},"lei":"549300FFSRVBS0SQXY75"}
 }

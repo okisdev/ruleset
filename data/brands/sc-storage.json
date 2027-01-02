@@ -1,7 +1,9 @@
 {
-  "name": "SC Storage",
-  "zh": "时昌迷你仓",
-  "zhHant": "時昌迷你倉",
+  "names": {
+    "en": "SC Storage",
+    "zh-Hans": "时昌迷你仓",
+    "zh-Hant": "時昌迷你倉"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "香港的迷你仓",

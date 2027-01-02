@@ -1,7 +1,7 @@
 {
-  "name": "Twitch",
-  "zh": "Twitch",
-  "zhHant": "Twitch",
+  "names": {
+    "en": "Twitch"
+  },
   "owner": "amazon",
   "category": "video",
   "type": "streaming",

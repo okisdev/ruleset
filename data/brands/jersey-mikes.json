@@ -1,7 +1,7 @@
 {
-  "name": "Jersey Mike's",
-  "zh": "Jersey Mike's",
-  "zhHant": "Jersey Mike's",
+  "names": {
+    "en": "Jersey Mike's"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的三明治",

@@ -1,7 +1,9 @@
 {
-  "name": "RongCloud",
-  "zh": "融云",
-  "zhHant": "融雲",
+  "names": {
+    "en": "RongCloud",
+    "zh-Hans": "融云",
+    "zh-Hant": "融雲"
+  },
   "category": "platform",
   "type": "software",
   "about": "即时通讯接口",

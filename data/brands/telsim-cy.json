@@ -1,7 +1,9 @@
 {
-  "name": "Telsim Cyprus",
-  "zh": "Telsim 塞浦路斯",
-  "zhHant": "Telsim 塞浦路斯",
+  "names": {
+    "en": "Telsim Cyprus",
+    "zh-Hans": "Telsim 塞浦路斯",
+    "zh-Hant": "Telsim 塞浦路斯"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

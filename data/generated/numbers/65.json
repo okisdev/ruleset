@@ -1,16 +1,16 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Simba"},
-    {"name":"SingTel"},
-    {"name":"M1"},
-    {"name":"Changi Travel Services Pte Ltd"},
-    {"name":"myrepublic"},
-    {"name":"CUniq"},
-    {"name":"StarHub"},
-    {"name":"red one"},
-    {"name":"vivohub"},
-    {"name":"Circle.Life"}
+    {"names":{"en":"Simba"}},
+    {"names":{"en":"SingTel"}},
+    {"names":{"en":"M1"}},
+    {"names":{"en":"Changi Travel Services Pte Ltd"}},
+    {"names":{"en":"myrepublic"}},
+    {"names":{"en":"CUniq"}},
+    {"names":{"en":"StarHub"}},
+    {"names":{"en":"red one"}},
+    {"names":{"en":"vivohub"}},
+    {"names":{"en":"Circle.Life"}}
   ],
   "prefixes": {
     "65801": [null,0],

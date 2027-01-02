@@ -1,7 +1,7 @@
 {
-  "name": "BornFiber",
-  "zh": "BornFiber",
-  "zhHant": "BornFiber",
+  "names": {
+    "en": "BornFiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

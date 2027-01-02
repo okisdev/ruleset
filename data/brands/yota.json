@@ -1,7 +1,7 @@
 {
-  "name": "Yota",
-  "zh": "Yota",
-  "zhHant": "Yota",
+  "names": {
+    "en": "Yota"
+  },
   "owner": "megafon",
   "category": "lifestyle",
   "type": "telecom",

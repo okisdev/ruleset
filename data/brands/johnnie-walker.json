@@ -1,7 +1,9 @@
 {
-  "name": "Johnnie Walker",
-  "zh": "尊尼获加",
-  "zhHant": "尊尼獲加",
+  "names": {
+    "en": "Johnnie Walker",
+    "zh-Hans": "尊尼获加",
+    "zh-Hant": "尊尼獲加"
+  },
   "owner": "diageo",
   "category": "shopping",
   "type": "alcohol",

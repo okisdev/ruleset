@@ -1,7 +1,7 @@
 {
-  "name": "FirstLight",
-  "zh": "FirstLight",
-  "zhHant": "FirstLight",
+  "names": {
+    "en": "FirstLight"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

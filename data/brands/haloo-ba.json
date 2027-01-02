@@ -1,7 +1,7 @@
 {
-  "name": "haloo",
-  "zh": "haloo",
-  "zhHant": "haloo",
+  "names": {
+    "en": "haloo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波斯尼亚和黑塞哥维那的虚拟运营商",

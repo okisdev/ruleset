@@ -1,7 +1,7 @@
 {
-  "name": "Air Horizont",
-  "zh": "Air Horizont",
-  "zhHant": "Air Horizont",
+  "names": {
+    "en": "Air Horizont"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马耳他的航空公司",

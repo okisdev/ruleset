@@ -1,7 +1,9 @@
 {
-  "name": "Brioni",
-  "zh": "布里奥尼",
-  "zhHant": "布里奧尼",
+  "names": {
+    "en": "Brioni",
+    "zh-Hans": "布里奥尼",
+    "zh-Hant": "布里奧尼"
+  },
   "owner": "kering",
   "category": "shopping",
   "type": "clothing",

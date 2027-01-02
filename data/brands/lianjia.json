@@ -1,7 +1,9 @@
 {
-  "name": "Lianjia",
-  "zh": "链家",
-  "zhHant": "鏈家",
+  "names": {
+    "en": "Lianjia",
+    "zh-Hans": "链家",
+    "zh-Hant": "鏈家"
+  },
   "owner": "ke-holdings",
   "category": "lifestyle",
   "type": "rental",

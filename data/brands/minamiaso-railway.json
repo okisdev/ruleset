@@ -1,7 +1,9 @@
 {
-  "name": "Minamiaso Railway",
-  "zh": "南阿苏铁道",
-  "zhHant": "南阿蘇鐵道",
+  "names": {
+    "en": "Minamiaso Railway",
+    "zh-Hans": "南阿苏铁道",
+    "zh-Hant": "南阿蘇鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

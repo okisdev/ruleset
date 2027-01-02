@@ -1,7 +1,9 @@
 {
-  "name": "Netcom Mauritania",
-  "zh": "Netcom 毛里塔尼亚",
-  "zhHant": "Netcom 毛里塔尼亞",
+  "names": {
+    "en": "Netcom Mauritania",
+    "zh-Hans": "Netcom 毛里塔尼亚",
+    "zh-Hant": "Netcom 毛里塔尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "毛里塔尼亚的宽带",

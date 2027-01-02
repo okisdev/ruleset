@@ -1,7 +1,7 @@
 {
-  "name": "Win Mobile",
-  "zh": "Win Mobile",
-  "zhHant": "Win Mobile",
+  "names": {
+    "en": "Win Mobile"
+  },
   "owner": "k-telecom",
   "category": "lifestyle",
   "type": "telecom",

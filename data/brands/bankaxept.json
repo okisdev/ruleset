@@ -1,7 +1,7 @@
 {
-  "name": "BankAxept",
-  "zh": "BankAxept",
-  "zhHant": "BankAxept",
+  "names": {
+    "en": "BankAxept"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

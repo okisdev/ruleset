@@ -1,7 +1,7 @@
 {
-  "name": "BOOKOFF",
-  "zh": "BOOKOFF",
-  "zhHant": "BOOKOFF",
+  "names": {
+    "en": "BOOKOFF"
+  },
   "category": "shopping",
   "type": "books",
   "about": "日本的二手书",

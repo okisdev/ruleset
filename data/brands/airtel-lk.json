@@ -1,7 +1,9 @@
 {
-  "name": "Airtel Sri Lanka",
-  "zh": "Airtel 斯里兰卡",
-  "zhHant": "Airtel 斯里蘭卡",
+  "names": {
+    "en": "Airtel Sri Lanka",
+    "zh-Hans": "Airtel 斯里兰卡",
+    "zh-Hant": "Airtel 斯里蘭卡"
+  },
   "owner": "axiata",
   "category": "lifestyle",
   "type": "telecom",

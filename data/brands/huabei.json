@@ -1,7 +1,9 @@
 {
-  "name": "Huabei",
-  "zh": "花呗",
-  "zhHant": "花唄",
+  "names": {
+    "en": "Huabei",
+    "zh-Hans": "花呗",
+    "zh-Hant": "花唄"
+  },
   "owner": "ant-group",
   "category": "finance",
   "type": "credit",

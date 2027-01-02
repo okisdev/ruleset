@@ -1,7 +1,7 @@
 {
-  "name": "WOW COLOUR",
-  "zh": "WOW COLOUR",
-  "zhHant": "WOW COLOUR",
+  "names": {
+    "en": "WOW COLOUR"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "彩妆集合店",

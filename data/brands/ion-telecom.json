@@ -1,7 +1,7 @@
 {
-  "name": "ION Telecom and Technology",
-  "zh": "ION Telecom and Technology",
-  "zhHant": "ION Telecom and Technology",
+  "names": {
+    "en": "ION Telecom and Technology"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "利比亚的宽带",

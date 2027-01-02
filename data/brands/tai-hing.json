@@ -1,7 +1,9 @@
 {
-  "name": "Tai Hing",
-  "zh": "太兴",
-  "zhHant": "太興",
+  "names": {
+    "en": "Tai Hing",
+    "zh-Hans": "太兴",
+    "zh-Hant": "太興"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "香港的烧味",

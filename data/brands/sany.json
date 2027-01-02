@@ -1,7 +1,9 @@
 {
-  "name": "Sany",
-  "zh": "三一重工",
-  "zhHant": "三一重工",
+  "names": {
+    "en": "Sany",
+    "zh-Hans": "三一重工",
+    "zh-Hant": "三一重工"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "工程机械",

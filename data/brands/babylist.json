@@ -1,7 +1,7 @@
 {
-  "name": "Babylist",
-  "zh": "Babylist",
-  "zhHant": "Babylist",
+  "names": {
+    "en": "Babylist"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "美国的母婴清单",

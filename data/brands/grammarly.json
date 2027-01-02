@@ -1,7 +1,7 @@
 {
-  "name": "Grammarly",
-  "zh": "Grammarly",
-  "zhHant": "Grammarly",
+  "names": {
+    "en": "Grammarly"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "英文写作",

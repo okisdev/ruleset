@@ -1,5 +1,5 @@
 {
-  "baucau": {"name":"Baucau","zh":"包考","zhHant":"包考","subdivision":"BA","position":[126.45,-8.4667],"timezone":"Asia/Dili","wikidata":"Q811130"},
-  "dili": {"name":"Dili","zh":"帝力","zhHant":"帝力","subdivision":"DI","position":[125.5795,-8.5594],"timezone":"Asia/Dili","population":230000,"wikidata":"Q9310"},
-  "suai": {"name":"Suai","zh":"苏艾","zhHant":"蘇艾","subdivision":"CO","position":[125.25,-9.3],"timezone":"Asia/Dili","wikidata":"Q582712"}
+  "baucau": {"names":{"en":"Baucau","zh-Hans":"包考","zh-Hant":"包考"},"subdivision":"BA","position":[126.45,-8.4667],"timezone":"Asia/Dili","wikidata":"Q811130"},
+  "dili": {"names":{"en":"Dili","zh-Hans":"帝力","zh-Hant":"帝力"},"subdivision":"DI","position":[125.5795,-8.5594],"timezone":"Asia/Dili","population":230000,"wikidata":"Q9310"},
+  "suai": {"names":{"en":"Suai","zh-Hans":"苏艾","zh-Hant":"蘇艾"},"subdivision":"CO","position":[125.25,-9.3],"timezone":"Asia/Dili","wikidata":"Q582712"}
 }

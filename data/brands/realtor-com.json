@@ -1,7 +1,7 @@
 {
-  "name": "Realtor.com",
-  "zh": "Realtor.com",
-  "zhHant": "Realtor.com",
+  "names": {
+    "en": "Realtor.com"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "美国的房产平台",

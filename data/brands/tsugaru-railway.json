@@ -1,7 +1,9 @@
 {
-  "name": "Tsugaru Railway",
-  "zh": "津轻铁道",
-  "zhHant": "津輕鐵道",
+  "names": {
+    "en": "Tsugaru Railway",
+    "zh-Hans": "津轻铁道",
+    "zh-Hant": "津輕鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

@@ -1,7 +1,7 @@
 {
-  "name": "Odorik",
-  "zh": "Odorik",
-  "zhHant": "Odorik",
+  "names": {
+    "en": "Odorik"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的虚拟运营商",

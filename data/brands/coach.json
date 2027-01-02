@@ -1,7 +1,9 @@
 {
-  "name": "Coach",
-  "zh": "蔻驰",
-  "zhHant": "蔻馳",
+  "names": {
+    "en": "Coach",
+    "zh-Hans": "蔻驰",
+    "zh-Hant": "蔻馳"
+  },
   "owner": "tapestry",
   "category": "shopping",
   "type": "clothing",

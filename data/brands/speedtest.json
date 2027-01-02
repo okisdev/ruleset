@@ -1,7 +1,7 @@
 {
-  "name": "Speedtest",
-  "zh": "Speedtest",
-  "zhHant": "Speedtest",
+  "names": {
+    "en": "Speedtest"
+  },
   "category": "platform",
   "type": "software",
   "about": "测速",

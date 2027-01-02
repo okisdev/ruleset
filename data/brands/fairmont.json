@@ -1,7 +1,9 @@
 {
-  "name": "Fairmont",
-  "zh": "费尔蒙酒店",
-  "zhHant": "費爾蒙酒店",
+  "names": {
+    "en": "Fairmont",
+    "zh-Hans": "费尔蒙酒店",
+    "zh-Hant": "費爾蒙酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

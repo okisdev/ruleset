@@ -1,7 +1,9 @@
 {
-  "name": "EV Power",
-  "zh": "依威能源",
-  "zhHant": "依威能源",
+  "names": {
+    "en": "EV Power",
+    "zh-Hans": "依威能源",
+    "zh-Hant": "依威能源"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "香港的充电站",

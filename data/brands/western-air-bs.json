@@ -1,7 +1,7 @@
 {
-  "name": "Western Air",
-  "zh": "Western Air",
-  "zhHant": "Western Air",
+  "names": {
+    "en": "Western Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴哈马的航空公司",

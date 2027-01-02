@@ -1,7 +1,9 @@
 {
-  "name": "Mandarin Oriental",
-  "zh": "文华东方酒店",
-  "zhHant": "文華東方酒店",
+  "names": {
+    "en": "Mandarin Oriental",
+    "zh-Hans": "文华东方酒店",
+    "zh-Hant": "文華東方酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "奢华酒店集团",

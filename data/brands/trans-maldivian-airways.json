@@ -1,7 +1,7 @@
 {
-  "name": "Trans Maldivian Airways",
-  "zh": "Trans Maldivian Airways",
-  "zhHant": "Trans Maldivian Airways",
+  "names": {
+    "en": "Trans Maldivian Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马尔代夫的航空公司",

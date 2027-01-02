@@ -1,7 +1,9 @@
 {
-  "name": "Citybus",
-  "zh": "城巴",
-  "zhHant": "城巴",
+  "names": {
+    "en": "Citybus",
+    "zh-Hans": "城巴",
+    "zh-Hant": "城巴"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "香港的巴士",

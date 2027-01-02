@@ -1,7 +1,9 @@
 {
-  "name": "Energy Monster",
-  "zh": "怪兽充电",
-  "zhHant": "怪獸充電",
+  "names": {
+    "en": "Energy Monster",
+    "zh-Hans": "怪兽充电",
+    "zh-Hant": "怪獸充電"
+  },
   "category": "lifestyle",
   "type": "power-bank",
   "about": "共享充电宝",

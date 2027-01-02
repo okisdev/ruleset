@@ -1,7 +1,7 @@
 {
-  "name": "NYU Langone Health",
-  "zh": "NYU Langone Health",
-  "zhHant": "NYU Langone Health",
+  "names": {
+    "en": "NYU Langone Health"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的医院",

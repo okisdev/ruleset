@@ -1,7 +1,9 @@
 {
-  "name": "Baichuan",
-  "zh": "百川智能",
-  "zhHant": "百川智能",
+  "names": {
+    "en": "Baichuan",
+    "zh-Hans": "百川智能",
+    "zh-Hant": "百川智能"
+  },
   "category": "ai",
   "type": "ai",
   "about": "大模型",

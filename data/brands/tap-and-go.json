@@ -1,7 +1,9 @@
 {
-  "name": "Tap & Go",
-  "zh": "拍住赏",
-  "zhHant": "拍住賞",
+  "names": {
+    "en": "Tap & Go",
+    "zh-Hans": "拍住赏",
+    "zh-Hant": "拍住賞"
+  },
   "owner": "pccw",
   "category": "finance",
   "type": "payment",

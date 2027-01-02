@@ -1,7 +1,7 @@
 {
-  "name": "Hy-Vee",
-  "zh": "Hy-Vee",
-  "zhHant": "Hy-Vee",
+  "names": {
+    "en": "Hy-Vee"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的超市",

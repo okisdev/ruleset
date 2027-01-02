@@ -1,7 +1,9 @@
 {
-  "name": "China Duty Free",
-  "zh": "中国中免",
-  "zhHant": "中國中免",
+  "names": {
+    "en": "China Duty Free",
+    "zh-Hans": "中国中免",
+    "zh-Hant": "中國中免"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "免税店",

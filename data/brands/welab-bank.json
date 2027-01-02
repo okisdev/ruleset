@@ -1,7 +1,9 @@
 {
-  "name": "WeLab Bank",
-  "zh": "汇立银行",
-  "zhHant": "匯立銀行",
+  "names": {
+    "en": "WeLab Bank",
+    "zh-Hans": "汇立银行",
+    "zh-Hant": "匯立銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

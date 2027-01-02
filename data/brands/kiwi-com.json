@@ -1,7 +1,7 @@
 {
-  "name": "Kiwi.com",
-  "zh": "Kiwi.com",
-  "zhHant": "Kiwi.com",
+  "names": {
+    "en": "Kiwi.com"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "机票预订",

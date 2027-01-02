@@ -1,7 +1,9 @@
 {
-  "name": "Tigerair Taiwan",
-  "zh": "台湾虎航",
-  "zhHant": "台灣虎航",
+  "names": {
+    "en": "Tigerair Taiwan",
+    "zh-Hans": "台湾虎航",
+    "zh-Hant": "台灣虎航"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

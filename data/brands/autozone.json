@@ -1,7 +1,7 @@
 {
-  "name": "AutoZone",
-  "zh": "AutoZone",
-  "zhHant": "AutoZone",
+  "names": {
+    "en": "AutoZone"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "美国的汽车配件",

@@ -1,7 +1,9 @@
 {
-  "name": "Chu Kong Passenger",
-  "zh": "珠江客运",
-  "zhHant": "珠江客運",
+  "names": {
+    "en": "Chu Kong Passenger",
+    "zh-Hans": "珠江客运",
+    "zh-Hant": "珠江客運"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "粤港澳的船票",

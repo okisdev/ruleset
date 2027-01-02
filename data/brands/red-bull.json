@@ -1,7 +1,9 @@
 {
-  "name": "Red Bull",
-  "zh": "红牛",
-  "zhHant": "紅牛",
+  "names": {
+    "en": "Red Bull",
+    "zh-Hans": "红牛",
+    "zh-Hant": "紅牛"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "能量饮料",

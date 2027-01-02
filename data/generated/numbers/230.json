@@ -1,15 +1,15 @@
 {
   "places": [
-    {"name":"North Region"},
-    {"name":"Central Region"},
-    {"name":"South Region"},
-    {"name":"Agalega"},
-    {"name":"Rodrigues"}
+    {"names":{"en":"North Region"}},
+    {"names":{"en":"Central Region"}},
+    {"names":{"en":"South Region"}},
+    {"names":{"en":"Agalega"}},
+    {"names":{"en":"Rodrigues"}}
   ],
   "carriers": [
-    {"name":"Cellplus"},
-    {"name":"MTML"},
-    {"name":"Emtel"}
+    {"names":{"en":"Cellplus"}},
+    {"names":{"en":"MTML"}},
+    {"names":{"en":"Emtel"}}
   ],
   "prefixes": {
     "23020": [0,null],

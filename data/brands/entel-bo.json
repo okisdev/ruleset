@@ -1,7 +1,9 @@
 {
-  "name": "Entel Bolivia",
-  "zh": "Entel 玻利维亚",
-  "zhHant": "Entel 玻利維亞",
+  "names": {
+    "en": "Entel Bolivia",
+    "zh-Hans": "Entel 玻利维亚",
+    "zh-Hant": "Entel 玻利維亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "玻利维亚的运营商",

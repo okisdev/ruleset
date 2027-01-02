@@ -1,7 +1,9 @@
 {
-  "name": "Terabit Russia",
-  "zh": "Terabit 俄罗斯",
-  "zhHant": "Terabit 俄羅斯",
+  "names": {
+    "en": "Terabit Russia",
+    "zh-Hans": "Terabit 俄罗斯",
+    "zh-Hant": "Terabit 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

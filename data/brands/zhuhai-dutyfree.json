@@ -1,7 +1,9 @@
 {
-  "name": "Zhuhai Duty Free",
-  "zh": "珠海免税",
-  "zhHant": "珠海免税",
+  "names": {
+    "en": "Zhuhai Duty Free",
+    "zh-Hans": "珠海免税",
+    "zh-Hant": "珠海免税"
+  },
   "category": "shopping",
   "type": "duty-free",
   "about": "免税店",

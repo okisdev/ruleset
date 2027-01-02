@@ -1,7 +1,7 @@
 {
-  "name": "Oskarta",
-  "zh": "Oskarta",
-  "zhHant": "Oskarta",
+  "names": {
+    "en": "Oskarta"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

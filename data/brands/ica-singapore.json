@@ -1,7 +1,9 @@
 {
-  "name": "ICA Singapore",
-  "zh": "新加坡移民与关卡局",
-  "zhHant": "新加坡移民與關卡局",
+  "names": {
+    "en": "ICA Singapore",
+    "zh-Hans": "新加坡移民与关卡局",
+    "zh-Hant": "新加坡移民與關卡局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "签证与入境",

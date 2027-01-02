@@ -1,9 +1,9 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Entel"},
-    {"name":"Nuevatel"},
-    {"name":"Tigo"}
+    {"names":{"en":"Entel"}},
+    {"names":{"en":"Nuevatel"}},
+    {"names":{"en":"Tigo"}}
   ],
   "prefixes": {
     "59157": [null,0],

@@ -1,7 +1,7 @@
 {
-  "name": "SB Link Network",
-  "zh": "SB Link Network",
-  "zhHant": "SB Link Network",
+  "names": {
+    "en": "SB Link Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

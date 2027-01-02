@@ -1,7 +1,9 @@
 {
-  "name": "UltraNET Bulgaria",
-  "zh": "UltraNET 保加利亚",
-  "zhHant": "UltraNET 保加利亞",
+  "names": {
+    "en": "UltraNET Bulgaria",
+    "zh-Hans": "UltraNET 保加利亚",
+    "zh-Hant": "UltraNET 保加利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "保加利亚的宽带",

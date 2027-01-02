@@ -1,4 +1,4 @@
 {
-  "02c329420": {"name":"Hospital Nacional de Niños Bloom","aliases":["HNNBB"],"place":"San Salvador","position":[-89.1872,13.6894],"near":true,"domains":["hospitalbloom.gob.sv"],"url":"https://www.hospitalbloom.gob.sv/","established":1928,"links":0},
-  "03m8e6y67": {"name":"Hospital El Salvador","zh":"萨尔瓦多医院","zhHant":"薩爾瓦多醫院","aliases":["HES","Hospital Nacional El Salvador"],"place":"San Salvador","position":[-89.2361,13.6883],"domains":["hes.salud.gob.sv"],"url":"https://hes.salud.gob.sv","links":6}
+  "02c329420": {"names":{"en":"Hospital Nacional de Niños Bloom"},"aliases":["HNNBB"],"place":"San Salvador","position":[-89.1872,13.6894],"near":true,"domains":["hospitalbloom.gob.sv"],"url":"https://www.hospitalbloom.gob.sv/","established":1928,"links":0},
+  "03m8e6y67": {"names":{"en":"Hospital El Salvador","zh-Hans":"萨尔瓦多医院","zh-Hant":"薩爾瓦多醫院"},"aliases":["HES","Hospital Nacional El Salvador"],"place":"San Salvador","position":[-89.2361,13.6883],"domains":["hes.salud.gob.sv"],"url":"https://hes.salud.gob.sv","links":6}
 }

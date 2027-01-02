@@ -1,7 +1,9 @@
 {
-  "name": "Kiehl's",
-  "zh": "科颜氏",
-  "zhHant": "科顏氏",
+  "names": {
+    "en": "Kiehl's",
+    "zh-Hans": "科颜氏",
+    "zh-Hant": "科顏氏"
+  },
   "owner": "loreal",
   "category": "shopping",
   "type": "health-beauty",

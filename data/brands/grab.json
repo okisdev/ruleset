@@ -1,7 +1,7 @@
 {
-  "name": "Grab",
-  "zh": "Grab",
-  "zhHant": "Grab",
+  "names": {
+    "en": "Grab"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "东南亚的打车和外卖平台",

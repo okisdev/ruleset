@@ -32,22 +32,18 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # ratchet:astral-sh/setup-uv@v10.4.2
-        if: github.ref == 'refs/heads/main'
         with:
           version: '0.14.0'
           enable-cache: false
       - name: Refresh the China Railway timetable
-        if: github.ref == 'refs/heads/main'
         timeout-minutes: 30
         env:
           GH_TOKEN: ${{ github.token }}
         run: pnpm refresh:transport:latest cn-rail
       - name: Refresh the Hong Kong fares, facilities and tram intervals
-        if: github.ref == 'refs/heads/main'
         timeout-minutes: 6
         run: pnpm refresh:transport:latest hk-transit
       - name: Check the open Japan rail feeds
-        if: github.ref == 'refs/heads/main'
         timeout-minutes: 6
         run: pnpm refresh:transport:latest jp-rail --check-only
       - run: pnpm run build

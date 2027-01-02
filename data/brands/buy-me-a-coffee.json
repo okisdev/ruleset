@@ -1,7 +1,7 @@
 {
-  "name": "Buy Me a Coffee",
-  "zh": "Buy Me a Coffee",
-  "zhHant": "Buy Me a Coffee",
+  "names": {
+    "en": "Buy Me a Coffee"
+  },
   "category": "social",
   "type": "social",
   "about": "创作者赞助",

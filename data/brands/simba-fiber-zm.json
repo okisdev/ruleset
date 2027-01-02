@@ -1,7 +1,9 @@
 {
-  "name": "Simba Fiber Zambia",
-  "zh": "Simba Fiber 赞比亚",
-  "zhHant": "Simba Fiber 贊比亞",
+  "names": {
+    "en": "Simba Fiber Zambia",
+    "zh-Hans": "Simba Fiber 赞比亚",
+    "zh-Hant": "Simba Fiber 贊比亞"
+  },
   "owner": "simba-fiber",
   "category": "lifestyle",
   "type": "telecom",

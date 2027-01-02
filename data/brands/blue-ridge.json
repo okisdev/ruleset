@@ -1,7 +1,7 @@
 {
-  "name": "Blue Ridge Communications",
-  "zh": "Blue Ridge Communications",
-  "zhHant": "Blue Ridge Communications",
+  "names": {
+    "en": "Blue Ridge Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

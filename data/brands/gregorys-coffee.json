@@ -1,7 +1,7 @@
 {
-  "name": "Gregorys Coffee",
-  "zh": "Gregorys Coffee",
-  "zhHant": "Gregorys Coffee",
+  "names": {
+    "en": "Gregorys Coffee"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "咖啡",

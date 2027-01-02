@@ -1,7 +1,9 @@
 {
-  "name": "MTN Congo",
-  "zh": "MTN 刚果（布）",
-  "zhHant": "MTN 剛果（布）",
+  "names": {
+    "en": "MTN Congo",
+    "zh-Hans": "MTN 刚果（布）",
+    "zh-Hant": "MTN 剛果（布）"
+  },
   "owner": "mtn-group",
   "category": "lifestyle",
   "type": "telecom",

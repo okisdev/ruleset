@@ -1,7 +1,9 @@
 {
-  "name": "Dahua",
-  "zh": "大华",
-  "zhHant": "大華",
+  "names": {
+    "en": "Dahua",
+    "zh-Hans": "大华",
+    "zh-Hant": "大華"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "监控",

@@ -1,7 +1,9 @@
 {
-  "name": "Star Party",
-  "zh": "星聚会",
-  "zhHant": "星聚會",
+  "names": {
+    "en": "Star Party",
+    "zh-Hans": "星聚会",
+    "zh-Hant": "星聚會"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "KTV",

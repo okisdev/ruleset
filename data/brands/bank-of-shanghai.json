@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Shanghai",
-  "zh": "上海银行",
-  "zhHant": "上海銀行",
+  "names": {
+    "en": "Bank of Shanghai",
+    "zh-Hans": "上海银行",
+    "zh-Hant": "上海銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

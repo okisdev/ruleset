@@ -1,7 +1,7 @@
 {
-  "name": "J-Debit",
-  "zh": "J-Debit",
-  "zhHant": "J-Debit",
+  "names": {
+    "en": "J-Debit"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

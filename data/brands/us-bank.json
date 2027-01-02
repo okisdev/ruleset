@@ -1,7 +1,9 @@
 {
-  "name": "U.S. Bank",
-  "zh": "美国合众银行",
-  "zhHant": "美國合眾銀行",
+  "names": {
+    "en": "U.S. Bank",
+    "zh-Hans": "美国合众银行",
+    "zh-Hant": "美國合眾銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

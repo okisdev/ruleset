@@ -1,7 +1,7 @@
 {
-  "name": "Megacable",
-  "zh": "Megacable",
-  "zhHant": "Megacable",
+  "names": {
+    "en": "Megacable"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的虚拟运营商",

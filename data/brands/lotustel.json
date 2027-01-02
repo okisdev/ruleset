@@ -1,7 +1,7 @@
 {
-  "name": "LotusTel",
-  "zh": "LotusTel",
-  "zhHant": "LotusTel",
+  "names": {
+    "en": "LotusTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的虚拟运营商",

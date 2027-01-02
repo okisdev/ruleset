@@ -1,4 +1,5 @@
 import type { Viewport } from 'atlas-pipeline/formats';
+import { titleOf } from 'atlas-pipeline/languages';
 import type {
   Demand,
   Frame,
@@ -16,6 +17,8 @@ import type { Net } from 'atlas-pipeline/transport/net';
 import { isRide, type Journey } from 'atlas-pipeline/transport/plan';
 
 type Feature = GeoJSON.Feature;
+/** The language that the names on the map are in. */
+type Reader = string;
 export type Drawing = GeoJSON.FeatureCollection;
 /** What the map shows of a network: the sections of track that it needs are asked for by number. */
 export type Sections = ReadonlyMap<number, Section>;
@@ -56,7 +59,6 @@ export const inView = ([x, y]: Point, { west, south, east, north }: Viewport) =>
 export const meets = (frame: Frame, { west, south, east, north }: Viewport) =>
   frame[0] <= east && frame[2] >= west && frame[1] <= north && frame[3] >= south;
 
-const names = ({ name, zh, zhHant }: { name: string; zh: string; zhHant: string }) => ({ name, zh, zhHant });
 const point = (coordinates: Point, properties: GeoJSON.GeoJsonProperties): Feature => ({
   type: 'Feature',
   geometry: { type: 'Point', coordinates },
@@ -105,7 +107,13 @@ export const sectionsIn = (stretches: Stretch[]) =>
  * Lines with their stops. Where no track is known the line is a sketch from stop to stop. Lines to compare are drawn
  * apart, because they can share a road.
  */
-export function drawStretches(net: Net, stretches: Stretch[], sections: Sections, apart = false): Feature[] {
+export function drawStretches(
+  net: Net,
+  stretches: Stretch[],
+  sections: Sections,
+  reader: Reader,
+  apart = false,
+): Feature[] {
   const pins = new Map<string, { color: string; rank: number }>();
   const all = [...new Set(stretches.map(({ line }) => line?.id))];
   const lines = stretches.flatMap(({ pattern, line, calls }) => {
@@ -134,7 +142,9 @@ export function drawStretches(net: Net, stretches: Stretch[], sections: Sections
     ...lines,
     ...[...pins].flatMap(([id, look]) => {
       const place = net.place(id);
-      return place?.position ? [point(place.position, { ...look, ...names(place), code: id, urban: true })] : [];
+      return place?.position
+        ? [point(place.position, { ...look, title: titleOf(place, reader), code: id, urban: true })]
+        : [];
     }),
   ];
 }
@@ -144,36 +154,40 @@ export const stretchesOf = (net: Net, { legs }: Journey): Stretch[] =>
   legs
     .filter(isRide)
     .map(({ line, pattern, calls }) => ({ line: net.line(line), pattern: net.pattern(pattern), calls }));
-export function drawJourney(net: Net, journey: Journey, sections: Sections): Feature[] {
+export function drawJourney(net: Net, journey: Journey, sections: Sections, reader: Reader): Feature[] {
   const walks = journey.legs.flatMap((leg) => {
     const ends = isRide(leg) ? [] : net.positions([leg.from, leg.to]);
     return ends.length === 2 ? [stroke(ends, { line: '', color: walkColor, sketch: true, offset: 0 })] : [];
   });
-  return [...walks, ...drawStretches(net, stretchesOf(net, journey), sections)];
+  return [...walks, ...drawStretches(net, stretchesOf(net, journey), sections, reader)];
 }
 
 /** The ways to walk from the open place, each with its length at its other end. */
-export function drawWalks(net: Net, walks: Pick<Link, 'from' | 'to' | 'metres'>[], length: (metres: number) => string) {
+export function drawWalks(
+  net: Net,
+  walks: Pick<Link, 'from' | 'to' | 'metres'>[],
+  reader: Reader,
+  length: (metres: number) => string,
+) {
   return walks.flatMap(({ from, to, metres }): Feature[] => {
     const ends = net.positions([from, to]);
     const place = net.place(to);
     if (ends.length < 2 || !place) return [];
-    const called = (name: string) => `${name} ${length(metres)}`;
-    const label = { name: called(place.name), zh: called(place.zh), zhHant: called(place.zhHant) };
+    const title = `${titleOf(place, reader)} ${length(metres)}`;
     return [
       stroke(ends, { line: '', color: walkColor, sketch: true, offset: 0 }),
-      point(ends[1], { ...label, code: to, urban: true, rank: 0, color: walkColor }),
+      point(ends[1], { title, code: to, urban: true, rank: 0, color: walkColor }),
     ];
   });
 }
 
 /** One trip over everything else on the map, without the parts whose track is unknown. */
-export function drawTrip(net: Net, { calls, path = [] }: Pattern, sections: Sections): Drawing {
+export function drawTrip(net: Net, { calls, path = [] }: Pattern, sections: Sections, reader: Reader): Drawing {
   return collect([
     ...calls.flatMap((id, i) => {
       const place = net.place(id);
       const rank = i === 0 || i === calls.length - 1 ? 0 : 1;
-      return place?.position ? [point(place.position, { ...names(place), code: id, rank })] : [];
+      return place?.position ? [point(place.position, { title: titleOf(place, reader), code: id, rank })] : [];
     }),
     ...path.flatMap((number, i) => {
       const known = pathBetween(sections, number ?? undefined, calls[i]);
@@ -207,7 +221,12 @@ export const drawTracks = (net: Net, tracks: Track[], shown?: (line: string, mod
 
 const mostHubs = 150;
 /** The stations where most lines meet. A station of a complex counts for the complex. */
-export function drawHubs(net: Net, shown: (line: string, mode: Mode) => boolean, alone: boolean): Feature[] {
+export function drawHubs(
+  net: Net,
+  shown: (line: string, mode: Mode) => boolean,
+  reader: Reader,
+  alone: boolean,
+): Feature[] {
   const counts = new Map<Place, number>();
   for (const line of net.lines) {
     if (line.role === 'corridor' || !shown(line.id, line.mode)) continue;
@@ -221,8 +240,7 @@ export function drawHubs(net: Net, shown: (line: string, mode: Mode) => boolean,
     .slice(0, mostHubs)
     .map(([place, count]) =>
       point(place.position!, {
-        ...names(place),
-        name: place.name.replace(/ (Railway )?Station$/i, ''),
+        title: titleOf(place, reader).replace(/ (Railway )?Station$/i, ''),
         code: place.id,
         rank: -count,
       }),
@@ -230,11 +248,16 @@ export function drawHubs(net: Net, shown: (line: string, mode: Mode) => boolean,
 }
 
 /** How many people a place counts, in one hour or on a day. */
-export function drawVolume(net: Net, counts: Iterable<[place: string, count: number]>, least = 1): Feature[] {
+export function drawVolume(
+  net: Net,
+  counts: Iterable<[place: string, count: number]>,
+  reader: Reader,
+  least = 1,
+): Feature[] {
   return [...counts].flatMap(([id, count]) => {
     const place = net.place(id);
     return place?.position && count >= least
-      ? [point(place.position, { ...names(place), code: id, count, volume: true })]
+      ? [point(place.position, { title: titleOf(place, reader), code: id, count, volume: true })]
       : [];
   });
 }

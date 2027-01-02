@@ -1,7 +1,9 @@
 {
-  "name": "Yung Kee",
-  "zh": "镛记酒家",
-  "zhHant": "鏞記酒家",
+  "names": {
+    "en": "Yung Kee",
+    "zh-Hans": "镛记酒家",
+    "zh-Hant": "鏞記酒家"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "香港的烧鹅",

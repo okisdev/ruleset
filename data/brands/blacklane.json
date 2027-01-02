@@ -1,7 +1,7 @@
 {
-  "name": "Blacklane",
-  "zh": "Blacklane",
-  "zhHant": "Blacklane",
+  "names": {
+    "en": "Blacklane"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "专车接送",

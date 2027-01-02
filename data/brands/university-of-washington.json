@@ -1,7 +1,9 @@
 {
-  "name": "University of Washington",
-  "zh": "华盛顿大学",
-  "zhHant": "華盛頓大學",
+  "names": {
+    "en": "University of Washington",
+    "zh-Hans": "华盛顿大学",
+    "zh-Hant": "華盛頓大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

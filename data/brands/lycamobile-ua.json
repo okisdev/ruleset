@@ -1,7 +1,9 @@
 {
-  "name": "Lyca Mobile Ukraine",
-  "zh": "Lyca Mobile 乌克兰",
-  "zhHant": "Lyca Mobile 烏克蘭",
+  "names": {
+    "en": "Lyca Mobile Ukraine",
+    "zh-Hans": "Lyca Mobile 乌克兰",
+    "zh-Hant": "Lyca Mobile 烏克蘭"
+  },
   "owner": "lycamobile-group",
   "category": "lifestyle",
   "type": "telecom",

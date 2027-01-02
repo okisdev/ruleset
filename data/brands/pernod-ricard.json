@@ -1,7 +1,9 @@
 {
-  "name": "Pernod Ricard",
-  "zh": "保乐力加",
-  "zhHant": "保樂力加",
+  "names": {
+    "en": "Pernod Ricard",
+    "zh-Hans": "保乐力加",
+    "zh-Hant": "保樂力加"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "洋酒",

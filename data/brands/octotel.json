@@ -1,7 +1,7 @@
 {
-  "name": "Octotel",
-  "zh": "Octotel",
-  "zhHant": "Octotel",
+  "names": {
+    "en": "Octotel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "NCSOFT",
-  "zh": "NCSOFT",
-  "zhHant": "NCSOFT",
+  "names": {
+    "en": "NCSOFT"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏",

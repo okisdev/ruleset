@@ -1,7 +1,7 @@
 {
-  "name": "MobiMatter",
-  "zh": "MobiMatter",
-  "zhHant": "MobiMatter",
+  "names": {
+    "en": "MobiMatter"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

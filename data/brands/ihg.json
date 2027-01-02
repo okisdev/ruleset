@@ -1,7 +1,9 @@
 {
-  "name": "IHG",
-  "zh": "洲际酒店集团",
-  "zhHant": "洲際酒店集團",
+  "names": {
+    "en": "IHG",
+    "zh-Hans": "洲际酒店集团",
+    "zh-Hant": "洲際酒店集團"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

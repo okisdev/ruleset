@@ -1,7 +1,9 @@
 {
-  "name": "Bulgaria Air",
-  "zh": "保加利亚航空",
-  "zhHant": "保加利亞航空",
+  "names": {
+    "en": "Bulgaria Air",
+    "zh-Hans": "保加利亚航空",
+    "zh-Hant": "保加利亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "保加利亚的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Country Garden Services",
-  "zh": "碧桂园服务",
-  "zhHant": "碧桂園服務",
+  "names": {
+    "en": "Country Garden Services",
+    "zh-Hans": "碧桂园服务",
+    "zh-Hant": "碧桂園服務"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业",

@@ -1,7 +1,7 @@
 {
-  "name": "Thundernet",
-  "zh": "Thundernet",
-  "zhHant": "Thundernet",
+  "names": {
+    "en": "Thundernet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Exa",
-  "zh": "Exa",
-  "zhHant": "Exa",
+  "names": {
+    "en": "Exa"
+  },
   "category": "ai",
   "type": "ai",
   "about": "搜索接口",

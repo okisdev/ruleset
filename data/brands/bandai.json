@@ -1,7 +1,9 @@
 {
-  "name": "Bandai",
-  "zh": "万代",
-  "zhHant": "萬代",
+  "names": {
+    "en": "Bandai",
+    "zh-Hans": "万代",
+    "zh-Hant": "萬代"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "模型",

@@ -1,7 +1,7 @@
 {
-  "name": "Zoho",
-  "zh": "Zoho",
-  "zhHant": "Zoho",
+  "names": {
+    "en": "Zoho"
+  },
   "category": "productivity",
   "type": "software",
   "about": "办公套件",

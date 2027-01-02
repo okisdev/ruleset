@@ -1,7 +1,9 @@
 {
-  "name": "China Taiping",
-  "zh": "中国太平",
-  "zhHant": "中國太平",
+  "names": {
+    "en": "China Taiping",
+    "zh-Hans": "中国太平",
+    "zh-Hant": "中國太平"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险",

@@ -1,7 +1,7 @@
 {
-  "name": "KDDI au",
-  "zh": "KDDI au",
-  "zhHant": "KDDI au",
+  "names": {
+    "en": "KDDI au"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的运营商",

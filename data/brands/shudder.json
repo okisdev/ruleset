@@ -1,7 +1,7 @@
 {
-  "name": "Shudder",
-  "zh": "Shudder",
-  "zhHant": "Shudder",
+  "names": {
+    "en": "Shudder"
+  },
   "category": "video",
   "type": "streaming",
   "about": "恐怖片",

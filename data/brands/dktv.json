@@ -1,7 +1,7 @@
 {
-  "name": "DKTV",
-  "zh": "DKTV",
-  "zhHant": "DKTV",
+  "names": {
+    "en": "DKTV"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

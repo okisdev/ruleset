@@ -1,7 +1,9 @@
 {
-  "name": "LINLEE",
-  "zh": "林里",
-  "zhHant": "林里",
+  "names": {
+    "en": "LINLEE",
+    "zh-Hans": "林里",
+    "zh-Hant": "林里"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "手打柠檬茶",

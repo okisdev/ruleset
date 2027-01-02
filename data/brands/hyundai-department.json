@@ -1,7 +1,9 @@
 {
-  "name": "Hyundai Department Store",
-  "zh": "现代百货",
-  "zhHant": "現代百貨",
+  "names": {
+    "en": "Hyundai Department Store",
+    "zh-Hans": "现代百货",
+    "zh-Hant": "現代百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "韩国的百货",

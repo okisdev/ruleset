@@ -1,7 +1,7 @@
 {
-  "name": "Sky Zone",
-  "zh": "Sky Zone",
-  "zhHant": "Sky Zone",
+  "names": {
+    "en": "Sky Zone"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "蹦床",

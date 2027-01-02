@@ -1,7 +1,9 @@
 {
-  "name": "Columbus Ukraine",
-  "zh": "Columbus 乌克兰",
-  "zhHant": "Columbus 烏克蘭",
+  "names": {
+    "en": "Columbus Ukraine",
+    "zh-Hans": "Columbus 乌克兰",
+    "zh-Hant": "Columbus 烏克蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Skylink Russia",
-  "zh": "Skylink 俄罗斯",
-  "zhHant": "Skylink 俄羅斯",
+  "names": {
+    "en": "Skylink Russia",
+    "zh-Hans": "Skylink 俄罗斯",
+    "zh-Hant": "Skylink 俄羅斯"
+  },
   "owner": "rostelecom",
   "category": "lifestyle",
   "type": "telecom",

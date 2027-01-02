@@ -1,7 +1,7 @@
 {
-  "name": "LAMA mobile",
-  "zh": "LAMA mobile",
-  "zhHant": "LAMA mobile",
+  "names": {
+    "en": "LAMA mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的虚拟运营商",

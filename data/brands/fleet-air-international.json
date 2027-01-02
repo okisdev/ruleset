@@ -1,7 +1,7 @@
 {
-  "name": "Fleet Air International",
-  "zh": "Fleet Air International",
-  "zhHant": "Fleet Air International",
+  "names": {
+    "en": "Fleet Air International"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "匈牙利的货运航空公司",

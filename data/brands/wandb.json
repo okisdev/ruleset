@@ -1,7 +1,7 @@
 {
-  "name": "Weights & Biases",
-  "zh": "Weights & Biases",
-  "zhHant": "Weights & Biases",
+  "names": {
+    "en": "Weights & Biases"
+  },
   "category": "developer",
   "type": "software",
   "about": "实验记录",

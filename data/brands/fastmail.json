@@ -1,7 +1,7 @@
 {
-  "name": "Fastmail",
-  "zh": "Fastmail",
-  "zhHant": "Fastmail",
+  "names": {
+    "en": "Fastmail"
+  },
   "category": "productivity",
   "type": "software",
   "about": "邮箱",

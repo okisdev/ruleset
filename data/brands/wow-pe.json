@@ -1,7 +1,9 @@
 {
-  "name": "WOW Peru",
-  "zh": "WOW 秘鲁",
-  "zhHant": "WOW 秘魯",
+  "names": {
+    "en": "WOW Peru",
+    "zh-Hans": "WOW 秘鲁",
+    "zh-Hant": "WOW 秘魯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

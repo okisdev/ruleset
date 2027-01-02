@@ -1,7 +1,9 @@
 {
-  "name": "bonbon Croatia",
-  "zh": "bonbon 克罗地亚",
-  "zhHant": "bonbon 克羅地亞",
+  "names": {
+    "en": "bonbon Croatia",
+    "zh-Hans": "bonbon 克罗地亚",
+    "zh-Hant": "bonbon 克羅地亞"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

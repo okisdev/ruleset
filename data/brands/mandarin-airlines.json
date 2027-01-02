@@ -1,7 +1,9 @@
 {
-  "name": "Mandarin Airlines",
-  "zh": "华信航空",
-  "zhHant": "華信航空",
+  "names": {
+    "en": "Mandarin Airlines",
+    "zh-Hans": "华信航空",
+    "zh-Hant": "華信航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "台湾的航空公司",

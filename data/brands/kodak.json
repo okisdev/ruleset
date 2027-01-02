@@ -1,7 +1,9 @@
 {
-  "name": "Kodak",
-  "zh": "柯达",
-  "zhHant": "柯達",
+  "names": {
+    "en": "Kodak",
+    "zh-Hans": "柯达",
+    "zh-Hant": "柯達"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "胶片与冲印",

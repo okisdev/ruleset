@@ -1,7 +1,9 @@
 {
-  "name": "Printemps",
-  "zh": "巴黎春天",
-  "zhHant": "巴黎春天",
+  "names": {
+    "en": "Printemps",
+    "zh-Hans": "巴黎春天",
+    "zh-Hant": "巴黎春天"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "法国的百货",

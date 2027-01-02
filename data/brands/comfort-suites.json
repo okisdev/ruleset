@@ -1,7 +1,7 @@
 {
-  "name": "Comfort Suites",
-  "zh": "Comfort Suites",
-  "zhHant": "Comfort Suites",
+  "names": {
+    "en": "Comfort Suites"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

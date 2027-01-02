@@ -65,7 +65,7 @@ for lr, table in enumerate((metro, light)):
             key,
             dict(
                 name=name,
-                zh=local["zh"].removesuffix("站"),
+                zh=local["names"]["zh-Hans"].removesuffix("站"),
                 zhHant=zh,
                 codes=codes,
                 station=key,

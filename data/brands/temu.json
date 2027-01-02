@@ -1,7 +1,7 @@
 {
-  "name": "Temu",
-  "zh": "Temu",
-  "zhHant": "Temu",
+  "names": {
+    "en": "Temu"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "拼多多的跨境电商",

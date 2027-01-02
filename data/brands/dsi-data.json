@@ -1,7 +1,7 @@
 {
-  "name": "DSI Data",
-  "zh": "DSI Data",
-  "zhHant": "DSI Data",
+  "names": {
+    "en": "DSI Data"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯洛伐克的宽带",

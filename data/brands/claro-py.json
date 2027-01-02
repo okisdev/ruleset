@@ -1,7 +1,9 @@
 {
-  "name": "Claro Paraguay",
-  "zh": "Claro 巴拉圭",
-  "zhHant": "Claro 巴拉圭",
+  "names": {
+    "en": "Claro Paraguay",
+    "zh-Hans": "Claro 巴拉圭",
+    "zh-Hant": "Claro 巴拉圭"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

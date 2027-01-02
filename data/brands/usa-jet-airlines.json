@@ -1,7 +1,7 @@
 {
-  "name": "USA Jet Airlines",
-  "zh": "USA Jet Airlines",
-  "zhHant": "USA Jet Airlines",
+  "names": {
+    "en": "USA Jet Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

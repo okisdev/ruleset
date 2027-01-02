@@ -1,7 +1,7 @@
 {
-  "name": "Telus",
-  "zh": "Telus",
-  "zhHant": "Telus",
+  "names": {
+    "en": "Telus"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的运营商",

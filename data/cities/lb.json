@@ -1,8 +1,8 @@
 {
-  "babda": {"name":"B'abda","zh":"巴卜达","zhHant":"巴卜達","subdivision":"JL","position":[35.5333,33.8333],"timezone":"Asia/Beirut","population":9000,"wikidata":"Q26454"},
-  "beirut": {"name":"Beirut","zh":"贝鲁特","zhHant":"貝魯特","subdivision":"BA","position":[35.5078,33.8739],"timezone":"Asia/Beirut","population":1800000,"wikidata":"Q3820"},
-  "nabatiye-et-tahta": {"name":"Nabatiye et Tahta","zh":"纳巴泰","zhHant":"納巴泰","subdivision":"NA","position":[35.45,33.3833],"timezone":"Asia/Beirut","population":80000,"wikidata":"Q26134"},
-  "saida": {"name":"Saida","zh":"赛达","zhHant":"賽達","subdivision":"JA","position":[35.3688,33.563],"timezone":"Asia/Beirut","population":170000,"wikidata":"Q163490"},
-  "tarabulus": {"name":"Ṭarābulus","zh":"的黎波里","zhHant":"的黎波里","subdivision":"AS","position":[35.868,34.422],"timezone":"Asia/Beirut","population":530000,"wikidata":"Q168954"},
-  "zahle": {"name":"Zahlé","zh":"扎赫勒","zhHant":"扎赫勒","subdivision":"BI","position":[35.9042,33.8501],"timezone":"Asia/Beirut","population":78000,"wikidata":"Q26569"}
+  "babda": {"names":{"en":"B'abda","zh-Hans":"巴卜达","zh-Hant":"巴卜達"},"subdivision":"JL","position":[35.5333,33.8333],"timezone":"Asia/Beirut","population":9000,"wikidata":"Q26454"},
+  "beirut": {"names":{"en":"Beirut","zh-Hans":"贝鲁特","zh-Hant":"貝魯特"},"subdivision":"BA","position":[35.5078,33.8739],"timezone":"Asia/Beirut","population":1800000,"wikidata":"Q3820"},
+  "nabatiye-et-tahta": {"names":{"en":"Nabatiye et Tahta","zh-Hans":"纳巴泰","zh-Hant":"納巴泰"},"subdivision":"NA","position":[35.45,33.3833],"timezone":"Asia/Beirut","population":80000,"wikidata":"Q26134"},
+  "saida": {"names":{"en":"Saida","zh-Hans":"赛达","zh-Hant":"賽達"},"subdivision":"JA","position":[35.3688,33.563],"timezone":"Asia/Beirut","population":170000,"wikidata":"Q163490"},
+  "tarabulus": {"names":{"en":"Ṭarābulus","zh-Hans":"的黎波里","zh-Hant":"的黎波里"},"subdivision":"AS","position":[35.868,34.422],"timezone":"Asia/Beirut","population":530000,"wikidata":"Q168954"},
+  "zahle": {"names":{"en":"Zahlé","zh-Hans":"扎赫勒","zh-Hant":"扎赫勒"},"subdivision":"BI","position":[35.9042,33.8501],"timezone":"Asia/Beirut","population":78000,"wikidata":"Q26569"}
 }

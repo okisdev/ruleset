@@ -1,7 +1,9 @@
 {
-  "name": "RISE Philippines",
-  "zh": "RISE 菲律宾",
-  "zhHant": "RISE 菲律賓",
+  "names": {
+    "en": "RISE Philippines",
+    "zh-Hans": "RISE 菲律宾",
+    "zh-Hant": "RISE 菲律賓"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "DAZN",
-  "zh": "DAZN",
-  "zhHant": "DAZN",
+  "names": {
+    "en": "DAZN"
+  },
   "category": "video",
   "type": "streaming",
   "about": "体育直播",

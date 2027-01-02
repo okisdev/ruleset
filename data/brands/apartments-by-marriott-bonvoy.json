@@ -1,7 +1,7 @@
 {
-  "name": "Apartments by Marriott Bonvoy",
-  "zh": "Apartments by Marriott Bonvoy",
-  "zhHant": "Apartments by Marriott Bonvoy",
+  "names": {
+    "en": "Apartments by Marriott Bonvoy"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

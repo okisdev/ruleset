@@ -1,7 +1,7 @@
 {
-  "name": "Main Event",
-  "zh": "Main Event",
-  "zhHant": "Main Event",
+  "names": {
+    "en": "Main Event"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "美国的家庭娱乐",

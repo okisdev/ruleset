@@ -1,7 +1,7 @@
 {
-  "name": "Coral Cable Vision",
-  "zh": "Coral Cable Vision",
-  "zhHant": "Coral Cable Vision",
+  "names": {
+    "en": "Coral Cable Vision"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伯利兹的宽带",

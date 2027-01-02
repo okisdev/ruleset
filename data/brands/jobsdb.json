@@ -1,7 +1,7 @@
 {
-  "name": "JobsDB",
-  "zh": "JobsDB",
-  "zhHant": "JobsDB",
+  "names": {
+    "en": "JobsDB"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "香港的招聘",

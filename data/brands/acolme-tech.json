@@ -1,7 +1,7 @@
 {
-  "name": "Acolme Tech",
-  "zh": "Acolme Tech",
-  "zhHant": "Acolme Tech",
+  "names": {
+    "en": "Acolme Tech"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

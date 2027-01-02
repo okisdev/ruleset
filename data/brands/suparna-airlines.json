@@ -1,7 +1,9 @@
 {
-  "name": "Suparna Airlines",
-  "zh": "金鹏航空",
-  "zhHant": "金鵬航空",
+  "names": {
+    "en": "Suparna Airlines",
+    "zh-Hans": "金鹏航空",
+    "zh-Hant": "金鵬航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

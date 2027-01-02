@@ -1,7 +1,7 @@
 {
-  "name": "Ikon Pass",
-  "zh": "Ikon Pass",
-  "zhHant": "Ikon Pass",
+  "names": {
+    "en": "Ikon Pass"
+  },
   "owner": "alterra",
   "category": "lifestyle",
   "type": "fitness",

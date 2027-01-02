@@ -1,7 +1,9 @@
 {
-  "name": "Siam Paragon",
-  "zh": "暹罗百丽宫",
-  "zhHant": "暹羅百麗宮",
+  "names": {
+    "en": "Siam Paragon",
+    "zh-Hans": "暹罗百丽宫",
+    "zh-Hant": "暹羅百麗宮"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "曼谷的商场",

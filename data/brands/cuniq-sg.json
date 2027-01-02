@@ -1,7 +1,9 @@
 {
-  "name": "CUniq Singapore",
-  "zh": "中国联通新加坡",
-  "zhHant": "中國聯通新加坡",
+  "names": {
+    "en": "CUniq Singapore",
+    "zh-Hans": "中国联通新加坡",
+    "zh-Hant": "中國聯通新加坡"
+  },
   "owner": "china-unicom",
   "category": "lifestyle",
   "type": "telecom",

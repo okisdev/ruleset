@@ -1,7 +1,7 @@
 {
-  "name": "Sobeys",
-  "zh": "Sobeys",
-  "zhHant": "Sobeys",
+  "names": {
+    "en": "Sobeys"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "加拿大的超市",

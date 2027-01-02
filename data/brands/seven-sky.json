@@ -1,7 +1,7 @@
 {
-  "name": "Seven Sky",
-  "zh": "Seven Sky",
-  "zhHant": "Seven Sky",
+  "names": {
+    "en": "Seven Sky"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

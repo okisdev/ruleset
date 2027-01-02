@@ -1,7 +1,7 @@
 {
-  "name": "Bell Aliant",
-  "zh": "Bell Aliant",
-  "zhHant": "Bell Aliant",
+  "names": {
+    "en": "Bell Aliant"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

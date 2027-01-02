@@ -1,7 +1,7 @@
 {
-  "name": "Airlink",
-  "zh": "Airlink",
-  "zhHant": "Airlink",
+  "names": {
+    "en": "Airlink"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "南非的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Amtel Somalia",
-  "zh": "Amtel 索马里",
-  "zhHant": "Amtel 索馬里",
+  "names": {
+    "en": "Amtel Somalia",
+    "zh-Hans": "Amtel 索马里",
+    "zh-Hant": "Amtel 索馬里"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "索马里的运营商",

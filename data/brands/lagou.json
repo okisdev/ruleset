@@ -1,7 +1,9 @@
 {
-  "name": "Lagou",
-  "zh": "拉勾",
-  "zhHant": "拉勾",
+  "names": {
+    "en": "Lagou",
+    "zh-Hans": "拉勾",
+    "zh-Hant": "拉勾"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "招聘",

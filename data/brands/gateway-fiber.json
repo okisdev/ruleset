@@ -1,7 +1,7 @@
 {
-  "name": "Gateway Fiber",
-  "zh": "Gateway Fiber",
-  "zhHant": "Gateway Fiber",
+  "names": {
+    "en": "Gateway Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

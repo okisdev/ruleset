@@ -1,7 +1,7 @@
 {
-  "name": "Tunisair Express",
-  "zh": "Tunisair Express",
-  "zhHant": "Tunisair Express",
+  "names": {
+    "en": "Tunisair Express"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "突尼斯的航空公司",

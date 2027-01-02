@@ -1,7 +1,9 @@
 {
-  "name": "Orange Madagascar",
-  "zh": "Orange 马达加斯加",
-  "zhHant": "Orange 馬達加斯加",
+  "names": {
+    "en": "Orange Madagascar",
+    "zh-Hans": "Orange 马达加斯加",
+    "zh-Hant": "Orange 馬達加斯加"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

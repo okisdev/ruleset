@@ -11,8 +11,6 @@ export const en = {
   tag: 'en',
   /** Its own name for itself, so that anyone can find the way back. */
   self: 'English',
-  /** Which of the catalog's names to read. */
-  field: 'name' as 'name' | 'zh' | 'zhHant',
   /** Fonts of the script, when the Latin one does not cover it. */
   fonts: undefined as undefined | (() => Promise<unknown>),
   stack: ['Mokiea Sans', 'Helvetica Neue', 'Arial', 'sans-serif'] as string[],

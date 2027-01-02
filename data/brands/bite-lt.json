@@ -1,7 +1,9 @@
 {
-  "name": "Bitė Lithuania",
-  "zh": "Bitė 立陶宛",
-  "zhHant": "Bitė 立陶宛",
+  "names": {
+    "en": "Bitė Lithuania",
+    "zh-Hans": "Bitė 立陶宛",
+    "zh-Hant": "Bitė 立陶宛"
+  },
   "owner": "bite-group",
   "category": "lifestyle",
   "type": "telecom",

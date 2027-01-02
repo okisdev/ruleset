@@ -1,7 +1,7 @@
 {
-  "name": "DIRECTV Latin America",
-  "zh": "DIRECTV Latin America",
-  "zhHant": "DIRECTV Latin America",
+  "names": {
+    "en": "DIRECTV Latin America"
+  },
   "owner": "vrio",
   "category": "lifestyle",
   "type": "telecom",

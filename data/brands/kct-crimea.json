@@ -1,7 +1,7 @@
 {
-  "name": "KCT Crimea",
-  "zh": "KCT Crimea",
-  "zhHant": "KCT Crimea",
+  "names": {
+    "en": "KCT Crimea"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

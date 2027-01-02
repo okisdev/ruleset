@@ -1,7 +1,7 @@
 {
-  "name": "Labcorp",
-  "zh": "Labcorp",
-  "zhHant": "Labcorp",
+  "names": {
+    "en": "Labcorp"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的医学检验",

@@ -1,7 +1,9 @@
 {
-  "name": "ICN Armenia",
-  "zh": "ICN 亚美尼亚",
-  "zhHant": "ICN 亞美尼亞",
+  "names": {
+    "en": "ICN Armenia",
+    "zh-Hans": "ICN 亚美尼亚",
+    "zh-Hant": "ICN 亞美尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的宽带",

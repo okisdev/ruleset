@@ -1,7 +1,9 @@
 {
-  "name": "Wells Fargo",
-  "zh": "富国银行",
-  "zhHant": "富國銀行",
+  "names": {
+    "en": "Wells Fargo",
+    "zh-Hans": "富国银行",
+    "zh-Hant": "富國銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

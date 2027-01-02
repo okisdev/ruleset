@@ -1,7 +1,7 @@
 {
-  "name": "Residence Inn",
-  "zh": "Residence Inn",
-  "zhHant": "Residence Inn",
+  "names": {
+    "en": "Residence Inn"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

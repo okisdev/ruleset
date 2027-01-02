@@ -1,7 +1,9 @@
 {
-  "name": "Sun PhuQuoc Airways",
-  "zh": "太阳富国航空",
-  "zhHant": "太陽富國航空",
+  "names": {
+    "en": "Sun PhuQuoc Airways",
+    "zh-Hans": "太阳富国航空",
+    "zh-Hant": "太陽富國航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "越南的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "AXS",
-  "zh": "AXS",
-  "zhHant": "AXS",
+  "names": {
+    "en": "AXS"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "演出票务",

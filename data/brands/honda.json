@@ -1,7 +1,9 @@
 {
-  "name": "Honda",
-  "zh": "本田",
-  "zhHant": "本田",
+  "names": {
+    "en": "Honda",
+    "zh-Hans": "本田",
+    "zh-Hant": "本田"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

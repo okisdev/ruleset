@@ -1,7 +1,9 @@
 {
-  "name": "Beijing Hualian",
-  "zh": "北京华联",
-  "zhHant": "北京華聯",
+  "names": {
+    "en": "Beijing Hualian",
+    "zh-Hans": "北京华联",
+    "zh-Hant": "北京華聯"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "超市",

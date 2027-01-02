@@ -1,7 +1,7 @@
 {
-  "name": "Cartes Bancaires",
-  "zh": "Cartes Bancaires",
-  "zhHant": "Cartes Bancaires",
+  "names": {
+    "en": "Cartes Bancaires"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

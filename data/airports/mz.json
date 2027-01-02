@@ -1,14 +1,14 @@
 {
-  "beira-international-airport": {"iata":"BEW","icao":"FQBR","type":"large","name":"Beira International Airport","zh":"贝拉机场","zhHant":"貝拉機場","city":"mz-beira","timezone":"Africa/Maputo","position":[34.9076,-19.7964]},
-  "chimoio-airport": {"iata":"VPY","icao":"FQCH","type":"medium","name":"Chimoio Airport","zh":"希莫尤机场","zhHant":"希莫尤機場","city":"mz-chimoio","timezone":"Africa/Maputo","position":[33.429,-19.1513]},
-  "inhambane-airport": {"iata":"INH","icao":"FQIN","type":"medium","name":"Inhambane Airport","zh":"伊尼扬巴内机场","zhHant":"伊尼揚巴內機場","city":"mz-inhambane","timezone":"Africa/Maputo","position":[35.4085,-23.8764]},
-  "lichinga-airport": {"iata":"VXC","icao":"FQLC","type":"medium","name":"Lichinga Airport","zh":"利欣加机场","zhHant":"利欣加機場","city":"mz-lichinga","timezone":"Africa/Maputo","position":[35.2663,-13.274]},
-  "maputo-airport": {"iata":"MPM","icao":"FQMA","type":"large","name":"Maputo Airport","zh":"马普托国际机场","zhHant":"馬普托國際機場","city":"mz-maputo","timezone":"Africa/Maputo","position":[32.5726,-25.9208]},
-  "nacala-international-airport": {"iata":"MNC","icao":"FQNC","type":"medium","name":"Nacala International Airport","zh":"纳卡拉国际机场","zhHant":"納卡拉國際機場","city":"mz-nacala","timezone":"Africa/Maputo","position":[40.7122,-14.4882]},
-  "nampula-airport": {"iata":"APL","icao":"FQNP","type":"large","name":"Nampula Airport","zh":"楠普拉机场","zhHant":"楠普拉機場","city":"mz-nampula","timezone":"Africa/Maputo","position":[39.2818,-15.1056]},
-  "pemba-airport": {"iata":"POL","icao":"FQPB","type":"medium","name":"Pemba Airport","zh":"彭巴机场","zhHant":"彭巴機場","city":"mz-pemba","timezone":"Africa/Maputo","position":[40.5249,-12.9933]},
-  "quelimane-airport": {"iata":"UEL","icao":"FQQL","type":"medium","name":"Quelimane Airport","zh":"克利马内机场","zhHant":"克利馬內機場","city":"mz-quelimane","timezone":"Africa/Maputo","position":[36.8691,-17.8555]},
-  "tete-airport": {"iata":"TET","icao":"FQTT","type":"large","name":"Tete Airport","zh":"太特机场","zhHant":"太特機場","city":"mz-tete","timezone":"Africa/Maputo","position":[33.6402,-16.1048]},
-  "vilankulo-airport": {"iata":"VNX","icao":"FQVL","type":"medium","name":"Vilankulo Airport","zh":"维兰库卢什机场","zhHant":"維蘭庫盧什機場","city":"mz-vilanculos","timezone":"Africa/Maputo","position":[35.3133,-22.0184]},
-  "xai-xai-chongoene-airport": {"iata":"VJB","icao":"FQXA","type":"small","name":"Xai-Xai Chongoene Airport","zh":"赛赛机场","zhHant":"賽賽機場","city":"mz-xai-xai","timezone":"Africa/Maputo","position":[33.753,-24.8929]}
+  "beira-international-airport": {"iata":"BEW","icao":"FQBR","type":"large","names":{"en":"Beira International Airport","zh-Hans":"贝拉机场","zh-Hant":"貝拉機場"},"city":"mz-beira","timezone":"Africa/Maputo","position":[34.9076,-19.7964]},
+  "chimoio-airport": {"iata":"VPY","icao":"FQCH","type":"medium","names":{"en":"Chimoio Airport","zh-Hans":"希莫尤机场","zh-Hant":"希莫尤機場"},"city":"mz-chimoio","timezone":"Africa/Maputo","position":[33.429,-19.1513]},
+  "inhambane-airport": {"iata":"INH","icao":"FQIN","type":"medium","names":{"en":"Inhambane Airport","zh-Hans":"伊尼扬巴内机场","zh-Hant":"伊尼揚巴內機場"},"city":"mz-inhambane","timezone":"Africa/Maputo","position":[35.4085,-23.8764]},
+  "lichinga-airport": {"iata":"VXC","icao":"FQLC","type":"medium","names":{"en":"Lichinga Airport","zh-Hans":"利欣加机场","zh-Hant":"利欣加機場"},"city":"mz-lichinga","timezone":"Africa/Maputo","position":[35.2663,-13.274]},
+  "maputo-airport": {"iata":"MPM","icao":"FQMA","type":"large","names":{"en":"Maputo Airport","zh-Hans":"马普托国际机场","zh-Hant":"馬普托國際機場"},"city":"mz-maputo","timezone":"Africa/Maputo","position":[32.5726,-25.9208]},
+  "nacala-international-airport": {"iata":"MNC","icao":"FQNC","type":"medium","names":{"en":"Nacala International Airport","zh-Hans":"纳卡拉国际机场","zh-Hant":"納卡拉國際機場"},"city":"mz-nacala","timezone":"Africa/Maputo","position":[40.7122,-14.4882]},
+  "nampula-airport": {"iata":"APL","icao":"FQNP","type":"large","names":{"en":"Nampula Airport","zh-Hans":"楠普拉机场","zh-Hant":"楠普拉機場"},"city":"mz-nampula","timezone":"Africa/Maputo","position":[39.2818,-15.1056]},
+  "pemba-airport": {"iata":"POL","icao":"FQPB","type":"medium","names":{"en":"Pemba Airport","zh-Hans":"彭巴机场","zh-Hant":"彭巴機場"},"city":"mz-pemba","timezone":"Africa/Maputo","position":[40.5249,-12.9933]},
+  "quelimane-airport": {"iata":"UEL","icao":"FQQL","type":"medium","names":{"en":"Quelimane Airport","zh-Hans":"克利马内机场","zh-Hant":"克利馬內機場"},"city":"mz-quelimane","timezone":"Africa/Maputo","position":[36.8691,-17.8555]},
+  "tete-airport": {"iata":"TET","icao":"FQTT","type":"large","names":{"en":"Tete Airport","zh-Hans":"太特机场","zh-Hant":"太特機場"},"city":"mz-tete","timezone":"Africa/Maputo","position":[33.6402,-16.1048]},
+  "vilankulo-airport": {"iata":"VNX","icao":"FQVL","type":"medium","names":{"en":"Vilankulo Airport","zh-Hans":"维兰库卢什机场","zh-Hant":"維蘭庫盧什機場"},"city":"mz-vilanculos","timezone":"Africa/Maputo","position":[35.3133,-22.0184]},
+  "xai-xai-chongoene-airport": {"iata":"VJB","icao":"FQXA","type":"small","names":{"en":"Xai-Xai Chongoene Airport","zh-Hans":"赛赛机场","zh-Hant":"賽賽機場"},"city":"mz-xai-xai","timezone":"Africa/Maputo","position":[33.753,-24.8929]}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "Vodafone CU",
-  "zh": "Vodafone CU",
-  "zhHant": "Vodafone CU",
+  "names": {
+    "en": "Vodafone CU"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

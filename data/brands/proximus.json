@@ -1,7 +1,7 @@
 {
-  "name": "Proximus",
-  "zh": "Proximus",
-  "zhHant": "Proximus",
+  "names": {
+    "en": "Proximus"
+  },
   "owner": "proximus-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Telekom Malaysia",
-  "zh": "马来西亚电讯",
-  "zhHant": "馬來西亞電訊",
+  "names": {
+    "en": "Telekom Malaysia",
+    "zh-Hans": "马来西亚电讯",
+    "zh-Hant": "馬來西亞電訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的运营商",

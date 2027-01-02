@@ -1,7 +1,7 @@
 {
-  "name": "Talkie Communications",
-  "zh": "Talkie Communications",
-  "zhHant": "Talkie Communications",
+  "names": {
+    "en": "Talkie Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

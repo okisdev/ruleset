@@ -1,7 +1,7 @@
 {
-  "name": "Registry Collection",
-  "zh": "Registry Collection",
-  "zhHant": "Registry Collection",
+  "names": {
+    "en": "Registry Collection"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

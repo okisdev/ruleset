@@ -1,7 +1,9 @@
 {
-  "name": "Deloitte",
-  "zh": "德勤",
-  "zhHant": "德勤",
+  "names": {
+    "en": "Deloitte",
+    "zh-Hans": "德勤",
+    "zh-Hant": "德勤"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "会计与咨询",

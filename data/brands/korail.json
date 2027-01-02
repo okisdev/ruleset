@@ -1,7 +1,9 @@
 {
-  "name": "Korail",
-  "zh": "韩国铁道公社",
-  "zhHant": "韓國鐵道公社",
+  "names": {
+    "en": "Korail",
+    "zh-Hans": "韩国铁道公社",
+    "zh-Hant": "韓國鐵道公社"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "韩国的铁路",

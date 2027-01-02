@@ -1,7 +1,7 @@
 {
-  "name": "GOGOX",
-  "zh": "GOGOX",
-  "zhHant": "GOGOX",
+  "names": {
+    "en": "GOGOX"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "货运",

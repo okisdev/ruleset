@@ -1,9 +1,9 @@
 {
-  "golela": {"name":"Golela","zh":"戈莱拉","zhHant":"戈萊拉","subdivision":"SH","position":[31.9,-27.2962],"timezone":"Africa/Mbabane","population":3700,"wikidata":"Q310006"},
-  "hlatikulu": {"name":"Hlatikulu","zh":"赫拉蒂库卢","zhHant":"赫拉蒂庫盧","subdivision":"SH","position":[31.4167,-27],"timezone":"Africa/Mbabane","population":2700,"wikidata":"Q3235603"},
-  "lobamba": {"name":"Lobamba","zh":"洛班巴","zhHant":"洛班巴","subdivision":"MA","position":[31.2,-26.4667],"timezone":"Africa/Mbabane","population":9800,"wikidata":"Q101418"},
-  "manzini": {"name":"Manzini","zh":"曼齐尼","zhHant":"曼齊尼","subdivision":"MA","position":[31.388,-26.495],"timezone":"Africa/Mbabane","population":110000,"wikidata":"Q495730"},
-  "mbabane": {"name":"Mbabane","zh":"墨巴本","zhHant":"墨巴本","subdivision":"HH","position":[31.1333,-26.3167],"timezone":"Africa/Mbabane","population":90000,"wikidata":"Q3904"},
-  "piggs-peak": {"name":"Piggs Peak","zh":"皮格斯皮克","zhHant":"皮格斯皮克","subdivision":"HH","position":[31.247,-25.961],"timezone":"Africa/Mbabane","population":5800,"wikidata":"Q1950487"},
-  "siteki": {"name":"Siteki","zh":"锡泰基","zhHant":"錫泰基","subdivision":"LU","position":[31.952,-26.455],"timezone":"Africa/Mbabane","population":6200,"wikidata":"Q2300140"}
+  "golela": {"names":{"en":"Golela","zh-Hans":"戈莱拉","zh-Hant":"戈萊拉"},"subdivision":"SH","position":[31.9,-27.2962],"timezone":"Africa/Mbabane","population":3700,"wikidata":"Q310006"},
+  "hlatikulu": {"names":{"en":"Hlatikulu","zh-Hans":"赫拉蒂库卢","zh-Hant":"赫拉蒂庫盧"},"subdivision":"SH","position":[31.4167,-27],"timezone":"Africa/Mbabane","population":2700,"wikidata":"Q3235603"},
+  "lobamba": {"names":{"en":"Lobamba","zh-Hans":"洛班巴","zh-Hant":"洛班巴"},"subdivision":"MA","position":[31.2,-26.4667],"timezone":"Africa/Mbabane","population":9800,"wikidata":"Q101418"},
+  "manzini": {"names":{"en":"Manzini","zh-Hans":"曼齐尼","zh-Hant":"曼齊尼"},"subdivision":"MA","position":[31.388,-26.495],"timezone":"Africa/Mbabane","population":110000,"wikidata":"Q495730"},
+  "mbabane": {"names":{"en":"Mbabane","zh-Hans":"墨巴本","zh-Hant":"墨巴本"},"subdivision":"HH","position":[31.1333,-26.3167],"timezone":"Africa/Mbabane","population":90000,"wikidata":"Q3904"},
+  "piggs-peak": {"names":{"en":"Piggs Peak","zh-Hans":"皮格斯皮克","zh-Hant":"皮格斯皮克"},"subdivision":"HH","position":[31.247,-25.961],"timezone":"Africa/Mbabane","population":5800,"wikidata":"Q1950487"},
+  "siteki": {"names":{"en":"Siteki","zh-Hans":"锡泰基","zh-Hant":"錫泰基"},"subdivision":"LU","position":[31.952,-26.455],"timezone":"Africa/Mbabane","population":6200,"wikidata":"Q2300140"}
 }

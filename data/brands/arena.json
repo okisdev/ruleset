@@ -1,7 +1,9 @@
 {
-  "name": "arena",
-  "zh": "阿瑞娜",
-  "zhHant": "阿瑞娜",
+  "names": {
+    "en": "arena",
+    "zh-Hans": "阿瑞娜",
+    "zh-Hant": "阿瑞娜"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "泳衣",

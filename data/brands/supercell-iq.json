@@ -1,7 +1,7 @@
 {
-  "name": "Supercell Network",
-  "zh": "Supercell Network",
-  "zhHant": "Supercell Network",
+  "names": {
+    "en": "Supercell Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的宽带",

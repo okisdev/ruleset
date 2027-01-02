@@ -1,7 +1,7 @@
 {
-  "name": "HBC",
-  "zh": "HBC",
-  "zhHant": "HBC",
+  "names": {
+    "en": "HBC"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

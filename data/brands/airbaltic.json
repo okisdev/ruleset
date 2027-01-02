@@ -1,7 +1,9 @@
 {
-  "name": "AirBaltic",
-  "zh": "波罗的海航空",
-  "zhHant": "波羅的海航空",
+  "names": {
+    "en": "AirBaltic",
+    "zh-Hans": "波罗的海航空",
+    "zh-Hant": "波羅的海航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "拉脱维亚的航空公司",

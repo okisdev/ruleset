@@ -1,7 +1,7 @@
 {
-  "bo": {"name":"Bo","zh":"博城","zhHant":"博城","subdivision":"S","position":[-11.74,7.97],"timezone":"Africa/Freetown","population":170000,"wikidata":"Q844878"},
-  "freetown": {"name":"Freetown","zh":"弗里敦","zhHant":"自由城","subdivision":"W","position":[-13.2362,8.472],"timezone":"Africa/Freetown","population":830000,"wikidata":"Q3780"},
-  "kenema": {"name":"Kenema","zh":"凯内马","zhHant":"凱內馬","subdivision":"E","position":[-11.19,7.8804],"timezone":"Africa/Freetown","population":140000,"wikidata":"Q634698"},
-  "koidu": {"name":"Koidu","zh":"考度","zhHant":"考度","subdivision":"E","position":[-10.85,8.4405],"timezone":"Africa/Freetown","population":88000,"wikidata":"Q1002580"},
-  "makeni": {"name":"Makeni","zh":"马卡尼","zhHant":"馬卡尼","subdivision":"N","position":[-12.05,8.8804],"timezone":"Africa/Freetown","population":88000,"wikidata":"Q42678"}
+  "bo": {"names":{"en":"Bo","zh-Hans":"博城","zh-Hant":"博城"},"subdivision":"S","position":[-11.74,7.97],"timezone":"Africa/Freetown","population":170000,"wikidata":"Q844878"},
+  "freetown": {"names":{"en":"Freetown","zh-Hans":"弗里敦","zh-Hant":"自由城"},"subdivision":"W","position":[-13.2362,8.472],"timezone":"Africa/Freetown","population":830000,"wikidata":"Q3780"},
+  "kenema": {"names":{"en":"Kenema","zh-Hans":"凯内马","zh-Hant":"凱內馬"},"subdivision":"E","position":[-11.19,7.8804],"timezone":"Africa/Freetown","population":140000,"wikidata":"Q634698"},
+  "koidu": {"names":{"en":"Koidu","zh-Hans":"考度","zh-Hant":"考度"},"subdivision":"E","position":[-10.85,8.4405],"timezone":"Africa/Freetown","population":88000,"wikidata":"Q1002580"},
+  "makeni": {"names":{"en":"Makeni","zh-Hans":"马卡尼","zh-Hant":"馬卡尼"},"subdivision":"N","position":[-12.05,8.8804],"timezone":"Africa/Freetown","population":88000,"wikidata":"Q42678"}
 }

@@ -1,13 +1,13 @@
 {
-  "ABMZMZMA": {"name":"Absa Bank Mocambique, SA","lei":"2138004B6ZS1X5867V18"},
-  "ABNGMZMA": {"name":"ACCESS BANK MOZAMBIQUE, SA","lei":"254900LEOSX6Y17RPE51"},
-  "BDIGMZMA": {"name":"BANCO BIG MOCAMBIQUE, S.A","lei":"213800N6OUNPDR663I59"},
-  "BIMOMZMX": {"name":"BIM - Banco Internacional de Moçambique S.A.","lei":"5299006MMI32KTCSSY64"},
-  "BMOCMZMA": {"name":"BANCO DE MOÇAMBIQUE","lei":"549300JHIZVM4UYRQQ16"},
-  "CGDIMZMA": {"name":"BANCO COMERCIAL E DE INVESTIMENTOS, SA","lei":"549300EOJN4BEHRL0W82"},
-  "ECOCMZMP": {"name":"Ecobank Moçambique, SA","lei":"25490019262YKP45AM56"},
-  "FRCGMZMA": {"name":"First Capital Bank, S.A","lei":"54930068KMXVMZWEHC13"},
-  "MAISMZMA": {"name":"BANCO MAIS S.A.","lei":"549300NT3PLD3ZTLM664"},
-  "MOZAMZMA": {"name":"MOZA BANCO, SA","lei":"549300MH1CUE6VRR3922"},
-  "SBICMZMX": {"name":"Standard Bank, S.A.","lei":"254900HGPMNT217PC798"}
+  "ABMZMZMA": {"names":{"en":"Absa Bank Mocambique, SA"},"lei":"2138004B6ZS1X5867V18"},
+  "ABNGMZMA": {"names":{"en":"ACCESS BANK MOZAMBIQUE, SA"},"lei":"254900LEOSX6Y17RPE51"},
+  "BDIGMZMA": {"names":{"en":"BANCO BIG MOCAMBIQUE, S.A"},"lei":"213800N6OUNPDR663I59"},
+  "BIMOMZMX": {"names":{"en":"BIM - Banco Internacional de Moçambique S.A."},"lei":"5299006MMI32KTCSSY64"},
+  "BMOCMZMA": {"names":{"en":"BANCO DE MOÇAMBIQUE"},"lei":"549300JHIZVM4UYRQQ16"},
+  "CGDIMZMA": {"names":{"en":"BANCO COMERCIAL E DE INVESTIMENTOS, SA"},"lei":"549300EOJN4BEHRL0W82"},
+  "ECOCMZMP": {"names":{"en":"Ecobank Moçambique, SA"},"lei":"25490019262YKP45AM56"},
+  "FRCGMZMA": {"names":{"en":"First Capital Bank, S.A"},"lei":"54930068KMXVMZWEHC13"},
+  "MAISMZMA": {"names":{"en":"BANCO MAIS S.A."},"lei":"549300NT3PLD3ZTLM664"},
+  "MOZAMZMA": {"names":{"en":"MOZA BANCO, SA"},"lei":"549300MH1CUE6VRR3922"},
+  "SBICMZMX": {"names":{"en":"Standard Bank, S.A."},"lei":"254900HGPMNT217PC798"}
 }

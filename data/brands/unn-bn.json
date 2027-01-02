@@ -1,7 +1,7 @@
 {
-  "name": "Unified National Networks",
-  "zh": "Unified National Networks",
-  "zhHant": "Unified National Networks",
+  "names": {
+    "en": "Unified National Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "文莱的运营商",

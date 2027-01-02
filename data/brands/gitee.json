@@ -1,7 +1,9 @@
 {
-  "name": "Gitee",
-  "zh": "码云",
-  "zhHant": "碼雲",
+  "names": {
+    "en": "Gitee",
+    "zh-Hans": "码云",
+    "zh-Hant": "碼雲"
+  },
   "category": "developer",
   "type": "software",
   "about": "代码托管",

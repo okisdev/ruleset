@@ -1,7 +1,9 @@
 {
-  "name": "Guangzhou Baiyun International Airport",
-  "zh": "广州白云国际机场",
-  "zhHant": "廣州白雲國際機場",
+  "names": {
+    "en": "Guangzhou Baiyun International Airport",
+    "zh-Hans": "广州白云国际机场",
+    "zh-Hant": "廣州白雲國際機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "机场",

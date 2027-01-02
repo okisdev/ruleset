@@ -1,7 +1,9 @@
 {
-  "name": "Pfizer",
-  "zh": "辉瑞",
-  "zhHant": "輝瑞",
+  "names": {
+    "en": "Pfizer",
+    "zh-Hans": "辉瑞",
+    "zh-Hant": "輝瑞"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药",

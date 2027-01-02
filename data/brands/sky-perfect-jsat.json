@@ -1,7 +1,7 @@
 {
-  "name": "SKY Perfect JSAT",
-  "zh": "SKY Perfect JSAT",
-  "zhHant": "SKY Perfect JSAT",
+  "names": {
+    "en": "SKY Perfect JSAT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的卫星通信",

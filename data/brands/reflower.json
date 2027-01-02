@@ -1,7 +1,9 @@
 {
-  "name": "Reflower",
-  "zh": "花点时间",
-  "zhHant": "花點時間",
+  "names": {
+    "en": "Reflower",
+    "zh-Hans": "花点时间",
+    "zh-Hant": "花點時間"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "鲜花",

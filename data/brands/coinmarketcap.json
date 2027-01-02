@@ -1,7 +1,7 @@
 {
-  "name": "CoinMarketCap",
-  "zh": "CoinMarketCap",
-  "zhHant": "CoinMarketCap",
+  "names": {
+    "en": "CoinMarketCap"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "币价行情",

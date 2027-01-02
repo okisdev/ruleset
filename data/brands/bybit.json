@@ -1,7 +1,7 @@
 {
-  "name": "Bybit",
-  "zh": "Bybit",
-  "zhHant": "Bybit",
+  "names": {
+    "en": "Bybit"
+  },
   "category": "finance",
   "type": "crypto",
   "domains": [

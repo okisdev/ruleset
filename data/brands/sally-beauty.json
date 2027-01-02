@@ -1,7 +1,7 @@
 {
-  "name": "Sally Beauty",
-  "zh": "Sally Beauty",
-  "zhHant": "Sally Beauty",
+  "names": {
+    "en": "Sally Beauty"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "美国的美发用品",

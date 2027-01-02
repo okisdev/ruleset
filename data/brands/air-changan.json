@@ -1,7 +1,9 @@
 {
-  "name": "Air Changan",
-  "zh": "长安航空",
-  "zhHant": "長安航空",
+  "names": {
+    "en": "Air Changan",
+    "zh-Hans": "长安航空",
+    "zh-Hant": "長安航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

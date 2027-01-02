@@ -1,7 +1,7 @@
 {
-  "name": "CleanShot",
-  "zh": "CleanShot",
-  "zhHant": "CleanShot",
+  "names": {
+    "en": "CleanShot"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

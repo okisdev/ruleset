@@ -1,7 +1,7 @@
 {
-  "name": "Big River Communications",
-  "zh": "Big River Communications",
-  "zhHant": "Big River Communications",
+  "names": {
+    "en": "Big River Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

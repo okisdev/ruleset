@@ -1,7 +1,9 @@
 {
-  "name": "Ziroom",
-  "zh": "自如",
-  "zhHant": "自如",
+  "names": {
+    "en": "Ziroom",
+    "zh-Hans": "自如",
+    "zh-Hant": "自如"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "长租公寓",

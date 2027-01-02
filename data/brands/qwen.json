@@ -1,7 +1,9 @@
 {
-  "name": "Qwen",
-  "zh": "通义千问",
-  "zhHant": "通義千問",
+  "names": {
+    "en": "Qwen",
+    "zh-Hans": "通义千问",
+    "zh-Hant": "通義千問"
+  },
   "owner": "alibaba",
   "category": "ai",
   "type": "ai",

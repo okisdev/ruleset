@@ -1,7 +1,9 @@
 {
-  "name": "099 Israel",
-  "zh": "099 以色列",
-  "zhHant": "099 以色列",
+  "names": {
+    "en": "099 Israel",
+    "zh-Hans": "099 以色列",
+    "zh-Hant": "099 以色列"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "以色列的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Aetna",
-  "zh": "安泰",
-  "zhHant": "安泰",
+  "names": {
+    "en": "Aetna",
+    "zh-Hans": "安泰",
+    "zh-Hant": "安泰"
+  },
   "owner": "cvs-health",
   "category": "finance",
   "type": "insurance",

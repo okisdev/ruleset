@@ -1,7 +1,7 @@
 {
-  "name": "Gulf Space Technology",
-  "zh": "Gulf Space Technology",
-  "zhHant": "Gulf Space Technology",
+  "names": {
+    "en": "Gulf Space Technology"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "泰国的卫星通信",

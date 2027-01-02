@@ -1,7 +1,7 @@
 {
-  "name": "CityFibre",
-  "zh": "CityFibre",
-  "zhHant": "CityFibre",
+  "names": {
+    "en": "CityFibre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

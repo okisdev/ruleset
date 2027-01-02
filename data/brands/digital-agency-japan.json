@@ -1,7 +1,9 @@
 {
-  "name": "Digital Agency Japan",
-  "zh": "日本数字厅",
-  "zhHant": "日本數字廳",
+  "names": {
+    "en": "Digital Agency Japan",
+    "zh-Hans": "日本数字厅",
+    "zh-Hant": "日本數字廳"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "入境手续",

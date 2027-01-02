@@ -1,7 +1,9 @@
 {
-  "name": "Jenny Internet Eswatini",
-  "zh": "Jenny Internet 斯威士兰",
-  "zhHant": "Jenny Internet 斯威士蘭",
+  "names": {
+    "en": "Jenny Internet Eswatini",
+    "zh-Hans": "Jenny Internet 斯威士兰",
+    "zh-Hant": "Jenny Internet 斯威士蘭"
+  },
   "owner": "jenny-internet",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "So-net Japan",
-  "zh": "So-net 日本",
-  "zhHant": "So-net 日本",
+  "names": {
+    "en": "So-net Japan",
+    "zh-Hans": "So-net 日本",
+    "zh-Hant": "So-net 日本"
+  },
   "owner": "sony-network-communications",
   "category": "lifestyle",
   "type": "telecom",

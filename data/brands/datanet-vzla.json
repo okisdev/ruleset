@@ -1,7 +1,9 @@
 {
-  "name": "Datanet Venezuela",
-  "zh": "Datanet 委内瑞拉",
-  "zhHant": "Datanet 委內瑞拉",
+  "names": {
+    "en": "Datanet Venezuela",
+    "zh-Hans": "Datanet 委内瑞拉",
+    "zh-Hant": "Datanet 委內瑞拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

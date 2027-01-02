@@ -1,7 +1,7 @@
 {
-  "name": "Poshmark",
-  "zh": "Poshmark",
-  "zhHant": "Poshmark",
+  "names": {
+    "en": "Poshmark"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "二手服装",

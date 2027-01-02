@@ -1,10 +1,10 @@
 {
-  "012bh1w56": {"name":"Hôpital 20 Août","place":"Casablanca","position":[-7.6114,33.5883],"near":true,"domains":["chuibnrochd.ma"],"url":"https://www.chuibnrochd.ma/fr/chu.php?id_rub=5&id_srub=14&id_ssrub=46&ty=2","established":1930,"links":0},
-  "02cfbec64": {"name":"Hôpital Militaire Avicenne","place":"Marrakesh","position":[-8.0212,31.6348],"links":0},
-  "02x0hgx61": {"name":"Hôpital Militaire Moulay Ismail","place":"Meknes","position":[-5.5235,33.8889],"links":0},
-  "038zpvz53": {"name":"Centre Hospitalier Ibn Sina","aliases":["CHIS","CHU Ibn Sina","Hospital Ibn Sina","Hôpital Ibn Sina-Rabat","Ibn Sina Hospital"],"place":"Rabat","position":[-6.8511,33.9843],"domains":["chis.ma","churabat.ma"],"url":"https://www.churabat.ma","established":2008,"links":4},
-  "03g26ah87": {"name":"Hôpital Universitaire International Cheikh Khalifa","local":"المستشفى الجامعي الدولي الشيخ زايد","aliases":["HCK"],"place":"Casablanca","position":[-7.6114,33.5883],"near":true,"domains":["hck.ma"],"url":"https://www.hck.ma/","links":0},
-  "03m2nqg26": {"name":"Centre Hospitalier Universitaire Hassan II","aliases":["Hassan II University Hospital"],"place":"Fes","position":[-4.9624,34.0047],"domains":["chu-fes.ma"],"url":"https://chu-fes.ma/","established":2009,"links":3},
-  "04bmqy315": {"name":"Centre Hospitalo-Universitaire Mohammed VI d'Oujda","local":"المركز الاستشفائي الجامعي محمد السادس-وجدة","aliases":["CHU Mohammed VI Oujda","CHU Oujda","Centre Hospitalier Universitaire d’Oujda","Mohammed VI University Hospital, Oujda"],"place":"Oujda","position":[-1.9106,34.6565],"domains":["chuoujda.ma"],"url":"https://www.chuoujda.ma","links":3},
-  "05n0m7p40": {"name":"Hôpital El Ayachi","place":"Salé","position":[-6.7985,34.0531],"near":true,"domains":["churabat.ma"],"url":"https://www.churabat.ma/index.php/hopital-el-ayachi","links":0}
+  "012bh1w56": {"names":{"en":"Hôpital 20 Août"},"place":"Casablanca","position":[-7.6114,33.5883],"near":true,"domains":["chuibnrochd.ma"],"url":"https://www.chuibnrochd.ma/fr/chu.php?id_rub=5&id_srub=14&id_ssrub=46&ty=2","established":1930,"links":0},
+  "02cfbec64": {"names":{"en":"Hôpital Militaire Avicenne"},"place":"Marrakesh","position":[-8.0212,31.6348],"links":0},
+  "02x0hgx61": {"names":{"en":"Hôpital Militaire Moulay Ismail"},"place":"Meknes","position":[-5.5235,33.8889],"links":0},
+  "038zpvz53": {"names":{"en":"Centre Hospitalier Ibn Sina"},"aliases":["CHIS","CHU Ibn Sina","Hospital Ibn Sina","Hôpital Ibn Sina-Rabat","Ibn Sina Hospital"],"place":"Rabat","position":[-6.8511,33.9843],"domains":["chis.ma","churabat.ma"],"url":"https://www.churabat.ma","established":2008,"links":4},
+  "03g26ah87": {"names":{"en":"Hôpital Universitaire International Cheikh Khalifa","ar":"المستشفى الجامعي الدولي الشيخ زايد"},"aliases":["HCK"],"place":"Casablanca","position":[-7.6114,33.5883],"near":true,"domains":["hck.ma"],"url":"https://www.hck.ma/","links":0},
+  "03m2nqg26": {"names":{"en":"Centre Hospitalier Universitaire Hassan II"},"aliases":["Hassan II University Hospital"],"place":"Fes","position":[-4.9624,34.0047],"domains":["chu-fes.ma"],"url":"https://chu-fes.ma/","established":2009,"links":3},
+  "04bmqy315": {"names":{"en":"Centre Hospitalo-Universitaire Mohammed VI d'Oujda","ar":"المركز الاستشفائي الجامعي محمد السادس-وجدة"},"aliases":["CHU Mohammed VI Oujda","CHU Oujda","Centre Hospitalier Universitaire d’Oujda","Mohammed VI University Hospital, Oujda"],"place":"Oujda","position":[-1.9106,34.6565],"domains":["chuoujda.ma"],"url":"https://www.chuoujda.ma","links":3},
+  "05n0m7p40": {"names":{"en":"Hôpital El Ayachi"},"place":"Salé","position":[-6.7985,34.0531],"near":true,"domains":["churabat.ma"],"url":"https://www.churabat.ma/index.php/hopital-el-ayachi","links":0}
 }

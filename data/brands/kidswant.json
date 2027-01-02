@@ -1,7 +1,9 @@
 {
-  "name": "Kidswant",
-  "zh": "孩子王",
-  "zhHant": "孩子王",
+  "names": {
+    "en": "Kidswant",
+    "zh-Hans": "孩子王",
+    "zh-Hant": "孩子王"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "母婴连锁",

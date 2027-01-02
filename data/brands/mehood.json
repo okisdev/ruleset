@@ -1,7 +1,9 @@
 {
-  "name": "Mehood Hotel",
-  "zh": "美豪酒店",
-  "zhHant": "美豪酒店",
+  "names": {
+    "en": "Mehood Hotel",
+    "zh-Hans": "美豪酒店",
+    "zh-Hant": "美豪酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "中端酒店",

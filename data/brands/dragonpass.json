@@ -1,7 +1,9 @@
 {
-  "name": "DragonPass",
-  "zh": "龙腾出行",
-  "zhHant": "龍騰出行",
+  "names": {
+    "en": "DragonPass",
+    "zh-Hans": "龙腾出行",
+    "zh-Hant": "龍騰出行"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "机场贵宾室",

@@ -1,3 +1,3 @@
 {
-  "04wk53b95": {"name":"University of Djibouti","local":"Université de djibouti","aliases":["UD"],"place":"Djibouti","position":[43.117,11.5381],"domains":["univ.edu.dj"],"url":"https://www.univ.edu.dj/","established":2006,"links":13}
+  "04wk53b95": {"names":{"en":"University of Djibouti","fr":"Université de djibouti"},"aliases":["UD"],"place":"Djibouti","position":[43.117,11.5381],"domains":["univ.edu.dj"],"url":"https://www.univ.edu.dj/","established":2006,"links":13}
 }

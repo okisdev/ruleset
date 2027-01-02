@@ -1,3 +1,3 @@
 {
-  "john-a-osborne-airport": {"iata":"MNI","icao":"TRPG","type":"large","name":"John A. Osborne Airport","zh":"约翰·奥斯本机场","zhHant":"約翰·奧斯本機場","city":"ms-montserrat","timezone":"America/Montserrat","position":[-62.1932,16.7918]}
+  "john-a-osborne-airport": {"iata":"MNI","icao":"TRPG","type":"large","names":{"en":"John A. Osborne Airport","zh-Hans":"约翰·奥斯本机场","zh-Hant":"約翰·奧斯本機場"},"city":"ms-montserrat","timezone":"America/Montserrat","position":[-62.1932,16.7918]}
 }

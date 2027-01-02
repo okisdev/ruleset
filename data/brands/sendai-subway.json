@@ -1,7 +1,9 @@
 {
-  "name": "Sendai Subway",
-  "zh": "仙台市地铁",
-  "zhHant": "仙台市地鐵",
+  "names": {
+    "en": "Sendai Subway",
+    "zh-Hans": "仙台市地铁",
+    "zh-Hant": "仙台市地鐵"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的地铁",

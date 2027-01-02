@@ -1,7 +1,9 @@
 {
-  "name": "Tantan",
-  "zh": "探探",
-  "zhHant": "探探",
+  "names": {
+    "en": "Tantan",
+    "zh-Hans": "探探",
+    "zh-Hant": "探探"
+  },
   "category": "social",
   "type": "dating",
   "about": "交友",

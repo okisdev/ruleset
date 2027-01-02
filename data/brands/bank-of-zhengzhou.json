@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Zhengzhou",
-  "zh": "郑州银行",
-  "zhHant": "鄭州銀行",
+  "names": {
+    "en": "Bank of Zhengzhou",
+    "zh-Hans": "郑州银行",
+    "zh-Hant": "鄭州銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "Canopy by Hilton",
-  "zh": "希尔顿嘉悦里酒店",
-  "zhHant": "希爾頓嘉悅里酒店",
+  "names": {
+    "en": "Canopy by Hilton",
+    "zh-Hans": "希尔顿嘉悦里酒店",
+    "zh-Hant": "希爾頓嘉悅里酒店"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "Alliance Broadband",
-  "zh": "Alliance Broadband",
-  "zhHant": "Alliance Broadband",
+  "names": {
+    "en": "Alliance Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

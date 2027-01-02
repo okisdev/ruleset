@@ -1,3 +1,4 @@
+import { textIn, textsOf, titleOf } from 'atlas-pipeline/languages';
 import { MapPinIcon } from '@mokiea/react/icon';
 import { kilometers } from 'atlas-pipeline/distance';
 import type { Link, Place } from 'atlas-pipeline/transport/model';
@@ -52,7 +53,11 @@ function Exits({ view, route, go }: Props) {
             </span>
           ))}
       </nav>
-      {door && <p className="note">{[door.ref, door.name, door.local, marks(door)].filter(Boolean).join(' · ')}</p>}
+      {door && (
+        <p className="note">
+          {[door.ref, ...textsOf({ names: door.names ?? {} }), marks(door)].filter(Boolean).join(' · ')}
+        </p>
+      )}
     </section>
   );
 }
@@ -68,7 +73,7 @@ function Walks({ view, route, go }: Props) {
   const about = ({ from, to, exit, entry, stepFree, indoor, paid, kind }: Link) => {
     const start = inside.has(to) ? net.place(from) : undefined;
     return [
-      start && `${l.from} ${operatorNames(net, start.operators, words) || start[words.field]}`,
+      start && `${l.from} ${operatorNames(net, start.operators, words) || titleOf(start, words.tag)}`,
       inside.has(to) && operatorNames(net, net.place(to)?.operators, words),
       exit && entry ? `${exit} → ${entry}` : (exit ?? entry),
       stepFree && l.stepFree,
@@ -110,7 +115,7 @@ function Walks({ view, route, go }: Props) {
 
 /** Stations of other networks and airports of the directory close by. */
 function Near({ view, directory, go }: Props) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const { net } = view;
   const stop = view.stop!;
   const stations = useAsked(regionOf(stop), stationsAt);
@@ -122,7 +127,7 @@ function Near({ view, directory, go }: Props) {
       .map((station) => ({
         key: station.id,
         to: { place: station.region, station: station.id },
-        name: station[field],
+        name: titleOf(station, tag),
         position: station.position,
         most: stationsWithin,
       })),
@@ -131,7 +136,7 @@ function Near({ view, directory, go }: Props) {
       .map((airport) => ({
         key: airport.id,
         to: airportRoute(airport),
-        name: [airport.iata, airport[field]].filter(Boolean).join(' · '),
+        name: [airport.iata, titleOf(airport, tag)].filter(Boolean).join(' · '),
         position: airport.position,
         most: airportsWithin,
       })),
@@ -170,16 +175,17 @@ function Around(props: Props) {
 }
 
 function Facilities({ view }: Props) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const { net, places } = view;
   const asked = useAsked(net.has('facilities') ? net.entry.id : undefined, facilitiesOf);
   if (!net.has('facilities')) return null;
   if (!asked.value) return <Waiting {...asked} />;
-  const i = field === 'name' ? 0 : 1;
   const { kinds, places: held } = asked.value;
   const rows = new Set(
     places.flatMap((id) =>
-      (held[id] ?? []).map(([kind, where, zh]) => [kinds[kind][i], i ? zh : where].filter(Boolean).join(' · ')),
+      (held[id] ?? []).map(([kind, where]) =>
+        [textIn(kinds[kind], tag), textIn(where, tag)].filter(Boolean).join(' · '),
+      ),
     ),
   );
   return (
@@ -224,7 +230,7 @@ function Parts({ view, route, go }: Props) {
 
 /** Where else the place leads: what it is part of, its page in the directory and its airport. */
 function About({ view, route, go, stop, directory }: Props & { stop: Place }) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const { net } = view;
   const parent = net.place(stop.parent);
   const airport = directory.airports.find(({ id }) => id === stop.airport);
@@ -234,7 +240,7 @@ function About({ view, route, go, stop, directory }: Props & { stop: Place }) {
       <nav className="chips">
         {parent && (
           <Go go={go} to={placeRoute(route, parent.id)}>
-            {l.partOf} {parent[field]}
+            {l.partOf} {titleOf(parent, tag)}
           </Go>
         )}
         {stop.listed && (
@@ -264,11 +270,11 @@ function About({ view, route, go, stop, directory }: Props & { stop: Place }) {
 }
 
 function Guides({ view, stop }: Pick<Props, 'view'> & { stop: Place }) {
-  const { field } = useWords();
+  const { tag } = useWords();
   const { net } = view;
-  const guides = (net.entry.guides ?? []).flatMap(({ schemes, address, ...names }) => {
+  const guides = (net.entry.guides ?? []).flatMap(({ schemes, address, ...guide }) => {
     const code = schemes.map((scheme) => net.code(stop, scheme)).find(Boolean);
-    return code ? [{ name: names[field], url: address[field].replace('{code}', code) }] : [];
+    return code ? [{ name: titleOf(guide, tag), url: textIn(address, tag)!.replace('{code}', code) }] : [];
   });
   if (!guides.length) return null;
   return (

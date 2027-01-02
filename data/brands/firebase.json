@@ -1,7 +1,7 @@
 {
-  "name": "Firebase",
-  "zh": "Firebase",
-  "zhHant": "Firebase",
+  "names": {
+    "en": "Firebase"
+  },
   "owner": "google",
   "category": "developer",
   "type": "software",

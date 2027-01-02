@@ -1,7 +1,7 @@
 {
-  "name": "LG HelloVision",
-  "zh": "LG HelloVision",
-  "zhHant": "LG HelloVision",
+  "names": {
+    "en": "LG HelloVision"
+  },
   "owner": "lg-uplus",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,11 +1,11 @@
 {
-  "abomey": {"name":"Abomey","zh":"阿波美","zhHant":"阿波美","subdivision":"ZO","position":[1.99,7.1904],"timezone":"Africa/Porto-Novo","population":82000,"wikidata":"Q189685"},
-  "cotonou": {"name":"Cotonou","zh":"科托努","zhHant":"科托努","subdivision":"OU","position":[2.518,6.402],"timezone":"Africa/Porto-Novo","population":760000,"wikidata":"Q43595"},
-  "djougou": {"name":"Djougou","zh":"朱古","zhHant":"朱古","subdivision":"DO","position":[1.68,9.7004],"timezone":"Africa/Porto-Novo","population":200000,"wikidata":"Q868198"},
-  "kandi": {"name":"Kandi","zh":"康迪","zhHant":"康迪","subdivision":"AL","position":[2.94,11.1304],"timezone":"Africa/Porto-Novo","population":110000,"wikidata":"Q845666"},
-  "lokossa": {"name":"Lokossa","zh":"洛科萨","zhHant":"洛科薩","subdivision":"MO","position":[1.715,6.615],"timezone":"Africa/Porto-Novo","population":87000,"wikidata":"Q219058"},
-  "natitingou": {"name":"Natitingou","zh":"纳蒂廷古","zhHant":"納蒂廷古","subdivision":"AK","position":[1.39,10.3204],"timezone":"Africa/Porto-Novo","population":81000,"wikidata":"Q994125"},
-  "ouidah": {"name":"Ouidah","zh":"威达","zhHant":"威達","subdivision":"AQ","position":[2.09,6.3604],"timezone":"Africa/Porto-Novo","population":84000,"wikidata":"Q850031"},
-  "parakou": {"name":"Parakou","zh":"帕拉库","zhHant":"帕拉庫","subdivision":"BO","position":[2.62,9.34],"timezone":"Africa/Porto-Novo","population":190000,"wikidata":"Q688324"},
-  "porto-novo": {"name":"Porto-Novo","zh":"波多诺伏","zhHant":"波多諾伏","subdivision":"OU","position":[2.6166,6.4833],"timezone":"Africa/Porto-Novo","population":300000,"wikidata":"Q3799"}
+  "abomey": {"names":{"en":"Abomey","zh-Hans":"阿波美","zh-Hant":"阿波美"},"subdivision":"ZO","position":[1.99,7.1904],"timezone":"Africa/Porto-Novo","population":82000,"wikidata":"Q189685"},
+  "cotonou": {"names":{"en":"Cotonou","zh-Hans":"科托努","zh-Hant":"科托努"},"subdivision":"OU","position":[2.518,6.402],"timezone":"Africa/Porto-Novo","population":760000,"wikidata":"Q43595"},
+  "djougou": {"names":{"en":"Djougou","zh-Hans":"朱古","zh-Hant":"朱古"},"subdivision":"DO","position":[1.68,9.7004],"timezone":"Africa/Porto-Novo","population":200000,"wikidata":"Q868198"},
+  "kandi": {"names":{"en":"Kandi","zh-Hans":"康迪","zh-Hant":"康迪"},"subdivision":"AL","position":[2.94,11.1304],"timezone":"Africa/Porto-Novo","population":110000,"wikidata":"Q845666"},
+  "lokossa": {"names":{"en":"Lokossa","zh-Hans":"洛科萨","zh-Hant":"洛科薩"},"subdivision":"MO","position":[1.715,6.615],"timezone":"Africa/Porto-Novo","population":87000,"wikidata":"Q219058"},
+  "natitingou": {"names":{"en":"Natitingou","zh-Hans":"纳蒂廷古","zh-Hant":"納蒂廷古"},"subdivision":"AK","position":[1.39,10.3204],"timezone":"Africa/Porto-Novo","population":81000,"wikidata":"Q994125"},
+  "ouidah": {"names":{"en":"Ouidah","zh-Hans":"威达","zh-Hant":"威達"},"subdivision":"AQ","position":[2.09,6.3604],"timezone":"Africa/Porto-Novo","population":84000,"wikidata":"Q850031"},
+  "parakou": {"names":{"en":"Parakou","zh-Hans":"帕拉库","zh-Hant":"帕拉庫"},"subdivision":"BO","position":[2.62,9.34],"timezone":"Africa/Porto-Novo","population":190000,"wikidata":"Q688324"},
+  "porto-novo": {"names":{"en":"Porto-Novo","zh-Hans":"波多诺伏","zh-Hant":"波多諾伏"},"subdivision":"OU","position":[2.6166,6.4833],"timezone":"Africa/Porto-Novo","population":300000,"wikidata":"Q3799"}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "Rixos",
-  "zh": "Rixos",
-  "zhHant": "Rixos",
+  "names": {
+    "en": "Rixos"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

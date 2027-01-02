@@ -1,7 +1,9 @@
 {
-  "name": "Zinus",
-  "zh": "际诺思",
-  "zhHant": "際諾思",
+  "names": {
+    "en": "Zinus",
+    "zh-Hans": "际诺思",
+    "zh-Hant": "際諾思"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "床垫",

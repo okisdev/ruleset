@@ -1,7 +1,7 @@
 {
-  "name": "BetterRoaming",
-  "zh": "BetterRoaming",
-  "zhHant": "BetterRoaming",
+  "names": {
+    "en": "BetterRoaming"
+  },
   "owner": "1global",
   "category": "lifestyle",
   "type": "telecom",

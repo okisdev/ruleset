@@ -1,7 +1,7 @@
 {
-  "name": "OpenSea",
-  "zh": "OpenSea",
-  "zhHant": "OpenSea",
+  "names": {
+    "en": "OpenSea"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "数字藏品",

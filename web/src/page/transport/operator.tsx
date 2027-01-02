@@ -1,3 +1,4 @@
+import { textIn } from 'atlas-pipeline/languages';
 import type { Line, NamedOperator } from 'atlas-pipeline/transport/model';
 import { readIndex } from '../../transport/data.ts';
 import { branchesOf } from '../../transport/draw.ts';
@@ -29,14 +30,14 @@ function Stations({ view, route, go, operator }: Props & { operator: string }) {
 
 /** Who runs the trains: its services, the lines that it owns or runs on, and its stations. */
 export function OperatorPage(props: Props & { operator: NamedOperator; open: string }) {
-  const { transport: l, field } = useWords();
+  const { transport: l, tag } = useWords();
   const { view, route, go, operator, directory, open } = props;
   const { net } = view;
   const index = useAsked(operator.subdivisions && 'index', readIndex);
   const own = net.lines.filter(({ operators }) => operators.includes(operator.id));
   const length = ({ id, places }: Line) => places?.length ?? branchesOf(net, id)[0]?.calls.length ?? 0;
   const brand = directory.brands.find(({ id }) => id === operator.id);
-  const regions = operator.subdivisions?.map((id) => index.value?.subdivisions[id]?.[field] ?? id.toUpperCase());
+  const regions = operator.subdivisions?.map((id) => textIn(index.value?.subdivisions[id], tag) ?? id.toUpperCase());
   const rows = (role: Line['role']) => (
     <ul className="rows">
       {own

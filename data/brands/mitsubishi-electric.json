@@ -1,7 +1,9 @@
 {
-  "name": "Mitsubishi Electric",
-  "zh": "三菱电机",
-  "zhHant": "三菱電機",
+  "names": {
+    "en": "Mitsubishi Electric",
+    "zh-Hans": "三菱电机",
+    "zh-Hant": "三菱電機"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "空调与电梯",

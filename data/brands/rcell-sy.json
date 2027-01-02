@@ -1,7 +1,9 @@
 {
-  "name": "Rcell Syria",
-  "zh": "Rcell 叙利亚",
-  "zhHant": "Rcell 敘利亞",
+  "names": {
+    "en": "Rcell Syria",
+    "zh-Hans": "Rcell 叙利亚",
+    "zh-Hant": "Rcell 敘利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "叙利亚的运营商",

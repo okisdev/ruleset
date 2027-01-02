@@ -1,16 +1,16 @@
 {
   "places": [
-    {"name":"Thimphu"},
-    {"name":"Trongsa"},
-    {"name":"Trashigang"},
-    {"name":"Phuentsholing"},
-    {"name":"Gelephu"},
-    {"name":"Samdrup Jongkhar"},
-    {"name":"Paro"}
+    {"names":{"en":"Thimphu"}},
+    {"names":{"en":"Trongsa"}},
+    {"names":{"en":"Trashigang"}},
+    {"names":{"en":"Phuentsholing"}},
+    {"names":{"en":"Gelephu"}},
+    {"names":{"en":"Samdrup Jongkhar"}},
+    {"names":{"en":"Paro"}}
   ],
   "carriers": [
-    {"name":"B-Mobile of Bhutan Telecom"},
-    {"name":"TashiCell of Tashi InfoComm"}
+    {"names":{"en":"B-Mobile of Bhutan Telecom"}},
+    {"names":{"en":"TashiCell of Tashi InfoComm"}}
   ],
   "prefixes": {
     "9751": [null,0],

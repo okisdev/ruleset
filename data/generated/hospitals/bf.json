@@ -1,3 +1,3 @@
 {
-  "04g2dap11": {"name":"Bogodogo University Hospital Center","local":"CHU de Bogodogo","aliases":["CHU-B","Centre hospitalier universitaire de Bogodogo"],"place":"Ouagadougou","position":[-1.5339,12.3657],"near":true,"domains":["chubogodogo.gov.bf"],"url":"https://www.chubogodogo.gov.bf","established":2017,"links":0}
+  "04g2dap11": {"names":{"en":"Bogodogo University Hospital Center","fr":"CHU de Bogodogo"},"aliases":["CHU-B","Centre hospitalier universitaire de Bogodogo"],"place":"Ouagadougou","position":[-1.5339,12.3657],"near":true,"domains":["chubogodogo.gov.bf"],"url":"https://www.chubogodogo.gov.bf","established":2017,"links":0}
 }

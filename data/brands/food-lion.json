@@ -1,7 +1,7 @@
 {
-  "name": "Food Lion",
-  "zh": "Food Lion",
-  "zhHant": "Food Lion",
+  "names": {
+    "en": "Food Lion"
+  },
   "owner": "ahold-delhaize",
   "category": "shopping",
   "type": "supermarket",

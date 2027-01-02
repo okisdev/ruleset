@@ -1,7 +1,7 @@
 {
-  "name": "Wise",
-  "zh": "Wise",
-  "zhHant": "Wise",
+  "names": {
+    "en": "Wise"
+  },
   "category": "finance",
   "type": "payment",
   "about": "跨境汇款和外币账户",

@@ -1,7 +1,7 @@
 {
-  "name": "NetAachen",
-  "zh": "NetAachen",
-  "zhHant": "NetAachen",
+  "names": {
+    "en": "NetAachen"
+  },
   "owner": "netcologne",
   "category": "lifestyle",
   "type": "telecom",

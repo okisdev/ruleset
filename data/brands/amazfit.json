@@ -1,7 +1,9 @@
 {
-  "name": "Amazfit",
-  "zh": "跃我",
-  "zhHant": "躍我",
+  "names": {
+    "en": "Amazfit",
+    "zh-Hans": "跃我",
+    "zh-Hant": "躍我"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "手表",

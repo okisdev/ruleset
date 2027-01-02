@@ -1,7 +1,7 @@
 {
-  "name": "MOOV",
-  "zh": "MOOV",
-  "zhHant": "MOOV",
+  "names": {
+    "en": "MOOV"
+  },
   "owner": "pccw",
   "category": "music",
   "type": "streaming",

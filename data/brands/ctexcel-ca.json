@@ -1,7 +1,9 @@
 {
-  "name": "CTExcel Canada",
-  "zh": "中国电信加拿大",
-  "zhHant": "中國電信加拿大",
+  "names": {
+    "en": "CTExcel Canada",
+    "zh-Hans": "中国电信加拿大",
+    "zh-Hant": "中國電信加拿大"
+  },
   "owner": "china-telecom",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "PopClip",
-  "zh": "PopClip",
-  "zhHant": "PopClip",
+  "names": {
+    "en": "PopClip"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

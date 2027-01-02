@@ -1,7 +1,9 @@
 {
-  "name": "AEON Credit Service",
-  "zh": "AEON 信贷财务",
-  "zhHant": "AEON 信貸財務",
+  "names": {
+    "en": "AEON Credit Service",
+    "zh-Hans": "AEON 信贷财务",
+    "zh-Hant": "AEON 信貸財務"
+  },
   "category": "finance",
   "type": "credit",
   "domains": [

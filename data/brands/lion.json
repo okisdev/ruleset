@@ -1,7 +1,9 @@
 {
-  "name": "Lion",
-  "zh": "狮王",
-  "zhHant": "獅王",
+  "names": {
+    "en": "Lion",
+    "zh-Hans": "狮王",
+    "zh-Hant": "獅王"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日化",

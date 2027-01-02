@@ -1,7 +1,9 @@
 {
-  "name": "University of Oxford",
-  "zh": "牛津大学",
-  "zhHant": "牛津大學",
+  "names": {
+    "en": "University of Oxford",
+    "zh-Hans": "牛津大学",
+    "zh-Hant": "牛津大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

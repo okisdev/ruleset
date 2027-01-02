@@ -1,7 +1,7 @@
 {
-  "name": "Manta Air",
-  "zh": "Manta Air",
-  "zhHant": "Manta Air",
+  "names": {
+    "en": "Manta Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马尔代夫的航空公司",

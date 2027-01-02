@@ -1,7 +1,7 @@
 {
-  "name": "Paperless Post",
-  "zh": "Paperless Post",
-  "zhHant": "Paperless Post",
+  "names": {
+    "en": "Paperless Post"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "电子贺卡",

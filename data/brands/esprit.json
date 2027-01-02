@@ -1,7 +1,9 @@
 {
-  "name": "Esprit",
-  "zh": "埃斯普利特",
-  "zhHant": "埃斯普利特",
+  "names": {
+    "en": "Esprit",
+    "zh-Hans": "埃斯普利特",
+    "zh-Hant": "埃斯普利特"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

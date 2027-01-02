@@ -1,7 +1,9 @@
 {
-  "name": "Four Seasons Coconut",
-  "zh": "四季椰林",
-  "zhHant": "四季椰林",
+  "names": {
+    "en": "Four Seasons Coconut",
+    "zh-Hans": "四季椰林",
+    "zh-Hant": "四季椰林"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "椰子鸡",

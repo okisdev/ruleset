@@ -1,7 +1,7 @@
 {
-  "name": "Libyan Elite",
-  "zh": "Libyan Elite",
-  "zhHant": "Libyan Elite",
+  "names": {
+    "en": "Libyan Elite"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "利比亚的宽带",

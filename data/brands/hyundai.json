@@ -1,7 +1,9 @@
 {
-  "name": "Hyundai",
-  "zh": "现代汽车",
-  "zhHant": "現代汽車",
+  "names": {
+    "en": "Hyundai",
+    "zh-Hans": "现代汽车",
+    "zh-Hant": "現代汽車"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

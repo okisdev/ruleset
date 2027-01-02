@@ -1,7 +1,9 @@
 {
-  "name": "Nippon Rent-A-Car",
-  "zh": "日本租车",
-  "zhHant": "日本租車",
+  "names": {
+    "en": "Nippon Rent-A-Car",
+    "zh-Hans": "日本租车",
+    "zh-Hant": "日本租車"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "日本的租车",

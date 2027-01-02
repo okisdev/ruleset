@@ -1,7 +1,7 @@
 {
-  "name": "VMedia",
-  "zh": "VMedia",
-  "zhHant": "VMedia",
+  "names": {
+    "en": "VMedia"
+  },
   "owner": "quebecor",
   "category": "lifestyle",
   "type": "telecom",

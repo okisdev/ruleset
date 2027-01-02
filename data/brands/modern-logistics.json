@@ -1,7 +1,7 @@
 {
-  "name": "Modern Logistics",
-  "zh": "Modern Logistics",
-  "zhHant": "Modern Logistics",
+  "names": {
+    "en": "Modern Logistics"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴西的货运航空公司",

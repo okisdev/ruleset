@@ -1,7 +1,7 @@
 {
-  "name": "HasNet",
-  "zh": "HasNet",
-  "zhHant": "HasNet",
+  "names": {
+    "en": "HasNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

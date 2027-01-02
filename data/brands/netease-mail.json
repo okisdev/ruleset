@@ -1,7 +1,9 @@
 {
-  "name": "NetEase Mail",
-  "zh": "网易邮箱",
-  "zhHant": "網易郵箱",
+  "names": {
+    "en": "NetEase Mail",
+    "zh-Hans": "网易邮箱",
+    "zh-Hant": "網易郵箱"
+  },
   "owner": "netease",
   "category": "productivity",
   "type": "software",

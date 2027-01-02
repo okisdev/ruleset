@@ -1,7 +1,9 @@
 {
-  "name": "JETCO",
-  "zh": "银通",
-  "zhHant": "銀通",
+  "names": {
+    "en": "JETCO",
+    "zh-Hans": "银通",
+    "zh-Hant": "銀通"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

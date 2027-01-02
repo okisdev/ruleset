@@ -1,7 +1,9 @@
 {
-  "name": "Duravit",
-  "zh": "杜拉维特",
-  "zhHant": "杜拉維特",
+  "names": {
+    "en": "Duravit",
+    "zh-Hans": "杜拉维特",
+    "zh-Hant": "杜拉維特"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

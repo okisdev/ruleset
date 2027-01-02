@@ -1,7 +1,9 @@
 {
-  "name": "Tsuruha",
-  "zh": "鹤羽药妆",
-  "zhHant": "鶴羽藥妝",
+  "names": {
+    "en": "Tsuruha",
+    "zh-Hans": "鹤羽药妆",
+    "zh-Hant": "鶴羽藥妝"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "日本的药妆",

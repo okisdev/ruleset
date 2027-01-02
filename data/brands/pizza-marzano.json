@@ -1,7 +1,9 @@
 {
-  "name": "Pizza Marzano",
-  "zh": "玛尚诺",
-  "zhHant": "瑪尚諾",
+  "names": {
+    "en": "Pizza Marzano",
+    "zh-Hans": "玛尚诺",
+    "zh-Hant": "瑪尚諾"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "披萨",

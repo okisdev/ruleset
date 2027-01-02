@@ -1,7 +1,7 @@
 {
-  "name": "Green Dot",
-  "zh": "Green Dot",
-  "zhHant": "Green Dot",
+  "names": {
+    "en": "Green Dot"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "特立尼达和多巴哥的宽带",

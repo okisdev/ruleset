@@ -1,7 +1,9 @@
 {
-  "name": "Yu You",
-  "zh": "鱼你在一起",
-  "zhHant": "魚你在一起",
+  "names": {
+    "en": "Yu You",
+    "zh-Hans": "鱼你在一起",
+    "zh-Hant": "魚你在一起"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "酸菜鱼",

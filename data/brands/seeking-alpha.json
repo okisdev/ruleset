@@ -1,7 +1,7 @@
 {
-  "name": "Seeking Alpha",
-  "zh": "Seeking Alpha",
-  "zhHant": "Seeking Alpha",
+  "names": {
+    "en": "Seeking Alpha"
+  },
   "category": "finance",
   "type": "broker",
   "about": "投资研究",

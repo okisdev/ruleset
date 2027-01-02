@@ -17,22 +17,22 @@ export function mapFiles(
     if (points.length) cut(points, layer);
     points.length = 0;
   }
-  for (const { id, type, region, position, name, zh, zhHant } of stations.all)
-    points.push({ id, type, region, position, name, zh, zhHant });
+  for (const { id, type, region, position, names, local } of stations.all)
+    points.push({ id, type, region, position, names, local });
   for (const type of ['university', 'hospital'] as const) {
     const rows = type === 'university' ? organizations.universities.all : organizations.hospitals.all;
-    for (const { id, region, position, name, zh, zhHant, near, brand } of rows)
-      if (!near) points.push({ id, type, region, position, name, zh, zhHant, brand });
+    for (const { id, region, position, names, local, near, brand } of rows)
+      if (!near) points.push({ id, type, region, position, names, local, brand });
   }
   publish('landmarks');
   for (const [brand, rows] of hotels)
-    for (const { id, region, position, name, zh, zhHant } of rows)
-      points.push({ id, type: 'hotel', region, position, name, zh, zhHant, brand });
+    for (const { id, region, position, names, local } of rows)
+      points.push({ id, type: 'hotel', region, position, names, local, brand });
   for (const [brand, places] of stores)
     for (const [region, rows] of places)
-      for (const { id, position, name } of rows) {
+      for (const { id, position, names = {}, local } of rows) {
         if (positionError(position)) throw new Error(`Invalid store position for ${brand} ${region} ${id}`);
-        points.push({ id, type: 'store', region, position, name: name ?? brand, brand });
+        points.push({ id, type: 'store', region, position, names, local, brand });
       }
   publish('businesses');
 

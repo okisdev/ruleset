@@ -1,7 +1,7 @@
 {
-  "name": "Rivian",
-  "zh": "Rivian",
-  "zhHant": "Rivian",
+  "names": {
+    "en": "Rivian"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "美国的电动车",

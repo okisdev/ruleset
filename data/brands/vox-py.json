@@ -1,7 +1,9 @@
 {
-  "name": "Vox Paraguay",
-  "zh": "Vox 巴拉圭",
-  "zhHant": "Vox 巴拉圭",
+  "names": {
+    "en": "Vox Paraguay",
+    "zh-Hans": "Vox 巴拉圭",
+    "zh-Hant": "Vox 巴拉圭"
+  },
   "owner": "copaco",
   "category": "lifestyle",
   "type": "telecom",

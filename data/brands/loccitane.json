@@ -1,7 +1,9 @@
 {
-  "name": "L'Occitane",
-  "zh": "欧舒丹",
-  "zhHant": "歐舒丹",
+  "names": {
+    "en": "L'Occitane",
+    "zh-Hans": "欧舒丹",
+    "zh-Hant": "歐舒丹"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

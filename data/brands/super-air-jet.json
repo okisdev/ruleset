@@ -1,7 +1,7 @@
 {
-  "name": "Super Air Jet",
-  "zh": "Super Air Jet",
-  "zhHant": "Super Air Jet",
+  "names": {
+    "en": "Super Air Jet"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度尼西亚的航空公司",

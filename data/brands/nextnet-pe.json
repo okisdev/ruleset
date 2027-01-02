@@ -1,7 +1,9 @@
 {
-  "name": "Nextnet Peru",
-  "zh": "Nextnet 秘鲁",
-  "zhHant": "Nextnet 秘魯",
+  "names": {
+    "en": "Nextnet Peru",
+    "zh-Hans": "Nextnet 秘鲁",
+    "zh-Hant": "Nextnet 秘魯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

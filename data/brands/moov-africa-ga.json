@@ -1,7 +1,7 @@
 {
-  "name": "Moov Africa Gabon Telecom",
-  "zh": "Moov Africa Gabon Telecom",
-  "zhHant": "Moov Africa Gabon Telecom",
+  "names": {
+    "en": "Moov Africa Gabon Telecom"
+  },
   "owner": "maroc-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

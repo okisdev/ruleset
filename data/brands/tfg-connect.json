@@ -1,7 +1,7 @@
 {
-  "name": "TFG Connect",
-  "zh": "TFG Connect",
-  "zhHant": "TFG Connect",
+  "names": {
+    "en": "TFG Connect"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的虚拟运营商",

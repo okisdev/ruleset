@@ -1,7 +1,9 @@
 {
-  "name": "Herbalife",
-  "zh": "康宝莱",
-  "zhHant": "康寶萊",
+  "names": {
+    "en": "Herbalife",
+    "zh-Hans": "康宝莱",
+    "zh-Hant": "康寶萊"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "直销",

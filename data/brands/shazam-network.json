@@ -1,7 +1,7 @@
 {
-  "name": "SHAZAM",
-  "zh": "SHAZAM",
-  "zhHant": "SHAZAM",
+  "names": {
+    "en": "SHAZAM"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

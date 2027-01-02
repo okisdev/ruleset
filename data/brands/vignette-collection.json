@@ -1,7 +1,9 @@
 {
-  "name": "Vignette Collection",
-  "zh": "洲至奢选",
-  "zhHant": "洲至奢選",
+  "names": {
+    "en": "Vignette Collection",
+    "zh-Hans": "洲至奢选",
+    "zh-Hant": "洲至奢選"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

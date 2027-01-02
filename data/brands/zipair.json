@@ -1,7 +1,7 @@
 {
-  "name": "ZIPAIR",
-  "zh": "ZIPAIR",
-  "zhHant": "ZIPAIR",
+  "names": {
+    "en": "ZIPAIR"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

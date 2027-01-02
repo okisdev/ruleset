@@ -1,7 +1,9 @@
 {
-  "name": "123pan",
-  "zh": "123 云盘",
-  "zhHant": "123 雲盤",
+  "names": {
+    "en": "123pan",
+    "zh-Hans": "123 云盘",
+    "zh-Hant": "123 雲盤"
+  },
   "category": "storage",
   "type": "software",
   "domains": [

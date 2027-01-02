@@ -1,7 +1,9 @@
 {
-  "name": "Four Seasons",
-  "zh": "四季酒店",
-  "zhHant": "四季酒店",
+  "names": {
+    "en": "Four Seasons",
+    "zh-Hans": "四季酒店",
+    "zh-Hant": "四季酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "奢华酒店集团",

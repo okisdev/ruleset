@@ -1,7 +1,9 @@
 {
-  "name": "Maniform",
-  "zh": "曼妮芬",
-  "zhHant": "曼妮芬",
+  "names": {
+    "en": "Maniform",
+    "zh-Hans": "曼妮芬",
+    "zh-Hant": "曼妮芬"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "内衣",

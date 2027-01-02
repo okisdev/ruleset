@@ -1,7 +1,7 @@
 {
-  "name": "Lucky Supermarkets",
-  "zh": "Lucky Supermarkets",
-  "zhHant": "Lucky Supermarkets",
+  "names": {
+    "en": "Lucky Supermarkets"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "加州的超市",

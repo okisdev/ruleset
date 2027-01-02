@@ -1,7 +1,9 @@
 {
-  "name": "Aiyingshi",
-  "zh": "爱婴室",
-  "zhHant": "愛嬰室",
+  "names": {
+    "en": "Aiyingshi",
+    "zh-Hans": "爱婴室",
+    "zh-Hant": "愛嬰室"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "母婴连锁",

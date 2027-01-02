@@ -1,7 +1,7 @@
 {
-  "name": "fal",
-  "zh": "fal",
-  "zhHant": "fal",
+  "names": {
+    "en": "fal"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "iPASS",
-  "zh": "一卡通",
-  "zhHant": "一卡通",
+  "names": {
+    "en": "iPASS",
+    "zh-Hans": "一卡通",
+    "zh-Hant": "一卡通"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "台湾的交通卡",

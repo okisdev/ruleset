@@ -1,7 +1,7 @@
 {
-  "name": "Point Broadband",
-  "zh": "Point Broadband",
-  "zhHant": "Point Broadband",
+  "names": {
+    "en": "Point Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

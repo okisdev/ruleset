@@ -1,7 +1,7 @@
 {
-  "name": "St Barth Commuter",
-  "zh": "St Barth Commuter",
-  "zhHant": "St Barth Commuter",
+  "names": {
+    "en": "St Barth Commuter"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "圣巴泰勒米的航空公司",

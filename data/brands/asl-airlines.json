@@ -1,7 +1,7 @@
 {
-  "name": "ASL Airlines",
-  "zh": "ASL Airlines",
-  "zhHant": "ASL Airlines",
+  "names": {
+    "en": "ASL Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "爱尔兰的货运航空公司",

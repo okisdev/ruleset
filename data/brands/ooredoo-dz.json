@@ -1,7 +1,9 @@
 {
-  "name": "Ooredoo Algeria",
-  "zh": "Ooredoo 阿尔及利亚",
-  "zhHant": "Ooredoo 阿爾及利亞",
+  "names": {
+    "en": "Ooredoo Algeria",
+    "zh-Hans": "Ooredoo 阿尔及利亚",
+    "zh-Hant": "Ooredoo 阿爾及利亞"
+  },
   "owner": "ooredoo-group",
   "category": "lifestyle",
   "type": "telecom",

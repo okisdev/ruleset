@@ -1,7 +1,9 @@
 {
-  "name": "Industrial Bank",
-  "zh": "兴业银行",
-  "zhHant": "興業銀行",
+  "names": {
+    "en": "Industrial Bank",
+    "zh-Hans": "兴业银行",
+    "zh-Hant": "興業銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

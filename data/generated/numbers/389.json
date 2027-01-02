@@ -1,25 +1,25 @@
 {
   "places": [
-    {"name":"Skopje"},
-    {"name":"Kumanovo/Kriva Palanka/Kratovo"},
-    {"name":"Stip/Probistip/Sveti Nikole/Radovis"},
-    {"name":"Kocani/Berovo/Delcevo/Vinica"},
-    {"name":"Gevgelija/Valandovo/Strumica/Dojran"},
-    {"name":"Gostivar"},
-    {"name":"Veles/Kavadarci/Negotino"},
-    {"name":"Tetovo"},
-    {"name":"Kicevo/Makedonski Brod"},
-    {"name":"Ohrid/Struga/Debar"},
-    {"name":"Bitola/Demir Hisar/Resen"},
-    {"name":"Prilep/Krusevo"}
+    {"names":{"en":"Skopje"}},
+    {"names":{"en":"Kumanovo/Kriva Palanka/Kratovo"}},
+    {"names":{"en":"Stip/Probistip/Sveti Nikole/Radovis"}},
+    {"names":{"en":"Kocani/Berovo/Delcevo/Vinica"}},
+    {"names":{"en":"Gevgelija/Valandovo/Strumica/Dojran"}},
+    {"names":{"en":"Gostivar"}},
+    {"names":{"en":"Veles/Kavadarci/Negotino"}},
+    {"names":{"en":"Tetovo"}},
+    {"names":{"en":"Kicevo/Makedonski Brod"}},
+    {"names":{"en":"Ohrid/Struga/Debar"}},
+    {"names":{"en":"Bitola/Demir Hisar/Resen"}},
+    {"names":{"en":"Prilep/Krusevo"}}
   ],
   "carriers": [
-    {"name":"T-Mobile"},
-    {"name":"A1"},
-    {"name":"MTEL"},
-    {"name":"Mobik"},
-    {"name":"Telekabel"},
-    {"name":"Lyca Mobile"}
+    {"names":{"en":"T-Mobile"}},
+    {"names":{"en":"A1"}},
+    {"names":{"en":"MTEL"}},
+    {"names":{"en":"Mobik"}},
+    {"names":{"en":"Telekabel"}},
+    {"names":{"en":"Lyca Mobile"}}
   ],
   "prefixes": {
     "3892": [0,null],

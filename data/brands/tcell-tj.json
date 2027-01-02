@@ -1,7 +1,9 @@
 {
-  "name": "Tcell Tajikistan",
-  "zh": "Tcell 塔吉克斯坦",
-  "zhHant": "Tcell 塔吉克",
+  "names": {
+    "en": "Tcell Tajikistan",
+    "zh-Hans": "Tcell 塔吉克斯坦",
+    "zh-Hant": "Tcell 塔吉克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塔吉克斯坦的运营商",

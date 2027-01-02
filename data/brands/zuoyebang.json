@@ -1,7 +1,9 @@
 {
-  "name": "Zuoyebang",
-  "zh": "作业帮",
-  "zhHant": "作業幫",
+  "names": {
+    "en": "Zuoyebang",
+    "zh-Hans": "作业帮",
+    "zh-Hant": "作業幫"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "作业辅导",

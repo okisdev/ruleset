@@ -175,7 +175,7 @@ test('the codes that the feeds answer with lead to stations and lines', async ()
   );
   const line = lineCoded(japan, 'trains', 'Toei.Asakusa')!;
   const station = coded(japan, 'trains', 'Toei.Asakusa.Shimbashi')!;
-  assert.equal(station.local, '新橋駅');
+  assert.equal(station.names.ja, '新橋駅');
   assert.ok(station.position && japan.linesAt([station.id]).includes(line));
   assert.equal(coded(japan, 'trains', 'Keisei.Main.KeiseiTakasago'), undefined);
 

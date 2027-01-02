@@ -1,7 +1,7 @@
 {
-  "name": "Imperfect Produce",
-  "zh": "Imperfect Produce",
-  "zhHant": "Imperfect Produce",
+  "names": {
+    "en": "Imperfect Produce"
+  },
   "category": "shopping",
   "type": "fresh-food",
   "about": "美国的生鲜电商",

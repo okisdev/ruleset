@@ -1,7 +1,9 @@
 {
-  "name": "MEGA Kyrgyzstan",
-  "zh": "MEGA 吉尔吉斯斯坦",
-  "zhHant": "MEGA 吉爾吉斯",
+  "names": {
+    "en": "MEGA Kyrgyzstan",
+    "zh-Hans": "MEGA 吉尔吉斯斯坦",
+    "zh-Hant": "MEGA 吉爾吉斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "吉尔吉斯斯坦的运营商",

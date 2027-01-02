@@ -1,7 +1,7 @@
 {
-  "name": "WoodSpring Suites",
-  "zh": "WoodSpring Suites",
-  "zhHant": "WoodSpring Suites",
+  "names": {
+    "en": "WoodSpring Suites"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

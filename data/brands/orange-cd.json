@@ -1,7 +1,9 @@
 {
-  "name": "Orange DR Congo",
-  "zh": "Orange 刚果（金）",
-  "zhHant": "Orange 剛果（金）",
+  "names": {
+    "en": "Orange DR Congo",
+    "zh-Hans": "Orange 刚果（金）",
+    "zh-Hant": "Orange 剛果（金）"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

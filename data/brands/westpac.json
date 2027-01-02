@@ -1,7 +1,9 @@
 {
-  "name": "Westpac",
-  "zh": "西太平洋银行",
-  "zhHant": "西太平洋銀行",
+  "names": {
+    "en": "Westpac",
+    "zh-Hans": "西太平洋银行",
+    "zh-Hant": "西太平洋銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "澳大利亚的银行",

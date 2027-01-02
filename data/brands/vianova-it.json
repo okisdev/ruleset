@@ -1,7 +1,7 @@
 {
-  "name": "Vianova",
-  "zh": "Vianova",
-  "zhHant": "Vianova",
+  "names": {
+    "en": "Vianova"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的虚拟运营商",

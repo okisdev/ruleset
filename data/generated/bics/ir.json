@@ -1,7 +1,7 @@
 {
-  "BTEJIRT1": {"name":"TEJARAT BANK","lei":"5493007MJ3BLX55XSZ63"},
-  "EIHBIRT1": {"name":"Europäisch-Iranische Handelsbank Aktiengesellschaft","lei":"39120020BBOSP6DZUC29"},
-  "MELIIRT1": {"name":"BANK MELLI IRAN","lei":"549300DK3GGPVDIPPV39"},
-  "SABCIRTH": {"name":"SAMAN BANK","local":"بانک سامان","lei":"5493004165TIYDN15T27"},
-  "SEPBIRT1": {"name":"BANK SEPAH","lei":"5493008Z30ZS378SB107"}
+  "BTEJIRT1": {"names":{"en":"TEJARAT BANK"},"lei":"5493007MJ3BLX55XSZ63"},
+  "EIHBIRT1": {"names":{"en":"Europäisch-Iranische Handelsbank Aktiengesellschaft"},"lei":"39120020BBOSP6DZUC29"},
+  "MELIIRT1": {"names":{"en":"BANK MELLI IRAN"},"lei":"549300DK3GGPVDIPPV39"},
+  "SABCIRTH": {"names":{"en":"SAMAN BANK","fa":"بانک سامان"},"lei":"5493004165TIYDN15T27"},
+  "SEPBIRT1": {"names":{"en":"BANK SEPAH"},"lei":"5493008Z30ZS378SB107"}
 }

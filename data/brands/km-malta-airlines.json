@@ -1,7 +1,7 @@
 {
-  "name": "KM Malta Airlines",
-  "zh": "KM Malta Airlines",
-  "zhHant": "KM Malta Airlines",
+  "names": {
+    "en": "KM Malta Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马耳他的航空公司",

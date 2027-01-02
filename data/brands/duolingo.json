@@ -1,7 +1,9 @@
 {
-  "name": "Duolingo",
-  "zh": "多邻国",
-  "zhHant": "多鄰國",
+  "names": {
+    "en": "Duolingo",
+    "zh-Hans": "多邻国",
+    "zh-Hant": "多鄰國"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "语言学习",

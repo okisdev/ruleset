@@ -1,7 +1,7 @@
 {
-  "name": "TeleRed",
-  "zh": "TeleRed",
-  "zhHant": "TeleRed",
+  "names": {
+    "en": "TeleRed"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿根廷的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Kellogg's",
-  "zh": "家乐氏",
-  "zhHant": "家樂氏",
+  "names": {
+    "en": "Kellogg's",
+    "zh-Hans": "家乐氏",
+    "zh-Hant": "家樂氏"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "麦片",

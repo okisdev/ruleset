@@ -1,7 +1,7 @@
 {
-  "name": "Sparklight",
-  "zh": "Sparklight",
-  "zhHant": "Sparklight",
+  "names": {
+    "en": "Sparklight"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

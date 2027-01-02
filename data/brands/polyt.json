@@ -1,7 +1,9 @@
 {
-  "name": "Poly Theatre",
-  "zh": "保利票务",
-  "zhHant": "保利票務",
+  "names": {
+    "en": "Poly Theatre",
+    "zh-Hans": "保利票务",
+    "zh-Hant": "保利票務"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "剧院票",

@@ -1,7 +1,7 @@
 {
-  "name": "TurkNet",
-  "zh": "TurkNet",
-  "zhHant": "TurkNet",
+  "names": {
+    "en": "TurkNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的宽带",

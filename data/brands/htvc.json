@@ -1,7 +1,7 @@
 {
-  "name": "HTVC",
-  "zh": "HTVC",
-  "zhHant": "HTVC",
+  "names": {
+    "en": "HTVC"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "TravelSim",
-  "zh": "TravelSim",
-  "zhHant": "TravelSim",
+  "names": {
+    "en": "TravelSim"
+  },
   "owner": "top-connect",
   "category": "lifestyle",
   "type": "telecom",

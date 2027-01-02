@@ -1,7 +1,9 @@
 {
-  "name": "MISUMI",
-  "zh": "米思米",
-  "zhHant": "米思米",
+  "names": {
+    "en": "MISUMI",
+    "zh-Hans": "米思米",
+    "zh-Hant": "米思米"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "机械零件",

@@ -1,4 +1,4 @@
 {
-  "terrance-b-lettsome-international-airport": {"iata":"EIS","icao":"TUPJ","type":"large","name":"Terrance B. Lettsome International Airport","zh":"托尔托拉岛机场","zhHant":"托爾托拉島機場","city":"vg-tortola","timezone":"America/Tortola","position":[-64.5417,18.4455]},
-  "virgin-gorda-airport": {"iata":"VIJ","icao":"TUPW","type":"medium","name":"Virgin Gorda Airport","zh":"维尔京戈尔达岛机场","zhHant":"維爾京戈爾達島機場","city":"vg-virgin-gorda","timezone":"America/Tortola","position":[-64.4279,18.4466]}
+  "terrance-b-lettsome-international-airport": {"iata":"EIS","icao":"TUPJ","type":"large","names":{"en":"Terrance B. Lettsome International Airport","zh-Hans":"托尔托拉岛机场","zh-Hant":"托爾托拉島機場"},"city":"vg-tortola","timezone":"America/Tortola","position":[-64.5417,18.4455]},
+  "virgin-gorda-airport": {"iata":"VIJ","icao":"TUPW","type":"medium","names":{"en":"Virgin Gorda Airport","zh-Hans":"维尔京戈尔达岛机场","zh-Hant":"維爾京戈爾達島機場"},"city":"vg-virgin-gorda","timezone":"America/Tortola","position":[-64.4279,18.4466]}
 }

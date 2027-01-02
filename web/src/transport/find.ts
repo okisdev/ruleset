@@ -1,3 +1,4 @@
+import { textsOf } from 'atlas-pipeline/languages';
 import { plain } from 'atlas-pipeline/names';
 import type { Line, NamedOperator, Place } from 'atlas-pipeline/transport/model';
 import type { Net } from 'atlas-pipeline/transport/net';
@@ -32,16 +33,14 @@ function entriesOf(net: Net): Entries {
     places: net.places
       .filter(({ kind }) => kind !== 'platform' && kind !== 'entrance')
       .map((place) => {
-        const { name, zh, zhHant, local, reading, road, aliases = [] } = place;
-        return entry(place, codesOf(place), [name, zh, zhHant, local, reading, road, ...aliases]);
+        const { reading, road, aliases = [] } = place;
+        return entry(place, codesOf(place), [...textsOf(place), reading, road, ...aliases]);
       }),
     lines: net.lines.map((line) => {
-      const { name, zh, zhHant, local, sign } = line;
-      return entry(line, [...(sign ? [sign] : []), ...codesOf(line)], [name, zh, zhHant, local]);
+      const { sign } = line;
+      return entry(line, [...(sign ? [sign] : []), ...codesOf(line)], textsOf(line));
     }),
-    operators: [...net.operators.values()].map((operator) =>
-      entry(operator, codesOf(operator), [operator.name, operator.zh, operator.zhHant]),
-    ),
+    operators: [...net.operators.values()].map((operator) => entry(operator, codesOf(operator), textsOf(operator))),
   };
   prepared.set(net, entries);
   return entries;

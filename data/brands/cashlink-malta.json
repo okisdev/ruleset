@@ -1,7 +1,7 @@
 {
-  "name": "BOV CashlinkMalta",
-  "zh": "BOV CashlinkMalta",
-  "zhHant": "BOV CashlinkMalta",
+  "names": {
+    "en": "BOV CashlinkMalta"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

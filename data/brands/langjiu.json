@@ -1,7 +1,9 @@
 {
-  "name": "Langjiu",
-  "zh": "郎酒",
-  "zhHant": "郎酒",
+  "names": {
+    "en": "Langjiu",
+    "zh-Hans": "郎酒",
+    "zh-Hant": "郎酒"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "白酒",

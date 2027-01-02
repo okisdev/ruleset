@@ -1,7 +1,9 @@
 {
-  "name": "Orange Moldova",
-  "zh": "Orange 摩尔多瓦",
-  "zhHant": "Orange 摩爾多瓦",
+  "names": {
+    "en": "Orange Moldova",
+    "zh-Hans": "Orange 摩尔多瓦",
+    "zh-Hant": "Orange 摩爾多瓦"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

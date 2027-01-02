@@ -1,7 +1,9 @@
 {
-  "name": "Mr. Rice",
-  "zh": "大米先生",
-  "zhHant": "大米先生",
+  "names": {
+    "en": "Mr. Rice",
+    "zh-Hans": "大米先生",
+    "zh-Hant": "大米先生"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "中式快餐",

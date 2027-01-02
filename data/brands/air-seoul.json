@@ -1,7 +1,9 @@
 {
-  "name": "Air Seoul",
-  "zh": "首尔航空",
-  "zhHant": "首爾航空",
+  "names": {
+    "en": "Air Seoul",
+    "zh-Hans": "首尔航空",
+    "zh-Hant": "首爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "韩国的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Sky Mexico",
-  "zh": "Sky 墨西哥",
-  "zhHant": "Sky 墨西哥",
+  "names": {
+    "en": "Sky Mexico",
+    "zh-Hans": "Sky 墨西哥",
+    "zh-Hant": "Sky 墨西哥"
+  },
   "owner": "grupo-televisa",
   "category": "lifestyle",
   "type": "telecom",

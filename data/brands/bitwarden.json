@@ -1,7 +1,7 @@
 {
-  "name": "Bitwarden",
-  "zh": "Bitwarden",
-  "zhHant": "Bitwarden",
+  "names": {
+    "en": "Bitwarden"
+  },
   "category": "productivity",
   "type": "software",
   "about": "密码管理",

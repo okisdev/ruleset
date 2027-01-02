@@ -1,7 +1,7 @@
 {
-  "name": "Wireless Logic",
-  "zh": "Wireless Logic",
-  "zhHant": "Wireless Logic",
+  "names": {
+    "en": "Wireless Logic"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

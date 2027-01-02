@@ -1,7 +1,7 @@
 {
-  "name": "ZebraNet",
-  "zh": "ZebraNet",
-  "zhHant": "ZebraNet",
+  "names": {
+    "en": "ZebraNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "博茨瓦纳的宽带",

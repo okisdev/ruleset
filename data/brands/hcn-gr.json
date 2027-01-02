@@ -1,7 +1,9 @@
 {
-  "name": "HCN Greece",
-  "zh": "HCN 希腊",
-  "zhHant": "HCN 希臘",
+  "names": {
+    "en": "HCN Greece",
+    "zh-Hans": "HCN 希腊",
+    "zh-Hant": "HCN 希臘"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "希腊的宽带",

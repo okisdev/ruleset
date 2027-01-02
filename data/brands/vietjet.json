@@ -1,7 +1,9 @@
 {
-  "name": "Vietjet Air",
-  "zh": "越捷航空",
-  "zhHant": "越捷航空",
+  "names": {
+    "en": "Vietjet Air",
+    "zh-Hans": "越捷航空",
+    "zh-Hant": "越捷航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "越南的廉价航空",

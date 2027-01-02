@@ -4,7 +4,7 @@ import test from 'node:test';
 import { gtfs } from '../src/transport/adapters/gtfs.ts';
 import { plan } from '../src/transport/plan.ts';
 import { Book, callsAt } from '../src/transport/timetable.ts';
-import { at, city, fill, finished, netOf, temporary } from './transport-sample.ts';
+import { at, called, city, fill, finished, netOf, temporary } from './transport-sample.ts';
 
 const table = (columns: string, ...rows: (string | number)[][]) =>
   [columns, ...rows.map((row) => row.join(','))].join('\r\n') + '\r\n';
@@ -116,7 +116,7 @@ function read(files = feed()) {
       guides: undefined,
     },
     'operators.json': { 'city-rail': { codes: [{ scheme: 'gtfs-agency', value: '1' }] } },
-    'names.json': { A: { zh: '甲站', zhHant: '甲站' } },
+    'names.json': { A: { 'zh-Hans': '甲站', 'zh-Hant': '甲站' } },
   });
   return gtfs('us-mini', folder, { kept });
 }
@@ -125,17 +125,17 @@ test('a feed becomes a network that holds, with a place for each station that is
   const draft = read();
   const { network } = finished(draft);
   assert.deepEqual(
-    draft.places.map(({ id, kind, name, zh, codes }) => [id, kind, name, zh, codes!.map(({ value }) => value)]),
+    draft.places.map(({ id, kind, names, codes }) => [id, kind, names, codes!.map(({ value }) => value)]),
     [
-      ['A', 'station', 'Alpha', '甲站', ['A', 'A1']],
-      ['B', 'station', 'Beta, Main Street', 'Beta, Main Street', ['B']],
-      ['C', 'station', 'Gamma', 'Gamma', ['C']],
-      ['D', 'stop', 'Delta', 'Delta', ['D']],
-      ['E', 'stop', 'Epsilon', 'Epsilon', ['E']],
+      ['A', 'station', called('Alpha', '甲站').names, ['A', 'A1']],
+      ['B', 'station', { en: 'Beta, Main Street' }, ['B']],
+      ['C', 'station', { en: 'Gamma' }, ['C']],
+      ['D', 'stop', { en: 'Delta' }, ['D']],
+      ['E', 'stop', { en: 'Epsilon' }, ['E']],
     ],
   );
   assert.deepEqual(
-    network.lines.map(({ name, mode, sign, color, operators }) => [name, mode, sign, color, operators]),
+    network.lines.map(({ names, mode, sign, color, operators }) => [names.en, mode, sign, color, operators]),
     [
       ['Red Line', 'metro', 'R', '#ff0000', ['city-rail']],
       ['7', 'bus', '7', undefined, ['city-rail']],

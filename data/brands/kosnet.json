@@ -1,7 +1,7 @@
 {
-  "name": "Kosnet",
-  "zh": "Kosnet",
-  "zhHant": "Kosnet",
+  "names": {
+    "en": "Kosnet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "科索沃的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "CUniq Japan",
-  "zh": "中国联通日本",
-  "zhHant": "中國聯通日本",
+  "names": {
+    "en": "CUniq Japan",
+    "zh-Hans": "中国联通日本",
+    "zh-Hant": "中國聯通日本"
+  },
   "owner": "china-unicom",
   "category": "lifestyle",
   "type": "telecom",

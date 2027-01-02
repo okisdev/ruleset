@@ -1,7 +1,7 @@
 {
-  "name": "SpeakOut Wireless",
-  "zh": "SpeakOut Wireless",
-  "zhHant": "SpeakOut Wireless",
+  "names": {
+    "en": "SpeakOut Wireless"
+  },
   "owner": "ztar-mobile",
   "category": "lifestyle",
   "type": "telecom",

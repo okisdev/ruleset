@@ -1,7 +1,9 @@
 {
-  "name": "Taiwan Mobile",
-  "zh": "台湾大哥大",
-  "zhHant": "台灣大哥大",
+  "names": {
+    "en": "Taiwan Mobile",
+    "zh-Hans": "台湾大哥大",
+    "zh-Hant": "台灣大哥大"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的运营商",

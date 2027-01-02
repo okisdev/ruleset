@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import { BedIcon, BuildingIcon, ChevronRightIcon, GlobeIcon, MapPinIcon, PhoneIcon } from '@mokiea/react/icon';
 import type { Hotel, PageBrand as Brand, PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { useMemo } from 'react';
@@ -7,7 +8,6 @@ import { placeName } from './directory.ts';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
 import { Fact, Go, Head, type Shared } from './panel.tsx';
-import type { Words } from './words/en.ts';
 
 /** A hotel with the brand it goes by. */
 export interface Stay extends Hotel {
@@ -30,8 +30,6 @@ export const readHotels = (ids: string): Promise<Stay[]> =>
   Promise.all(
     ids.split(' ').map((brand) => hotelsUnder(brand).then((hotels) => hotels.map((hotel) => ({ ...hotel, brand })))),
   ).then((lists) => lists.flat());
-
-export const hotelName = ({ name, zh, zhHant }: Hotel, { field }: Words) => ({ name, zh, zhHant })[field] ?? name;
 
 /** The brands of a group, each with its hotels here. The one that is open stands among them without a link. */
 export function GroupBrands({ directory, route, go, brand }: Shared & { brand: Brand }) {
@@ -62,7 +60,7 @@ export function GroupBrands({ directory, route, go, brand }: Shared & { brand: B
           const row = (
             <>
               <Mark brand={member} size={24} />
-              <b>{member[words.field]}</b>
+              <b>{titleOf(member, words.tag)}</b>
               <small>{words.hotels(total)}</small>
               {!own && <ChevronRightIcon />}
             </>
@@ -94,7 +92,7 @@ export function HotelList({ route, go, brand, asked }: Shared & { brand: Brand; 
         ?.filter((hotel) => hotel.brand === brand.id && hotel.region === place)
         .sort(
           (a, b) =>
-            a.city.localeCompare(b.city, 'en') || hotelName(a, words).localeCompare(hotelName(b, words), words.tag),
+            a.city.localeCompare(b.city, 'en') || titleOf(a, words.tag).localeCompare(titleOf(b, words.tag), words.tag),
         ),
     [asked.value, brand, place, words],
   );
@@ -107,7 +105,7 @@ export function HotelList({ route, go, brand, asked }: Shared & { brand: Brand; 
             <i aria-hidden>
               <BedIcon />
             </i>
-            <b>{hotelName(hotel, words)}</b>
+            <b>{titleOf(hotel, words.tag)}</b>
             <small>{hotel.city}</small>
           </Go>
         </li>
@@ -119,14 +117,14 @@ export function HotelList({ route, go, brand, asked }: Shared & { brand: Brand; 
 export function HotelCard({ go, brand, hotel }: Pick<Shared, 'go'> & { brand: Brand; hotel: Stay }) {
   const words = useWords();
   const { region, city, address, phone, url, position } = hotel;
-  const title = hotelName(hotel, words);
+  const title = titleOf(hotel, words.tag);
   return (
     <>
       <Head
         title={title}
         mark={<Mark brand={brand} size={36} />}
-        note={[hotel.name !== title && hotel.name, city, placeName(region, words)]
-          .filter((part, index, all) => part && all.indexOf(part) === index)
+        note={[hotel.names.en, city, placeName(region, words)]
+          .filter((part, index, all) => part && part !== title && all.indexOf(part) === index)
           .join(' · ')}
         back={{ place: region, id: brand.id }}
         go={go}

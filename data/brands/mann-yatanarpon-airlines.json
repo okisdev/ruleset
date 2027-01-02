@@ -1,7 +1,7 @@
 {
-  "name": "Mann Yatanarpon Airlines",
-  "zh": "Mann Yatanarpon Airlines",
-  "zhHant": "Mann Yatanarpon Airlines",
+  "names": {
+    "en": "Mann Yatanarpon Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "缅甸的航空公司",

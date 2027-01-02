@@ -1,7 +1,7 @@
 {
-  "name": "Teletalk",
-  "zh": "Teletalk",
-  "zhHant": "Teletalk",
+  "names": {
+    "en": "Teletalk"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的运营商",

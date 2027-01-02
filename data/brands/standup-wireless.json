@@ -1,7 +1,7 @@
 {
-  "name": "StandUp Wireless",
-  "zh": "StandUp Wireless",
-  "zhHant": "StandUp Wireless",
+  "names": {
+    "en": "StandUp Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Aiden",
-  "zh": "Aiden",
-  "zhHant": "Aiden",
+  "names": {
+    "en": "Aiden"
+  },
   "owner": "best-western",
   "category": "lifestyle",
   "type": "lodging",

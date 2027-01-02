@@ -1,7 +1,7 @@
 {
-  "name": "Pasifik Satelit Nusantara",
-  "zh": "Pasifik Satelit Nusantara",
-  "zhHant": "Pasifik Satelit Nusantara",
+  "names": {
+    "en": "Pasifik Satelit Nusantara"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的卫星通信",

@@ -1,7 +1,7 @@
 {
-  "name": "H&R Block",
-  "zh": "H&R Block",
-  "zhHant": "H&R Block",
+  "names": {
+    "en": "H&R Block"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "美国的报税",

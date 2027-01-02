@@ -1,7 +1,7 @@
 {
-  "name": "Gibtelecom",
-  "zh": "Gibtelecom",
-  "zhHant": "Gibtelecom",
+  "names": {
+    "en": "Gibtelecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "直布罗陀的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Vinda",
-  "zh": "维达",
-  "zhHant": "維達",
+  "names": {
+    "en": "Vinda",
+    "zh-Hans": "维达",
+    "zh-Hant": "維達"
+  },
   "category": "shopping",
   "type": "household",
   "about": "纸巾",

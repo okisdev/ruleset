@@ -1,7 +1,9 @@
 {
-  "name": "Lipton",
-  "zh": "立顿",
-  "zhHant": "立頓",
+  "names": {
+    "en": "Lipton",
+    "zh-Hans": "立顿",
+    "zh-Hant": "立頓"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "茶",

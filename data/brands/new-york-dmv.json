@@ -1,7 +1,9 @@
 {
-  "name": "New York DMV",
-  "zh": "纽约州车管局",
-  "zhHant": "紐約州車管局",
+  "names": {
+    "en": "New York DMV",
+    "zh-Hans": "纽约州车管局",
+    "zh-Hant": "紐約州車管局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "美国的车管局",

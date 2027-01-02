@@ -1,7 +1,9 @@
 {
-  "name": "AREX",
-  "zh": "韩国机场铁路",
-  "zhHant": "韓國機場鐵路",
+  "names": {
+    "en": "AREX",
+    "zh-Hans": "韩国机场铁路",
+    "zh-Hant": "韓國機場鐵路"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "机场铁路",

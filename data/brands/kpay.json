@@ -1,7 +1,7 @@
 {
-  "name": "KPay",
-  "zh": "KPay",
-  "zhHant": "KPay",
+  "names": {
+    "en": "KPay"
+  },
   "category": "finance",
   "type": "payment",
   "about": "香港的商家收款工具",

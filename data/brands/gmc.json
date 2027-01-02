@@ -1,7 +1,7 @@
 {
-  "name": "GMC",
-  "zh": "GMC",
-  "zhHant": "GMC",
+  "names": {
+    "en": "GMC"
+  },
   "owner": "general-motors",
   "category": "lifestyle",
   "type": "automaker",

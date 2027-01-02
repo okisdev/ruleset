@@ -1,7 +1,9 @@
 {
-  "name": "Unitel Angola",
-  "zh": "Unitel 安哥拉",
-  "zhHant": "Unitel 安哥拉",
+  "names": {
+    "en": "Unitel Angola",
+    "zh-Hans": "Unitel 安哥拉",
+    "zh-Hant": "Unitel 安哥拉"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "安哥拉的运营商",

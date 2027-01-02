@@ -1,7 +1,7 @@
 {
-  "name": "Mobilfree",
-  "zh": "Mobilfree",
-  "zhHant": "Mobilfree",
+  "names": {
+    "en": "Mobilfree"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的虚拟运营商",

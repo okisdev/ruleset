@@ -1,7 +1,8 @@
 import { existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { kilometers } from '../../distance.ts';
-import type { IndoorGraph, Names, Station, StationPlan } from '../../formats.ts';
+import type { IndoorGraph, Named, Names, Station } from '../../formats.ts';
+import { type Columns, localTo, namesOf, simplified } from '../../spelling.ts';
 import { weekday } from '../calendar.ts';
 import { detour, Sections, visit, Web } from '../geometry.ts';
 import { sameName } from '../identity.ts';
@@ -20,27 +21,27 @@ import type {
   Point,
   Rate,
   Timetable,
-  Titles,
   Track,
   TrackCell,
   Trip,
 } from '../model.ts';
 import { kept, readJson, readManifest, readOperators } from '../store.ts';
 import { shared } from '../validate.ts';
-import { type AdapterContext, codesOf, operatorOf, Pool, reader } from './common.ts';
+import { type AdapterContext, codesOf, type DrawnPlan, operatorOf, plansOf, Pool, reader } from './common.ts';
 
-interface Named extends Names {
+interface Titled extends Columns {
   id: string;
+  name: string;
   local: string;
 }
-interface RailLine extends Named {
+interface RailLine extends Titled {
   operator: string;
   mode: string;
   color: string;
   lengthKm: number;
   stations: string[];
 }
-interface RailStation extends Named {
+interface RailStation extends Titled {
   operator: string;
   n02Codes: string[];
   prefecture: string;
@@ -50,23 +51,23 @@ interface RailStation extends Named {
   ridership?: number;
   ridershipYear?: number;
 }
-interface Hub extends Named {
+interface Hub extends Titled {
   prefecture: string;
   position: Point;
   stations: string[];
   note?: string;
   ridership?: number;
 }
-interface Service extends Named {
+interface Service extends Titled {
   operator: string;
   operators?: string[];
   mode: string;
   color: string;
   code?: string;
   stops: string[];
-  tiers?: (Named & { stops: string[] })[];
+  tiers?: (Titled & { stops: string[] })[];
 }
-interface Corridor extends Named {
+interface Corridor extends Titled {
   operators: string[];
   services: string[];
   note: string;
@@ -149,13 +150,13 @@ interface Rail {
 }
 /** Names by hand, for what the sources name in Japanese only. */
 interface HandNames {
-  kinds: Record<string, Titles>;
+  kinds: Record<string, Names>;
   stations: Record<string, Names>;
   hubs: Record<string, Names>;
   lines: Record<string, Names>;
-  services: Record<string, Partial<Titles>>;
-  routes: Record<string, Titles>;
-  calendars: Record<string, Titles>;
+  services: Record<string, Names>;
+  routes: Record<string, Names>;
+  calendars: Record<string, Names>;
 }
 
 const modesOf: Record<string, Mode> = { shinkansen: 'high-speed', subway: 'metro', agt: 'people-mover' };
@@ -205,6 +206,15 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
     .map((name) => read<Feed>(name));
   const proposals = new Map<string, string>();
 
+  /** By hand where there is a name, and otherwise as the source has it, with what the signs there say. */
+  const titled = (columns: Columns, hand?: Names): Named => ({
+    names: {
+      ...(hand ?? namesOf({ ...columns, zh: columns.zh && simplified(columns.zh), local: undefined }, 'jp')),
+      ja: columns.local,
+    },
+    ...localTo('jp'),
+  });
+
   const places: Place[] = [];
   const at = new Map<string, Place>();
   const add = (place: Place, proposal: string) => {
@@ -215,8 +225,8 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
 
   /* Stations of several operators under one name are parts of the station that the directory knows. */
   const signs = Map.groupBy(
-    known.stations.filter(({ region, local }) => region === 'jp' && local),
-    ({ local }) => bareName(local!),
+    known.stations.filter(({ region, names: own }) => region === 'jp' && own.ja),
+    ({ names: own }) => bareName(own.ja!),
   );
   const homes = new Map<string, Station>();
   const nearest = (entries: Station[] = [], from: Point, limit: number) =>
@@ -246,17 +256,15 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
   const complexKey = (home: Station) => `directory:${home.id}`;
   for (const [home, parts] of shares) {
     if (parts.length < 2) continue;
-    const { name, zh, zhHant, position, city } = home;
+    const { position, city } = home;
     const local =
-      parts.map((part) => part.local).find((text) => bareName(text) === bareName(home.local ?? '')) ?? parts[0].local;
+      parts.map((part) => part.local).find((text) => bareName(text) === bareName(home.names.ja ?? '')) ??
+      parts[0].local;
     add(
       {
         id: complexKey(home),
         kind: 'complex',
-        name,
-        zh,
-        zhHant,
-        local,
+        ...titled({ local }, home.names),
         position,
         subdivision: parts[0].prefecture,
         ...(city ? { city } : {}),
@@ -281,15 +289,16 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
     const home = homes.get(key);
     const brand = operator(station.operator);
     const alone = home && shares.get(home)!.length < 2;
-    const titles: Names = home ?? names.stations[`${legal.get(brand)}/${local.replace(/駅$/, '')}`] ?? station;
+    const own = home?.names.ja && bareName(home.names.ja) === bareName(local) ? home.names.ja : local;
+    const titles = titled(
+      { ...station, local: own },
+      home?.names ?? names.stations[`${legal.get(brand)}/${local.replace(/駅$/, '')}`],
+    );
     add(
       {
         id: key,
         kind: modes.every((mode) => mode === 'tram') ? 'stop' : 'station',
-        name: titles.name,
-        zh: titles.zh,
-        zhHant: titles.zhHant,
-        local: home?.local && bareName(home.local) === bareName(local) ? home.local : local,
+        ...titles,
         ...(home && !alone ? { parent: complexKey(home) } : {}),
         position: alone ? home.position : position,
         subdivision: prefecture,
@@ -298,7 +307,7 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
         codes: [...codesOf('n02', n02Codes), ...(codes.get(key) ?? [])],
         ...(ridership && ridershipYear ? { riders: { year: ridershipYear, daily: ridership } } : {}),
       },
-      alone ? `=${home.id}` : `${words(titles.name)} ${brand}`,
+      alone ? `=${home.id}` : `${words(titles.names.en!)} ${brand}`,
     );
   }
 
@@ -334,7 +343,7 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
       hubs.set(hub.id, only.id);
       continue;
     }
-    const { name, zh, zhHant } = names.hubs[hub.id] ?? hub;
+    const titles = titled(hub, names.hubs[hub.id]);
     const city = parts.find((place) => place.city)?.city;
     for (const top of tops) {
       const place = at.get(top)!;
@@ -345,17 +354,14 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
       {
         id: hub.id,
         kind: 'complex',
-        name,
-        zh,
-        zhHant,
-        local: hub.local,
+        ...titles,
         position: hub.position,
         subdivision: hub.prefecture,
         ...(city ? { city } : {}),
         codes: codesOf('atlas', [hub.id]),
         ...more,
       },
-      `${words(name)} complex`,
+      `${words(titles.names.en!)} complex`,
     );
     hubs.set(hub.id, hub.id);
   }
@@ -372,16 +378,13 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
   const lines: Line[] = directory.lines.map((line) => {
     const brand = operator(line.operator);
     const key = `${legal.get(brand)}/${line.local}`;
-    const { name, zh, zhHant } = names.lines[key] ?? line;
-    proposals.set(line.id, `${name} infrastructure`);
+    const titles = titled(line, names.lines[key]);
+    proposals.set(line.id, `${titles.names.en} infrastructure`);
     return {
       id: line.id,
       role: 'infrastructure',
       mode: modeOf(line.mode),
-      name,
-      zh,
-      zhHant,
-      local: line.local,
+      ...titles,
       operators: [brand],
       color: line.color,
       codes: codesOf('n02', [key]),
@@ -395,7 +398,7 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
   const byName = Map.groupBy(directory.stations, ({ local }) => bareName(local));
   const ownStation = (key: string, brands: string[]) => {
     const station = at.get(key)!;
-    const own = [key, ...(byName.get(bareName(station.local!)) ?? []).map((entry) => entry.id)]
+    const own = [key, ...(byName.get(bareName(station.names.ja!)) ?? []).map((entry) => entry.id)]
       .map((id) => ({
         id,
         rank: brands.indexOf(at.get(id)!.operators![0]),
@@ -411,9 +414,9 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
   const fast = (line: Line) => line.mode === 'high-speed';
   const fastLines = laid.filter(fast);
   const fastPlaces = new Set(fastLines.flatMap(({ places }) => places!));
-  const fastByName = Map.groupBy(fastPlaces, (key) => bareName(at.get(key)!.local!));
+  const fastByName = Map.groupBy(fastPlaces, (key) => bareName(at.get(key)!.names.ja!));
   const fastStations = (key: string) =>
-    (fastByName.get(bareName(at.get(key)!.local!)) ?? []).filter(
+    (fastByName.get(bareName(at.get(key)!.names.ja!)) ?? []).filter(
       (other) => kilometers(position(key), position(other)) < near,
     );
   /** Two operators can have a high-speed station of one name. The line that has most of the other calls decides. */
@@ -439,10 +442,14 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
     const key = service.id.slice(service.id.lastIndexOf('-') + 1);
     const brands = [...new Set([service.operator, ...(service.operators ?? [])].map(operator))];
     const listed = once(service.stops.map((stop) => ownStation(stop, brands)));
-    const { name, zh, zhHant, local } = { ...service, ...names.services[key] };
+    const hand = names.services[key];
+    const titles = titled(
+      { ...service, local: hand?.ja ?? service.local },
+      hand && { ...titled(service).names, ...hand },
+    );
     const rapid = fastCalls(listed);
     /* What has the name of a high-speed line stands for all its trains, so it calls at every station. */
-    const whole = rapid && fastLines.filter((line) => line.local === local);
+    const whole = rapid && fastLines.filter((line) => line.names.ja === titles.names.ja);
     const calls =
       whole?.length === 1 && rapid!.every((call) => whole[0].places!.includes(call))
         ? whole[0].places!
@@ -451,17 +458,14 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
       id: service.id,
       role: 'service',
       mode: rapid ? 'high-speed' : modeOf(service.mode),
-      name,
-      zh,
-      zhHant,
-      local,
+      ...titles,
       /* The map names whoever has a station on the way. Only the first one and those with a call run it. */
       operators: brands.filter((brand, i) => !i || calls.some((call) => at.get(call)!.operators![0] === brand)),
       color: service.color,
       ...(service.code && sign.test(service.code) ? { sign: service.code.replaceAll(';', ' ') } : {}),
       codes: codesOf('osm', [key]),
     };
-    proposals.set(line.id, name);
+    proposals.set(line.id, titles.names.en!);
     lines.push(line);
     serving.set(line.id, line);
     callsOf.set(line.id, calls);
@@ -473,16 +477,16 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
       const sorted = own.every((call) => rank.has(call))
         ? own.sort((a, b) => rank.get(a)! - rank.get(b)!)
         : inOrder(own);
-      const titles = { name: tier.name, zh: tier.zh, zhHant: tier.zhHant, local: tier.local };
+      const kind = titled(tier);
       const same = patterns.find(({ lines: [on], calls: other }) => on === line.id && other.join() === sorted.join());
-      if (same) Object.assign(same, titles);
+      if (same) Object.assign(same, kind);
       else
         patterns.push({
           id: `${line.id}.${patterns.filter(({ lines: [on] }) => on === line.id).length + 1}`,
           lines: [line.id],
           calls: sorted,
           both: true,
-          ...titles,
+          ...kind,
         });
     }
   }
@@ -496,20 +500,17 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
       if (stop.station) return stop.station;
       const own = `${feed.id}:${key}`;
       if (!at.has(own)) {
-        const hand = names.stations[own];
+        const titles = titled(stop, names.stations[own]);
         add(
           {
             id: own,
             kind: 'stop',
-            name: hand?.name ?? stop.name,
-            zh: hand?.zh ?? stop.local,
-            zhHant: hand?.zhHant ?? stop.local,
-            local: stop.local,
+            ...titles,
             position: stop.position,
             operators: [brand],
             codes: codesOf(feed.id, [key]),
           },
-          `${words(hand?.name ?? stop.name)} ${brand}`,
+          `${words(titles.names.en!)} ${brand}`,
         );
       }
       return own;
@@ -528,7 +529,8 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
       if (fit) return fit.id;
       const title = route.local.replace(/[（(].*?[）)]$/, '');
       const key = `${feed.id}:${title}`;
-      const titles = names.routes[key] ?? { name: route.name, zh: route.local, zhHant: route.local, local: title };
+      const hand = names.routes[key];
+      const titles = titled({ name: route.name, local: hand?.ja ?? title }, hand);
       if (!lines.some((line) => line.id === key)) {
         lines.push({
           id: key,
@@ -539,7 +541,7 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
           ...(route.color ? { color: route.color } : {}),
           codes: codesOf('route', [key]),
         });
-        proposals.set(key, titles.name);
+        proposals.set(key, titles.names.en!);
       }
       return key;
     });
@@ -563,8 +565,7 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
         const removed = exceptions || feed.start ? dated(2) : rest ? [] : off.filter((day) => week[weekday(day)]);
         const titles = names.calendars[`${feed.id}:${key}`] ?? names.calendars[label];
         return {
-          ...titles,
-          local,
+          names: { ...titles, ja: local },
           days: week,
           from: start,
           to: end,
@@ -655,17 +656,14 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
     if (over.length) line.over = over.map((under) => under.id);
   }
   for (const corridor of read<Corridor[]>('network/through')) {
-    const { id: key, name, zh, zhHant, local, operators: by, note } = corridor;
+    const { id: key, operators: by, note } = corridor;
     const joined = corridor.services.filter((service) => serving.has(service));
     proposals.set(`corridor:${key}`, `${key} corridor`);
     lines.push({
       id: `corridor:${key}`,
       role: 'corridor',
       mode: serving.get(joined[0])!.mode,
-      name,
-      zh,
-      zhHant,
-      local,
+      ...titled(corridor),
       operators: [...new Set(by.map(operator))],
       codes: codesOf('atlas', [key]),
       over: joined,
@@ -741,8 +739,7 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
       place,
       position: point,
       ...(ref ? { ref } : {}),
-      ...(name ? { name } : {}),
-      ...(local ? { local } : {}),
+      ...(name || local ? { names: namesOf({ name, local }, 'jp') } : {}),
       ...(wheelchair === undefined ? {} : { stepFree: wheelchair }),
       ...(elevator ? { lift: true } : {}),
     })),
@@ -811,7 +808,7 @@ export function mlit(id: string, folder: string, known: AdapterContext): Draft {
     links,
     exits,
     fares,
-    plans: perHub<StationPlan>('access/indoor'),
+    plans: plansOf('jp', perHub<DrawnPlan>('access/indoor')),
     graphs: perHub<IndoorGraph>('access/walk'),
     proposals,
   };

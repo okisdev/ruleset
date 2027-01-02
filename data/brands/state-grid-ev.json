@@ -1,7 +1,9 @@
 {
-  "name": "State Grid EV",
-  "zh": "e充电",
-  "zhHant": "e充電",
+  "names": {
+    "en": "State Grid EV",
+    "zh-Hans": "e充电",
+    "zh-Hant": "e充電"
+  },
   "owner": "state-grid",
   "category": "lifestyle",
   "type": "charging",

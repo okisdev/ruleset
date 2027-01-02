@@ -1,7 +1,7 @@
 {
-  "name": "Iristel",
-  "zh": "Iristel",
-  "zhHant": "Iristel",
+  "names": {
+    "en": "Iristel"
+  },
   "owner": "iristel",
   "category": "lifestyle",
   "type": "telecom",

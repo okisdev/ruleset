@@ -1,7 +1,9 @@
 {
-  "name": "Tunisie Telecom",
-  "zh": "突尼斯电信",
-  "zhHant": "突尼西亞電信",
+  "names": {
+    "en": "Tunisie Telecom",
+    "zh-Hans": "突尼斯电信",
+    "zh-Hant": "突尼西亞電信"
+  },
   "owner": "tunisie-telecom",
   "category": "lifestyle",
   "type": "telecom",

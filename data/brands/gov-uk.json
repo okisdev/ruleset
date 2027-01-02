@@ -1,7 +1,9 @@
 {
-  "name": "GOV.UK",
-  "zh": "英国政府",
-  "zhHant": "英國政府",
+  "names": {
+    "en": "GOV.UK",
+    "zh-Hans": "英国政府",
+    "zh-Hant": "英國政府"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "英国的政务",

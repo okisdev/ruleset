@@ -1,7 +1,9 @@
 {
-  "name": "Red Star Macalline",
-  "zh": "红星美凯龙",
-  "zhHant": "紅星美凱龍",
+  "names": {
+    "en": "Red Star Macalline",
+    "zh-Hans": "红星美凯龙",
+    "zh-Hant": "紅星美凱龍"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "家居卖场",

@@ -1,7 +1,7 @@
 {
-  "name": "G2A",
-  "zh": "G2A",
-  "zhHant": "G2A",
+  "names": {
+    "en": "G2A"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏激活码",

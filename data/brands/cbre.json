@@ -1,7 +1,9 @@
 {
-  "name": "CBRE",
-  "zh": "世邦魏理仕",
-  "zhHant": "世邦魏理仕",
+  "names": {
+    "en": "CBRE",
+    "zh-Hans": "世邦魏理仕",
+    "zh-Hant": "世邦魏理仕"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "商业地产",

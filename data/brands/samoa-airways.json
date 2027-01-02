@@ -1,7 +1,9 @@
 {
-  "name": "Samoa Airways",
-  "zh": "萨摩亚航空",
-  "zhHant": "薩摩亞航空",
+  "names": {
+    "en": "Samoa Airways",
+    "zh-Hans": "萨摩亚航空",
+    "zh-Hant": "薩摩亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "萨摩亚的航空公司",

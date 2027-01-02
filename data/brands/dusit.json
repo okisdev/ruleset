@@ -1,7 +1,9 @@
 {
-  "name": "Dusit Hotels",
-  "zh": "都喜酒店",
-  "zhHant": "都喜酒店",
+  "names": {
+    "en": "Dusit Hotels",
+    "zh-Hans": "都喜酒店",
+    "zh-Hant": "都喜酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "泰国的酒店",

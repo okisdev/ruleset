@@ -1,7 +1,7 @@
 {
-  "name": "WHOOP",
-  "zh": "WHOOP",
-  "zhHant": "WHOOP",
+  "names": {
+    "en": "WHOOP"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "健康手环",

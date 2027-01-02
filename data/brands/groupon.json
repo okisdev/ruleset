@@ -1,7 +1,7 @@
 {
-  "name": "Groupon",
-  "zh": "Groupon",
-  "zhHant": "Groupon",
+  "names": {
+    "en": "Groupon"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "团购",

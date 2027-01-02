@@ -1,7 +1,7 @@
 {
-  "name": "Recology",
-  "zh": "Recology",
-  "zhHant": "Recology",
+  "names": {
+    "en": "Recology"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "旧金山的垃圾清运",

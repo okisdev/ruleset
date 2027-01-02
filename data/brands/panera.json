@@ -1,7 +1,7 @@
 {
-  "name": "Panera Bread",
-  "zh": "Panera Bread",
-  "zhHant": "Panera Bread",
+  "names": {
+    "en": "Panera Bread"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的面包和三明治",

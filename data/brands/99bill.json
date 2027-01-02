@@ -1,7 +1,9 @@
 {
-  "name": "99Bill",
-  "zh": "快钱",
-  "zhHant": "快錢",
+  "names": {
+    "en": "99Bill",
+    "zh-Hans": "快钱",
+    "zh-Hant": "快錢"
+  },
   "category": "finance",
   "type": "payment",
   "about": "收单",

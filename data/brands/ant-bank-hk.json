@@ -1,7 +1,9 @@
 {
-  "name": "Ant Bank (Hong Kong)",
-  "zh": "蚂蚁银行（香港）",
-  "zhHant": "螞蟻銀行（香港）",
+  "names": {
+    "en": "Ant Bank (Hong Kong)",
+    "zh-Hans": "蚂蚁银行（香港）",
+    "zh-Hant": "螞蟻銀行（香港）"
+  },
   "owner": "ant-group",
   "category": "finance",
   "type": "bank",

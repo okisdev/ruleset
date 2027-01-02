@@ -1,7 +1,7 @@
 {
-  "name": "Sequoia Wireless",
-  "zh": "Sequoia Wireless",
-  "zhHant": "Sequoia Wireless",
+  "names": {
+    "en": "Sequoia Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

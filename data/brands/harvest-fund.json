@@ -1,7 +1,9 @@
 {
-  "name": "Harvest Fund",
-  "zh": "嘉实基金",
-  "zhHant": "嘉實基金",
+  "names": {
+    "en": "Harvest Fund",
+    "zh-Hans": "嘉实基金",
+    "zh-Hant": "嘉實基金"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金公司",

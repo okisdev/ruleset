@@ -1,7 +1,7 @@
 {
-  "name": "Wi2",
-  "zh": "Wi2",
-  "zhHant": "Wi2",
+  "names": {
+    "en": "Wi2"
+  },
   "owner": "kddi",
   "category": "lifestyle",
   "type": "telecom",

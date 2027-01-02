@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Kiribati",
-  "zh": "Vodafone 基里巴斯",
-  "zhHant": "Vodafone 吉里巴斯",
+  "names": {
+    "en": "Vodafone Kiribati",
+    "zh-Hans": "Vodafone 基里巴斯",
+    "zh-Hant": "Vodafone 吉里巴斯"
+  },
   "owner": "ath",
   "category": "lifestyle",
   "type": "telecom",

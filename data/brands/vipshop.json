@@ -1,7 +1,9 @@
 {
-  "name": "Vipshop",
-  "zh": "唯品会",
-  "zhHant": "唯品會",
+  "names": {
+    "en": "Vipshop",
+    "zh-Hans": "唯品会",
+    "zh-Hant": "唯品會"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "品牌特卖",

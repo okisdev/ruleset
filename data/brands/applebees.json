@@ -1,7 +1,7 @@
 {
-  "name": "Applebee's",
-  "zh": "Applebee's",
-  "zhHant": "Applebee's",
+  "names": {
+    "en": "Applebee's"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的餐厅",

@@ -1,7 +1,9 @@
 {
-  "name": "Tokyo Skytree",
-  "zh": "东京晴空塔",
-  "zhHant": "東京晴空塔",
+  "names": {
+    "en": "Tokyo Skytree",
+    "zh-Hans": "东京晴空塔",
+    "zh-Hant": "東京晴空塔"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "东京的观景台",

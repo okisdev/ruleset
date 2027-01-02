@@ -1,7 +1,9 @@
 {
-  "name": "Promise Hong Kong",
-  "zh": "邦民日本财务",
-  "zhHant": "邦民日本財務",
+  "names": {
+    "en": "Promise Hong Kong",
+    "zh-Hans": "邦民日本财务",
+    "zh-Hant": "邦民日本財務"
+  },
   "category": "finance",
   "type": "credit",
   "about": "香港的私人贷款",

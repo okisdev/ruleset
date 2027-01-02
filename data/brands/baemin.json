@@ -1,7 +1,9 @@
 {
-  "name": "Baemin",
-  "zh": "外卖民族",
-  "zhHant": "外賣民族",
+  "names": {
+    "en": "Baemin",
+    "zh-Hans": "外卖民族",
+    "zh-Hant": "外賣民族"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "韩国的外卖",

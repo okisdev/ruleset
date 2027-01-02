@@ -1,7 +1,9 @@
 {
-  "name": "Mixue",
-  "zh": "蜜雪冰城",
-  "zhHant": "蜜雪冰城",
+  "names": {
+    "en": "Mixue",
+    "zh-Hans": "蜜雪冰城",
+    "zh-Hant": "蜜雪冰城"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "平价茶饮和冰淇淋",

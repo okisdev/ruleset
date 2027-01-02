@@ -1,7 +1,7 @@
 {
-  "name": "Constanta Airline",
-  "zh": "Constanta Airline",
-  "zhHant": "Constanta Airline",
+  "names": {
+    "en": "Constanta Airline"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌克兰的航空公司",

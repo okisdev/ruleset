@@ -1,7 +1,7 @@
 {
-  "name": "Thrive Market",
-  "zh": "Thrive Market",
-  "zhHant": "Thrive Market",
+  "names": {
+    "en": "Thrive Market"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的有机电商",

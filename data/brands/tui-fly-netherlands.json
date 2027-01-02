@@ -1,7 +1,9 @@
 {
-  "name": "TUI fly Netherlands",
-  "zh": "TUI fly 荷兰",
-  "zhHant": "TUI fly 荷蘭",
+  "names": {
+    "en": "TUI fly Netherlands",
+    "zh-Hans": "TUI fly 荷兰",
+    "zh-Hant": "TUI fly 荷蘭"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "荷兰的航空公司",

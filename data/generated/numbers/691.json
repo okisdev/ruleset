@@ -1,8 +1,8 @@
 {
   "places": [],
   "carriers": [
-    {"name":"FSMTC"},
-    {"name":"BOOM!"}
+    {"names":{"en":"FSMTC"}},
+    {"names":{"en":"BOOM!"}}
   ],
   "prefixes": {
     "69132": [null,0],

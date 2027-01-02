@@ -1,7 +1,9 @@
 {
-  "name": "Lebara France",
-  "zh": "Lebara 法国",
-  "zhHant": "Lebara 法國",
+  "names": {
+    "en": "Lebara France",
+    "zh-Hans": "Lebara 法国",
+    "zh-Hant": "Lebara 法國"
+  },
   "owner": "lebara-group",
   "category": "lifestyle",
   "type": "telecom",

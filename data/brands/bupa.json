@@ -1,7 +1,9 @@
 {
-  "name": "Bupa",
-  "zh": "保柏",
-  "zhHant": "保柏",
+  "names": {
+    "en": "Bupa",
+    "zh-Hans": "保柏",
+    "zh-Hant": "保柏"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "医疗保险",

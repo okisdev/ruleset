@@ -1,7 +1,7 @@
 {
-  "name": "Euroavia Airlines",
-  "zh": "Euroavia Airlines",
-  "zhHant": "Euroavia Airlines",
+  "names": {
+    "en": "Euroavia Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "塞浦路斯的航空公司"

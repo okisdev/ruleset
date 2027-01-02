@@ -1,7 +1,7 @@
 {
-  "name": "Pine Cellular",
-  "zh": "Pine Cellular",
-  "zhHant": "Pine Cellular",
+  "names": {
+    "en": "Pine Cellular"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

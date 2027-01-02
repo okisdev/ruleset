@@ -1,7 +1,7 @@
 {
-  "name": "inline",
-  "zh": "inline",
-  "zhHant": "inline",
+  "names": {
+    "en": "inline"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "餐厅订位",

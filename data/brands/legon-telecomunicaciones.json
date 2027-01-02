@@ -1,7 +1,7 @@
 {
-  "name": "Legón Telecomunicaciones",
-  "zh": "Legón Telecomunicaciones",
-  "zhHant": "Legón Telecomunicaciones",
+  "names": {
+    "en": "Legón Telecomunicaciones"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的宽带",

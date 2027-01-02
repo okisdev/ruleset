@@ -1,3 +1,3 @@
 {
-  "norfolk-island": {"name":"Norfolk Island","zh":"诺福克岛","zhHant":"諾福克島","position":[167.9497,-29.0333],"timezone":"Pacific/Norfolk","wikidata":"Q31057"}
+  "norfolk-island": {"names":{"en":"Norfolk Island","zh-Hans":"诺福克岛","zh-Hant":"諾福克島"},"position":[167.9497,-29.0333],"timezone":"Pacific/Norfolk","wikidata":"Q31057"}
 }

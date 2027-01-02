@@ -1,7 +1,9 @@
 {
-  "name": "Golden Village",
-  "zh": "嘉华影院",
-  "zhHant": "嘉華影院",
+  "names": {
+    "en": "Golden Village",
+    "zh-Hans": "嘉华影院",
+    "zh-Hant": "嘉華影院"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "新加坡的影院",

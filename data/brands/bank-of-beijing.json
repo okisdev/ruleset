@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Beijing",
-  "zh": "北京银行",
-  "zhHant": "北京銀行",
+  "names": {
+    "en": "Bank of Beijing",
+    "zh-Hans": "北京银行",
+    "zh-Hant": "北京銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

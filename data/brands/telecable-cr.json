@@ -1,7 +1,9 @@
 {
-  "name": "Telecable Costa Rica",
-  "zh": "Telecable 哥斯达黎加",
-  "zhHant": "Telecable 哥斯達黎加",
+  "names": {
+    "en": "Telecable Costa Rica",
+    "zh-Hans": "Telecable 哥斯达黎加",
+    "zh-Hant": "Telecable 哥斯達黎加"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥斯达黎加的宽带",

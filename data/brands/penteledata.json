@@ -1,7 +1,7 @@
 {
-  "name": "PenTeleData",
-  "zh": "PenTeleData",
-  "zhHant": "PenTeleData",
+  "names": {
+    "en": "PenTeleData"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

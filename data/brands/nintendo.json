@@ -1,7 +1,9 @@
 {
-  "name": "Nintendo",
-  "zh": "任天堂",
-  "zhHant": "任天堂",
+  "names": {
+    "en": "Nintendo",
+    "zh-Hans": "任天堂",
+    "zh-Hant": "任天堂"
+  },
   "category": "gaming",
   "type": "gaming",
   "domains": [

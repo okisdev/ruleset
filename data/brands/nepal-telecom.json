@@ -1,7 +1,9 @@
 {
-  "name": "Nepal Telecom",
-  "zh": "尼泊尔电信",
-  "zhHant": "尼泊爾電信",
+  "names": {
+    "en": "Nepal Telecom",
+    "zh-Hans": "尼泊尔电信",
+    "zh-Hant": "尼泊爾電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼泊尔的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Singapore Pools",
-  "zh": "新加坡博彩公司",
-  "zhHant": "新加坡博彩公司",
+  "names": {
+    "en": "Singapore Pools",
+    "zh-Hans": "新加坡博彩公司",
+    "zh-Hant": "新加坡博彩公司"
+  },
   "category": "lifestyle",
   "type": "lottery",
   "about": "新加坡的彩票",

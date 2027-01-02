@@ -1,7 +1,9 @@
 {
-  "name": "Young Master",
-  "zh": "少爷啤",
-  "zhHant": "少爺啤",
+  "names": {
+    "en": "Young Master",
+    "zh-Hans": "少爷啤",
+    "zh-Hant": "少爺啤"
+  },
   "category": "lifestyle",
   "type": "bar",
   "about": "香港的精酿啤酒",

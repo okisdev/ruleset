@@ -1,7 +1,7 @@
 {
-  "name": "Hringiðan",
-  "zh": "Hringiðan",
-  "zhHant": "Hringiðan",
+  "names": {
+    "en": "Hringiðan"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "冰岛的宽带",

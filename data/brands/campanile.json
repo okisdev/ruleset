@@ -1,7 +1,9 @@
 {
-  "name": "Campanile",
-  "zh": "康铂酒店",
-  "zhHant": "康鉑酒店",
+  "names": {
+    "en": "Campanile",
+    "zh-Hans": "康铂酒店",
+    "zh-Hant": "康鉑酒店"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "ETECSA",
-  "zh": "ETECSA",
-  "zhHant": "ETECSA",
+  "names": {
+    "en": "ETECSA"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "古巴的运营商",

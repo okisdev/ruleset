@@ -1,7 +1,9 @@
 {
-  "name": "Country Garden",
-  "zh": "碧桂园",
-  "zhHant": "碧桂園",
+  "names": {
+    "en": "Country Garden",
+    "zh-Hans": "碧桂园",
+    "zh-Hant": "碧桂園"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "开发商",

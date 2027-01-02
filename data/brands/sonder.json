@@ -1,7 +1,7 @@
 {
-  "name": "Sonder",
-  "zh": "Sonder",
-  "zhHant": "Sonder",
+  "names": {
+    "en": "Sonder"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "短租公寓",

@@ -1,7 +1,7 @@
 {
-  "name": "Kmart Australia",
-  "zh": "Kmart Australia",
-  "zhHant": "Kmart Australia",
+  "names": {
+    "en": "Kmart Australia"
+  },
   "category": "shopping",
   "type": "household",
   "about": "澳大利亚的平价百货",

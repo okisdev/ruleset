@@ -1,7 +1,7 @@
 {
-  "name": "Soracom",
-  "zh": "Soracom",
-  "zhHant": "Soracom",
+  "names": {
+    "en": "Soracom"
+  },
   "owner": "kddi",
   "category": "lifestyle",
   "type": "telecom",

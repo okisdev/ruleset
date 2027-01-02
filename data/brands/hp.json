@@ -1,7 +1,9 @@
 {
-  "name": "HP",
-  "zh": "惠普",
-  "zhHant": "惠普",
+  "names": {
+    "en": "HP",
+    "zh-Hans": "惠普",
+    "zh-Hant": "惠普"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "电脑与打印机",

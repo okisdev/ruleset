@@ -1,7 +1,9 @@
 {
-  "name": "Broadway",
-  "zh": "百老汇",
-  "zhHant": "百老滙",
+  "names": {
+    "en": "Broadway",
+    "zh-Hans": "百老汇",
+    "zh-Hant": "百老滙"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "香港的电器连锁",

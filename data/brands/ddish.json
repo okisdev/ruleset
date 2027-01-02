@@ -1,7 +1,7 @@
 {
-  "name": "DDish",
-  "zh": "DDish",
-  "zhHant": "DDish",
+  "names": {
+    "en": "DDish"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "蒙古的卫星通信",

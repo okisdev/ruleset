@@ -1,7 +1,7 @@
 {
-  "name": "Asana",
-  "zh": "Asana",
-  "zhHant": "Asana",
+  "names": {
+    "en": "Asana"
+  },
   "category": "productivity",
   "type": "software",
   "about": "项目管理",

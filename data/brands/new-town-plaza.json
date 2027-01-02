@@ -1,7 +1,9 @@
 {
-  "name": "New Town Plaza",
-  "zh": "新城市广场",
-  "zhHant": "新城市廣場",
+  "names": {
+    "en": "New Town Plaza",
+    "zh-Hans": "新城市广场",
+    "zh-Hant": "新城市廣場"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

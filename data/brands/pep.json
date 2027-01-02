@@ -1,7 +1,9 @@
 {
-  "name": "People's Education Press",
-  "zh": "人民教育出版社",
-  "zhHant": "人民教育出版社",
+  "names": {
+    "en": "People's Education Press",
+    "zh-Hans": "人民教育出版社",
+    "zh-Hant": "人民教育出版社"
+  },
   "category": "lifestyle",
   "type": "education",
   "domains": [

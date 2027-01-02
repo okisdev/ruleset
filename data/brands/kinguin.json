@@ -1,7 +1,7 @@
 {
-  "name": "Kinguin",
-  "zh": "Kinguin",
-  "zhHant": "Kinguin",
+  "names": {
+    "en": "Kinguin"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏激活码",

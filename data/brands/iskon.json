@@ -1,7 +1,7 @@
 {
-  "name": "Iskon",
-  "zh": "Iskon",
-  "zhHant": "Iskon",
+  "names": {
+    "en": "Iskon"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

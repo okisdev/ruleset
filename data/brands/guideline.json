@@ -1,7 +1,7 @@
 {
-  "name": "Guideline",
-  "zh": "Guideline",
-  "zhHant": "Guideline",
+  "names": {
+    "en": "Guideline"
+  },
   "category": "finance",
   "type": "fund",
   "about": "美国的 401(k)",

@@ -1,7 +1,7 @@
 {
-  "name": "Firsty",
-  "zh": "Firsty",
-  "zhHant": "Firsty",
+  "names": {
+    "en": "Firsty"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

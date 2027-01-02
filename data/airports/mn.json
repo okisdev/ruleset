@@ -1,15 +1,15 @@
 {
-  "altai-airport": {"iata":"LTI","icao":"ZMAT","type":"medium","name":"Altai Airport","zh":"阿尔泰机场","zhHant":"阿爾泰機場","city":"mn-altai","timezone":"Asia/Ulaanbaatar","position":[96.2211,46.3764]},
-  "arvaikheer-airport": {"iata":"AVK","icao":"ZMAH","type":"medium","name":"Arvaikheer Airport","zh":"阿尔拜赫雷机场","zhHant":"阿爾拜赫雷機場","city":"mn-arvaikheer","timezone":"Asia/Ulaanbaatar","position":[102.802,46.2503]},
-  "bayankhongor-airport": {"iata":"BYN","icao":"ZMBH","type":"medium","name":"Bayankhongor Airport","zh":"巴彦洪戈尔机场","zhHant":"巴彥洪戈爾機場","city":"mn-bayankhongor","timezone":"Asia/Ulaanbaatar","position":[100.704,46.1633]},
-  "bulgan-airport": {"iata":"UGA","icao":"ZMBN","type":"medium","name":"Bulgan Airport","zh":"布尔干机场","zhHant":"布爾干機場","city":"mn-bulgan","timezone":"Asia/Ulaanbaatar","position":[103.476,48.855]},
-  "choibalsan-airport": {"iata":"COQ","icao":"ZMCD","type":"medium","name":"Choibalsan Airport","zh":"乔巴山机场","zhHant":"喬巴山機場","city":"mn-choibalsan","timezone":"Asia/Ulaanbaatar","position":[114.6472,48.1354]},
-  "dalanzadgad-airport": {"iata":"DLZ","icao":"ZMDZ","type":"medium","name":"Dalanzadgad Airport","zh":"达兰扎德嘎德机场","zhHant":"達蘭扎德嘎德機場","city":"mn-dalanzadgad","timezone":"Asia/Ulaanbaatar","position":[104.3677,43.6086]},
-  "donoi-airport": {"iata":"ULZ","icao":"ZMDN","type":"small","name":"Donoi Airport","zh":"道诺伊机场","zhHant":"道諾伊機場","city":"mn-uliastai","timezone":"Asia/Ulaanbaatar","position":[96.5258,47.7093]},
-  "khovd-airport": {"iata":"HVD","icao":"ZMKD","type":"medium","name":"Khovd Airport","zh":"科布多机场","zhHant":"科布多機場","city":"mn-khovd","timezone":"Asia/Hovd","position":[91.6282,47.9541]},
-  "mandalgobi-airport": {"iata":"MXW","icao":"ZMMG","type":"small","name":"Mandalgobi Airport","zh":"曼达勒戈壁机场","zhHant":"曼達勒戈壁機場","city":"mn-mandalgovi","timezone":"Asia/Ulaanbaatar","position":[106.269,45.7381]},
-  "moron-airport": {"iata":"MXV","icao":"ZMMN","type":"medium","name":"Mörön Airport","zh":"木伦机场","zhHant":"木倫機場","city":"mn-moron","timezone":"Asia/Ulaanbaatar","position":[100.1,49.6637]},
-  "olgii-mongolei-international-airport": {"iata":"ULG","icao":"ZMUL","type":"medium","name":"Ölgii Mongolei International Airport","zh":"乌列盖机场","zhHant":"烏列蓋機場","city":"mn-olgii","timezone":"Asia/Hovd","position":[89.9225,48.9933]},
-  "ulaanbaatar-chinggis-khaan-international-airport": {"iata":"UBN","icao":"ZMCK","type":"large","name":"Ulaanbaatar Chinggis Khaan International Airport","zh":"新乌兰巴托国际机场","zhHant":"新烏蘭巴托國際機場","city":"mn-ulaanbaatar","timezone":"Asia/Ulaanbaatar","position":[106.8198,47.6469]},
-  "ulaangom-airport": {"iata":"ULO","icao":"ZMUG","type":"medium","name":"Ulaangom Airport","zh":"乌兰固木机场","zhHant":"烏蘭固木機場","city":"mn-ulaangom","timezone":"Asia/Hovd","position":[91.9383,50.0666]}
+  "altai-airport": {"iata":"LTI","icao":"ZMAT","type":"medium","names":{"en":"Altai Airport","zh-Hans":"阿尔泰机场","zh-Hant":"阿爾泰機場"},"city":"mn-altai","timezone":"Asia/Ulaanbaatar","position":[96.2211,46.3764]},
+  "arvaikheer-airport": {"iata":"AVK","icao":"ZMAH","type":"medium","names":{"en":"Arvaikheer Airport","zh-Hans":"阿尔拜赫雷机场","zh-Hant":"阿爾拜赫雷機場"},"city":"mn-arvaikheer","timezone":"Asia/Ulaanbaatar","position":[102.802,46.2503]},
+  "bayankhongor-airport": {"iata":"BYN","icao":"ZMBH","type":"medium","names":{"en":"Bayankhongor Airport","zh-Hans":"巴彦洪戈尔机场","zh-Hant":"巴彥洪戈爾機場"},"city":"mn-bayankhongor","timezone":"Asia/Ulaanbaatar","position":[100.704,46.1633]},
+  "bulgan-airport": {"iata":"UGA","icao":"ZMBN","type":"medium","names":{"en":"Bulgan Airport","zh-Hans":"布尔干机场","zh-Hant":"布爾干機場"},"city":"mn-bulgan","timezone":"Asia/Ulaanbaatar","position":[103.476,48.855]},
+  "choibalsan-airport": {"iata":"COQ","icao":"ZMCD","type":"medium","names":{"en":"Choibalsan Airport","zh-Hans":"乔巴山机场","zh-Hant":"喬巴山機場"},"city":"mn-choibalsan","timezone":"Asia/Ulaanbaatar","position":[114.6472,48.1354]},
+  "dalanzadgad-airport": {"iata":"DLZ","icao":"ZMDZ","type":"medium","names":{"en":"Dalanzadgad Airport","zh-Hans":"达兰扎德嘎德机场","zh-Hant":"達蘭扎德嘎德機場"},"city":"mn-dalanzadgad","timezone":"Asia/Ulaanbaatar","position":[104.3677,43.6086]},
+  "donoi-airport": {"iata":"ULZ","icao":"ZMDN","type":"small","names":{"en":"Donoi Airport","zh-Hans":"道诺伊机场","zh-Hant":"道諾伊機場"},"city":"mn-uliastai","timezone":"Asia/Ulaanbaatar","position":[96.5258,47.7093]},
+  "khovd-airport": {"iata":"HVD","icao":"ZMKD","type":"medium","names":{"en":"Khovd Airport","zh-Hans":"科布多机场","zh-Hant":"科布多機場"},"city":"mn-khovd","timezone":"Asia/Hovd","position":[91.6282,47.9541]},
+  "mandalgobi-airport": {"iata":"MXW","icao":"ZMMG","type":"small","names":{"en":"Mandalgobi Airport","zh-Hans":"曼达勒戈壁机场","zh-Hant":"曼達勒戈壁機場"},"city":"mn-mandalgovi","timezone":"Asia/Ulaanbaatar","position":[106.269,45.7381]},
+  "moron-airport": {"iata":"MXV","icao":"ZMMN","type":"medium","names":{"en":"Mörön Airport","zh-Hans":"木伦机场","zh-Hant":"木倫機場"},"city":"mn-moron","timezone":"Asia/Ulaanbaatar","position":[100.1,49.6637]},
+  "olgii-mongolei-international-airport": {"iata":"ULG","icao":"ZMUL","type":"medium","names":{"en":"Ölgii Mongolei International Airport","zh-Hans":"乌列盖机场","zh-Hant":"烏列蓋機場"},"city":"mn-olgii","timezone":"Asia/Hovd","position":[89.9225,48.9933]},
+  "ulaanbaatar-chinggis-khaan-international-airport": {"iata":"UBN","icao":"ZMCK","type":"large","names":{"en":"Ulaanbaatar Chinggis Khaan International Airport","zh-Hans":"新乌兰巴托国际机场","zh-Hant":"新烏蘭巴托國際機場"},"city":"mn-ulaanbaatar","timezone":"Asia/Ulaanbaatar","position":[106.8198,47.6469]},
+  "ulaangom-airport": {"iata":"ULO","icao":"ZMUG","type":"medium","names":{"en":"Ulaangom Airport","zh-Hans":"乌兰固木机场","zh-Hant":"烏蘭固木機場"},"city":"mn-ulaangom","timezone":"Asia/Hovd","position":[91.9383,50.0666]}
 }

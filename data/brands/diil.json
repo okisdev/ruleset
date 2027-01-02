@@ -1,7 +1,7 @@
 {
-  "name": "Diil",
-  "zh": "Diil",
-  "zhHant": "Diil",
+  "names": {
+    "en": "Diil"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

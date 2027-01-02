@@ -1,7 +1,9 @@
 {
-  "name": "Taoyuan Metro",
-  "zh": "桃园捷运",
-  "zhHant": "桃園捷運",
+  "names": {
+    "en": "Taoyuan Metro",
+    "zh-Hans": "桃园捷运",
+    "zh-Hant": "桃園捷運"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "地铁",

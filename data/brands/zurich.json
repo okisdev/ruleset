@@ -1,7 +1,9 @@
 {
-  "name": "Zurich Insurance",
-  "zh": "苏黎世保险",
-  "zhHant": "蘇黎世保險",
+  "names": {
+    "en": "Zurich Insurance",
+    "zh-Hans": "苏黎世保险",
+    "zh-Hant": "蘇黎世保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "财产保险",

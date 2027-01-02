@@ -1,7 +1,7 @@
 {
-  "name": "Northpower Fibre",
-  "zh": "Northpower Fibre",
-  "zhHant": "Northpower Fibre",
+  "names": {
+    "en": "Northpower Fibre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

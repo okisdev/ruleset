@@ -1,7 +1,9 @@
 {
-  "name": "VTEL Jordan",
-  "zh": "VTEL 约旦",
-  "zhHant": "VTEL 約旦",
+  "names": {
+    "en": "VTEL Jordan",
+    "zh-Hans": "VTEL 约旦",
+    "zh-Hant": "VTEL 約旦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "约旦的宽带",

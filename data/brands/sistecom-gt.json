@@ -1,7 +1,7 @@
 {
-  "name": "Sistecom",
-  "zh": "Sistecom",
-  "zhHant": "Sistecom",
+  "names": {
+    "en": "Sistecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "危地马拉的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Partners Telecom Colombia",
-  "zh": "Partners Telecom 哥伦比亚",
-  "zhHant": "Partners Telecom 哥倫比亞",
+  "names": {
+    "en": "Partners Telecom Colombia",
+    "zh-Hans": "Partners Telecom 哥伦比亚",
+    "zh-Hant": "Partners Telecom 哥倫比亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥伦比亚的运营商",

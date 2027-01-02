@@ -1,7 +1,9 @@
 {
-  "name": "Panerai",
-  "zh": "沛纳海",
-  "zhHant": "沛納海",
+  "names": {
+    "en": "Panerai",
+    "zh-Hans": "沛纳海",
+    "zh-Hant": "沛納海"
+  },
   "owner": "richemont",
   "category": "shopping",
   "type": "jewelry",

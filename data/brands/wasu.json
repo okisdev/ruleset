@@ -1,7 +1,9 @@
 {
-  "name": "Wasu",
-  "zh": "华数",
-  "zhHant": "華數",
+  "names": {
+    "en": "Wasu",
+    "zh-Hans": "华数",
+    "zh-Hant": "華數"
+  },
   "category": "video",
   "type": "telecom",
   "about": "内地的宽带",

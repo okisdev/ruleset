@@ -1,7 +1,7 @@
 {
-  "name": "SouthTransTelecom",
-  "zh": "SouthTransTelecom",
-  "zhHant": "SouthTransTelecom",
+  "names": {
+    "en": "SouthTransTelecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

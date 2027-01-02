@@ -1,7 +1,7 @@
 {
-  "name": "Esplendor",
-  "zh": "Esplendor",
-  "zhHant": "Esplendor",
+  "names": {
+    "en": "Esplendor"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

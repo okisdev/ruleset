@@ -1,7 +1,7 @@
 {
-  "name": "blt",
-  "zh": "blt",
-  "zhHant": "blt",
+  "names": {
+    "en": "blt"
+  },
   "owner": "china-resources",
   "category": "shopping",
   "type": "supermarket",

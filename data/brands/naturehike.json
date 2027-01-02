@@ -1,7 +1,9 @@
 {
-  "name": "Naturehike",
-  "zh": "挪客",
-  "zhHant": "挪客",
+  "names": {
+    "en": "Naturehike",
+    "zh-Hans": "挪客",
+    "zh-Hant": "挪客"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "露营用品",

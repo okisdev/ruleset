@@ -1,7 +1,9 @@
 {
-  "name": "Toei Transportation",
-  "zh": "都营交通",
-  "zhHant": "都營交通",
+  "names": {
+    "en": "Toei Transportation",
+    "zh-Hans": "都营交通",
+    "zh-Hant": "都營交通"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "东京的地铁公交",

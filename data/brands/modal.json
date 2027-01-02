@@ -1,7 +1,7 @@
 {
-  "name": "Modal",
-  "zh": "Modal",
-  "zhHant": "Modal",
+  "names": {
+    "en": "Modal"
+  },
   "category": "cloud",
   "type": "software",
   "about": "无服务器算力",

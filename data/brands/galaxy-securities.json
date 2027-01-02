@@ -1,7 +1,9 @@
 {
-  "name": "China Galaxy Securities",
-  "zh": "中国银河证券",
-  "zhHant": "中國銀河證券",
+  "names": {
+    "en": "China Galaxy Securities",
+    "zh-Hans": "中国银河证券",
+    "zh-Hant": "中國銀河證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "券商",

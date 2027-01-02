@@ -1,7 +1,7 @@
 {
-  "name": "Roshan",
-  "zh": "Roshan",
-  "zhHant": "Roshan",
+  "names": {
+    "en": "Roshan"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿富汗的运营商",

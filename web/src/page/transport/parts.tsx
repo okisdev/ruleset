@@ -1,5 +1,7 @@
+import type { Named, Names } from 'atlas-pipeline/formats';
+import { signOf, textIn, titleOf } from 'atlas-pipeline/languages';
 import { serviceClock } from 'atlas-pipeline/service-day';
-import type { Line, Pattern, Place, Titles } from 'atlas-pipeline/transport/model';
+import type { Line, Pattern, Place } from 'atlas-pipeline/transport/model';
 import type { Net } from 'atlas-pipeline/transport/net';
 import { type CSSProperties, Fragment, type ReactNode, useEffect, useRef } from 'react';
 import { branchesOf } from '../../transport/draw.ts';
@@ -24,14 +26,10 @@ export function money(minor: number, currency: string, { tag }: Words) {
 }
 
 /** What the signs say on the spot, unless it is what the page says already. */
-export function localOf({ name, zh, zhHant, local }: Titles, { field }: Words) {
-  const own = { name, zh, zhHant }[field];
-  return local && local !== own ? local : undefined;
-}
+export const localOf = (named: Named, { tag }: Words) => signOf(named, tag);
 
 /** What a source wrote, in the language of the page if it has that. */
-export const said = (text: Partial<Titles> | undefined, { field }: Words) =>
-  text && (text[field] ?? text.local ?? text.zhHant ?? text.name);
+export const said = (text: Names | undefined, { tag }: Words) => textIn(text, tag);
 
 const channel = (value: number) => (value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4);
 /** White as on most signs, unless the color is too light for it. */
@@ -57,16 +55,16 @@ export function LineMark({ line: { sign, color, mode } }: { line: Line }) {
 }
 
 /** What a line is called next to its sign. A number says where it goes instead of repeating itself. */
-export function lineTitle(net: Net, line: Line, { field }: Words) {
-  const [longest] = line.sign && line.name.endsWith(line.sign) ? branchesOf(net, line.id) : [];
-  const ends = longest && [longest.calls[0], longest.calls.at(-1)!].map((id) => net.place(id)?.[field] ?? id);
-  return ends ? [...new Set(ends)].join(' ↔ ') : line[field];
+export function lineTitle(net: Net, line: Line, { tag }: Words) {
+  const [longest] = line.sign && titleOf(line, 'en').endsWith(line.sign) ? branchesOf(net, line.id) : [];
+  const ends = longest && [longest.calls[0], longest.calls.at(-1)!].map((id) => titleOf(net.place(id), tag) ?? id);
+  return ends ? [...new Set(ends)].join(' ↔ ') : titleOf(line, tag);
 }
 /** Where a service goes, in the words of its signs or as the name of its last stop. */
-export const headed = (net: Net, { towards, bound, calls }: Pattern, field: Words['field']) =>
-  towards ?? net.place(bound ?? calls.at(-1))?.[field];
-export const operatorNames = (net: Net, ids: string[] = [], { field }: Words) =>
-  ids.flatMap((id) => net.operators.get(id)?.[field] ?? []).join(' · ');
+export const headed = (net: Net, { towards, bound, calls }: Pattern, tag: string) =>
+  towards ?? titleOf(net.place(bound ?? calls.at(-1)), tag);
+export const operatorNames = (net: Net, ids: string[] = [], { tag }: Words) =>
+  ids.flatMap((id) => titleOf(net.operators.get(id), tag) ?? []).join(' · ');
 
 export const lineLit = (id: string, pattern?: string): Lit => ({ key: `line ${id}`, pattern });
 export const placeLit = ({ id, position }: Place): Lit => ({ key: `place ${id}`, at: position });
@@ -157,7 +155,7 @@ export function PlaceRow({
   return (
     <Go go={go} to={to}>
       <b>
-        {place[words.field]}
+        {titleOf(place, words.tag)}
         {more && <em>{more}</em>}
       </b>
       {(children || code) && <small>{children ?? code}</small>}
@@ -181,7 +179,7 @@ export interface Step {
 }
 /** The stops of a line in their order: side by side along the line where there is room, and one below the other on a phone. */
 export function Diagram({ steps, color, route, go }: { steps: Step[]; color?: string } & Pick<Props, 'route' | 'go'>) {
-  const { field } = useWords();
+  const { tag } = useWords();
   return (
     <ol className="diagram" style={color ? ({ '--line': color } as CSSProperties) : undefined}>
       {steps.map(({ place, id, under, gap, train }, i) => (
@@ -192,7 +190,7 @@ export function Diagram({ steps, color, route, go }: { steps: Step[]; color?: st
           className={place?.status}
         >
           <Go go={go} to={placeRoute(route, id)}>
-            <b>{place?.[field] ?? id}</b>
+            <b>{titleOf(place, tag) ?? id}</b>
             <i aria-hidden>
               {train && (
                 <span className="here" data-moving={train.moving || undefined}>

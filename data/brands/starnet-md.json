@@ -1,7 +1,9 @@
 {
-  "name": "StarNet Moldova",
-  "zh": "StarNet 摩尔多瓦",
-  "zhHant": "StarNet 摩爾多瓦",
+  "names": {
+    "en": "StarNet Moldova",
+    "zh-Hans": "StarNet 摩尔多瓦",
+    "zh-Hant": "StarNet 摩爾多瓦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "摩尔多瓦的宽带",

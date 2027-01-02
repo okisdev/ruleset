@@ -1,7 +1,9 @@
 {
-  "name": "Bacha Coffee",
-  "zh": "夿萐咖啡",
-  "zhHant": "夿萐咖啡",
+  "names": {
+    "en": "Bacha Coffee",
+    "zh-Hans": "夿萐咖啡",
+    "zh-Hant": "夿萐咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "咖啡",

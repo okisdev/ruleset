@@ -1,7 +1,7 @@
 {
-  "name": "NerdWallet",
-  "zh": "NerdWallet",
-  "zhHant": "NerdWallet",
+  "names": {
+    "en": "NerdWallet"
+  },
   "category": "finance",
   "type": "credit",
   "about": "理财比较",

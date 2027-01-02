@@ -1,7 +1,7 @@
 {
-  "name": "Hindukush Bridge",
-  "zh": "Hindukush Bridge",
-  "zhHant": "Hindukush Bridge",
+  "names": {
+    "en": "Hindukush Bridge"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿富汗的宽带",

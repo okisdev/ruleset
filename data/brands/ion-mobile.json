@@ -1,7 +1,7 @@
 {
-  "name": "ion mobile",
-  "zh": "ion mobile",
-  "zhHant": "ion mobile",
+  "names": {
+    "en": "ion mobile"
+  },
   "owner": "grupo-aire",
   "category": "lifestyle",
   "type": "telecom",

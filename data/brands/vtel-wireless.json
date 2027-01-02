@@ -1,7 +1,7 @@
 {
-  "name": "VTel Wireless",
-  "zh": "VTel Wireless",
-  "zhHant": "VTel Wireless",
+  "names": {
+    "en": "VTel Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

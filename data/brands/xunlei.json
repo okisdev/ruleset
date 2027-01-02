@@ -1,7 +1,9 @@
 {
-  "name": "Xunlei",
-  "zh": "迅雷",
-  "zhHant": "迅雷",
+  "names": {
+    "en": "Xunlei",
+    "zh-Hans": "迅雷",
+    "zh-Hant": "迅雷"
+  },
   "category": "storage",
   "type": "software",
   "domains": [

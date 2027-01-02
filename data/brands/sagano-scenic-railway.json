@@ -1,7 +1,9 @@
 {
-  "name": "Sagano Scenic Railway",
-  "zh": "嵯峨野观光铁道",
-  "zhHant": "嵯峨野觀光鐵道",
+  "names": {
+    "en": "Sagano Scenic Railway",
+    "zh-Hans": "嵯峨野观光铁道",
+    "zh-Hant": "嵯峨野觀光鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

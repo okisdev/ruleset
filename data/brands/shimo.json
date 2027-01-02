@@ -1,7 +1,9 @@
 {
-  "name": "Shimo",
-  "zh": "石墨文档",
-  "zhHant": "石墨文檔",
+  "names": {
+    "en": "Shimo",
+    "zh-Hans": "石墨文档",
+    "zh-Hant": "石墨文檔"
+  },
   "category": "productivity",
   "type": "software",
   "about": "在线文档",

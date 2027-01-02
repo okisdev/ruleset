@@ -1,7 +1,9 @@
 {
-  "name": "Leyou",
-  "zh": "乐友孕婴童",
-  "zhHant": "樂友孕嬰童",
+  "names": {
+    "en": "Leyou",
+    "zh-Hans": "乐友孕婴童",
+    "zh-Hant": "樂友孕嬰童"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "母婴连锁",

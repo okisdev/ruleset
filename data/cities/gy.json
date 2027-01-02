@@ -1,12 +1,12 @@
 {
-  "anna-regina": {"name":"Anna Regina","zh":"安娜女王村","zhHant":"安娜女王村","subdivision":"CU","position":[-58.5001,7.2704],"timezone":"America/Guyana","population":3100,"wikidata":"Q563067"},
-  "bartica": {"name":"Bartica","zh":"巴蒂卡","zhHant":"巴蒂卡","subdivision":"PM","position":[-58.63,6.4104],"timezone":"America/Guyana","population":12000,"wikidata":"Q809428"},
-  "corriverton": {"name":"Corriverton","zh":"科里弗顿","zhHant":"科里弗頓","subdivision":"MA","position":[-57.17,5.9],"timezone":"America/Guyana","population":12000,"wikidata":"Q1018369"},
-  "georgetown": {"name":"Georgetown","zh":"乔治敦","zhHant":"佐治敦","subdivision":"EB","position":[-58.167,6.802],"timezone":"America/Guyana","population":260000,"wikidata":"Q10717"},
-  "ituni": {"name":"Ituni","zh":"伊图尼","zhHant":"伊圖尼","subdivision":"UT","position":[-58.25,5.43],"timezone":"America/Guyana","population":100,"wikidata":"Q1138762"},
-  "kumaka": {"name":"Kumaka","zh":"库马卡","zhHant":"庫馬卡","subdivision":"UD","position":[-58.38,3.9004],"timezone":"America/Guyana","population":2200,"wikidata":"Q5762406"},
-  "lethem": {"name":"Lethem","zh":"莱瑟姆","zhHant":"萊瑟姆","subdivision":"UD","position":[-59.8,3.39],"timezone":"America/Guyana","population":350,"wikidata":"Q1203781"},
-  "linden": {"name":"Linden","zh":"林登","zhHant":"林登","subdivision":"UT","position":[-58.27,5.99],"timezone":"America/Guyana","population":45000,"wikidata":"Q741134"},
-  "mabaruma": {"name":"Mabaruma","zh":"马巴鲁马","zhHant":"馬巴魯馬","subdivision":"BA","position":[-59.78,8.2],"timezone":"America/Guyana","population":3000,"wikidata":"Q597458"},
-  "new-amsterdam": {"name":"New Amsterdam","zh":"新阿姆斯特丹","zhHant":"新阿姆斯特丹","subdivision":"ES","position":[-57.53,6.25],"timezone":"America/Guyana","population":47000,"wikidata":"Q923811"}
+  "anna-regina": {"names":{"en":"Anna Regina","zh-Hans":"安娜女王村","zh-Hant":"安娜女王村"},"subdivision":"CU","position":[-58.5001,7.2704],"timezone":"America/Guyana","population":3100,"wikidata":"Q563067"},
+  "bartica": {"names":{"en":"Bartica","zh-Hans":"巴蒂卡","zh-Hant":"巴蒂卡"},"subdivision":"PM","position":[-58.63,6.4104],"timezone":"America/Guyana","population":12000,"wikidata":"Q809428"},
+  "corriverton": {"names":{"en":"Corriverton","zh-Hans":"科里弗顿","zh-Hant":"科里弗頓"},"subdivision":"MA","position":[-57.17,5.9],"timezone":"America/Guyana","population":12000,"wikidata":"Q1018369"},
+  "georgetown": {"names":{"en":"Georgetown","zh-Hans":"乔治敦","zh-Hant":"佐治敦"},"subdivision":"EB","position":[-58.167,6.802],"timezone":"America/Guyana","population":260000,"wikidata":"Q10717"},
+  "ituni": {"names":{"en":"Ituni","zh-Hans":"伊图尼","zh-Hant":"伊圖尼"},"subdivision":"UT","position":[-58.25,5.43],"timezone":"America/Guyana","population":100,"wikidata":"Q1138762"},
+  "kumaka": {"names":{"en":"Kumaka","zh-Hans":"库马卡","zh-Hant":"庫馬卡"},"subdivision":"UD","position":[-58.38,3.9004],"timezone":"America/Guyana","population":2200,"wikidata":"Q5762406"},
+  "lethem": {"names":{"en":"Lethem","zh-Hans":"莱瑟姆","zh-Hant":"萊瑟姆"},"subdivision":"UD","position":[-59.8,3.39],"timezone":"America/Guyana","population":350,"wikidata":"Q1203781"},
+  "linden": {"names":{"en":"Linden","zh-Hans":"林登","zh-Hant":"林登"},"subdivision":"UT","position":[-58.27,5.99],"timezone":"America/Guyana","population":45000,"wikidata":"Q741134"},
+  "mabaruma": {"names":{"en":"Mabaruma","zh-Hans":"马巴鲁马","zh-Hant":"馬巴魯馬"},"subdivision":"BA","position":[-59.78,8.2],"timezone":"America/Guyana","population":3000,"wikidata":"Q597458"},
+  "new-amsterdam": {"names":{"en":"New Amsterdam","zh-Hans":"新阿姆斯特丹","zh-Hant":"新阿姆斯特丹"},"subdivision":"ES","position":[-57.53,6.25],"timezone":"America/Guyana","population":47000,"wikidata":"Q923811"}
 }

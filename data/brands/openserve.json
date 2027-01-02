@@ -1,7 +1,7 @@
 {
-  "name": "Openserve",
-  "zh": "Openserve",
-  "zhHant": "Openserve",
+  "names": {
+    "en": "Openserve"
+  },
   "owner": "telkom-sa",
   "category": "lifestyle",
   "type": "telecom",

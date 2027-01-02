@@ -1,7 +1,9 @@
 {
-  "name": "Bank of China",
-  "zh": "中国银行",
-  "zhHant": "中國銀行",
+  "names": {
+    "en": "Bank of China",
+    "zh-Hans": "中国银行",
+    "zh-Hant": "中國銀行"
+  },
   "owner": "boc",
   "category": "finance",
   "type": "bank",

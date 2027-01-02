@@ -1,7 +1,7 @@
 {
-  "name": "RED Air",
-  "zh": "RED Air",
-  "zhHant": "RED Air",
+  "names": {
+    "en": "RED Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "多米尼加共和国的航空公司",

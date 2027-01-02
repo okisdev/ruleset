@@ -1,7 +1,7 @@
 {
-  "name": "TIDAL",
-  "zh": "TIDAL",
-  "zhHant": "TIDAL",
+  "names": {
+    "en": "TIDAL"
+  },
   "category": "music",
   "type": "streaming",
   "about": "无损音乐",

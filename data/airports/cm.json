@@ -1,7 +1,7 @@
 {
-  "douala-international-airport": {"iata":"DLA","icao":"FKKD","type":"large","name":"Douala International Airport","zh":"杜阿拉国际机场","zhHant":"杜阿拉國際機場","city":"cm-douala","timezone":"Africa/Douala","position":[9.7195,4.0061]},
-  "garoua-international-airport": {"iata":"GOU","icao":"FKKR","type":"large","name":"Garoua International Airport","zh":"加鲁阿国际机场","zhHant":"加魯阿國際機場","city":"cm-garoua","timezone":"Africa/Douala","position":[13.3721,9.3348]},
-  "ngaoundere-airport": {"iata":"NGE","icao":"FKKN","type":"medium","name":"N'Gaoundéré Airport","zh":"恩冈代雷机场","zhHant":"恩岡代雷機場","city":"cm-ngaoundere","timezone":"Africa/Douala","position":[13.5592,7.357]},
-  "salak-airport": {"iata":"MVR","icao":"FKKL","type":"medium","name":"Salak Airport","zh":"马鲁阿机场","zhHant":"馬魯阿機場","city":"cm-maroua","timezone":"Africa/Douala","position":[14.2574,10.4514]},
-  "yaounde-nsimalen-international-airport": {"iata":"NSI","icao":"FKYS","type":"large","name":"Yaoundé Nsimalen International Airport","zh":"雅温得-恩西马兰国际机场","zhHant":"雅温得-恩西馬蘭國際機場","city":"cm-yaounde","timezone":"Africa/Douala","position":[11.5533,3.7226]}
+  "douala-international-airport": {"iata":"DLA","icao":"FKKD","type":"large","names":{"en":"Douala International Airport","zh-Hans":"杜阿拉国际机场","zh-Hant":"杜阿拉國際機場"},"city":"cm-douala","timezone":"Africa/Douala","position":[9.7195,4.0061]},
+  "garoua-international-airport": {"iata":"GOU","icao":"FKKR","type":"large","names":{"en":"Garoua International Airport","zh-Hans":"加鲁阿国际机场","zh-Hant":"加魯阿國際機場"},"city":"cm-garoua","timezone":"Africa/Douala","position":[13.3721,9.3348]},
+  "ngaoundere-airport": {"iata":"NGE","icao":"FKKN","type":"medium","names":{"en":"N'Gaoundéré Airport","zh-Hans":"恩冈代雷机场","zh-Hant":"恩岡代雷機場"},"city":"cm-ngaoundere","timezone":"Africa/Douala","position":[13.5592,7.357]},
+  "salak-airport": {"iata":"MVR","icao":"FKKL","type":"medium","names":{"en":"Salak Airport","zh-Hans":"马鲁阿机场","zh-Hant":"馬魯阿機場"},"city":"cm-maroua","timezone":"Africa/Douala","position":[14.2574,10.4514]},
+  "yaounde-nsimalen-international-airport": {"iata":"NSI","icao":"FKYS","type":"large","names":{"en":"Yaoundé Nsimalen International Airport","zh-Hans":"雅温得-恩西马兰国际机场","zh-Hant":"雅温得-恩西馬蘭國際機場"},"city":"cm-yaounde","timezone":"Africa/Douala","position":[11.5533,3.7226]}
 }

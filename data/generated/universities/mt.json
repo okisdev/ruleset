@@ -1,5 +1,5 @@
 {
-  "02z1kxt68": {"name":"Malta College of Arts, Science and Technology","local":"Il-Kulleġġ Malti tal-Arti, Xjenza u Teknoloġija","aliases":["MCAST"],"place":"Paola","position":[14.5063,35.8773],"domains":["mcast.edu.mt"],"url":"https://mcast.edu.mt","established":2001,"links":8},
-  "03a62bv60": {"name":"University of Malta","zh":"马耳他大学","zhHant":"馬爾他大學","aliases":["L-Università ta' Malta"],"place":"Msida","position":[14.4833,35.9025],"domains":["um.edu.mt"],"url":"https://www.um.edu.mt","established":1769,"links":41},
-  "04y828t08": {"name":"Malta Leadership Institute","aliases":["MLI"],"place":"Birkirkara","position":[14.4612,35.8971],"near":true,"domains":["maltaleadershipinstitute.com"],"url":"https://maltaleadershipinstitute.com","established":2017,"links":0}
+  "02z1kxt68": {"names":{"en":"Malta College of Arts, Science and Technology","mt":"Il-Kulleġġ Malti tal-Arti, Xjenza u Teknoloġija"},"aliases":["MCAST"],"place":"Paola","position":[14.5063,35.8773],"domains":["mcast.edu.mt"],"url":"https://mcast.edu.mt","established":2001,"links":8},
+  "03a62bv60": {"names":{"en":"University of Malta","zh-Hans":"马耳他大学","zh-Hant":"馬爾他大學"},"aliases":["L-Università ta' Malta"],"place":"Msida","position":[14.4833,35.9025],"domains":["um.edu.mt"],"url":"https://www.um.edu.mt","established":1769,"links":41},
+  "04y828t08": {"names":{"en":"Malta Leadership Institute"},"aliases":["MLI"],"place":"Birkirkara","position":[14.4612,35.8971],"near":true,"domains":["maltaleadershipinstitute.com"],"url":"https://maltaleadershipinstitute.com","established":2017,"links":0}
 }

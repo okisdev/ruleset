@@ -1,7 +1,7 @@
 {
-  "name": "QB House",
-  "zh": "QB House",
-  "zhHant": "QB House",
+  "names": {
+    "en": "QB House"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "快剪",

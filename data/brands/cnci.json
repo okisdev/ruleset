@@ -1,7 +1,7 @@
 {
-  "name": "Community Network Center",
-  "zh": "Community Network Center",
-  "zhHant": "Community Network Center",
+  "names": {
+    "en": "Community Network Center"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的宽带",

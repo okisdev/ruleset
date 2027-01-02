@@ -1,7 +1,7 @@
 {
-  "name": "Odido",
-  "zh": "Odido",
-  "zhHant": "Odido",
+  "names": {
+    "en": "Odido"
+  },
   "owner": "odido",
   "category": "lifestyle",
   "type": "telecom",

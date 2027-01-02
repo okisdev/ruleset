@@ -1,7 +1,9 @@
 {
-  "name": "Entel Chile",
-  "zh": "Entel 智利",
-  "zhHant": "Entel 智利",
+  "names": {
+    "en": "Entel Chile",
+    "zh-Hans": "Entel 智利",
+    "zh-Hant": "Entel 智利"
+  },
   "owner": "entel",
   "category": "lifestyle",
   "type": "telecom",

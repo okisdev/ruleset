@@ -1,7 +1,9 @@
 {
-  "name": "Qiaodan",
-  "zh": "中国乔丹",
-  "zhHant": "中國喬丹",
+  "names": {
+    "en": "Qiaodan",
+    "zh-Hans": "中国乔丹",
+    "zh-Hant": "中國喬丹"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋",

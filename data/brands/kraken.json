@@ -1,7 +1,7 @@
 {
-  "name": "Kraken",
-  "zh": "Kraken",
-  "zhHant": "Kraken",
+  "names": {
+    "en": "Kraken"
+  },
   "category": "finance",
   "type": "crypto",
   "domains": [

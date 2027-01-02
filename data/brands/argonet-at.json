@@ -1,7 +1,7 @@
 {
-  "name": "ArgoNET",
-  "zh": "ArgoNET",
-  "zhHant": "ArgoNET",
+  "names": {
+    "en": "ArgoNET"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "奥地利的虚拟运营商",

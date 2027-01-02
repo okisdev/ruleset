@@ -1,7 +1,7 @@
 {
-  "name": "Chili's",
-  "zh": "Chili's",
-  "zhHant": "Chili's",
+  "names": {
+    "en": "Chili's"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的餐厅",

@@ -1,7 +1,9 @@
 {
-  "name": "Yes Malaysia",
-  "zh": "Yes 马来西亚",
-  "zhHant": "Yes 馬來西亞",
+  "names": {
+    "en": "Yes Malaysia",
+    "zh-Hans": "Yes 马来西亚",
+    "zh-Hant": "Yes 馬來西亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "ImproWare",
-  "zh": "ImproWare",
-  "zhHant": "ImproWare",
+  "names": {
+    "en": "ImproWare"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的宽带",

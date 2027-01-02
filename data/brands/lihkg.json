@@ -1,7 +1,9 @@
 {
-  "name": "LIHKG",
-  "zh": "连登",
-  "zhHant": "連登",
+  "names": {
+    "en": "LIHKG",
+    "zh-Hans": "连登",
+    "zh-Hant": "連登"
+  },
   "category": "social",
   "type": "social",
   "about": "香港的论坛",

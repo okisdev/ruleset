@@ -1,7 +1,9 @@
 {
-  "name": "Maimai",
-  "zh": "脉脉",
-  "zhHant": "脈脈",
+  "names": {
+    "en": "Maimai",
+    "zh-Hans": "脉脉",
+    "zh-Hant": "脈脈"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "职场社区",

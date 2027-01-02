@@ -1,7 +1,7 @@
 {
-  "name": "OceanLink",
-  "zh": "OceanLink",
-  "zhHant": "OceanLink",
+  "names": {
+    "en": "OceanLink"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "基里巴斯的运营商",

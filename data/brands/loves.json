@@ -1,7 +1,7 @@
 {
-  "name": "Love's Travel Stops",
-  "zh": "Love's Travel Stops",
-  "zhHant": "Love's Travel Stops",
+  "names": {
+    "en": "Love's Travel Stops"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "美国的公路服务站",

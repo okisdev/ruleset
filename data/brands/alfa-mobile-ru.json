@@ -1,7 +1,9 @@
 {
-  "name": "Alfa-Mobile Russia",
-  "zh": "Alfa-Mobile 俄罗斯",
-  "zhHant": "Alfa-Mobile 俄羅斯",
+  "names": {
+    "en": "Alfa-Mobile Russia",
+    "zh-Hans": "Alfa-Mobile 俄罗斯",
+    "zh-Hant": "Alfa-Mobile 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的虚拟运营商",

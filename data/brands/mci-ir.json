@@ -1,7 +1,7 @@
 {
-  "name": "Hamrah-e Avval",
-  "zh": "Hamrah-e Avval",
-  "zhHant": "Hamrah-e Avval",
+  "names": {
+    "en": "Hamrah-e Avval"
+  },
   "owner": "tci-ir",
   "category": "lifestyle",
   "type": "telecom",

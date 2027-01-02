@@ -1,7 +1,7 @@
 {
-  "name": "CZNET",
-  "zh": "CZNET",
-  "zhHant": "CZNET",
+  "names": {
+    "en": "CZNET"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Dove",
-  "zh": "多芬",
-  "zhHant": "多芬",
+  "names": {
+    "en": "Dove",
+    "zh-Hans": "多芬",
+    "zh-Hant": "多芬"
+  },
   "owner": "unilever",
   "category": "shopping",
   "type": "health-beauty",

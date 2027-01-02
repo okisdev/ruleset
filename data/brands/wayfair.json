@@ -1,7 +1,7 @@
 {
-  "name": "Wayfair",
-  "zh": "Wayfair",
-  "zhHant": "Wayfair",
+  "names": {
+    "en": "Wayfair"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "美国的家居电商",

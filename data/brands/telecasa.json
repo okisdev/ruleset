@@ -1,7 +1,7 @@
 {
-  "name": "Telecasa",
-  "zh": "Telecasa",
-  "zhHant": "Telecasa",
+  "names": {
+    "en": "Telecasa"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带",

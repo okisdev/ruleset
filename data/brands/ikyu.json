@@ -1,7 +1,9 @@
 {
-  "name": "Ikyu",
-  "zh": "一休",
-  "zhHant": "一休",
+  "names": {
+    "en": "Ikyu",
+    "zh-Hans": "一休",
+    "zh-Hant": "一休"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "日本的酒店预订",

@@ -1,7 +1,9 @@
 {
-  "name": "NJ Transit",
-  "zh": "新泽西捷运",
-  "zhHant": "新澤西捷運",
+  "names": {
+    "en": "NJ Transit",
+    "zh-Hans": "新泽西捷运",
+    "zh-Hant": "新澤西捷運"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "新泽西的公交铁路",

@@ -1,7 +1,7 @@
 {
-  "name": "Triple O's",
-  "zh": "Triple O's",
-  "zhHant": "Triple O's",
+  "names": {
+    "en": "Triple O's"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "汉堡",

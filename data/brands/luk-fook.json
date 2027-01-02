@@ -1,7 +1,9 @@
 {
-  "name": "Luk Fook",
-  "zh": "六福珠宝",
-  "zhHant": "六福珠寶",
+  "names": {
+    "en": "Luk Fook",
+    "zh-Hans": "六福珠宝",
+    "zh-Hant": "六福珠寶"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "珠宝和黄金",

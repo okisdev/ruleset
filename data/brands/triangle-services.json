@@ -1,7 +1,7 @@
 {
-  "name": "Triangle Services",
-  "zh": "Triangle Services",
-  "zhHant": "Triangle Services",
+  "names": {
+    "en": "Triangle Services"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

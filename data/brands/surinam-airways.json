@@ -1,7 +1,9 @@
 {
-  "name": "Surinam Airways",
-  "zh": "苏里南航空",
-  "zhHant": "蘇里南航空",
+  "names": {
+    "en": "Surinam Airways",
+    "zh-Hans": "苏里南航空",
+    "zh-Hant": "蘇里南航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "苏里南的航空公司",

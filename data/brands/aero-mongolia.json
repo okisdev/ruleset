@@ -1,7 +1,7 @@
 {
-  "name": "Aero Mongolia",
-  "zh": "Aero Mongolia",
-  "zhHant": "Aero Mongolia",
+  "names": {
+    "en": "Aero Mongolia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "蒙古的航空公司",

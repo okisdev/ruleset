@@ -1,7 +1,9 @@
 {
-  "name": "China Post",
-  "zh": "中国邮政",
-  "zhHant": "中國郵政",
+  "names": {
+    "en": "China Post",
+    "zh-Hans": "中国邮政",
+    "zh-Hant": "中國郵政"
+  },
   "owner": "china-post",
   "category": "lifestyle",
   "type": "courier",

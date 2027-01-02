@@ -1,7 +1,7 @@
 {
-  "name": "American Data Networks",
-  "zh": "American Data Networks",
-  "zhHant": "American Data Networks",
+  "names": {
+    "en": "American Data Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "哥斯达黎加的宽带",

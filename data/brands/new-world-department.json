@@ -1,7 +1,9 @@
 {
-  "name": "New World Department Store",
-  "zh": "新世界百货",
-  "zhHant": "新世界百貨",
+  "names": {
+    "en": "New World Department Store",
+    "zh-Hans": "新世界百货",
+    "zh-Hant": "新世界百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "百货",

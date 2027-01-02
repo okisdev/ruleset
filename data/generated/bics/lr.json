@@ -1,5 +1,5 @@
 {
-  "CITILRL1": {"name":"Citibank, National Association","lei":"E57ODZWZ7FF32TWEFA76"},
-  "ECOCLRLM": {"name":"Ecobank Liberia Limited","lei":"254900ZNFT68JR9KGI39"},
-  "PHBXLRLM": {"name":"Bloom Bank Africa Liberia Limited","lei":"894500C0YWF34XFNG766"}
+  "CITILRL1": {"names":{"en":"Citibank, National Association"},"lei":"E57ODZWZ7FF32TWEFA76"},
+  "ECOCLRLM": {"names":{"en":"Ecobank Liberia Limited"},"lei":"254900ZNFT68JR9KGI39"},
+  "PHBXLRLM": {"names":{"en":"Bloom Bank Africa Liberia Limited"},"lei":"894500C0YWF34XFNG766"}
 }

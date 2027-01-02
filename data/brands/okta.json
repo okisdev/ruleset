@@ -1,7 +1,7 @@
 {
-  "name": "Okta",
-  "zh": "Okta",
-  "zhHant": "Okta",
+  "names": {
+    "en": "Okta"
+  },
   "category": "productivity",
   "type": "software",
   "about": "身份认证",

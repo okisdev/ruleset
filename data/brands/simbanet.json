@@ -1,7 +1,7 @@
 {
-  "name": "SimbaNET",
-  "zh": "SimbaNET",
-  "zhHant": "SimbaNET",
+  "names": {
+    "en": "SimbaNET"
+  },
   "owner": "wananchi-group",
   "category": "lifestyle",
   "type": "telecom",

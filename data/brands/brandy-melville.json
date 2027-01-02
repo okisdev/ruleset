@@ -1,7 +1,7 @@
 {
-  "name": "Brandy Melville",
-  "zh": "Brandy Melville",
-  "zhHant": "Brandy Melville",
+  "names": {
+    "en": "Brandy Melville"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "少女服饰",

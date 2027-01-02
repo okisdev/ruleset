@@ -2,7 +2,7 @@ import { isTerritory, readTerritories } from '../directory/territories.ts';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { isDate, isId, isList, isOfficialSource, type Checks, isTimezone, nameError } from '../directory/validation.ts';
-import { type Airport, airportStatuses, type Names } from '../formats.ts';
+import { type Airport, airportStatuses, type Named } from '../formats.ts';
 import { positionError, type Subject } from './subject.ts';
 
 const iataCode = /^[A-Z]{3}$/;
@@ -10,7 +10,7 @@ const icaoCode = /^[A-Z][A-Z0-9]{3}$/;
 const types = ['hub', 'large', 'medium', 'small', 'heliport', 'seaplane'];
 
 /** An airport names its city by its ID, or in full when the directory does not list it. */
-type Entry = Omit<Airport, 'metro' | 'id' | 'region' | 'city'> & { city: string | Names };
+type Entry = Omit<Airport, 'metro' | 'id' | 'region' | 'city'> & { city: string | Named };
 
 export const airports: Subject<Airport> = {
   brand: { of: ({ brand }) => brand, types: ['airport'] },
@@ -19,13 +19,7 @@ export const airports: Subject<Airport> = {
     const airports: Airport[] = [];
     const claimed = new Map<string, string>();
     for (const { region, key, entry, where } of readTerritories<Entry>(directory, 'airports', checks, isTerritory)) {
-      if (
-        !keys(
-          entry,
-          ['iata', 'icao', 'timezone', 'type', 'status', 'name', 'zh', 'zhHant', 'city', 'position', 'brand'],
-          where,
-        )
-      )
+      if (!keys(entry, ['iata', 'icao', 'timezone', 'type', 'status', 'names', 'city', 'position', 'brand'], where))
         continue;
       const { iata, icao, type, status, city, position, brand, ...names } = entry;
       const id = `${region}-${key}`;
@@ -47,7 +41,7 @@ export const airports: Subject<Airport> = {
       const listed = typeof city === 'string' ? cities.get(city) : undefined;
       if (typeof city === 'string') {
         if (!listed) fail(`${where}: no city is called ${city}`);
-      } else if (keys(city, ['name', 'zh', 'zhHant'], `${where} city`)) {
+      } else if (keys(city, ['names'], `${where} city`)) {
         const cityError = nameError(city);
         if (cityError) fail(`${where} city: ${cityError}`);
       }
@@ -61,7 +55,7 @@ export const airports: Subject<Airport> = {
         type,
         ...(status ? { status } : {}),
         ...names,
-        city: listed ? { id: listed.id, name: listed.name, zh: listed.zh, zhHant: listed.zhHant } : (city as Names),
+        city: listed ? { id: listed.id, names: listed.names } : (city as Named),
         position,
         ...(brand ? { brand } : {}),
       });

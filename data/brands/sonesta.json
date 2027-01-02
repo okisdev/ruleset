@@ -1,7 +1,7 @@
 {
-  "name": "Sonesta",
-  "zh": "Sonesta",
-  "zhHant": "Sonesta",
+  "names": {
+    "en": "Sonesta"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "美国的酒店",

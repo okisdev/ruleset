@@ -1,7 +1,9 @@
 {
-  "name": "Song Hot Pot",
-  "zh": "怂火锅",
-  "zhHant": "慫火鍋",
+  "names": {
+    "en": "Song Hot Pot",
+    "zh-Hans": "怂火锅",
+    "zh-Hant": "慫火鍋"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "火锅",

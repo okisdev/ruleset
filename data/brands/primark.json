@@ -1,7 +1,9 @@
 {
-  "name": "Primark",
-  "zh": "普利马克",
-  "zhHant": "普利馬克",
+  "names": {
+    "en": "Primark",
+    "zh-Hans": "普利马克",
+    "zh-Hant": "普利馬克"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "平价服装",

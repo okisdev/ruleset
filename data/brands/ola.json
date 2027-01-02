@@ -1,7 +1,7 @@
 {
-  "name": "Ola",
-  "zh": "Ola",
-  "zhHant": "Ola",
+  "names": {
+    "en": "Ola"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "印度的打车",

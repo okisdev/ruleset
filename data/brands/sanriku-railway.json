@@ -1,7 +1,9 @@
 {
-  "name": "Sanriku Railway",
-  "zh": "三陆铁道",
-  "zhHant": "三陸鐵道",
+  "names": {
+    "en": "Sanriku Railway",
+    "zh-Hans": "三陆铁道",
+    "zh-Hant": "三陸鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

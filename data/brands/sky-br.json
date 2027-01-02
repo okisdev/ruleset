@@ -1,7 +1,9 @@
 {
-  "name": "Sky Brazil",
-  "zh": "Sky 巴西",
-  "zhHant": "Sky 巴西",
+  "names": {
+    "en": "Sky Brazil",
+    "zh-Hans": "Sky 巴西",
+    "zh-Hant": "Sky 巴西"
+  },
   "owner": "vrio",
   "category": "lifestyle",
   "type": "telecom",

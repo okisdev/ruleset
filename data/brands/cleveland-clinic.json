@@ -1,7 +1,9 @@
 {
-  "name": "Cleveland Clinic",
-  "zh": "克利夫兰诊所",
-  "zhHant": "克利夫蘭診所",
+  "names": {
+    "en": "Cleveland Clinic",
+    "zh-Hans": "克利夫兰诊所",
+    "zh-Hant": "克利夫蘭診所"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的医院",

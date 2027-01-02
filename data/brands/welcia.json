@@ -1,7 +1,7 @@
 {
-  "name": "Welcia",
-  "zh": "Welcia",
-  "zhHant": "Welcia",
+  "names": {
+    "en": "Welcia"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "日本的药妆",

@@ -1,7 +1,7 @@
 {
-  "name": "Voi",
-  "zh": "Voi",
-  "zhHant": "Voi",
+  "names": {
+    "en": "Voi"
+  },
   "category": "lifestyle",
   "type": "bike-sharing",
   "about": "欧洲的滑板车",

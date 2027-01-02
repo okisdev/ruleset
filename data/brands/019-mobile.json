@@ -1,7 +1,7 @@
 {
-  "name": "019 Mobile",
-  "zh": "019 Mobile",
-  "zhHant": "019 Mobile",
+  "names": {
+    "en": "019 Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "以色列的虚拟运营商",

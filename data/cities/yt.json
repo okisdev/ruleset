@@ -1,3 +1,3 @@
 {
-  "dzaoudzi": {"name":"Dzaoudzi","zh":"藻德济","zhHant":"藻德濟","position":[45.275,-12.7871],"timezone":"Indian/Mayotte","population":32000,"wikidata":"Q846048"}
+  "dzaoudzi": {"names":{"en":"Dzaoudzi","zh-Hans":"藻德济","zh-Hant":"藻德濟"},"position":[45.275,-12.7871],"timezone":"Indian/Mayotte","population":32000,"wikidata":"Q846048"}
 }

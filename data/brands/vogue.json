@@ -1,7 +1,7 @@
 {
-  "name": "Vogue",
-  "zh": "Vogue",
-  "zhHant": "Vogue",
+  "names": {
+    "en": "Vogue"
+  },
   "owner": "conde-nast",
   "category": "news",
   "type": "news",

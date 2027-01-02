@@ -1,7 +1,9 @@
 {
-  "name": "Hisense",
-  "zh": "海信",
-  "zhHant": "海信",
+  "names": {
+    "en": "Hisense",
+    "zh-Hans": "海信",
+    "zh-Hant": "海信"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "电视与家电",

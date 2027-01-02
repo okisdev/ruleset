@@ -1,7 +1,7 @@
 {
-  "name": "Character.AI",
-  "zh": "Character.AI",
-  "zhHant": "Character.AI",
+  "names": {
+    "en": "Character.AI"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

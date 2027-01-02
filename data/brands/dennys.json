@@ -1,7 +1,7 @@
 {
-  "name": "Denny's",
-  "zh": "Denny's",
-  "zhHant": "Denny's",
+  "names": {
+    "en": "Denny's"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的早餐和西餐",

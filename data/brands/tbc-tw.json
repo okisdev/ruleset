@@ -1,7 +1,9 @@
 {
-  "name": "Taiwan Broadband Communications",
-  "zh": "台湾宽频通讯",
-  "zhHant": "台灣寬頻通訊",
+  "names": {
+    "en": "Taiwan Broadband Communications",
+    "zh-Hans": "台湾宽频通讯",
+    "zh-Hant": "台灣寬頻通訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的宽带",

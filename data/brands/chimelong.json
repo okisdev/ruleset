@@ -1,7 +1,9 @@
 {
-  "name": "Chimelong",
-  "zh": "长隆",
-  "zhHant": "長隆",
+  "names": {
+    "en": "Chimelong",
+    "zh-Hans": "长隆",
+    "zh-Hant": "長隆"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "主题乐园",

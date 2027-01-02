@@ -1,7 +1,7 @@
 {
-  "name": "Tizeti",
-  "zh": "Tizeti",
-  "zhHant": "Tizeti",
+  "names": {
+    "en": "Tizeti"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼日利亚、加纳的宽带",

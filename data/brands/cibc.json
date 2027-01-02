@@ -1,7 +1,9 @@
 {
-  "name": "CIBC",
-  "zh": "加拿大帝国商业银行",
-  "zhHant": "加拿大帝國商業銀行",
+  "names": {
+    "en": "CIBC",
+    "zh-Hans": "加拿大帝国商业银行",
+    "zh-Hant": "加拿大帝國商業銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "加拿大的银行",

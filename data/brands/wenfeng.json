@@ -1,7 +1,9 @@
 {
-  "name": "Wenfeng",
-  "zh": "文峰",
-  "zhHant": "文峯",
+  "names": {
+    "en": "Wenfeng",
+    "zh-Hans": "文峰",
+    "zh-Hant": "文峯"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美容美发"

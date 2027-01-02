@@ -1,7 +1,7 @@
 {
-  "name": "G2000",
-  "zh": "G2000",
-  "zhHant": "G2000",
+  "names": {
+    "en": "G2000"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "香港的职业装",

@@ -1,7 +1,7 @@
 {
-  "name": "Fibio",
-  "zh": "Fibio",
-  "zhHant": "Fibio",
+  "names": {
+    "en": "Fibio"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞典的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Diesel",
-  "zh": "迪赛",
-  "zhHant": "迪賽",
+  "names": {
+    "en": "Diesel",
+    "zh-Hans": "迪赛",
+    "zh-Hant": "迪賽"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "牛仔服",

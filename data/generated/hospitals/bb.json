@@ -1,3 +1,3 @@
 {
-  "05rbwvc13": {"name":"Queen Elizabeth Hospital","zh":"伊丽莎白女王医院","zhHant":"伊莉莎白女王醫院","aliases":["QEH"],"place":"Bridgetown","position":[-59.6067,13.0947],"domains":["qehconnect.com"],"url":"https://www.qehconnect.com/","established":1964,"links":3}
+  "05rbwvc13": {"names":{"en":"Queen Elizabeth Hospital","zh-Hans":"伊丽莎白女王医院","zh-Hant":"伊莉莎白女王醫院"},"aliases":["QEH"],"place":"Bridgetown","position":[-59.6067,13.0947],"domains":["qehconnect.com"],"url":"https://www.qehconnect.com/","established":1964,"links":3}
 }

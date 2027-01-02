@@ -1,7 +1,9 @@
 {
-  "name": "Autodesk",
-  "zh": "欧特克",
-  "zhHant": "歐特克",
+  "names": {
+    "en": "Autodesk",
+    "zh-Hans": "欧特克",
+    "zh-Hant": "歐特克"
+  },
   "category": "productivity",
   "type": "software",
   "about": "工程设计",

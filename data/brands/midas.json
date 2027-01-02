@@ -1,7 +1,7 @@
 {
-  "name": "Midas",
-  "zh": "Midas",
-  "zhHant": "Midas",
+  "names": {
+    "en": "Midas"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "美国的修车",

@@ -1,7 +1,9 @@
 {
-  "name": "ibon mobile",
-  "zh": "统一超商电信",
-  "zhHant": "統一超商電信",
+  "names": {
+    "en": "ibon mobile",
+    "zh-Hans": "统一超商电信",
+    "zh-Hant": "統一超商電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "台湾的虚拟运营商",

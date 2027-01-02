@@ -1,20 +1,20 @@
 {
   "places": [
-    {"name":"Rarotonga"},
-    {"name":"Aitutaki"},
-    {"name":"Atiu"},
-    {"name":"Mangaia"},
-    {"name":"Mauke"},
-    {"name":"Mitiaro"},
-    {"name":"Palmerston"},
-    {"name":"Pukapuka"},
-    {"name":"Penrhyn"},
-    {"name":"Manihiki"},
-    {"name":"Rakahanga"},
-    {"name":"Nassau"}
+    {"names":{"en":"Rarotonga"}},
+    {"names":{"en":"Aitutaki"}},
+    {"names":{"en":"Atiu"}},
+    {"names":{"en":"Mangaia"}},
+    {"names":{"en":"Mauke"}},
+    {"names":{"en":"Mitiaro"}},
+    {"names":{"en":"Palmerston"}},
+    {"names":{"en":"Pukapuka"}},
+    {"names":{"en":"Penrhyn"}},
+    {"names":{"en":"Manihiki"}},
+    {"names":{"en":"Rakahanga"}},
+    {"names":{"en":"Nassau"}}
   ],
   "carriers": [
-    {"name":"Bluesky"}
+    {"names":{"en":"Bluesky"}}
   ],
   "prefixes": {
     "6822": [0,null],

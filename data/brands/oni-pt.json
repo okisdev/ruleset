@@ -1,7 +1,7 @@
 {
-  "name": "ONI",
-  "zh": "ONI",
-  "zhHant": "ONI",
+  "names": {
+    "en": "ONI"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "葡萄牙的宽带",

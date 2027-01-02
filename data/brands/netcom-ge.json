@@ -1,7 +1,9 @@
 {
-  "name": "Netcom Georgia",
-  "zh": "Netcom 格鲁吉亚",
-  "zhHant": "Netcom 格魯吉亞",
+  "names": {
+    "en": "Netcom Georgia",
+    "zh-Hans": "Netcom 格鲁吉亚",
+    "zh-Hant": "Netcom 格魯吉亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的宽带",

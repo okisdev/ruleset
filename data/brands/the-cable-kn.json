@@ -1,7 +1,7 @@
 {
-  "name": "The Cable",
-  "zh": "The Cable",
-  "zhHant": "The Cable",
+  "names": {
+    "en": "The Cable"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "圣基茨和尼维斯的宽带",

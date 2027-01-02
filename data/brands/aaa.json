@@ -1,7 +1,9 @@
 {
-  "name": "AAA",
-  "zh": "美国汽车协会",
-  "zhHant": "美國汽車協會",
+  "names": {
+    "en": "AAA",
+    "zh-Hans": "美国汽车协会",
+    "zh-Hant": "美國汽車協會"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "道路救援",

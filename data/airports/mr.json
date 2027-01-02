@@ -1,5 +1,5 @@
 {
-  "nouadhibou-international-airport": {"iata":"NDB","icao":"GQPP","type":"large","name":"Nouadhibou International Airport","zh":"努瓦迪布国际机场","zhHant":"努瓦迪布國際機場","city":"mr-nouadhibou","timezone":"Africa/Nouakchott","position":[-17.0302,20.9324]},
-  "nouakchott-oumtounsy-international-airport": {"iata":"NKC","icao":"GQNO","type":"large","name":"Nouakchott–Oumtounsy International Airport","zh":"努瓦克肖特国际机场","zhHant":"努瓦克肖特國際機場","city":"mr-nouakchott","timezone":"Africa/Nouakchott","position":[-15.9697,18.31]},
-  "tazadit-airport": {"iata":"OUZ","icao":"GQPZ","type":"medium","name":"Tazadit Airport","zh":"祖埃拉特机场","zhHant":"祖埃拉特","city":"mr-zouirat","timezone":"Africa/Nouakchott","position":[-12.4822,22.7573]}
+  "nouadhibou-international-airport": {"iata":"NDB","icao":"GQPP","type":"large","names":{"en":"Nouadhibou International Airport","zh-Hans":"努瓦迪布国际机场","zh-Hant":"努瓦迪布國際機場"},"city":"mr-nouadhibou","timezone":"Africa/Nouakchott","position":[-17.0302,20.9324]},
+  "nouakchott-oumtounsy-international-airport": {"iata":"NKC","icao":"GQNO","type":"large","names":{"en":"Nouakchott–Oumtounsy International Airport","zh-Hans":"努瓦克肖特国际机场","zh-Hant":"努瓦克肖特國際機場"},"city":"mr-nouakchott","timezone":"Africa/Nouakchott","position":[-15.9697,18.31]},
+  "tazadit-airport": {"iata":"OUZ","icao":"GQPZ","type":"medium","names":{"en":"Tazadit Airport","zh-Hans":"祖埃拉特机场","zh-Hant":"祖埃拉特"},"city":"mr-zouirat","timezone":"Africa/Nouakchott","position":[-12.4822,22.7573]}
 }

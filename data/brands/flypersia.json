@@ -1,7 +1,7 @@
 {
-  "name": "FlyPersia",
-  "zh": "FlyPersia",
-  "zhHant": "FlyPersia",
+  "names": {
+    "en": "FlyPersia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司"

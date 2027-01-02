@@ -1,7 +1,9 @@
 {
-  "name": "Ichiran",
-  "zh": "一兰拉面",
-  "zhHant": "一蘭拉麵",
+  "names": {
+    "en": "Ichiran",
+    "zh-Hans": "一兰拉面",
+    "zh-Hant": "一蘭拉麵"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "豚骨拉面",

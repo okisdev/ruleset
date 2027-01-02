@@ -1,7 +1,9 @@
 {
-  "name": "Hang Lung Properties",
-  "zh": "恒隆地产",
-  "zhHant": "恆隆地產",
+  "names": {
+    "en": "Hang Lung Properties",
+    "zh-Hans": "恒隆地产",
+    "zh-Hant": "恆隆地產"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "恒隆广场的业主",

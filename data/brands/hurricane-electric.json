@@ -1,7 +1,7 @@
 {
-  "name": "Hurricane Electric",
-  "zh": "Hurricane Electric",
-  "zhHant": "Hurricane Electric",
+  "names": {
+    "en": "Hurricane Electric"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国、加拿大的宽带",

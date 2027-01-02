@@ -1,7 +1,7 @@
 {
-  "name": "hutchgo.com",
-  "zh": "hutchgo.com",
-  "zhHant": "hutchgo.com",
+  "names": {
+    "en": "hutchgo.com"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "香港的机酒预订",

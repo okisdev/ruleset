@@ -1,7 +1,7 @@
 {
-  "name": "NewDays",
-  "zh": "NewDays",
-  "zhHant": "NewDays",
+  "names": {
+    "en": "NewDays"
+  },
   "owner": "jr-east",
   "category": "shopping",
   "type": "convenience-store",

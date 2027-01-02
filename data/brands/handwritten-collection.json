@@ -1,7 +1,7 @@
 {
-  "name": "Handwritten Collection",
-  "zh": "Handwritten Collection",
-  "zhHant": "Handwritten Collection",
+  "names": {
+    "en": "Handwritten Collection"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

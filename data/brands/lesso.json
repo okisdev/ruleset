@@ -1,7 +1,9 @@
 {
-  "name": "Lesso",
-  "zh": "联塑",
-  "zhHant": "聯塑",
+  "names": {
+    "en": "Lesso",
+    "zh-Hans": "联塑",
+    "zh-Hant": "聯塑"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "管道",

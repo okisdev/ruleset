@@ -1,7 +1,7 @@
 {
-  "name": "iCloud",
-  "zh": "iCloud",
-  "zhHant": "iCloud",
+  "names": {
+    "en": "iCloud"
+  },
   "owner": "apple",
   "category": "storage",
   "type": "software",

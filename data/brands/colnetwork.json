@@ -1,7 +1,7 @@
 {
-  "name": "Colnetwork",
-  "zh": "Colnetwork",
-  "zhHant": "Colnetwork",
+  "names": {
+    "en": "Colnetwork"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

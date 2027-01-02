@@ -1,7 +1,7 @@
 {
-  "name": "JBL",
-  "zh": "JBL",
-  "zhHant": "JBL",
+  "names": {
+    "en": "JBL"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "音箱与耳机",

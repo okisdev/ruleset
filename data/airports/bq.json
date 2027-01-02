@@ -1,5 +1,5 @@
 {
-  "f-d-roosevelt-airport": {"iata":"EUX","icao":"TNCE","type":"medium","name":"F. D. Roosevelt Airport","zh":"罗斯福机场","zhHant":"羅斯福機場","city":"bq-sint-eustatius","timezone":"America/Kralendijk","position":[-62.9794,17.4965]},
-  "flamingo-international-airport": {"iata":"BON","icao":"TNCB","type":"large","name":"Flamingo International Airport","zh":"佛林明哥国际机场","zhHant":"佛林明哥國際機場","city":"bq-bonaire","timezone":"America/Kralendijk","position":[-68.2685,12.131]},
-  "juancho-e-yrausquin-airport": {"iata":"SAB","icao":"TNCS","type":"medium","name":"Juancho E. Yrausquin Airport","zh":"胡安乔·E·伊劳斯金机场","zhHant":"胡安徹·亞拉斯奎恩機場","city":"bq-saba","timezone":"America/Kralendijk","position":[-63.2205,17.6453]}
+  "f-d-roosevelt-airport": {"iata":"EUX","icao":"TNCE","type":"medium","names":{"en":"F. D. Roosevelt Airport","zh-Hans":"罗斯福机场","zh-Hant":"羅斯福機場"},"city":"bq-sint-eustatius","timezone":"America/Kralendijk","position":[-62.9794,17.4965]},
+  "flamingo-international-airport": {"iata":"BON","icao":"TNCB","type":"large","names":{"en":"Flamingo International Airport","zh-Hans":"佛林明哥国际机场","zh-Hant":"佛林明哥國際機場"},"city":"bq-bonaire","timezone":"America/Kralendijk","position":[-68.2685,12.131]},
+  "juancho-e-yrausquin-airport": {"iata":"SAB","icao":"TNCS","type":"medium","names":{"en":"Juancho E. Yrausquin Airport","zh-Hans":"胡安乔·E·伊劳斯金机场","zh-Hant":"胡安徹·亞拉斯奎恩機場"},"city":"bq-saba","timezone":"America/Kralendijk","position":[-63.2205,17.6453]}
 }

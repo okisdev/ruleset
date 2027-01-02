@@ -1,7 +1,9 @@
 {
-  "name": "Air Dolomiti",
-  "zh": "多洛米蒂航空",
-  "zhHant": "多洛米蒂航空",
+  "names": {
+    "en": "Air Dolomiti",
+    "zh-Hans": "多洛米蒂航空",
+    "zh-Hant": "多洛米蒂航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "意大利的航空公司",

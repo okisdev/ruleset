@@ -1,7 +1,7 @@
 {
-  "name": "RTC Communications",
-  "zh": "RTC Communications",
-  "zhHant": "RTC Communications",
+  "names": {
+    "en": "RTC Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

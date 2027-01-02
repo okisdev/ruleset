@@ -1,7 +1,9 @@
 {
-  "name": "Geox",
-  "zh": "健乐士",
-  "zhHant": "健樂士",
+  "names": {
+    "en": "Geox",
+    "zh-Hans": "健乐士",
+    "zh-Hant": "健樂士"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "皮鞋",

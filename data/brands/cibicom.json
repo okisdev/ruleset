@@ -1,7 +1,7 @@
 {
-  "name": "Cibicom",
-  "zh": "Cibicom",
-  "zhHant": "Cibicom",
+  "names": {
+    "en": "Cibicom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Daiso",
-  "zh": "大创",
-  "zhHant": "大創",
+  "names": {
+    "en": "Daiso",
+    "zh-Hans": "大创",
+    "zh-Hant": "大創"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日系百元店",

@@ -1,7 +1,9 @@
 {
-  "name": "Chubb",
-  "zh": "安达保险",
-  "zhHant": "安達保險",
+  "names": {
+    "en": "Chubb",
+    "zh-Hans": "安达保险",
+    "zh-Hant": "安達保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "财产保险",

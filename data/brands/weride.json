@@ -1,7 +1,9 @@
 {
-  "name": "WeRide",
-  "zh": "文远知行",
-  "zhHant": "文遠知行",
+  "names": {
+    "en": "WeRide",
+    "zh-Hans": "文远知行",
+    "zh-Hant": "文遠知行"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "自动驾驶出租车",

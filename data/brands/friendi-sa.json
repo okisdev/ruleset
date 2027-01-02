@@ -1,7 +1,9 @@
 {
-  "name": "FRiENDi Mobile Saudi Arabia",
-  "zh": "FRiENDi Mobile 沙特阿拉伯",
-  "zhHant": "FRiENDi Mobile 沙地阿拉伯",
+  "names": {
+    "en": "FRiENDi Mobile Saudi Arabia",
+    "zh-Hans": "FRiENDi Mobile 沙特阿拉伯",
+    "zh-Hant": "FRiENDi Mobile 沙地阿拉伯"
+  },
   "owner": "beyond-one",
   "category": "lifestyle",
   "type": "telecom",

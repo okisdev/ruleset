@@ -1,7 +1,7 @@
 {
-  "name": "Dify",
-  "zh": "Dify",
-  "zhHant": "Dify",
+  "names": {
+    "en": "Dify"
+  },
   "category": "ai",
   "type": "ai",
   "about": "智能体平台",

@@ -1,7 +1,9 @@
 {
-  "name": "UCC",
-  "zh": "UCC 国际洗衣",
-  "zhHant": "UCC 國際洗衣",
+  "names": {
+    "en": "UCC",
+    "zh-Hans": "UCC 国际洗衣",
+    "zh-Hant": "UCC 國際洗衣"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "洗衣",

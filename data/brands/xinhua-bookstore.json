@@ -1,7 +1,9 @@
 {
-  "name": "Xinhua Bookstore",
-  "zh": "新华书店",
-  "zhHant": "新華書店",
+  "names": {
+    "en": "Xinhua Bookstore",
+    "zh-Hans": "新华书店",
+    "zh-Hant": "新華書店"
+  },
   "category": "shopping",
   "type": "books",
   "about": "书店",

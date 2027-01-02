@@ -1,8 +1,8 @@
 {
-  "aitutaki-airport": {"iata":"AIT","icao":"NCAI","type":"small","name":"Aitutaki Airport","zh":"阿伊图塔基岛机场","zhHant":"阿伊圖塔基島機場","city":"ck-aitutaki","timezone":"Pacific/Rarotonga","position":[-159.761,-18.8371]},
-  "enua-airport": {"iata":"AIU","icao":"NCAT","type":"small","name":"Enua Airport","zh":"阿蒂乌岛机场","zhHant":"阿蒂烏島機場","city":"ck-atiu-island","timezone":"Pacific/Rarotonga","position":[-158.119,-19.9678]},
-  "manihiki-island-airport": {"iata":"MHX","icao":"NCMH","type":"small","name":"Manihiki Island Airport","zh":"Manihiki Island Airport","zhHant":"Manihiki Island Airport","city":{"name":"Manihiki Atoll","zh":"Manihiki Atoll","zhHant":"Manihiki Atoll"},"timezone":"Pacific/Rarotonga","position":[-160.9994,-10.3809]},
-  "mauke-airport": {"iata":"MUK","icao":"NCMK","type":"small","name":"Mauke Airport","zh":"毛凯岛机场","zhHant":"毛凱島機場","city":"ck-mauke-island","timezone":"Pacific/Rarotonga","position":[-157.345,-20.1361]},
-  "mitiaro-island-airport": {"iata":"MOI","icao":"NCMR","type":"small","name":"Mitiaro Island Airport","zh":"米蒂亚罗岛机场","zhHant":"米蒂亞羅島機場","city":"ck-mitiaro-island","timezone":"Pacific/Rarotonga","position":[-157.703,-19.8425]},
-  "rarotonga-international-airport": {"iata":"RAR","icao":"NCRG","type":"large","name":"Rarotonga International Airport","zh":"拉罗汤加国际机场","zhHant":"拉羅湯加國際機場","city":"ck-rarotonga","timezone":"Pacific/Rarotonga","position":[-159.806,-21.2027]}
+  "aitutaki-airport": {"iata":"AIT","icao":"NCAI","type":"small","names":{"en":"Aitutaki Airport","zh-Hans":"阿伊图塔基岛机场","zh-Hant":"阿伊圖塔基島機場"},"city":"ck-aitutaki","timezone":"Pacific/Rarotonga","position":[-159.761,-18.8371]},
+  "enua-airport": {"iata":"AIU","icao":"NCAT","type":"small","names":{"en":"Enua Airport","zh-Hans":"阿蒂乌岛机场","zh-Hant":"阿蒂烏島機場"},"city":"ck-atiu-island","timezone":"Pacific/Rarotonga","position":[-158.119,-19.9678]},
+  "manihiki-island-airport": {"iata":"MHX","icao":"NCMH","type":"small","names":{"en":"Manihiki Island Airport"},"city":{"names":{"en":"Manihiki Atoll"}},"timezone":"Pacific/Rarotonga","position":[-160.9994,-10.3809]},
+  "mauke-airport": {"iata":"MUK","icao":"NCMK","type":"small","names":{"en":"Mauke Airport","zh-Hans":"毛凯岛机场","zh-Hant":"毛凱島機場"},"city":"ck-mauke-island","timezone":"Pacific/Rarotonga","position":[-157.345,-20.1361]},
+  "mitiaro-island-airport": {"iata":"MOI","icao":"NCMR","type":"small","names":{"en":"Mitiaro Island Airport","zh-Hans":"米蒂亚罗岛机场","zh-Hant":"米蒂亞羅島機場"},"city":"ck-mitiaro-island","timezone":"Pacific/Rarotonga","position":[-157.703,-19.8425]},
+  "rarotonga-international-airport": {"iata":"RAR","icao":"NCRG","type":"large","names":{"en":"Rarotonga International Airport","zh-Hans":"拉罗汤加国际机场","zh-Hant":"拉羅湯加國際機場"},"city":"ck-rarotonga","timezone":"Pacific/Rarotonga","position":[-159.806,-21.2027]}
 }

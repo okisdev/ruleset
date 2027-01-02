@@ -1,7 +1,7 @@
 {
-  "name": "Varesh Airlines",
-  "zh": "Varesh Airlines",
-  "zhHant": "Varesh Airlines",
+  "names": {
+    "en": "Varesh Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司"

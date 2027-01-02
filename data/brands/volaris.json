@@ -1,7 +1,7 @@
 {
-  "name": "Volaris",
-  "zh": "Volaris",
-  "zhHant": "Volaris",
+  "names": {
+    "en": "Volaris"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "墨西哥的航空公司",

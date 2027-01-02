@@ -1,7 +1,7 @@
 {
-  "name": "TIM@sea",
-  "zh": "TIM@sea",
-  "zhHant": "TIM@sea",
+  "names": {
+    "en": "TIM@sea"
+  },
   "owner": "tim-group",
   "category": "lifestyle",
   "type": "telecom",

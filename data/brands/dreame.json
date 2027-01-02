@@ -1,7 +1,9 @@
 {
-  "name": "Dreame",
-  "zh": "追觅",
-  "zhHant": "追覓",
+  "names": {
+    "en": "Dreame",
+    "zh-Hans": "追觅",
+    "zh-Hant": "追覓"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "扫地机器人",

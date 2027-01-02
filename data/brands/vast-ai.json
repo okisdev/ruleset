@@ -1,7 +1,7 @@
 {
-  "name": "Vast.ai",
-  "zh": "Vast.ai",
-  "zhHant": "Vast.ai",
+  "names": {
+    "en": "Vast.ai"
+  },
   "category": "cloud",
   "type": "software",
   "about": "显卡租用",

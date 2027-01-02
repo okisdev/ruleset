@@ -1,7 +1,9 @@
 {
-  "name": "Olay",
-  "zh": "玉兰油",
-  "zhHant": "玉蘭油",
+  "names": {
+    "en": "Olay",
+    "zh-Hans": "玉兰油",
+    "zh-Hant": "玉蘭油"
+  },
   "owner": "procter-gamble",
   "category": "shopping",
   "type": "health-beauty",

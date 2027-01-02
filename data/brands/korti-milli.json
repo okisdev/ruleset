@@ -1,7 +1,7 @@
 {
-  "name": "Korti Milli",
-  "zh": "Korti Milli",
-  "zhHant": "Korti Milli",
+  "names": {
+    "en": "Korti Milli"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

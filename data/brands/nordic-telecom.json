@@ -1,7 +1,7 @@
 {
-  "name": "Nordic Telecom",
-  "zh": "Nordic Telecom",
-  "zhHant": "Nordic Telecom",
+  "names": {
+    "en": "Nordic Telecom"
+  },
   "owner": "ppf-group",
   "category": "lifestyle",
   "type": "telecom",

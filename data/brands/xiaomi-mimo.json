@@ -1,7 +1,7 @@
 {
-  "name": "Xiaomi MiMo",
-  "zh": "Xiaomi MiMo",
-  "zhHant": "Xiaomi MiMo",
+  "names": {
+    "en": "Xiaomi MiMo"
+  },
   "owner": "xiaomi",
   "category": "ai",
   "type": "ai",

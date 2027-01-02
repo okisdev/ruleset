@@ -1,7 +1,7 @@
 {
-  "name": "HelperChoice",
-  "zh": "HelperChoice",
-  "zhHant": "HelperChoice",
+  "names": {
+    "en": "HelperChoice"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "香港的家佣中介",

@@ -1,7 +1,7 @@
 {
-  "name": "HoYoverse",
-  "zh": "HoYoverse",
-  "zhHant": "HoYoverse",
+  "names": {
+    "en": "HoYoverse"
+  },
   "owner": "mihoyo",
   "category": "gaming",
   "type": "gaming",

@@ -1,7 +1,7 @@
 {
-  "name": "Nexus Airlines",
-  "zh": "Nexus Airlines",
-  "zhHant": "Nexus Airlines",
+  "names": {
+    "en": "Nexus Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "澳大利亚的航空公司",

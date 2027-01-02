@@ -1,7 +1,7 @@
 {
-  "name": "Amerijet International",
-  "zh": "Amerijet International",
-  "zhHant": "Amerijet International",
+  "names": {
+    "en": "Amerijet International"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Indosat Ooredoo Hutchison",
-  "zh": "Indosat Ooredoo Hutchison",
-  "zhHant": "Indosat Ooredoo Hutchison",
+  "names": {
+    "en": "Indosat Ooredoo Hutchison"
+  },
   "owner": "ooredoo-group",
   "category": "lifestyle",
   "type": "telecom",

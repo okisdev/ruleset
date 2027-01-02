@@ -1,3 +1,3 @@
 {
-  "hong-kong": {"name":"Hong Kong","zh":"香港","zhHant":"香港","position":[114.1831,22.3069],"timezone":"Asia/Hong_Kong","population":7200000,"wikidata":"Q8646"}
+  "hong-kong": {"names":{"en":"Hong Kong","zh-Hans":"香港","zh-Hant":"香港"},"position":[114.1831,22.3069],"timezone":"Asia/Hong_Kong","population":7200000,"wikidata":"Q8646"}
 }

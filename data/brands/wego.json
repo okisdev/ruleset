@@ -1,7 +1,7 @@
 {
-  "name": "WEGO",
-  "zh": "WEGO",
-  "zhHant": "WEGO",
+  "names": {
+    "en": "WEGO"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "日本的服装",

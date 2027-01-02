@@ -1,7 +1,9 @@
 {
-  "name": "System Net Georgia",
-  "zh": "System Net 格鲁吉亚",
-  "zhHant": "System Net 格魯吉亞",
+  "names": {
+    "en": "System Net Georgia",
+    "zh-Hans": "System Net 格鲁吉亚",
+    "zh-Hant": "System Net 格魯吉亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的宽带",

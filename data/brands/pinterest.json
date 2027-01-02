@@ -1,7 +1,9 @@
 {
-  "name": "Pinterest",
-  "zh": "缤趣",
-  "zhHant": "繽趣",
+  "names": {
+    "en": "Pinterest",
+    "zh-Hans": "缤趣",
+    "zh-Hant": "繽趣"
+  },
   "category": "social",
   "type": "social",
   "about": "图片灵感",

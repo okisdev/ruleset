@@ -1,7 +1,9 @@
 {
-  "name": "Piaget",
-  "zh": "伯爵",
-  "zhHant": "伯爵",
+  "names": {
+    "en": "Piaget",
+    "zh-Hans": "伯爵",
+    "zh-Hant": "伯爵"
+  },
   "owner": "richemont",
   "category": "shopping",
   "type": "jewelry",

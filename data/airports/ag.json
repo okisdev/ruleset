@@ -1,4 +1,4 @@
 {
-  "burton-nibbs-international-airport": {"iata":"BBQ","icao":"TAPB","type":"medium","name":"Burton-Nibbs International Airport","zh":"科德林顿机场","zhHant":"科德林頓機場","city":"ag-codrington","timezone":"America/Antigua","position":[-61.7983,17.6212]},
-  "v-c-bird-international-airport": {"iata":"ANU","icao":"TAPA","type":"large","name":"V. C. Bird International Airport","zh":"维尔伯德国际机场","zhHant":"維爾伯德國際機場","city":"ag-antigua","timezone":"America/Antigua","position":[-61.7927,17.1367]}
+  "burton-nibbs-international-airport": {"iata":"BBQ","icao":"TAPB","type":"medium","names":{"en":"Burton-Nibbs International Airport","zh-Hans":"科德林顿机场","zh-Hant":"科德林頓機場"},"city":"ag-codrington","timezone":"America/Antigua","position":[-61.7983,17.6212]},
+  "v-c-bird-international-airport": {"iata":"ANU","icao":"TAPA","type":"large","names":{"en":"V. C. Bird International Airport","zh-Hans":"维尔伯德国际机场","zh-Hant":"維爾伯德國際機場"},"city":"ag-antigua","timezone":"America/Antigua","position":[-61.7927,17.1367]}
 }

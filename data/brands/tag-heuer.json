@@ -1,7 +1,9 @@
 {
-  "name": "TAG Heuer",
-  "zh": "泰格豪雅",
-  "zhHant": "泰格豪雅",
+  "names": {
+    "en": "TAG Heuer",
+    "zh-Hans": "泰格豪雅",
+    "zh-Hant": "泰格豪雅"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "jewelry",

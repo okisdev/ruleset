@@ -1,7 +1,7 @@
 {
-  "name": "Babbel",
-  "zh": "Babbel",
-  "zhHant": "Babbel",
+  "names": {
+    "en": "Babbel"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "语言学习",

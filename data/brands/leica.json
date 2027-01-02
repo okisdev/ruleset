@@ -1,7 +1,9 @@
 {
-  "name": "Leica",
-  "zh": "徕卡",
-  "zhHant": "徠卡",
+  "names": {
+    "en": "Leica",
+    "zh-Hans": "徕卡",
+    "zh-Hant": "徠卡"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "相机",

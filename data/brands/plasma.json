@@ -1,7 +1,7 @@
 {
-  "name": "Plasma",
-  "zh": "Plasma",
-  "zhHant": "Plasma",
+  "names": {
+    "en": "Plasma"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

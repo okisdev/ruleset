@@ -1,4 +1,4 @@
 {
-  "BANOGLG2": {"name":"P/F Føroya Banki","lei":"5299005W3ZSR35ZYJH59"},
-  "GRENGLGX": {"name":"GRØNLANDSBANKEN, AKTIESELSKAB","lei":"549300EQF6IH6OIAYL40"}
+  "BANOGLG2": {"names":{"en":"P/F Føroya Banki"},"lei":"5299005W3ZSR35ZYJH59"},
+  "GRENGLGX": {"names":{"en":"GRØNLANDSBANKEN, AKTIESELSKAB"},"lei":"549300EQF6IH6OIAYL40"}
 }

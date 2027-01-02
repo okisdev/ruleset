@@ -1,7 +1,7 @@
 {
-  "name": "CANTV",
-  "zh": "CANTV",
-  "zhHant": "CANTV",
+  "names": {
+    "en": "CANTV"
+  },
   "owner": "cantv",
   "category": "lifestyle",
   "type": "telecom",

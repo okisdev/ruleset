@@ -1,7 +1,9 @@
 {
-  "name": "Tuhu",
-  "zh": "途虎养车",
-  "zhHant": "途虎養車",
+  "names": {
+    "en": "Tuhu",
+    "zh-Hans": "途虎养车",
+    "zh-Hant": "途虎養車"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "轮胎和保养",

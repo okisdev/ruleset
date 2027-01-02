@@ -1,7 +1,9 @@
 {
-  "name": "Aircalin",
-  "zh": "喀里多尼亚国际航空",
-  "zhHant": "喀里多尼亞國際航空",
+  "names": {
+    "en": "Aircalin",
+    "zh-Hans": "喀里多尼亚国际航空",
+    "zh-Hant": "喀里多尼亞國際航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "新喀里多尼亚的航空公司",

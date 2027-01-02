@@ -1,7 +1,7 @@
 {
-  "name": "GoPro",
-  "zh": "GoPro",
-  "zhHant": "GoPro",
+  "names": {
+    "en": "GoPro"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "运动相机",

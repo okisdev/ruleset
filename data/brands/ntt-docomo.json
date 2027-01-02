@@ -1,7 +1,9 @@
 {
-  "name": "NTT Docomo",
-  "zh": "都科摩",
-  "zhHant": "都科摩",
+  "names": {
+    "en": "NTT Docomo",
+    "zh-Hans": "都科摩",
+    "zh-Hant": "都科摩"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的运营商",

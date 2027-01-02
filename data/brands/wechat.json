@@ -1,7 +1,9 @@
 {
-  "name": "WeChat",
-  "zh": "微信",
-  "zhHant": "微信",
+  "names": {
+    "en": "WeChat",
+    "zh-Hans": "微信",
+    "zh-Hant": "微信"
+  },
   "owner": "tencent",
   "category": "social",
   "type": "payment",

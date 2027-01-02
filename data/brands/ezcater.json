@@ -1,7 +1,7 @@
 {
-  "name": "ezCater",
-  "zh": "ezCater",
-  "zhHant": "ezCater",
+  "names": {
+    "en": "ezCater"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "美国的团餐",

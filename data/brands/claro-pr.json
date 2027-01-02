@@ -1,7 +1,9 @@
 {
-  "name": "Claro Puerto Rico",
-  "zh": "Claro 波多黎各",
-  "zhHant": "Claro 波多黎各",
+  "names": {
+    "en": "Claro Puerto Rico",
+    "zh-Hans": "Claro 波多黎各",
+    "zh-Hant": "Claro 波多黎各"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

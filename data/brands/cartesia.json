@@ -1,7 +1,7 @@
 {
-  "name": "Cartesia",
-  "zh": "Cartesia",
-  "zhHant": "Cartesia",
+  "names": {
+    "en": "Cartesia"
+  },
   "category": "ai",
   "type": "ai",
   "about": "语音合成",

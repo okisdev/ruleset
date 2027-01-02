@@ -1,7 +1,7 @@
 {
-  "name": "Infimobile",
-  "zh": "Infimobile",
-  "zhHant": "Infimobile",
+  "names": {
+    "en": "Infimobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

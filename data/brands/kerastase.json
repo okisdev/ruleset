@@ -1,7 +1,9 @@
 {
-  "name": "Kérastase",
-  "zh": "卡诗",
-  "zhHant": "卡詩",
+  "names": {
+    "en": "Kérastase",
+    "zh-Hans": "卡诗",
+    "zh-Hant": "卡詩"
+  },
   "owner": "loreal",
   "category": "shopping",
   "type": "health-beauty",

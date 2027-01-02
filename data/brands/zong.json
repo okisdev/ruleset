@@ -1,7 +1,9 @@
 {
-  "name": "Zong",
-  "zh": "中国移动巴基斯坦",
-  "zhHant": "中國移動巴基斯坦",
+  "names": {
+    "en": "Zong",
+    "zh-Hans": "中国移动巴基斯坦",
+    "zh-Hant": "中國移動巴基斯坦"
+  },
   "owner": "china-mobile",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Hamilton",
-  "zh": "汉米尔顿",
-  "zhHant": "漢米爾頓",
+  "names": {
+    "en": "Hamilton",
+    "zh-Hans": "汉米尔顿",
+    "zh-Hant": "漢米爾頓"
+  },
   "owner": "swatch-group",
   "category": "shopping",
   "type": "jewelry",

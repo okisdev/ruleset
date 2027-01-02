@@ -1,7 +1,7 @@
 {
-  "name": "World2Fly",
-  "zh": "World2Fly",
-  "zhHant": "World2Fly",
+  "names": {
+    "en": "World2Fly"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Thuraya",
-  "zh": "舒拉亚",
-  "zhHant": "舒拉亞",
+  "names": {
+    "en": "Thuraya",
+    "zh-Hans": "舒拉亚",
+    "zh-Hant": "舒拉亞"
+  },
   "owner": "space42",
   "category": "lifestyle",
   "type": "telecom",

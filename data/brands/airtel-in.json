@@ -1,7 +1,9 @@
 {
-  "name": "Airtel India",
-  "zh": "巴蒂电信",
-  "zhHant": "巴蒂電信",
+  "names": {
+    "en": "Airtel India",
+    "zh-Hans": "巴蒂电信",
+    "zh-Hant": "巴蒂電信"
+  },
   "owner": "airtel-group",
   "category": "lifestyle",
   "type": "telecom",

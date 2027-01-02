@@ -1,7 +1,7 @@
 {
-  "name": "Meeza",
-  "zh": "Meeza",
-  "zhHant": "Meeza",
+  "names": {
+    "en": "Meeza"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

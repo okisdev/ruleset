@@ -1,4 +1,4 @@
 {
-  "sir-charles-gaetan-duval-airport": {"iata":"RRG","icao":"FIMR","type":"medium","name":"Sir Charles Gaetan Duval Airport","zh":"伽堂·杜瓦尔爵士机场","zhHant":"伽堂·杜瓦爾爵士機場","city":"mu-rodrigues-island","timezone":"Indian/Mauritius","position":[63.361,-19.7577]},
-  "sir-seewoosagur-ramgoolam-international-airport": {"iata":"MRU","icao":"FIMP","type":"large","name":"Sir Seewoosagur Ramgoolam International Airport","zh":"西沃萨古尔·拉姆古兰爵士国际机场","zhHant":"西沃薩古爾·拉姆古蘭爵士國際機場","city":{"name":"Mauritius","zh":"毛里求斯","zhHant":"毛里裘斯"},"timezone":"Indian/Mauritius","position":[57.6836,-20.4302]}
+  "sir-charles-gaetan-duval-airport": {"iata":"RRG","icao":"FIMR","type":"medium","names":{"en":"Sir Charles Gaetan Duval Airport","zh-Hans":"伽堂·杜瓦尔爵士机场","zh-Hant":"伽堂·杜瓦爾爵士機場"},"city":"mu-rodrigues-island","timezone":"Indian/Mauritius","position":[63.361,-19.7577]},
+  "sir-seewoosagur-ramgoolam-international-airport": {"iata":"MRU","icao":"FIMP","type":"large","names":{"en":"Sir Seewoosagur Ramgoolam International Airport","zh-Hans":"西沃萨古尔·拉姆古兰爵士国际机场","zh-Hant":"西沃薩古爾·拉姆古蘭爵士國際機場"},"city":{"names":{"en":"Mauritius","zh-Hans":"毛里求斯","zh-Hant":"毛里裘斯"}},"timezone":"Indian/Mauritius","position":[57.6836,-20.4302]}
 }

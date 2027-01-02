@@ -1,7 +1,9 @@
 {
-  "name": "Quickline UK",
-  "zh": "Quickline 英国",
-  "zhHant": "Quickline 英國",
+  "names": {
+    "en": "Quickline UK",
+    "zh-Hans": "Quickline 英国",
+    "zh-Hant": "Quickline 英國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

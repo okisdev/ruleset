@@ -1,7 +1,9 @@
 {
-  "name": "Carl's Jr.",
-  "zh": "卡乐星",
-  "zhHant": "卡樂星",
+  "names": {
+    "en": "Carl's Jr.",
+    "zh-Hans": "卡乐星",
+    "zh-Hant": "卡樂星"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的汉堡",

@@ -1,7 +1,7 @@
 {
-  "name": "ApTel",
-  "zh": "ApTel",
-  "zhHant": "ApTel",
+  "names": {
+    "en": "ApTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "State Street",
-  "zh": "道富",
-  "zhHant": "道富",
+  "names": {
+    "en": "State Street",
+    "zh-Hans": "道富",
+    "zh-Hant": "道富"
+  },
   "category": "finance",
   "type": "fund",
   "about": "基金公司",

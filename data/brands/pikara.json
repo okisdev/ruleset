@@ -1,7 +1,7 @@
 {
-  "name": "Pikara",
-  "zh": "Pikara",
-  "zhHant": "Pikara",
+  "names": {
+    "en": "Pikara"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

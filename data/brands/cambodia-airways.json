@@ -1,7 +1,9 @@
 {
-  "name": "Cambodia Airways",
-  "zh": "柬埔寨航空",
-  "zhHant": "柬埔寨航空",
+  "names": {
+    "en": "Cambodia Airways",
+    "zh-Hans": "柬埔寨航空",
+    "zh-Hant": "柬埔寨航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "柬埔寨的航空公司",

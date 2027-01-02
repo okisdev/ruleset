@@ -1,7 +1,9 @@
 {
-  "name": "EgyptAir Cargo",
-  "zh": "埃及航空货运",
-  "zhHant": "埃及航空貨運",
+  "names": {
+    "en": "EgyptAir Cargo",
+    "zh-Hans": "埃及航空货运",
+    "zh-Hant": "埃及航空貨運"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "埃及的货运航空公司",

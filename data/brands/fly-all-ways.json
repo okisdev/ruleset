@@ -1,7 +1,7 @@
 {
-  "name": "Fly All Ways",
-  "zh": "Fly All Ways",
-  "zhHant": "Fly All Ways",
+  "names": {
+    "en": "Fly All Ways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "苏里南的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "SF Airlines",
-  "zh": "顺丰航空",
-  "zhHant": "順豐航空",
+  "names": {
+    "en": "SF Airlines",
+    "zh-Hans": "顺丰航空",
+    "zh-Hant": "順豐航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的货运航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Chizu Express",
-  "zh": "智头急行",
-  "zhHant": "智頭急行",
+  "names": {
+    "en": "Chizu Express",
+    "zh-Hans": "智头急行",
+    "zh-Hant": "智頭急行"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

@@ -1,7 +1,9 @@
 {
-  "name": "Costa Cruises",
-  "zh": "歌诗达邮轮",
-  "zhHant": "歌詩達郵輪",
+  "names": {
+    "en": "Costa Cruises",
+    "zh-Hans": "歌诗达邮轮",
+    "zh-Hant": "歌詩達郵輪"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

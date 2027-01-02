@@ -1,7 +1,9 @@
 {
-  "name": "Mikimoto",
-  "zh": "御木本",
-  "zhHant": "御木本",
+  "names": {
+    "en": "Mikimoto",
+    "zh-Hans": "御木本",
+    "zh-Hant": "御木本"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "珍珠",

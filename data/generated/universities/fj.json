@@ -1,5 +1,5 @@
 {
-  "0008bt423": {"name":"University of Fiji","zh":"斐济大学","zhHant":"斐濟大學","place":"Lautoka","position":[177.4505,-17.6169],"near":true,"domains":["unifiji.ac.fj"],"url":"https://www.unifiji.ac.fj/","established":2004,"links":8},
-  "008stv805": {"name":"University of the South Pacific","zh":"南太平洋大学","zhHant":"南太平洋大學","aliases":["USP"],"place":"Suva","position":[178.4445,-18.149],"domains":["usp.ac.fj"],"url":"https://www.usp.ac.fj/","established":1968,"links":30},
-  "00qk2nf71": {"name":"Fiji National University","zh":"斐济国立大学","zhHant":"斐濟國立大學","aliases":["FNU"],"place":"Suva","position":[178.4419,-18.1416],"domains":["fnu.ac.fj"],"url":"https://www.fnu.ac.fj/new/","established":2010,"links":8}
+  "0008bt423": {"names":{"en":"University of Fiji","zh-Hans":"斐济大学","zh-Hant":"斐濟大學"},"place":"Lautoka","position":[177.4505,-17.6169],"near":true,"domains":["unifiji.ac.fj"],"url":"https://www.unifiji.ac.fj/","established":2004,"links":8},
+  "008stv805": {"names":{"en":"University of the South Pacific","zh-Hans":"南太平洋大学","zh-Hant":"南太平洋大學"},"aliases":["USP"],"place":"Suva","position":[178.4445,-18.149],"domains":["usp.ac.fj"],"url":"https://www.usp.ac.fj/","established":1968,"links":30},
+  "00qk2nf71": {"names":{"en":"Fiji National University","zh-Hans":"斐济国立大学","zh-Hant":"斐濟國立大學"},"aliases":["FNU"],"place":"Suva","position":[178.4419,-18.1416],"domains":["fnu.ac.fj"],"url":"https://www.fnu.ac.fj/new/","established":2010,"links":8}
 }

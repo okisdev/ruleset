@@ -1,7 +1,9 @@
 {
-  "name": "Yalu",
-  "zh": "雅鹿",
-  "zhHant": "雅鹿",
+  "names": {
+    "en": "Yalu",
+    "zh-Hans": "雅鹿",
+    "zh-Hant": "雅鹿"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "羽绒服",

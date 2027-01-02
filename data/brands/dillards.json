@@ -1,7 +1,7 @@
 {
-  "name": "Dillard's",
-  "zh": "Dillard's",
-  "zhHant": "Dillard's",
+  "names": {
+    "en": "Dillard's"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "美国的百货",

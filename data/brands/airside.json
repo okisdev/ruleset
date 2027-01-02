@@ -1,7 +1,7 @@
 {
-  "name": "AIRSIDE",
-  "zh": "AIRSIDE",
-  "zhHant": "AIRSIDE",
+  "names": {
+    "en": "AIRSIDE"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

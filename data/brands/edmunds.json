@@ -1,7 +1,7 @@
 {
-  "name": "Edmunds",
-  "zh": "Edmunds",
-  "zhHant": "Edmunds",
+  "names": {
+    "en": "Edmunds"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "汽车资讯",

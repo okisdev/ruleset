@@ -1,7 +1,7 @@
 {
-  "name": "Lulutai Airlines",
-  "zh": "Lulutai Airlines",
-  "zhHant": "Lulutai Airlines",
+  "names": {
+    "en": "Lulutai Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "汤加的航空公司"

@@ -1,4 +1,4 @@
 {
-  "alderney": {"name":"Alderney","zh":"奥尔德尼岛","zhHant":"奧爾德尼島","position":[-2.1975,49.715],"timezone":"Europe/Guernsey","wikidata":"Q179313"},
-  "guernsey": {"name":"Guernsey","zh":"根西","zhHant":"根西","position":[-2.5833,49.45],"timezone":"Europe/Guernsey","wikidata":"Q25230"}
+  "alderney": {"names":{"en":"Alderney","zh-Hans":"奥尔德尼岛","zh-Hant":"奧爾德尼島"},"position":[-2.1975,49.715],"timezone":"Europe/Guernsey","wikidata":"Q179313"},
+  "guernsey": {"names":{"en":"Guernsey","zh-Hans":"根西","zh-Hant":"根西"},"position":[-2.5833,49.45],"timezone":"Europe/Guernsey","wikidata":"Q25230"}
 }

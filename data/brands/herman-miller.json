@@ -1,7 +1,9 @@
 {
-  "name": "Herman Miller",
-  "zh": "赫曼米勒",
-  "zhHant": "赫曼米勒",
+  "names": {
+    "en": "Herman Miller",
+    "zh-Hans": "赫曼米勒",
+    "zh-Hant": "赫曼米勒"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "人体工学椅",

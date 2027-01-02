@@ -1,4 +1,4 @@
 {
-  "028xtgx62": {"name":"Albert Schweitzer Hospital","zh":"阿尔伯特史怀哲医院","zhHant":"阿爾伯特史懷哲醫院","local":"Hôpital albert-schweitzer","place":"Lambaréné","position":[10.2374,-0.7003],"domains":["schweitzerfellowship.org"],"url":"https://www.schweitzerfellowship.org/chapters/lambarene/the-albert-schweitzer-hospital/","established":1913,"links":8},
-  "03w418j08": {"name":"Libreville Hospital","local":"Centre Hospitalier de Libreville","aliases":["CHL","Centre Hospitalier Universitaire de Libreville"],"place":"Libreville","position":[9.4597,0.388],"established":1980,"links":3}
+  "028xtgx62": {"names":{"en":"Albert Schweitzer Hospital","zh-Hans":"阿尔伯特史怀哲医院","zh-Hant":"阿爾伯特史懷哲醫院","fr":"Hôpital albert-schweitzer"},"place":"Lambaréné","position":[10.2374,-0.7003],"domains":["schweitzerfellowship.org"],"url":"https://www.schweitzerfellowship.org/chapters/lambarene/the-albert-schweitzer-hospital/","established":1913,"links":8},
+  "03w418j08": {"names":{"en":"Libreville Hospital","fr":"Centre Hospitalier de Libreville"},"aliases":["CHL","Centre Hospitalier Universitaire de Libreville"],"place":"Libreville","position":[9.4597,0.388],"established":1980,"links":3}
 }

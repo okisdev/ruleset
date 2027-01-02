@@ -1,7 +1,9 @@
 {
-  "name": "Feishu",
-  "zh": "飞书",
-  "zhHant": "飛書",
+  "names": {
+    "en": "Feishu",
+    "zh-Hans": "飞书",
+    "zh-Hant": "飛書"
+  },
   "owner": "bytedance",
   "category": "productivity",
   "type": "software",

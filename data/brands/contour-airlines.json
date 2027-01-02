@@ -1,7 +1,7 @@
 {
-  "name": "Contour Airlines",
-  "zh": "Contour Airlines",
-  "zhHant": "Contour Airlines",
+  "names": {
+    "en": "Contour Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

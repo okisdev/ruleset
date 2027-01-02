@@ -1,7 +1,7 @@
 {
-  "name": "Cellcard",
-  "zh": "Cellcard",
-  "zhHant": "Cellcard",
+  "names": {
+    "en": "Cellcard"
+  },
   "owner": "royal-group-kh",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Fibrus",
-  "zh": "Fibrus",
-  "zhHant": "Fibrus",
+  "names": {
+    "en": "Fibrus"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

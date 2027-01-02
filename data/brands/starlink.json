@@ -1,7 +1,9 @@
 {
-  "name": "Starlink",
-  "zh": "星链",
-  "zhHant": "星鏈",
+  "names": {
+    "en": "Starlink",
+    "zh-Hans": "星链",
+    "zh-Hant": "星鏈"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "SpaceX 的卫星宽带",

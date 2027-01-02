@@ -1,7 +1,7 @@
 {
-  "name": "App Store",
-  "zh": "App Store",
-  "zhHant": "App Store",
+  "names": {
+    "en": "App Store"
+  },
   "owner": "apple",
   "category": "platform",
   "type": "software",

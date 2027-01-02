@@ -1,7 +1,7 @@
 {
-  "name": "NVC",
-  "zh": "NVC",
-  "zhHant": "NVC",
+  "names": {
+    "en": "NVC"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

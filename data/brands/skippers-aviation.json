@@ -1,7 +1,7 @@
 {
-  "name": "Skippers Aviation",
-  "zh": "Skippers Aviation",
-  "zhHant": "Skippers Aviation",
+  "names": {
+    "en": "Skippers Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "澳大利亚的航空公司",

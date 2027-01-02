@@ -1,7 +1,9 @@
 {
-  "name": "Legrand",
-  "zh": "罗格朗",
-  "zhHant": "羅格朗",
+  "names": {
+    "en": "Legrand",
+    "zh-Hans": "罗格朗",
+    "zh-Hant": "羅格朗"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "开关插座",

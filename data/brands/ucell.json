@@ -1,7 +1,7 @@
 {
-  "name": "Ucell",
-  "zh": "Ucell",
-  "zhHant": "Ucell",
+  "names": {
+    "en": "Ucell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌兹别克斯坦的运营商",

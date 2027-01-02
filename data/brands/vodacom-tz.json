@@ -1,7 +1,9 @@
 {
-  "name": "Vodacom Tanzania",
-  "zh": "Vodacom 坦桑尼亚",
-  "zhHant": "Vodacom 坦桑尼亞",
+  "names": {
+    "en": "Vodacom Tanzania",
+    "zh-Hans": "Vodacom 坦桑尼亚",
+    "zh-Hant": "Vodacom 坦桑尼亞"
+  },
   "owner": "vodacom-group",
   "category": "lifestyle",
   "type": "telecom",

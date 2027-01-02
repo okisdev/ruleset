@@ -8,7 +8,9 @@ import { isTerritory } from '../directory/territories.ts';
 import { download, downloadTo } from '../download.ts';
 import { kilometers } from '../distance.ts';
 import { data } from '../paths.ts';
-import type { OrganizationKind } from '../formats.ts';
+import type { Names, OrganizationKind } from '../formats.ts';
+import { signsOf } from '../languages.ts';
+import { namesOf } from '../spelling.ts';
 import type { RawOrganization } from '../organizations.ts';
 import { round } from './crawl.ts';
 import { ask, last } from './wikidata.ts';
@@ -118,7 +120,7 @@ export const itemOf = ({ external_ids }: Pick<Registered, 'external_ids'>) => {
 };
 
 /** The Chinese names, from the registry or Wikidata. One script is turned into the other when only one is known. */
-export function chineseOf({ names }: Pick<Registered, 'names'>, labels: Known['labels'], region: string) {
+export function chineseOf({ names }: Pick<Registered, 'names'>, labels: Known['labels'], region: string): Names {
   const own = names.find(({ lang, value }) => lang?.startsWith('zh') && isHan(value))?.value;
   const written = [labels['zh-hans'], labels.zh, own, labels['zh-hant'], labels['zh-hk'], labels['zh-tw']].filter(
     (name): name is string => Boolean(name) && isHan(name!),
@@ -129,8 +131,11 @@ export function chineseOf({ names }: Pick<Registered, 'names'>, labels: Known['l
   const traditional = [labels['zh-hk'], labels['zh-hant'], labels['zh-tw'], plain, abroad ? own : undefined].find(
     (name) => name && isHan(name),
   );
-  if (!written.length) return undefined;
-  return { zh: toSimplified(tidy(written[0])), zhHant: tidy(traditional ?? toTraditional(toSimplified(written[0]))) };
+  if (!written.length) return {};
+  return {
+    'zh-Hans': toSimplified(tidy(written[0])),
+    'zh-Hant': tidy(traditional ?? toTraditional(toSimplified(written[0]))),
+  };
 }
 
 const host = (url: string) => (URL.canParse(url) ? new URL(url).hostname.replace(/^www\d?\./, '') : undefined);
@@ -154,18 +159,24 @@ export function entryOf(record: Registered, known: Known | undefined, kind: Kind
   const chinese = chineseOf(record, known?.labels ?? {}, region);
   const site = links.find(({ type }) => type === 'website')?.value.replace(/^http:/, 'https:');
   /* The registry holds names in other languages too, such as a Spanish one in the United States. */
-  const spoken = new Intl.Locale(`und-${region}`).maximize().language;
+  const [spoken] = signsOf(region);
   const local = names.find(
-    ({ lang, value, types }) => types.includes('label') && lang === spoken && lang !== 'en' && value !== english.value,
+    ({ lang, value, types }) =>
+      types.includes('label') && lang === spoken.split('-')[0] && lang !== 'en' && value !== english.value,
   )?.value;
-  const spare = local && ![chinese?.zh, chinese?.zhHant].includes(tidy(local)) ? tidy(local) : undefined;
-  const taken = new Set([english.value, local, chinese?.zh, chinese?.zhHant]);
+  const called: Names = {
+    ...namesOf({ name: tidy(english.value) }, region),
+    ...chinese,
+  };
+  if (local) called[spoken] ??= tidy(local);
+  const taken = new Set(Object.values(called));
   const aliases = [
-    ...new Set(
-      names
+    ...new Set([
+      ...(local ? [tidy(local)] : []),
+      ...names
         .filter(({ types, value }) => (types.includes('acronym') || types.includes('alias')) && value.trim().length > 1)
         .map(({ value }) => tidy(value)),
-    ),
+    ]),
   ].filter((name) => !taken.has(name));
   const hosts = [...new Set([...domains, ...(site ? [host(site)] : [])])].filter((name) => name !== undefined);
   const own = hosts.filter((name) => !hosts.some((other) => name.endsWith(`.${other}`)));
@@ -173,9 +184,7 @@ export function entryOf(record: Registered, known: Known | undefined, kind: Kind
   /* Wikidata puts some at another campus or at the wrong place. */
   const exact = known?.position && kilometers(known.position, center) < farthest ? known.position : undefined;
   const entry: RawOrganization = {
-    name: tidy(english.value),
-    ...chinese,
-    ...(spare ? { local: spare } : {}),
+    names: called,
     ...(aliases.length ? { aliases: aliases.slice(0, 5) } : {}),
     place: tidy(city),
     position: exact ?? center,

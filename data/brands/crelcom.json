@@ -1,7 +1,7 @@
 {
-  "name": "Crelcom",
-  "zh": "Crelcom",
-  "zhHant": "Crelcom",
+  "names": {
+    "en": "Crelcom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

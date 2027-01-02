@@ -1,7 +1,9 @@
 {
-  "name": "Sogo",
-  "zh": "崇光百货",
-  "zhHant": "崇光百貨",
+  "names": {
+    "en": "Sogo",
+    "zh-Hans": "崇光百货",
+    "zh-Hant": "崇光百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的百货公司",

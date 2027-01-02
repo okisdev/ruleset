@@ -1,7 +1,7 @@
 {
-  "name": "Porkbun",
-  "zh": "Porkbun",
-  "zhHant": "Porkbun",
+  "names": {
+    "en": "Porkbun"
+  },
   "category": "cloud",
   "type": "software",
   "about": "域名",

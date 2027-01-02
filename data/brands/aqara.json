@@ -1,7 +1,9 @@
 {
-  "name": "Aqara",
-  "zh": "绿米",
-  "zhHant": "綠米",
+  "names": {
+    "en": "Aqara",
+    "zh-Hans": "绿米",
+    "zh-Hant": "綠米"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "智能家居",

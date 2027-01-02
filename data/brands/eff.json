@@ -1,7 +1,9 @@
 {
-  "name": "EFF",
-  "zh": "电子前哨基金会",
-  "zhHant": "電子前哨基金會",
+  "names": {
+    "en": "EFF",
+    "zh-Hans": "电子前哨基金会",
+    "zh-Hant": "電子前哨基金會"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "数字权利",

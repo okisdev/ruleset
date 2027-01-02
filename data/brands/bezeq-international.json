@@ -1,7 +1,7 @@
 {
-  "name": "Bezeq International",
-  "zh": "Bezeq International",
-  "zhHant": "Bezeq International",
+  "names": {
+    "en": "Bezeq International"
+  },
   "owner": "bezeq",
   "category": "lifestyle",
   "type": "telecom",

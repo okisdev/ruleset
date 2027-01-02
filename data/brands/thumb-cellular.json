@@ -1,7 +1,7 @@
 {
-  "name": "Thumb Cellular",
-  "zh": "Thumb Cellular",
-  "zhHant": "Thumb Cellular",
+  "names": {
+    "en": "Thumb Cellular"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

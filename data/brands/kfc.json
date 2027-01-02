@@ -1,7 +1,9 @@
 {
-  "name": "KFC",
-  "zh": "肯德基",
-  "zhHant": "肯德基",
+  "names": {
+    "en": "KFC",
+    "zh-Hans": "肯德基",
+    "zh-Hant": "肯德基"
+  },
   "owner": "yum",
   "category": "lifestyle",
   "type": "fast-food",

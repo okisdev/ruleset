@@ -1,7 +1,9 @@
 {
-  "name": "iCloud Content",
-  "zh": "iCloud 内容",
-  "zhHant": "iCloud 內容",
+  "names": {
+    "en": "iCloud Content",
+    "zh-Hans": "iCloud 内容",
+    "zh-Hant": "iCloud 內容"
+  },
   "owner": "apple",
   "category": "storage",
   "type": "software",

@@ -1,7 +1,7 @@
 {
-  "name": "YETI",
-  "zh": "YETI",
-  "zhHant": "YETI",
+  "names": {
+    "en": "YETI"
+  },
   "category": "shopping",
   "type": "household",
   "about": "保温杯",

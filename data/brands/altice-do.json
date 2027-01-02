@@ -1,7 +1,7 @@
 {
-  "name": "Altice Dominicana",
-  "zh": "Altice Dominicana",
-  "zhHant": "Altice Dominicana",
+  "names": {
+    "en": "Altice Dominicana"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

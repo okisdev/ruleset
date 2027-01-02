@@ -1,7 +1,9 @@
 {
-  "name": "VISP Lebanon",
-  "zh": "VISP 黎巴嫩",
-  "zhHant": "VISP 黎巴嫩",
+  "names": {
+    "en": "VISP Lebanon",
+    "zh-Hans": "VISP 黎巴嫩",
+    "zh-Hant": "VISP 黎巴嫩"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "黎巴嫩的宽带",

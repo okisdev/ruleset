@@ -1,7 +1,9 @@
 {
-  "name": "Chexiangjia",
-  "zh": "车享家",
-  "zhHant": "車享家",
+  "names": {
+    "en": "Chexiangjia",
+    "zh-Hans": "车享家",
+    "zh-Hant": "車享家"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "养车",

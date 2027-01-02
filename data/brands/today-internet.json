@@ -1,7 +1,7 @@
 {
-  "name": "Today Internet",
-  "zh": "Today Internet",
-  "zhHant": "Today Internet",
+  "names": {
+    "en": "Today Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "柬埔寨的宽带",

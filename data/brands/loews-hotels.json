@@ -1,7 +1,9 @@
 {
-  "name": "Loews Hotels",
-  "zh": "洛伊斯酒店",
-  "zhHant": "洛伊斯酒店",
+  "names": {
+    "en": "Loews Hotels",
+    "zh-Hans": "洛伊斯酒店",
+    "zh-Hant": "洛伊斯酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "美国的酒店",

@@ -1,7 +1,9 @@
 {
-  "name": "Alfa Lebanon",
-  "zh": "Alfa 黎巴嫩",
-  "zhHant": "Alfa 黎巴嫩",
+  "names": {
+    "en": "Alfa Lebanon",
+    "zh-Hans": "Alfa 黎巴嫩",
+    "zh-Hant": "Alfa 黎巴嫩"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "黎巴嫩的运营商",

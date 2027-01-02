@@ -1,7 +1,7 @@
 {
-  "name": "Motto by Hilton",
-  "zh": "Motto by Hilton",
-  "zhHant": "Motto by Hilton",
+  "names": {
+    "en": "Motto by Hilton"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

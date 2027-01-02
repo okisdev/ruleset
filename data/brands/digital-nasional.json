@@ -1,7 +1,7 @@
 {
-  "name": "Digital Nasional Berhad",
-  "zh": "Digital Nasional Berhad",
-  "zhHant": "Digital Nasional Berhad",
+  "names": {
+    "en": "Digital Nasional Berhad"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马来西亚的运营商",

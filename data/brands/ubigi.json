@@ -1,7 +1,7 @@
 {
-  "name": "Ubigi",
-  "zh": "Ubigi",
-  "zhHant": "Ubigi",
+  "names": {
+    "en": "Ubigi"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "旅行 eSIM",

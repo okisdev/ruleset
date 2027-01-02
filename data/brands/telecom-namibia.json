@@ -1,7 +1,9 @@
 {
-  "name": "Telecom Namibia",
-  "zh": "Telecom 纳米比亚",
-  "zhHant": "Telecom 納米比亞",
+  "names": {
+    "en": "Telecom Namibia",
+    "zh-Hans": "Telecom 纳米比亚",
+    "zh-Hant": "Telecom 納米比亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "纳米比亚的运营商",

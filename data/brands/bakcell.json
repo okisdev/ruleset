@@ -1,7 +1,7 @@
 {
-  "name": "Bakcell",
-  "zh": "Bakcell",
-  "zhHant": "Bakcell",
+  "names": {
+    "en": "Bakcell"
+  },
   "owner": "neqsol",
   "category": "lifestyle",
   "type": "telecom",

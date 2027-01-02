@@ -1,7 +1,9 @@
 {
-  "name": "Heisei Chikuho Railway",
-  "zh": "平成筑丰铁道",
-  "zhHant": "平成築豐鐵道",
+  "names": {
+    "en": "Heisei Chikuho Railway",
+    "zh-Hans": "平成筑丰铁道",
+    "zh-Hant": "平成築豐鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

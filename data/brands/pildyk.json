@@ -1,7 +1,7 @@
 {
-  "name": "Pildyk",
-  "zh": "Pildyk",
-  "zhHant": "Pildyk",
+  "names": {
+    "en": "Pildyk"
+  },
   "owner": "tele2-group",
   "category": "lifestyle",
   "type": "telecom",

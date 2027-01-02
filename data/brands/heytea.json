@@ -1,7 +1,9 @@
 {
-  "name": "HEYTEA",
-  "zh": "喜茶",
-  "zhHant": "喜茶",
+  "names": {
+    "en": "HEYTEA",
+    "zh-Hans": "喜茶",
+    "zh-Hant": "喜茶"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "新式茶饮",

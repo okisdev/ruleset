@@ -1,7 +1,9 @@
 {
-  "name": "Air Nostrum",
-  "zh": "诺斯特鲁姆航空",
-  "zhHant": "諾斯特魯姆航空",
+  "names": {
+    "en": "Air Nostrum",
+    "zh-Hans": "诺斯特鲁姆航空",
+    "zh-Hant": "諾斯特魯姆航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Orange Mayotte",
-  "zh": "Orange 马约特",
-  "zhHant": "Orange 馬約特",
+  "names": {
+    "en": "Orange Mayotte",
+    "zh-Hans": "Orange 马约特",
+    "zh-Hant": "Orange 馬約特"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

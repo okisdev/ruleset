@@ -1,7 +1,9 @@
 {
-  "name": "Rolex",
-  "zh": "劳力士",
-  "zhHant": "勞力士",
+  "names": {
+    "en": "Rolex",
+    "zh-Hans": "劳力士",
+    "zh-Hant": "勞力士"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "腕表",

@@ -1,7 +1,9 @@
 {
-  "name": "China Continent Insurance",
-  "zh": "大地保险",
-  "zhHant": "大地保險",
+  "names": {
+    "en": "China Continent Insurance",
+    "zh-Hans": "大地保险",
+    "zh-Hant": "大地保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险",

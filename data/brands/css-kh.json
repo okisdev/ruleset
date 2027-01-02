@@ -1,7 +1,7 @@
 {
-  "name": "Cambodia Shared Switch",
-  "zh": "Cambodia Shared Switch",
-  "zhHant": "Cambodia Shared Switch",
+  "names": {
+    "en": "Cambodia Shared Switch"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

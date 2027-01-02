@@ -1,7 +1,9 @@
 {
-  "name": "Xiong Daye",
-  "zh": "熊大爷",
-  "zhHant": "熊大爺",
+  "names": {
+    "en": "Xiong Daye",
+    "zh-Hans": "熊大爷",
+    "zh-Hant": "熊大爺"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "饺子"

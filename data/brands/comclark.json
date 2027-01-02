@@ -1,7 +1,7 @@
 {
-  "name": "ComClark",
-  "zh": "ComClark",
-  "zhHant": "ComClark",
+  "names": {
+    "en": "ComClark"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的卫星宽带",

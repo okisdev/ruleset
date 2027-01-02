@@ -24,13 +24,10 @@ const { editions }: { editions: Record<string, Row[]> } = JSON.parse(
 const draftOf = (rows: Row[]) =>
   ({
     manifest: { id: 'jp-rail', language: 'ja', identifiedBy: ['n02'] },
-    places: rows.map(([operator, local, codes, x, y], i) => ({
+    places: rows.map(([operator, ja, codes, x, y], i) => ({
       id: `row ${i}`,
       kind: 'station',
-      name: 'Station',
-      zh: '站',
-      zhHant: '站',
-      local,
+      names: { en: 'Station', 'zh-Hans': '站', 'zh-Hant': '站', ja },
       operators: [operator],
       position: [x, y],
       codes: codes.split(' ').map((value) => ({ scheme: 'n02', value })),
@@ -56,9 +53,9 @@ function replay(order: (rows: Row[]) => Row[] = (rows) => rows) {
     const { ids, identities } = accept(resolved, 'jp', version, new Set());
     registry = writeIdentities(identities);
     const stations = new Map(
-      draft.places.map(({ id, local, operators, position }) => [
+      draft.places.map(({ id, names, operators, position }) => [
         ids.get(id)!,
-        { label: `${operators!.join()} ${local}`, position: position as Point },
+        { label: `${operators!.join()} ${names.ja}`, position: position as Point },
       ]),
     );
     return { version, draft, before, resolved, ids, identities, stations };

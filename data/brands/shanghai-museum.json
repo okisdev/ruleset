@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Museum",
-  "zh": "上海博物馆",
-  "zhHant": "上海博物館",
+  "names": {
+    "en": "Shanghai Museum",
+    "zh-Hans": "上海博物馆",
+    "zh-Hant": "上海博物館"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "上海的博物馆",

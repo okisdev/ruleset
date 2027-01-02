@@ -1,7 +1,7 @@
 {
-  "name": "Smartavia",
-  "zh": "Smartavia",
-  "zhHant": "Smartavia",
+  "names": {
+    "en": "Smartavia"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司",

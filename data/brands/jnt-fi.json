@@ -1,7 +1,7 @@
 {
-  "name": "JNT",
-  "zh": "JNT",
-  "zhHant": "JNT",
+  "names": {
+    "en": "JNT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "芬兰的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "tplus Korea",
-  "zh": "tplus Korea",
-  "zhHant": "tplus Korea",
+  "names": {
+    "en": "tplus Korea"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "韩国的虚拟运营商",

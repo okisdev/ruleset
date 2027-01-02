@@ -1,7 +1,7 @@
 {
-  "name": "Key Lime Air",
-  "zh": "Key Lime Air",
-  "zhHant": "Key Lime Air",
+  "names": {
+    "en": "Key Lime Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

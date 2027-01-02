@@ -1,7 +1,9 @@
 {
-  "name": "Leyoujia",
-  "zh": "乐有家",
-  "zhHant": "樂有家",
+  "names": {
+    "en": "Leyoujia",
+    "zh-Hans": "乐有家",
+    "zh-Hant": "樂有家"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "深圳的地产代理",

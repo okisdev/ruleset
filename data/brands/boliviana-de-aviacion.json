@@ -1,7 +1,9 @@
 {
-  "name": "Boliviana de Aviación",
-  "zh": "玻利维亚航空",
-  "zhHant": "玻利維亞航空",
+  "names": {
+    "en": "Boliviana de Aviación",
+    "zh-Hans": "玻利维亚航空",
+    "zh-Hant": "玻利維亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "玻利维亚的航空公司",

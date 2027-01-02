@@ -1,7 +1,7 @@
 {
-  "name": "Cartola Chip",
-  "zh": "Cartola Chip",
-  "zhHant": "Cartola Chip",
+  "names": {
+    "en": "Cartola Chip"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

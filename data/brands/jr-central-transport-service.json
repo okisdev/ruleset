@@ -1,7 +1,9 @@
 {
-  "name": "JR Central Transport Service",
-  "zh": "JR东海交通事业",
-  "zhHant": "JR東海交通事業",
+  "names": {
+    "en": "JR Central Transport Service",
+    "zh-Hans": "JR东海交通事业",
+    "zh-Hant": "JR東海交通事業"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

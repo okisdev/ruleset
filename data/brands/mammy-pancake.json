@@ -1,7 +1,9 @@
 {
-  "name": "Mammy Pancake",
-  "zh": "妈咪鸡蛋仔",
-  "zhHant": "媽咪雞蛋仔",
+  "names": {
+    "en": "Mammy Pancake",
+    "zh-Hans": "妈咪鸡蛋仔",
+    "zh-Hant": "媽咪雞蛋仔"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "香港的鸡蛋仔",

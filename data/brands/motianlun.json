@@ -1,7 +1,9 @@
 {
-  "name": "Motianlun",
-  "zh": "摩天轮票务",
-  "zhHant": "摩天輪票務",
+  "names": {
+    "en": "Motianlun",
+    "zh-Hans": "摩天轮票务",
+    "zh-Hant": "摩天輪票務"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "演出票转让",

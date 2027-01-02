@@ -1,7 +1,9 @@
 {
-  "name": "Hypergryph",
-  "zh": "鹰角网络",
-  "zhHant": "鷹角網絡",
+  "names": {
+    "en": "Hypergryph",
+    "zh-Hans": "鹰角网络",
+    "zh-Hant": "鷹角網絡"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "明日方舟",

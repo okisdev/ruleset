@@ -1,7 +1,7 @@
 {
-  "name": "Poe",
-  "zh": "Poe",
-  "zhHant": "Poe",
+  "names": {
+    "en": "Poe"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

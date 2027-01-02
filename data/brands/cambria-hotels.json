@@ -1,7 +1,7 @@
 {
-  "name": "Cambria Hotels",
-  "zh": "Cambria Hotels",
-  "zhHant": "Cambria Hotels",
+  "names": {
+    "en": "Cambria Hotels"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

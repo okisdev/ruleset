@@ -1,7 +1,7 @@
 {
-  "name": "Aerolink Uganda",
-  "zh": "Aerolink Uganda",
-  "zhHant": "Aerolink Uganda",
+  "names": {
+    "en": "Aerolink Uganda"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌干达的航空公司",

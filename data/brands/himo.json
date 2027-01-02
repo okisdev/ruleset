@@ -1,7 +1,9 @@
 {
-  "name": "HIMO",
-  "zh": "海马体照相馆",
-  "zhHant": "海馬體照相館",
+  "names": {
+    "en": "HIMO",
+    "zh-Hans": "海马体照相馆",
+    "zh-Hant": "海馬體照相館"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "照相馆",

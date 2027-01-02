@@ -1,7 +1,9 @@
 {
-  "name": "Aston Martin",
-  "zh": "阿斯顿·马丁",
-  "zhHant": "阿士頓馬田",
+  "names": {
+    "en": "Aston Martin",
+    "zh-Hans": "阿斯顿·马丁",
+    "zh-Hant": "阿士頓馬田"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

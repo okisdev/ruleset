@@ -1,7 +1,9 @@
 {
-  "name": "Siyanli",
-  "zh": "思妍丽",
-  "zhHant": "思妍麗",
+  "names": {
+    "en": "Siyanli",
+    "zh-Hans": "思妍丽",
+    "zh-Hant": "思妍麗"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美容连锁",

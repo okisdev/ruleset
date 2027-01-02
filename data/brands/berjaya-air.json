@@ -1,7 +1,9 @@
 {
-  "name": "Berjaya Air",
-  "zh": "成功航空",
-  "zhHant": "成功航空",
+  "names": {
+    "en": "Berjaya Air",
+    "zh-Hans": "成功航空",
+    "zh-Hant": "成功航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马来西亚的航空公司",

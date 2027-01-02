@@ -1,7 +1,9 @@
 {
-  "name": "One Broadband India",
-  "zh": "One Broadband 印度",
-  "zhHant": "One Broadband 印度",
+  "names": {
+    "en": "One Broadband India",
+    "zh-Hans": "One Broadband 印度",
+    "zh-Hant": "One Broadband 印度"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

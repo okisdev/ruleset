@@ -1,7 +1,9 @@
 {
-  "name": "Six Flags",
-  "zh": "六旗",
-  "zhHant": "六旗",
+  "names": {
+    "en": "Six Flags",
+    "zh-Hans": "六旗",
+    "zh-Hant": "六旗"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "美国的主题乐园",

@@ -1,7 +1,9 @@
 {
-  "name": "CUKTECH",
-  "zh": "酷态科",
-  "zhHant": "酷態科",
+  "names": {
+    "en": "CUKTECH",
+    "zh-Hans": "酷态科",
+    "zh-Hant": "酷態科"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "充电配件",

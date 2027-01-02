@@ -1,7 +1,9 @@
 {
-  "name": "Virgin Mobile Poland",
-  "zh": "Virgin Mobile 波兰",
-  "zhHant": "Virgin Mobile 波蘭",
+  "names": {
+    "en": "Virgin Mobile Poland",
+    "zh-Hans": "Virgin Mobile 波兰",
+    "zh-Hant": "Virgin Mobile 波蘭"
+  },
   "owner": "iliad-group",
   "category": "lifestyle",
   "type": "telecom",

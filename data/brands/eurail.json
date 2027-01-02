@@ -1,7 +1,7 @@
 {
-  "name": "Eurail",
-  "zh": "Eurail",
-  "zhHant": "Eurail",
+  "names": {
+    "en": "Eurail"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "欧洲的火车通票",

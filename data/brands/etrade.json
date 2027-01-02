@@ -1,7 +1,9 @@
 {
-  "name": "E*TRADE",
-  "zh": "亿创理财",
-  "zhHant": "億創理財",
+  "names": {
+    "en": "E*TRADE",
+    "zh-Hans": "亿创理财",
+    "zh-Hant": "億創理財"
+  },
   "category": "finance",
   "type": "broker",
   "about": "美国的券商",

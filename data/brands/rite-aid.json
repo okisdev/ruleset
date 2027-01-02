@@ -1,7 +1,7 @@
 {
-  "name": "Rite Aid",
-  "zh": "Rite Aid",
-  "zhHant": "Rite Aid",
+  "names": {
+    "en": "Rite Aid"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "美国的药店",

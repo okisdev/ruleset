@@ -1,7 +1,7 @@
 {
-  "name": "Moov Africa Côte d'Ivoire",
-  "zh": "Moov Africa Côte d'Ivoire",
-  "zhHant": "Moov Africa Côte d'Ivoire",
+  "names": {
+    "en": "Moov Africa Côte d'Ivoire"
+  },
   "owner": "maroc-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

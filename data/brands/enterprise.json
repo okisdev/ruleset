@@ -1,7 +1,7 @@
 {
-  "name": "Enterprise Rent-A-Car",
-  "zh": "Enterprise Rent-A-Car",
-  "zhHant": "Enterprise Rent-A-Car",
+  "names": {
+    "en": "Enterprise Rent-A-Car"
+  },
   "owner": "enterprise-mobility",
   "category": "lifestyle",
   "type": "car-rental",

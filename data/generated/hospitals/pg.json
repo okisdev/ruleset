@@ -1,5 +1,5 @@
 {
-  "022f21j22": {"name":"Mount Hagen Provincial Hospital","place":"Mt Hagen","position":[144.2306,-5.8575],"near":true,"domains":["whhs.gov.pg"],"url":"https://www.whhs.gov.pg/mt-hagen-provincial-hospital/","links":0},
-  "02jwvs344": {"name":"Port Moresby General Hospital","place":"Port Moresby","position":[147.1953,-9.4761],"domains":["pomgen.gov.pg"],"url":"https://www.pomgen.gov.pg/","links":1},
-  "02jxw8995": {"name":"Goroka Base Hospital","place":"Goroka","position":[145.3855,-6.0831],"links":0}
+  "022f21j22": {"names":{"en":"Mount Hagen Provincial Hospital"},"place":"Mt Hagen","position":[144.2306,-5.8575],"near":true,"domains":["whhs.gov.pg"],"url":"https://www.whhs.gov.pg/mt-hagen-provincial-hospital/","links":0},
+  "02jwvs344": {"names":{"en":"Port Moresby General Hospital"},"place":"Port Moresby","position":[147.1953,-9.4761],"domains":["pomgen.gov.pg"],"url":"https://www.pomgen.gov.pg/","links":1},
+  "02jxw8995": {"names":{"en":"Goroka Base Hospital"},"place":"Goroka","position":[145.3855,-6.0831],"links":0}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Yamato Transport",
-  "zh": "黑猫宅急便",
-  "zhHant": "黑貓宅急便",
+  "names": {
+    "en": "Yamato Transport",
+    "zh-Hans": "黑猫宅急便",
+    "zh-Hant": "黑貓宅急便"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "日本的快递",

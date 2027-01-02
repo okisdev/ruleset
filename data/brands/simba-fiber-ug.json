@@ -1,7 +1,9 @@
 {
-  "name": "Simba Fiber Uganda",
-  "zh": "Simba Fiber 乌干达",
-  "zhHant": "Simba Fiber 烏干達",
+  "names": {
+    "en": "Simba Fiber Uganda",
+    "zh-Hans": "Simba Fiber 乌干达",
+    "zh-Hant": "Simba Fiber 烏干達"
+  },
   "owner": "simba-fiber",
   "category": "lifestyle",
   "type": "telecom",

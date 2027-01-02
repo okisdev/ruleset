@@ -1,7 +1,7 @@
 {
-  "name": "PizzaExpress",
-  "zh": "PizzaExpress",
-  "zhHant": "PizzaExpress",
+  "names": {
+    "en": "PizzaExpress"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "披萨",

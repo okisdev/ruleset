@@ -1,7 +1,7 @@
 {
-  "name": "T2mobile",
-  "zh": "T2mobile",
-  "zhHant": "T2mobile",
+  "names": {
+    "en": "T2mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼日利亚的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Panda Express",
-  "zh": "熊猫快餐",
-  "zhHant": "熊貓快餐",
+  "names": {
+    "en": "Panda Express",
+    "zh-Hans": "熊猫快餐",
+    "zh-Hant": "熊貓快餐"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的中式快餐",

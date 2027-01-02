@@ -1,7 +1,9 @@
 {
-  "name": "Deutsche Post",
-  "zh": "德国邮政",
-  "zhHant": "德國郵政",
+  "names": {
+    "en": "Deutsche Post",
+    "zh-Hans": "德国邮政",
+    "zh-Hant": "德國郵政"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "德国的邮政",

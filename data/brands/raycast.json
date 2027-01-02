@@ -1,7 +1,7 @@
 {
-  "name": "Raycast",
-  "zh": "Raycast",
-  "zhHant": "Raycast",
+  "names": {
+    "en": "Raycast"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

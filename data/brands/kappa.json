@@ -1,7 +1,9 @@
 {
-  "name": "Kappa",
-  "zh": "背靠背",
-  "zhHant": "背靠背",
+  "names": {
+    "en": "Kappa",
+    "zh-Hans": "背靠背",
+    "zh-Hant": "背靠背"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动服",

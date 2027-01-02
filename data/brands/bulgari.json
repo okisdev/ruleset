@@ -1,7 +1,9 @@
 {
-  "name": "Bulgari",
-  "zh": "宝格丽",
-  "zhHant": "寶格麗",
+  "names": {
+    "en": "Bulgari",
+    "zh-Hans": "宝格丽",
+    "zh-Hant": "寶格麗"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "jewelry",

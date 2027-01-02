@@ -1,7 +1,7 @@
 {
-  "name": "Orizon",
-  "zh": "Orizon",
-  "zhHant": "Orizon",
+  "names": {
+    "en": "Orizon"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "希腊的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "The Atlantic",
-  "zh": "大西洋月刊",
-  "zhHant": "大西洋月刊",
+  "names": {
+    "en": "The Atlantic",
+    "zh-Hans": "大西洋月刊",
+    "zh-Hant": "大西洋月刊"
+  },
   "category": "news",
   "type": "news",
   "about": "月刊",

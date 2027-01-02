@@ -1,7 +1,9 @@
 {
-  "name": "LightInTheBox",
-  "zh": "兰亭集势",
-  "zhHant": "蘭亭集勢",
+  "names": {
+    "en": "LightInTheBox",
+    "zh-Hans": "兰亭集势",
+    "zh-Hant": "蘭亭集勢"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "跨境电商",

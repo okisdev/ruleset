@@ -1,7 +1,9 @@
 {
-  "name": "COMAC",
-  "zh": "中国商飞",
-  "zhHant": "中國商飛",
+  "names": {
+    "en": "COMAC",
+    "zh-Hans": "中国商飞",
+    "zh-Hant": "中國商飛"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "飞机",

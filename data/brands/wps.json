@@ -1,7 +1,9 @@
 {
-  "name": "WPS Office",
-  "zh": "金山办公",
-  "zhHant": "金山辦公",
+  "names": {
+    "en": "WPS Office",
+    "zh-Hans": "金山办公",
+    "zh-Hant": "金山辦公"
+  },
   "category": "productivity",
   "type": "software",
   "about": "办公软件",

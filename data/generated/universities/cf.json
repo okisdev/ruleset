@@ -1,4 +1,4 @@
 {
-  "020q46z35": {"name":"University of Bangui","zh":"班吉大学","zhHant":"班吉大學","place":"Bangui","position":[18.5634,4.3756],"domains":["univ-bangui.org"],"url":"https://www.univ-bangui.org/","established":1969,"links":12},
-  "03ykg5j95": {"name":"ATAFOM University International","aliases":["ATAFOM","ATAFOM University"],"place":"Bangui","position":[18.2105,4.668],"domains":["atafom.university"],"url":"https://atafom.university","established":2020,"links":1}
+  "020q46z35": {"names":{"en":"University of Bangui","zh-Hans":"班吉大学","zh-Hant":"班吉大學"},"place":"Bangui","position":[18.5634,4.3756],"domains":["univ-bangui.org"],"url":"https://www.univ-bangui.org/","established":1969,"links":12},
+  "03ykg5j95": {"names":{"en":"ATAFOM University International"},"aliases":["ATAFOM","ATAFOM University"],"place":"Bangui","position":[18.2105,4.668],"domains":["atafom.university"],"url":"https://atafom.university","established":2020,"links":1}
 }

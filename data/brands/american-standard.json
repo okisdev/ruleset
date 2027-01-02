@@ -1,7 +1,9 @@
 {
-  "name": "American Standard",
-  "zh": "美标",
-  "zhHant": "美標",
+  "names": {
+    "en": "American Standard",
+    "zh-Hans": "美标",
+    "zh-Hant": "美標"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

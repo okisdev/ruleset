@@ -1,7 +1,9 @@
 {
-  "name": "NewTek Honduras",
-  "zh": "NewTek 洪都拉斯",
-  "zhHant": "NewTek 洪都拉斯",
+  "names": {
+    "en": "NewTek Honduras",
+    "zh-Hans": "NewTek 洪都拉斯",
+    "zh-Hant": "NewTek 洪都拉斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "ASTAC",
-  "zh": "ASTAC",
-  "zhHant": "ASTAC",
+  "names": {
+    "en": "ASTAC"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

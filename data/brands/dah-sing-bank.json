@@ -1,7 +1,9 @@
 {
-  "name": "Dah Sing Bank",
-  "zh": "大新银行",
-  "zhHant": "大新銀行",
+  "names": {
+    "en": "Dah Sing Bank",
+    "zh-Hans": "大新银行",
+    "zh-Hant": "大新銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

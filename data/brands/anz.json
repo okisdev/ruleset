@@ -1,7 +1,9 @@
 {
-  "name": "ANZ",
-  "zh": "澳新银行",
-  "zhHant": "澳新銀行",
+  "names": {
+    "en": "ANZ",
+    "zh-Hans": "澳新银行",
+    "zh-Hant": "澳新銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "澳大利亚的银行",

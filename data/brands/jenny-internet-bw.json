@@ -1,7 +1,9 @@
 {
-  "name": "Jenny Internet Botswana",
-  "zh": "Jenny Internet 博茨瓦纳",
-  "zhHant": "Jenny Internet 博茨瓦納",
+  "names": {
+    "en": "Jenny Internet Botswana",
+    "zh-Hans": "Jenny Internet 博茨瓦纳",
+    "zh-Hant": "Jenny Internet 博茨瓦納"
+  },
   "owner": "jenny-internet",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,10 +1,10 @@
 {
-  "aguadilla": {"name":"Aguadilla","zh":"阿瓜迪亚","zhHant":"阿瓜迪亞","position":[-67.1444,18.4803],"timezone":"America/Puerto_Rico","wikidata":"Q397826"},
-  "arecibo": {"name":"Arecibo","zh":"阿雷西沃","zhHant":"阿雷西沃","position":[-66.73,18.44],"timezone":"America/Puerto_Rico","population":69000,"wikidata":"Q640728"},
-  "ceiba": {"name":"Ceiba","zh":"塞瓦","zhHant":"塞瓦","position":[-65.6485,18.2641],"timezone":"America/Puerto_Rico","wikidata":"Q2307548"},
-  "culebra": {"name":"Culebra","zh":"库莱布拉岛","zhHant":"庫萊布拉島","position":[-65.2903,18.3167],"timezone":"America/Puerto_Rico","wikidata":"Q775056"},
-  "mayaguez": {"name":"Mayaguez","zh":"马亚圭斯","zhHant":"馬亞圭斯","position":[-67.1397,18.2015],"timezone":"America/Puerto_Rico","population":290000,"wikidata":"Q632727"},
-  "ponce": {"name":"Ponce","zh":"庞塞","zhHant":"龐塞","position":[-66.6166,18.0004],"timezone":"America/Puerto_Rico","population":160000,"wikidata":"Q864024"},
-  "san-juan": {"name":"San Juan","zh":"圣胡安","zhHant":"聖胡安","position":[-66.13,18.44],"timezone":"America/Puerto_Rico","population":2500000,"wikidata":"Q41211"},
-  "vieques": {"name":"Vieques","zh":"别克斯岛","zhHant":"別克斯島","position":[-65.4323,18.1253],"timezone":"America/Puerto_Rico","wikidata":"Q737624"}
+  "aguadilla": {"names":{"en":"Aguadilla","zh-Hans":"阿瓜迪亚","zh-Hant":"阿瓜迪亞"},"position":[-67.1444,18.4803],"timezone":"America/Puerto_Rico","wikidata":"Q397826"},
+  "arecibo": {"names":{"en":"Arecibo","zh-Hans":"阿雷西沃","zh-Hant":"阿雷西沃"},"position":[-66.73,18.44],"timezone":"America/Puerto_Rico","population":69000,"wikidata":"Q640728"},
+  "ceiba": {"names":{"en":"Ceiba","zh-Hans":"塞瓦","zh-Hant":"塞瓦"},"position":[-65.6485,18.2641],"timezone":"America/Puerto_Rico","wikidata":"Q2307548"},
+  "culebra": {"names":{"en":"Culebra","zh-Hans":"库莱布拉岛","zh-Hant":"庫萊布拉島"},"position":[-65.2903,18.3167],"timezone":"America/Puerto_Rico","wikidata":"Q775056"},
+  "mayaguez": {"names":{"en":"Mayaguez","zh-Hans":"马亚圭斯","zh-Hant":"馬亞圭斯"},"position":[-67.1397,18.2015],"timezone":"America/Puerto_Rico","population":290000,"wikidata":"Q632727"},
+  "ponce": {"names":{"en":"Ponce","zh-Hans":"庞塞","zh-Hant":"龐塞"},"position":[-66.6166,18.0004],"timezone":"America/Puerto_Rico","population":160000,"wikidata":"Q864024"},
+  "san-juan": {"names":{"en":"San Juan","zh-Hans":"圣胡安","zh-Hant":"聖胡安"},"position":[-66.13,18.44],"timezone":"America/Puerto_Rico","population":2500000,"wikidata":"Q41211"},
+  "vieques": {"names":{"en":"Vieques","zh-Hans":"别克斯岛","zh-Hant":"別克斯島"},"position":[-65.4323,18.1253],"timezone":"America/Puerto_Rico","wikidata":"Q737624"}
 }

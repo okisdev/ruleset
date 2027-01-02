@@ -1,7 +1,7 @@
 {
-  "name": "United Wireless",
-  "zh": "United Wireless",
-  "zhHant": "United Wireless",
+  "names": {
+    "en": "United Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "OQ Mobile",
-  "zh": "OQ Mobile",
-  "zhHant": "OQ Mobile",
+  "names": {
+    "en": "OQ Mobile"
+  },
   "owner": "veon",
   "category": "lifestyle",
   "type": "telecom",

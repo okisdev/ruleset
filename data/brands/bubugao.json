@@ -1,7 +1,9 @@
 {
-  "name": "Better Life",
-  "zh": "步步高超市",
-  "zhHant": "步步高超市",
+  "names": {
+    "en": "Better Life",
+    "zh-Hans": "步步高超市",
+    "zh-Hant": "步步高超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "湖南的超市",

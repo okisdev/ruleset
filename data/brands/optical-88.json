@@ -1,7 +1,9 @@
 {
-  "name": "Optical 88",
-  "zh": "眼镜88",
-  "zhHant": "眼鏡88",
+  "names": {
+    "en": "Optical 88",
+    "zh-Hans": "眼镜88",
+    "zh-Hant": "眼鏡88"
+  },
   "category": "shopping",
   "type": "eyewear",
   "about": "香港的眼镜连锁",

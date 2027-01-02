@@ -1,5 +1,5 @@
 {
-  "0096z2k33": {"name":"Luxembourg School of Business","aliases":["LSB"],"place":"Luxembourg","position":[6.1081,49.607],"domains":["luxsb.lu"],"url":"https://www.luxsb.lu","established":2014,"links":1},
-  "0269ne204": {"name":"Miami University Dolibois European Center","place":"Luxembourg","position":[5.8891,49.5214],"links":4},
-  "036x5ad56": {"name":"University of Luxembourg","zh":"卢森堡大学","zhHant":"盧森堡大學","local":"Université du Luxembourg","place":"Luxembourg","position":[5.9484,49.5043],"domains":["uni.lu"],"url":"https://www.uni.lu","established":2003,"links":33}
+  "0096z2k33": {"names":{"en":"Luxembourg School of Business"},"aliases":["LSB"],"place":"Luxembourg","position":[6.1081,49.607],"domains":["luxsb.lu"],"url":"https://www.luxsb.lu","established":2014,"links":1},
+  "0269ne204": {"names":{"en":"Miami University Dolibois European Center"},"place":"Luxembourg","position":[5.8891,49.5214],"links":4},
+  "036x5ad56": {"names":{"en":"University of Luxembourg","zh-Hans":"卢森堡大学","zh-Hant":"盧森堡大學","fr":"Université du Luxembourg"},"place":"Luxembourg","position":[5.9484,49.5043],"domains":["uni.lu"],"url":"https://www.uni.lu","established":2003,"links":33}
 }

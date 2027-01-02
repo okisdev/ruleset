@@ -1,7 +1,9 @@
 {
-  "name": "Middle East Airlines",
-  "zh": "中东航空",
-  "zhHant": "中東航空",
+  "names": {
+    "en": "Middle East Airlines",
+    "zh-Hans": "中东航空",
+    "zh-Hant": "中東航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "黎巴嫩的航空公司",

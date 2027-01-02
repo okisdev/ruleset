@@ -1,7 +1,9 @@
 {
-  "name": "Arrail Dental",
-  "zh": "瑞尔齿科",
-  "zhHant": "瑞爾齒科",
+  "names": {
+    "en": "Arrail Dental",
+    "zh-Hans": "瑞尔齿科",
+    "zh-Hant": "瑞爾齒科"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "牙科连锁",

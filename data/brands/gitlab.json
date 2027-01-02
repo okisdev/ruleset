@@ -1,7 +1,7 @@
 {
-  "name": "GitLab",
-  "zh": "GitLab",
-  "zhHant": "GitLab",
+  "names": {
+    "en": "GitLab"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

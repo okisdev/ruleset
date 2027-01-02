@@ -1,7 +1,7 @@
 {
-  "name": "Teleboy",
-  "zh": "Teleboy",
-  "zhHant": "Teleboy",
+  "names": {
+    "en": "Teleboy"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Alldays",
-  "zh": "好德便利店",
-  "zhHant": "好德便利店",
+  "names": {
+    "en": "Alldays",
+    "zh-Hans": "好德便利店",
+    "zh-Hant": "好德便利店"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "上海的便利店",

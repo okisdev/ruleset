@@ -1,7 +1,7 @@
 {
-  "name": "DTEL",
-  "zh": "DTEL",
-  "zhHant": "DTEL",
+  "names": {
+    "en": "DTEL"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Coupang",
-  "zh": "酷澎",
-  "zhHant": "酷澎",
+  "names": {
+    "en": "Coupang",
+    "zh-Hans": "酷澎",
+    "zh-Hant": "酷澎"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "韩国的网购",

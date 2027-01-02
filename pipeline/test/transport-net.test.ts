@@ -3,14 +3,14 @@ import test from 'node:test';
 import { walks } from '../src/transport/adapters/common.ts';
 import type { Link } from '../src/transport/model.ts';
 import { waysFrom } from '../src/transport/net.ts';
-import { city, line, netOf, place } from './transport-sample.ts';
+import { called, city, line, netOf, place } from './transport-sample.ts';
 
 const { manifest, places, labels, operators, lines, patterns } = city();
 const net = netOf({
   entry: { signs: manifest.signs, capabilities: ['map', 'plan'] },
   places,
   labels,
-  operators: operators.map((operator) => ({ ...operator, name: operator.id, zh: operator.id, zhHant: operator.id })),
+  operators: operators.map((operator) => ({ ...operator, ...called(operator.id) })),
   lines,
   patterns,
 });

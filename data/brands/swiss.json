@@ -1,7 +1,9 @@
 {
-  "name": "SWISS",
-  "zh": "瑞士国际航空",
-  "zhHant": "瑞士國際航空",
+  "names": {
+    "en": "SWISS",
+    "zh-Hans": "瑞士国际航空",
+    "zh-Hant": "瑞士國際航空"
+  },
   "owner": "lufthansa-group",
   "category": "lifestyle",
   "type": "airline",

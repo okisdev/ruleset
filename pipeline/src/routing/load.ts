@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import type { Listing } from '../directory/brands.ts';
 import { isRegion, regionName } from '../directory/territories.ts';
 import { type Checks, isId, isText } from '../directory/validation.ts';
+import { titleOf } from '../languages.ts';
 import { networkRule } from '../networks/ranges.ts';
 import {
   type Block,
@@ -232,7 +233,7 @@ export function loadRouting(directory: string, brands: Listing[], networks: Map<
   }
   lists.push(...legacyLists.values());
   const unclassified = unclaimedNames(lists, domainOwner);
-  const brandNames = new Map(brands.map(({ id, name }) => [id, name]));
+  const brandNames = new Map(brands.map((brand) => [brand.id, titleOf(brand, 'en')]));
   for (const list of lists) {
     if (!list.blocks.length && list.kind !== 'legacy') fail(`${list.path}: no rules`);
     const owned = list.blocks.filter((block) => block.owner);
@@ -247,6 +248,9 @@ export function loadRouting(directory: string, brands: Listing[], networks: Map<
   }
   const protectedText = readFileSync(join(directory, 'protected.json'), 'utf8');
   checkProtected(JSON.parse(protectedText), lists, checks);
-  const declared = [...subcategories].map(([id, { title: name, zh }]) => ({ id, name, ...(zh ? { zh } : {}) }));
+  const declared = [...subcategories].map(([id, { title: name, zh }]) => ({
+    id,
+    names: { en: name, ...(zh ? { 'zh-Hans': zh } : {}) },
+  }));
   return { lists, subcategories: declared, placements, protectedText, unclassified };
 }

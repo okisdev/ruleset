@@ -1,7 +1,9 @@
 {
-  "name": "JEN by Shangri-La",
-  "zh": "今旅酒店",
-  "zhHant": "今旅酒店",
+  "names": {
+    "en": "JEN by Shangri-La",
+    "zh-Hans": "今旅酒店",
+    "zh-Hant": "今旅酒店"
+  },
   "owner": "shangri-la",
   "category": "lifestyle",
   "type": "lodging",

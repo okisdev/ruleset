@@ -1,7 +1,9 @@
 {
-  "name": "Blue Moon",
-  "zh": "蓝月亮",
-  "zhHant": "藍月亮",
+  "names": {
+    "en": "Blue Moon",
+    "zh-Hans": "蓝月亮",
+    "zh-Hant": "藍月亮"
+  },
   "category": "shopping",
   "type": "household",
   "about": "洗衣液",

@@ -1,7 +1,9 @@
 {
-  "name": "The Executive Centre",
-  "zh": "德事商务中心",
-  "zhHant": "德事商務中心",
+  "names": {
+    "en": "The Executive Centre",
+    "zh-Hans": "德事商务中心",
+    "zh-Hant": "德事商務中心"
+  },
   "category": "lifestyle",
   "type": "rental",
   "about": "共享办公",

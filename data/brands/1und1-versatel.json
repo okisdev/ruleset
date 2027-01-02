@@ -1,7 +1,7 @@
 {
-  "name": "1&1 Versatel",
-  "zh": "1&1 Versatel",
-  "zhHant": "1&1 Versatel",
+  "names": {
+    "en": "1&1 Versatel"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

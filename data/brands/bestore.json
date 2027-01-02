@@ -1,7 +1,9 @@
 {
-  "name": "Bestore",
-  "zh": "良品铺子",
-  "zhHant": "良品鋪子",
+  "names": {
+    "en": "Bestore",
+    "zh-Hans": "良品铺子",
+    "zh-Hant": "良品鋪子"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "零食",

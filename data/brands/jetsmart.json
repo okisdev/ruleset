@@ -1,7 +1,7 @@
 {
-  "name": "JetSmart",
-  "zh": "JetSmart",
-  "zhHant": "JetSmart",
+  "names": {
+    "en": "JetSmart"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "智利的航空公司",

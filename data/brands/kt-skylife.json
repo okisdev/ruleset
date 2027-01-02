@@ -1,7 +1,7 @@
 {
-  "name": "KT Skylife",
-  "zh": "KT Skylife",
-  "zhHant": "KT Skylife",
+  "names": {
+    "en": "KT Skylife"
+  },
   "owner": "kt",
   "category": "lifestyle",
   "type": "telecom",

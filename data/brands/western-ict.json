@@ -1,7 +1,7 @@
 {
-  "name": "Western ICT Solutions",
-  "zh": "Western ICT Solutions",
-  "zhHant": "Western ICT Solutions",
+  "names": {
+    "en": "Western ICT Solutions"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿富汗的宽带",

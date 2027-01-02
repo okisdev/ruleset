@@ -1,7 +1,7 @@
 {
-  "name": "Digicel Pacific",
-  "zh": "Digicel Pacific",
-  "zhHant": "Digicel Pacific",
+  "names": {
+    "en": "Digicel Pacific"
+  },
   "owner": "telstra-group",
   "category": "lifestyle",
   "type": "telecom",

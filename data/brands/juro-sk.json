@@ -1,7 +1,7 @@
 {
-  "name": "Juro",
-  "zh": "Juro",
-  "zhHant": "Juro",
+  "names": {
+    "en": "Juro"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Myanmar Country",
-  "zh": "Myanmar Country",
-  "zhHant": "Myanmar Country",
+  "names": {
+    "en": "Myanmar Country"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "缅甸的宽带",

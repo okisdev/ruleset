@@ -1,7 +1,9 @@
 {
-  "name": "Hitachi",
-  "zh": "日立",
-  "zhHant": "日立",
+  "names": {
+    "en": "Hitachi",
+    "zh-Hans": "日立",
+    "zh-Hant": "日立"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家电与电梯",

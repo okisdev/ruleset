@@ -1,7 +1,9 @@
 {
-  "name": "Pricerite",
-  "zh": "实惠",
-  "zhHant": "實惠",
+  "names": {
+    "en": "Pricerite",
+    "zh-Hans": "实惠",
+    "zh-Hant": "實惠"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "香港的家居",

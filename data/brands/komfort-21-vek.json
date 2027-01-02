@@ -1,7 +1,7 @@
 {
-  "name": "Komfort 21 Vek",
-  "zh": "Komfort 21 Vek",
-  "zhHant": "Komfort 21 Vek",
+  "names": {
+    "en": "Komfort 21 Vek"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Bojangles",
-  "zh": "Bojangles",
-  "zhHant": "Bojangles",
+  "names": {
+    "en": "Bojangles"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的炸鸡",

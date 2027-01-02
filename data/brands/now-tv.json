@@ -1,7 +1,7 @@
 {
-  "name": "Now TV",
-  "zh": "Now TV",
-  "zhHant": "Now TV",
+  "names": {
+    "en": "Now TV"
+  },
   "owner": "pccw",
   "category": "video",
   "type": "streaming",

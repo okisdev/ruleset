@@ -1,7 +1,7 @@
 {
-  "name": "ODEON",
-  "zh": "ODEON",
-  "zhHant": "ODEON",
+  "names": {
+    "en": "ODEON"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "英国的影院",

@@ -1,7 +1,7 @@
 {
-  "name": "Xoom",
-  "zh": "Xoom",
-  "zhHant": "Xoom",
+  "names": {
+    "en": "Xoom"
+  },
   "owner": "paypal-holdings",
   "category": "finance",
   "type": "payment",

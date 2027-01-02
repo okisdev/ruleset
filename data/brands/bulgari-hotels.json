@@ -1,7 +1,9 @@
 {
-  "name": "Bulgari Hotels",
-  "zh": "宝格丽酒店",
-  "zhHant": "寶格麗酒店",
+  "names": {
+    "en": "Bulgari Hotels",
+    "zh-Hans": "宝格丽酒店",
+    "zh-Hant": "寶格麗酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

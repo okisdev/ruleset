@@ -1,7 +1,7 @@
 {
-  "name": "Ultra Mobile",
-  "zh": "Ultra Mobile",
-  "zhHant": "Ultra Mobile",
+  "names": {
+    "en": "Ultra Mobile"
+  },
   "owner": "t-mobile",
   "category": "lifestyle",
   "type": "telecom",

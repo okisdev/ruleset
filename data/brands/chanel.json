@@ -1,7 +1,9 @@
 {
-  "name": "Chanel",
-  "zh": "香奈儿",
-  "zhHant": "香奈兒",
+  "names": {
+    "en": "Chanel",
+    "zh-Hans": "香奈儿",
+    "zh-Hant": "香奈兒"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

@@ -1,7 +1,9 @@
 {
-  "name": "SriLankan Airlines",
-  "zh": "斯里兰卡航空",
-  "zhHant": "斯里蘭卡航空",
+  "names": {
+    "en": "SriLankan Airlines",
+    "zh-Hans": "斯里兰卡航空",
+    "zh-Hant": "斯里蘭卡航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

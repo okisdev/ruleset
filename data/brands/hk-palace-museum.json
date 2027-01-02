@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Palace Museum",
-  "zh": "香港故宫文化博物馆",
-  "zhHant": "香港故宮文化博物館",
+  "names": {
+    "en": "Hong Kong Palace Museum",
+    "zh-Hans": "香港故宫文化博物馆",
+    "zh-Hant": "香港故宮文化博物館"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "香港的博物馆",

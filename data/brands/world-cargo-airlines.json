@@ -1,7 +1,7 @@
 {
-  "name": "World Cargo Airlines",
-  "zh": "World Cargo Airlines",
-  "zhHant": "World Cargo Airlines",
+  "names": {
+    "en": "World Cargo Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "马来西亚的货运航空公司",

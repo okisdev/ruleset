@@ -211,7 +211,7 @@ test('a file that failed is asked for again with the index that led to it', asyn
   await assert.rejects(open('broken'));
   assert.deepEqual(asked(), ['index', 'broken/places', 'broken/operators']);
   asked = serveNetworks({ ...files, 'broken/places': [place('central', 0)] });
-  assert.equal((await open('broken')).place('central')?.name, 'central Station');
+  assert.equal((await open('broken')).place('central')?.names.en, 'central Station');
   assert.deepEqual(asked(), ['index', 'broken/places', 'broken/operators']);
 });
 

@@ -1,7 +1,7 @@
 {
-  "name": "Stack Overflow",
-  "zh": "Stack Overflow",
-  "zhHant": "Stack Overflow",
+  "names": {
+    "en": "Stack Overflow"
+  },
   "category": "developer",
   "type": "social",
   "about": "编程问答",

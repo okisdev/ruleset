@@ -1,7 +1,7 @@
 {
-  "name": "DOTT Telecom",
-  "zh": "DOTT Telecom",
-  "zhHant": "DOTT Telecom",
+  "names": {
+    "en": "DOTT Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱沙尼亚的虚拟运营商",

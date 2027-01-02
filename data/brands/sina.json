@@ -1,7 +1,9 @@
 {
-  "name": "Sina",
-  "zh": "新浪",
-  "zhHant": "新浪",
+  "names": {
+    "en": "Sina",
+    "zh-Hans": "新浪",
+    "zh-Hant": "新浪"
+  },
   "category": "news",
   "type": "news",
   "about": "新闻",

@@ -1,3 +1,3 @@
 {
-  "the-valley": {"name":"The Valley","zh":"瓦利","zhHant":"瓦利","position":[-63.0517,18.2208],"timezone":"America/Anguilla","wikidata":"Q30994"}
+  "the-valley": {"names":{"en":"The Valley","zh-Hans":"瓦利","zh-Hant":"瓦利"},"position":[-63.0517,18.2208],"timezone":"America/Anguilla","wikidata":"Q30994"}
 }

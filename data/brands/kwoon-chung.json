@@ -1,7 +1,9 @@
 {
-  "name": "Kwoon Chung Bus",
-  "zh": "冠忠巴士",
-  "zhHant": "冠忠巴士",
+  "names": {
+    "en": "Kwoon Chung Bus",
+    "zh-Hans": "冠忠巴士",
+    "zh-Hant": "冠忠巴士"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "香港的巴士",

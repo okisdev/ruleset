@@ -1,7 +1,7 @@
 {
-  "name": "Fala Mangueira",
-  "zh": "Fala Mangueira",
-  "zhHant": "Fala Mangueira",
+  "names": {
+    "en": "Fala Mangueira"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

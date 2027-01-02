@@ -1,7 +1,9 @@
 {
-  "name": "Byredo",
-  "zh": "柏芮朵",
-  "zhHant": "柏芮朵",
+  "names": {
+    "en": "Byredo",
+    "zh-Hans": "柏芮朵",
+    "zh-Hant": "柏芮朵"
+  },
   "category": "shopping",
   "type": "household",
   "about": "香氛",

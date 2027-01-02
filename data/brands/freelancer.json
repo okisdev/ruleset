@@ -1,7 +1,7 @@
 {
-  "name": "Freelancer",
-  "zh": "Freelancer",
-  "zhHant": "Freelancer",
+  "names": {
+    "en": "Freelancer"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "自由职业",

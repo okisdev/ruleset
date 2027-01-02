@@ -1,7 +1,7 @@
 {
-  "name": "Empire Airlines",
-  "zh": "Empire Airlines",
-  "zhHant": "Empire Airlines",
+  "names": {
+    "en": "Empire Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

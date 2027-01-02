@@ -1,7 +1,9 @@
 {
-  "name": "Marriott Vacation Club",
-  "zh": "万豪度假会",
-  "zhHant": "萬豪度假會",
+  "names": {
+    "en": "Marriott Vacation Club",
+    "zh-Hans": "万豪度假会",
+    "zh-Hant": "萬豪度假會"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

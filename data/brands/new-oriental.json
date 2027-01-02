@@ -1,7 +1,9 @@
 {
-  "name": "New Oriental",
-  "zh": "新东方",
-  "zhHant": "新東方",
+  "names": {
+    "en": "New Oriental",
+    "zh-Hans": "新东方",
+    "zh-Hant": "新東方"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "培训",

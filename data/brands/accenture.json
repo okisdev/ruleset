@@ -1,7 +1,9 @@
 {
-  "name": "Accenture",
-  "zh": "埃森哲",
-  "zhHant": "埃森哲",
+  "names": {
+    "en": "Accenture",
+    "zh-Hans": "埃森哲",
+    "zh-Hant": "埃森哲"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "咨询",

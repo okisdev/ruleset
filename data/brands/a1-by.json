@@ -1,7 +1,9 @@
 {
-  "name": "A1 Belarus",
-  "zh": "A1 白俄罗斯",
-  "zhHant": "A1 白俄羅斯",
+  "names": {
+    "en": "A1 Belarus",
+    "zh-Hans": "A1 白俄罗斯",
+    "zh-Hant": "A1 白俄羅斯"
+  },
   "owner": "a1-group",
   "category": "lifestyle",
   "type": "telecom",

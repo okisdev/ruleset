@@ -1,7 +1,7 @@
 {
-  "name": "PR-TELECOM",
-  "zh": "PR-TELECOM",
-  "zhHant": "PR-TELECOM",
+  "names": {
+    "en": "PR-TELECOM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "匈牙利的宽带",

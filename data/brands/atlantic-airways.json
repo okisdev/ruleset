@@ -1,7 +1,9 @@
 {
-  "name": "Atlantic Airways",
-  "zh": "大西洋航空",
-  "zhHant": "大西洋航空",
+  "names": {
+    "en": "Atlantic Airways",
+    "zh-Hans": "大西洋航空",
+    "zh-Hant": "大西洋航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "法罗群岛的航空公司",

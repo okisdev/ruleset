@@ -1,7 +1,7 @@
 {
-  "name": "Firehouse Subs",
-  "zh": "Firehouse Subs",
-  "zhHant": "Firehouse Subs",
+  "names": {
+    "en": "Firehouse Subs"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的三明治",

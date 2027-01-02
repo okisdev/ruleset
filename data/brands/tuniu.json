@@ -1,7 +1,9 @@
 {
-  "name": "Tuniu",
-  "zh": "途牛",
-  "zhHant": "途牛",
+  "names": {
+    "en": "Tuniu",
+    "zh-Hans": "途牛",
+    "zh-Hant": "途牛"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "旅行平台",

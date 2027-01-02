@@ -39,7 +39,7 @@ const lta: Reader = ({ alerts, crowding, lifts }, now, placeOf) => {
     const { Message, AffectedSegments } = record(record(alerts).value);
     const lines = [...new Set(listOf(AffectedSegments).flatMap(({ Line }) => signsOf(field(Line))))];
     for (const { Content } of listOf(Message))
-      notices.push({ kind: 'service', ...(lines.length ? { lines } : {}), text: { name: field(Content) } });
+      notices.push({ kind: 'service', ...(lines.length ? { lines } : {}), text: { en: field(Content) } });
   }
   if (crowding) {
     const busiest = new Map<string, LiveNotice & { kind: 'crowd' }>();
@@ -57,7 +57,7 @@ const lta: Reader = ({ alerts, crowding, lifts }, now, placeOf) => {
   if (lifts)
     for (const { StationCode, LiftDesc } of listOf(record(lifts).value)) {
       const place = placeOf(field(StationCode));
-      if (place) notices.push({ kind: 'lift', place, text: { name: field(LiftDesc) } });
+      if (place) notices.push({ kind: 'lift', place, text: { en: field(LiftDesc) } });
     }
   if (!alerts && !crowding && !lifts) throw new Error('The observations are empty');
   return notices;

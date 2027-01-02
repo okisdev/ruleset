@@ -1,7 +1,7 @@
 {
-  "name": "Fibia",
-  "zh": "Fibia",
-  "zhHant": "Fibia",
+  "names": {
+    "en": "Fibia"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Minatomirai Line",
-  "zh": "港未来线",
-  "zhHant": "港未來線",
+  "names": {
+    "en": "Minatomirai Line",
+    "zh-Hans": "港未来线",
+    "zh-Hant": "港未來線"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

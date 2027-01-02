@@ -1,7 +1,9 @@
 {
-  "name": "Netfone Hungary",
-  "zh": "Netfone 匈牙利",
-  "zhHant": "Netfone 匈牙利",
+  "names": {
+    "en": "Netfone Hungary",
+    "zh-Hans": "Netfone 匈牙利",
+    "zh-Hant": "Netfone 匈牙利"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "匈牙利的虚拟运营商",

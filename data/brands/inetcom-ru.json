@@ -1,7 +1,9 @@
 {
-  "name": "Inetcom Russia",
-  "zh": "Inetcom 俄罗斯",
-  "zhHant": "Inetcom 俄羅斯",
+  "names": {
+    "en": "Inetcom Russia",
+    "zh-Hans": "Inetcom 俄罗斯",
+    "zh-Hant": "Inetcom 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

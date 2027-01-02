@@ -1,7 +1,9 @@
 {
-  "name": "IKEA",
-  "zh": "宜家",
-  "zhHant": "宜家",
+  "names": {
+    "en": "IKEA",
+    "zh-Hans": "宜家",
+    "zh-Hant": "宜家"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家具和家居用品",

@@ -1,7 +1,9 @@
 {
-  "name": "MTN Rwanda",
-  "zh": "MTN 卢旺达",
-  "zhHant": "MTN 盧旺達",
+  "names": {
+    "en": "MTN Rwanda",
+    "zh-Hans": "MTN 卢旺达",
+    "zh-Hant": "MTN 盧旺達"
+  },
   "owner": "mtn-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Alaska Power & Telephone",
-  "zh": "Alaska Power & Telephone",
-  "zhHant": "Alaska Power & Telephone",
+  "names": {
+    "en": "Alaska Power & Telephone"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

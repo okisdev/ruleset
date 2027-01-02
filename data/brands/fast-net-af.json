@@ -1,7 +1,7 @@
 {
-  "name": "Fast Net Telecom",
-  "zh": "Fast Net Telecom",
-  "zhHant": "Fast Net Telecom",
+  "names": {
+    "en": "Fast Net Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿富汗的宽带",

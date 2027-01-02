@@ -1,4 +1,4 @@
 {
-  "03bke4038": {"name":"San Fernando General Hospital","zh":"圣费尔南多总医院","zhHant":"聖費爾南多總醫院","place":"San Fernando","position":[-61.4671,10.2807],"domains":["swrha.co.tt"],"url":"https://www.swrha.co.tt","links":2},
-  "03cjy1t09": {"name":"Port of Spain General Hospital","aliases":["The Colonial Hospital"],"place":"Port of Spain","position":[-61.5087,10.6619],"domains":["health.gov.tt"],"url":"https://www.health.gov.tt/moh-healthfacilities/facility.aspx?id=19","established":1855,"links":2}
+  "03bke4038": {"names":{"en":"San Fernando General Hospital","zh-Hans":"圣费尔南多总医院","zh-Hant":"聖費爾南多總醫院"},"place":"San Fernando","position":[-61.4671,10.2807],"domains":["swrha.co.tt"],"url":"https://www.swrha.co.tt","links":2},
+  "03cjy1t09": {"names":{"en":"Port of Spain General Hospital"},"aliases":["The Colonial Hospital"],"place":"Port of Spain","position":[-61.5087,10.6619],"domains":["health.gov.tt"],"url":"https://www.health.gov.tt/moh-healthfacilities/facility.aspx?id=19","established":1855,"links":2}
 }

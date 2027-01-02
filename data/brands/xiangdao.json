@@ -1,7 +1,9 @@
 {
-  "name": "Xiangdao",
-  "zh": "享道出行",
-  "zhHant": "享道出行",
+  "names": {
+    "en": "Xiangdao",
+    "zh-Hans": "享道出行",
+    "zh-Hant": "享道出行"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "网约车",

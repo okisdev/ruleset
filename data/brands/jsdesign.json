@@ -1,7 +1,9 @@
 {
-  "name": "JsDesign",
-  "zh": "即时设计",
-  "zhHant": "即時設計",
+  "names": {
+    "en": "JsDesign",
+    "zh-Hans": "即时设计",
+    "zh-Hant": "即時設計"
+  },
   "category": "productivity",
   "type": "software",
   "about": "设计",

@@ -1,7 +1,7 @@
 {
-  "name": "Breeze Airways",
-  "zh": "Breeze Airways",
-  "zhHant": "Breeze Airways",
+  "names": {
+    "en": "Breeze Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Government of the Hong Kong SAR",
-  "zh": "香港特别行政区政府",
-  "zhHant": "香港特別行政區政府",
+  "names": {
+    "en": "Government of the Hong Kong SAR",
+    "zh-Hans": "香港特别行政区政府",
+    "zh-Hant": "香港特別行政區政府"
+  },
   "owner": "hk-government-group",
   "category": "lifestyle",
   "type": "government",

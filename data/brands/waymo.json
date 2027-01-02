@@ -1,7 +1,7 @@
 {
-  "name": "Waymo",
-  "zh": "Waymo",
-  "zhHant": "Waymo",
+  "names": {
+    "en": "Waymo"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "美国的无人驾驶出租车",

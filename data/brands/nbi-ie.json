@@ -1,7 +1,9 @@
 {
-  "name": "National Broadband Ireland",
-  "zh": "National Broadband 爱尔兰",
-  "zhHant": "National Broadband 愛爾蘭",
+  "names": {
+    "en": "National Broadband Ireland",
+    "zh-Hans": "National Broadband 爱尔兰",
+    "zh-Hant": "National Broadband 愛爾蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱尔兰的宽带",

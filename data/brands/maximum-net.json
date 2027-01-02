@@ -1,7 +1,7 @@
 {
-  "name": "MaximumNet",
-  "zh": "MaximumNet",
-  "zhHant": "MaximumNet",
+  "names": {
+    "en": "MaximumNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

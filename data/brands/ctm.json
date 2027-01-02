@@ -1,7 +1,9 @@
 {
-  "name": "CTM",
-  "zh": "澳门电讯",
-  "zhHant": "澳門電訊",
+  "names": {
+    "en": "CTM",
+    "zh-Hans": "澳门电讯",
+    "zh-Hant": "澳門電訊"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳门的运营商",

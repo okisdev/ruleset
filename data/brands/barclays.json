@@ -1,7 +1,9 @@
 {
-  "name": "Barclays",
-  "zh": "巴克莱银行",
-  "zhHant": "巴克萊銀行",
+  "names": {
+    "en": "Barclays",
+    "zh-Hans": "巴克莱银行",
+    "zh-Hant": "巴克萊銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

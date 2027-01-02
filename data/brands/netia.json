@@ -1,7 +1,7 @@
 {
-  "name": "Netia",
-  "zh": "Netia",
-  "zhHant": "Netia",
+  "names": {
+    "en": "Netia"
+  },
   "owner": "polsat-plus",
   "category": "lifestyle",
   "type": "telecom",

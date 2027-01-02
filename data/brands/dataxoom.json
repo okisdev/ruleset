@@ -1,7 +1,7 @@
 {
-  "name": "DataXoom",
-  "zh": "DataXoom",
-  "zhHant": "DataXoom",
+  "names": {
+    "en": "DataXoom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

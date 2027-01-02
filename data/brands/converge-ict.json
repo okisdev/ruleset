@@ -1,7 +1,7 @@
 {
-  "name": "Converge ICT",
-  "zh": "Converge ICT",
-  "zhHant": "Converge ICT",
+  "names": {
+    "en": "Converge ICT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

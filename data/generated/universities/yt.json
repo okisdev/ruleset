@@ -1,3 +1,3 @@
 {
-  "02t0k0832": {"name":"Université de Mayotte","aliases":["Centre universitaire de Mayotte","Centre universitaire de formation et de recherche de Mayotte","Centre universitaire de formation et de recherche de Mayotte - CUFR","UMAY"],"place":"Dembeni","position":[45.1844,-12.8436],"near":true,"domains":["univ-mayotte.fr"],"url":"https://www.univ-mayotte.fr","established":2011,"links":2}
+  "02t0k0832": {"names":{"en":"Université de Mayotte"},"aliases":["Centre universitaire de Mayotte","Centre universitaire de formation et de recherche de Mayotte","Centre universitaire de formation et de recherche de Mayotte - CUFR","UMAY"],"place":"Dembeni","position":[45.1844,-12.8436],"near":true,"domains":["univ-mayotte.fr"],"url":"https://www.univ-mayotte.fr","established":2011,"links":2}
 }

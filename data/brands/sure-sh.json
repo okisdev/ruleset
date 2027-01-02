@@ -1,7 +1,7 @@
 {
-  "name": "Sure Saint Helena",
-  "zh": "Sure Saint Helena",
-  "zhHant": "Sure Saint Helena",
+  "names": {
+    "en": "Sure Saint Helena"
+  },
   "owner": "beyon",
   "category": "lifestyle",
   "type": "telecom",

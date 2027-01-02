@@ -1,7 +1,9 @@
 {
-  "name": "Bear Electric",
-  "zh": "小熊电器",
-  "zhHant": "小熊電器",
+  "names": {
+    "en": "Bear Electric",
+    "zh-Hans": "小熊电器",
+    "zh-Hant": "小熊電器"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "小家电",

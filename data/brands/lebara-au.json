@@ -1,7 +1,9 @@
 {
-  "name": "Lebara Australia",
-  "zh": "Lebara 澳大利亚",
-  "zhHant": "Lebara 澳洲",
+  "names": {
+    "en": "Lebara Australia",
+    "zh-Hans": "Lebara 澳大利亚",
+    "zh-Hant": "Lebara 澳洲"
+  },
   "owner": "tpg-telecom",
   "category": "lifestyle",
   "type": "telecom",

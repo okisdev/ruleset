@@ -1,7 +1,9 @@
 {
-  "name": "Fang.com",
-  "zh": "房天下",
-  "zhHant": "房天下",
+  "names": {
+    "en": "Fang.com",
+    "zh-Hans": "房天下",
+    "zh-Hant": "房天下"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "房产平台",

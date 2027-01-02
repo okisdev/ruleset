@@ -1,7 +1,9 @@
 {
-  "name": "simyo Spain",
-  "zh": "simyo 西班牙",
-  "zhHant": "simyo 西班牙",
+  "names": {
+    "en": "simyo Spain",
+    "zh-Hans": "simyo 西班牙",
+    "zh-Hant": "simyo 西班牙"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

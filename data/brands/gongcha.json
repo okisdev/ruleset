@@ -1,7 +1,9 @@
 {
-  "name": "Gong cha",
-  "zh": "贡茶",
-  "zhHant": "貢茶",
+  "names": {
+    "en": "Gong cha",
+    "zh-Hans": "贡茶",
+    "zh-Hant": "貢茶"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "台式奶茶",

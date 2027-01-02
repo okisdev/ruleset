@@ -1,7 +1,7 @@
 {
-  "name": "Skillshare",
-  "zh": "Skillshare",
-  "zhHant": "Skillshare",
+  "names": {
+    "en": "Skillshare"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "在线课程",

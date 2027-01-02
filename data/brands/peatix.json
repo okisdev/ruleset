@@ -1,7 +1,7 @@
 {
-  "name": "Peatix",
-  "zh": "Peatix",
-  "zhHant": "Peatix",
+  "names": {
+    "en": "Peatix"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "活动报名",

@@ -1,7 +1,7 @@
 {
-  "name": "Wingstop",
-  "zh": "Wingstop",
-  "zhHant": "Wingstop",
+  "names": {
+    "en": "Wingstop"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的炸鸡翅",

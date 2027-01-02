@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Airport",
-  "zh": "上海机场",
-  "zhHant": "上海機場",
+  "names": {
+    "en": "Shanghai Airport",
+    "zh-Hans": "上海机场",
+    "zh-Hant": "上海機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "浦东与虹桥机场",

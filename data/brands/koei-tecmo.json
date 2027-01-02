@@ -1,7 +1,9 @@
 {
-  "name": "Koei Tecmo",
-  "zh": "光荣特库摩",
-  "zhHant": "光榮特庫摩",
+  "names": {
+    "en": "Koei Tecmo",
+    "zh-Hans": "光荣特库摩",
+    "zh-Hant": "光榮特庫摩"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "游戏",

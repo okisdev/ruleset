@@ -1,7 +1,9 @@
 {
-  "name": "Orange Spain",
-  "zh": "Orange 西班牙",
-  "zhHant": "Orange 西班牙",
+  "names": {
+    "en": "Orange Spain",
+    "zh-Hans": "Orange 西班牙",
+    "zh-Hant": "Orange 西班牙"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

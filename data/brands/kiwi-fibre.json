@@ -1,7 +1,7 @@
 {
-  "name": "Kiwi Fibre",
-  "zh": "Kiwi Fibre",
-  "zhHant": "Kiwi Fibre",
+  "names": {
+    "en": "Kiwi Fibre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "法国的宽带",

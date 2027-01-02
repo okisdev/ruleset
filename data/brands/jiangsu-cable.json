@@ -1,7 +1,9 @@
 {
-  "name": "Jiangsu Cable",
-  "zh": "江苏有线",
-  "zhHant": "江蘇有線",
+  "names": {
+    "en": "Jiangsu Cable",
+    "zh-Hans": "江苏有线",
+    "zh-Hant": "江蘇有線"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的宽带",

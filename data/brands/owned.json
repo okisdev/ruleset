@@ -1,7 +1,9 @@
 {
-  "name": "Owned services",
-  "zh": "自有服务",
-  "zhHant": "自有服務",
+  "names": {
+    "en": "Owned services",
+    "zh-Hans": "自有服务",
+    "zh-Hant": "自有服務"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

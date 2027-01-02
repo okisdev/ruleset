@@ -1,7 +1,9 @@
 {
-  "name": "Airstar Bank",
-  "zh": "天星银行",
-  "zhHant": "天星銀行",
+  "names": {
+    "en": "Airstar Bank",
+    "zh-Hans": "天星银行",
+    "zh-Hant": "天星銀行"
+  },
   "category": "finance",
   "type": "bank",
   "aliases": [

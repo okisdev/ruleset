@@ -1,7 +1,7 @@
 {
-  "name": "KKBOX",
-  "zh": "KKBOX",
-  "zhHant": "KKBOX",
+  "names": {
+    "en": "KKBOX"
+  },
   "category": "music",
   "type": "streaming",
   "about": "音乐会员",

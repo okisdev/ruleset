@@ -1,7 +1,7 @@
 {
-  "name": "Curb",
-  "zh": "Curb",
-  "zhHant": "Curb",
+  "names": {
+    "en": "Curb"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "美国的出租车",

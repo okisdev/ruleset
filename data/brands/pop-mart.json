@@ -1,7 +1,9 @@
 {
-  "name": "POP MART",
-  "zh": "泡泡玛特",
-  "zhHant": "泡泡瑪特",
+  "names": {
+    "en": "POP MART",
+    "zh-Hans": "泡泡玛特",
+    "zh-Hant": "泡泡瑪特"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "潮流玩具",

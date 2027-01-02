@@ -1,7 +1,9 @@
 {
-  "name": "NetEase Yanxuan",
-  "zh": "网易严选",
-  "zhHant": "網易嚴選",
+  "names": {
+    "en": "NetEase Yanxuan",
+    "zh-Hans": "网易严选",
+    "zh-Hant": "網易嚴選"
+  },
   "owner": "netease",
   "category": "shopping",
   "type": "household",

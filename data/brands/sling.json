@@ -1,7 +1,7 @@
 {
-  "name": "Sling TV",
-  "zh": "Sling TV",
-  "zhHant": "Sling TV",
+  "names": {
+    "en": "Sling TV"
+  },
   "category": "video",
   "type": "streaming",
   "about": "网络电视",

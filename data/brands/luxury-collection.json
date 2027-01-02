@@ -1,7 +1,9 @@
 {
-  "name": "The Luxury Collection",
-  "zh": "豪华精选酒店",
-  "zhHant": "豪華精選酒店",
+  "names": {
+    "en": "The Luxury Collection",
+    "zh-Hans": "豪华精选酒店",
+    "zh-Hant": "豪華精選酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

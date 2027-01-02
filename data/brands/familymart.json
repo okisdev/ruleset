@@ -1,7 +1,9 @@
 {
-  "name": "FamilyMart",
-  "zh": "全家",
-  "zhHant": "全家",
+  "names": {
+    "en": "FamilyMart",
+    "zh-Hans": "全家",
+    "zh-Hant": "全家"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "日系连锁便利店",

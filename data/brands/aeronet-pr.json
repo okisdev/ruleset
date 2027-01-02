@@ -1,7 +1,7 @@
 {
-  "name": "Aeronet",
-  "zh": "Aeronet",
-  "zhHant": "Aeronet",
+  "names": {
+    "en": "Aeronet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波多黎各的宽带",

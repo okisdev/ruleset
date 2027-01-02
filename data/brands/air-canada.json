@@ -1,7 +1,9 @@
 {
-  "name": "Air Canada",
-  "zh": "加拿大航空",
-  "zhHant": "加拿大航空",
+  "names": {
+    "en": "Air Canada",
+    "zh-Hans": "加拿大航空",
+    "zh-Hant": "加拿大航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

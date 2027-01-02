@@ -1,7 +1,9 @@
 {
-  "name": "115",
-  "zh": "115 网盘",
-  "zhHant": "115 網盤",
+  "names": {
+    "en": "115",
+    "zh-Hans": "115 网盘",
+    "zh-Hant": "115 網盤"
+  },
   "category": "storage",
   "type": "software",
   "about": "网盘",

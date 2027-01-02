@@ -1,7 +1,7 @@
 {
-  "name": "Wix",
-  "zh": "Wix",
-  "zhHant": "Wix",
+  "names": {
+    "en": "Wix"
+  },
   "category": "productivity",
   "type": "software",
   "about": "建站",

@@ -1,5 +1,5 @@
 {
-  "037w1y594": {"name":"International Hospital of Bahrain","local":"مستشفى البحرين الدولي","aliases":["IHB"],"place":"Manama","position":[50.5264,26.2192],"domains":["ihb.net"],"url":"https://www.ihb.net/","established":1978,"links":5},
-  "04461gd92": {"name":"Salmaniya Medical Complex","local":"مجمع السلمانية الطبي","aliases":["SMC"],"place":"Manama","position":[50.5722,26.2166],"domains":["moh.gov.bh"],"url":"https://www.moh.gov.bh/en/HealthEstablishment/SMC.aspx","established":1979,"links":3},
-  "0538fxe03": {"name":"King Hamad University Hospital","local":"مستشفى الملك حمد الجامعي","aliases":["KHUH"],"place":"Al Muharraq","position":[50.6119,26.2572],"near":true,"domains":["khuh.org.bh"],"url":"https://www.khuh.org.bh/","established":2010,"links":0}
+  "037w1y594": {"names":{"en":"International Hospital of Bahrain","ar":"مستشفى البحرين الدولي"},"aliases":["IHB"],"place":"Manama","position":[50.5264,26.2192],"domains":["ihb.net"],"url":"https://www.ihb.net/","established":1978,"links":5},
+  "04461gd92": {"names":{"en":"Salmaniya Medical Complex","ar":"مجمع السلمانية الطبي"},"aliases":["SMC"],"place":"Manama","position":[50.5722,26.2166],"domains":["moh.gov.bh"],"url":"https://www.moh.gov.bh/en/HealthEstablishment/SMC.aspx","established":1979,"links":3},
+  "0538fxe03": {"names":{"en":"King Hamad University Hospital","ar":"مستشفى الملك حمد الجامعي"},"aliases":["KHUH"],"place":"Al Muharraq","position":[50.6119,26.2572],"near":true,"domains":["khuh.org.bh"],"url":"https://www.khuh.org.bh/","established":2010,"links":0}
 }

@@ -1,6 +1,6 @@
 {
-  "01yjqh416": {"name":"Angkor Hospital for Children","aliases":["AHC"],"place":"Siem Reap","position":[103.8562,13.3581],"domains":["angkorhospital.org"],"url":"https://angkorhospital.org","established":1999,"links":3},
-  "03aceaw85": {"name":"Sihanouk Hospital Center of HOPE","place":"Phnom Penh","position":[104.916,11.5625],"near":true,"domains":["sihosp.org"],"url":"https://www.sihosp.org/","established":1996,"links":0},
-  "03gddmx06": {"name":"Calmette Hospital","zh":"甘密医院","zhHant":"甘密醫院","aliases":["l'hôpital Calmette"],"place":"Phnom Penh","position":[104.9158,11.5813],"domains":["camnet.com.kh"],"url":"https://www.camnet.com.kh/","established":1950,"links":5},
-  "05y6jm508": {"name":"Techo Santepheap National Hospital","local":"មន្ទីរពេទ្យជាតិ តេជោសន្តិភាព","place":"Phnom Penh","position":[104.916,11.5625],"near":true,"domains":["tsnh.gov.kh"],"url":"https://tsnh.gov.kh","established":2023,"links":0}
+  "01yjqh416": {"names":{"en":"Angkor Hospital for Children"},"aliases":["AHC"],"place":"Siem Reap","position":[103.8562,13.3581],"domains":["angkorhospital.org"],"url":"https://angkorhospital.org","established":1999,"links":3},
+  "03aceaw85": {"names":{"en":"Sihanouk Hospital Center of HOPE"},"place":"Phnom Penh","position":[104.916,11.5625],"near":true,"domains":["sihosp.org"],"url":"https://www.sihosp.org/","established":1996,"links":0},
+  "03gddmx06": {"names":{"en":"Calmette Hospital","zh-Hans":"甘密医院","zh-Hant":"甘密醫院"},"aliases":["l'hôpital Calmette"],"place":"Phnom Penh","position":[104.9158,11.5813],"domains":["camnet.com.kh"],"url":"https://www.camnet.com.kh/","established":1950,"links":5},
+  "05y6jm508": {"names":{"en":"Techo Santepheap National Hospital","km":"មន្ទីរពេទ្យជាតិ តេជោសន្តិភាព"},"place":"Phnom Penh","position":[104.916,11.5625],"near":true,"domains":["tsnh.gov.kh"],"url":"https://tsnh.gov.kh","established":2023,"links":0}
 }

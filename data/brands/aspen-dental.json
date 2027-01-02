@@ -1,7 +1,7 @@
 {
-  "name": "Aspen Dental",
-  "zh": "Aspen Dental",
-  "zhHant": "Aspen Dental",
+  "names": {
+    "en": "Aspen Dental"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的牙科连锁",

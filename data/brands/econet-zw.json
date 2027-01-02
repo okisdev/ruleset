@@ -1,7 +1,9 @@
 {
-  "name": "Econet Wireless Zimbabwe",
-  "zh": "Econet Wireless 津巴布韦",
-  "zhHant": "Econet Wireless 津巴布韋",
+  "names": {
+    "en": "Econet Wireless Zimbabwe",
+    "zh-Hans": "Econet Wireless 津巴布韦",
+    "zh-Hant": "Econet Wireless 津巴布韋"
+  },
   "owner": "econet-group",
   "category": "lifestyle",
   "type": "telecom",

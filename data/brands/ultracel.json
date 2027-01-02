@@ -1,7 +1,7 @@
 {
-  "name": "Ultracel",
-  "zh": "Ultracel",
-  "zhHant": "Ultracel",
+  "names": {
+    "en": "Ultracel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Gemini",
-  "zh": "Gemini",
-  "zhHant": "Gemini",
+  "names": {
+    "en": "Gemini"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "美国的交易所",

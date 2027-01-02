@@ -1,7 +1,7 @@
 {
-  "name": "Boutique Air",
-  "zh": "Boutique Air",
-  "zhHant": "Boutique Air",
+  "names": {
+    "en": "Boutique Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

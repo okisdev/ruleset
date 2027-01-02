@@ -1,7 +1,9 @@
 {
-  "name": "Weidian",
-  "zh": "微店",
-  "zhHant": "微店",
+  "names": {
+    "en": "Weidian",
+    "zh-Hans": "微店",
+    "zh-Hant": "微店"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "社交电商",

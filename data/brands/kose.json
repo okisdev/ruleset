@@ -1,7 +1,9 @@
 {
-  "name": "KOSÉ",
-  "zh": "高丝",
-  "zhHant": "高絲",
+  "names": {
+    "en": "KOSÉ",
+    "zh-Hans": "高丝",
+    "zh-Hant": "高絲"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "美妆",

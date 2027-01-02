@@ -1,7 +1,7 @@
 {
-  "name": "Can-Com",
-  "zh": "Can-Com",
-  "zhHant": "Can-Com",
+  "names": {
+    "en": "Can-Com"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

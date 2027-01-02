@@ -1,7 +1,9 @@
 {
-  "name": "Hupu",
-  "zh": "虎扑",
-  "zhHant": "虎撲",
+  "names": {
+    "en": "Hupu",
+    "zh-Hans": "虎扑",
+    "zh-Hant": "虎撲"
+  },
   "category": "social",
   "type": "social",
   "about": "体育社区",

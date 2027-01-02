@@ -1,7 +1,9 @@
 {
-  "name": "Novoair",
-  "zh": "诺沃航空",
-  "zhHant": "諾沃航空",
+  "names": {
+    "en": "Novoair",
+    "zh-Hans": "诺沃航空",
+    "zh-Hant": "諾沃航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "孟加拉国的航空公司",

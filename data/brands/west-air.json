@@ -1,7 +1,9 @@
 {
-  "name": "West Air",
-  "zh": "西部航空",
-  "zhHant": "西部航空",
+  "names": {
+    "en": "West Air",
+    "zh-Hans": "西部航空",
+    "zh-Hant": "西部航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

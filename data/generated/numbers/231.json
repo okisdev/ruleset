@@ -1,11 +1,11 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Liberia Telecom"},
-    {"name":"West Africa Telecom"},
-    {"name":"Connect"},
-    {"name":"Lonestar Cell"},
-    {"name":"Orange"}
+    {"names":{"en":"Liberia Telecom"}},
+    {"names":{"en":"West Africa Telecom"}},
+    {"names":{"en":"Connect"}},
+    {"names":{"en":"Lonestar Cell"}},
+    {"names":{"en":"Orange"}}
   ],
   "prefixes": {
     "231220": [null,0],

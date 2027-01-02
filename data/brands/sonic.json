@@ -1,7 +1,7 @@
 {
-  "name": "Sonic Drive-In",
-  "zh": "Sonic Drive-In",
-  "zhHant": "Sonic Drive-In",
+  "names": {
+    "en": "Sonic Drive-In"
+  },
   "owner": "inspire-brands",
   "category": "lifestyle",
   "type": "fast-food",

@@ -1,7 +1,7 @@
 {
-  "name": "Avelo",
-  "zh": "Avelo",
-  "zhHant": "Avelo",
+  "names": {
+    "en": "Avelo"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

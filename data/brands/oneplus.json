@@ -1,7 +1,9 @@
 {
-  "name": "OnePlus",
-  "zh": "一加",
-  "zhHant": "一加",
+  "names": {
+    "en": "OnePlus",
+    "zh-Hans": "一加",
+    "zh-Hant": "一加"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "手机",

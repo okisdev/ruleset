@@ -1,7 +1,9 @@
 {
-  "name": "A1 Bulgaria",
-  "zh": "A1 保加利亚",
-  "zhHant": "A1 保加利亞",
+  "names": {
+    "en": "A1 Bulgaria",
+    "zh-Hans": "A1 保加利亚",
+    "zh-Hant": "A1 保加利亞"
+  },
   "owner": "a1-group",
   "category": "lifestyle",
   "type": "telecom",

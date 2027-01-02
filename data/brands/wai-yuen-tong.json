@@ -1,7 +1,9 @@
 {
-  "name": "Wai Yuen Tong",
-  "zh": "位元堂",
-  "zhHant": "位元堂",
+  "names": {
+    "en": "Wai Yuen Tong",
+    "zh-Hans": "位元堂",
+    "zh-Hant": "位元堂"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "香港的中药",

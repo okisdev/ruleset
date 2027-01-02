@@ -1,6 +1,6 @@
 {
-  "AMDHMRMR": {"name":"Banque El Amana-SA","lei":"254900LW5J93ADRTDV53"},
-  "BAAWMRMR": {"name":"BANQUE AL WAVA MAURITANIENNE ISLAMIQUE","lei":"254900DMQ38P9RITTE36"},
-  "BCEMMRMR": {"name":"Banque Centrale de Mauritanie","lei":"254900V08MUQ7UKE2T96"},
-  "BIIMMRMR": {"name":"SOCIÉTÉ GÉNÉRALE MAURITANIE (SGM)","lei":"549300XOHLO9G78P6819"}
+  "AMDHMRMR": {"names":{"en":"Banque El Amana-SA"},"lei":"254900LW5J93ADRTDV53"},
+  "BAAWMRMR": {"names":{"en":"BANQUE AL WAVA MAURITANIENNE ISLAMIQUE"},"lei":"254900DMQ38P9RITTE36"},
+  "BCEMMRMR": {"names":{"en":"Banque Centrale de Mauritanie"},"lei":"254900V08MUQ7UKE2T96"},
+  "BIIMMRMR": {"names":{"en":"SOCIÉTÉ GÉNÉRALE MAURITANIE (SGM)"},"lei":"549300XOHLO9G78P6819"}
 }

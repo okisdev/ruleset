@@ -1,7 +1,7 @@
 {
-  "name": "Ryadkom",
-  "zh": "Ryadkom",
-  "zhHant": "Ryadkom",
+  "names": {
+    "en": "Ryadkom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

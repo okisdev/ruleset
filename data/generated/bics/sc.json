@@ -1,8 +1,8 @@
 {
-  "BARBSCSC": {"name":"BANK OF BARODA","lei":"549300CQ6M9Q0TJEZR23"},
-  "BARCSCSC": {"name":"Absa Bank (Seychelles) Limited","lei":"213800D7MNLOSCIW1Q04"},
-  "BCEYSCSC": {"name":"Bank of Ceylon","lei":"254900QP6R03LS83RQ52"},
-  "NOVHSCSC": {"name":"SEYCHELLES INTERNATIONAL MERCANTILE BANKING CORPORATION LIMITED","lei":"54930079FHVM86NV8I03"},
-  "SEDUSCS2": {"name":"SEYCHELLES CREDIT UNION","lei":"213800UZRUTK6JGYQV57"},
-  "SSCBSCSC": {"name":"Central Bank of Seychelles","lei":"254900T8VTP9P2A44O92"}
+  "BARBSCSC": {"names":{"en":"BANK OF BARODA"},"lei":"549300CQ6M9Q0TJEZR23"},
+  "BARCSCSC": {"names":{"en":"Absa Bank (Seychelles) Limited"},"lei":"213800D7MNLOSCIW1Q04"},
+  "BCEYSCSC": {"names":{"en":"Bank of Ceylon"},"lei":"254900QP6R03LS83RQ52"},
+  "NOVHSCSC": {"names":{"en":"SEYCHELLES INTERNATIONAL MERCANTILE BANKING CORPORATION LIMITED"},"lei":"54930079FHVM86NV8I03"},
+  "SEDUSCS2": {"names":{"en":"SEYCHELLES CREDIT UNION"},"lei":"213800UZRUTK6JGYQV57"},
+  "SSCBSCSC": {"names":{"en":"Central Bank of Seychelles"},"lei":"254900T8VTP9P2A44O92"}
 }

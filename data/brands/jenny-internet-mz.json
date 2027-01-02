@@ -1,7 +1,9 @@
 {
-  "name": "Jenny Internet Mozambique",
-  "zh": "Jenny Internet 莫桑比克",
-  "zhHant": "Jenny Internet 莫桑比克",
+  "names": {
+    "en": "Jenny Internet Mozambique",
+    "zh-Hans": "Jenny Internet 莫桑比克",
+    "zh-Hant": "Jenny Internet 莫桑比克"
+  },
   "owner": "jenny-internet",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,4 +1,5 @@
 import type { StationNames } from 'atlas-pipeline/formats';
+import { textsOf } from 'atlas-pipeline/languages';
 import { isCommon, shardOf } from 'atlas-pipeline/names';
 import { placeName, standardName } from '../page/directory.ts';
 import { LANGUAGES } from '../page/words/index.ts';
@@ -18,8 +19,8 @@ function entriesOf(list: StationNames[]) {
   let entries = read.get(list);
   if (!entries) {
     entries = list.map((station) => {
-      const { name, zh, zhHant, local, code, rank } = station;
-      const names = [...new Set([name, zh, zhHant, local].filter((text) => text !== undefined).map(plain))];
+      const { code, rank } = station;
+      const names = [...new Set(textsOf(station).map(plain))];
       return {
         station,
         names,

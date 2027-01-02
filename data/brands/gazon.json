@@ -1,7 +1,7 @@
 {
-  "name": "Gazon Broadband",
-  "zh": "Gazon Broadband",
-  "zhHant": "Gazon Broadband",
+  "names": {
+    "en": "Gazon Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

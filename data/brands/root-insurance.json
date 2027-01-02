@@ -1,7 +1,7 @@
 {
-  "name": "Root Insurance",
-  "zh": "Root Insurance",
-  "zhHant": "Root Insurance",
+  "names": {
+    "en": "Root Insurance"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的车险",

@@ -1,7 +1,7 @@
 {
-  "name": "Carfax",
-  "zh": "Carfax",
-  "zhHant": "Carfax",
+  "names": {
+    "en": "Carfax"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "车辆历史",

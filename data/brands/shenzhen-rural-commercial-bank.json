@@ -1,7 +1,9 @@
 {
-  "name": "Shenzhen Rural Commercial Bank",
-  "zh": "深圳农商银行",
-  "zhHant": "深圳農商銀行",
+  "names": {
+    "en": "Shenzhen Rural Commercial Bank",
+    "zh-Hans": "深圳农商银行",
+    "zh-Hant": "深圳農商銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

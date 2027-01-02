@@ -1,7 +1,7 @@
 {
-  "name": "YouSee",
-  "zh": "YouSee",
-  "zhHant": "YouSee",
+  "names": {
+    "en": "YouSee"
+  },
   "owner": "tdc-group",
   "category": "lifestyle",
   "type": "telecom",

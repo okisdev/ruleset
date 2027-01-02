@@ -1,7 +1,7 @@
 {
-  "name": "viagogo",
-  "zh": "viagogo",
-  "zhHant": "viagogo",
+  "names": {
+    "en": "viagogo"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "二手票",

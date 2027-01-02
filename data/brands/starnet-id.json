@@ -1,7 +1,9 @@
 {
-  "name": "StarNet Indonesia",
-  "zh": "StarNet 印度尼西亚",
-  "zhHant": "StarNet 印尼",
+  "names": {
+    "en": "StarNet Indonesia",
+    "zh-Hans": "StarNet 印度尼西亚",
+    "zh-Hant": "StarNet 印尼"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

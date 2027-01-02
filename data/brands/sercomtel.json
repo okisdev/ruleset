@@ -1,7 +1,7 @@
 {
-  "name": "Sercomtel",
-  "zh": "Sercomtel",
-  "zhHant": "Sercomtel",
+  "names": {
+    "en": "Sercomtel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的运营商",

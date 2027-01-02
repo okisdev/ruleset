@@ -1,7 +1,7 @@
 {
-  "name": "Balticom",
-  "zh": "Balticom",
-  "zhHant": "Balticom",
+  "names": {
+    "en": "Balticom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "拉脱维亚的宽带",

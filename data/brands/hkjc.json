@@ -1,7 +1,9 @@
 {
-  "name": "Hong Kong Jockey Club",
-  "zh": "香港赛马会",
-  "zhHant": "香港賽馬會",
+  "names": {
+    "en": "Hong Kong Jockey Club",
+    "zh-Hans": "香港赛马会",
+    "zh-Hant": "香港賽馬會"
+  },
   "category": "lifestyle",
   "type": "lottery",
   "about": "赛马、足球博彩和六合彩",

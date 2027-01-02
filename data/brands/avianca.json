@@ -1,7 +1,9 @@
 {
-  "name": "Avianca",
-  "zh": "哥伦比亚航空",
-  "zhHant": "哥倫比亞航空",
+  "names": {
+    "en": "Avianca",
+    "zh-Hans": "哥伦比亚航空",
+    "zh-Hant": "哥倫比亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

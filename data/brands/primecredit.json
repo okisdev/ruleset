@@ -1,7 +1,9 @@
 {
-  "name": "PrimeCredit",
-  "zh": "安信信贷",
-  "zhHant": "安信信貸",
+  "names": {
+    "en": "PrimeCredit",
+    "zh-Hans": "安信信贷",
+    "zh-Hant": "安信信貸"
+  },
   "category": "finance",
   "type": "credit",
   "aliases": [

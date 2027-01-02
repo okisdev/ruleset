@@ -1,7 +1,9 @@
 {
-  "name": "Matsuzakaya",
-  "zh": "松坂屋",
-  "zhHant": "松坂屋",
+  "names": {
+    "en": "Matsuzakaya",
+    "zh-Hans": "松坂屋",
+    "zh-Hant": "松坂屋"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "日本的百货",

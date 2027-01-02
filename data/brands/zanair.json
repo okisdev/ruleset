@@ -1,7 +1,7 @@
 {
-  "name": "ZanAir",
-  "zh": "ZanAir",
-  "zhHant": "ZanAir",
+  "names": {
+    "en": "ZanAir"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "坦桑尼亚的航空公司",

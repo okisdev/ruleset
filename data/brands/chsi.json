@@ -1,7 +1,9 @@
 {
-  "name": "CHSI",
-  "zh": "学信网",
-  "zhHant": "學信網",
+  "names": {
+    "en": "CHSI",
+    "zh-Hans": "学信网",
+    "zh-Hant": "學信網"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "学历查询",

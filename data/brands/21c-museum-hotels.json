@@ -1,7 +1,7 @@
 {
-  "name": "21c Museum Hotels",
-  "zh": "21c Museum Hotels",
-  "zhHant": "21c Museum Hotels",
+  "names": {
+    "en": "21c Museum Hotels"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

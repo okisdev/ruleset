@@ -1,7 +1,7 @@
 {
-  "name": "Westfield",
-  "zh": "Westfield",
-  "zhHant": "Westfield",
+  "names": {
+    "en": "Westfield"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "商场",

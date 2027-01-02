@@ -1,7 +1,9 @@
 {
-  "name": "Suntory",
-  "zh": "三得利",
-  "zhHant": "三得利",
+  "names": {
+    "en": "Suntory",
+    "zh-Hans": "三得利",
+    "zh-Hant": "三得利"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "酒与饮料",

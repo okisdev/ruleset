@@ -1,7 +1,7 @@
 {
-  "name": "Spaceship",
-  "zh": "Spaceship",
-  "zhHant": "Spaceship",
+  "names": {
+    "en": "Spaceship"
+  },
   "category": "cloud",
   "type": "software",
   "about": "域名",

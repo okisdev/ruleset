@@ -1,7 +1,9 @@
 {
-  "name": "Nagano Electric Railway",
-  "zh": "长野电铁",
-  "zhHant": "長野電鐵",
+  "names": {
+    "en": "Nagano Electric Railway",
+    "zh-Hans": "长野电铁",
+    "zh-Hant": "長野電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

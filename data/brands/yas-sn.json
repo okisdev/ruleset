@@ -1,7 +1,9 @@
 {
-  "name": "Yas Senegal",
-  "zh": "Yas 塞内加尔",
-  "zhHant": "Yas 塞內加爾",
+  "names": {
+    "en": "Yas Senegal",
+    "zh-Hans": "Yas 塞内加尔",
+    "zh-Hant": "Yas 塞內加爾"
+  },
   "owner": "axian",
   "category": "lifestyle",
   "type": "telecom",

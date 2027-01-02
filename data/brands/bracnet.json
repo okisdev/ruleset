@@ -1,7 +1,7 @@
 {
-  "name": "BRACNet",
-  "zh": "BRACNet",
-  "zhHant": "BRACNet",
+  "names": {
+    "en": "BRACNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

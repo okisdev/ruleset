@@ -1,7 +1,9 @@
 {
-  "name": "Virgin Atlantic",
-  "zh": "维珍航空",
-  "zhHant": "維珍航空",
+  "names": {
+    "en": "Virgin Atlantic",
+    "zh-Hans": "维珍航空",
+    "zh-Hant": "維珍航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

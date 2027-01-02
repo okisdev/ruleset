@@ -1,7 +1,7 @@
 {
-  "name": "mada",
-  "zh": "mada",
-  "zhHant": "mada",
+  "names": {
+    "en": "mada"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

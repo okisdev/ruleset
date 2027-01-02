@@ -1,7 +1,7 @@
 {
-  "name": "OpenClaw",
-  "zh": "OpenClaw",
-  "zhHant": "OpenClaw",
+  "names": {
+    "en": "OpenClaw"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

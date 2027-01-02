@@ -1,7 +1,7 @@
 {
-  "name": "Frog Mobile",
-  "zh": "Frog Mobile",
-  "zhHant": "Frog Mobile",
+  "names": {
+    "en": "Frog Mobile"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

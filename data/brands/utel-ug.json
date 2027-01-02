@@ -1,7 +1,9 @@
 {
-  "name": "UTel Uganda",
-  "zh": "UTel 乌干达",
-  "zhHant": "UTel 烏干達",
+  "names": {
+    "en": "UTel Uganda",
+    "zh-Hans": "UTel 乌干达",
+    "zh-Hant": "UTel 烏干達"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌干达的运营商",

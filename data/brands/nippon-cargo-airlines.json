@@ -1,7 +1,9 @@
 {
-  "name": "Nippon Cargo Airlines",
-  "zh": "日本货物航空",
-  "zhHant": "日本貨物航空",
+  "names": {
+    "en": "Nippon Cargo Airlines",
+    "zh-Hans": "日本货物航空",
+    "zh-Hant": "日本貨物航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的货运航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Wingo",
-  "zh": "Wingo",
-  "zhHant": "Wingo",
+  "names": {
+    "en": "Wingo"
+  },
   "owner": "swisscom-group",
   "category": "lifestyle",
   "type": "telecom",

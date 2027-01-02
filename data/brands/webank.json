@@ -1,7 +1,9 @@
 {
-  "name": "WeBank",
-  "zh": "微众银行",
-  "zhHant": "微眾銀行",
+  "names": {
+    "en": "WeBank",
+    "zh-Hans": "微众银行",
+    "zh-Hant": "微眾銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

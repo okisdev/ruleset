@@ -8,7 +8,7 @@ import { liveReader } from '../src/search/live.ts';
 import * as files from '../src/search/read.ts';
 import { hitsIn, insideFirst, nameShards, numberedIn, transportHits, tripHits } from '../src/search/transport.ts';
 import { namesIn } from '../src/transport/data.ts';
-import { line, netOf, place } from '../../pipeline/test/transport-sample.ts';
+import { called, line, netOf, place } from '../../pipeline/test/transport-sample.ts';
 import { directoryNow, forget, serve, serveNetworks } from './published.ts';
 
 const directory: PageDirectory = directoryNow();
@@ -23,11 +23,20 @@ async function found(text: string, network?: string) {
 const keys = async (text: string, network?: string) => (await found(text, network)).map(({ key }) => key);
 
 const names: TransportName[] = [
-  { network: 'east', id: 'a', kind: 'line', name: 'Coast Line', zh: '海岸线', zhHant: '海岸綫', code: 'C', weight: 5 },
-  { network: 'west', id: 'b', kind: 'station', name: 'Coast Road', code: '10', weight: 9 },
-  { network: 'west', id: 'c', kind: 'station', name: 'Harbour', code: 'C', also: ['CC', 'Pier'], weight: 30 },
-  { network: 'east', id: 'd', kind: 'station', name: 'Coast', code: 'D', also: ['Seaside'], weight: 2, listed: true },
-  { network: 'east', id: 'e', kind: 'station', name: 'West Coast Station', zh: '西海岸站', weight: 1 },
+  { network: 'east', id: 'a', kind: 'line', ...called('Coast Line', '海岸线', '海岸綫'), code: 'C', weight: 5 },
+  { network: 'west', id: 'b', kind: 'station', ...called('Coast Road'), code: '10', weight: 9 },
+  { network: 'west', id: 'c', kind: 'station', ...called('Harbour'), code: 'C', also: ['CC', 'Pier'], weight: 30 },
+  {
+    network: 'east',
+    id: 'd',
+    kind: 'station',
+    ...called('Coast'),
+    code: 'D',
+    also: ['Seaside'],
+    weight: 2,
+    listed: true,
+  },
+  { network: 'east', id: 'e', kind: 'station', ...called('West Coast Station', '西海岸站'), weight: 1 },
 ];
 const regions = new Map([
   ['east', { regions: ['jp'] }],
@@ -177,7 +186,7 @@ test('numbers of buses and stops do not take the place of phone, calling and air
 });
 
 test('a stop that is named after what is near it comes after that, unless its network is open', async () => {
-  const near = [{ ...names[1], kind: 'stop' as const, name: 'Coast Line Exit B' }, names[0]];
+  const near = [{ ...names[1], kind: 'stop' as const, ...called('Coast Line Exit B') }, names[0]];
   const list = (open?: string) => transportHits(near, 'coast line', regions, open).map(({ key }) => key);
   assert.deepEqual(
     [list(), list('west')],
@@ -220,7 +229,7 @@ test('the numbers on the signs of Japan lead to their station', async () => {
 const open = netOf({
   entry: { counts: { services: 1 } },
   places: [place('mill', 0, 0), place('mill-lane', 1, 0, { listed: true }), place('quay', 2, 0)],
-  operators: [{ id: 'mill-rail', name: 'Mill Rail', zh: '磨坊铁路', zhHant: '磨坊鐵路' }],
+  operators: [{ id: 'mill-rail', ...called('Mill Rail', '磨坊铁路', '磨坊鐵路') }],
   lines: [line('mill-line', { sign: 'M' })],
   patterns: [{ id: 'mill-line.1', lines: ['mill-line'], calls: ['mill', 'mill-lane', 'quay'] }],
 });

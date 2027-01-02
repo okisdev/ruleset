@@ -1,7 +1,7 @@
 {
-  "name": "Tusass",
-  "zh": "Tusass",
-  "zhHant": "Tusass",
+  "names": {
+    "en": "Tusass"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格陵兰的运营商",

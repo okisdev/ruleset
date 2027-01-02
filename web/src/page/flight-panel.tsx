@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import { useMemo } from 'react';
 import { kilometers } from 'atlas-pipeline/distance';
 import { monday, scheduleOf, type Departure } from 'atlas-pipeline/schedule';
@@ -56,7 +57,7 @@ export function AirlineFacts({ directory, route: { id, place }, go }: Shared) {
               .map((a) => (
                 <span key={a.id}>
                   <Go go={go} to={airportRoute(a)}>
-                    {a.city[words.field]} · {a.iata}
+                    {titleOf(a.city, words.tag)} · {a.iata}
                   </Go>
                 </span>
               ))}
@@ -130,7 +131,9 @@ export function RouteLink({ network, route, go }: Pick<Shared, 'route' | 'go'> &
 
 export function Serving({ network, directory, go }: Pick<Shared, 'directory' | 'go'> & { network: Network }) {
   const words = useWords();
-  const carriers = network.airlines.toSorted((a, b) => a[words.field].localeCompare(b[words.field], words.tag));
+  const carriers = network.airlines.toSorted((a, b) =>
+    titleOf(a, words.tag).localeCompare(titleOf(b, words.tag), words.tag),
+  );
   const { shown, more } = useMore(carriers.length);
   if (!carriers.length) return null;
   return (
@@ -243,8 +246,8 @@ function Details({ directory, connection, network, go, route }: Shared & { conne
                   <li key={index}>
                     <Go go={go} to={{ id: s.id, place: s.region }}>
                       {airline && <Mark brand={airline} size={24} />}
-                      <b>{info?.number ?? airline?.[words.field]}</b>
-                      <span>{'count' in s ? words.performed(s.count) : airline?.[words.field]}</span>
+                      <b>{info?.number ?? titleOf(airline, words.tag)}</b>
+                      <span>{'count' in s ? words.performed(s.count) : titleOf(airline, words.tag)}</span>
                       <ChevronRightIcon />
                     </Go>
                     <div>
@@ -333,9 +336,9 @@ export function FlightPanel({
   const selected = connectionOf(network, leg);
   const { shown, more } = useMore(network?.pairs.length ?? 0);
   const title = selected
-    ? [selected.from.city[words.field], selected.to.city[words.field]].join(' · ')
+    ? [titleOf(selected.from.city, words.tag), titleOf(selected.to.city, words.tag)].join(' · ')
     : (flight ?? words.routes);
-  const name = brand?.[words.field] ?? airport?.[words.field];
+  const name = titleOf(brand, words.tag) ?? titleOf(airport, words.tag);
   const list = !selected;
   const back = list ? base : { ...base, flight, leg: flight ? undefined : 'all' };
   return (
@@ -382,9 +385,9 @@ export function FlightPanel({
                             <Flag place={to.region} />
                           </i>
                           <b>
-                            {origin.city[words.field]}
+                            {titleOf(origin.city, words.tag)}
                             {arrow}
-                            {destination.city[words.field]}
+                            {titleOf(destination.city, words.tag)}
                           </b>
                           <small>
                             {origin.iata}

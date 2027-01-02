@@ -1,7 +1,7 @@
 {
-  "name": "GoMobil",
-  "zh": "GoMobil",
-  "zhHant": "GoMobil",
+  "names": {
+    "en": "GoMobil"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的虚拟运营商",

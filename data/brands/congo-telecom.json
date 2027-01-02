@@ -1,7 +1,7 @@
 {
-  "name": "Congo Telecom",
-  "zh": "Congo Telecom",
-  "zhHant": "Congo Telecom",
+  "names": {
+    "en": "Congo Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "刚果（布）的宽带",

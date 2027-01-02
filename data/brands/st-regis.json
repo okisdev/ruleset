@@ -1,7 +1,9 @@
 {
-  "name": "St. Regis",
-  "zh": "瑞吉酒店",
-  "zhHant": "瑞吉酒店",
+  "names": {
+    "en": "St. Regis",
+    "zh-Hans": "瑞吉酒店",
+    "zh-Hant": "瑞吉酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "boom! MOBILE",
-  "zh": "boom! MOBILE",
-  "zhHant": "boom! MOBILE",
+  "names": {
+    "en": "boom! MOBILE"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

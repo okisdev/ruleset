@@ -1,7 +1,7 @@
 {
-  "name": "Craft",
-  "zh": "Craft",
-  "zhHant": "Craft",
+  "names": {
+    "en": "Craft"
+  },
   "category": "productivity",
   "type": "software",
   "about": "文档",

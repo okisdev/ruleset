@@ -2,7 +2,8 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { type Row, readTable } from '../../csv.ts';
 import { kilometers } from '../../distance.ts';
-import type { Names } from '../../formats.ts';
+import type { Named, Names } from '../../formats.ts';
+import { localTo, namesOf } from '../../spelling.ts';
 import { cut, Sections } from '../geometry.ts';
 import type { Draft } from '../import.ts';
 import type {
@@ -117,11 +118,12 @@ export function gtfs(id: string, folder: string, { kept = ours }: Partial<Adapte
     return existsSync(file) ? readTable(readFileSync(file, 'utf8').replace(/^\uFEFF/, '')) : [];
   };
   const given = join(kept, id, 'names.json');
-  const names = existsSync(given) ? readJson<Record<string, Partial<Names>>>(given) : {};
-  const titles = (key: string, name: string): Names => {
-    const { name: english = name, zh = english, zhHant = zh } = names[key] ?? {};
-    return { name: english, zh, zhHant };
-  };
+  const names = existsSync(given) ? readJson<Record<string, Names>>(given) : {};
+  const [region] = manifest.regions;
+  const titles = (key: string, name: string): Named => ({
+    names: { ...namesOf({ name }, region), ...names[key] },
+    ...localTo(region),
+  });
   const proposals = new Map<string, string>();
 
   const stops = new Map(read('stops').map((stop) => [stop.stop_id, stop]));

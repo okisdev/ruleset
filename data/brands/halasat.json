@@ -1,7 +1,7 @@
 {
-  "name": "Halasat",
-  "zh": "Halasat",
-  "zhHant": "Halasat",
+  "names": {
+    "en": "Halasat"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊拉克的宽带",

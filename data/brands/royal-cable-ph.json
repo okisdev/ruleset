@@ -1,7 +1,7 @@
 {
-  "name": "Royal Cable",
-  "zh": "Royal Cable",
-  "zhHant": "Royal Cable",
+  "names": {
+    "en": "Royal Cable"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Utility Warehouse",
-  "zh": "Utility Warehouse",
-  "zhHant": "Utility Warehouse",
+  "names": {
+    "en": "Utility Warehouse"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "英国的能源公司，兼营手机和宽带",

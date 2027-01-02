@@ -1,7 +1,9 @@
 {
-  "name": "Zhishixingqiu",
-  "zh": "知识星球",
-  "zhHant": "知識星球",
+  "names": {
+    "en": "Zhishixingqiu",
+    "zh-Hans": "知识星球",
+    "zh-Hant": "知識星球"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "付费社群",

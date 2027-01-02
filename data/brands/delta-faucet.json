@@ -1,7 +1,7 @@
 {
-  "name": "Delta Faucet",
-  "zh": "Delta Faucet",
-  "zhHant": "Delta Faucet",
+  "names": {
+    "en": "Delta Faucet"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "水龙头",

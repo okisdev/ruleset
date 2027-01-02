@@ -1,7 +1,9 @@
 {
-  "name": "LEGO",
-  "zh": "乐高",
-  "zhHant": "樂高",
+  "names": {
+    "en": "LEGO",
+    "zh-Hans": "乐高",
+    "zh-Hant": "樂高"
+  },
   "category": "shopping",
   "type": "toys",
   "about": "积木",

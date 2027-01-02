@@ -1,7 +1,7 @@
 {
-  "name": "JetBrains",
-  "zh": "JetBrains",
-  "zhHant": "JetBrains",
+  "names": {
+    "en": "JetBrains"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

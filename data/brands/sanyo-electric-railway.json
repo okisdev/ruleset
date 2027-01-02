@@ -1,7 +1,9 @@
 {
-  "name": "Sanyo Electric Railway",
-  "zh": "山阳电气铁道",
-  "zhHant": "山陽電氣鐵道",
+  "names": {
+    "en": "Sanyo Electric Railway",
+    "zh-Hans": "山阳电气铁道",
+    "zh-Hant": "山陽電氣鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

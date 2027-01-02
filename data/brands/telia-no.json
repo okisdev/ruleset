@@ -1,7 +1,9 @@
 {
-  "name": "Telia Norway",
-  "zh": "Telia 挪威",
-  "zhHant": "Telia 挪威",
+  "names": {
+    "en": "Telia Norway",
+    "zh-Hans": "Telia 挪威",
+    "zh-Hant": "Telia 挪威"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

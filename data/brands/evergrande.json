@@ -1,7 +1,9 @@
 {
-  "name": "Evergrande",
-  "zh": "恒大",
-  "zhHant": "恒大",
+  "names": {
+    "en": "Evergrande",
+    "zh-Hans": "恒大",
+    "zh-Hant": "恒大"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "开发商",

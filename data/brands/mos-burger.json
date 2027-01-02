@@ -1,7 +1,9 @@
 {
-  "name": "MOS Burger",
-  "zh": "摩斯汉堡",
-  "zhHant": "摩斯漢堡",
+  "names": {
+    "en": "MOS Burger",
+    "zh-Hans": "摩斯汉堡",
+    "zh-Hant": "摩斯漢堡"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "日本的汉堡",

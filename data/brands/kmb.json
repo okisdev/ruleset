@@ -1,7 +1,9 @@
 {
-  "name": "Kowloon Motor Bus",
-  "zh": "九巴",
-  "zhHant": "九巴",
+  "names": {
+    "en": "Kowloon Motor Bus",
+    "zh-Hans": "九巴",
+    "zh-Hant": "九巴"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "九龙的巴士",

@@ -1,7 +1,9 @@
 {
-  "name": "New York Life",
-  "zh": "纽约人寿",
-  "zhHant": "紐約人壽",
+  "names": {
+    "en": "New York Life",
+    "zh-Hans": "纽约人寿",
+    "zh-Hant": "紐約人壽"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "人寿保险",

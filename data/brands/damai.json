@@ -1,7 +1,9 @@
 {
-  "name": "Damai",
-  "zh": "大麦",
-  "zhHant": "大麥",
+  "names": {
+    "en": "Damai",
+    "zh-Hans": "大麦",
+    "zh-Hant": "大麥"
+  },
   "owner": "alibaba",
   "category": "lifestyle",
   "type": "ticketing",

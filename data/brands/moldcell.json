@@ -1,7 +1,7 @@
 {
-  "name": "Moldcell",
-  "zh": "Moldcell",
-  "zhHant": "Moldcell",
+  "names": {
+    "en": "Moldcell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "摩尔多瓦的运营商",

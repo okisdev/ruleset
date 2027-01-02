@@ -1,7 +1,7 @@
 {
-  "name": "OSL",
-  "zh": "OSL",
-  "zhHant": "OSL",
+  "names": {
+    "en": "OSL"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "香港的持牌交易所",

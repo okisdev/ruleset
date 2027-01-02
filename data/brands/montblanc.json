@@ -1,7 +1,9 @@
 {
-  "name": "Montblanc",
-  "zh": "万宝龙",
-  "zhHant": "萬寶龍",
+  "names": {
+    "en": "Montblanc",
+    "zh-Hans": "万宝龙",
+    "zh-Hant": "萬寶龍"
+  },
   "owner": "richemont",
   "category": "shopping",
   "type": "jewelry",

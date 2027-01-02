@@ -1,7 +1,9 @@
 {
-  "name": "United Airlines",
-  "zh": "美国联合航空",
-  "zhHant": "美國聯合航空",
+  "names": {
+    "en": "United Airlines",
+    "zh-Hans": "美国联合航空",
+    "zh-Hant": "美國聯合航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

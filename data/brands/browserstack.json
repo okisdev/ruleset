@@ -1,7 +1,7 @@
 {
-  "name": "BrowserStack",
-  "zh": "BrowserStack",
-  "zhHant": "BrowserStack",
+  "names": {
+    "en": "BrowserStack"
+  },
   "category": "developer",
   "type": "software",
   "about": "浏览器测试",

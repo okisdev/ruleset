@@ -1,7 +1,7 @@
 {
-  "name": "MOICO",
-  "zh": "MOICO",
-  "zhHant": "MOICO",
+  "names": {
+    "en": "MOICO"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的宽带",

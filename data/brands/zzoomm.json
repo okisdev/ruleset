@@ -1,7 +1,7 @@
 {
-  "name": "Zzoomm",
-  "zh": "Zzoomm",
-  "zhHant": "Zzoomm",
+  "names": {
+    "en": "Zzoomm"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Izuhakone Railway",
-  "zh": "伊豆箱根铁道",
-  "zhHant": "伊豆箱根鐵道",
+  "names": {
+    "en": "Izuhakone Railway",
+    "zh-Hans": "伊豆箱根铁道",
+    "zh-Hant": "伊豆箱根鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

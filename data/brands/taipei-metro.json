@@ -1,7 +1,9 @@
 {
-  "name": "Taipei Metro",
-  "zh": "台北捷运",
-  "zhHant": "台北捷運",
+  "names": {
+    "en": "Taipei Metro",
+    "zh-Hans": "台北捷运",
+    "zh-Hant": "台北捷運"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "台湾的捷运",

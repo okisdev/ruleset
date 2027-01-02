@@ -1,7 +1,9 @@
 {
-  "name": "WeDoctor",
-  "zh": "微医",
-  "zhHant": "微醫",
+  "names": {
+    "en": "WeDoctor",
+    "zh-Hans": "微医",
+    "zh-Hant": "微醫"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "挂号",

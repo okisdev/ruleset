@@ -1,7 +1,7 @@
 {
-  "name": "SMRT",
-  "zh": "SMRT",
-  "zhHant": "SMRT",
+  "names": {
+    "en": "SMRT"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "新加坡的地铁",

@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Netherlands",
-  "zh": "Vodafone 荷兰",
-  "zhHant": "Vodafone 荷蘭",
+  "names": {
+    "en": "Vodafone Netherlands",
+    "zh-Hans": "Vodafone 荷兰",
+    "zh-Hant": "Vodafone 荷蘭"
+  },
   "owner": "vodafoneziggo",
   "category": "lifestyle",
   "type": "telecom",

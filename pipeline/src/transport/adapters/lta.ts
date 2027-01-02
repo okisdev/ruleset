@@ -1,5 +1,6 @@
 import { join } from 'node:path';
 import type { Names } from '../../formats.ts';
+import { calledIn, namesOf } from '../../spelling.ts';
 import { cut, Sections } from '../geometry.ts';
 import type { Draft } from '../import.ts';
 import type { Calendar, FareTable, Headway, Line, Paths, Place, Hours, Point, Trip } from '../model.ts';
@@ -40,20 +41,18 @@ export function lta(id: string, folder: string): Draft {
   const manifest = readManifest(id);
   const operators = readOperators(id);
   const operator = operatorOf(operators, 'lta-operator');
-  const names = readJson<Record<string, Partial<Names>>>(join(kept, id, 'names.json'));
+  const names = readJson<Record<string, Names>>(join(kept, id, 'names.json'));
   const network = read<CityNetwork>('network');
   const times = read<CityTimes>('times');
   const proposals = new Map<string, string>();
 
   const places = Object.entries(network.points).map(([key, point]): Place => {
-    const { name, zh = name, zhHant = zh, road, codes, position } = point;
+    const { name, zh, zhHant, road, codes, position } = point;
     proposals.set(key, road ? `=sg-stop-${key}` : `=${key}`);
     return {
       id: key,
       kind: road ? 'stop' : 'station',
-      name,
-      zh,
-      zhHant,
+      ...calledIn('sg', { name, zh, zhHant }),
       position,
       ...(road ? { road } : {}),
       codes: codesOf(road ? 'lta-stop' : 'sign', codes),
@@ -68,9 +67,9 @@ export function lta(id: string, folder: string): Draft {
       id: key,
       role: 'service',
       mode,
-      name: bus ? `Bus ${key}` : name,
-      zh: bus ? `${key}路巴士` : (names[key]?.zh ?? name),
-      zhHant: bus ? `${key}路巴士` : (names[key]?.zhHant ?? name),
+      names: bus
+        ? { en: `Bus ${key}`, 'zh-Hans': `${key}路巴士`, 'zh-Hant': `${key}路巴士` }
+        : { en: name, ...names[key] },
       operators: [...new Set(patterns.map((pattern) => operator(pattern.operator)))],
       sign: key,
       ...(bus ? {} : { color }),
@@ -150,7 +149,7 @@ export function lta(id: string, folder: string): Draft {
       towards: direction,
       ...(category ? { kind: category.toLowerCase().replace('_', '-') } : {}),
       ...(distance ? { distance } : {}),
-      ...(name === line || /^\d/.test(line) ? {} : { name }),
+      ...(name === line || /^\d/.test(line) ? {} : { names: namesOf({ name }, 'sg') }),
     })),
     timetables: [
       {

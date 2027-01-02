@@ -1,7 +1,9 @@
 {
-  "name": "Lalamove",
-  "zh": "啦啦快送",
-  "zhHant": "啦啦快送",
+  "names": {
+    "en": "Lalamove",
+    "zh-Hans": "啦啦快送",
+    "zh-Hant": "啦啦快送"
+  },
   "owner": "lalatech",
   "category": "lifestyle",
   "type": "courier",

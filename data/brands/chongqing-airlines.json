@@ -1,7 +1,9 @@
 {
-  "name": "Chongqing Airlines",
-  "zh": "重庆航空",
-  "zhHant": "重慶航空",
+  "names": {
+    "en": "Chongqing Airlines",
+    "zh-Hans": "重庆航空",
+    "zh-Hant": "重慶航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

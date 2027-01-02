@@ -1,4 +1,4 @@
 {
-  "castries": {"name":"Castries","zh":"卡斯特里","zhHant":"卡斯特里","subdivision":"02","position":[-61,14.002],"timezone":"America/St_Lucia","population":38000,"wikidata":"Q41699"},
-  "vieux-fort": {"name":"Vieux Fort","zh":"伯堡","zhHant":"伯堡","subdivision":"11","position":[-60.954,13.728],"timezone":"America/St_Lucia","wikidata":"Q3494579"}
+  "castries": {"names":{"en":"Castries","zh-Hans":"卡斯特里","zh-Hant":"卡斯特里"},"subdivision":"02","position":[-61,14.002],"timezone":"America/St_Lucia","population":38000,"wikidata":"Q41699"},
+  "vieux-fort": {"names":{"en":"Vieux Fort","zh-Hans":"伯堡","zh-Hant":"伯堡"},"subdivision":"11","position":[-60.954,13.728],"timezone":"America/St_Lucia","wikidata":"Q3494579"}
 }

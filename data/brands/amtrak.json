@@ -1,7 +1,7 @@
 {
-  "name": "Amtrak",
-  "zh": "Amtrak",
-  "zhHant": "Amtrak",
+  "names": {
+    "en": "Amtrak"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "美国的铁路",

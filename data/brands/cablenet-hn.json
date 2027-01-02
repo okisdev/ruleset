@@ -1,7 +1,9 @@
 {
-  "name": "Cablenet Honduras",
-  "zh": "Cablenet 洪都拉斯",
-  "zhHant": "Cablenet 洪都拉斯",
+  "names": {
+    "en": "Cablenet Honduras",
+    "zh-Hans": "Cablenet 洪都拉斯",
+    "zh-Hant": "Cablenet 洪都拉斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

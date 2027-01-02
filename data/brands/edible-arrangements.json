@@ -1,7 +1,7 @@
 {
-  "name": "Edible Arrangements",
-  "zh": "Edible Arrangements",
-  "zhHant": "Edible Arrangements",
+  "names": {
+    "en": "Edible Arrangements"
+  },
   "category": "shopping",
   "type": "gifts",
   "about": "水果花束",

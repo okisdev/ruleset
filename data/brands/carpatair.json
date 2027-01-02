@@ -1,7 +1,9 @@
 {
-  "name": "Carpatair",
-  "zh": "卡帕特航空",
-  "zhHant": "卡帕特航空",
+  "names": {
+    "en": "Carpatair",
+    "zh-Hans": "卡帕特航空",
+    "zh-Hant": "卡帕特航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "罗马尼亚的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Vueling",
-  "zh": "伏林航空",
-  "zhHant": "伏林航空",
+  "names": {
+    "en": "Vueling",
+    "zh-Hans": "伏林航空",
+    "zh-Hant": "伏林航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

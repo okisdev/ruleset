@@ -1,7 +1,9 @@
 {
-  "name": "Interactive Brokers",
-  "zh": "盈透证券",
-  "zhHant": "盈透證券",
+  "names": {
+    "en": "Interactive Brokers",
+    "zh-Hans": "盈透证券",
+    "zh-Hant": "盈透證券"
+  },
   "category": "finance",
   "type": "broker",
   "aliases": [

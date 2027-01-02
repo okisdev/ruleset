@@ -1,7 +1,9 @@
 {
-  "name": "AION",
-  "zh": "埃安",
-  "zhHant": "埃安",
+  "names": {
+    "en": "AION",
+    "zh-Hans": "埃安",
+    "zh-Hant": "埃安"
+  },
   "category": "lifestyle",
   "type": "automaker",
   "about": "汽车",

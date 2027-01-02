@@ -1,7 +1,7 @@
 {
-  "name": "Sky Air",
-  "zh": "Sky Air",
-  "zhHant": "Sky Air",
+  "names": {
+    "en": "Sky Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "孟加拉国的航空公司"

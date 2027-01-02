@@ -1,7 +1,7 @@
 {
-  "name": "MOO",
-  "zh": "MOO",
-  "zhHant": "MOO",
+  "names": {
+    "en": "MOO"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "名片印刷",

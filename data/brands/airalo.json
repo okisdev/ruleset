@@ -1,7 +1,7 @@
 {
-  "name": "Airalo",
-  "zh": "Airalo",
-  "zhHant": "Airalo",
+  "names": {
+    "en": "Airalo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "旅行 eSIM",

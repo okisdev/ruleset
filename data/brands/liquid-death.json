@@ -1,7 +1,7 @@
 {
-  "name": "Liquid Death",
-  "zh": "Liquid Death",
-  "zhHant": "Liquid Death",
+  "names": {
+    "en": "Liquid Death"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "罐装水",

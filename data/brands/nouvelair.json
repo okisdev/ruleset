@@ -1,7 +1,7 @@
 {
-  "name": "Nouvelair",
-  "zh": "Nouvelair",
-  "zhHant": "Nouvelair",
+  "names": {
+    "en": "Nouvelair"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "突尼斯的航空公司",

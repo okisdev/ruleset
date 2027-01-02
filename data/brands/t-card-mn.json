@@ -1,7 +1,7 @@
 {
-  "name": "₮ card",
-  "zh": "₮ card",
-  "zhHant": "₮ card",
+  "names": {
+    "en": "₮ card"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

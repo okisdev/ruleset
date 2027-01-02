@@ -1,7 +1,9 @@
 {
-  "name": "The Green Party",
-  "zh": "绿光派对",
-  "zhHant": "綠光派對",
+  "names": {
+    "en": "The Green Party",
+    "zh-Hans": "绿光派对",
+    "zh-Hant": "綠光派對"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日用品",

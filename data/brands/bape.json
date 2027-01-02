@@ -1,7 +1,9 @@
 {
-  "name": "BAPE",
-  "zh": "安逸猿",
-  "zhHant": "安逸猿",
+  "names": {
+    "en": "BAPE",
+    "zh-Hans": "安逸猿",
+    "zh-Hant": "安逸猿"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "潮流服装",

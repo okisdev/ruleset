@@ -1,7 +1,9 @@
 {
-  "name": "Galeries Lafayette",
-  "zh": "老佛爷百货",
-  "zhHant": "老佛爺百貨",
+  "names": {
+    "en": "Galeries Lafayette",
+    "zh-Hans": "老佛爷百货",
+    "zh-Hant": "老佛爺百貨"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "法国的百货",

@@ -1,7 +1,7 @@
 {
-  "name": "Cars.com",
-  "zh": "Cars.com",
-  "zhHant": "Cars.com",
+  "names": {
+    "en": "Cars.com"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "美国的二手车",

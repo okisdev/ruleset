@@ -1,7 +1,7 @@
 {
-  "name": "GXS Bank",
-  "zh": "GXS Bank",
-  "zhHant": "GXS Bank",
+  "names": {
+    "en": "GXS Bank"
+  },
   "category": "finance",
   "type": "bank",
   "about": "新加坡的数字银行",

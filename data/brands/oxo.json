@@ -1,7 +1,7 @@
 {
-  "name": "OXO",
-  "zh": "OXO",
-  "zhHant": "OXO",
+  "names": {
+    "en": "OXO"
+  },
   "category": "shopping",
   "type": "household",
   "about": "厨房用具",

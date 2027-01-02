@@ -1,7 +1,7 @@
 {
-  "name": "Trakt",
-  "zh": "Trakt",
-  "zhHant": "Trakt",
+  "names": {
+    "en": "Trakt"
+  },
   "category": "video",
   "type": "streaming",
   "about": "观影记录",

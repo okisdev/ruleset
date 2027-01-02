@@ -1,7 +1,9 @@
 {
-  "name": "Lucky Air",
-  "zh": "祥鹏航空",
-  "zhHant": "祥鵬航空",
+  "names": {
+    "en": "Lucky Air",
+    "zh-Hans": "祥鹏航空",
+    "zh-Hant": "祥鵬航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

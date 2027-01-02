@@ -1,7 +1,9 @@
 {
-  "name": "Japan Home Centre",
-  "zh": "日本城",
-  "zhHant": "日本城",
+  "names": {
+    "en": "Japan Home Centre",
+    "zh-Hans": "日本城",
+    "zh-Hant": "日本城"
+  },
   "category": "shopping",
   "type": "household",
   "about": "香港的家居用品",

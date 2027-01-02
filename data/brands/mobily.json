@@ -1,7 +1,7 @@
 {
-  "name": "Mobily",
-  "zh": "Mobily",
-  "zhHant": "Mobily",
+  "names": {
+    "en": "Mobily"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "沙特阿拉伯的运营商",

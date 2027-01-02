@@ -1,7 +1,7 @@
 {
-  "name": "Brightspeed",
-  "zh": "Brightspeed",
-  "zhHant": "Brightspeed",
+  "names": {
+    "en": "Brightspeed"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

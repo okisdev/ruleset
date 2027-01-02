@@ -1,7 +1,9 @@
 {
-  "name": "MEXC",
-  "zh": "抹茶",
-  "zhHant": "抹茶",
+  "names": {
+    "en": "MEXC",
+    "zh-Hans": "抹茶",
+    "zh-Hant": "抹茶"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "交易所",

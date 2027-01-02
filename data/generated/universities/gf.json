@@ -1,3 +1,3 @@
 {
-  "00nb39k71": {"name":"University of French Guiana","zh":"圭亚那大学","zhHant":"圭亞那大學","local":"Université de Guyane","place":"Cayenne","position":[-52.3019,4.9322],"domains":["univ-guyane.fr"],"url":"https://www.univ-guyane.fr/","established":2014,"links":7}
+  "00nb39k71": {"names":{"en":"University of French Guiana","zh-Hans":"圭亚那大学","zh-Hant":"圭亞那大學","fr":"Université de Guyane"},"place":"Cayenne","position":[-52.3019,4.9322],"domains":["univ-guyane.fr"],"url":"https://www.univ-guyane.fr/","established":2014,"links":7}
 }

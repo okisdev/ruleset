@@ -1,7 +1,7 @@
 {
-  "name": "Drimsim",
-  "zh": "Drimsim",
-  "zhHant": "Drimsim",
+  "names": {
+    "en": "Drimsim"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

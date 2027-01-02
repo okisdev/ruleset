@@ -1,7 +1,9 @@
 {
-  "name": "China Unicom",
-  "zh": "中国联通",
-  "zhHant": "中國聯通",
+  "names": {
+    "en": "China Unicom",
+    "zh-Hans": "中国联通",
+    "zh-Hant": "中國聯通"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "运营商",

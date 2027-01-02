@@ -1,7 +1,7 @@
 {
-  "name": "SO/",
-  "zh": "SO/",
-  "zhHant": "SO/",
+  "names": {
+    "en": "SO/"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "Cityplaza",
-  "zh": "太古城中心",
-  "zhHant": "太古城中心",
+  "names": {
+    "en": "Cityplaza",
+    "zh-Hans": "太古城中心",
+    "zh-Hant": "太古城中心"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

@@ -1,7 +1,9 @@
 {
-  "name": "University of Science and Technology of China",
-  "zh": "中国科学技术大学",
-  "zhHant": "中國科學技術大學",
+  "names": {
+    "en": "University of Science and Technology of China",
+    "zh-Hans": "中国科学技术大学",
+    "zh-Hant": "中國科學技術大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

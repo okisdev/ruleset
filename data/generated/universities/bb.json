@@ -1,6 +1,6 @@
 {
-  "03k9a4n36": {"name":"American University of Barbados","aliases":["AUB","AUBMED","American University of Barbados School of Medicine"],"place":"Bridgetown","position":[-59.579,13.0915],"domains":["aubmed.org"],"url":"https://www.aubmed.org","established":2011,"links":3},
-  "03wm0sn72": {"name":"Barbados Community College","aliases":["BCC"],"place":"Bridgetown","position":[-59.5886,13.105],"domains":["bcc.edu.bb"],"url":"https://www.bcc.edu.bb","established":1968,"links":1},
-  "0428rfx50": {"name":"Bridgetown International University","aliases":["BIUSM"],"place":"Bridgetown","position":[-59.6209,13.0985],"domains":["biumed.com","biuuniversity.org","biu.university"],"url":"https://www.biu.university","established":2017,"links":0},
-  "05p4f7w60": {"name":"University of the West Indies","zh":"西印度群岛大学凯夫山校区","zhHant":"西印度羣島大學凱夫山校區","place":"Bridgetown","position":[-59.6298,13.1346],"domains":["cavehill.uwi.edu"],"url":"https://cavehill.uwi.edu/","established":1948,"links":1}
+  "03k9a4n36": {"names":{"en":"American University of Barbados"},"aliases":["AUB","AUBMED","American University of Barbados School of Medicine"],"place":"Bridgetown","position":[-59.579,13.0915],"domains":["aubmed.org"],"url":"https://www.aubmed.org","established":2011,"links":3},
+  "03wm0sn72": {"names":{"en":"Barbados Community College"},"aliases":["BCC"],"place":"Bridgetown","position":[-59.5886,13.105],"domains":["bcc.edu.bb"],"url":"https://www.bcc.edu.bb","established":1968,"links":1},
+  "0428rfx50": {"names":{"en":"Bridgetown International University"},"aliases":["BIUSM"],"place":"Bridgetown","position":[-59.6209,13.0985],"domains":["biumed.com","biuuniversity.org","biu.university"],"url":"https://www.biu.university","established":2017,"links":0},
+  "05p4f7w60": {"names":{"en":"University of the West Indies","zh-Hans":"西印度群岛大学凯夫山校区","zh-Hant":"西印度羣島大學凱夫山校區"},"place":"Bridgetown","position":[-59.6298,13.1346],"domains":["cavehill.uwi.edu"],"url":"https://cavehill.uwi.edu/","established":1948,"links":1}
 }

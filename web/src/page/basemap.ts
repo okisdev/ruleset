@@ -1,3 +1,4 @@
+import { languageFor } from 'atlas-pipeline/languages';
 import { addProtocol, type Map as World, type ExpressionSpecification, type LayerSpecification } from 'maplibre-gl';
 import { firstZoom, lastZoom, tileAt, tilePath, type Tile } from '../tiles.ts';
 import { detailReader } from './loading.ts';
@@ -84,9 +85,9 @@ export function watchBasemap(map: World, notify: (state: MapStatus) => void) {
   map.on('idle', status);
 }
 
-export function localName({ field }: Pick<Words, 'field'>): ExpressionSpecification {
-  const language = field === 'zhHant' ? 'zh-Hant' : field === 'zh' ? 'zh-Hans' : 'en';
-  return ['coalesce', ['get', 'name:' + language], ['get', field === 'name' ? 'name' : 'name:zh'], ['get', 'name'], ''];
+export function localName({ tag }: Pick<Words, 'tag'>): ExpressionSpecification {
+  const [language] = tag.split('-');
+  return ['coalesce', ['get', `name:${languageFor(tag)}`], ['get', `name:${language}`], ['get', 'name'], ''];
 }
 
 export function localLayers(colors: Palette, words: Words, water: ExpressionSpecification): LayerSpecification[] {

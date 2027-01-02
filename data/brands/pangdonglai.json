@@ -1,7 +1,9 @@
 {
-  "name": "Pangdonglai",
-  "zh": "胖东来",
-  "zhHant": "胖東來",
+  "names": {
+    "en": "Pangdonglai",
+    "zh-Hans": "胖东来",
+    "zh-Hant": "胖東來"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "河南的超市和百货",

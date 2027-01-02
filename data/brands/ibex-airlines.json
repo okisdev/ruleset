@@ -1,7 +1,7 @@
 {
-  "name": "Ibex Airlines",
-  "zh": "Ibex Airlines",
-  "zhHant": "Ibex Airlines",
+  "names": {
+    "en": "Ibex Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

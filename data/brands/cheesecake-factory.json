@@ -1,7 +1,9 @@
 {
-  "name": "The Cheesecake Factory",
-  "zh": "芝乐坊餐厅",
-  "zhHant": "芝樂坊餐廳",
+  "names": {
+    "en": "The Cheesecake Factory",
+    "zh-Hans": "芝乐坊餐厅",
+    "zh-Hant": "芝樂坊餐廳"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的西餐和蛋糕",

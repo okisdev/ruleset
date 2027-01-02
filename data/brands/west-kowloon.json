@@ -1,7 +1,9 @@
 {
-  "name": "West Kowloon Cultural District",
-  "zh": "西九文化区",
-  "zhHant": "西九文化區",
+  "names": {
+    "en": "West Kowloon Cultural District",
+    "zh-Hans": "西九文化区",
+    "zh-Hant": "西九文化區"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "香港的文化区",

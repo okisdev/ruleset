@@ -1,7 +1,9 @@
 {
-  "name": "Clarks",
-  "zh": "其乐",
-  "zhHant": "其樂",
+  "names": {
+    "en": "Clarks",
+    "zh-Hans": "其乐",
+    "zh-Hant": "其樂"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "皮鞋",

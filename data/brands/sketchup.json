@@ -1,7 +1,9 @@
 {
-  "name": "SketchUp",
-  "zh": "草图大师",
-  "zhHant": "草圖大師",
+  "names": {
+    "en": "SketchUp",
+    "zh-Hans": "草图大师",
+    "zh-Hant": "草圖大師"
+  },
   "category": "productivity",
   "type": "software",
   "about": "三维建模",

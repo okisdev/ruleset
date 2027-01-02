@@ -1,7 +1,7 @@
 {
-  "name": "Golochtel",
-  "zh": "Golochtel",
-  "zhHant": "Golochtel",
+  "names": {
+    "en": "Golochtel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "玻利维亚的宽带",

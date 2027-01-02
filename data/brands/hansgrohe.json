@@ -1,7 +1,9 @@
 {
-  "name": "Hansgrohe",
-  "zh": "汉斯格雅",
-  "zhHant": "漢斯格雅",
+  "names": {
+    "en": "Hansgrohe",
+    "zh-Hans": "汉斯格雅",
+    "zh-Hant": "漢斯格雅"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

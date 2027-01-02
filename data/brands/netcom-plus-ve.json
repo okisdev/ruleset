@@ -1,7 +1,7 @@
 {
-  "name": "Netcom Plus",
-  "zh": "Netcom Plus",
-  "zhHant": "Netcom Plus",
+  "names": {
+    "en": "Netcom Plus"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

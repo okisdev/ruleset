@@ -1,7 +1,9 @@
 {
-  "name": "PwC",
-  "zh": "普华永道",
-  "zhHant": "羅兵咸永道",
+  "names": {
+    "en": "PwC",
+    "zh-Hans": "普华永道",
+    "zh-Hant": "羅兵咸永道"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "会计与咨询",

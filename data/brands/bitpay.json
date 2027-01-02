@@ -1,7 +1,7 @@
 {
-  "name": "BitPay",
-  "zh": "BitPay",
-  "zhHant": "BitPay",
+  "names": {
+    "en": "BitPay"
+  },
   "category": "finance",
   "type": "payment",
   "about": "加密货币支付",

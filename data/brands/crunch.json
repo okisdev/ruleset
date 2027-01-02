@@ -1,7 +1,7 @@
 {
-  "name": "Crunch Fitness",
-  "zh": "Crunch Fitness",
-  "zhHant": "Crunch Fitness",
+  "names": {
+    "en": "Crunch Fitness"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "美国的健身房",

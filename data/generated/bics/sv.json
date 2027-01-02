@@ -1,11 +1,11 @@
 {
-  "BACUSVSS": {"name":"Banco Cuscatlan de El Salvador, S.A.","lei":"KNX7SDWKC6VPO07OOC32"},
-  "BCIESVS1": {"name":"Banco Centroamericano de Integración Económica","lei":"549300OLDAMXBPSHIC05"},
-  "BSALSVSS": {"name":"Banco Davivienda Salvadoreño, S.A.","lei":"549300JWNE2R5KAL9F35"},
-  "CAGRSVSS": {"name":"Banco Agricola, S.A.","lei":"549300OOASP1I1T3D205"},
-  "CENRSVSS": {"name":"Banco Central De Reserva De El Salvador","lei":"549300U9H74ZS6M90L15"},
-  "CITISVS1": {"name":"Citibank, National Association","lei":"E57ODZWZ7FF32TWEFA76"},
-  "PRCBSVSS": {"name":"Banco Atlántida El Salvador, S.A.","lei":"529900PU8N1WYQ63WV30"},
-  "SADYSVS2": {"name":"BANCO APOYO INTEGRAL, S.A.","lei":"4469000001DN67GMOS18"},
-  "SHROSVS2": {"name":"SOCIEDAD DE AHORRO Y CREDITO OPTIMA, S.A.","lei":"4469000001EI9C13X491"}
+  "BACUSVSS": {"names":{"en":"Banco Cuscatlan de El Salvador, S.A."},"lei":"KNX7SDWKC6VPO07OOC32"},
+  "BCIESVS1": {"names":{"en":"Banco Centroamericano de Integración Económica"},"lei":"549300OLDAMXBPSHIC05"},
+  "BSALSVSS": {"names":{"en":"Banco Davivienda Salvadoreño, S.A."},"lei":"549300JWNE2R5KAL9F35"},
+  "CAGRSVSS": {"names":{"en":"Banco Agricola, S.A."},"lei":"549300OOASP1I1T3D205"},
+  "CENRSVSS": {"names":{"en":"Banco Central De Reserva De El Salvador"},"lei":"549300U9H74ZS6M90L15"},
+  "CITISVS1": {"names":{"en":"Citibank, National Association"},"lei":"E57ODZWZ7FF32TWEFA76"},
+  "PRCBSVSS": {"names":{"en":"Banco Atlántida El Salvador, S.A."},"lei":"529900PU8N1WYQ63WV30"},
+  "SADYSVS2": {"names":{"en":"BANCO APOYO INTEGRAL, S.A."},"lei":"4469000001DN67GMOS18"},
+  "SHROSVS2": {"names":{"en":"SOCIEDAD DE AHORRO Y CREDITO OPTIMA, S.A."},"lei":"4469000001EI9C13X491"}
 }

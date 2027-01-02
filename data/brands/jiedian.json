@@ -1,7 +1,9 @@
 {
-  "name": "Jiedian",
-  "zh": "街电",
-  "zhHant": "街電",
+  "names": {
+    "en": "Jiedian",
+    "zh-Hans": "街电",
+    "zh-Hant": "街電"
+  },
   "category": "lifestyle",
   "type": "power-bank",
   "about": "共享充电宝",

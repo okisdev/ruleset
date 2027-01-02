@@ -1,7 +1,7 @@
 {
-  "name": "Babycare",
-  "zh": "Babycare",
-  "zhHant": "Babycare",
+  "names": {
+    "en": "Babycare"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "母婴用品",

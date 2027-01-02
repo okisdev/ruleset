@@ -1,7 +1,9 @@
 {
-  "name": "Beike",
-  "zh": "贝壳找房",
-  "zhHant": "貝殼找房",
+  "names": {
+    "en": "Beike",
+    "zh-Hans": "贝壳找房",
+    "zh-Hant": "貝殼找房"
+  },
   "owner": "ke-holdings",
   "category": "lifestyle",
   "type": "rental",

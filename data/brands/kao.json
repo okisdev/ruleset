@@ -1,7 +1,9 @@
 {
-  "name": "Kao",
-  "zh": "花王",
-  "zhHant": "花王",
+  "names": {
+    "en": "Kao",
+    "zh-Hans": "花王",
+    "zh-Hant": "花王"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日化",

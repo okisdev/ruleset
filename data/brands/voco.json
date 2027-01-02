@@ -1,7 +1,9 @@
 {
-  "name": "voco hotels",
-  "zh": "voco 酒店",
-  "zhHant": "voco 酒店",
+  "names": {
+    "en": "voco hotels",
+    "zh-Hans": "voco 酒店",
+    "zh-Hant": "voco 酒店"
+  },
   "owner": "ihg",
   "category": "lifestyle",
   "type": "lodging",

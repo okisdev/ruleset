@@ -1,7 +1,7 @@
 {
-  "name": "Contabo",
-  "zh": "Contabo",
-  "zhHant": "Contabo",
+  "names": {
+    "en": "Contabo"
+  },
   "category": "cloud",
   "type": "software",
   "about": "云主机",

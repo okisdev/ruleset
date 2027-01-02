@@ -1,7 +1,7 @@
 {
-  "name": "HashiCorp",
-  "zh": "HashiCorp",
-  "zhHant": "HashiCorp",
+  "names": {
+    "en": "HashiCorp"
+  },
   "category": "developer",
   "type": "software",
   "domains": [

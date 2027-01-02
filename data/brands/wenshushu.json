@@ -1,7 +1,9 @@
 {
-  "name": "Wenshushu",
-  "zh": "文叔叔",
-  "zhHant": "文叔叔",
+  "names": {
+    "en": "Wenshushu",
+    "zh-Hans": "文叔叔",
+    "zh-Hant": "文叔叔"
+  },
   "category": "storage",
   "type": "software",
   "domains": [

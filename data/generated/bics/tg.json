@@ -1,8 +1,8 @@
 {
-  "AFRITGTG": {"name":"BANK OF AFRICA - TOGO","lei":"254900OILIG0WH5DZV51"},
-  "BOADTGTG": {"name":"Banque Ouest Africaine de Développement","lei":"529900LIZJABE4JJS826"},
-  "CORITGTG": {"name":"CORIS BANK INTERNATIONAL TOGO","lei":"2549003LUQ6579FHYJ10"},
-  "EBIDTGTG": {"name":"ECOWAS Bank for Investment and Development (EBID)","lei":"254900PFQCTY6E3ITY27"},
-  "ECOCTGTG": {"name":"Ecobank - Togo","lei":"2549004I3EACJ9G3IL08"},
-  "ORBKTGTG": {"name":"ORABANK TOGO SA","lei":"254900Q0ZRUEH4K58231"}
+  "AFRITGTG": {"names":{"en":"BANK OF AFRICA - TOGO"},"lei":"254900OILIG0WH5DZV51"},
+  "BOADTGTG": {"names":{"en":"Banque Ouest Africaine de Développement"},"lei":"529900LIZJABE4JJS826"},
+  "CORITGTG": {"names":{"en":"CORIS BANK INTERNATIONAL TOGO"},"lei":"2549003LUQ6579FHYJ10"},
+  "EBIDTGTG": {"names":{"en":"ECOWAS Bank for Investment and Development (EBID)"},"lei":"254900PFQCTY6E3ITY27"},
+  "ECOCTGTG": {"names":{"en":"Ecobank - Togo"},"lei":"2549004I3EACJ9G3IL08"},
+  "ORBKTGTG": {"names":{"en":"ORABANK TOGO SA"},"lei":"254900Q0ZRUEH4K58231"}
 }

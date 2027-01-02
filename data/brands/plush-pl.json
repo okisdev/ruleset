@@ -1,7 +1,9 @@
 {
-  "name": "Plush Poland",
-  "zh": "Plush 波兰",
-  "zhHant": "Plush 波蘭",
+  "names": {
+    "en": "Plush Poland",
+    "zh-Hans": "Plush 波兰",
+    "zh-Hant": "Plush 波蘭"
+  },
   "owner": "polsat-plus",
   "category": "lifestyle",
   "type": "telecom",

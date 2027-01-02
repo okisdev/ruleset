@@ -1,7 +1,7 @@
 {
-  "name": "SomCable",
-  "zh": "SomCable",
-  "zhHant": "SomCable",
+  "names": {
+    "en": "SomCable"
+  },
   "owner": "somcable",
   "category": "lifestyle",
   "type": "telecom",

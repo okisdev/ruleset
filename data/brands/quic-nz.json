@@ -1,7 +1,7 @@
 {
-  "name": "Quic",
-  "zh": "Quic",
-  "zhHant": "Quic",
+  "names": {
+    "en": "Quic"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

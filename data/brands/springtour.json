@@ -1,7 +1,9 @@
 {
-  "name": "Spring Tour",
-  "zh": "春秋旅游",
-  "zhHant": "春秋旅遊",
+  "names": {
+    "en": "Spring Tour",
+    "zh-Hans": "春秋旅游",
+    "zh-Hant": "春秋旅遊"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "旅行社",

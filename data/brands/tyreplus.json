@@ -1,7 +1,9 @@
 {
-  "name": "Tyreplus",
-  "zh": "驰加",
-  "zhHant": "馳加",
+  "names": {
+    "en": "Tyreplus",
+    "zh-Hans": "驰加",
+    "zh-Hant": "馳加"
+  },
   "owner": "michelin",
   "category": "lifestyle",
   "type": "car-care",

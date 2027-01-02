@@ -1,9 +1,9 @@
 {
-  "00673mt18": {"name":"North Okkalapa General Hospital","local":"မြောက် ဥက္ကလာပဆေးရုံ","place":"Yangon","position":[96.1573,16.9012],"established":1940,"links":3},
-  "01ttpsp54": {"name":"East Yangon General Hospital","local":"ရန်ကုန် အရှေ့ပိုင်း ဆေးရုံ","place":"Yangon","position":[96.2,16.7667],"established":1950,"links":3},
-  "02sd61b37": {"name":"Yangon ENT Hospital","local":"ရန်ကုန် နား နှာခေါင်း လည်ချောင်း ဆေးရုံ","aliases":["Yangon Ear, Nose and Throat Hospital"],"place":"Yangon","position":[96.1667,16.8],"established":2000,"links":3},
-  "03vyfst28": {"name":"Yangon General Hospital","zh":"仰光综合医院","zhHant":"仰光綜合醫院","local":"ရန်ကုန်ပြည်သူ့ဆေးရုံကြီး","aliases":["Rangoon General Hospital","YGH"],"place":"Yangon","position":[96.1481,16.7789],"domains":["yghhealthcare.org"],"url":"https://yghhealthcare.org","established":1899,"links":6},
-  "045twjx32": {"name":"West Yangon General Hospital","local":"ရန်ကုန် အနောက်ပိုင်း ဆေးရုံ","place":"Yangon","position":[96.1255,16.7961],"established":1950,"links":3},
-  "04jn7v116": {"name":"Yangon Children's Hospital","local":"ရန်ကုန်ကလေးဆေးရုံကြီ","aliases":["Jamatkhana Hospital","YCH"],"place":"Yangon","position":[96.1364,16.7883],"established":1960,"links":4},
-  "04x2gpd09": {"name":"Yangon Central Women's Hospital","zh":"仰光中央妇女医院","zhHant":"仰光中央婦女醫院","local":"ရန်ကုန် ဗဟို အမျိုးသမီး ဆေးရုံ","aliases":["Dufferin Hospital"],"place":"Yangon","position":[96.1418,16.7815],"established":1887,"links":3}
+  "00673mt18": {"names":{"en":"North Okkalapa General Hospital","my":"မြောက် ဥက္ကလာပဆေးရုံ"},"place":"Yangon","position":[96.1573,16.9012],"established":1940,"links":3},
+  "01ttpsp54": {"names":{"en":"East Yangon General Hospital","my":"ရန်ကုန် အရှေ့ပိုင်း ဆေးရုံ"},"place":"Yangon","position":[96.2,16.7667],"established":1950,"links":3},
+  "02sd61b37": {"names":{"en":"Yangon ENT Hospital","my":"ရန်ကုန် နား နှာခေါင်း လည်ချောင်း ဆေးရုံ"},"aliases":["Yangon Ear, Nose and Throat Hospital"],"place":"Yangon","position":[96.1667,16.8],"established":2000,"links":3},
+  "03vyfst28": {"names":{"en":"Yangon General Hospital","zh-Hans":"仰光综合医院","zh-Hant":"仰光綜合醫院","my":"ရန်ကုန်ပြည်သူ့ဆေးရုံကြီး"},"aliases":["Rangoon General Hospital","YGH"],"place":"Yangon","position":[96.1481,16.7789],"domains":["yghhealthcare.org"],"url":"https://yghhealthcare.org","established":1899,"links":6},
+  "045twjx32": {"names":{"en":"West Yangon General Hospital","my":"ရန်ကုန် အနောက်ပိုင်း ဆေးရုံ"},"place":"Yangon","position":[96.1255,16.7961],"established":1950,"links":3},
+  "04jn7v116": {"names":{"en":"Yangon Children's Hospital","my":"ရန်ကုန်ကလေးဆေးရုံကြီ"},"aliases":["Jamatkhana Hospital","YCH"],"place":"Yangon","position":[96.1364,16.7883],"established":1960,"links":4},
+  "04x2gpd09": {"names":{"en":"Yangon Central Women's Hospital","zh-Hans":"仰光中央妇女医院","zh-Hant":"仰光中央婦女醫院","my":"ရန်ကုန် ဗဟို အမျိုးသမီး ဆေးရုံ"},"aliases":["Dufferin Hospital"],"place":"Yangon","position":[96.1418,16.7815],"established":1887,"links":3}
 }

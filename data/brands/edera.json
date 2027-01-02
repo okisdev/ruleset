@@ -1,7 +1,7 @@
 {
-  "name": "EDERA",
-  "zh": "EDERA",
-  "zhHant": "EDERA",
+  "names": {
+    "en": "EDERA"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

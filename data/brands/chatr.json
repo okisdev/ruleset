@@ -1,7 +1,7 @@
 {
-  "name": "chatr",
-  "zh": "chatr",
-  "zhHant": "chatr",
+  "names": {
+    "en": "chatr"
+  },
   "owner": "rogers",
   "category": "lifestyle",
   "type": "telecom",

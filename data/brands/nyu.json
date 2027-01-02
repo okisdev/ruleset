@@ -1,7 +1,9 @@
 {
-  "name": "New York University",
-  "zh": "纽约大学",
-  "zhHant": "紐約大學",
+  "names": {
+    "en": "New York University",
+    "zh-Hans": "纽约大学",
+    "zh-Hant": "紐約大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

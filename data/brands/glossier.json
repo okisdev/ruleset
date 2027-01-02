@@ -1,7 +1,7 @@
 {
-  "name": "Glossier",
-  "zh": "Glossier",
-  "zhHant": "Glossier",
+  "names": {
+    "en": "Glossier"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "美国的化妆品",

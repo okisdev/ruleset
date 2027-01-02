@@ -1,4 +1,4 @@
 {
-  "ouani-airport": {"iata":"AJN","icao":"FMCV","type":"medium","name":"Ouani Airport","zh":"昂儒昂机场","zhHant":"昂儒昂機場","city":"km-ouani","timezone":"Indian/Comoro","position":[44.43,-12.131]},
-  "prince-said-ibrahim-international-airport": {"iata":"HAH","icao":"FMCH","type":"medium","name":"Prince Said Ibrahim International Airport","zh":"赛义德·易卜拉欣王子国际机场","zhHant":"賽義德·易卜拉欣王子國際機場","city":"km-moroni","timezone":"Indian/Comoro","position":[43.2719,-11.5337]}
+  "ouani-airport": {"iata":"AJN","icao":"FMCV","type":"medium","names":{"en":"Ouani Airport","zh-Hans":"昂儒昂机场","zh-Hant":"昂儒昂機場"},"city":"km-ouani","timezone":"Indian/Comoro","position":[44.43,-12.131]},
+  "prince-said-ibrahim-international-airport": {"iata":"HAH","icao":"FMCH","type":"medium","names":{"en":"Prince Said Ibrahim International Airport","zh-Hans":"赛义德·易卜拉欣王子国际机场","zh-Hant":"賽義德·易卜拉欣王子國際機場"},"city":"km-moroni","timezone":"Indian/Comoro","position":[43.2719,-11.5337]}
 }

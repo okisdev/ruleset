@@ -1,7 +1,7 @@
 {
-  "name": "HanaCell",
-  "zh": "HanaCell",
-  "zhHant": "HanaCell",
+  "names": {
+    "en": "HanaCell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

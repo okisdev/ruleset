@@ -1,7 +1,9 @@
 {
-  "name": "The Commercial Press",
-  "zh": "商务印书馆（香港）",
-  "zhHant": "商務印書館（香港）",
+  "names": {
+    "en": "The Commercial Press",
+    "zh-Hans": "商务印书馆（香港）",
+    "zh-Hant": "商務印書館（香港）"
+  },
   "category": "shopping",
   "type": "books",
   "about": "香港的书店",

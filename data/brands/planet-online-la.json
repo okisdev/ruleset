@@ -1,7 +1,9 @@
 {
-  "name": "Planet Online Laos",
-  "zh": "Planet Online 老挝",
-  "zhHant": "Planet Online 老撾",
+  "names": {
+    "en": "Planet Online Laos",
+    "zh-Hans": "Planet Online 老挝",
+    "zh-Hant": "Planet Online 老撾"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "老挝的宽带",

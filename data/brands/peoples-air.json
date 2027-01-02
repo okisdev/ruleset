@@ -1,7 +1,7 @@
 {
-  "name": "People's",
-  "zh": "People's",
-  "zhHant": "People's",
+  "names": {
+    "en": "People's"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "奥地利的航空公司",

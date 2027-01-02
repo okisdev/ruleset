@@ -1,7 +1,7 @@
 {
-  "name": "Ghost",
-  "zh": "Ghost",
-  "zhHant": "Ghost",
+  "names": {
+    "en": "Ghost"
+  },
   "category": "news",
   "type": "software",
   "about": "博客平台",

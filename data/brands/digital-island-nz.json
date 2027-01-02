@@ -1,7 +1,7 @@
 {
-  "name": "Digital Island",
-  "zh": "Digital Island",
-  "zhHant": "Digital Island",
+  "names": {
+    "en": "Digital Island"
+  },
   "owner": "spark-nz",
   "category": "lifestyle",
   "type": "telecom",

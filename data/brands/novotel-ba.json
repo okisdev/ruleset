@@ -1,7 +1,7 @@
 {
-  "name": "Novotel Bosnia and Herzegovina",
-  "zh": "Novotel Bosnia and Herzegovina",
-  "zhHant": "Novotel Bosnia and Herzegovina",
+  "names": {
+    "en": "Novotel Bosnia and Herzegovina"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波斯尼亚和黑塞哥维那的虚拟运营商",

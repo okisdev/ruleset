@@ -1,7 +1,9 @@
 {
-  "name": "Nova Iceland",
-  "zh": "Nova 冰岛",
-  "zhHant": "Nova 冰島",
+  "names": {
+    "en": "Nova Iceland",
+    "zh-Hans": "Nova 冰岛",
+    "zh-Hant": "Nova 冰島"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "冰岛的运营商",

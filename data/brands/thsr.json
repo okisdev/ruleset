@@ -1,7 +1,9 @@
 {
-  "name": "Taiwan High Speed Rail",
-  "zh": "台湾高铁",
-  "zhHant": "台灣高鐵",
+  "names": {
+    "en": "Taiwan High Speed Rail",
+    "zh-Hans": "台湾高铁",
+    "zh-Hant": "台灣高鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "台湾的高速铁路",

@@ -1,7 +1,7 @@
 {
-  "name": "ValueJet",
-  "zh": "ValueJet",
-  "zhHant": "ValueJet",
+  "names": {
+    "en": "ValueJet"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "尼日利亚的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "LeetCode",
-  "zh": "力扣",
-  "zhHant": "力扣",
+  "names": {
+    "en": "LeetCode",
+    "zh-Hans": "力扣",
+    "zh-Hant": "力扣"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "编程刷题",

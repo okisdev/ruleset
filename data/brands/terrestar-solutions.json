@@ -1,7 +1,7 @@
 {
-  "name": "Terrestar Solutions",
-  "zh": "Terrestar Solutions",
-  "zhHant": "Terrestar Solutions",
+  "names": {
+    "en": "Terrestar Solutions"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的卫星通信",

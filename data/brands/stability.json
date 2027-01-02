@@ -1,7 +1,7 @@
 {
-  "name": "Stability AI",
-  "zh": "Stability AI",
-  "zhHant": "Stability AI",
+  "names": {
+    "en": "Stability AI"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

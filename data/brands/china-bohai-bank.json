@@ -1,7 +1,9 @@
 {
-  "name": "China Bohai Bank",
-  "zh": "渤海银行",
-  "zhHant": "渤海銀行",
+  "names": {
+    "en": "China Bohai Bank",
+    "zh-Hans": "渤海银行",
+    "zh-Hant": "渤海銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

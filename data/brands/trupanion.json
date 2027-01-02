@@ -1,7 +1,7 @@
 {
-  "name": "Trupanion",
-  "zh": "Trupanion",
-  "zhHant": "Trupanion",
+  "names": {
+    "en": "Trupanion"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "宠物保险",

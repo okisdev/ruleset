@@ -1,7 +1,9 @@
 {
-  "name": "Vitamix",
-  "zh": "维他密斯",
-  "zhHant": "維他密斯",
+  "names": {
+    "en": "Vitamix",
+    "zh-Hans": "维他密斯",
+    "zh-Hant": "維他密斯"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "破壁机",

@@ -1,7 +1,7 @@
 {
-  "haapai": {"name":"Ha'apai","zh":"哈派","zhHant":"哈派","subdivision":"02","position":[-174.3489,-19.8033],"timezone":"Pacific/Tongatapu","wikidata":"Q4494291"},
-  "neiafu": {"name":"Neiafu","zh":"内亚富","zhHant":"內亞富","subdivision":"05","position":[-173.9833,-18.6496],"timezone":"Pacific/Tongatapu","population":7400,"wikidata":"Q1025393"},
-  "niuatoputapu": {"name":"Niuatoputapu","zh":"纽阿托普塔普岛","zhHant":"紐阿托普塔普島","position":[-173.779,-15.9593],"timezone":"Pacific/Tongatapu","wikidata":"Q1144842"},
-  "nukualofa": {"name":"Nuku'alofa","zh":"努库阿洛法","zhHant":"努庫阿洛法","subdivision":"04","position":[-175.2206,-21.1385],"timezone":"Pacific/Tongatapu","population":43000,"wikidata":"Q38834"},
-  "vavau": {"name":"Vava'u","zh":"瓦瓦乌","zhHant":"瓦瓦烏","subdivision":"05","position":[-174,-18.6],"timezone":"Pacific/Tongatapu","wikidata":"Q20456736"}
+  "haapai": {"names":{"en":"Ha'apai","zh-Hans":"哈派","zh-Hant":"哈派"},"subdivision":"02","position":[-174.3489,-19.8033],"timezone":"Pacific/Tongatapu","wikidata":"Q4494291"},
+  "neiafu": {"names":{"en":"Neiafu","zh-Hans":"内亚富","zh-Hant":"內亞富"},"subdivision":"05","position":[-173.9833,-18.6496],"timezone":"Pacific/Tongatapu","population":7400,"wikidata":"Q1025393"},
+  "niuatoputapu": {"names":{"en":"Niuatoputapu","zh-Hans":"纽阿托普塔普岛","zh-Hant":"紐阿托普塔普島"},"position":[-173.779,-15.9593],"timezone":"Pacific/Tongatapu","wikidata":"Q1144842"},
+  "nukualofa": {"names":{"en":"Nuku'alofa","zh-Hans":"努库阿洛法","zh-Hant":"努庫阿洛法"},"subdivision":"04","position":[-175.2206,-21.1385],"timezone":"Pacific/Tongatapu","population":43000,"wikidata":"Q38834"},
+  "vavau": {"names":{"en":"Vava'u","zh-Hans":"瓦瓦乌","zh-Hant":"瓦瓦烏"},"subdivision":"05","position":[-174,-18.6],"timezone":"Pacific/Tongatapu","wikidata":"Q20456736"}
 }

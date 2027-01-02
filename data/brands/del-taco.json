@@ -1,7 +1,7 @@
 {
-  "name": "Del Taco",
-  "zh": "Del Taco",
-  "zhHant": "Del Taco",
+  "names": {
+    "en": "Del Taco"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的墨西哥菜",

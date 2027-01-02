@@ -1,7 +1,7 @@
 {
-  "name": "MI NTA",
-  "zh": "MI NTA",
-  "zhHant": "MI NTA",
+  "names": {
+    "en": "MI NTA"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马绍尔群岛的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Prince Jewellery & Watch",
-  "zh": "太子珠宝钟表",
-  "zhHant": "太子珠寶鐘錶",
+  "names": {
+    "en": "Prince Jewellery & Watch",
+    "zh-Hans": "太子珠宝钟表",
+    "zh-Hant": "太子珠寶鐘錶"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "香港的钟表店",

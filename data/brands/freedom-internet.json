@@ -1,7 +1,7 @@
 {
-  "name": "Freedom Internet",
-  "zh": "Freedom Internet",
-  "zhHant": "Freedom Internet",
+  "names": {
+    "en": "Freedom Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "荷兰的宽带",

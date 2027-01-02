@@ -1,7 +1,7 @@
 {
-  "name": "Samantel",
-  "zh": "Samantel",
-  "zhHant": "Samantel",
+  "names": {
+    "en": "Samantel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "MissNet",
-  "zh": "MissNet",
-  "zhHant": "MissNet",
+  "names": {
+    "en": "MissNet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波斯尼亚和黑塞哥维那的宽带",

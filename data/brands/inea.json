@@ -1,7 +1,7 @@
 {
-  "name": "INEA",
-  "zh": "INEA",
-  "zhHant": "INEA",
+  "names": {
+    "en": "INEA"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的虚拟运营商",

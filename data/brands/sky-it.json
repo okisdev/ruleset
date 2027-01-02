@@ -1,7 +1,9 @@
 {
-  "name": "Sky Italy",
-  "zh": "Sky 意大利",
-  "zhHant": "Sky 意大利",
+  "names": {
+    "en": "Sky Italy",
+    "zh-Hans": "Sky 意大利",
+    "zh-Hant": "Sky 意大利"
+  },
   "owner": "comcast",
   "category": "lifestyle",
   "type": "telecom",

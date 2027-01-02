@@ -1,7 +1,9 @@
 {
-  "name": "Netmarble",
-  "zh": "网石",
-  "zhHant": "網石",
+  "names": {
+    "en": "Netmarble",
+    "zh-Hans": "网石",
+    "zh-Hant": "網石"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "手机游戏",

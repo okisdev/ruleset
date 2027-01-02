@@ -1,7 +1,9 @@
 {
-  "name": "Khan Academy",
-  "zh": "可汗学院",
-  "zhHant": "可汗學院",
+  "names": {
+    "en": "Khan Academy",
+    "zh-Hans": "可汗学院",
+    "zh-Hant": "可汗學院"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "在线课程",

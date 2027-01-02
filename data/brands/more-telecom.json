@@ -1,7 +1,7 @@
 {
-  "name": "More Telecom",
-  "zh": "More Telecom",
-  "zhHant": "More Telecom",
+  "names": {
+    "en": "More Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

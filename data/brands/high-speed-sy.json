@@ -1,7 +1,9 @@
 {
-  "name": "High Speed Syria",
-  "zh": "High Speed 叙利亚",
-  "zhHant": "High Speed 敘利亞",
+  "names": {
+    "en": "High Speed Syria",
+    "zh-Hans": "High Speed 叙利亚",
+    "zh-Hant": "High Speed 敘利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "叙利亚的宽带",

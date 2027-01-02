@@ -1,7 +1,7 @@
 {
-  "name": "SUN Mobile",
-  "zh": "SUN Mobile",
-  "zhHant": "SUN Mobile",
+  "names": {
+    "en": "SUN Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "香港的虚拟运营商",

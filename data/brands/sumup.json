@@ -1,7 +1,7 @@
 {
-  "name": "SumUp",
-  "zh": "SumUp",
-  "zhHant": "SumUp",
+  "names": {
+    "en": "SumUp"
+  },
   "category": "finance",
   "type": "payment",
   "about": "商户收单",

@@ -1,7 +1,7 @@
 {
-  "name": "ClearPath Networks",
-  "zh": "ClearPath Networks",
-  "zhHant": "ClearPath Networks",
+  "names": {
+    "en": "ClearPath Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "菲律宾的宽带",

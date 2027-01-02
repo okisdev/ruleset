@@ -1,7 +1,7 @@
 {
-  "name": "Moose Mobile",
-  "zh": "Moose Mobile",
-  "zhHant": "Moose Mobile",
+  "names": {
+    "en": "Moose Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

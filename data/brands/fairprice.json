@@ -1,7 +1,9 @@
 {
-  "name": "NTUC FairPrice",
-  "zh": "职总平价合作社",
-  "zhHant": "職總平價合作社",
+  "names": {
+    "en": "NTUC FairPrice",
+    "zh-Hans": "职总平价合作社",
+    "zh-Hant": "職總平價合作社"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "新加坡的超市",

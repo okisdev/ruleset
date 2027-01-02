@@ -1,7 +1,9 @@
 {
-  "name": "MTS Belarus",
-  "zh": "MTS 白俄罗斯",
-  "zhHant": "MTS 白俄羅斯",
+  "names": {
+    "en": "MTS Belarus",
+    "zh-Hans": "MTS 白俄罗斯",
+    "zh-Hant": "MTS 白俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "白俄罗斯的运营商",

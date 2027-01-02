@@ -1,7 +1,9 @@
 {
-  "name": "Baidu",
-  "zh": "百度",
-  "zhHant": "百度",
+  "names": {
+    "en": "Baidu",
+    "zh-Hans": "百度",
+    "zh-Hant": "百度"
+  },
   "owner": "baidu",
   "category": "platform",
   "type": "software",

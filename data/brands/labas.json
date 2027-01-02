@@ -1,7 +1,7 @@
 {
-  "name": "Labas",
-  "zh": "Labas",
-  "zhHant": "Labas",
+  "names": {
+    "en": "Labas"
+  },
   "owner": "bite-group",
   "category": "lifestyle",
   "type": "telecom",

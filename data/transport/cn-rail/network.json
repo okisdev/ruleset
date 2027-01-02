@@ -1,8 +1,10 @@
 {
   "id": "cn-rail",
-  "name": "China Railway",
-  "zh": "中国铁路",
-  "zhHant": "中國鐵路",
+  "names": {
+    "en": "China Railway",
+    "zh-Hans": "中国铁路",
+    "zh-Hant": "中國鐵路"
+  },
   "aliases": [
     "国铁",
     "國鐵",

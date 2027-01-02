@@ -1,7 +1,7 @@
 {
-  "name": "Argos",
-  "zh": "Argos",
-  "zhHant": "Argos",
+  "names": {
+    "en": "Argos"
+  },
   "category": "shopping",
   "type": "household",
   "about": "英国的零售",

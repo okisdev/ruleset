@@ -1,7 +1,7 @@
 {
-  "name": "BJ's Restaurants",
-  "zh": "BJ's Restaurants",
-  "zhHant": "BJ's Restaurants",
+  "names": {
+    "en": "BJ's Restaurants"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的餐厅",

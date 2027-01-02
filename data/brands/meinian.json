@@ -1,7 +1,9 @@
 {
-  "name": "Meinian Health",
-  "zh": "美年大健康",
-  "zhHant": "美年大健康",
+  "names": {
+    "en": "Meinian Health",
+    "zh-Hans": "美年大健康",
+    "zh-Hant": "美年大健康"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "体检",

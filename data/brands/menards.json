@@ -1,7 +1,7 @@
 {
-  "name": "Menards",
-  "zh": "Menards",
-  "zhHant": "Menards",
+  "names": {
+    "en": "Menards"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "美国的家装卖场",

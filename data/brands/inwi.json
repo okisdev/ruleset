@@ -1,7 +1,7 @@
 {
-  "name": "inwi",
-  "zh": "inwi",
-  "zhHant": "inwi",
+  "names": {
+    "en": "inwi"
+  },
   "owner": "wana-corporate",
   "category": "lifestyle",
   "type": "telecom",

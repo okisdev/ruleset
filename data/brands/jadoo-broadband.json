@@ -1,7 +1,7 @@
 {
-  "name": "Jadoo Broadband",
-  "zh": "Jadoo Broadband",
-  "zhHant": "Jadoo Broadband",
+  "names": {
+    "en": "Jadoo Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "RailWire",
-  "zh": "RailWire",
-  "zhHant": "RailWire",
+  "names": {
+    "en": "RailWire"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

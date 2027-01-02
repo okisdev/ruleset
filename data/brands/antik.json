@@ -1,7 +1,7 @@
 {
-  "name": "ANTIK Telecom",
-  "zh": "ANTIK Telecom",
-  "zhHant": "ANTIK Telecom",
+  "names": {
+    "en": "ANTIK Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯洛伐克的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "SSi Canada",
-  "zh": "SSi 加拿大",
-  "zhHant": "SSi 加拿大",
+  "names": {
+    "en": "SSi Canada",
+    "zh-Hans": "SSi 加拿大",
+    "zh-Hant": "SSi 加拿大"
+  },
   "owner": "ssi-canada",
   "category": "lifestyle",
   "type": "telecom",

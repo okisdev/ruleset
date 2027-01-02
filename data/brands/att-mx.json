@@ -1,7 +1,9 @@
 {
-  "name": "AT&T Mexico",
-  "zh": "AT&T 墨西哥",
-  "zhHant": "AT&T 墨西哥",
+  "names": {
+    "en": "AT&T Mexico",
+    "zh-Hans": "AT&T 墨西哥",
+    "zh-Hant": "AT&T 墨西哥"
+  },
   "owner": "att",
   "category": "lifestyle",
   "type": "telecom",

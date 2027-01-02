@@ -1,7 +1,9 @@
 {
-  "name": "Broadband Plus Lebanon",
-  "zh": "Broadband Plus 黎巴嫩",
-  "zhHant": "Broadband Plus 黎巴嫩",
+  "names": {
+    "en": "Broadband Plus Lebanon",
+    "zh-Hans": "Broadband Plus 黎巴嫩",
+    "zh-Hant": "Broadband Plus 黎巴嫩"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "黎巴嫩的宽带",

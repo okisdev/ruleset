@@ -1,7 +1,7 @@
 {
-  "name": "WTC Communications",
-  "zh": "WTC Communications",
-  "zhHant": "WTC Communications",
+  "names": {
+    "en": "WTC Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

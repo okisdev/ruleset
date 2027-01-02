@@ -1,7 +1,7 @@
 {
-  "name": "Blue Nile",
-  "zh": "Blue Nile",
-  "zhHant": "Blue Nile",
+  "names": {
+    "en": "Blue Nile"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "网售钻石",

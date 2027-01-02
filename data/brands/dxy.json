@@ -1,7 +1,9 @@
 {
-  "name": "DXY",
-  "zh": "丁香园",
-  "zhHant": "丁香園",
+  "names": {
+    "en": "DXY",
+    "zh-Hans": "丁香园",
+    "zh-Hant": "丁香園"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "医学内容",

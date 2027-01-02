@@ -1,7 +1,9 @@
 {
-  "name": "Golden Harvest",
-  "zh": "嘉禾院线",
-  "zhHant": "嘉禾院線",
+  "names": {
+    "en": "Golden Harvest",
+    "zh-Hans": "嘉禾院线",
+    "zh-Hant": "嘉禾院線"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "香港的影院",

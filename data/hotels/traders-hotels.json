@@ -1,4 +1,4 @@
 {
-  "traders-hotel-kuala-lumpur": {"region":"my","name":"Traders Hotel, Kuala Lumpur","city":"Kuala Lumpur","address":"Persiaran KLCC, 50088","phone":"+60323329888","url":"https://www.shangri-la.com/kualalumpur/traders","position":[101.715,3.154],"source":"https://overturemaps.org/","checked":"2026-12-28"},
-  "traders-hotel-qaryat-al-beri-abu-dhabi": {"region":"ae","name":"Traders Hotel, Qaryat Al Beri, Abu Dhabi","city":"Abu Dhabi","address":"Khor Al Maqta, Qaryat Al Beri, 63171","phone":"+97125108888","url":"https://www.shangri-la.com/abudhabi/traders","position":[54.4915,24.4126],"source":"https://overturemaps.org/","checked":"2026-12-28"}
+  "traders-hotel-kuala-lumpur": {"region":"my","names":{"en":"Traders Hotel, Kuala Lumpur"},"city":"Kuala Lumpur","address":"Persiaran KLCC, 50088","phone":"+60323329888","url":"https://www.shangri-la.com/kualalumpur/traders","position":[101.715,3.154],"source":"https://overturemaps.org/","checked":"2026-12-28"},
+  "traders-hotel-qaryat-al-beri-abu-dhabi": {"region":"ae","names":{"en":"Traders Hotel, Qaryat Al Beri, Abu Dhabi"},"city":"Abu Dhabi","address":"Khor Al Maqta, Qaryat Al Beri, 63171","phone":"+97125108888","url":"https://www.shangri-la.com/abudhabi/traders","position":[54.4915,24.4126],"source":"https://overturemaps.org/","checked":"2026-12-28"}
 }

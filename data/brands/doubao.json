@@ -1,7 +1,9 @@
 {
-  "name": "Doubao",
-  "zh": "豆包",
-  "zhHant": "豆包",
+  "names": {
+    "en": "Doubao",
+    "zh-Hans": "豆包",
+    "zh-Hant": "豆包"
+  },
   "owner": "bytedance",
   "category": "ai",
   "type": "ai",

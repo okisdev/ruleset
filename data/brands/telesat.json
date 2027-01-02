@@ -1,7 +1,7 @@
 {
-  "name": "Telesat",
-  "zh": "Telesat",
-  "zhHant": "Telesat",
+  "names": {
+    "en": "Telesat"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大、美国的卫星通信",

@@ -1,7 +1,7 @@
 {
-  "name": "Vagaro",
-  "zh": "Vagaro",
-  "zhHant": "Vagaro",
+  "names": {
+    "en": "Vagaro"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美容预约",

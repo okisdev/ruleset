@@ -1,7 +1,7 @@
 {
-  "name": "Cruzeiro Celular",
-  "zh": "Cruzeiro Celular",
-  "zhHant": "Cruzeiro Celular",
+  "names": {
+    "en": "Cruzeiro Celular"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

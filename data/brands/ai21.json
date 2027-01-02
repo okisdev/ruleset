@@ -1,7 +1,7 @@
 {
-  "name": "AI21 Labs",
-  "zh": "AI21 Labs",
-  "zhHant": "AI21 Labs",
+  "names": {
+    "en": "AI21 Labs"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

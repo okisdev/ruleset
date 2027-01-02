@@ -1,7 +1,9 @@
 {
-  "name": "BNP Paribas",
-  "zh": "法国巴黎银行",
-  "zhHant": "法國巴黎銀行",
+  "names": {
+    "en": "BNP Paribas",
+    "zh-Hans": "法国巴黎银行",
+    "zh-Hant": "法國巴黎銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "法国的银行",

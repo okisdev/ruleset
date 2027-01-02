@@ -1,7 +1,7 @@
 {
-  "name": "ALLO Fiber",
-  "zh": "ALLO Fiber",
-  "zhHant": "ALLO Fiber",
+  "names": {
+    "en": "ALLO Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

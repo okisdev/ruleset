@@ -1,7 +1,9 @@
 {
-  "name": "CoCo Ichibanya",
-  "zh": "CoCo 壹番屋",
-  "zhHant": "CoCo 壹番屋",
+  "names": {
+    "en": "CoCo Ichibanya",
+    "zh-Hans": "CoCo 壹番屋",
+    "zh-Hant": "CoCo 壹番屋"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "咖喱",

@@ -1,7 +1,9 @@
 {
-  "name": "Access Haiti",
-  "zh": "Access 海地",
-  "zhHant": "Access 海地",
+  "names": {
+    "en": "Access Haiti",
+    "zh-Hans": "Access 海地",
+    "zh-Hant": "Access 海地"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "海地的宽带",

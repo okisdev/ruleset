@@ -1,7 +1,9 @@
 {
-  "name": "Nova Greece",
-  "zh": "Nova 希腊",
-  "zhHant": "Nova 希臘",
+  "names": {
+    "en": "Nova Greece",
+    "zh-Hans": "Nova 希腊",
+    "zh-Hant": "Nova 希臘"
+  },
   "owner": "united-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Tsinghua University",
-  "zh": "清华大学",
-  "zhHant": "清華大學",
+  "names": {
+    "en": "Tsinghua University",
+    "zh-Hans": "清华大学",
+    "zh-Hant": "清華大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

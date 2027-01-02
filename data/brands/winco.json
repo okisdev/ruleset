@@ -1,7 +1,7 @@
 {
-  "name": "WinCo Foods",
-  "zh": "WinCo Foods",
-  "zhHant": "WinCo Foods",
+  "names": {
+    "en": "WinCo Foods"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的超市",

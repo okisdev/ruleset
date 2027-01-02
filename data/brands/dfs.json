@@ -1,7 +1,7 @@
 {
-  "name": "DFS",
-  "zh": "DFS",
-  "zhHant": "DFS",
+  "names": {
+    "en": "DFS"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "duty-free",

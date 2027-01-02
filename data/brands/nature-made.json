@@ -1,7 +1,9 @@
 {
-  "name": "Nature Made",
-  "zh": "莱萃美",
-  "zhHant": "萊萃美",
+  "names": {
+    "en": "Nature Made",
+    "zh-Hans": "莱萃美",
+    "zh-Hant": "萊萃美"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "保健品",

@@ -1,7 +1,7 @@
 {
-  "name": "Teletok",
-  "zh": "Teletok",
-  "zhHant": "Teletok",
+  "names": {
+    "en": "Teletok"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "托克劳的运营商",

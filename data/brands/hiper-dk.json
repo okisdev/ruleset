@@ -1,7 +1,7 @@
 {
-  "name": "Hiper",
-  "zh": "Hiper",
-  "zhHant": "Hiper",
+  "names": {
+    "en": "Hiper"
+  },
   "owner": "tdc-group",
   "category": "lifestyle",
   "type": "telecom",

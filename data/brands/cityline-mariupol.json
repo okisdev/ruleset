@@ -1,7 +1,7 @@
 {
-  "name": "CityLine Mariupol",
-  "zh": "CityLine Mariupol",
-  "zhHant": "CityLine Mariupol",
+  "names": {
+    "en": "CityLine Mariupol"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

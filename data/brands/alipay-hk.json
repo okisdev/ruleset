@@ -1,7 +1,9 @@
 {
-  "name": "AlipayHK",
-  "zh": "支付宝香港",
-  "zhHant": "支付寶香港",
+  "names": {
+    "en": "AlipayHK",
+    "zh-Hans": "支付宝香港",
+    "zh-Hant": "支付寶香港"
+  },
   "owner": "ant-group",
   "category": "finance",
   "type": "payment",

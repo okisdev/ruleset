@@ -1,7 +1,7 @@
 {
-  "name": "Sol de Janeiro",
-  "zh": "Sol de Janeiro",
-  "zhHant": "Sol de Janeiro",
+  "names": {
+    "en": "Sol de Janeiro"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "身体护理",

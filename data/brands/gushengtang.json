@@ -1,7 +1,9 @@
 {
-  "name": "Gushengtang",
-  "zh": "固生堂",
-  "zhHant": "固生堂",
+  "names": {
+    "en": "Gushengtang",
+    "zh-Hans": "固生堂",
+    "zh-Hant": "固生堂"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "中医连锁",

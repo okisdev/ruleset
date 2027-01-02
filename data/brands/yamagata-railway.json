@@ -1,7 +1,9 @@
 {
-  "name": "Yamagata Railway",
-  "zh": "山形铁道",
-  "zhHant": "山形鐵道",
+  "names": {
+    "en": "Yamagata Railway",
+    "zh-Hans": "山形铁道",
+    "zh-Hant": "山形鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

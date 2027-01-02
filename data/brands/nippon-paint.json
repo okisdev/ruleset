@@ -1,7 +1,9 @@
 {
-  "name": "Nippon Paint",
-  "zh": "立邦",
-  "zhHant": "立邦",
+  "names": {
+    "en": "Nippon Paint",
+    "zh-Hans": "立邦",
+    "zh-Hant": "立邦"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "涂料",

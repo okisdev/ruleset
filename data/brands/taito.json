@@ -1,7 +1,9 @@
 {
-  "name": "Taito Station",
-  "zh": "太东",
-  "zhHant": "太東",
+  "names": {
+    "en": "Taito Station",
+    "zh-Hans": "太东",
+    "zh-Hant": "太東"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "日本的街机",

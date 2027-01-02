@@ -1,7 +1,9 @@
 {
-  "name": "J&T Express",
-  "zh": "极兔速递",
-  "zhHant": "極兔速遞",
+  "names": {
+    "en": "J&T Express",
+    "zh-Hans": "极兔速递",
+    "zh-Hant": "極兔速遞"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递",

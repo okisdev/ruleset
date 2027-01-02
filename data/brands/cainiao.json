@@ -1,7 +1,9 @@
 {
-  "name": "Cainiao",
-  "zh": "菜鸟",
-  "zhHant": "菜鳥",
+  "names": {
+    "en": "Cainiao",
+    "zh-Hans": "菜鸟",
+    "zh-Hant": "菜鳥"
+  },
   "owner": "alibaba",
   "category": "lifestyle",
   "type": "courier",

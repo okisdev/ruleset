@@ -1,7 +1,7 @@
 {
-  "name": "ADN Broadband",
-  "zh": "ADN Broadband",
-  "zhHant": "ADN Broadband",
+  "names": {
+    "en": "ADN Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

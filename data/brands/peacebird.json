@@ -1,7 +1,9 @@
 {
-  "name": "Peacebird",
-  "zh": "太平鸟",
-  "zhHant": "太平鳥",
+  "names": {
+    "en": "Peacebird",
+    "zh-Hans": "太平鸟",
+    "zh-Hant": "太平鳥"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

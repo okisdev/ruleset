@@ -1,7 +1,9 @@
 {
-  "name": "JFK Airport",
-  "zh": "肯尼迪国际机场",
-  "zhHant": "肯尼迪國際機場",
+  "names": {
+    "en": "JFK Airport",
+    "zh-Hans": "肯尼迪国际机场",
+    "zh-Hant": "肯尼迪國際機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "美国的机场",

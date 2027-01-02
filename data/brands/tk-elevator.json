@@ -1,7 +1,9 @@
 {
-  "name": "TK Elevator",
-  "zh": "蒂升电梯",
-  "zhHant": "蒂升電梯",
+  "names": {
+    "en": "TK Elevator",
+    "zh-Hans": "蒂升电梯",
+    "zh-Hant": "蒂升電梯"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电梯",

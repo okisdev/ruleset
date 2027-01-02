@@ -1,7 +1,7 @@
 {
-  "name": "Priceline",
-  "zh": "Priceline",
-  "zhHant": "Priceline",
+  "names": {
+    "en": "Priceline"
+  },
   "owner": "booking-holdings",
   "category": "lifestyle",
   "type": "travel",

@@ -1,7 +1,9 @@
 {
-  "name": "Baseus",
-  "zh": "倍思",
-  "zhHant": "倍思",
+  "names": {
+    "en": "Baseus",
+    "zh-Hans": "倍思",
+    "zh-Hant": "倍思"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "充电配件",

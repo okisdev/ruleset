@@ -1,7 +1,7 @@
 {
-  "name": "SFMTA",
-  "zh": "SFMTA",
-  "zhHant": "SFMTA",
+  "names": {
+    "en": "SFMTA"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "旧金山的公交与停车",

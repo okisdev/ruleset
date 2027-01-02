@@ -1,7 +1,7 @@
 {
-  "name": "Noventre",
-  "zh": "Noventre",
-  "zhHant": "Noventre",
+  "names": {
+    "en": "Noventre"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马恩岛的宽带",

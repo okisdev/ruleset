@@ -1,7 +1,9 @@
 {
-  "name": "Jazz Pakistan",
-  "zh": "Jazz 巴基斯坦",
-  "zhHant": "Jazz 巴基斯坦",
+  "names": {
+    "en": "Jazz Pakistan",
+    "zh-Hans": "Jazz 巴基斯坦",
+    "zh-Hant": "Jazz 巴基斯坦"
+  },
   "owner": "veon",
   "category": "lifestyle",
   "type": "telecom",

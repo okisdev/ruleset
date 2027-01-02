@@ -1,7 +1,7 @@
 {
-  "name": "Tracfone",
-  "zh": "Tracfone",
-  "zhHant": "Tracfone",
+  "names": {
+    "en": "Tracfone"
+  },
   "owner": "verizon",
   "category": "lifestyle",
   "type": "telecom",

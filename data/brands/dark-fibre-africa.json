@@ -1,7 +1,7 @@
 {
-  "name": "Dark Fibre Africa",
-  "zh": "Dark Fibre Africa",
-  "zhHant": "Dark Fibre Africa",
+  "names": {
+    "en": "Dark Fibre Africa"
+  },
   "owner": "maziv",
   "category": "lifestyle",
   "type": "telecom",

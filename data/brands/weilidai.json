@@ -1,7 +1,9 @@
 {
-  "name": "Weilidai",
-  "zh": "微粒贷",
-  "zhHant": "微粒貸",
+  "names": {
+    "en": "Weilidai",
+    "zh-Hans": "微粒贷",
+    "zh-Hant": "微粒貸"
+  },
   "category": "finance",
   "type": "credit",
   "about": "微众银行的贷款",

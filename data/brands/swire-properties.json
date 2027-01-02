@@ -1,7 +1,9 @@
 {
-  "name": "Swire Properties",
-  "zh": "太古地产",
-  "zhHant": "太古地產",
+  "names": {
+    "en": "Swire Properties",
+    "zh-Hans": "太古地产",
+    "zh-Hant": "太古地產"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的开发商",

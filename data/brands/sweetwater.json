@@ -1,7 +1,7 @@
 {
-  "name": "Sweetwater",
-  "zh": "Sweetwater",
-  "zhHant": "Sweetwater",
+  "names": {
+    "en": "Sweetwater"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "美国的乐器店",

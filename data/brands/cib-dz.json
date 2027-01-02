@@ -1,7 +1,7 @@
 {
-  "name": "CIB",
-  "zh": "CIB",
-  "zhHant": "CIB",
+  "names": {
+    "en": "CIB"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

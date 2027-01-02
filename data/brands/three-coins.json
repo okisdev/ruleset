@@ -1,7 +1,7 @@
 {
-  "name": "3COINS",
-  "zh": "3COINS",
-  "zhHant": "3COINS",
+  "names": {
+    "en": "3COINS"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日本的平价杂货",

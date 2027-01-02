@@ -1,7 +1,7 @@
 {
-  "name": "Himyan",
-  "zh": "Himyan",
-  "zhHant": "Himyan",
+  "names": {
+    "en": "Himyan"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

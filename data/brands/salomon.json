@@ -1,7 +1,9 @@
 {
-  "name": "Salomon",
-  "zh": "萨洛蒙",
-  "zhHant": "薩洛蒙",
+  "names": {
+    "en": "Salomon",
+    "zh-Hans": "萨洛蒙",
+    "zh-Hant": "薩洛蒙"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "越野鞋",

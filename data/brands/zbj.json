@@ -1,7 +1,9 @@
 {
-  "name": "Zhubajie",
-  "zh": "猪八戒网",
-  "zhHant": "豬八戒網",
+  "names": {
+    "en": "Zhubajie",
+    "zh-Hans": "猪八戒网",
+    "zh-Hant": "豬八戒網"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "外包平台",

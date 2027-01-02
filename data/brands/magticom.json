@@ -1,7 +1,7 @@
 {
-  "name": "MagtiCom",
-  "zh": "MagtiCom",
-  "zhHant": "MagtiCom",
+  "names": {
+    "en": "MagtiCom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格鲁吉亚的运营商",

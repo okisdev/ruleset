@@ -1,7 +1,9 @@
 {
-  "name": "Kyriad",
-  "zh": "凯里亚德酒店",
-  "zhHant": "凱里亞德酒店",
+  "names": {
+    "en": "Kyriad",
+    "zh-Hans": "凯里亚德酒店",
+    "zh-Hant": "凱里亞德酒店"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

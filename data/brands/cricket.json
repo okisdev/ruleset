@@ -1,7 +1,7 @@
 {
-  "name": "Cricket Wireless",
-  "zh": "Cricket Wireless",
-  "zhHant": "Cricket Wireless",
+  "names": {
+    "en": "Cricket Wireless"
+  },
   "owner": "att",
   "category": "lifestyle",
   "type": "telecom",

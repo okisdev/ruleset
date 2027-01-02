@@ -1,7 +1,9 @@
 {
-  "name": "Internal Revenue Service",
-  "zh": "美国国税局",
-  "zhHant": "美國國稅局",
+  "names": {
+    "en": "Internal Revenue Service",
+    "zh-Hans": "美国国税局",
+    "zh-Hant": "美國國稅局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "美国的税款",

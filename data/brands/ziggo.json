@@ -1,7 +1,7 @@
 {
-  "name": "Ziggo",
-  "zh": "Ziggo",
-  "zhHant": "Ziggo",
+  "names": {
+    "en": "Ziggo"
+  },
   "owner": "vodafoneziggo",
   "category": "lifestyle",
   "type": "telecom",

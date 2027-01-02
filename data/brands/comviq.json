@@ -1,7 +1,7 @@
 {
-  "name": "Comviq",
-  "zh": "Comviq",
-  "zhHant": "Comviq",
+  "names": {
+    "en": "Comviq"
+  },
   "owner": "tele2-group",
   "category": "lifestyle",
   "type": "telecom",

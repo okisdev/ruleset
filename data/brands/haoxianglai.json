@@ -1,7 +1,9 @@
 {
-  "name": "Haoxianglai",
-  "zh": "好想来",
-  "zhHant": "好想來",
+  "names": {
+    "en": "Haoxianglai",
+    "zh-Hans": "好想来",
+    "zh-Hant": "好想來"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "零食折扣店",

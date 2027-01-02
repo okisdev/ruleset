@@ -1,7 +1,9 @@
 {
-  "name": "Xphone Israel",
-  "zh": "Xphone 以色列",
-  "zhHant": "Xphone 以色列",
+  "names": {
+    "en": "Xphone Israel",
+    "zh-Hans": "Xphone 以色列",
+    "zh-Hant": "Xphone 以色列"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "以色列的虚拟运营商",

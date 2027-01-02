@@ -1,7 +1,7 @@
 {
-  "name": "Andes Líneas Aéreas",
-  "zh": "Andes Líneas Aéreas",
-  "zhHant": "Andes Líneas Aéreas",
+  "names": {
+    "en": "Andes Líneas Aéreas"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿根廷的航空公司",

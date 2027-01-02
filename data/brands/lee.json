@@ -1,7 +1,7 @@
 {
-  "name": "Lee",
-  "zh": "Lee",
-  "zhHant": "Lee",
+  "names": {
+    "en": "Lee"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "牛仔服",

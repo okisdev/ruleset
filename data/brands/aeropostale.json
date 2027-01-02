@@ -1,7 +1,7 @@
 {
-  "name": "Aéropostale",
-  "zh": "Aéropostale",
-  "zhHant": "Aéropostale",
+  "names": {
+    "en": "Aéropostale"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "美国的服装",

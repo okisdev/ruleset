@@ -1,7 +1,7 @@
 {
-  "name": "JOANN",
-  "zh": "JOANN",
-  "zhHant": "JOANN",
+  "names": {
+    "en": "JOANN"
+  },
   "category": "shopping",
   "type": "household",
   "about": "美国的布料店",

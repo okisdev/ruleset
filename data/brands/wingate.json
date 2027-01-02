@@ -1,7 +1,9 @@
 {
-  "name": "Wingate by Wyndham",
-  "zh": "蔚景温德姆酒店",
-  "zhHant": "蔚景溫德姆酒店",
+  "names": {
+    "en": "Wingate by Wyndham",
+    "zh-Hans": "蔚景温德姆酒店",
+    "zh-Hant": "蔚景溫德姆酒店"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

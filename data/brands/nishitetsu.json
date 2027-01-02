@@ -1,7 +1,9 @@
 {
-  "name": "Nishitetsu",
-  "zh": "西日本铁道",
-  "zhHant": "西日本鐵道",
+  "names": {
+    "en": "Nishitetsu",
+    "zh-Hans": "西日本铁道",
+    "zh-Hant": "西日本鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

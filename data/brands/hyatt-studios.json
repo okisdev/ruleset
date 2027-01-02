@@ -1,7 +1,7 @@
 {
-  "name": "Hyatt Studios",
-  "zh": "Hyatt Studios",
-  "zhHant": "Hyatt Studios",
+  "names": {
+    "en": "Hyatt Studios"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

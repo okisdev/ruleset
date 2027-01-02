@@ -1,4 +1,4 @@
 {
-  "0086db414": {"name":"Ignace Deen Hospital","local":"Hôpital Ignace Deen","place":"Conakry","position":[-13.705,9.5068],"established":1969,"links":6},
-  "00m8pwv45": {"name":"Donka Hospital","place":"Conakry","position":[-13.6827,9.5376],"established":1959,"links":5}
+  "0086db414": {"names":{"en":"Ignace Deen Hospital","fr":"Hôpital Ignace Deen"},"place":"Conakry","position":[-13.705,9.5068],"established":1969,"links":6},
+  "00m8pwv45": {"names":{"en":"Donka Hospital"},"place":"Conakry","position":[-13.6827,9.5376],"established":1959,"links":5}
 }

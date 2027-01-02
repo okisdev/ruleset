@@ -1,7 +1,9 @@
 {
-  "name": "Game Science",
-  "zh": "游戏科学",
-  "zhHant": "遊戲科學",
+  "names": {
+    "en": "Game Science",
+    "zh-Hans": "游戏科学",
+    "zh-Hant": "遊戲科學"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "黑神话：悟空",

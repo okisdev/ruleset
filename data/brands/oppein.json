@@ -1,7 +1,9 @@
 {
-  "name": "Oppein",
-  "zh": "欧派家居",
-  "zhHant": "歐派家居",
+  "names": {
+    "en": "Oppein",
+    "zh-Hans": "欧派家居",
+    "zh-Hant": "歐派家居"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "定制橱柜",

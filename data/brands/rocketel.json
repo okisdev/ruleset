@@ -1,7 +1,7 @@
 {
-  "name": "Rocketel",
-  "zh": "Rocketel",
-  "zhHant": "Rocketel",
+  "names": {
+    "en": "Rocketel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的宽带",

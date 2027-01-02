@@ -1,7 +1,7 @@
 {
-  "name": "Niger Airlines",
-  "zh": "Niger Airlines",
-  "zhHant": "Niger Airlines",
+  "names": {
+    "en": "Niger Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "尼日尔的航空公司",

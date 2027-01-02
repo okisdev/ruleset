@@ -1,7 +1,7 @@
 {
-  "name": "ISP Alliance",
-  "zh": "ISP Alliance",
-  "zhHant": "ISP Alliance",
+  "names": {
+    "en": "ISP Alliance"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

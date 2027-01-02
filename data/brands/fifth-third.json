@@ -1,7 +1,7 @@
 {
-  "name": "Fifth Third Bank",
-  "zh": "Fifth Third Bank",
-  "zhHant": "Fifth Third Bank",
+  "names": {
+    "en": "Fifth Third Bank"
+  },
   "category": "finance",
   "type": "bank",
   "about": "美国的银行",

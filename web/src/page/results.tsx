@@ -1,13 +1,12 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { LocomotiveIcon, PlaneIcon, LandmarkIcon, MapPinIcon, NetworkIcon, PhoneIcon } from '@mokiea/react/icon';
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { Hit, Subject } from '../search/hit.ts';
-import { isHan } from '../search/text.ts';
 import { type About, aboutOf, cityMark, isTerritoryItself, numberText, placeName, typeName } from './directory.ts';
 import { AirportIcon, Flag, KindIcon, ModeIcon, OrganizationIcon, PlaceIcon, StationIcon } from './icons.tsx';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
-import { writtenName } from './number.tsx';
 import { Note } from './panel.tsx';
 import { hrefOf } from './route.ts';
 import type { Words } from './words/en.ts';
@@ -19,24 +18,32 @@ interface Row extends About {
 
 function rowOf(subject: Subject, directory: Directory, words: Words): Row {
   const place = (code: string | null | undefined) => (code ? placeName(code, words) : undefined);
-  const networkName = (id: string) => directory.transport.find((network) => network.id === id)?.[words.field];
+  const networkName = (id: string) =>
+    titleOf(
+      directory.transport.find((network) => network.id === id),
+      words.tag,
+    );
   if ('operator' in subject)
     return {
       icon: <LandmarkIcon />,
-      title: subject.operator[words.field],
+      title: titleOf(subject.operator, words.tag),
       what: words.transport.operator,
       where: networkName(subject.network),
     };
   if ('trip' in subject) return { icon: <LocomotiveIcon />, title: subject.trip, what: networkName(subject.network) };
   if ('network' in subject) {
     const { network } = subject;
-    return { icon: <ModeIcon mode={network.modes[0]} />, title: network[words.field], what: words.transport.network };
+    return {
+      icon: <ModeIcon mode={network.modes[0]} />,
+      title: titleOf(network, words.tag),
+      what: words.transport.network,
+    };
   }
   if ('transport' in subject) {
-    const { network, kind, mode, code, name, zh = name, zhHant = zh } = subject.transport;
+    const { network, kind, mode, code } = subject.transport;
     return {
       icon: kind === 'line' ? <ModeIcon mode={mode} /> : <PlaceIcon kind={kind} />,
-      title: { name, zh, zhHant }[words.field],
+      title: titleOf(subject.transport, words.tag),
       what: code ?? (kind === 'line' ? mode && words.transport.modes[mode] : words.transport.places[kind]),
       code: code ? true : undefined,
       where: networkName(network),
@@ -46,7 +53,7 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
     const { brand } = subject;
     return {
       icon: <Mark brand={brand} size={24} />,
-      title: brand[words.field],
+      title: titleOf(brand, words.tag),
       ...aboutOf(brand, directory, words, subject.place),
     };
   }
@@ -59,15 +66,15 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
   if ('airport' in subject)
     return {
       icon: <AirportIcon airport={subject.airport} />,
-      title: subject.airport[words.field],
+      title: titleOf(subject.airport, words.tag),
       what: subject.airport.iata ?? (subject.airport.status && words.transport[subject.airport.status]),
       code: subject.airport.iata ? true : undefined,
-      where: subject.airport.city[words.field],
+      where: titleOf(subject.airport.city, words.tag),
     };
   if ('city' in subject)
     return {
       icon: <MapPinIcon />,
-      title: subject.city[words.field],
+      title: titleOf(subject.city, words.tag),
       what: [words.city, cityMark(subject.city, directory, words)].filter(Boolean).join(' '),
       where: place(subject.city.region),
     };
@@ -76,10 +83,10 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
     const city = directory.cities.find(({ id }) => id === station.city);
     return {
       icon: <StationIcon station={station} />,
-      title: writtenName(station, words),
+      title: titleOf(station, words.tag),
       what: station.code ?? words.station,
       code: station.code ? true : undefined,
-      where: city && !isTerritoryItself(city) ? city[words.field] : place(station.region),
+      where: city && !isTerritoryItself(city) ? titleOf(city, words.tag) : place(station.region),
     };
   }
   if ('address' in subject) {
@@ -98,7 +105,7 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
     const { organization } = subject;
     return {
       icon: <OrganizationIcon kind={subject.kind} />,
-      title: writtenName(organization, words),
+      title: titleOf(organization, words.tag),
       what: words.organization[subject.kind],
       where: place(organization.region),
     };
@@ -107,18 +114,18 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
     const { number, region, origin } = subject;
     const { place: from, carrier } = origin;
     const brand = directory.brands.find(({ id }) => id === carrier?.brand);
-    const run = brand?.[words.field] ?? (carrier && writtenName(carrier, words));
+    const run = titleOf(brand, words.tag) ?? titleOf(carrier, words.tag);
     return {
       icon: brand ? <Mark brand={brand} size={24} /> : <PhoneIcon />,
       title: numberText(number, directory),
       what: from ? undefined : run,
-      where: from ? writtenName(from, words) : place(region),
+      where: from ? titleOf(from, words.tag) : place(region),
     };
   }
   if ('bic' in subject)
     return {
       icon: <LandmarkIcon />,
-      title: words.field !== 'name' && subject.local && isHan(subject.local) ? subject.local : subject.name,
+      title: titleOf(subject, words.tag),
       where: place(subject.place),
     };
   if ('kind' in subject)

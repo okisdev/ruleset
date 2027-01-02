@@ -1,7 +1,7 @@
 {
-  "name": "SOLIDWORKS",
-  "zh": "SOLIDWORKS",
-  "zhHant": "SOLIDWORKS",
+  "names": {
+    "en": "SOLIDWORKS"
+  },
   "category": "productivity",
   "type": "software",
   "about": "三维设计",

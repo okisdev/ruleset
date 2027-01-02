@@ -1,7 +1,7 @@
 {
-  "name": "Yoin",
-  "zh": "Yoin",
-  "zhHant": "Yoin",
+  "names": {
+    "en": "Yoin"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "比利时的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Pakistan International Airlines",
-  "zh": "巴基斯坦国际航空",
-  "zhHant": "巴基斯坦國際航空",
+  "names": {
+    "en": "Pakistan International Airlines",
+    "zh-Hans": "巴基斯坦国际航空",
+    "zh-Hant": "巴基斯坦國際航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴基斯坦的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Mafengwo",
-  "zh": "马蜂窝",
-  "zhHant": "馬蜂窩",
+  "names": {
+    "en": "Mafengwo",
+    "zh-Hans": "马蜂窝",
+    "zh-Hant": "馬蜂窩"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "旅行攻略和预订",

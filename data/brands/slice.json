@@ -1,7 +1,7 @@
 {
-  "name": "Slice",
-  "zh": "Slice",
-  "zhHant": "Slice",
+  "names": {
+    "en": "Slice"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "美国的披萨外卖",

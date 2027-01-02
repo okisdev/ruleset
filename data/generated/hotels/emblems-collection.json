@@ -1,4 +1,4 @@
 {
-  "c1w0": {"region":"ca","name":"Rimrock Banff, Emblems Collection","city":"Banff","address":"300 Mountain Ave, T1L1J2 Banff","phone":"+1 403-762-3356","url":"https://all.accor.com/hotel/C1W0/index.en.shtml","position":[-115.5598,51.1518]},
-  "c4r2": {"region":"gb","name":"Lucknam Park, Emblems Collection","city":"Chippenham","address":"Lucknam Park, Colerne, SN14 8AZ CHIPPENHAM","phone":"+44 1225 742777","url":"https://all.accor.com/hotel/C4R2/index.en.shtml","position":[-2.2594,51.455]}
+  "c1w0": {"region":"ca","names":{"en":"Rimrock Banff, Emblems Collection"},"city":"Banff","address":"300 Mountain Ave, T1L1J2 Banff","phone":"+1 403-762-3356","url":"https://all.accor.com/hotel/C1W0/index.en.shtml","position":[-115.5598,51.1518]},
+  "c4r2": {"region":"gb","names":{"en":"Lucknam Park, Emblems Collection"},"city":"Chippenham","address":"Lucknam Park, Colerne, SN14 8AZ CHIPPENHAM","phone":"+44 1225 742777","url":"https://all.accor.com/hotel/C4R2/index.en.shtml","position":[-2.2594,51.455]}
 }

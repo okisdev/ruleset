@@ -1,7 +1,7 @@
 {
-  "name": "Fly Oya",
-  "zh": "Fly Oya",
-  "zhHant": "Fly Oya",
+  "names": {
+    "en": "Fly Oya"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "利比亚的航空公司",

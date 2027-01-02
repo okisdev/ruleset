@@ -1,7 +1,9 @@
 {
-  "name": "Apple",
-  "zh": "苹果",
-  "zhHant": "蘋果",
+  "names": {
+    "en": "Apple",
+    "zh-Hans": "苹果",
+    "zh-Hant": "蘋果"
+  },
   "owner": "apple",
   "category": "platform",
   "type": "electronics",

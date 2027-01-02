@@ -1,7 +1,9 @@
 {
-  "name": "Junlebao",
-  "zh": "君乐宝",
-  "zhHant": "君樂寶",
+  "names": {
+    "en": "Junlebao",
+    "zh-Hans": "君乐宝",
+    "zh-Hant": "君樂寶"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "奶粉",

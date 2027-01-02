@@ -1,7 +1,7 @@
 {
-  "name": "Graduate Hotels",
-  "zh": "Graduate Hotels",
-  "zhHant": "Graduate Hotels",
+  "names": {
+    "en": "Graduate Hotels"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

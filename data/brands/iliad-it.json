@@ -1,7 +1,9 @@
 {
-  "name": "Iliad Italy",
-  "zh": "Iliad 意大利",
-  "zhHant": "Iliad 意大利",
+  "names": {
+    "en": "Iliad Italy",
+    "zh-Hans": "Iliad 意大利",
+    "zh-Hant": "Iliad 意大利"
+  },
   "owner": "iliad-group",
   "category": "lifestyle",
   "type": "telecom",

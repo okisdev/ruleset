@@ -1,7 +1,9 @@
 {
-  "name": "Leading Hotels of the World",
-  "zh": "立鼎世酒店",
-  "zhHant": "立鼎世酒店",
+  "names": {
+    "en": "Leading Hotels of the World",
+    "zh-Hans": "立鼎世酒店",
+    "zh-Hant": "立鼎世酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "奢华酒店联盟",

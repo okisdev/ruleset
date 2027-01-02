@@ -1,7 +1,7 @@
 {
-  "name": "Together AI",
-  "zh": "Together AI",
-  "zhHant": "Together AI",
+  "names": {
+    "en": "Together AI"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "Haodf",
-  "zh": "好大夫在线",
-  "zhHant": "好大夫在線",
+  "names": {
+    "en": "Haodf",
+    "zh-Hans": "好大夫在线",
+    "zh-Hant": "好大夫在線"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "线上问诊",

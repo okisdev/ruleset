@@ -1,7 +1,9 @@
 {
-  "name": "Lebara Spain",
-  "zh": "Lebara 西班牙",
-  "zhHant": "Lebara 西班牙",
+  "names": {
+    "en": "Lebara Spain",
+    "zh-Hans": "Lebara 西班牙",
+    "zh-Hant": "Lebara 西班牙"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Alaska Central Express",
-  "zh": "Alaska Central Express",
-  "zhHant": "Alaska Central Express",
+  "names": {
+    "en": "Alaska Central Express"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

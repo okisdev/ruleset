@@ -1,7 +1,7 @@
 {
-  "name": "Hyatt Select",
-  "zh": "Hyatt Select",
-  "zhHant": "Hyatt Select",
+  "names": {
+    "en": "Hyatt Select"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

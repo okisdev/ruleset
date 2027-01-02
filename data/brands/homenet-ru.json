@@ -1,7 +1,9 @@
 {
-  "name": "Home.Net Russia",
-  "zh": "Home.Net 俄罗斯",
-  "zhHant": "Home.Net 俄羅斯",
+  "names": {
+    "en": "Home.Net Russia",
+    "zh-Hans": "Home.Net 俄罗斯",
+    "zh-Hant": "Home.Net 俄羅斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的宽带",

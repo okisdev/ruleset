@@ -1,7 +1,9 @@
 {
-  "name": "Three Squirrels",
-  "zh": "三只松鼠",
-  "zhHant": "三隻松鼠",
+  "names": {
+    "en": "Three Squirrels",
+    "zh-Hans": "三只松鼠",
+    "zh-Hant": "三隻松鼠"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "坚果零食",

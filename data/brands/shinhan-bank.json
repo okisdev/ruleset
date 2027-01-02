@@ -1,7 +1,9 @@
 {
-  "name": "Shinhan Bank",
-  "zh": "新韩银行",
-  "zhHant": "新韓銀行",
+  "names": {
+    "en": "Shinhan Bank",
+    "zh-Hans": "新韩银行",
+    "zh-Hant": "新韓銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "韩国的银行",

@@ -1,7 +1,9 @@
 {
-  "name": "Buddha Air",
-  "zh": "佛陀航空",
-  "zhHant": "佛陀航空",
+  "names": {
+    "en": "Buddha Air",
+    "zh-Hans": "佛陀航空",
+    "zh-Hant": "佛陀航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "尼泊尔的航空公司",

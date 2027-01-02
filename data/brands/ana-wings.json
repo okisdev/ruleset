@@ -1,7 +1,7 @@
 {
-  "name": "ANA Wings",
-  "zh": "ANA Wings",
-  "zhHant": "ANA Wings",
+  "names": {
+    "en": "ANA Wings"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

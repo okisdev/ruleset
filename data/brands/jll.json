@@ -1,7 +1,9 @@
 {
-  "name": "JLL",
-  "zh": "仲量联行",
-  "zhHant": "仲量聯行",
+  "names": {
+    "en": "JLL",
+    "zh-Hans": "仲量联行",
+    "zh-Hant": "仲量聯行"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "商业地产",

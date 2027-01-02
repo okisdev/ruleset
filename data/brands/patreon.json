@@ -1,7 +1,7 @@
 {
-  "name": "Patreon",
-  "zh": "Patreon",
-  "zhHant": "Patreon",
+  "names": {
+    "en": "Patreon"
+  },
   "category": "productivity",
   "type": "social",
   "about": "创作者赞助",

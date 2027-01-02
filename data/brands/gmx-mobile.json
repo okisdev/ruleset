@@ -1,7 +1,7 @@
 {
-  "name": "GMX Mobile",
-  "zh": "GMX Mobile",
-  "zhHant": "GMX Mobile",
+  "names": {
+    "en": "GMX Mobile"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

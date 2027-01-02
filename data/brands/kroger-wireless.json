@@ -1,7 +1,7 @@
 {
-  "name": "Kroger Wireless",
-  "zh": "Kroger Wireless",
-  "zhHant": "Kroger Wireless",
+  "names": {
+    "en": "Kroger Wireless"
+  },
   "owner": "i-wireless",
   "category": "lifestyle",
   "type": "telecom",

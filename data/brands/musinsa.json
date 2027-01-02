@@ -1,7 +1,9 @@
 {
-  "name": "Musinsa",
-  "zh": "无新社",
-  "zhHant": "無新社",
+  "names": {
+    "en": "Musinsa",
+    "zh-Hans": "无新社",
+    "zh-Hant": "無新社"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "韩国的服装电商",

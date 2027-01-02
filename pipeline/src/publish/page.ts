@@ -14,7 +14,7 @@ const traditional = (text: string) => convert(text).replaceAll('運營商', '營
 /** What a brand does, without its place, which the page takes from the regions. */
 function describe(about: string, trades: Record<string, string>): Names {
   const trade = tradeOf(about);
-  return { name: trades[trade], zh: trade, zhHant: traditional(trade) };
+  return { en: trades[trade], 'zh-Hans': trade, 'zh-Hant': traditional(trade) };
 }
 
 function withoutEvidence<Entry extends object>(entry: Entry) {
@@ -52,11 +52,9 @@ export function buildPage(
     );
   const read = <T>(path: string): T => JSON.parse(String(files.get(path)));
   const transport = read<TransportIndex>('catalog/transport/index.json').networks.map(
-    ({ id, name, zh, zhHant, aliases, regions, modes, capabilities, numbers, timezone, airports }): PageNetwork => ({
+    ({ id, names, aliases, regions, modes, capabilities, numbers, timezone, airports }): PageNetwork => ({
       id,
-      name,
-      zh,
-      zhHant,
+      names,
       aliases,
       regions,
       modes,
@@ -138,14 +136,12 @@ export function buildPage(
     flightLegs: new Set(
       flights.flatMap((feed) => feed.flights.map(({ id, region, from, to }) => [id, region, from, to].join(' '))),
     ).size,
-    types: Object.fromEntries(directory.types.map(({ id, name, zh, zhHant }) => [id, { name, zh, zhHant }])),
-    brands: directory.brands.map(({ id, name, zh, zhHant, aliases, domains, type, about, icon, phones, regions }) => {
+    types: Object.fromEntries(directory.types.map(({ id, names }) => [id, names])),
+    brands: directory.brands.map(({ id, names, aliases, domains, type, about, icon, phones, regions }) => {
       const placed = routing.placements.get(id)?.region;
       return {
         id,
-        name,
-        zh,
-        zhHant,
+        names,
         aliases,
         domains,
         type,

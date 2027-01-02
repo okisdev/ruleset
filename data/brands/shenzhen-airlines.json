@@ -1,7 +1,9 @@
 {
-  "name": "Shenzhen Airlines",
-  "zh": "深圳航空",
-  "zhHant": "深圳航空",
+  "names": {
+    "en": "Shenzhen Airlines",
+    "zh-Hans": "深圳航空",
+    "zh-Hant": "深圳航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

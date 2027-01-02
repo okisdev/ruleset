@@ -1,7 +1,9 @@
 {
-  "name": "Bosideng",
-  "zh": "波司登",
-  "zhHant": "波司登",
+  "names": {
+    "en": "Bosideng",
+    "zh-Hans": "波司登",
+    "zh-Hant": "波司登"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "羽绒服",

@@ -1,7 +1,9 @@
 {
-  "name": "Harrods",
-  "zh": "哈罗德",
-  "zhHant": "哈羅德",
+  "names": {
+    "en": "Harrods",
+    "zh-Hans": "哈罗德",
+    "zh-Hant": "哈羅德"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "英国的百货",

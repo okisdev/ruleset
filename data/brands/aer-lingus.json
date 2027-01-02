@@ -1,7 +1,9 @@
 {
-  "name": "Aer Lingus",
-  "zh": "爱尔兰航空",
-  "zhHant": "愛爾蘭航空",
+  "names": {
+    "en": "Aer Lingus",
+    "zh-Hans": "爱尔兰航空",
+    "zh-Hant": "愛爾蘭航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

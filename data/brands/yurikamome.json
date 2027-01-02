@@ -1,7 +1,9 @@
 {
-  "name": "Yurikamome",
-  "zh": "百合鸥线",
-  "zhHant": "百合鷗線",
+  "names": {
+    "en": "Yurikamome",
+    "zh-Hans": "百合鸥线",
+    "zh-Hant": "百合鷗線"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的新交通",

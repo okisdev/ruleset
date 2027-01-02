@@ -98,7 +98,7 @@ test('a name does not repeat the brand', () => {
     store('2', [139.8, 35.8], { name: 'Example 2' }),
   ]);
   assert.deepEqual(
-    places.get('jp')!.map(({ name }) => name),
+    places.get('jp')!.map((own) => 'name' in own && own.name),
     ['Boucher Road', '2'],
   );
 });
@@ -140,6 +140,23 @@ test('a crawl that was cut short gives way to the last complete one', () => {
   ];
   assert.equal(newestComplete(runs, 'x'), 'b');
   assert.equal(newestComplete(runs, 'y'), undefined);
+});
+
+test('the name of a store is in the language it is written in, and one called like its brand has none', () => {
+  const stores = [
+    { id: '1', name: '大山SS', position: [139.7, 35.7] },
+    { id: '2', position: [139.8, 35.8] },
+  ];
+  const table = JSON.stringify({ brand: 'example', region: 'jp', stores });
+  assert.deepEqual(
+    readStores(table, [{ id: 'example' }], () => true)
+      .get('example')
+      ?.get('jp'),
+    [
+      { id: '1', names: { ja: '大山SS' }, local: ['ja'], position: [139.7, 35.7] },
+      { id: '2', position: [139.8, 35.8] },
+    ],
+  );
 });
 
 test('the pinned table is refused when a brand, a territory or an ID is wrong', () => {

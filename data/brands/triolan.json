@@ -1,7 +1,7 @@
 {
-  "name": "Triolan",
-  "zh": "Triolan",
-  "zhHant": "Triolan",
+  "names": {
+    "en": "Triolan"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌克兰的宽带",

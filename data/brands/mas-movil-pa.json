@@ -1,7 +1,9 @@
 {
-  "name": "+Móvil Panama",
-  "zh": "+Móvil 巴拿马",
-  "zhHant": "+Móvil 巴拿馬",
+  "names": {
+    "en": "+Móvil Panama",
+    "zh-Hans": "+Móvil 巴拿马",
+    "zh-Hant": "+Móvil 巴拿馬"
+  },
   "owner": "liberty-latin-america",
   "category": "lifestyle",
   "type": "telecom",

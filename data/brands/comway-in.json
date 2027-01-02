@@ -1,7 +1,7 @@
 {
-  "name": "Comway Broadband",
-  "zh": "Comway Broadband",
-  "zhHant": "Comway Broadband",
+  "names": {
+    "en": "Comway Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

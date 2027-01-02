@@ -1,7 +1,7 @@
 {
-  "name": "Onomondo",
-  "zh": "Onomondo",
-  "zhHant": "Onomondo",
+  "names": {
+    "en": "Onomondo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的虚拟运营商",

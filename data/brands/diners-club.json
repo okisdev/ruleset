@@ -1,7 +1,9 @@
 {
-  "name": "Diners Club International",
-  "zh": "大来卡",
-  "zhHant": "大來卡",
+  "names": {
+    "en": "Diners Club International",
+    "zh-Hans": "大来卡",
+    "zh-Hant": "大來卡"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

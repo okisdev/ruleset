@@ -1,7 +1,9 @@
 {
-  "name": "Qifu",
-  "zh": "奇富借条",
-  "zhHant": "奇富借條",
+  "names": {
+    "en": "Qifu",
+    "zh-Hans": "奇富借条",
+    "zh-Hant": "奇富借條"
+  },
   "category": "finance",
   "type": "credit",
   "about": "网络贷款",

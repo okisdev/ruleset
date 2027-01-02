@@ -1,7 +1,9 @@
 {
-  "name": "MTR",
-  "zh": "港铁",
-  "zhHant": "港鐵",
+  "names": {
+    "en": "MTR",
+    "zh-Hans": "港铁",
+    "zh-Hant": "港鐵"
+  },
   "owner": "mtr-group",
   "category": "lifestyle",
   "type": "public-transport",

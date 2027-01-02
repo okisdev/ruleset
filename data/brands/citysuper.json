@@ -1,7 +1,7 @@
 {
-  "name": "city'super",
-  "zh": "city'super",
-  "zhHant": "city'super",
+  "names": {
+    "en": "city'super"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "香港的精品超市",

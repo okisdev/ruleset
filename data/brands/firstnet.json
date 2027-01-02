@@ -1,7 +1,7 @@
 {
-  "name": "FirstNet",
-  "zh": "FirstNet",
-  "zhHant": "FirstNet",
+  "names": {
+    "en": "FirstNet"
+  },
   "owner": "att",
   "category": "lifestyle",
   "type": "telecom",

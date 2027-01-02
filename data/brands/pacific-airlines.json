@@ -1,7 +1,9 @@
 {
-  "name": "Pacific Airlines",
-  "zh": "太平洋航空",
-  "zhHant": "太平洋航空",
+  "names": {
+    "en": "Pacific Airlines",
+    "zh-Hans": "太平洋航空",
+    "zh-Hant": "太平洋航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "越南的航空公司",

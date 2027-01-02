@@ -1,7 +1,9 @@
 {
-  "name": "Prime Networks Pakistan",
-  "zh": "Prime Networks 巴基斯坦",
-  "zhHant": "Prime Networks 巴基斯坦",
+  "names": {
+    "en": "Prime Networks Pakistan",
+    "zh-Hans": "Prime Networks 巴基斯坦",
+    "zh-Hant": "Prime Networks 巴基斯坦"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

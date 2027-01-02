@@ -1,7 +1,9 @@
 {
-  "name": "Chint",
-  "zh": "正泰",
-  "zhHant": "正泰",
+  "names": {
+    "en": "Chint",
+    "zh-Hans": "正泰",
+    "zh-Hant": "正泰"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "低压电器",

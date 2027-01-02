@@ -1,7 +1,7 @@
 {
-  "name": "Air Urga",
-  "zh": "Air Urga",
-  "zhHant": "Air Urga",
+  "names": {
+    "en": "Air Urga"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌克兰的航空公司",

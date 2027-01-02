@@ -1,7 +1,7 @@
 {
-  "name": "Golis Telecom",
-  "zh": "Golis Telecom",
-  "zhHant": "Golis Telecom",
+  "names": {
+    "en": "Golis Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "索马里的运营商",

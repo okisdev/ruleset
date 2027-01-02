@@ -1,7 +1,7 @@
 {
-  "name": "Nextdoor",
-  "zh": "Nextdoor",
-  "zhHant": "Nextdoor",
+  "names": {
+    "en": "Nextdoor"
+  },
   "category": "social",
   "type": "social",
   "about": "邻里社交",

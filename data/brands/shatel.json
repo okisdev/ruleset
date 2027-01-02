@@ -1,7 +1,7 @@
 {
-  "name": "Shatel",
-  "zh": "Shatel",
-  "zhHant": "Shatel",
+  "names": {
+    "en": "Shatel"
+  },
   "owner": "shatel",
   "category": "lifestyle",
   "type": "telecom",

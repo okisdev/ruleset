@@ -1,7 +1,9 @@
 {
-  "name": "CSC Telecom Estonia",
-  "zh": "CSC Telecom 爱沙尼亚",
-  "zhHant": "CSC Telecom 愛沙尼亞",
+  "names": {
+    "en": "CSC Telecom Estonia",
+    "zh-Hans": "CSC Telecom 爱沙尼亚",
+    "zh-Hant": "CSC Telecom 愛沙尼亞"
+  },
   "owner": "csc-telecom",
   "category": "lifestyle",
   "type": "telecom",

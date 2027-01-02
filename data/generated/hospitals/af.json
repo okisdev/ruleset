@@ -1,3 +1,3 @@
 {
-  "007sqpb10": {"name":"Herat Regional Hospital","aliases":["HRH","شفاخانه حوزوی ولایت هرات"],"place":"Herat","position":[62.1997,34.3482],"near":true,"links":0}
+  "007sqpb10": {"names":{"en":"Herat Regional Hospital"},"aliases":["HRH","شفاخانه حوزوی ولایت هرات"],"place":"Herat","position":[62.1997,34.3482],"near":true,"links":0}
 }

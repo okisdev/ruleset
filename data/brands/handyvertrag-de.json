@@ -1,7 +1,7 @@
 {
-  "name": "handyvertrag.de",
-  "zh": "handyvertrag.de",
-  "zhHant": "handyvertrag.de",
+  "names": {
+    "en": "handyvertrag.de"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Humans Uzbekistan",
-  "zh": "Humans 乌兹别克斯坦",
-  "zhHant": "Humans 烏茲別克",
+  "names": {
+    "en": "Humans Uzbekistan",
+    "zh-Hans": "Humans 乌兹别克斯坦",
+    "zh-Hant": "Humans 烏茲別克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌兹别克斯坦的虚拟运营商",

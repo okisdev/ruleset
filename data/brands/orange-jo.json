@@ -1,7 +1,9 @@
 {
-  "name": "Orange Jordan",
-  "zh": "Orange 约旦",
-  "zhHant": "Orange 約旦",
+  "names": {
+    "en": "Orange Jordan",
+    "zh-Hans": "Orange 约旦",
+    "zh-Hant": "Orange 約旦"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

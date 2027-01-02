@@ -1,7 +1,7 @@
 {
-  "name": "Raajje Online",
-  "zh": "Raajje Online",
-  "zhHant": "Raajje Online",
+  "names": {
+    "en": "Raajje Online"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马尔代夫的宽带",

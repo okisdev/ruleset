@@ -1,7 +1,7 @@
 {
-  "name": "simplytel",
-  "zh": "simplytel",
-  "zhHant": "simplytel",
+  "names": {
+    "en": "simplytel"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

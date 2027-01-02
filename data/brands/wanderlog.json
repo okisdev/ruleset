@@ -1,7 +1,7 @@
 {
-  "name": "Wanderlog",
-  "zh": "Wanderlog",
-  "zhHant": "Wanderlog",
+  "names": {
+    "en": "Wanderlog"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "行程规划",

@@ -1,7 +1,9 @@
 {
-  "name": "Nanjing University",
-  "zh": "南京大学",
-  "zhHant": "南京大學",
+  "names": {
+    "en": "Nanjing University",
+    "zh-Hans": "南京大学",
+    "zh-Hant": "南京大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

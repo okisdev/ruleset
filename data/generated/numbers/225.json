@@ -1,22 +1,22 @@
 {
   "places": [
-    {"name":"Plateau, Abidjan"},
-    {"name":"Abidjan-sud"},
-    {"name":"Cocody, Abidjan"},
-    {"name":"Banco, Abidjan"},
-    {"name":"Abobo, Abidjan"},
-    {"name":"Yamoussoukro"},
-    {"name":"Bouaké"},
-    {"name":"Daloa"},
-    {"name":"Man"},
-    {"name":"San-Pédro"},
-    {"name":"Abengourou"},
-    {"name":"Korhogo"}
+    {"names":{"en":"Plateau, Abidjan"}},
+    {"names":{"en":"Abidjan-sud"}},
+    {"names":{"en":"Cocody, Abidjan"}},
+    {"names":{"en":"Banco, Abidjan"}},
+    {"names":{"en":"Abobo, Abidjan"}},
+    {"names":{"en":"Yamoussoukro"}},
+    {"names":{"en":"Bouaké"}},
+    {"names":{"en":"Daloa"}},
+    {"names":{"en":"Man"}},
+    {"names":{"en":"San-Pédro"}},
+    {"names":{"en":"Abengourou"}},
+    {"names":{"en":"Korhogo"}}
   ],
   "carriers": [
-    {"name":"Moov"},
-    {"name":"MTN"},
-    {"name":"Orange"}
+    {"names":{"en":"Moov"}},
+    {"names":{"en":"MTN"}},
+    {"names":{"en":"Orange"}}
   ],
   "prefixes": {
     "22501": [null,0],

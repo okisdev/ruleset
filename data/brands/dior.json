@@ -1,7 +1,9 @@
 {
-  "name": "Dior",
-  "zh": "迪奥",
-  "zhHant": "迪奧",
+  "names": {
+    "en": "Dior",
+    "zh-Hans": "迪奥",
+    "zh-Hant": "迪奧"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "clothing",

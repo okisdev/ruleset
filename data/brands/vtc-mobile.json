@@ -1,7 +1,7 @@
 {
-  "name": "VTC Mobile",
-  "zh": "VTC Mobile",
-  "zhHant": "VTC Mobile",
+  "names": {
+    "en": "VTC Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的虚拟运营商",

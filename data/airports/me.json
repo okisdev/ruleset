@@ -1,4 +1,4 @@
 {
-  "podgorica-airport": {"iata":"TGD","icao":"LYPG","type":"large","name":"Podgorica Airport","zh":"波德戈里察国际机场","zhHant":"波德戈里察國際機場","city":"me-podgorica","timezone":"Europe/Podgorica","position":[19.2519,42.3594]},
-  "tivat-airport": {"iata":"TIV","icao":"LYTV","type":"medium","name":"Tivat Airport","zh":"蒂瓦特机场","zhHant":"蒂瓦特機場","city":"me-tivat","timezone":"Europe/Podgorica","position":[18.7233,42.4047]}
+  "podgorica-airport": {"iata":"TGD","icao":"LYPG","type":"large","names":{"en":"Podgorica Airport","zh-Hans":"波德戈里察国际机场","zh-Hant":"波德戈里察國際機場"},"city":"me-podgorica","timezone":"Europe/Podgorica","position":[19.2519,42.3594]},
+  "tivat-airport": {"iata":"TIV","icao":"LYTV","type":"medium","names":{"en":"Tivat Airport","zh-Hans":"蒂瓦特机场","zh-Hant":"蒂瓦特機場"},"city":"me-tivat","timezone":"Europe/Podgorica","position":[18.7233,42.4047]}
 }

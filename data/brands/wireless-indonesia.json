@@ -1,7 +1,9 @@
 {
-  "name": "Wireless Indonesia",
-  "zh": "Wireless 印度尼西亚",
-  "zhHant": "Wireless 印尼",
+  "names": {
+    "en": "Wireless Indonesia",
+    "zh-Hans": "Wireless 印度尼西亚",
+    "zh-Hant": "Wireless 印尼"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

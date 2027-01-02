@@ -1,7 +1,7 @@
 {
-  "name": "Trump Mobile",
-  "zh": "Trump Mobile",
-  "zhHant": "Trump Mobile",
+  "names": {
+    "en": "Trump Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

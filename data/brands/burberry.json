@@ -1,7 +1,9 @@
 {
-  "name": "Burberry",
-  "zh": "博柏利",
-  "zhHant": "博柏利",
+  "names": {
+    "en": "Burberry",
+    "zh-Hans": "博柏利",
+    "zh-Hant": "博柏利"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "奢侈品",

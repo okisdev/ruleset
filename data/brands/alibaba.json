@@ -1,7 +1,9 @@
 {
-  "name": "Alibaba",
-  "zh": "阿里巴巴",
-  "zhHant": "阿里巴巴",
+  "names": {
+    "en": "Alibaba",
+    "zh-Hans": "阿里巴巴",
+    "zh-Hant": "阿里巴巴"
+  },
   "owner": "alibaba",
   "category": "platform",
   "type": "online-shopping",

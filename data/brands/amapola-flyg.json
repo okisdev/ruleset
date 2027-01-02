@@ -1,7 +1,7 @@
 {
-  "name": "Amapola Flyg",
-  "zh": "Amapola Flyg",
-  "zhHant": "Amapola Flyg",
+  "names": {
+    "en": "Amapola Flyg"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "瑞典的航空公司",

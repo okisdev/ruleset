@@ -1,7 +1,9 @@
 {
-  "name": "9 Air",
-  "zh": "九元航空",
-  "zhHant": "九元航空",
+  "names": {
+    "en": "9 Air",
+    "zh-Hans": "九元航空",
+    "zh-Hant": "九元航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

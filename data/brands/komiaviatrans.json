@@ -1,7 +1,7 @@
 {
-  "name": "Komiaviatrans",
-  "zh": "Komiaviatrans",
-  "zhHant": "Komiaviatrans",
+  "names": {
+    "en": "Komiaviatrans"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "俄罗斯的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Port Apartment",
-  "zh": "泊寓",
-  "zhHant": "泊寓",
+  "names": {
+    "en": "Port Apartment",
+    "zh-Hans": "泊寓",
+    "zh-Hant": "泊寓"
+  },
   "owner": "vanke",
   "category": "lifestyle",
   "type": "rental",

@@ -1,7 +1,9 @@
 {
-  "name": "Home Credit",
-  "zh": "捷信",
-  "zhHant": "捷信",
+  "names": {
+    "en": "Home Credit",
+    "zh-Hans": "捷信",
+    "zh-Hant": "捷信"
+  },
   "category": "finance",
   "type": "credit",
   "about": "消费信贷",

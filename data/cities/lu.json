@@ -1,5 +1,5 @@
 {
-  "diekirch": {"name":"Diekirch","zh":"迪基希","zhHant":"迪基希","subdivision":"D","position":[6.1667,49.8833],"timezone":"Europe/Luxembourg","population":6200,"wikidata":"Q16050"},
-  "grevenmacher": {"name":"Grevenmacher","zh":"格雷文马赫","zhHant":"格雷文馬赫","subdivision":"G","position":[6.3333,49.7],"timezone":"Europe/Luxembourg","population":4000,"wikidata":"Q215826"},
-  "luxembourg": {"name":"Luxembourg","zh":"卢森堡","zhHant":"盧森堡","subdivision":"L","position":[6.13,49.6117],"timezone":"Europe/Luxembourg","population":110000,"wikidata":"Q1842"}
+  "diekirch": {"names":{"en":"Diekirch","zh-Hans":"迪基希","zh-Hant":"迪基希"},"subdivision":"D","position":[6.1667,49.8833],"timezone":"Europe/Luxembourg","population":6200,"wikidata":"Q16050"},
+  "grevenmacher": {"names":{"en":"Grevenmacher","zh-Hans":"格雷文马赫","zh-Hant":"格雷文馬赫"},"subdivision":"G","position":[6.3333,49.7],"timezone":"Europe/Luxembourg","population":4000,"wikidata":"Q215826"},
+  "luxembourg": {"names":{"en":"Luxembourg","zh-Hans":"卢森堡","zh-Hant":"盧森堡"},"subdivision":"L","position":[6.13,49.6117],"timezone":"Europe/Luxembourg","population":110000,"wikidata":"Q1842"}
 }

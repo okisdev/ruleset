@@ -1,7 +1,9 @@
 {
-  "name": "RedteaGO",
-  "zh": "红茶移动",
-  "zhHant": "紅茶移動",
+  "names": {
+    "en": "RedteaGO",
+    "zh-Hans": "红茶移动",
+    "zh-Hant": "紅茶移動"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "旅行 eSIM",

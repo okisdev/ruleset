@@ -1,7 +1,9 @@
 {
-  "name": "Mondrian",
-  "zh": "蒙德里安酒店",
-  "zhHant": "蒙德里安酒店",
+  "names": {
+    "en": "Mondrian",
+    "zh-Hans": "蒙德里安酒店",
+    "zh-Hant": "蒙德里安酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

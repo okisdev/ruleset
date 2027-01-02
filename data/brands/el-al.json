@@ -1,7 +1,9 @@
 {
-  "name": "EL AL",
-  "zh": "以色列航空",
-  "zhHant": "以色列航空",
+  "names": {
+    "en": "EL AL",
+    "zh-Hans": "以色列航空",
+    "zh-Hant": "以色列航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "以色列的航空公司",

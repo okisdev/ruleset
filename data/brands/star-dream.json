@@ -1,7 +1,9 @@
 {
-  "name": "StarDream Cruises",
-  "zh": "星梦邮轮",
-  "zhHant": "星夢郵輪",
+  "names": {
+    "en": "StarDream Cruises",
+    "zh-Hans": "星梦邮轮",
+    "zh-Hant": "星夢郵輪"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

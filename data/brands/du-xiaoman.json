@@ -1,7 +1,9 @@
 {
-  "name": "Du Xiaoman",
-  "zh": "度小满",
-  "zhHant": "度小滿",
+  "names": {
+    "en": "Du Xiaoman",
+    "zh-Hans": "度小满",
+    "zh-Hant": "度小滿"
+  },
   "category": "finance",
   "type": "credit",
   "about": "百度系的贷款",

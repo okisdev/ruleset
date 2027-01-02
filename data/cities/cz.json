@@ -1,15 +1,15 @@
 {
-  "brno": {"name":"Brno","zh":"布尔诺","zhHant":"布爾諾","subdivision":"JM","position":[16.61,49.2004],"timezone":"Europe/Prague","population":390000,"wikidata":"Q14960"},
-  "ceske-budejovice": {"name":"České Budějovice","zh":"捷克布杰约维采","zhHant":"捷克布傑約維采","subdivision":"JC","position":[14.46,48.98],"timezone":"Europe/Prague","population":99000,"wikidata":"Q16506"},
-  "hradec-kralove": {"name":"Hradec Králové","zh":"赫拉德茨-克拉洛韦","zhHant":"赫拉德茨-克拉洛韋","subdivision":"KR","position":[15.812,50.206],"timezone":"Europe/Prague","population":95000,"wikidata":"Q180139"},
-  "jihlava": {"name":"Jihlava","zh":"伊赫拉瓦","zhHant":"伊赫拉瓦","subdivision":"VY","position":[15.5833,49.4004],"timezone":"Europe/Prague","population":54000,"wikidata":"Q183111"},
-  "karlovy-vary": {"name":"Karlovy Vary","zh":"卡罗维发利","zhHant":"卡羅維瓦利","subdivision":"KA","position":[12.8725,50.2306],"timezone":"Europe/Prague","wikidata":"Q384544"},
-  "liberec": {"name":"Liberec","zh":"利贝雷茨","zhHant":"利貝雷茨","subdivision":"LI","position":[15.08,50.8],"timezone":"Europe/Prague","population":100000,"wikidata":"Q146351"},
-  "olomouc": {"name":"Olomouc","zh":"奥洛穆克","zhHant":"奧洛穆克","subdivision":"OL","position":[17.25,49.63],"timezone":"Europe/Prague","population":100000,"wikidata":"Q81137"},
-  "ostrava": {"name":"Ostrava","zh":"俄斯特拉发","zhHant":"奧斯特拉華","subdivision":"MO","position":[18.25,49.8304],"timezone":"Europe/Prague","population":480000,"wikidata":"Q8385"},
-  "pardubice": {"name":"Pardubice","zh":"帕尔杜比采","zhHant":"帕爾杜比採","subdivision":"PA","position":[15.76,50.0404],"timezone":"Europe/Prague","population":110000,"wikidata":"Q36989"},
-  "pizen": {"name":"Pizen","zh":"比尔森","zhHant":"皮爾森","subdivision":"PL","position":[13.36,49.7404],"timezone":"Europe/Prague","population":160000,"wikidata":"Q43453"},
-  "prague": {"name":"Prague","zh":"布拉格","zhHant":"布拉格","subdivision":"PR","position":[14.464,50.0853],"timezone":"Europe/Prague","population":1200000,"wikidata":"Q1085"},
-  "usti-nad-labem": {"name":"Usti Nad Labem","zh":"拉贝河畔乌斯季","zhHant":"拉貝河畔烏斯季","subdivision":"US","position":[14.081,50.663],"timezone":"Europe/Prague","population":94000,"wikidata":"Q156974"},
-  "zlin": {"name":"Zlín","zh":"兹林","zhHant":"茲林","subdivision":"ZL","position":[17.65,49.2304],"timezone":"Europe/Prague","population":120000,"wikidata":"Q171018"}
+  "brno": {"names":{"en":"Brno","zh-Hans":"布尔诺","zh-Hant":"布爾諾"},"subdivision":"JM","position":[16.61,49.2004],"timezone":"Europe/Prague","population":390000,"wikidata":"Q14960"},
+  "ceske-budejovice": {"names":{"en":"České Budějovice","zh-Hans":"捷克布杰约维采","zh-Hant":"捷克布傑約維采"},"subdivision":"JC","position":[14.46,48.98],"timezone":"Europe/Prague","population":99000,"wikidata":"Q16506"},
+  "hradec-kralove": {"names":{"en":"Hradec Králové","zh-Hans":"赫拉德茨-克拉洛韦","zh-Hant":"赫拉德茨-克拉洛韋"},"subdivision":"KR","position":[15.812,50.206],"timezone":"Europe/Prague","population":95000,"wikidata":"Q180139"},
+  "jihlava": {"names":{"en":"Jihlava","zh-Hans":"伊赫拉瓦","zh-Hant":"伊赫拉瓦"},"subdivision":"VY","position":[15.5833,49.4004],"timezone":"Europe/Prague","population":54000,"wikidata":"Q183111"},
+  "karlovy-vary": {"names":{"en":"Karlovy Vary","zh-Hans":"卡罗维发利","zh-Hant":"卡羅維瓦利"},"subdivision":"KA","position":[12.8725,50.2306],"timezone":"Europe/Prague","wikidata":"Q384544"},
+  "liberec": {"names":{"en":"Liberec","zh-Hans":"利贝雷茨","zh-Hant":"利貝雷茨"},"subdivision":"LI","position":[15.08,50.8],"timezone":"Europe/Prague","population":100000,"wikidata":"Q146351"},
+  "olomouc": {"names":{"en":"Olomouc","zh-Hans":"奥洛穆克","zh-Hant":"奧洛穆克"},"subdivision":"OL","position":[17.25,49.63],"timezone":"Europe/Prague","population":100000,"wikidata":"Q81137"},
+  "ostrava": {"names":{"en":"Ostrava","zh-Hans":"俄斯特拉发","zh-Hant":"奧斯特拉華"},"subdivision":"MO","position":[18.25,49.8304],"timezone":"Europe/Prague","population":480000,"wikidata":"Q8385"},
+  "pardubice": {"names":{"en":"Pardubice","zh-Hans":"帕尔杜比采","zh-Hant":"帕爾杜比採"},"subdivision":"PA","position":[15.76,50.0404],"timezone":"Europe/Prague","population":110000,"wikidata":"Q36989"},
+  "pizen": {"names":{"en":"Pizen","zh-Hans":"比尔森","zh-Hant":"皮爾森"},"subdivision":"PL","position":[13.36,49.7404],"timezone":"Europe/Prague","population":160000,"wikidata":"Q43453"},
+  "prague": {"names":{"en":"Prague","zh-Hans":"布拉格","zh-Hant":"布拉格"},"subdivision":"PR","position":[14.464,50.0853],"timezone":"Europe/Prague","population":1200000,"wikidata":"Q1085"},
+  "usti-nad-labem": {"names":{"en":"Usti Nad Labem","zh-Hans":"拉贝河畔乌斯季","zh-Hant":"拉貝河畔烏斯季"},"subdivision":"US","position":[14.081,50.663],"timezone":"Europe/Prague","population":94000,"wikidata":"Q156974"},
+  "zlin": {"names":{"en":"Zlín","zh-Hans":"兹林","zh-Hant":"茲林"},"subdivision":"ZL","position":[17.65,49.2304],"timezone":"Europe/Prague","population":120000,"wikidata":"Q171018"}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Intel",
-  "zh": "英特尔",
-  "zhHant": "英特爾",
+  "names": {
+    "en": "Intel",
+    "zh-Hans": "英特尔",
+    "zh-Hant": "英特爾"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "处理器",

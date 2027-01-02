@@ -1,7 +1,7 @@
 {
-  "name": "Zappos",
-  "zh": "Zappos",
-  "zhHant": "Zappos",
+  "names": {
+    "en": "Zappos"
+  },
   "owner": "amazon",
   "category": "shopping",
   "type": "clothing",

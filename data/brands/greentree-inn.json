@@ -1,7 +1,9 @@
 {
-  "name": "GreenTree Inn",
-  "zh": "格林豪泰",
-  "zhHant": "格林豪泰",
+  "names": {
+    "en": "GreenTree Inn",
+    "zh-Hans": "格林豪泰",
+    "zh-Hant": "格林豪泰"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "经济酒店",

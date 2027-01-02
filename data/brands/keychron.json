@@ -1,7 +1,7 @@
 {
-  "name": "Keychron",
-  "zh": "Keychron",
-  "zhHant": "Keychron",
+  "names": {
+    "en": "Keychron"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "键盘",

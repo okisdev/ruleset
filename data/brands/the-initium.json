@@ -1,7 +1,9 @@
 {
-  "name": "Initium Media",
-  "zh": "端传媒",
-  "zhHant": "端傳媒",
+  "names": {
+    "en": "Initium Media",
+    "zh-Hans": "端传媒",
+    "zh-Hant": "端傳媒"
+  },
   "category": "news",
   "type": "news",
   "about": "网媒",

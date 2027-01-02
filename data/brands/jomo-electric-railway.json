@@ -1,7 +1,9 @@
 {
-  "name": "Jomo Electric Railway",
-  "zh": "上毛电气铁道",
-  "zhHant": "上毛電氣鐵道",
+  "names": {
+    "en": "Jomo Electric Railway",
+    "zh-Hans": "上毛电气铁道",
+    "zh-Hant": "上毛電氣鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

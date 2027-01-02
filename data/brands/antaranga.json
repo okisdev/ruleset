@@ -1,7 +1,7 @@
 {
-  "name": "Antaranga Dot Com",
-  "zh": "Antaranga Dot Com",
-  "zhHant": "Antaranga Dot Com",
+  "names": {
+    "en": "Antaranga Dot Com"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

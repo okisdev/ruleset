@@ -1,7 +1,9 @@
 {
-  "name": "AEON",
-  "zh": "永旺",
-  "zhHant": "永旺",
+  "names": {
+    "en": "AEON",
+    "zh-Hans": "永旺",
+    "zh-Hant": "永旺"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "日系综合超市",

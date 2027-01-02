@@ -1,7 +1,9 @@
 {
-  "name": "Windrose Airlines",
-  "zh": "风图航空",
-  "zhHant": "風圖航空",
+  "names": {
+    "en": "Windrose Airlines",
+    "zh-Hans": "风图航空",
+    "zh-Hant": "風圖航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌克兰的航空公司",

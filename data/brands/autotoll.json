@@ -1,7 +1,9 @@
 {
-  "name": "Autotoll",
-  "zh": "快易通",
-  "zhHant": "快易通",
+  "names": {
+    "en": "Autotoll",
+    "zh-Hans": "快易通",
+    "zh-Hant": "快易通"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "香港的隧道费",

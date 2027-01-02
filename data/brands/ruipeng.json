@@ -1,7 +1,9 @@
 {
-  "name": "Ruipeng Pet Hospital",
-  "zh": "瑞鹏宠物医院",
-  "zhHant": "瑞鵬寵物醫院",
+  "names": {
+    "en": "Ruipeng Pet Hospital",
+    "zh-Hans": "瑞鹏宠物医院",
+    "zh-Hant": "瑞鵬寵物醫院"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "宠物医院",

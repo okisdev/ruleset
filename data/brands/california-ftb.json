@@ -1,7 +1,9 @@
 {
-  "name": "California Franchise Tax Board",
-  "zh": "加州税务局",
-  "zhHant": "加州税務局",
+  "names": {
+    "en": "California Franchise Tax Board",
+    "zh-Hans": "加州税务局",
+    "zh-Hant": "加州税務局"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "加州的税务",

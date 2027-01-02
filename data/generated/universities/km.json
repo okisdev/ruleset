@@ -1,3 +1,3 @@
 {
-  "036tnqa40": {"name":"Midocean University","local":"جامعة ميدأوشن","place":"Moroni","position":[43.2551,-11.7022],"near":true,"domains":["midocean.ae","midocean.edu.km"],"url":"https://midocean.edu.km","established":2020,"links":0}
+  "036tnqa40": {"names":{"en":"Midocean University","ar":"جامعة ميدأوشن"},"place":"Moroni","position":[43.2551,-11.7022],"near":true,"domains":["midocean.ae","midocean.edu.km"],"url":"https://midocean.edu.km","established":2020,"links":0}
 }

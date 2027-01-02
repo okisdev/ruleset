@@ -1,7 +1,9 @@
 {
-  "name": "Demae-can",
-  "zh": "出前馆",
-  "zhHant": "出前館",
+  "names": {
+    "en": "Demae-can",
+    "zh-Hans": "出前馆",
+    "zh-Hant": "出前館"
+  },
   "category": "lifestyle",
   "type": "food-delivery",
   "about": "日本的外卖",

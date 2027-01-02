@@ -1,7 +1,7 @@
 {
-  "name": "AirSial",
-  "zh": "AirSial",
-  "zhHant": "AirSial",
+  "names": {
+    "en": "AirSial"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "巴基斯坦的航空公司",

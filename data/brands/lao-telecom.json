@@ -1,7 +1,7 @@
 {
-  "name": "Lao Telecom",
-  "zh": "Lao Telecom",
-  "zhHant": "Lao Telecom",
+  "names": {
+    "en": "Lao Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "老挝的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "ZenMarket",
-  "zh": "ZenMarket",
-  "zhHant": "ZenMarket",
+  "names": {
+    "en": "ZenMarket"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "日本的代购",

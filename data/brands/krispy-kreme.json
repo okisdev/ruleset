@@ -1,7 +1,7 @@
 {
-  "name": "Krispy Kreme",
-  "zh": "Krispy Kreme",
-  "zhHant": "Krispy Kreme",
+  "names": {
+    "en": "Krispy Kreme"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "美国的甜甜圈",

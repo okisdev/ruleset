@@ -1,7 +1,7 @@
 {
-  "name": "GigaComm",
-  "zh": "GigaComm",
-  "zhHant": "GigaComm",
+  "names": {
+    "en": "GigaComm"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的宽带",

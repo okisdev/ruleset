@@ -1,4 +1,4 @@
 {
-  "podgorica": {"name":"Podgorica","zh":"波德戈里察","zhHant":"波德戈里察","subdivision":"16","position":[19.2663,42.466],"timezone":"Europe/Podgorica","population":150000,"wikidata":"Q23564"},
-  "tivat": {"name":"Tivat","zh":"蒂瓦特","zhHant":"蒂瓦特","position":[18.7,42.43],"timezone":"Europe/Podgorica","wikidata":"Q223469"}
+  "podgorica": {"names":{"en":"Podgorica","zh-Hans":"波德戈里察","zh-Hant":"波德戈里察"},"subdivision":"16","position":[19.2663,42.466],"timezone":"Europe/Podgorica","population":150000,"wikidata":"Q23564"},
+  "tivat": {"names":{"en":"Tivat","zh-Hans":"蒂瓦特","zh-Hant":"蒂瓦特"},"position":[18.7,42.43],"timezone":"Europe/Podgorica","wikidata":"Q223469"}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "FiberCity",
-  "zh": "FiberCity",
-  "zhHant": "FiberCity",
+  "names": {
+    "en": "FiberCity"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的虚拟运营商",

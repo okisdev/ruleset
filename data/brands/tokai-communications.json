@@ -1,7 +1,7 @@
 {
-  "name": "TOKAI Communications",
-  "zh": "TOKAI Communications",
-  "zhHant": "TOKAI Communications",
+  "names": {
+    "en": "TOKAI Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的宽带",

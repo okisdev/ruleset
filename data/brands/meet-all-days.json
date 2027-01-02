@@ -1,7 +1,9 @@
 {
-  "name": "Meet All Days",
-  "zh": "见福便利店",
-  "zhHant": "見福便利店",
+  "names": {
+    "en": "Meet All Days",
+    "zh-Hans": "见福便利店",
+    "zh-Hant": "見福便利店"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "厦门的便利店",

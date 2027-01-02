@@ -1,7 +1,9 @@
 {
-  "name": "South China Morning Post",
-  "zh": "南华早报",
-  "zhHant": "南華早報",
+  "names": {
+    "en": "South China Morning Post",
+    "zh-Hans": "南华早报",
+    "zh-Hant": "南華早報"
+  },
   "category": "news",
   "type": "news",
   "about": "香港的报纸",

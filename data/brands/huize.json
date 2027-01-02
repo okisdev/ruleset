@@ -1,7 +1,9 @@
 {
-  "name": "Huize",
-  "zh": "慧择保险",
-  "zhHant": "慧擇保險",
+  "names": {
+    "en": "Huize",
+    "zh-Hans": "慧择保险",
+    "zh-Hant": "慧擇保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "保险平台",

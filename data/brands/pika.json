@@ -1,7 +1,7 @@
 {
-  "name": "Pika",
-  "zh": "Pika",
-  "zhHant": "Pika",
+  "names": {
+    "en": "Pika"
+  },
   "category": "ai",
   "type": "ai",
   "about": "视频生成",

@@ -1,7 +1,7 @@
 {
-  "name": "Zynga",
-  "zh": "Zynga",
-  "zhHant": "Zynga",
+  "names": {
+    "en": "Zynga"
+  },
   "owner": "take-two",
   "category": "gaming",
   "type": "gaming",

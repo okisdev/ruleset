@@ -1,5 +1,6 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import { MapPinIcon, PhoneIcon, RadioTowerIcon } from '@mokiea/react/icon';
-import type { Names, PageDirectory as Directory } from 'atlas-pipeline/formats';
+import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { type Origin, originOf } from '../lookup/numbers.ts';
 import { readNumberTable } from '../search/read.ts';
 import { type Asked, Waiting } from './address.tsx';
@@ -8,13 +9,8 @@ import { useWords } from './language.ts';
 import { Sign } from './mark.tsx';
 import { None } from './none.tsx';
 import { BrandRow, CityRow, Fact, Head, PlaceRow, type Shared } from './panel.tsx';
-import type { Words } from './words/en.ts';
 
 export const originNow = (number: string): Promise<Origin> => originOf(number, readNumberTable);
-
-/** The name in the language of the page, or in English where the source has no other. */
-export const writtenName = (entry: Pick<Names, 'name'> & Partial<Names>, { field }: Words) =>
-  entry[field] ?? entry.name;
 
 /** Where a phone number was given out and to whom. */
 export function PhoneNumber({
@@ -47,11 +43,11 @@ export function PhoneNumber({
         <None sign={<PhoneIcon />}>{words.unknownNumber}</None>
       ) : (
         <dl className="facts">
-          <Fact sign={<MapPinIcon />} label={words.givenOutIn} values={place ? [writtenName(place, words)] : []} />
+          <Fact sign={<MapPinIcon />} label={words.givenOutIn} values={place ? [titleOf(place, words.tag)] : []} />
           <Fact
             sign={<RadioTowerIcon />}
             label={words.givenOutTo}
-            values={carrier ? [writtenName(carrier, words)] : []}
+            values={carrier ? [titleOf(carrier, words.tag)] : []}
           />
         </dl>
       )}

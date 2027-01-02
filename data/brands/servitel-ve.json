@@ -1,7 +1,7 @@
 {
-  "name": "Servitel",
-  "zh": "Servitel",
-  "zhHant": "Servitel",
+  "names": {
+    "en": "Servitel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

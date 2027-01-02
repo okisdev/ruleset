@@ -1,16 +1,16 @@
 {
   "places": [
-    {"name":"Abu dhabi"},
-    {"name":"Al Ain"},
-    {"name":"Dubai"},
-    {"name":"Sharjah, Ajman, Umm Al-Qaiwain"},
-    {"name":"Ras Alkhaimah"},
-    {"name":"Fujairah"}
+    {"names":{"en":"Abu dhabi"}},
+    {"names":{"en":"Al Ain"}},
+    {"names":{"en":"Dubai"}},
+    {"names":{"en":"Sharjah, Ajman, Umm Al-Qaiwain"}},
+    {"names":{"en":"Ras Alkhaimah"}},
+    {"names":{"en":"Fujairah"}}
   ],
   "carriers": [
-    {"name":"Etisalat"},
-    {"name":"du"},
-    {"name":"Virgin Mobile"}
+    {"names":{"en":"Etisalat"}},
+    {"names":{"en":"du"}},
+    {"names":{"en":"Virgin Mobile"}}
   ],
   "prefixes": {
     "9712": [0,null],

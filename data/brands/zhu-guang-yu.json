@@ -1,7 +1,9 @@
 {
-  "name": "Zhu Guang Yu",
-  "zh": "朱光玉火锅馆",
-  "zhHant": "朱光玉火鍋館",
+  "names": {
+    "en": "Zhu Guang Yu",
+    "zh-Hans": "朱光玉火锅馆",
+    "zh-Hant": "朱光玉火鍋館"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "火锅",

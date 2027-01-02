@@ -1,7 +1,9 @@
 {
-  "name": "Taco Bell",
-  "zh": "塔可贝尔",
-  "zhHant": "塔可鐘",
+  "names": {
+    "en": "Taco Bell",
+    "zh-Hans": "塔可贝尔",
+    "zh-Hant": "塔可鐘"
+  },
   "owner": "yum",
   "category": "lifestyle",
   "type": "fast-food",

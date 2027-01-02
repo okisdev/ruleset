@@ -1,7 +1,7 @@
 {
-  "name": "Fubo",
-  "zh": "Fubo",
-  "zhHant": "Fubo",
+  "names": {
+    "en": "Fubo"
+  },
   "category": "video",
   "type": "streaming",
   "about": "体育直播",

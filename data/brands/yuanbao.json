@@ -1,7 +1,9 @@
 {
-  "name": "Yuanbao",
-  "zh": "腾讯元宝",
-  "zhHant": "騰訊元寶",
+  "names": {
+    "en": "Yuanbao",
+    "zh-Hans": "腾讯元宝",
+    "zh-Hant": "騰訊元寶"
+  },
   "owner": "tencent",
   "category": "ai",
   "type": "ai",

@@ -1,7 +1,9 @@
 {
-  "name": "China Tobacco",
-  "zh": "中国烟草",
-  "zhHant": "中國煙草",
+  "names": {
+    "en": "China Tobacco",
+    "zh-Hans": "中国烟草",
+    "zh-Hant": "中國煙草"
+  },
   "category": "shopping",
   "type": "tobacco",
   "about": "烟草专卖",

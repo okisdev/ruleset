@@ -1,7 +1,9 @@
 {
-  "name": "Honor",
-  "zh": "荣耀",
-  "zhHant": "榮耀",
+  "names": {
+    "en": "Honor",
+    "zh-Hans": "荣耀",
+    "zh-Hant": "榮耀"
+  },
   "category": "platform",
   "type": "electronics",
   "domains": [

@@ -1,7 +1,9 @@
 {
-  "name": "stc Bahrain",
-  "zh": "stc 巴林",
-  "zhHant": "stc 巴林",
+  "names": {
+    "en": "stc Bahrain",
+    "zh-Hans": "stc 巴林",
+    "zh-Hant": "stc 巴林"
+  },
   "owner": "stc-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,9 +1,9 @@
 {
-  "bir-anzarane": {"name":"Bir Anzarane","zh":"比尔恩扎兰","zhHant":"比爾恩扎蘭","position":[-14.5333,23.8837],"timezone":"Africa/El_Aaiun","population":6600,"wikidata":"Q4915523"},
-  "bir-lehlou": {"name":"Bir Lehlou","zh":"比鄂-雷楼","zhHant":"比鄂-雷樓","position":[-9.6525,26.1192],"timezone":"Africa/El_Aaiun","population":500,"wikidata":"Q614754"},
-  "dakhla": {"name":"Dakhla","zh":"达赫拉","zhHant":"達赫拉","position":[-15.9368,23.7141],"timezone":"Africa/El_Aaiun","population":89000,"wikidata":"Q345204"},
-  "dawra": {"name":"Dawra","zh":"道拉","zhHant":"道拉","position":[-12.9922,27.4629],"timezone":"Africa/El_Aaiun","population":10,"wikidata":"Q1165464"},
-  "laayoune": {"name":"Laayoune","zh":"阿尤恩","zhHant":"阿尤恩","position":[-13.2,27.15],"timezone":"Africa/El_Aaiun","population":190000,"wikidata":"Q47837"},
-  "lemsid": {"name":"Lemsid","zh":"沃赞","zhHant":"萊姆西德","position":[-13.8482,26.5482],"timezone":"Africa/El_Aaiun","population":100,"wikidata":"Q6521520"},
-  "smara": {"name":"Smara","zh":"斯马拉","zhHant":"斯馬拉","position":[-11.6833,26.7333],"timezone":"Africa/El_Aaiun","population":48000,"wikidata":"Q842810"}
+  "bir-anzarane": {"names":{"en":"Bir Anzarane","zh-Hans":"比尔恩扎兰","zh-Hant":"比爾恩扎蘭"},"position":[-14.5333,23.8837],"timezone":"Africa/El_Aaiun","population":6600,"wikidata":"Q4915523"},
+  "bir-lehlou": {"names":{"en":"Bir Lehlou","zh-Hans":"比鄂-雷楼","zh-Hant":"比鄂-雷樓"},"position":[-9.6525,26.1192],"timezone":"Africa/El_Aaiun","population":500,"wikidata":"Q614754"},
+  "dakhla": {"names":{"en":"Dakhla","zh-Hans":"达赫拉","zh-Hant":"達赫拉"},"position":[-15.9368,23.7141],"timezone":"Africa/El_Aaiun","population":89000,"wikidata":"Q345204"},
+  "dawra": {"names":{"en":"Dawra","zh-Hans":"道拉","zh-Hant":"道拉"},"position":[-12.9922,27.4629],"timezone":"Africa/El_Aaiun","population":10,"wikidata":"Q1165464"},
+  "laayoune": {"names":{"en":"Laayoune","zh-Hans":"阿尤恩","zh-Hant":"阿尤恩"},"position":[-13.2,27.15],"timezone":"Africa/El_Aaiun","population":190000,"wikidata":"Q47837"},
+  "lemsid": {"names":{"en":"Lemsid","zh-Hans":"沃赞","zh-Hant":"萊姆西德"},"position":[-13.8482,26.5482],"timezone":"Africa/El_Aaiun","population":100,"wikidata":"Q6521520"},
+  "smara": {"names":{"en":"Smara","zh-Hans":"斯马拉","zh-Hant":"斯馬拉"},"position":[-11.6833,26.7333],"timezone":"Africa/El_Aaiun","population":48000,"wikidata":"Q842810"}
 }

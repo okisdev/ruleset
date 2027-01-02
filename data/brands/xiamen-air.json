@@ -1,7 +1,9 @@
 {
-  "name": "XiamenAir",
-  "zh": "厦门航空",
-  "zhHant": "廈門航空",
+  "names": {
+    "en": "XiamenAir",
+    "zh-Hans": "厦门航空",
+    "zh-Hant": "廈門航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",

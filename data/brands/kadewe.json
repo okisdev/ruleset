@@ -1,7 +1,9 @@
 {
-  "name": "KaDeWe",
-  "zh": "卡迪威",
-  "zhHant": "卡迪威",
+  "names": {
+    "en": "KaDeWe",
+    "zh-Hans": "卡迪威",
+    "zh-Hant": "卡迪威"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "德国的百货",

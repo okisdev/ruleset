@@ -1,7 +1,9 @@
 {
-  "name": "Sun Ferry",
-  "zh": "新渡轮",
-  "zhHant": "新渡輪",
+  "names": {
+    "en": "Sun Ferry",
+    "zh-Hans": "新渡轮",
+    "zh-Hant": "新渡輪"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "香港的渡轮",

@@ -1,7 +1,7 @@
 {
-  "name": "Telecommunication and Technology Masters",
-  "zh": "Telecommunication and Technology Masters",
-  "zhHant": "Telecommunication and Technology Masters",
+  "names": {
+    "en": "Telecommunication and Technology Masters"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的宽带",

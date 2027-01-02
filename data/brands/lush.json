@@ -1,7 +1,9 @@
 {
-  "name": "Lush",
-  "zh": "岚舒",
-  "zhHant": "嵐舒",
+  "names": {
+    "en": "Lush",
+    "zh-Hans": "岚舒",
+    "zh-Hant": "嵐舒"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "英国的手工护肤品",

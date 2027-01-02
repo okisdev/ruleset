@@ -1,7 +1,7 @@
 {
-  "name": "Winair",
-  "zh": "Winair",
-  "zhHant": "Winair",
+  "names": {
+    "en": "Winair"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "荷属圣马丁的航空公司",

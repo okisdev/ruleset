@@ -1,7 +1,7 @@
 {
-  "name": "Camex Airlines",
-  "zh": "Camex Airlines",
-  "zhHant": "Camex Airlines",
+  "names": {
+    "en": "Camex Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "格鲁吉亚的货运航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Sogetel",
-  "zh": "Sogetel",
-  "zhHant": "Sogetel",
+  "names": {
+    "en": "Sogetel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的运营商",

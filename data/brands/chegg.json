@@ -1,7 +1,7 @@
 {
-  "name": "Chegg",
-  "zh": "Chegg",
-  "zhHant": "Chegg",
+  "names": {
+    "en": "Chegg"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "作业辅导",

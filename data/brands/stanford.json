@@ -1,7 +1,9 @@
 {
-  "name": "Stanford University",
-  "zh": "斯坦福大学",
-  "zhHant": "史丹福大學",
+  "names": {
+    "en": "Stanford University",
+    "zh-Hans": "斯坦福大学",
+    "zh-Hant": "史丹福大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

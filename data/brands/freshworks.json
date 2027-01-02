@@ -1,7 +1,7 @@
 {
-  "name": "Freshworks",
-  "zh": "Freshworks",
-  "zhHant": "Freshworks",
+  "names": {
+    "en": "Freshworks"
+  },
   "category": "productivity",
   "type": "software",
   "about": "客服",

@@ -1,7 +1,9 @@
 {
-  "name": "Stokke",
-  "zh": "思多嘉儿",
-  "zhHant": "思多嘉兒",
+  "names": {
+    "en": "Stokke",
+    "zh-Hans": "思多嘉儿",
+    "zh-Hant": "思多嘉兒"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "婴儿车与餐椅",

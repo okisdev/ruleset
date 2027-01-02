@@ -1,7 +1,9 @@
 {
-  "name": "Lufthansa Cargo",
-  "zh": "汉莎货运航空",
-  "zhHant": "漢莎貨運航空",
+  "names": {
+    "en": "Lufthansa Cargo",
+    "zh-Hans": "汉莎货运航空",
+    "zh-Hant": "漢莎貨運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "德国的货运航空公司",

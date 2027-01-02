@@ -1,7 +1,9 @@
 {
-  "name": "Guangzhou Restaurant",
-  "zh": "广州酒家",
-  "zhHant": "廣州酒家",
+  "names": {
+    "en": "Guangzhou Restaurant",
+    "zh-Hans": "广州酒家",
+    "zh-Hant": "廣州酒家"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "早茶与月饼",

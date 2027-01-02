@@ -1,7 +1,9 @@
 {
-  "name": "Carousell",
-  "zh": "旋转拍卖",
-  "zhHant": "旋轉拍賣",
+  "names": {
+    "en": "Carousell",
+    "zh-Hans": "旋转拍卖",
+    "zh-Hant": "旋轉拍賣"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "二手交易平台",

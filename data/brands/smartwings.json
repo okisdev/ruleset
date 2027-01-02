@@ -1,7 +1,7 @@
 {
-  "name": "Smartwings",
-  "zh": "Smartwings",
-  "zhHant": "Smartwings",
+  "names": {
+    "en": "Smartwings"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "捷克的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Cybersmart",
-  "zh": "Cybersmart",
-  "zhHant": "Cybersmart",
+  "names": {
+    "en": "Cybersmart"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

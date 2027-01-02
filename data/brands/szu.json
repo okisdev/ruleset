@@ -1,7 +1,9 @@
 {
-  "name": "Shenzhen University",
-  "zh": "深圳大学",
-  "zhHant": "深圳大學",
+  "names": {
+    "en": "Shenzhen University",
+    "zh-Hans": "深圳大学",
+    "zh-Hant": "深圳大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

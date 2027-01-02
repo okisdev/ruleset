@@ -1,7 +1,9 @@
 {
-  "name": "Simon Property",
-  "zh": "西蒙地产",
-  "zhHant": "西蒙地產",
+  "names": {
+    "en": "Simon Property",
+    "zh-Hans": "西蒙地产",
+    "zh-Hant": "西蒙地產"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "美国的商场",

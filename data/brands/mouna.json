@@ -1,7 +1,7 @@
 {
-  "name": "Mouna",
-  "zh": "Mouna",
-  "zhHant": "Mouna",
+  "names": {
+    "en": "Mouna"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "几内亚的宽带",

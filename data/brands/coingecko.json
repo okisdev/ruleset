@@ -1,7 +1,7 @@
 {
-  "name": "CoinGecko",
-  "zh": "CoinGecko",
-  "zhHant": "CoinGecko",
+  "names": {
+    "en": "CoinGecko"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "币价行情",

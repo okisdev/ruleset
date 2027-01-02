@@ -1,7 +1,7 @@
 {
-  "name": "Hollister",
-  "zh": "Hollister",
-  "zhHant": "Hollister",
+  "names": {
+    "en": "Hollister"
+  },
   "owner": "abercrombie",
   "category": "shopping",
   "type": "clothing",

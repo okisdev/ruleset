@@ -1,7 +1,7 @@
 {
-  "name": "Frontier Communications",
-  "zh": "Frontier Communications",
-  "zhHant": "Frontier Communications",
+  "names": {
+    "en": "Frontier Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

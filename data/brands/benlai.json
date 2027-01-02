@@ -1,7 +1,9 @@
 {
-  "name": "Benlai",
-  "zh": "本来生活",
-  "zhHant": "本來生活",
+  "names": {
+    "en": "Benlai",
+    "zh-Hans": "本来生活",
+    "zh-Hant": "本來生活"
+  },
   "category": "shopping",
   "type": "fresh-food",
   "about": "生鲜电商",

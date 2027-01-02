@@ -1,7 +1,9 @@
 {
-  "name": "Zi-Tel Iran",
-  "zh": "Zi-Tel 伊朗",
-  "zhHant": "Zi-Tel 伊朗",
+  "names": {
+    "en": "Zi-Tel Iran",
+    "zh-Hans": "Zi-Tel 伊朗",
+    "zh-Hant": "Zi-Tel 伊朗"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伊朗的宽带",

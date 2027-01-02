@@ -1,7 +1,9 @@
 {
-  "name": "DNA Finland",
-  "zh": "DNA 芬兰",
-  "zhHant": "DNA 芬蘭",
+  "names": {
+    "en": "DNA Finland",
+    "zh-Hans": "DNA 芬兰",
+    "zh-Hant": "DNA 芬蘭"
+  },
   "owner": "telenor-group",
   "category": "lifestyle",
   "type": "telecom",

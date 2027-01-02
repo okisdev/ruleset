@@ -1,7 +1,9 @@
 {
-  "name": "AKNET Kyrgyzstan",
-  "zh": "AKNET 吉尔吉斯斯坦",
-  "zhHant": "AKNET 吉爾吉斯",
+  "names": {
+    "en": "AKNET Kyrgyzstan",
+    "zh-Hans": "AKNET 吉尔吉斯斯坦",
+    "zh-Hant": "AKNET 吉爾吉斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "吉尔吉斯斯坦的宽带",

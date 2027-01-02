@@ -1,7 +1,7 @@
 {
-  "name": "H Mart",
-  "zh": "H Mart",
-  "zhHant": "H Mart",
+  "names": {
+    "en": "H Mart"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的韩国超市",

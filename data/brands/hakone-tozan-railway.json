@@ -1,7 +1,9 @@
 {
-  "name": "Hakone Tozan Railway",
-  "zh": "箱根登山铁道",
-  "zhHant": "箱根登山鐵道",
+  "names": {
+    "en": "Hakone Tozan Railway",
+    "zh-Hans": "箱根登山铁道",
+    "zh-Hant": "箱根登山鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

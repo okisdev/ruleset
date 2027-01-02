@@ -1,7 +1,9 @@
 {
-  "name": "Lotus Supercenter",
-  "zh": "卜蜂莲花",
-  "zhHant": "卜蜂蓮花",
+  "names": {
+    "en": "Lotus Supercenter",
+    "zh-Hans": "卜蜂莲花",
+    "zh-Hant": "卜蜂蓮花"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "大卖场",

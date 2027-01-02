@@ -1,7 +1,7 @@
 {
-  "name": "Leonardo.Ai",
-  "zh": "Leonardo.Ai",
-  "zhHant": "Leonardo.Ai",
+  "names": {
+    "en": "Leonardo.Ai"
+  },
   "owner": "canva-group",
   "category": "ai",
   "type": "ai",

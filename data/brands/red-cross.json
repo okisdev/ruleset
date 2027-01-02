@@ -1,7 +1,9 @@
 {
-  "name": "Red Cross",
-  "zh": "红十字会",
-  "zhHant": "紅十字會",
+  "names": {
+    "en": "Red Cross",
+    "zh-Hans": "红十字会",
+    "zh-Hant": "紅十字會"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "救灾",

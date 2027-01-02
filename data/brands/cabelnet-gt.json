@@ -1,7 +1,7 @@
 {
-  "name": "Cabelnet",
-  "zh": "Cabelnet",
-  "zhHant": "Cabelnet",
+  "names": {
+    "en": "Cabelnet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "危地马拉的宽带",

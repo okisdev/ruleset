@@ -1,7 +1,9 @@
 {
-  "name": "Nose Electric Railway",
-  "zh": "能势电铁",
-  "zhHant": "能勢電鐵",
+  "names": {
+    "en": "Nose Electric Railway",
+    "zh-Hans": "能势电铁",
+    "zh-Hant": "能勢電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的私铁",

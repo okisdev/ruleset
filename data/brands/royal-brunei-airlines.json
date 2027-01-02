@@ -1,7 +1,9 @@
 {
-  "name": "Royal Brunei Airlines",
-  "zh": "文莱皇家航空",
-  "zhHant": "文萊皇家航空",
+  "names": {
+    "en": "Royal Brunei Airlines",
+    "zh-Hans": "文莱皇家航空",
+    "zh-Hant": "文萊皇家航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "文莱的航空公司",

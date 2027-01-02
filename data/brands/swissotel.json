@@ -1,7 +1,9 @@
 {
-  "name": "Swissôtel",
-  "zh": "瑞士酒店",
-  "zhHant": "瑞士酒店",
+  "names": {
+    "en": "Swissôtel",
+    "zh-Hans": "瑞士酒店",
+    "zh-Hant": "瑞士酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

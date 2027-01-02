@@ -1,7 +1,7 @@
 {
-  "name": "Quest Diagnostics",
-  "zh": "Quest Diagnostics",
-  "zhHant": "Quest Diagnostics",
+  "names": {
+    "en": "Quest Diagnostics"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的医学检验",

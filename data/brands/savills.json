@@ -1,7 +1,9 @@
 {
-  "name": "Savills",
-  "zh": "第一太平戴维斯",
-  "zhHant": "第一太平戴維斯",
+  "names": {
+    "en": "Savills",
+    "zh-Hans": "第一太平戴维斯",
+    "zh-Hant": "第一太平戴維斯"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业与地产代理",

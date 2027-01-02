@@ -1,7 +1,9 @@
 {
-  "name": "Tango Kairiku Kotsu",
-  "zh": "丹后海陆交通",
-  "zhHant": "丹後海陸交通",
+  "names": {
+    "en": "Tango Kairiku Kotsu",
+    "zh-Hans": "丹后海陆交通",
+    "zh-Hant": "丹後海陸交通"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "日本的缆车",

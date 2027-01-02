@@ -1,7 +1,9 @@
 {
-  "name": "Shenzhen Gas",
-  "zh": "深圳燃气",
-  "zhHant": "深圳燃氣",
+  "names": {
+    "en": "Shenzhen Gas",
+    "zh-Hans": "深圳燃气",
+    "zh-Hant": "深圳燃氣"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "管道燃气",

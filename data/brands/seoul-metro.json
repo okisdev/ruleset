@@ -1,7 +1,9 @@
 {
-  "name": "Seoul Metro",
-  "zh": "首尔地铁",
-  "zhHant": "首爾地鐵",
+  "names": {
+    "en": "Seoul Metro",
+    "zh-Hans": "首尔地铁",
+    "zh-Hant": "首爾地鐵"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "韩国的地铁",

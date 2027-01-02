@@ -1,7 +1,9 @@
 {
-  "name": "TIM Brazil",
-  "zh": "TIM 巴西",
-  "zhHant": "TIM 巴西",
+  "names": {
+    "en": "TIM Brazil",
+    "zh-Hans": "TIM 巴西",
+    "zh-Hant": "TIM 巴西"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的运营商",

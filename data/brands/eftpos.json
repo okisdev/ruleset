@@ -1,7 +1,7 @@
 {
-  "name": "eftpos",
-  "zh": "eftpos",
-  "zhHant": "eftpos",
+  "names": {
+    "en": "eftpos"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

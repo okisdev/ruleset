@@ -1,7 +1,7 @@
 {
-  "name": "Off-White",
-  "zh": "Off-White",
-  "zhHant": "Off-White",
+  "names": {
+    "en": "Off-White"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

@@ -1,7 +1,9 @@
 {
-  "name": "Radisson RED",
-  "zh": "丽芮",
-  "zhHant": "麗芮",
+  "names": {
+    "en": "Radisson RED",
+    "zh-Hans": "丽芮",
+    "zh-Hant": "麗芮"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

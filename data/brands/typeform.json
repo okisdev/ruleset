@@ -1,7 +1,7 @@
 {
-  "name": "Typeform",
-  "zh": "Typeform",
-  "zhHant": "Typeform",
+  "names": {
+    "en": "Typeform"
+  },
   "category": "productivity",
   "type": "software",
   "about": "表单",

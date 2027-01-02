@@ -1,7 +1,7 @@
 {
-  "name": "Rogers",
-  "zh": "Rogers",
-  "zhHant": "Rogers",
+  "names": {
+    "en": "Rogers"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的运营商",

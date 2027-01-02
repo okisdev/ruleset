@@ -1,7 +1,9 @@
 {
-  "name": "China University MOOC",
-  "zh": "中国大学 MOOC",
-  "zhHant": "中國大學 MOOC",
+  "names": {
+    "en": "China University MOOC",
+    "zh-Hans": "中国大学 MOOC",
+    "zh-Hant": "中國大學 MOOC"
+  },
   "owner": "netease",
   "category": "lifestyle",
   "type": "education",

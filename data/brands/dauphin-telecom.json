@@ -1,7 +1,7 @@
 {
-  "name": "Dauphin Telecom",
-  "zh": "Dauphin Telecom",
-  "zhHant": "Dauphin Telecom",
+  "names": {
+    "en": "Dauphin Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多国的运营商",

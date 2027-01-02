@@ -1,7 +1,9 @@
 {
-  "name": "Warrior",
-  "zh": "回力",
-  "zhHant": "回力",
+  "names": {
+    "en": "Warrior",
+    "zh-Hans": "回力",
+    "zh-Hant": "回力"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋",

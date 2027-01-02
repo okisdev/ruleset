@@ -1,7 +1,9 @@
 {
-  "name": "Amakusa Airlines",
-  "zh": "天草航空",
-  "zhHant": "天草航空",
+  "names": {
+    "en": "Amakusa Airlines",
+    "zh-Hans": "天草航空",
+    "zh-Hant": "天草航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Chevron",
-  "zh": "雪佛龙",
-  "zhHant": "雪佛龍",
+  "names": {
+    "en": "Chevron",
+    "zh-Hans": "雪佛龙",
+    "zh-Hant": "雪佛龍"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

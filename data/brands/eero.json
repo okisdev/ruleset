@@ -1,7 +1,7 @@
 {
-  "name": "eero",
-  "zh": "eero",
-  "zhHant": "eero",
+  "names": {
+    "en": "eero"
+  },
   "owner": "amazon",
   "category": "shopping",
   "type": "electronics",

@@ -1,7 +1,9 @@
 {
-  "name": "UA Finance",
-  "zh": "亚洲联合财务",
-  "zhHant": "亞洲聯合財務",
+  "names": {
+    "en": "UA Finance",
+    "zh-Hans": "亚洲联合财务",
+    "zh-Hant": "亞洲聯合財務"
+  },
   "category": "finance",
   "type": "credit",
   "about": "香港的私人贷款",

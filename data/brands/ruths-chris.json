@@ -1,7 +1,9 @@
 {
-  "name": "Ruth's Chris Steak House",
-  "zh": "茹丝葵",
-  "zhHant": "茹絲葵",
+  "names": {
+    "en": "Ruth's Chris Steak House",
+    "zh-Hans": "茹丝葵",
+    "zh-Hant": "茹絲葵"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "牛排",

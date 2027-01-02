@@ -1,7 +1,9 @@
 {
-  "name": "Médecins Sans Frontières",
-  "zh": "无国界医生",
-  "zhHant": "無國界醫生",
+  "names": {
+    "en": "Médecins Sans Frontières",
+    "zh-Hans": "无国界医生",
+    "zh-Hant": "無國界醫生"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "医疗援助",

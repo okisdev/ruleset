@@ -1,7 +1,7 @@
 {
-  "name": "Bjango",
-  "zh": "Bjango",
-  "zhHant": "Bjango",
+  "names": {
+    "en": "Bjango"
+  },
   "category": "productivity",
   "type": "software",
   "about": "Mac 软件",

@@ -1,7 +1,9 @@
 {
-  "name": "RBC Royal Bank",
-  "zh": "加拿大皇家银行",
-  "zhHant": "加拿大皇家銀行",
+  "names": {
+    "en": "RBC Royal Bank",
+    "zh-Hans": "加拿大皇家银行",
+    "zh-Hant": "加拿大皇家銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "加拿大的银行",

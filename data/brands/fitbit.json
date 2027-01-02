@@ -1,7 +1,7 @@
 {
-  "name": "Fitbit",
-  "zh": "Fitbit",
-  "zhHant": "Fitbit",
+  "names": {
+    "en": "Fitbit"
+  },
   "owner": "google",
   "category": "shopping",
   "type": "electronics",

@@ -1,7 +1,7 @@
 {
-  "name": "POND Mobile",
-  "zh": "POND Mobile",
-  "zhHant": "POND Mobile",
+  "names": {
+    "en": "POND Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

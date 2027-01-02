@@ -1,7 +1,9 @@
 {
-  "name": "Maybelline",
-  "zh": "美宝莲",
-  "zhHant": "美寶蓮",
+  "names": {
+    "en": "Maybelline",
+    "zh-Hans": "美宝莲",
+    "zh-Hant": "美寶蓮"
+  },
   "owner": "loreal",
   "category": "shopping",
   "type": "health-beauty",

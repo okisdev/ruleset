@@ -1,7 +1,7 @@
 {
-  "name": "Mediacom",
-  "zh": "Mediacom",
-  "zhHant": "Mediacom",
+  "names": {
+    "en": "Mediacom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

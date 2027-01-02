@@ -1,5 +1,5 @@
 {
-  "port-of-spain": {"name":"Port of Spain","zh":"西班牙港","zhHant":"西班牙港","subdivision":"POS","position":[-61.517,10.652],"timezone":"America/Port_of_Spain","population":290000,"wikidata":"Q39178"},
-  "san-fernando": {"name":"San Fernando","zh":"圣费尔南多","zhHant":"聖費爾南多","subdivision":"SFO","position":[-61.4594,10.2805],"timezone":"America/Port_of_Spain","population":170000,"wikidata":"Q1023712"},
-  "scarborough": {"name":"Scarborough","zh":"斯卡伯勒","zhHant":"斯卡伯勒","subdivision":"WTO","position":[-60.7333,11.1833],"timezone":"America/Port_of_Spain","wikidata":"Q966660"}
+  "port-of-spain": {"names":{"en":"Port of Spain","zh-Hans":"西班牙港","zh-Hant":"西班牙港"},"subdivision":"POS","position":[-61.517,10.652],"timezone":"America/Port_of_Spain","population":290000,"wikidata":"Q39178"},
+  "san-fernando": {"names":{"en":"San Fernando","zh-Hans":"圣费尔南多","zh-Hant":"聖費爾南多"},"subdivision":"SFO","position":[-61.4594,10.2805],"timezone":"America/Port_of_Spain","population":170000,"wikidata":"Q1023712"},
+  "scarborough": {"names":{"en":"Scarborough","zh-Hans":"斯卡伯勒","zh-Hant":"斯卡伯勒"},"subdivision":"WTO","position":[-60.7333,11.1833],"timezone":"America/Port_of_Spain","wikidata":"Q966660"}
 }

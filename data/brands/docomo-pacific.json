@@ -1,7 +1,7 @@
 {
-  "name": "DOCOMO PACIFIC",
-  "zh": "DOCOMO PACIFIC",
-  "zhHant": "DOCOMO PACIFIC",
+  "names": {
+    "en": "DOCOMO PACIFIC"
+  },
   "owner": "ntt",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Ucom Armenia",
-  "zh": "Ucom 亚美尼亚",
-  "zhHant": "Ucom 亞美尼亞",
+  "names": {
+    "en": "Ucom Armenia",
+    "zh-Hans": "Ucom 亚美尼亚",
+    "zh-Hant": "Ucom 亞美尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的运营商",

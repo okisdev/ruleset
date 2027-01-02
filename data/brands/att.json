@@ -1,7 +1,7 @@
 {
-  "name": "AT&T",
-  "zh": "AT&T",
-  "zhHant": "AT&T",
+  "names": {
+    "en": "AT&T"
+  },
   "owner": "att",
   "category": "lifestyle",
   "type": "telecom",

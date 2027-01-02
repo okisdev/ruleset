@@ -1,7 +1,9 @@
 {
-  "name": "Scotiabank",
-  "zh": "丰业银行",
-  "zhHant": "豐業銀行",
+  "names": {
+    "en": "Scotiabank",
+    "zh-Hans": "丰业银行",
+    "zh-Hant": "豐業銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "加拿大的银行",

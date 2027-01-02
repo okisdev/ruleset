@@ -1,6 +1,6 @@
 {
-  "basse-terre": {"name":"Basse-Terre","zh":"巴斯特尔","zhHant":"巴士地","position":[-61.7055,16.0104],"timezone":"America/Guadeloupe","population":310,"wikidata":"Q167024"},
-  "grand-bourg": {"name":"Grand-Bourg","zh":"格朗堡","zhHant":"格朗堡","position":[-61.3161,15.8833],"timezone":"America/Guadeloupe","wikidata":"Q651187"},
-  "la-desirade": {"name":"La Desirade","zh":"拉代西拉德岛","zhHant":"拉代西拉德島","position":[-61.0519,16.3184],"timezone":"America/Guadeloupe","wikidata":"Q1024682"},
-  "pointe-a-pitre": {"name":"Pointe-à-Pitre","zh":"皮特尔角城","zhHant":"皮特爾角城","position":[-61.533,16.2415],"timezone":"America/Guadeloupe","population":150000,"wikidata":"Q335322"}
+  "basse-terre": {"names":{"en":"Basse-Terre","zh-Hans":"巴斯特尔","zh-Hant":"巴士地"},"position":[-61.7055,16.0104],"timezone":"America/Guadeloupe","population":310,"wikidata":"Q167024"},
+  "grand-bourg": {"names":{"en":"Grand-Bourg","zh-Hans":"格朗堡","zh-Hant":"格朗堡"},"position":[-61.3161,15.8833],"timezone":"America/Guadeloupe","wikidata":"Q651187"},
+  "la-desirade": {"names":{"en":"La Desirade","zh-Hans":"拉代西拉德岛","zh-Hant":"拉代西拉德島"},"position":[-61.0519,16.3184],"timezone":"America/Guadeloupe","wikidata":"Q1024682"},
+  "pointe-a-pitre": {"names":{"en":"Pointe-à-Pitre","zh-Hans":"皮特尔角城","zh-Hant":"皮特爾角城"},"position":[-61.533,16.2415],"timezone":"America/Guadeloupe","population":150000,"wikidata":"Q335322"}
 }

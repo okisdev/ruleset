@@ -1,7 +1,9 @@
 {
-  "name": "Oriental Air Bridge",
-  "zh": "东方空桥",
-  "zhHant": "東方空橋",
+  "names": {
+    "en": "Oriental Air Bridge",
+    "zh-Hans": "东方空桥",
+    "zh-Hant": "東方空橋"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

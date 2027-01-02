@@ -1,7 +1,7 @@
 {
-  "name": "Hello Cycling",
-  "zh": "Hello Cycling",
-  "zhHant": "Hello Cycling",
+  "names": {
+    "en": "Hello Cycling"
+  },
   "category": "lifestyle",
   "type": "bike-sharing",
   "about": "日本的共享单车",

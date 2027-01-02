@@ -1,7 +1,9 @@
 {
-  "name": "Parker",
-  "zh": "派克",
-  "zhHant": "派克",
+  "names": {
+    "en": "Parker",
+    "zh-Hans": "派克",
+    "zh-Hant": "派克"
+  },
   "category": "shopping",
   "type": "books",
   "about": "钢笔",

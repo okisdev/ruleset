@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import { airportRoute } from '../search/names.ts';
 import type { AirportGuide } from 'atlas-pipeline/formats';
 import { readGuide } from '../search/read.ts';
@@ -44,7 +45,7 @@ const codeOf = (directory: Shared['directory'], id: string) =>
   directory.airports.find((airport) => airport.id === id)?.iata ?? id;
 
 function CheckIn({ t, airline, directory, go }: Props & { t: Terminal }) {
-  const { field, guide: w } = useWords();
+  const { guide: w, tag } = useWords();
   const entries = t.checkIn.filter((c) => !airline || c.brand === airline);
   if (!entries.length) return null;
   return (
@@ -58,7 +59,10 @@ function CheckIn({ t, airline, directory, go }: Props & { t: Terminal }) {
             </Go>
           ) : (
             <Go go={go} to={{ id: brand }}>
-              {directory.brands.find((b) => b.id === brand)?.[field] ?? brand}
+              {titleOf(
+                directory.brands.find((b) => b.id === brand),
+                tag,
+              ) ?? brand}
             </Go>
           )}
           {' · '}
@@ -72,7 +76,7 @@ function CheckIn({ t, airline, directory, go }: Props & { t: Terminal }) {
 /** The terminals of an airport, those next to a station, or where an airline usually checks in. */
 function Terminals(props: Props & { guide: AirportGuide; terminals: Terminal[] }) {
   const { directory, airline, go, guide, terminals } = props;
-  const { field, guide: w } = useWords();
+  const { guide: w, tag } = useWords();
   const targets = new Map(guide.terminals.map((t) => [t.id, t]));
   return (
     <div className="columns">
@@ -91,7 +95,7 @@ function Terminals(props: Props & { guide: AirportGuide; terminals: Terminal[] }
                   stop && (
                     <p key={id}>
                       <Go go={go} to={{ station: id, place: stop.region }}>
-                        {stop[field]}
+                        {titleOf(stop, tag)}
                       </Go>
                       {t.walkMinutes && ' · ' + w.walkTime(t.walkMinutes)}
                       {t.stationVia && ' · ' + w.via(targets.get(t.stationVia)!.terminal)}
@@ -134,12 +138,12 @@ function Terminals(props: Props & { guide: AirportGuide; terminals: Terminal[] }
 }
 
 function Facilities({ facilities }: { facilities: AirportGuide['facilities'] }) {
-  const { field, guide: w } = useWords();
+  const { guide: w, tag } = useWords();
   return (
     <div className="columns">
       {facilities.map((f) => (
         <div key={f.id} className="access">
-          <b>{f[field]}</b>
+          <b>{titleOf(f, tag)}</b>
           <p>
             {[w[f.kind], f.terminal, w[f.side], f.level, f.nearGate && w.gate(f.nearGate)].filter(Boolean).join(' · ')}
           </p>
@@ -161,7 +165,7 @@ function Facilities({ facilities }: { facilities: AirportGuide['facilities'] }) 
 }
 
 function Service({ service }: { service: AirportGuide['services'][number] }) {
-  const { field, guide: w } = useWords();
+  const { guide: w, tag } = useWords();
   const { apps, loyalty, links } = service;
   return (
     <>
@@ -191,7 +195,7 @@ function Service({ service }: { service: AirportGuide['services'][number] }) {
         <p>
           {w.loyalty} ·{' '}
           <a target="_blank" rel="noreferrer" href={loyalty.url}>
-            {loyalty[field] ?? loyalty.name}
+            {titleOf(loyalty, tag)}
           </a>{' '}
           · {loyalty.currency}
         </p>

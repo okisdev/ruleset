@@ -1,7 +1,9 @@
 {
-  "name": "Lebara Denmark",
-  "zh": "Lebara 丹麦",
-  "zhHant": "Lebara 丹麥",
+  "names": {
+    "en": "Lebara Denmark",
+    "zh-Hans": "Lebara 丹麦",
+    "zh-Hant": "Lebara 丹麥"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "丹麦的虚拟运营商",

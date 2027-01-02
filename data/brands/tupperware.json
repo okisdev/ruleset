@@ -1,7 +1,9 @@
 {
-  "name": "Tupperware",
-  "zh": "特百惠",
-  "zhHant": "特百惠",
+  "names": {
+    "en": "Tupperware",
+    "zh-Hans": "特百惠",
+    "zh-Hant": "特百惠"
+  },
   "category": "shopping",
   "type": "household",
   "about": "收纳",

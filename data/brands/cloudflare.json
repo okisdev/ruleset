@@ -1,7 +1,7 @@
 {
-  "name": "Cloudflare",
-  "zh": "Cloudflare",
-  "zhHant": "Cloudflare",
+  "names": {
+    "en": "Cloudflare"
+  },
   "category": "cloud",
   "type": "software",
   "about": "域名、网络和托管",

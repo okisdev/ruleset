@@ -1,7 +1,9 @@
 {
-  "name": "Binance",
-  "zh": "币安",
-  "zhHant": "幣安",
+  "names": {
+    "en": "Binance",
+    "zh-Hans": "币安",
+    "zh-Hant": "幣安"
+  },
   "category": "finance",
   "type": "crypto",
   "domains": [

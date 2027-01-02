@@ -1,7 +1,7 @@
 {
-  "name": "Mid-Rivers Communications",
-  "zh": "Mid-Rivers Communications",
-  "zhHant": "Mid-Rivers Communications",
+  "names": {
+    "en": "Mid-Rivers Communications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

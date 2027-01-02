@@ -1,7 +1,7 @@
 {
-  "name": "Keeta",
-  "zh": "Keeta",
-  "zhHant": "Keeta",
+  "names": {
+    "en": "Keeta"
+  },
   "owner": "meituan",
   "category": "lifestyle",
   "type": "food-delivery",

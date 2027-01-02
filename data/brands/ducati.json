@@ -1,7 +1,9 @@
 {
-  "name": "Ducati",
-  "zh": "杜卡迪",
-  "zhHant": "杜卡迪",
+  "names": {
+    "en": "Ducati",
+    "zh-Hans": "杜卡迪",
+    "zh-Hant": "杜卡迪"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "摩托车",

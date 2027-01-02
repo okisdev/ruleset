@@ -1,7 +1,9 @@
 {
-  "name": "Futu",
-  "zh": "富途",
-  "zhHant": "富途",
+  "names": {
+    "en": "Futu",
+    "zh-Hans": "富途",
+    "zh-Hant": "富途"
+  },
   "category": "finance",
   "type": "broker",
   "domains": [

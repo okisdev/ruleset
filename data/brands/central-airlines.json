@@ -1,7 +1,9 @@
 {
-  "name": "Central Airlines",
-  "zh": "中州航空",
-  "zhHant": "中州航空",
+  "names": {
+    "en": "Central Airlines",
+    "zh-Hans": "中州航空",
+    "zh-Hant": "中州航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的货运航空公司"

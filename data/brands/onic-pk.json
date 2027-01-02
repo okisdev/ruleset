@@ -1,7 +1,9 @@
 {
-  "name": "Onic Pakistan",
-  "zh": "Onic 巴基斯坦",
-  "zhHant": "Onic 巴基斯坦",
+  "names": {
+    "en": "Onic Pakistan",
+    "zh-Hans": "Onic 巴基斯坦",
+    "zh-Hant": "Onic 巴基斯坦"
+  },
   "owner": "ptcl-group",
   "category": "lifestyle",
   "type": "telecom",

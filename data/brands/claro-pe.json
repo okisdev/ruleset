@@ -1,7 +1,9 @@
 {
-  "name": "Claro Peru",
-  "zh": "Claro 秘鲁",
-  "zhHant": "Claro 秘魯",
+  "names": {
+    "en": "Claro Peru",
+    "zh-Hans": "Claro 秘鲁",
+    "zh-Hant": "Claro 秘魯"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

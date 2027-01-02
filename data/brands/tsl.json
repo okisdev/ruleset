@@ -1,7 +1,9 @@
 {
-  "name": "TSL",
-  "zh": "谢瑞麟",
-  "zhHant": "謝瑞麟",
+  "names": {
+    "en": "TSL",
+    "zh-Hans": "谢瑞麟",
+    "zh-Hant": "謝瑞麟"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "香港的珠宝",

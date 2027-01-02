@@ -1,7 +1,9 @@
 {
-  "name": "NetOne Zimbabwe",
-  "zh": "NetOne 津巴布韦",
-  "zhHant": "NetOne 津巴布韋",
+  "names": {
+    "en": "NetOne Zimbabwe",
+    "zh-Hans": "NetOne 津巴布韦",
+    "zh-Hant": "NetOne 津巴布韋"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "津巴布韦的运营商",

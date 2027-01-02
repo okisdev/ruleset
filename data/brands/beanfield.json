@@ -1,7 +1,7 @@
 {
-  "name": "Beanfield",
-  "zh": "Beanfield",
-  "zhHant": "Beanfield",
+  "names": {
+    "en": "Beanfield"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加拿大的宽带",

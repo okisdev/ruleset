@@ -1,7 +1,7 @@
 {
-  "name": "Prisma",
-  "zh": "Prisma",
-  "zhHant": "Prisma",
+  "names": {
+    "en": "Prisma"
+  },
   "category": "developer",
   "type": "software",
   "about": "数据库工具",

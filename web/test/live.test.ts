@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import type { PageDirectory } from 'atlas-pipeline/formats';
+import type { Names, PageDirectory } from 'atlas-pipeline/formats';
 import { readAddress, readSpans } from '../src/lookup/address.ts';
 import { holderAt } from '../src/lookup/tables.ts';
 import { type Hit, START, WHOLE } from '../src/search/hit.ts';
@@ -226,11 +226,11 @@ test('the names of every university are read within two frames', () => {
 
 test('a station is named whole with or without the word for a station, and not by the start of its name', () => {
   const station = { id: 'x', region: 'hk', type: 'railway', rank: 0 } as const;
-  const fit = (name: string, text: string) => stationHits([{ ...station, name }], text)[0]?.fit;
+  const fit = (names: Names, text: string) => stationHits([{ ...station, names }], text)[0]?.fit;
   for (const text of ['villa', 'Villa Station', 'station of villa'])
-    assert.equal(fit('Villa Station', text), WHOLE, text);
-  assert.equal(fit('中环站', '中环'), WHOLE);
-  assert.equal(fit('Villa', 'vil'), START);
+    assert.equal(fit({ en: 'Villa Station' }, text), WHOLE, text);
+  assert.equal(fit({ 'zh-Hans': '中环站' }, '中环'), WHOLE);
+  assert.equal(fit({ en: 'Villa' }, 'vil'), START);
 });
 
 test('a station is found by its name in every language, its code and its territory', async () => {

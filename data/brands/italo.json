@@ -1,7 +1,7 @@
 {
-  "name": "Italo",
-  "zh": "Italo",
-  "zhHant": "Italo",
+  "names": {
+    "en": "Italo"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "意大利的高铁",

@@ -1,7 +1,9 @@
 {
-  "name": "Uzbekistan Airways",
-  "zh": "乌兹别克斯坦航空",
-  "zhHant": "烏茲別克斯坦航空",
+  "names": {
+    "en": "Uzbekistan Airways",
+    "zh-Hans": "乌兹别克斯坦航空",
+    "zh-Hant": "烏茲別克斯坦航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌兹别克斯坦的航空公司",

@@ -1,7 +1,7 @@
 {
-  "name": "Jaywan",
-  "zh": "Jaywan",
-  "zhHant": "Jaywan",
+  "names": {
+    "en": "Jaywan"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

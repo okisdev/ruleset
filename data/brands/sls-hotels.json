@@ -1,7 +1,7 @@
 {
-  "name": "SLS",
-  "zh": "SLS",
-  "zhHant": "SLS",
+  "names": {
+    "en": "SLS"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

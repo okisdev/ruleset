@@ -1,7 +1,7 @@
 {
-  "name": "Figma",
-  "zh": "Figma",
-  "zhHant": "Figma",
+  "names": {
+    "en": "Figma"
+  },
   "category": "productivity",
   "type": "software",
   "domains": [

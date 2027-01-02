@@ -1,14 +1,14 @@
 {
-  "AFCNZWHA": {"name":"African Century Limited","lei":"2549007J22LN4SD8B281"},
-  "AGRZZWHA": {"name":"AFC Commercial Bank Limited","lei":"894500SDRG6W9RA1KK34"},
-  "BARCZWHX": {"name":"FIRST CAPITAL BANK LIMITED","lei":"213800V3EFO8FMJNPR06"},
-  "ECOCZWHX": {"name":"ECOBANK ZIMBABWE LIMITED","lei":"254900OS9SN27SUT8854"},
-  "EFSRZWH1": {"name":"EFE SECURITIES PRIVATE LIMITED","lei":"254900PYHA0PUZBFSQ92"},
-  "FBCPZWHA": {"name":"FBC Bank Limited","lei":"894500DLXTL5C1IZJR57"},
-  "IESPZWH2": {"name":"Imara Edwards Securities (Private) Limited","lei":"894500N5WN39MT59PW08"},
-  "LYSOZWH1": {"name":"LYNTON-EDWARDS STOCKBROKERS (PRIVATE) LTD","lei":"213800M5DLL21LHGMS91"},
-  "NMBLZWHX": {"name":"NMB BANK LIMITED","lei":"213800DM562SYIKV2W22"},
-  "SBICZWHX": {"name":"Stanbic Bank Zimbabwe Limited","lei":"2549005HENFMYGRM9S10"},
-  "SCBLZWHX": {"name":"STANDARD CHARTERED BANK ZIMBABWE LIMITED","lei":"5493004GZFYOQ8YRNS98"},
-  "SEEVZWH1": {"name":"IH Securities (Private) Limited","lei":"254900SQ519M7PEFJ148"}
+  "AFCNZWHA": {"names":{"en":"African Century Limited"},"lei":"2549007J22LN4SD8B281"},
+  "AGRZZWHA": {"names":{"en":"AFC Commercial Bank Limited"},"lei":"894500SDRG6W9RA1KK34"},
+  "BARCZWHX": {"names":{"en":"FIRST CAPITAL BANK LIMITED"},"lei":"213800V3EFO8FMJNPR06"},
+  "ECOCZWHX": {"names":{"en":"ECOBANK ZIMBABWE LIMITED"},"lei":"254900OS9SN27SUT8854"},
+  "EFSRZWH1": {"names":{"en":"EFE SECURITIES PRIVATE LIMITED"},"lei":"254900PYHA0PUZBFSQ92"},
+  "FBCPZWHA": {"names":{"en":"FBC Bank Limited"},"lei":"894500DLXTL5C1IZJR57"},
+  "IESPZWH2": {"names":{"en":"Imara Edwards Securities (Private) Limited"},"lei":"894500N5WN39MT59PW08"},
+  "LYSOZWH1": {"names":{"en":"LYNTON-EDWARDS STOCKBROKERS (PRIVATE) LTD"},"lei":"213800M5DLL21LHGMS91"},
+  "NMBLZWHX": {"names":{"en":"NMB BANK LIMITED"},"lei":"213800DM562SYIKV2W22"},
+  "SBICZWHX": {"names":{"en":"Stanbic Bank Zimbabwe Limited"},"lei":"2549005HENFMYGRM9S10"},
+  "SCBLZWHX": {"names":{"en":"STANDARD CHARTERED BANK ZIMBABWE LIMITED"},"lei":"5493004GZFYOQ8YRNS98"},
+  "SEEVZWH1": {"names":{"en":"IH Securities (Private) Limited"},"lei":"254900SQ519M7PEFJ148"}
 }

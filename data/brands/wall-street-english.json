@@ -1,7 +1,9 @@
 {
-  "name": "Wall Street English",
-  "zh": "华尔街英语",
-  "zhHant": "華爾街英語",
+  "names": {
+    "en": "Wall Street English",
+    "zh-Hans": "华尔街英语",
+    "zh-Hant": "華爾街英語"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "英语培训",

@@ -1,7 +1,7 @@
 {
-  "name": "Tatcha",
-  "zh": "Tatcha",
-  "zhHant": "Tatcha",
+  "names": {
+    "en": "Tatcha"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

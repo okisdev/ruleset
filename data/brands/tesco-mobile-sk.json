@@ -1,7 +1,9 @@
 {
-  "name": "Tesco Mobile Slovakia",
-  "zh": "Tesco Mobile 斯洛伐克",
-  "zhHant": "Tesco Mobile 斯洛伐克",
+  "names": {
+    "en": "Tesco Mobile Slovakia",
+    "zh-Hans": "Tesco Mobile 斯洛伐克",
+    "zh-Hant": "Tesco Mobile 斯洛伐克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯洛伐克的虚拟运营商",

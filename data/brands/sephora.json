@@ -1,7 +1,9 @@
 {
-  "name": "Sephora",
-  "zh": "丝芙兰",
-  "zhHant": "絲芙蘭",
+  "names": {
+    "en": "Sephora",
+    "zh-Hans": "丝芙兰",
+    "zh-Hant": "絲芙蘭"
+  },
   "owner": "lvmh",
   "category": "shopping",
   "type": "health-beauty",

@@ -1,7 +1,7 @@
 {
-  "name": "WaBa Grill",
-  "zh": "WaBa Grill",
-  "zhHant": "WaBa Grill",
+  "names": {
+    "en": "WaBa Grill"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的盖饭",

@@ -1,7 +1,7 @@
 {
-  "name": "MATE",
-  "zh": "MATE",
-  "zhHant": "MATE",
+  "names": {
+    "en": "MATE"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Nauru Airlines",
-  "zh": "瑙鲁航空",
-  "zhHant": "瑙魯航空",
+  "names": {
+    "en": "Nauru Airlines",
+    "zh-Hans": "瑙鲁航空",
+    "zh-Hant": "瑙魯航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "瑙鲁的航空公司",

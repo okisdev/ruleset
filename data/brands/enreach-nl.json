@@ -1,7 +1,9 @@
 {
-  "name": "Enreach Netherlands",
-  "zh": "Enreach 荷兰",
-  "zhHant": "Enreach 荷蘭",
+  "names": {
+    "en": "Enreach Netherlands",
+    "zh-Hans": "Enreach 荷兰",
+    "zh-Hant": "Enreach 荷蘭"
+  },
   "owner": "enreach",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Genki Forest",
-  "zh": "元气森林",
-  "zhHant": "元氣森林",
+  "names": {
+    "en": "Genki Forest",
+    "zh-Hans": "元气森林",
+    "zh-Hant": "元氣森林"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "气泡水",

@@ -1,7 +1,7 @@
 {
-  "name": "Spice Mobile",
-  "zh": "Spice Mobile",
-  "zhHant": "Spice Mobile",
+  "names": {
+    "en": "Spice Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "格林纳达的运营商",

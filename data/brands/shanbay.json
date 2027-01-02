@@ -1,7 +1,9 @@
 {
-  "name": "Shanbay",
-  "zh": "扇贝",
-  "zhHant": "扇貝",
+  "names": {
+    "en": "Shanbay",
+    "zh-Hans": "扇贝",
+    "zh-Hant": "扇貝"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "背单词",

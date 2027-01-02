@@ -1,7 +1,7 @@
 {
-  "name": "Life Time",
-  "zh": "Life Time",
-  "zhHant": "Life Time",
+  "names": {
+    "en": "Life Time"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "美国的健身房",

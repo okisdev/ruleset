@@ -1,7 +1,9 @@
 {
-  "name": "Lebara UK",
-  "zh": "Lebara 英国",
-  "zhHant": "Lebara 英國",
+  "names": {
+    "en": "Lebara UK",
+    "zh-Hans": "Lebara 英国",
+    "zh-Hant": "Lebara 英國"
+  },
   "owner": "lebara-group",
   "category": "lifestyle",
   "type": "telecom",

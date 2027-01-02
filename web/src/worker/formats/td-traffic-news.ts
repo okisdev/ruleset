@@ -18,7 +18,7 @@ export const tdTrafficNews: Format = {
         new RegExp(`<${name}>([^<]+)</${name}>`).exec(message)?.[1].replaceAll('&amp;', '&').trim() ?? '';
       const text = titlesOf(field('CONTENT_EN'), field('CONTENT_CN'));
       const published = hongKongTime(field('ANNOUNCEMENT_DATE'));
-      if (!english.test(text?.name ?? '') && !chinese.test(text?.zhHant ?? '')) return [];
+      if (!english.test(text?.en ?? '') && !chinese.test(text?.['zh-Hant'] ?? '')) return [];
       if (!Number.isFinite(published) || now - published > oldest || published > now + 60_000) return [];
       return [{ kind: 'service', text, published }];
     });

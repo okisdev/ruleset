@@ -1,7 +1,7 @@
 {
-  "name": "Moratelindo",
-  "zh": "Moratelindo",
-  "zhHant": "Moratelindo",
+  "names": {
+    "en": "Moratelindo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

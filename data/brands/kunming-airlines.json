@@ -1,7 +1,9 @@
 {
-  "name": "Kunming Airlines",
-  "zh": "昆明航空",
-  "zhHant": "昆明航空",
+  "names": {
+    "en": "Kunming Airlines",
+    "zh-Hans": "昆明航空",
+    "zh-Hant": "昆明航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

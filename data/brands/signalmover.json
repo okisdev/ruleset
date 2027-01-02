@@ -1,7 +1,7 @@
 {
-  "name": "SignalMover",
-  "zh": "SignalMover",
-  "zhHant": "SignalMover",
+  "names": {
+    "en": "SignalMover"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱沙尼亚的虚拟运营商",

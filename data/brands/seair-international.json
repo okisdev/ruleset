@@ -1,7 +1,7 @@
 {
-  "name": "SEAIR International",
-  "zh": "SEAIR International",
-  "zhHant": "SEAIR International",
+  "names": {
+    "en": "SEAIR International"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "菲律宾的航空公司"

@@ -1,7 +1,7 @@
 {
-  "name": "25hours Hotels",
-  "zh": "25hours Hotels",
-  "zhHant": "25hours Hotels",
+  "names": {
+    "en": "25hours Hotels"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

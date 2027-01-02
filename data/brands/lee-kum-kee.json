@@ -1,7 +1,9 @@
 {
-  "name": "Lee Kum Kee",
-  "zh": "李锦记",
-  "zhHant": "李錦記",
+  "names": {
+    "en": "Lee Kum Kee",
+    "zh-Hans": "李锦记",
+    "zh-Hant": "李錦記"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "调味品",

@@ -1,7 +1,9 @@
 {
-  "name": "Nakau",
-  "zh": "中卯",
-  "zhHant": "中卯",
+  "names": {
+    "en": "Nakau",
+    "zh-Hans": "中卯",
+    "zh-Hant": "中卯"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "日本的牛丼",

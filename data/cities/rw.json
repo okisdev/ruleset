@@ -1,13 +1,13 @@
 {
-  "butare": {"name":"Butare","zh":"布塔雷","zhHant":"布塔雷","subdivision":"05","position":[29.73,-2.5896],"timezone":"Africa/Kigali","population":77000,"wikidata":"Q509739"},
-  "byumba": {"name":"Byumba","zh":"比温巴","zhHant":"比溫巴","subdivision":"03","position":[30.06,-1.5796],"timezone":"Africa/Kigali","population":71000,"wikidata":"Q391747"},
-  "cyangugu": {"name":"Cyangugu","zh":"尚古古","zhHant":"尚古古","subdivision":"04","position":[28.9,-2.4796],"timezone":"Africa/Kigali","population":20000,"wikidata":"Q782857"},
-  "gikongoro": {"name":"Gikongoro","zh":"吉孔戈罗","zhHant":"吉孔戈羅","subdivision":"05","position":[29.5667,-2.4833],"timezone":"Africa/Kigali","population":15000,"wikidata":"Q1377368"},
-  "gisenyi": {"name":"Gisenyi","zh":"吉塞尼","zhHant":"吉塞尼","subdivision":"04","position":[29.2629,-1.6847],"timezone":"Africa/Kigali","population":84000,"wikidata":"Q830631"},
-  "gitarama": {"name":"Gitarama","zh":"吉塔拉马","zhHant":"吉塔拉馬","subdivision":"05","position":[29.76,-2.0696],"timezone":"Africa/Kigali","population":88000,"wikidata":"Q668180"},
-  "kibungo": {"name":"Kibungo","zh":"基本古","zhHant":"基本古","subdivision":"02","position":[30.5333,-2.1667],"timezone":"Africa/Kigali","population":46000,"wikidata":"Q992776"},
-  "kibuye": {"name":"Kibuye","zh":"基布耶","zhHant":"基布耶","subdivision":"04","position":[29.35,-2.05],"timezone":"Africa/Kigali","population":48000,"wikidata":"Q617032"},
-  "kigali": {"name":"Kigali","zh":"基加利","zhHant":"吉佳利","subdivision":"01","position":[30.0586,-1.9516],"timezone":"Africa/Kigali","population":860000,"wikidata":"Q3859"},
-  "nyanza": {"name":"Nyanza","zh":"恩延扎","zhHant":"恩延扎","subdivision":"05","position":[29.74,-2.3496],"timezone":"Africa/Kigali","population":230000,"wikidata":"Q528679"},
-  "ruhengeri": {"name":"Ruhengeri","zh":"鲁亨盖里","zhHant":"魯亨蓋里","subdivision":"03","position":[29.63,-1.4996],"timezone":"Africa/Kigali","population":87000,"wikidata":"Q246145"}
+  "butare": {"names":{"en":"Butare","zh-Hans":"布塔雷","zh-Hant":"布塔雷"},"subdivision":"05","position":[29.73,-2.5896],"timezone":"Africa/Kigali","population":77000,"wikidata":"Q509739"},
+  "byumba": {"names":{"en":"Byumba","zh-Hans":"比温巴","zh-Hant":"比溫巴"},"subdivision":"03","position":[30.06,-1.5796],"timezone":"Africa/Kigali","population":71000,"wikidata":"Q391747"},
+  "cyangugu": {"names":{"en":"Cyangugu","zh-Hans":"尚古古","zh-Hant":"尚古古"},"subdivision":"04","position":[28.9,-2.4796],"timezone":"Africa/Kigali","population":20000,"wikidata":"Q782857"},
+  "gikongoro": {"names":{"en":"Gikongoro","zh-Hans":"吉孔戈罗","zh-Hant":"吉孔戈羅"},"subdivision":"05","position":[29.5667,-2.4833],"timezone":"Africa/Kigali","population":15000,"wikidata":"Q1377368"},
+  "gisenyi": {"names":{"en":"Gisenyi","zh-Hans":"吉塞尼","zh-Hant":"吉塞尼"},"subdivision":"04","position":[29.2629,-1.6847],"timezone":"Africa/Kigali","population":84000,"wikidata":"Q830631"},
+  "gitarama": {"names":{"en":"Gitarama","zh-Hans":"吉塔拉马","zh-Hant":"吉塔拉馬"},"subdivision":"05","position":[29.76,-2.0696],"timezone":"Africa/Kigali","population":88000,"wikidata":"Q668180"},
+  "kibungo": {"names":{"en":"Kibungo","zh-Hans":"基本古","zh-Hant":"基本古"},"subdivision":"02","position":[30.5333,-2.1667],"timezone":"Africa/Kigali","population":46000,"wikidata":"Q992776"},
+  "kibuye": {"names":{"en":"Kibuye","zh-Hans":"基布耶","zh-Hant":"基布耶"},"subdivision":"04","position":[29.35,-2.05],"timezone":"Africa/Kigali","population":48000,"wikidata":"Q617032"},
+  "kigali": {"names":{"en":"Kigali","zh-Hans":"基加利","zh-Hant":"吉佳利"},"subdivision":"01","position":[30.0586,-1.9516],"timezone":"Africa/Kigali","population":860000,"wikidata":"Q3859"},
+  "nyanza": {"names":{"en":"Nyanza","zh-Hans":"恩延扎","zh-Hant":"恩延扎"},"subdivision":"05","position":[29.74,-2.3496],"timezone":"Africa/Kigali","population":230000,"wikidata":"Q528679"},
+  "ruhengeri": {"names":{"en":"Ruhengeri","zh-Hans":"鲁亨盖里","zh-Hant":"魯亨蓋里"},"subdivision":"03","position":[29.63,-1.4996],"timezone":"Africa/Kigali","population":87000,"wikidata":"Q246145"}
 }

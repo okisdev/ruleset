@@ -1,7 +1,9 @@
 {
-  "name": "Baicizhan",
-  "zh": "百词斩",
-  "zhHant": "百詞斬",
+  "names": {
+    "en": "Baicizhan",
+    "zh-Hans": "百词斩",
+    "zh-Hant": "百詞斬"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "背单词",

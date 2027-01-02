@@ -1,7 +1,9 @@
 {
-  "name": "NetEase",
-  "zh": "网易",
-  "zhHant": "網易",
+  "names": {
+    "en": "NetEase",
+    "zh-Hans": "网易",
+    "zh-Hant": "網易"
+  },
   "owner": "netease",
   "category": "platform",
   "type": "software",

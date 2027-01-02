@@ -1,7 +1,9 @@
 {
-  "name": "Air Koryo",
-  "zh": "高丽航空",
-  "zhHant": "高麗航空",
+  "names": {
+    "en": "Air Koryo",
+    "zh-Hans": "高丽航空",
+    "zh-Hant": "高麗航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "朝鲜的航空公司",

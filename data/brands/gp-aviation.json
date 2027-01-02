@@ -1,7 +1,7 @@
 {
-  "name": "GP Aviation",
-  "zh": "GP Aviation",
-  "zhHant": "GP Aviation",
+  "names": {
+    "en": "GP Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "保加利亚的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Lebara Germany",
-  "zh": "Lebara 德国",
-  "zhHant": "Lebara 德國",
+  "names": {
+    "en": "Lebara Germany",
+    "zh-Hans": "Lebara 德国",
+    "zh-Hant": "Lebara 德國"
+  },
   "owner": "lebara-group",
   "category": "lifestyle",
   "type": "telecom",

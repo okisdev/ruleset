@@ -1,7 +1,9 @@
 {
-  "name": "YTO Express",
-  "zh": "圆通速递",
-  "zhHant": "圓通速遞",
+  "names": {
+    "en": "YTO Express",
+    "zh-Hans": "圆通速递",
+    "zh-Hant": "圓通速遞"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "快递",

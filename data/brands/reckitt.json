@@ -1,7 +1,9 @@
 {
-  "name": "Reckitt",
-  "zh": "利洁时",
-  "zhHant": "利潔時",
+  "names": {
+    "en": "Reckitt",
+    "zh-Hans": "利洁时",
+    "zh-Hant": "利潔時"
+  },
   "owner": "reckitt",
   "category": "shopping",
   "type": "household",

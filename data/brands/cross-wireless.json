@@ -1,7 +1,7 @@
 {
-  "name": "Cross Wireless",
-  "zh": "Cross Wireless",
-  "zhHant": "Cross Wireless",
+  "names": {
+    "en": "Cross Wireless"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

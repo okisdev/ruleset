@@ -1,7 +1,9 @@
 {
-  "name": "Everland",
-  "zh": "爱宝乐园",
-  "zhHant": "愛寶樂園",
+  "names": {
+    "en": "Everland",
+    "zh-Hans": "爱宝乐园",
+    "zh-Hant": "愛寶樂園"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "韩国的乐园",

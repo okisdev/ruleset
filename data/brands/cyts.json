@@ -1,7 +1,9 @@
 {
-  "name": "CYTS",
-  "zh": "中青旅",
-  "zhHant": "中青旅",
+  "names": {
+    "en": "CYTS",
+    "zh-Hans": "中青旅",
+    "zh-Hant": "中青旅"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "旅行社",

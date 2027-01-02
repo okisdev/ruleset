@@ -1,7 +1,9 @@
 {
-  "name": "Blue Bottle Coffee",
-  "zh": "蓝瓶咖啡",
-  "zhHant": "藍瓶咖啡",
+  "names": {
+    "en": "Blue Bottle Coffee",
+    "zh-Hans": "蓝瓶咖啡",
+    "zh-Hant": "藍瓶咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "精品咖啡",

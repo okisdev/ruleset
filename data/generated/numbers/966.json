@@ -1,20 +1,20 @@
 {
   "places": [
-    {"name":"Riyadh/Kharj"},
-    {"name":"Makkah/Jeddah"},
-    {"name":"Dammam/Khobar/Dahran"},
-    {"name":"Madenah/Arar/Tabuk/Yanbu"},
-    {"name":"Hail/Qasim"},
-    {"name":"Abha/Najran/Jezan"}
+    {"names":{"en":"Riyadh/Kharj"}},
+    {"names":{"en":"Makkah/Jeddah"}},
+    {"names":{"en":"Dammam/Khobar/Dahran"}},
+    {"names":{"en":"Madenah/Arar/Tabuk/Yanbu"}},
+    {"names":{"en":"Hail/Qasim"}},
+    {"names":{"en":"Abha/Najran/Jezan"}}
   ],
   "carriers": [
-    {"name":"STC"},
-    {"name":"Salam"},
-    {"name":"Virgin"},
-    {"name":"Mobily"},
-    {"name":"Red Bull Mobile"},
-    {"name":"Lebara"},
-    {"name":"Zain"}
+    {"names":{"en":"STC"}},
+    {"names":{"en":"Salam"}},
+    {"names":{"en":"Virgin"}},
+    {"names":{"en":"Mobily"}},
+    {"names":{"en":"Red Bull Mobile"}},
+    {"names":{"en":"Lebara"}},
+    {"names":{"en":"Zain"}}
   ],
   "prefixes": {
     "96611": [0,null],

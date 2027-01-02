@@ -1,25 +1,25 @@
 {
   "places": [
-    {"name":"Sonsorol State and Hatohobei State"},
-    {"name":"Angaur State"},
-    {"name":"Peleliu State"},
-    {"name":"Koror State"},
-    {"name":"Ngatpang State"},
-    {"name":"Aimeliik State"},
-    {"name":"Airai State"},
-    {"name":"Ngchesar State"},
-    {"name":"Melekeok State"},
-    {"name":"Ngiwal State"},
-    {"name":"Ngaremlengui State"},
-    {"name":"Ngardmau State"},
-    {"name":"Ngaraard State"},
-    {"name":"Ngarchelong State"},
-    {"name":"Kayangel State"}
+    {"names":{"en":"Sonsorol State and Hatohobei State"}},
+    {"names":{"en":"Angaur State"}},
+    {"names":{"en":"Peleliu State"}},
+    {"names":{"en":"Koror State"}},
+    {"names":{"en":"Ngatpang State"}},
+    {"names":{"en":"Aimeliik State"}},
+    {"names":{"en":"Airai State"}},
+    {"names":{"en":"Ngchesar State"}},
+    {"names":{"en":"Melekeok State"}},
+    {"names":{"en":"Ngiwal State"}},
+    {"names":{"en":"Ngaremlengui State"}},
+    {"names":{"en":"Ngardmau State"}},
+    {"names":{"en":"Ngaraard State"}},
+    {"names":{"en":"Ngarchelong State"}},
+    {"names":{"en":"Kayangel State"}}
   ],
   "carriers": [
-    {"name":"PMCI"},
-    {"name":"PalauCel"},
-    {"name":"PalauTel"}
+    {"names":{"en":"PMCI"}},
+    {"names":{"en":"PalauCel"}},
+    {"names":{"en":"PalauTel"}}
   ],
   "prefixes": {
     "68025": [0,null],

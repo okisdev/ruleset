@@ -1,7 +1,9 @@
 {
-  "name": "JR East",
-  "zh": "JR东日本",
-  "zhHant": "JR東日本",
+  "names": {
+    "en": "JR East",
+    "zh-Hans": "JR东日本",
+    "zh-Hant": "JR東日本"
+  },
   "owner": "jr-east",
   "category": "lifestyle",
   "type": "railway",

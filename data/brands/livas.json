@@ -1,7 +1,7 @@
 {
-  "name": "Livas",
-  "zh": "Livas",
-  "zhHant": "Livas",
+  "names": {
+    "en": "Livas"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "拉脱维亚的宽带",

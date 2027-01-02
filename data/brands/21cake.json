@@ -1,7 +1,9 @@
 {
-  "name": "21Cake",
-  "zh": "廿一客",
-  "zhHant": "廿一客",
+  "names": {
+    "en": "21Cake",
+    "zh-Hans": "廿一客",
+    "zh-Hant": "廿一客"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "蛋糕",

@@ -1,7 +1,9 @@
 {
-  "name": "Esso",
-  "zh": "埃索",
-  "zhHant": "埃索",
+  "names": {
+    "en": "Esso",
+    "zh-Hans": "埃索",
+    "zh-Hant": "埃索"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "加油站",

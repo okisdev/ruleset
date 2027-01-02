@@ -1,7 +1,9 @@
 {
-  "name": "Tigo Costa Rica",
-  "zh": "Tigo 哥斯达黎加",
-  "zhHant": "Tigo 哥斯達黎加",
+  "names": {
+    "en": "Tigo Costa Rica",
+    "zh-Hans": "Tigo 哥斯达黎加",
+    "zh-Hant": "Tigo 哥斯達黎加"
+  },
   "owner": "millicom",
   "category": "lifestyle",
   "type": "telecom",

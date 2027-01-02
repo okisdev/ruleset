@@ -1,7 +1,9 @@
 {
-  "name": "Heineken",
-  "zh": "喜力",
-  "zhHant": "喜力",
+  "names": {
+    "en": "Heineken",
+    "zh-Hans": "喜力",
+    "zh-Hant": "喜力"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "啤酒",

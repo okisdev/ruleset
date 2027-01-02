@@ -1,7 +1,7 @@
 {
-  "name": "Cohere",
-  "zh": "Cohere",
-  "zhHant": "Cohere",
+  "names": {
+    "en": "Cohere"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

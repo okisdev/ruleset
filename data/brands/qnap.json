@@ -1,7 +1,9 @@
 {
-  "name": "QNAP",
-  "zh": "威联通",
-  "zhHant": "威聯通",
+  "names": {
+    "en": "QNAP",
+    "zh-Hans": "威联通",
+    "zh-Hant": "威聯通"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "网络存储",

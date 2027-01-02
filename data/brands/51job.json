@@ -1,7 +1,9 @@
 {
-  "name": "51job",
-  "zh": "前程无忧",
-  "zhHant": "前程無憂",
+  "names": {
+    "en": "51job",
+    "zh-Hans": "前程无忧",
+    "zh-Hant": "前程無憂"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "招聘",

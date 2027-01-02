@@ -1,7 +1,7 @@
 {
-  "name": "Einstein Bros. Bagels",
-  "zh": "Einstein Bros. Bagels",
-  "zhHant": "Einstein Bros. Bagels",
+  "names": {
+    "en": "Einstein Bros. Bagels"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "美国的贝果",

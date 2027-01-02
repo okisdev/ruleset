@@ -1,7 +1,7 @@
 {
-  "name": "Inkk Mobile",
-  "zh": "Inkk Mobile",
-  "zhHant": "Inkk Mobile",
+  "names": {
+    "en": "Inkk Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斐济的虚拟运营商",

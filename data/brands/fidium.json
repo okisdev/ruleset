@@ -1,7 +1,7 @@
 {
-  "name": "Fidium Fiber",
-  "zh": "Fidium Fiber",
-  "zhHant": "Fidium Fiber",
+  "names": {
+    "en": "Fidium Fiber"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

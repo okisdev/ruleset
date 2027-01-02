@@ -1,7 +1,9 @@
 {
-  "name": "Digi Romania",
-  "zh": "Digi 罗马尼亚",
-  "zhHant": "Digi 羅馬尼亞",
+  "names": {
+    "en": "Digi Romania",
+    "zh-Hans": "Digi 罗马尼亚",
+    "zh-Hant": "Digi 羅馬尼亞"
+  },
   "owner": "digi-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Blue Wing Airlines",
-  "zh": "Blue Wing Airlines",
-  "zhHant": "Blue Wing Airlines",
+  "names": {
+    "en": "Blue Wing Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "苏里南的航空公司",

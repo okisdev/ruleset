@@ -1,24 +1,24 @@
 {
   "places": [
-    {"name":"Manufahi"},
-    {"name":"Cova Lima"},
-    {"name":"Bobonaro"},
-    {"name":"Ainaro"},
-    {"name":"Dekuse"},
-    {"name":"Dili"},
-    {"name":"Liquica"},
-    {"name":"Aileu"},
-    {"name":"Ermera"},
-    {"name":"Oekusi"},
-    {"name":"Baucau"},
-    {"name":"Manatuto"},
-    {"name":"Viqueque"},
-    {"name":"Lautem"}
+    {"names":{"en":"Manufahi"}},
+    {"names":{"en":"Cova Lima"}},
+    {"names":{"en":"Bobonaro"}},
+    {"names":{"en":"Ainaro"}},
+    {"names":{"en":"Dekuse"}},
+    {"names":{"en":"Dili"}},
+    {"names":{"en":"Liquica"}},
+    {"names":{"en":"Aileu"}},
+    {"names":{"en":"Ermera"}},
+    {"names":{"en":"Oekusi"}},
+    {"names":{"en":"Baucau"}},
+    {"names":{"en":"Manatuto"}},
+    {"names":{"en":"Viqueque"}},
+    {"names":{"en":"Lautem"}}
   ],
   "carriers": [
-    {"name":"Timor Telecom"},
-    {"name":"Telkomcel"},
-    {"name":"Viettel (Telemor brand)"}
+    {"names":{"en":"Timor Telecom"}},
+    {"names":{"en":"Telkomcel"}},
+    {"names":{"en":"Viettel (Telemor brand)"}}
   ],
   "prefixes": {
     "67021": [0,null],

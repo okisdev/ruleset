@@ -1,7 +1,9 @@
 {
-  "name": "Huifu",
-  "zh": "汇付天下",
-  "zhHant": "匯付天下",
+  "names": {
+    "en": "Huifu",
+    "zh-Hans": "汇付天下",
+    "zh-Hant": "匯付天下"
+  },
   "category": "finance",
   "type": "payment",
   "about": "收单",

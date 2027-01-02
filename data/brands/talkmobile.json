@@ -1,7 +1,7 @@
 {
-  "name": "Talkmobile",
-  "zh": "Talkmobile",
-  "zhHant": "Talkmobile",
+  "names": {
+    "en": "Talkmobile"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

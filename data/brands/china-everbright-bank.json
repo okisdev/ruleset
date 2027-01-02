@@ -1,7 +1,9 @@
 {
-  "name": "China Everbright Bank",
-  "zh": "光大银行",
-  "zhHant": "光大銀行",
+  "names": {
+    "en": "China Everbright Bank",
+    "zh-Hans": "光大银行",
+    "zh-Hant": "光大銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

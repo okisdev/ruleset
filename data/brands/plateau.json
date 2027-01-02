@@ -1,7 +1,7 @@
 {
-  "name": "Plateau",
-  "zh": "Plateau",
-  "zhHant": "Plateau",
+  "names": {
+    "en": "Plateau"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

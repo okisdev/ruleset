@@ -1,7 +1,7 @@
 {
-  "name": "Harris Teeter",
-  "zh": "Harris Teeter",
-  "zhHant": "Harris Teeter",
+  "names": {
+    "en": "Harris Teeter"
+  },
   "owner": "kroger",
   "category": "shopping",
   "type": "supermarket",

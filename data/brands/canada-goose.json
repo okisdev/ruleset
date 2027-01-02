@@ -1,7 +1,9 @@
 {
-  "name": "Canada Goose",
-  "zh": "加拿大鹅",
-  "zhHant": "加拿大鵝",
+  "names": {
+    "en": "Canada Goose",
+    "zh-Hans": "加拿大鹅",
+    "zh-Hant": "加拿大鵝"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "羽绒服",

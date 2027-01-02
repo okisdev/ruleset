@@ -1,7 +1,7 @@
 {
-  "name": "Garrett Popcorn",
-  "zh": "Garrett Popcorn",
-  "zhHant": "Garrett Popcorn",
+  "names": {
+    "en": "Garrett Popcorn"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "爆米花",

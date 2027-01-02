@@ -1,7 +1,9 @@
 {
-  "name": "Netgear",
-  "zh": "网件",
-  "zhHant": "網件",
+  "names": {
+    "en": "Netgear",
+    "zh-Hans": "网件",
+    "zh-Hant": "網件"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "路由器",

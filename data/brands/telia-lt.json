@@ -1,7 +1,9 @@
 {
-  "name": "Telia Lithuania",
-  "zh": "Telia 立陶宛",
-  "zhHant": "Telia 立陶宛",
+  "names": {
+    "en": "Telia Lithuania",
+    "zh-Hans": "Telia 立陶宛",
+    "zh-Hant": "Telia 立陶宛"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "ČD Telematika",
-  "zh": "ČD Telematika",
-  "zhHant": "ČD Telematika",
+  "names": {
+    "en": "ČD Telematika"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "捷克的宽带",

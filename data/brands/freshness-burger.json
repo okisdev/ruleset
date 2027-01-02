@@ -1,7 +1,7 @@
 {
-  "name": "Freshness Burger",
-  "zh": "Freshness Burger",
-  "zhHant": "Freshness Burger",
+  "names": {
+    "en": "Freshness Burger"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "日本的汉堡",

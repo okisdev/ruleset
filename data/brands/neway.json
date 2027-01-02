@@ -1,7 +1,9 @@
 {
-  "name": "Neway",
-  "zh": "Neway 卡拉OK",
-  "zhHant": "Neway 卡拉OK",
+  "names": {
+    "en": "Neway",
+    "zh-Hans": "Neway 卡拉OK",
+    "zh-Hant": "Neway 卡拉OK"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "香港的 KTV",

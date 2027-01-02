@@ -1,7 +1,7 @@
 {
-  "name": "Solaseed Air",
-  "zh": "Solaseed Air",
-  "zhHant": "Solaseed Air",
+  "names": {
+    "en": "Solaseed Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

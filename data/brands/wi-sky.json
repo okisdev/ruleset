@@ -1,7 +1,7 @@
 {
-  "name": "Wi-Sky",
-  "zh": "Wi-Sky",
-  "zhHant": "Wi-Sky",
+  "names": {
+    "en": "Wi-Sky"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的宽带",

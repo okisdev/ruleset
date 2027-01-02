@@ -1,7 +1,9 @@
 {
-  "name": "Sun Country Airlines",
-  "zh": "太阳国航空",
-  "zhHant": "太陽國航空",
+  "names": {
+    "en": "Sun Country Airlines",
+    "zh-Hans": "太阳国航空",
+    "zh-Hant": "太陽國航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

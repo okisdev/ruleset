@@ -1,9 +1,9 @@
 {
-  "batumi": {"name":"Batumi","zh":"巴统","zhHant":"巴統","subdivision":"AJ","position":[41.63,41.6],"timezone":"Asia/Tbilisi","population":160000,"wikidata":"Q25475"},
-  "kutaisi": {"name":"Kutaisi","zh":"库塔伊西","zhHant":"庫塔伊西","subdivision":"IM","position":[42.73,42.25],"timezone":"Asia/Tbilisi","population":180000,"wikidata":"Q172415"},
-  "poti": {"name":"Poti","zh":"波季","zhHant":"波季","subdivision":"SZ","position":[41.6716,42.1557],"timezone":"Asia/Tbilisi","population":47000,"wikidata":"Q185345"},
-  "rustavi": {"name":"Rustavi","zh":"鲁斯塔维","zhHant":"魯斯塔維","subdivision":"KK","position":[45.05,41.5704],"timezone":"Asia/Tbilisi","population":160000,"wikidata":"Q182521"},
-  "sukhumi": {"name":"Sukhumi","zh":"苏呼米","zhHant":"蘇呼米","subdivision":"AB","position":[41.02,43.02],"timezone":"Asia/Tbilisi","population":82000,"wikidata":"Q40811"},
-  "tbilisi": {"name":"Tbilisi","zh":"第比利斯","zhHant":"第比利斯","subdivision":"TB","position":[44.7888,41.727],"timezone":"Asia/Tbilisi","population":1100000,"wikidata":"Q994"},
-  "tskhinvali": {"name":"Tskhinvali","zh":"茨欣瓦利","zhHant":"茲辛瓦利","subdivision":"SK","position":[43.975,42.2325],"timezone":"Asia/Tbilisi","population":39000,"wikidata":"Q79863"}
+  "batumi": {"names":{"en":"Batumi","zh-Hans":"巴统","zh-Hant":"巴統"},"subdivision":"AJ","position":[41.63,41.6],"timezone":"Asia/Tbilisi","population":160000,"wikidata":"Q25475"},
+  "kutaisi": {"names":{"en":"Kutaisi","zh-Hans":"库塔伊西","zh-Hant":"庫塔伊西"},"subdivision":"IM","position":[42.73,42.25],"timezone":"Asia/Tbilisi","population":180000,"wikidata":"Q172415"},
+  "poti": {"names":{"en":"Poti","zh-Hans":"波季","zh-Hant":"波季"},"subdivision":"SZ","position":[41.6716,42.1557],"timezone":"Asia/Tbilisi","population":47000,"wikidata":"Q185345"},
+  "rustavi": {"names":{"en":"Rustavi","zh-Hans":"鲁斯塔维","zh-Hant":"魯斯塔維"},"subdivision":"KK","position":[45.05,41.5704],"timezone":"Asia/Tbilisi","population":160000,"wikidata":"Q182521"},
+  "sukhumi": {"names":{"en":"Sukhumi","zh-Hans":"苏呼米","zh-Hant":"蘇呼米"},"subdivision":"AB","position":[41.02,43.02],"timezone":"Asia/Tbilisi","population":82000,"wikidata":"Q40811"},
+  "tbilisi": {"names":{"en":"Tbilisi","zh-Hans":"第比利斯","zh-Hant":"第比利斯"},"subdivision":"TB","position":[44.7888,41.727],"timezone":"Asia/Tbilisi","population":1100000,"wikidata":"Q994"},
+  "tskhinvali": {"names":{"en":"Tskhinvali","zh-Hans":"茨欣瓦利","zh-Hant":"茲辛瓦利"},"subdivision":"SK","position":[43.975,42.2325],"timezone":"Asia/Tbilisi","population":39000,"wikidata":"Q79863"}
 }

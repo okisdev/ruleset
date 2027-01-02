@@ -1,7 +1,7 @@
 {
-  "name": "AdGuard",
-  "zh": "AdGuard",
-  "zhHant": "AdGuard",
+  "names": {
+    "en": "AdGuard"
+  },
   "category": "productivity",
   "type": "software",
   "about": "广告过滤",

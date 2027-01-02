@@ -1,7 +1,9 @@
 {
-  "name": "Longfor",
-  "zh": "龙湖",
-  "zhHant": "龍湖",
+  "names": {
+    "en": "Longfor",
+    "zh-Hans": "龙湖",
+    "zh-Hant": "龍湖"
+  },
   "owner": "longfor",
   "category": "lifestyle",
   "type": "real-estate",

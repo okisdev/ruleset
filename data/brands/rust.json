@@ -1,7 +1,7 @@
 {
-  "name": "Rust",
-  "zh": "Rust",
-  "zhHant": "Rust",
+  "names": {
+    "en": "Rust"
+  },
   "category": "developer",
   "type": "software",
   "about": "开发工具",

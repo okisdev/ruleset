@@ -1,7 +1,7 @@
 {
-  "name": "K’nect Mobile",
-  "zh": "K’nect Mobile",
-  "zhHant": "K’nect Mobile",
+  "names": {
+    "en": "K’nect Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的虚拟运营商",

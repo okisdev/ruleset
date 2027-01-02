@@ -1,7 +1,7 @@
 {
-  "name": "TeleBermuda International",
-  "zh": "TeleBermuda International",
-  "zhHant": "TeleBermuda International",
+  "names": {
+    "en": "TeleBermuda International"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "百慕大的宽带",

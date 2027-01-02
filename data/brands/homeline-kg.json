@@ -1,7 +1,9 @@
 {
-  "name": "Homeline Kyrgyzstan",
-  "zh": "Homeline 吉尔吉斯斯坦",
-  "zhHant": "Homeline 吉爾吉斯",
+  "names": {
+    "en": "Homeline Kyrgyzstan",
+    "zh-Hans": "Homeline 吉尔吉斯斯坦",
+    "zh-Hant": "Homeline 吉爾吉斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "吉尔吉斯斯坦的宽带",

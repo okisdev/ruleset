@@ -1,7 +1,7 @@
 {
-  "name": "Verve",
-  "zh": "Verve",
-  "zhHant": "Verve",
+  "names": {
+    "en": "Verve"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

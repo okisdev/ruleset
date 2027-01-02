@@ -1,7 +1,9 @@
 {
-  "name": "Reuters",
-  "zh": "路透社",
-  "zhHant": "路透社",
+  "names": {
+    "en": "Reuters",
+    "zh-Hans": "路透社",
+    "zh-Hant": "路透社"
+  },
   "category": "news",
   "type": "news",
   "about": "通讯社",

@@ -1,7 +1,9 @@
 {
-  "name": "Huawei Cloud",
-  "zh": "华为云",
-  "zhHant": "華為雲",
+  "names": {
+    "en": "Huawei Cloud",
+    "zh-Hans": "华为云",
+    "zh-Hant": "華為雲"
+  },
   "owner": "huawei",
   "category": "cloud",
   "type": "software",

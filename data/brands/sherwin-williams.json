@@ -1,7 +1,9 @@
 {
-  "name": "Sherwin-Williams",
-  "zh": "宣伟",
-  "zhHant": "宣偉",
+  "names": {
+    "en": "Sherwin-Williams",
+    "zh-Hans": "宣伟",
+    "zh-Hant": "宣偉"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "涂料",

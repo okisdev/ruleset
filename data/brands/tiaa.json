@@ -1,7 +1,7 @@
 {
-  "name": "TIAA",
-  "zh": "TIAA",
-  "zhHant": "TIAA",
+  "names": {
+    "en": "TIAA"
+  },
   "category": "finance",
   "type": "fund",
   "about": "美国的退休金",

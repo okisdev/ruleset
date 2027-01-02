@@ -1,7 +1,7 @@
 {
-  "name": "Qanot Sharq",
-  "zh": "Qanot Sharq",
-  "zhHant": "Qanot Sharq",
+  "names": {
+    "en": "Qanot Sharq"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌兹别克斯坦的航空公司",

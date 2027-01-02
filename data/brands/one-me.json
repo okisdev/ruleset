@@ -1,7 +1,9 @@
 {
-  "name": "One Montenegro",
-  "zh": "One 黑山",
-  "zhHant": "One 黑山",
+  "names": {
+    "en": "One Montenegro",
+    "zh-Hans": "One 黑山",
+    "zh-Hant": "One 黑山"
+  },
   "owner": "4ig",
   "category": "lifestyle",
   "type": "telecom",

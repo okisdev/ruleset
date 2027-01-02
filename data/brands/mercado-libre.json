@@ -1,7 +1,9 @@
 {
-  "name": "Mercado Libre",
-  "zh": "美客多",
-  "zhHant": "美客多",
+  "names": {
+    "en": "Mercado Libre",
+    "zh-Hans": "美客多",
+    "zh-Hant": "美客多"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "拉美的网购",

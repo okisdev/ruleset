@@ -1,7 +1,9 @@
 {
-  "name": "Maroc Telecom",
-  "zh": "摩洛哥电信",
-  "zhHant": "摩洛哥電信",
+  "names": {
+    "en": "Maroc Telecom",
+    "zh-Hans": "摩洛哥电信",
+    "zh-Hant": "摩洛哥電信"
+  },
   "owner": "maroc-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

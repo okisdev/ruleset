@@ -1,7 +1,7 @@
 {
-  "name": "28Car",
-  "zh": "28Car",
-  "zhHant": "28Car",
+  "names": {
+    "en": "28Car"
+  },
   "category": "lifestyle",
   "type": "car-dealer",
   "about": "香港的二手车",

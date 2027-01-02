@@ -1,7 +1,7 @@
 {
-  "name": "Wavex",
-  "zh": "Wavex",
-  "zhHant": "Wavex",
+  "names": {
+    "en": "Wavex"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的宽带",

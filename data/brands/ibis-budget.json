@@ -1,7 +1,7 @@
 {
-  "name": "ibis budget",
-  "zh": "ibis budget",
-  "zhHant": "ibis budget",
+  "names": {
+    "en": "ibis budget"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

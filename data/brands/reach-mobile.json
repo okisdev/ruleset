@@ -1,7 +1,7 @@
 {
-  "name": "Reach Mobile",
-  "zh": "Reach Mobile",
-  "zhHant": "Reach Mobile",
+  "names": {
+    "en": "Reach Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

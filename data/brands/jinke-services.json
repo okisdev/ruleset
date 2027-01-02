@@ -1,7 +1,9 @@
 {
-  "name": "Jinke Services",
-  "zh": "金科服务",
-  "zhHant": "金科服務",
+  "names": {
+    "en": "Jinke Services",
+    "zh-Hans": "金科服务",
+    "zh-Hant": "金科服務"
+  },
   "category": "lifestyle",
   "type": "property",
   "about": "物业服务",

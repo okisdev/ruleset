@@ -1,7 +1,9 @@
 {
-  "name": "Opple",
-  "zh": "欧普照明",
-  "zhHant": "歐普照明",
+  "names": {
+    "en": "Opple",
+    "zh-Hans": "欧普照明",
+    "zh-Hant": "歐普照明"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "照明",

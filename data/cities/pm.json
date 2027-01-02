@@ -1,4 +1,4 @@
 {
-  "miquelon": {"name":"Miquelon","zh":"密克隆-朗格拉德","zhHant":"密克隆-朗格拉德","position":[-56.3814,47.0975],"timezone":"America/Miquelon","wikidata":"Q1932388"},
-  "saint-pierre": {"name":"Saint-Pierre","zh":"圣皮埃尔","zhHant":"聖皮埃爾","position":[-56.1778,46.7778],"timezone":"America/Miquelon","wikidata":"Q185678"}
+  "miquelon": {"names":{"en":"Miquelon","zh-Hans":"密克隆-朗格拉德","zh-Hant":"密克隆-朗格拉德"},"position":[-56.3814,47.0975],"timezone":"America/Miquelon","wikidata":"Q1932388"},
+  "saint-pierre": {"names":{"en":"Saint-Pierre","zh-Hans":"圣皮埃尔","zh-Hant":"聖皮埃爾"},"position":[-56.1778,46.7778],"timezone":"America/Miquelon","wikidata":"Q185678"}
 }

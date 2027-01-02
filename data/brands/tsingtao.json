@@ -1,7 +1,9 @@
 {
-  "name": "Tsingtao",
-  "zh": "青岛啤酒",
-  "zhHant": "青島啤酒",
+  "names": {
+    "en": "Tsingtao",
+    "zh-Hans": "青岛啤酒",
+    "zh-Hant": "青島啤酒"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "啤酒",

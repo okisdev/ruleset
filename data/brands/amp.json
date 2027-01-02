@@ -1,7 +1,7 @@
 {
-  "name": "Amp",
-  "zh": "Amp",
-  "zhHant": "Amp",
+  "names": {
+    "en": "Amp"
+  },
   "category": "ai",
   "type": "software",
   "domains": [

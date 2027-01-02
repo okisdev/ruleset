@@ -1,7 +1,7 @@
 {
-  "name": "Galanet",
-  "zh": "Galanet",
-  "zhHant": "Galanet",
+  "names": {
+    "en": "Galanet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

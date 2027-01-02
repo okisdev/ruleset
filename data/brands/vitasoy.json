@@ -1,7 +1,9 @@
 {
-  "name": "Vitasoy",
-  "zh": "维他奶",
-  "zhHant": "維他奶",
+  "names": {
+    "en": "Vitasoy",
+    "zh-Hans": "维他奶",
+    "zh-Hant": "維他奶"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "饮料",

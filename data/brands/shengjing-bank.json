@@ -1,7 +1,9 @@
 {
-  "name": "Shengjing Bank",
-  "zh": "盛京银行",
-  "zhHant": "盛京銀行",
+  "names": {
+    "en": "Shengjing Bank",
+    "zh-Hans": "盛京银行",
+    "zh-Hant": "盛京銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

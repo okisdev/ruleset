@@ -1,7 +1,7 @@
 {
-  "name": "PianetaFibra",
-  "zh": "PianetaFibra",
-  "zhHant": "PianetaFibra",
+  "names": {
+    "en": "PianetaFibra"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "意大利的宽带",

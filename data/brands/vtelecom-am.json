@@ -1,7 +1,7 @@
 {
-  "name": "VTelecom",
-  "zh": "VTelecom",
-  "zhHant": "VTelecom",
+  "names": {
+    "en": "VTelecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的宽带",

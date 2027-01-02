@@ -1,7 +1,7 @@
 {
-  "name": "Pi by MTN",
-  "zh": "Pi by MTN",
-  "zhHant": "Pi by MTN",
+  "names": {
+    "en": "Pi by MTN"
+  },
   "owner": "mtn-group",
   "category": "lifestyle",
   "type": "telecom",

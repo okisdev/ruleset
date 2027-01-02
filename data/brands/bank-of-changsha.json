@@ -1,7 +1,9 @@
 {
-  "name": "Bank of Changsha",
-  "zh": "长沙银行",
-  "zhHant": "長沙銀行",
+  "names": {
+    "en": "Bank of Changsha",
+    "zh-Hans": "长沙银行",
+    "zh-Hant": "長沙銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

@@ -1,6 +1,6 @@
 {
-  "burgas-airport": {"iata":"BOJ","icao":"LBBG","type":"large","name":"Burgas Airport","zh":"布尔加斯机场","zhHant":"布林加斯機場","city":"bg-burgas","timezone":"Europe/Sofia","position":[27.5152,42.5699]},
-  "plovdiv-international-airport": {"iata":"PDV","icao":"LBPD","type":"large","name":"Plovdiv International Airport","zh":"普罗夫迪夫机场","zhHant":"普羅夫迪夫機場","city":"bg-plovdiv","timezone":"Europe/Sofia","position":[24.8508,42.0678]},
-  "sofia-airport": {"iata":"SOF","icao":"LBSF","type":"large","name":"Sofia Airport","zh":"索非亚机场","zhHant":"索菲亞機場","city":"bg-sofia","timezone":"Europe/Sofia","position":[23.4177,42.6964]},
-  "varna-airport": {"iata":"VAR","icao":"LBWN","type":"large","name":"Varna Airport","zh":"瓦尔纳机场","zhHant":"瓦爾納","city":"bg-varna","timezone":"Europe/Sofia","position":[27.8251,43.2321]}
+  "burgas-airport": {"iata":"BOJ","icao":"LBBG","type":"large","names":{"en":"Burgas Airport","zh-Hans":"布尔加斯机场","zh-Hant":"布林加斯機場"},"city":"bg-burgas","timezone":"Europe/Sofia","position":[27.5152,42.5699]},
+  "plovdiv-international-airport": {"iata":"PDV","icao":"LBPD","type":"large","names":{"en":"Plovdiv International Airport","zh-Hans":"普罗夫迪夫机场","zh-Hant":"普羅夫迪夫機場"},"city":"bg-plovdiv","timezone":"Europe/Sofia","position":[24.8508,42.0678]},
+  "sofia-airport": {"iata":"SOF","icao":"LBSF","type":"large","names":{"en":"Sofia Airport","zh-Hans":"索非亚机场","zh-Hant":"索菲亞機場"},"city":"bg-sofia","timezone":"Europe/Sofia","position":[23.4177,42.6964]},
+  "varna-airport": {"iata":"VAR","icao":"LBWN","type":"large","names":{"en":"Varna Airport","zh-Hans":"瓦尔纳机场","zh-Hant":"瓦爾納"},"city":"bg-varna","timezone":"Europe/Sofia","position":[27.8251,43.2321]}
 }

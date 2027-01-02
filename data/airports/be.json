@@ -1,7 +1,7 @@
 {
-  "antwerp-international-airport": {"iata":"ANR","icao":"EBAW","type":"medium","name":"Antwerp International Airport","zh":"安特卫普国际机场","zhHant":"安特衞普國際機場","city":"be-antwerp","timezone":"Europe/Brussels","position":[4.4632,51.1907]},
-  "brussels-airport": {"iata":"BRU","icao":"EBBR","type":"hub","name":"Brussels Airport","zh":"布鲁塞尔机场","zhHant":"布魯塞爾機場","city":"be-brussels","timezone":"Europe/Brussels","position":[4.4844,50.9014]},
-  "brussels-south-charleroi-airport": {"iata":"CRL","icao":"EBCI","type":"large","name":"Brussels South Charleroi Airport","zh":"沙勒罗瓦-布鲁塞尔南机场","zhHant":"沙勒羅瓦-布魯塞爾南機場","city":"be-brussels","timezone":"Europe/Brussels","position":[4.4596,50.462]},
-  "liege-airport": {"iata":"LGG","icao":"EBLG","type":"medium","name":"Liège Airport","zh":"列日机场","zhHant":"列日機場","city":"be-liege","timezone":"Europe/Brussels","position":[5.4439,50.6386]},
-  "ostend-bruges-international-airport": {"iata":"OST","icao":"EBOS","type":"large","name":"Ostend-Bruges International Airport","zh":"奥斯坦德-布鲁日国际机场","zhHant":"奧斯坦德-布呂赫機場","city":"be-oostende","timezone":"Europe/Brussels","position":[2.8747,51.1998]}
+  "antwerp-international-airport": {"iata":"ANR","icao":"EBAW","type":"medium","names":{"en":"Antwerp International Airport","zh-Hans":"安特卫普国际机场","zh-Hant":"安特衞普國際機場"},"city":"be-antwerp","timezone":"Europe/Brussels","position":[4.4632,51.1907]},
+  "brussels-airport": {"iata":"BRU","icao":"EBBR","type":"hub","names":{"en":"Brussels Airport","zh-Hans":"布鲁塞尔机场","zh-Hant":"布魯塞爾機場"},"city":"be-brussels","timezone":"Europe/Brussels","position":[4.4844,50.9014]},
+  "brussels-south-charleroi-airport": {"iata":"CRL","icao":"EBCI","type":"large","names":{"en":"Brussels South Charleroi Airport","zh-Hans":"沙勒罗瓦-布鲁塞尔南机场","zh-Hant":"沙勒羅瓦-布魯塞爾南機場"},"city":"be-brussels","timezone":"Europe/Brussels","position":[4.4596,50.462]},
+  "liege-airport": {"iata":"LGG","icao":"EBLG","type":"medium","names":{"en":"Liège Airport","zh-Hans":"列日机场","zh-Hant":"列日機場"},"city":"be-liege","timezone":"Europe/Brussels","position":[5.4439,50.6386]},
+  "ostend-bruges-international-airport": {"iata":"OST","icao":"EBOS","type":"large","names":{"en":"Ostend-Bruges International Airport","zh-Hans":"奥斯坦德-布鲁日国际机场","zh-Hant":"奧斯坦德-布呂赫機場"},"city":"be-oostende","timezone":"Europe/Brussels","position":[2.8747,51.1998]}
 }

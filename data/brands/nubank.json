@@ -1,7 +1,7 @@
 {
-  "name": "Nubank",
-  "zh": "Nubank",
-  "zhHant": "Nubank",
+  "names": {
+    "en": "Nubank"
+  },
   "category": "finance",
   "type": "bank",
   "about": "巴西的数字银行",

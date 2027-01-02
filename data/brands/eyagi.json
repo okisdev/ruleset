@@ -1,7 +1,7 @@
 {
-  "name": "Eyagi Mobile",
-  "zh": "Eyagi Mobile",
-  "zhHant": "Eyagi Mobile",
+  "names": {
+    "en": "Eyagi Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "韩国的虚拟运营商",

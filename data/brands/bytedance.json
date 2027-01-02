@@ -1,7 +1,9 @@
 {
-  "name": "ByteDance",
-  "zh": "字节跳动",
-  "zhHant": "字節跳動",
+  "names": {
+    "en": "ByteDance",
+    "zh-Hans": "字节跳动",
+    "zh-Hant": "字節跳動"
+  },
   "owner": "bytedance",
   "category": "platform",
   "type": "software",

@@ -1,7 +1,7 @@
 {
-  "name": "QTmobile",
-  "zh": "QTmobile",
-  "zhHant": "QTmobile",
+  "names": {
+    "en": "QTmobile"
+  },
   "owner": "qtnet",
   "category": "lifestyle",
   "type": "telecom",

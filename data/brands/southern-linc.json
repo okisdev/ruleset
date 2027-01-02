@@ -1,7 +1,7 @@
 {
-  "name": "Southern Linc",
-  "zh": "Southern Linc",
-  "zhHant": "Southern Linc",
+  "names": {
+    "en": "Southern Linc"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

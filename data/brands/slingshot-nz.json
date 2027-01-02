@@ -1,7 +1,7 @@
 {
-  "name": "Slingshot",
-  "zh": "Slingshot",
-  "zhHant": "Slingshot",
+  "names": {
+    "en": "Slingshot"
+  },
   "owner": "2degrees",
   "category": "lifestyle",
   "type": "telecom",

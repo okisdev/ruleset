@@ -1,7 +1,7 @@
 {
-  "name": "Clave",
-  "zh": "Clave",
-  "zhHant": "Clave",
+  "names": {
+    "en": "Clave"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

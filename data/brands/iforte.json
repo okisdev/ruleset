@@ -1,7 +1,7 @@
 {
-  "name": "iForte",
-  "zh": "iForte",
-  "zhHant": "iForte",
+  "names": {
+    "en": "iForte"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

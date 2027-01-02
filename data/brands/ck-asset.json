@@ -1,7 +1,9 @@
 {
-  "name": "CK Asset",
-  "zh": "长江实业",
-  "zhHant": "長江實業",
+  "names": {
+    "en": "CK Asset",
+    "zh-Hans": "长江实业",
+    "zh-Hant": "長江實業"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的开发商",

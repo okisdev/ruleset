@@ -1,7 +1,9 @@
 {
-  "name": "ECCO",
-  "zh": "爱步",
-  "zhHant": "愛步",
+  "names": {
+    "en": "ECCO",
+    "zh-Hans": "爱步",
+    "zh-Hant": "愛步"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "皮鞋",

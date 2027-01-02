@@ -69,7 +69,7 @@ export function networkLayers(dark: boolean, words: Words): LayerSpecification[]
       filter: ['==', ['get', 'urban'], true],
       minzoom: 9,
       layout: {
-        'text-field': ['get', words.field],
+        'text-field': ['get', 'title'],
         'text-font': words.stack,
         'text-size': 12,
         'text-variable-anchor': ['right', 'left', 'top', 'bottom'],
@@ -126,7 +126,7 @@ export function networkLayers(dark: boolean, words: Words): LayerSpecification[]
       maxzoom: 6,
       filter: hub,
       layout: {
-        'text-field': ['get', words.field],
+        'text-field': ['get', 'title'],
         'text-font': words.stack,
         'text-variable-anchor': ['right', 'left', 'top', 'bottom'],
         'text-radial-offset': 0.55,
@@ -166,7 +166,7 @@ export function networkLayers(dark: boolean, words: Words): LayerSpecification[]
       type: 'symbol',
       filter: ['==', ['geometry-type'], 'Point'],
       layout: {
-        'text-field': ['get', words.field],
+        'text-field': ['get', 'title'],
         'text-font': words.stack,
         'text-size': 13,
         'text-variable-anchor': ['right', 'left', 'top', 'bottom'],

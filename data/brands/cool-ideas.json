@@ -1,7 +1,7 @@
 {
-  "name": "Cool Ideas",
-  "zh": "Cool Ideas",
-  "zhHant": "Cool Ideas",
+  "names": {
+    "en": "Cool Ideas"
+  },
   "owner": "afrihost",
   "category": "lifestyle",
   "type": "telecom",

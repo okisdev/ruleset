@@ -1,7 +1,7 @@
 {
-  "name": "Juba Network",
-  "zh": "Juba Network",
-  "zhHant": "Juba Network",
+  "names": {
+    "en": "Juba Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南苏丹的宽带",

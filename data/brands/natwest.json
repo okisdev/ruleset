@@ -1,7 +1,9 @@
 {
-  "name": "NatWest",
-  "zh": "国民西敏寺银行",
-  "zhHant": "國民西敏寺銀行",
+  "names": {
+    "en": "NatWest",
+    "zh-Hans": "国民西敏寺银行",
+    "zh-Hant": "國民西敏寺銀行"
+  },
   "category": "finance",
   "type": "bank",
   "about": "英国的银行",

@@ -1,7 +1,9 @@
 {
-  "name": "Wilson Parking",
-  "zh": "威信停车场",
-  "zhHant": "威信停車場",
+  "names": {
+    "en": "Wilson Parking",
+    "zh-Hans": "威信停车场",
+    "zh-Hant": "威信停車場"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "停车场",

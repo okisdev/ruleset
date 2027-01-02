@@ -1,7 +1,9 @@
 {
-  "name": "Telemach Slovenia",
-  "zh": "Telemach 斯洛文尼亚",
-  "zhHant": "Telemach 斯洛文尼亞",
+  "names": {
+    "en": "Telemach Slovenia",
+    "zh-Hans": "Telemach 斯洛文尼亚",
+    "zh-Hant": "Telemach 斯洛文尼亞"
+  },
   "owner": "united-group",
   "category": "lifestyle",
   "type": "telecom",

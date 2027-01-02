@@ -1,7 +1,9 @@
 {
-  "name": "Joint Publishing",
-  "zh": "三联书店",
-  "zhHant": "三聯書店",
+  "names": {
+    "en": "Joint Publishing",
+    "zh-Hans": "三联书店",
+    "zh-Hant": "三聯書店"
+  },
   "category": "shopping",
   "type": "books",
   "about": "香港的书店",

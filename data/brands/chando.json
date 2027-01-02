@@ -1,7 +1,9 @@
 {
-  "name": "Chando",
-  "zh": "自然堂",
-  "zhHant": "自然堂",
+  "names": {
+    "en": "Chando",
+    "zh-Hans": "自然堂",
+    "zh-Hant": "自然堂"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

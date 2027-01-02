@@ -1,7 +1,7 @@
 {
-  "name": "Softcom Internet",
-  "zh": "Softcom Internet",
-  "zhHant": "Softcom Internet",
+  "names": {
+    "en": "Softcom Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "NEIWAI",
-  "zh": "内外",
-  "zhHant": "內外",
+  "names": {
+    "en": "NEIWAI",
+    "zh-Hans": "内外",
+    "zh-Hant": "內外"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "内衣",

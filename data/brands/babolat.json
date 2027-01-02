@@ -1,7 +1,9 @@
 {
-  "name": "Babolat",
-  "zh": "百宝力",
-  "zhHant": "百寶力",
+  "names": {
+    "en": "Babolat",
+    "zh-Hans": "百宝力",
+    "zh-Hant": "百寶力"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "网球",

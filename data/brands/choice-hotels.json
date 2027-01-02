@@ -1,7 +1,9 @@
 {
-  "name": "Choice Hotels",
-  "zh": "精选国际酒店",
-  "zhHant": "精選國際酒店",
+  "names": {
+    "en": "Choice Hotels",
+    "zh-Hans": "精选国际酒店",
+    "zh-Hant": "精選國際酒店"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

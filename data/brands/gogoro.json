@@ -1,7 +1,9 @@
 {
-  "name": "Gogoro",
-  "zh": "睿能",
-  "zhHant": "睿能",
+  "names": {
+    "en": "Gogoro",
+    "zh-Hans": "睿能",
+    "zh-Hant": "睿能"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "台湾的电动车",

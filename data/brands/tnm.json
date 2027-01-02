@@ -1,7 +1,7 @@
 {
-  "name": "TNM",
-  "zh": "TNM",
-  "zhHant": "TNM",
+  "names": {
+    "en": "TNM"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马拉维的运营商",

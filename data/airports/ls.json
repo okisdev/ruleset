@@ -1,3 +1,3 @@
 {
-  "moshoeshoe-i-international-airport": {"iata":"MSU","icao":"FXMM","type":"large","name":"Moshoeshoe I International Airport","zh":"莫舒舒一世国际机场","zhHant":"莫舒舒一世國際機場","city":"ls-maseru","timezone":"Africa/Maseru","position":[27.5545,-29.4563]}
+  "moshoeshoe-i-international-airport": {"iata":"MSU","icao":"FXMM","type":"large","names":{"en":"Moshoeshoe I International Airport","zh-Hans":"莫舒舒一世国际机场","zh-Hant":"莫舒舒一世國際機場"},"city":"ls-maseru","timezone":"Africa/Maseru","position":[27.5545,-29.4563]}
 }

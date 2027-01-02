@@ -1,7 +1,7 @@
 {
   "places": [],
   "carriers": [
-    {"name":"OPT-NC"}
+    {"names":{"en":"OPT-NC"}}
   ],
   "prefixes": {
     "6875": [null,0],

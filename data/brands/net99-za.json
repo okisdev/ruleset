@@ -1,7 +1,7 @@
 {
-  "name": "NET99",
-  "zh": "NET99",
-  "zhHant": "NET99",
+  "names": {
+    "en": "NET99"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

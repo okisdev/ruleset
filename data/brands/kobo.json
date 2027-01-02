@@ -1,7 +1,7 @@
 {
-  "name": "Kobo",
-  "zh": "Kobo",
-  "zhHant": "Kobo",
+  "names": {
+    "en": "Kobo"
+  },
   "category": "shopping",
   "type": "books",
   "about": "电子书",

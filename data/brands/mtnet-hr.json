@@ -1,7 +1,9 @@
 {
-  "name": "MTNET Croatia",
-  "zh": "MTNET 克罗地亚",
-  "zhHant": "MTNET 克羅地亞",
+  "names": {
+    "en": "MTNET Croatia",
+    "zh-Hans": "MTNET 克罗地亚",
+    "zh-Hant": "MTNET 克羅地亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "克罗地亚的宽带",

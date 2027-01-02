@@ -1,7 +1,7 @@
 {
-  "name": "Redfin",
-  "zh": "Redfin",
-  "zhHant": "Redfin",
+  "names": {
+    "en": "Redfin"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "美国的房产平台",

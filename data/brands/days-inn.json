@@ -1,7 +1,9 @@
 {
-  "name": "Days Inn",
-  "zh": "戴斯酒店",
-  "zhHant": "戴斯酒店",
+  "names": {
+    "en": "Days Inn",
+    "zh-Hans": "戴斯酒店",
+    "zh-Hant": "戴斯酒店"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "SanDisk",
-  "zh": "闪迪",
-  "zhHant": "閃迪",
+  "names": {
+    "en": "SanDisk",
+    "zh-Hans": "闪迪",
+    "zh-Hant": "閃迪"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "存储卡",

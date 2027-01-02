@@ -1,7 +1,7 @@
 {
-  "name": "Comsol Networks",
-  "zh": "Comsol Networks",
-  "zhHant": "Comsol Networks",
+  "names": {
+    "en": "Comsol Networks"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "FreshBooks",
-  "zh": "FreshBooks",
-  "zhHant": "FreshBooks",
+  "names": {
+    "en": "FreshBooks"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "记账",

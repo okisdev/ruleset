@@ -1,7 +1,9 @@
 {
-  "name": "The New Yorker",
-  "zh": "纽约客",
-  "zhHant": "紐約客",
+  "names": {
+    "en": "The New Yorker",
+    "zh-Hans": "纽约客",
+    "zh-Hant": "紐約客"
+  },
   "owner": "conde-nast",
   "category": "news",
   "type": "news",

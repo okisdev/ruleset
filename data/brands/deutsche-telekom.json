@@ -1,7 +1,9 @@
 {
-  "name": "Deutsche Telekom",
-  "zh": "德国电信",
-  "zhHant": "德國電信",
+  "names": {
+    "en": "Deutsche Telekom",
+    "zh-Hans": "德国电信",
+    "zh-Hant": "德國電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "德国的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Ping An Good Doctor",
-  "zh": "平安好医生",
-  "zhHant": "平安好醫生",
+  "names": {
+    "en": "Ping An Good Doctor",
+    "zh-Hans": "平安好医生",
+    "zh-Hant": "平安好醫生"
+  },
   "owner": "ping-an",
   "category": "lifestyle",
   "type": "healthcare",

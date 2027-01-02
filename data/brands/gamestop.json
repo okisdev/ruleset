@@ -1,7 +1,7 @@
 {
-  "name": "GameStop",
-  "zh": "GameStop",
-  "zhHant": "GameStop",
+  "names": {
+    "en": "GameStop"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "美国的游戏零售",

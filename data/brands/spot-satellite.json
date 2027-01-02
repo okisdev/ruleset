@@ -1,7 +1,7 @@
 {
-  "name": "SPOT",
-  "zh": "SPOT",
-  "zhHant": "SPOT",
+  "names": {
+    "en": "SPOT"
+  },
   "owner": "globalstar",
   "category": "lifestyle",
   "type": "telecom",

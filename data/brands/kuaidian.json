@@ -1,7 +1,9 @@
 {
-  "name": "Kuaidian",
-  "zh": "快电",
-  "zhHant": "快電",
+  "names": {
+    "en": "Kuaidian",
+    "zh-Hans": "快电",
+    "zh-Hant": "快電"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "聚合充电",

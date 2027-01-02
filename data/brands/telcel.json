@@ -1,7 +1,7 @@
 {
-  "name": "Telcel",
-  "zh": "Telcel",
-  "zhHant": "Telcel",
+  "names": {
+    "en": "Telcel"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

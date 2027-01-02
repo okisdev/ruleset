@@ -1,7 +1,7 @@
 {
-  "name": "Helden Van Nu",
-  "zh": "Helden Van Nu",
-  "zhHant": "Helden Van Nu",
+  "names": {
+    "en": "Helden Van Nu"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "荷兰的宽带",

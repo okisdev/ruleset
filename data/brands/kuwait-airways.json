@@ -1,7 +1,9 @@
 {
-  "name": "Kuwait Airways",
-  "zh": "科威特航空",
-  "zhHant": "科威特航空",
+  "names": {
+    "en": "Kuwait Airways",
+    "zh-Hans": "科威特航空",
+    "zh-Hant": "科威特航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "科威特的航空公司",

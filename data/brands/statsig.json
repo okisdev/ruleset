@@ -1,7 +1,7 @@
 {
-  "name": "Statsig",
-  "zh": "Statsig",
-  "zhHant": "Statsig",
+  "names": {
+    "en": "Statsig"
+  },
   "category": "developer",
   "type": "software",
   "about": "实验平台",

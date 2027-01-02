@@ -1,7 +1,7 @@
 {
-  "name": "Protea Hotels",
-  "zh": "Protea Hotels",
-  "zhHant": "Protea Hotels",
+  "names": {
+    "en": "Protea Hotels"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

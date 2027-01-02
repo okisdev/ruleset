@@ -1,7 +1,9 @@
 {
-  "name": "AiHuiShou",
-  "zh": "爱回收",
-  "zhHant": "愛回收",
+  "names": {
+    "en": "AiHuiShou",
+    "zh-Hans": "爱回收",
+    "zh-Hant": "愛回收"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "手机回收",

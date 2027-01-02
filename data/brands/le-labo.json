@@ -1,7 +1,9 @@
 {
-  "name": "Le Labo",
-  "zh": "勒莱柏",
-  "zhHant": "勒萊柏",
+  "names": {
+    "en": "Le Labo",
+    "zh-Hans": "勒莱柏",
+    "zh-Hant": "勒萊柏"
+  },
   "owner": "estee-lauder-companies",
   "category": "shopping",
   "type": "household",

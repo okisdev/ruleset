@@ -1,7 +1,9 @@
 {
-  "name": "Lianhe Zaobao",
-  "zh": "联合早报",
-  "zhHant": "聯合早報",
+  "names": {
+    "en": "Lianhe Zaobao",
+    "zh-Hans": "联合早报",
+    "zh-Hant": "聯合早報"
+  },
   "category": "news",
   "type": "news",
   "about": "新加坡的报纸",

@@ -1,7 +1,9 @@
 {
-  "name": "Mobinet Mongolia",
-  "zh": "Mobinet 蒙古",
-  "zhHant": "Mobinet 蒙古",
+  "names": {
+    "en": "Mobinet Mongolia",
+    "zh-Hans": "Mobinet 蒙古",
+    "zh-Hant": "Mobinet 蒙古"
+  },
   "owner": "kddi",
   "category": "lifestyle",
   "type": "telecom",

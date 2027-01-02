@@ -1,7 +1,7 @@
 {
-  "name": "Nyxair",
-  "zh": "Nyxair",
-  "zhHant": "Nyxair",
+  "names": {
+    "en": "Nyxair"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "爱沙尼亚的航空公司",

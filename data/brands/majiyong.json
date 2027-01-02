@@ -1,7 +1,9 @@
 {
-  "name": "Ma Ji Yong",
-  "zh": "马记永",
-  "zhHant": "馬記永",
+  "names": {
+    "en": "Ma Ji Yong",
+    "zh-Hans": "马记永",
+    "zh-Hant": "馬記永"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "兰州拉面",

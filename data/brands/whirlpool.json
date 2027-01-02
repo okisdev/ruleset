@@ -1,7 +1,9 @@
 {
-  "name": "Whirlpool",
-  "zh": "惠而浦",
-  "zhHant": "惠而浦",
+  "names": {
+    "en": "Whirlpool",
+    "zh-Hans": "惠而浦",
+    "zh-Hant": "惠而浦"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家电",

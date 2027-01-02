@@ -1,7 +1,7 @@
 {
-  "name": "Iran Aseman Airlines",
-  "zh": "Iran Aseman Airlines",
-  "zhHant": "Iran Aseman Airlines",
+  "names": {
+    "en": "Iran Aseman Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司",

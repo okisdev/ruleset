@@ -1,7 +1,7 @@
 {
-  "name": "Anaconda",
-  "zh": "Anaconda",
-  "zhHant": "Anaconda",
+  "names": {
+    "en": "Anaconda"
+  },
   "category": "developer",
   "type": "software",
   "about": "开发工具",

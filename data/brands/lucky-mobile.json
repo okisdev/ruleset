@@ -1,7 +1,7 @@
 {
-  "name": "Lucky Mobile",
-  "zh": "Lucky Mobile",
-  "zhHant": "Lucky Mobile",
+  "names": {
+    "en": "Lucky Mobile"
+  },
   "owner": "bce",
   "category": "lifestyle",
   "type": "telecom",

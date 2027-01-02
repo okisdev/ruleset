@@ -1,7 +1,7 @@
 {
-  "name": "felix mobile",
-  "zh": "felix mobile",
-  "zhHant": "felix mobile",
+  "names": {
+    "en": "felix mobile"
+  },
   "owner": "tpg-telecom",
   "category": "lifestyle",
   "type": "telecom",

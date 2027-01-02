@@ -1,7 +1,7 @@
 {
-  "name": "Supersonic",
-  "zh": "Supersonic",
-  "zhHant": "Supersonic",
+  "names": {
+    "en": "Supersonic"
+  },
   "owner": "mtn-group",
   "category": "lifestyle",
   "type": "telecom",

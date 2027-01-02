@@ -1,7 +1,7 @@
 {
-  "name": "Free Caraïbe",
-  "zh": "Free Caraïbe",
-  "zhHant": "Free Caraïbe",
+  "names": {
+    "en": "Free Caraïbe"
+  },
   "owner": "iliad-group",
   "category": "lifestyle",
   "type": "telecom",

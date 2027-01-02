@@ -1,7 +1,9 @@
 {
-  "name": "Lakala",
-  "zh": "拉卡拉",
-  "zhHant": "拉卡拉",
+  "names": {
+    "en": "Lakala",
+    "zh-Hans": "拉卡拉",
+    "zh-Hant": "拉卡拉"
+  },
   "category": "finance",
   "type": "payment",
   "about": "收单",

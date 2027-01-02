@@ -1,7 +1,9 @@
 {
-  "name": "Dorsett Hotels",
-  "zh": "帝盛酒店",
-  "zhHant": "帝盛酒店",
+  "names": {
+    "en": "Dorsett Hotels",
+    "zh-Hans": "帝盛酒店",
+    "zh-Hant": "帝盛酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "远东发展旗下的酒店",

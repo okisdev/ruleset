@@ -1,7 +1,9 @@
 {
-  "name": "Cablenet Cyprus",
-  "zh": "Cablenet 塞浦路斯",
-  "zhHant": "Cablenet 塞浦路斯",
+  "names": {
+    "en": "Cablenet Cyprus",
+    "zh-Hans": "Cablenet 塞浦路斯",
+    "zh-Hant": "Cablenet 塞浦路斯"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塞浦路斯的运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Bonjour",
-  "zh": "卓悦",
-  "zhHant": "卓悅",
+  "names": {
+    "en": "Bonjour",
+    "zh-Hans": "卓悦",
+    "zh-Hant": "卓悅"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "香港的化妆品连锁",

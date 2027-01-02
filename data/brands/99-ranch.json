@@ -1,7 +1,9 @@
 {
-  "name": "99 Ranch Market",
-  "zh": "大华超级市场",
-  "zhHant": "大華超級市場",
+  "names": {
+    "en": "99 Ranch Market",
+    "zh-Hans": "大华超级市场",
+    "zh-Hant": "大華超級市場"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "美国的华人超市",

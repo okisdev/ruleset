@@ -1,7 +1,7 @@
 {
-  "name": "SafeLink Wireless",
-  "zh": "SafeLink Wireless",
-  "zhHant": "SafeLink Wireless",
+  "names": {
+    "en": "SafeLink Wireless"
+  },
   "owner": "verizon",
   "category": "lifestyle",
   "type": "telecom",

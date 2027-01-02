@@ -1,7 +1,7 @@
 {
-  "name": "Aztec Airways",
-  "zh": "Aztec Airways",
-  "zhHant": "Aztec Airways",
+  "names": {
+    "en": "Aztec Airways"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

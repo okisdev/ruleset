@@ -1,7 +1,9 @@
 {
-  "name": "Tianfu",
-  "zh": "天福便利店",
-  "zhHant": "天福便利店",
+  "names": {
+    "en": "Tianfu",
+    "zh-Hans": "天福便利店",
+    "zh-Hant": "天福便利店"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "广东的连锁便利店",

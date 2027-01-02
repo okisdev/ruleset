@@ -1,7 +1,9 @@
 {
-  "name": "Jollibee",
-  "zh": "快乐蜂",
-  "zhHant": "快樂蜂",
+  "names": {
+    "en": "Jollibee",
+    "zh-Hans": "快乐蜂",
+    "zh-Hant": "快樂蜂"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "菲律宾的炸鸡和快餐",

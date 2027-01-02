@@ -1,7 +1,9 @@
 {
-  "name": "Putien",
-  "zh": "莆田",
-  "zhHant": "莆田",
+  "names": {
+    "en": "Putien",
+    "zh-Hans": "莆田",
+    "zh-Hant": "莆田"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "莆田菜",

@@ -1,7 +1,7 @@
 {
-  "name": "Mixvoip",
-  "zh": "Mixvoip",
-  "zhHant": "Mixvoip",
+  "names": {
+    "en": "Mixvoip"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "卢森堡的虚拟运营商",

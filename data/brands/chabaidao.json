@@ -1,7 +1,9 @@
 {
-  "name": "ChaPanda",
-  "zh": "茶百道",
-  "zhHant": "茶百道",
+  "names": {
+    "en": "ChaPanda",
+    "zh-Hans": "茶百道",
+    "zh-Hant": "茶百道"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "茶饮",

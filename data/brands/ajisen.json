@@ -1,7 +1,9 @@
 {
-  "name": "Ajisen Ramen",
-  "zh": "味千拉面",
-  "zhHant": "味千拉麵",
+  "names": {
+    "en": "Ajisen Ramen",
+    "zh-Hans": "味千拉面",
+    "zh-Hant": "味千拉麵"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "日式拉面",

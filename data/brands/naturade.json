@@ -1,7 +1,9 @@
 {
-  "name": "Naturade",
-  "zh": "奈瑞儿",
-  "zhHant": "奈瑞兒",
+  "names": {
+    "en": "Naturade",
+    "zh-Hans": "奈瑞儿",
+    "zh-Hant": "奈瑞兒"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美容连锁",

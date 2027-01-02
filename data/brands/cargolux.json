@@ -1,7 +1,9 @@
 {
-  "name": "Cargolux",
-  "zh": "卢森堡货运航空",
-  "zhHant": "盧森堡貨運航空",
+  "names": {
+    "en": "Cargolux",
+    "zh-Hans": "卢森堡货运航空",
+    "zh-Hant": "盧森堡貨運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "卢森堡的货运航空公司",

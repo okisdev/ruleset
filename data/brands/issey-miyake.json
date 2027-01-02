@@ -1,7 +1,9 @@
 {
-  "name": "Issey Miyake",
-  "zh": "三宅一生",
-  "zhHant": "三宅一生",
+  "names": {
+    "en": "Issey Miyake",
+    "zh-Hans": "三宅一生",
+    "zh-Hant": "三宅一生"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

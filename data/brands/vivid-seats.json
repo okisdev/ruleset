@@ -1,7 +1,7 @@
 {
-  "name": "Vivid Seats",
-  "zh": "Vivid Seats",
-  "zhHant": "Vivid Seats",
+  "names": {
+    "en": "Vivid Seats"
+  },
   "category": "lifestyle",
   "type": "ticketing",
   "about": "二手票",

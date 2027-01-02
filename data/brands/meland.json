@@ -1,7 +1,9 @@
 {
-  "name": "Meland",
-  "zh": "麦鲁小城",
-  "zhHant": "麥魯小城",
+  "names": {
+    "en": "Meland",
+    "zh-Hans": "麦鲁小城",
+    "zh-Hant": "麥魯小城"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "亲子乐园",

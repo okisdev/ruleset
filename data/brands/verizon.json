@@ -1,7 +1,9 @@
 {
-  "name": "Verizon",
-  "zh": "威瑞森",
-  "zhHant": "威瑞森",
+  "names": {
+    "en": "Verizon",
+    "zh-Hans": "威瑞森",
+    "zh-Hant": "威瑞森"
+  },
   "owner": "verizon",
   "category": "lifestyle",
   "type": "telecom",

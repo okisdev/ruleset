@@ -1,4 +1,4 @@
 {
-  "santo-antonio": {"name":"Santo António","zh":"圣安东尼奥","zhHant":"聖安東尼奧","subdivision":"P","position":[7.412,1.645],"timezone":"Africa/Sao_Tome","population":1200,"wikidata":"Q973656"},
-  "sao-tome": {"name":"São Tomé","zh":"圣多美","zhHant":"聖多美","subdivision":"S","position":[6.7333,0.3334],"timezone":"Africa/Sao_Tome","population":88000,"wikidata":"Q3932"}
+  "santo-antonio": {"names":{"en":"Santo António","zh-Hans":"圣安东尼奥","zh-Hant":"聖安東尼奧"},"subdivision":"P","position":[7.412,1.645],"timezone":"Africa/Sao_Tome","population":1200,"wikidata":"Q973656"},
+  "sao-tome": {"names":{"en":"São Tomé","zh-Hans":"圣多美","zh-Hant":"聖多美"},"subdivision":"S","position":[6.7333,0.3334],"timezone":"Africa/Sao_Tome","population":88000,"wikidata":"Q3932"}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Yayoi",
-  "zh": "弥生轩",
-  "zhHant": "彌生軒",
+  "names": {
+    "en": "Yayoi",
+    "zh-Hans": "弥生轩",
+    "zh-Hant": "彌生軒"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "日式定食",

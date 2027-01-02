@@ -1,7 +1,9 @@
 {
-  "name": "Broadway Circuit",
-  "zh": "百老汇院线",
-  "zhHant": "百老匯院線",
+  "names": {
+    "en": "Broadway Circuit",
+    "zh-Hans": "百老汇院线",
+    "zh-Hant": "百老匯院線"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "香港的影院",

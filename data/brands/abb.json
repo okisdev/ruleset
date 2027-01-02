@@ -1,7 +1,7 @@
 {
-  "name": "ABB",
-  "zh": "ABB",
-  "zhHant": "ABB",
+  "names": {
+    "en": "ABB"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "电气与机器人",

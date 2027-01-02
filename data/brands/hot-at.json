@@ -1,7 +1,9 @@
 {
-  "name": "HoT Austria",
-  "zh": "HoT 奥地利",
-  "zhHant": "HoT 奧地利",
+  "names": {
+    "en": "HoT Austria",
+    "zh-Hans": "HoT 奥地利",
+    "zh-Hant": "HoT 奧地利"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "奥地利的虚拟运营商",

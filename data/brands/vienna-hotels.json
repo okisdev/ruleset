@@ -1,7 +1,9 @@
 {
-  "name": "Vienna Hotels",
-  "zh": "维也纳酒店",
-  "zhHant": "維也納酒店",
+  "names": {
+    "en": "Vienna Hotels",
+    "zh-Hans": "维也纳酒店",
+    "zh-Hant": "維也納酒店"
+  },
   "owner": "jinjiang",
   "category": "lifestyle",
   "type": "lodging",

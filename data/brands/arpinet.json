@@ -1,7 +1,7 @@
 {
-  "name": "Arpinet",
-  "zh": "Arpinet",
-  "zhHant": "Arpinet",
+  "names": {
+    "en": "Arpinet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "亚美尼亚的宽带",

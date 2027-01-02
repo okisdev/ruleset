@@ -1,7 +1,9 @@
 {
-  "name": "Cirkle Bangladesh",
-  "zh": "Cirkle 孟加拉国",
-  "zhHant": "Cirkle 孟加拉",
+  "names": {
+    "en": "Cirkle Bangladesh",
+    "zh-Hans": "Cirkle 孟加拉国",
+    "zh-Hant": "Cirkle 孟加拉"
+  },
   "owner": "axiata",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "KuCoin",
-  "zh": "库币",
-  "zhHant": "庫幣",
+  "names": {
+    "en": "KuCoin",
+    "zh-Hans": "库币",
+    "zh-Hant": "庫幣"
+  },
   "category": "finance",
   "type": "crypto",
   "domains": [

@@ -1,8 +1,8 @@
 {
-  "gamba-airport": {"iata":"GAX","icao":"FOGX","type":"small","name":"Gamba Airport","zh":"甘巴机场","zhHant":"甘巴機場","city":"ga-gamba","timezone":"Africa/Libreville","position":[10.0472,-2.7853]},
-  "libreville-leon-mba-international-airport": {"iata":"LBV","icao":"FOOL","type":"large","name":"Libreville Leon M'ba International Airport","zh":"利伯维尔国际机场","zhHant":"利伯維爾國際機場","city":"ga-libreville","timezone":"Africa/Libreville","position":[9.4121,0.459]},
-  "makokou-airport": {"iata":"MKU","icao":"FOOK","type":"medium","name":"Makokou Airport","zh":"马科库机场","zhHant":"馬科庫機場","city":"ga-makokou","timezone":"Africa/Libreville","position":[12.8909,0.5792]},
-  "mvengue-el-hadj-omar-bongo-ondimba-international-airport": {"iata":"MVB","icao":"FOON","type":"medium","name":"M'Vengue El Hadj Omar Bongo Ondimba International Airport","zh":"弗朗斯维尔机场","zhHant":"弗朗斯維爾機場","city":"ga-franceville","timezone":"Africa/Libreville","position":[13.438,-1.6562]},
-  "oyem-airport": {"iata":"OYE","icao":"FOGO","type":"medium","name":"Oyem Airport","zh":"奥耶姆机场","zhHant":"奧耶姆機場","city":"ga-oyem","timezone":"Africa/Libreville","position":[11.5814,1.5431]},
-  "port-gentil-international-airport": {"iata":"POG","icao":"FOOG","type":"large","name":"Port Gentil International Airport","zh":"让蒂尔港国际机场","zhHant":"讓蒂爾港國際機場","city":"ga-port-gentil","timezone":"Africa/Libreville","position":[8.7544,-0.7117]}
+  "gamba-airport": {"iata":"GAX","icao":"FOGX","type":"small","names":{"en":"Gamba Airport","zh-Hans":"甘巴机场","zh-Hant":"甘巴機場"},"city":"ga-gamba","timezone":"Africa/Libreville","position":[10.0472,-2.7853]},
+  "libreville-leon-mba-international-airport": {"iata":"LBV","icao":"FOOL","type":"large","names":{"en":"Libreville Leon M'ba International Airport","zh-Hans":"利伯维尔国际机场","zh-Hant":"利伯維爾國際機場"},"city":"ga-libreville","timezone":"Africa/Libreville","position":[9.4121,0.459]},
+  "makokou-airport": {"iata":"MKU","icao":"FOOK","type":"medium","names":{"en":"Makokou Airport","zh-Hans":"马科库机场","zh-Hant":"馬科庫機場"},"city":"ga-makokou","timezone":"Africa/Libreville","position":[12.8909,0.5792]},
+  "mvengue-el-hadj-omar-bongo-ondimba-international-airport": {"iata":"MVB","icao":"FOON","type":"medium","names":{"en":"M'Vengue El Hadj Omar Bongo Ondimba International Airport","zh-Hans":"弗朗斯维尔机场","zh-Hant":"弗朗斯維爾機場"},"city":"ga-franceville","timezone":"Africa/Libreville","position":[13.438,-1.6562]},
+  "oyem-airport": {"iata":"OYE","icao":"FOGO","type":"medium","names":{"en":"Oyem Airport","zh-Hans":"奥耶姆机场","zh-Hant":"奧耶姆機場"},"city":"ga-oyem","timezone":"Africa/Libreville","position":[11.5814,1.5431]},
+  "port-gentil-international-airport": {"iata":"POG","icao":"FOOG","type":"large","names":{"en":"Port Gentil International Airport","zh-Hans":"让蒂尔港国际机场","zh-Hant":"讓蒂爾港國際機場"},"city":"ga-port-gentil","timezone":"Africa/Libreville","position":[8.7544,-0.7117]}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Zoomlion",
-  "zh": "中联重科",
-  "zhHant": "中聯重科",
+  "names": {
+    "en": "Zoomlion",
+    "zh-Hans": "中联重科",
+    "zh-Hant": "中聯重科"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "工程机械",

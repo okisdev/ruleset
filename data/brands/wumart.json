@@ -1,7 +1,9 @@
 {
-  "name": "Wumart",
-  "zh": "物美",
-  "zhHant": "物美",
+  "names": {
+    "en": "Wumart",
+    "zh-Hans": "物美",
+    "zh-Hant": "物美"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "超市",

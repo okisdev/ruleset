@@ -1,7 +1,9 @@
 {
-  "name": "MT Telecom Vietnam",
-  "zh": "MT Telecom 越南",
-  "zhHant": "MT Telecom 越南",
+  "names": {
+    "en": "MT Telecom Vietnam",
+    "zh-Hans": "MT Telecom 越南",
+    "zh-Hant": "MT Telecom 越南"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的宽带",

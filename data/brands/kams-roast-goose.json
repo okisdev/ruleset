@@ -1,7 +1,9 @@
 {
-  "name": "Kam's Roast Goose",
-  "zh": "甘牌烧鹅",
-  "zhHant": "甘牌燒鵝",
+  "names": {
+    "en": "Kam's Roast Goose",
+    "zh-Hans": "甘牌烧鹅",
+    "zh-Hant": "甘牌燒鵝"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "香港的烧鹅",

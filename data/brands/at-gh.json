@@ -1,7 +1,9 @@
 {
-  "name": "AT Ghana",
-  "zh": "AT 加纳",
-  "zhHant": "AT 加納",
+  "names": {
+    "en": "AT Ghana",
+    "zh-Hans": "AT 加纳",
+    "zh-Hant": "AT 加納"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "加纳的运营商",

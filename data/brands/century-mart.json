@@ -1,7 +1,9 @@
 {
-  "name": "Century Mart",
-  "zh": "世纪联华",
-  "zhHant": "世紀聯華",
+  "names": {
+    "en": "Century Mart",
+    "zh-Hans": "世纪联华",
+    "zh-Hant": "世紀聯華"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "大卖场",

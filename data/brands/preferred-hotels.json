@@ -1,7 +1,9 @@
 {
-  "name": "Preferred Hotels",
-  "zh": "璞富腾酒店",
-  "zhHant": "璞富騰酒店",
+  "names": {
+    "en": "Preferred Hotels",
+    "zh-Hans": "璞富腾酒店",
+    "zh-Hant": "璞富騰酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "独立酒店联盟",

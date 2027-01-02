@@ -1,7 +1,9 @@
 {
-  "name": "Matsumoto Kiyoshi",
-  "zh": "松本清",
-  "zhHant": "松本清",
+  "names": {
+    "en": "Matsumoto Kiyoshi",
+    "zh-Hans": "松本清",
+    "zh-Hant": "松本清"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "日本的药妆连锁",

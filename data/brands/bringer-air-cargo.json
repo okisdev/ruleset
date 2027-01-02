@@ -1,7 +1,7 @@
 {
-  "name": "Bringer Air Cargo",
-  "zh": "Bringer Air Cargo",
-  "zhHant": "Bringer Air Cargo",
+  "names": {
+    "en": "Bringer Air Cargo"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

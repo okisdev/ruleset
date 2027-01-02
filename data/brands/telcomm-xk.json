@@ -1,7 +1,9 @@
 {
-  "name": "Telcomm Kosovo",
-  "zh": "Telcomm 科索沃",
-  "zhHant": "Telcomm 科索沃",
+  "names": {
+    "en": "Telcomm Kosovo",
+    "zh-Hans": "Telcomm 科索沃",
+    "zh-Hant": "Telcomm 科索沃"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "科索沃的宽带",

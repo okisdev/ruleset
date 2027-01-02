@@ -1,7 +1,9 @@
 {
-  "name": "Yunnan Baiyao",
-  "zh": "云南白药",
-  "zhHant": "雲南白藥",
+  "names": {
+    "en": "Yunnan Baiyao",
+    "zh-Hans": "云南白药",
+    "zh-Hant": "雲南白藥"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "药品与牙膏",

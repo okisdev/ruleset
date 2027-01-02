@@ -1,7 +1,9 @@
 {
-  "name": "Iberia Express",
-  "zh": "伊比利亚快捷航空",
-  "zhHant": "伊比利亞快捷航空",
+  "names": {
+    "en": "Iberia Express",
+    "zh-Hans": "伊比利亚快捷航空",
+    "zh-Hant": "伊比利亞快捷航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的航空公司",

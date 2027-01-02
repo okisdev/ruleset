@@ -1,7 +1,9 @@
 {
-  "name": "Glo Nigeria",
-  "zh": "Glo 尼日利亚",
-  "zhHant": "Glo 尼日利亞",
+  "names": {
+    "en": "Glo Nigeria",
+    "zh-Hans": "Glo 尼日利亚",
+    "zh-Hant": "Glo 尼日利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼日利亚的运营商",

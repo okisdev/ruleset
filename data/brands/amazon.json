@@ -1,7 +1,9 @@
 {
-  "name": "Amazon",
-  "zh": "亚马逊",
-  "zhHant": "亞馬遜",
+  "names": {
+    "en": "Amazon",
+    "zh-Hans": "亚马逊",
+    "zh-Hant": "亞馬遜"
+  },
   "owner": "amazon",
   "category": "shopping",
   "type": "online-shopping",

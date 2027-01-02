@@ -1,7 +1,7 @@
 {
-  "name": "Squarespace",
-  "zh": "Squarespace",
-  "zhHant": "Squarespace",
+  "names": {
+    "en": "Squarespace"
+  },
   "category": "productivity",
   "type": "software",
   "about": "建站",

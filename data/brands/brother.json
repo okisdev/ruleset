@@ -1,7 +1,9 @@
 {
-  "name": "Brother",
-  "zh": "兄弟",
-  "zhHant": "兄弟",
+  "names": {
+    "en": "Brother",
+    "zh-Hans": "兄弟",
+    "zh-Hant": "兄弟"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "打印机",

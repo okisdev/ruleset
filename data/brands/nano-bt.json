@@ -1,7 +1,9 @@
 {
-  "name": "NANO Bhutan",
-  "zh": "NANO 不丹",
-  "zhHant": "NANO 不丹",
+  "names": {
+    "en": "NANO Bhutan",
+    "zh-Hans": "NANO 不丹",
+    "zh-Hant": "NANO 不丹"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "不丹的宽带"

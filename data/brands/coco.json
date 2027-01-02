@@ -1,7 +1,9 @@
 {
-  "name": "CoCo",
-  "zh": "CoCo都可",
-  "zhHant": "CoCo都可",
+  "names": {
+    "en": "CoCo",
+    "zh-Hans": "CoCo都可",
+    "zh-Hant": "CoCo都可"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "台式奶茶",

@@ -1,7 +1,9 @@
 {
-  "name": "Signal Net North Macedonia",
-  "zh": "Signal Net 北马其顿",
-  "zhHant": "Signal Net 北馬其頓",
+  "names": {
+    "en": "Signal Net North Macedonia",
+    "zh-Hans": "Signal Net 北马其顿",
+    "zh-Hant": "Signal Net 北馬其頓"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "北马其顿的宽带",

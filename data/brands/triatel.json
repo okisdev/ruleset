@@ -1,7 +1,7 @@
 {
-  "name": "Triatel",
-  "zh": "Triatel",
-  "zhHant": "Triatel",
+  "names": {
+    "en": "Triatel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "拉脱维亚的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "AllSaints",
-  "zh": "AllSaints",
-  "zhHant": "AllSaints",
+  "names": {
+    "en": "AllSaints"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装",

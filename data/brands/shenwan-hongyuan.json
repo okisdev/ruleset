@@ -1,7 +1,9 @@
 {
-  "name": "Shenwan Hongyuan",
-  "zh": "申万宏源证券",
-  "zhHant": "申萬宏源證券",
+  "names": {
+    "en": "Shenwan Hongyuan",
+    "zh-Hans": "申万宏源证券",
+    "zh-Hant": "申萬宏源證券"
+  },
   "category": "finance",
   "type": "broker",
   "about": "券商",

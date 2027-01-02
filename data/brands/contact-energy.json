@@ -1,7 +1,7 @@
 {
-  "name": "Contact Energy",
-  "zh": "Contact Energy",
-  "zhHant": "Contact Energy",
+  "names": {
+    "en": "Contact Energy"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "新西兰的能源公司，兼营手机和宽带",

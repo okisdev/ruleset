@@ -1,7 +1,7 @@
 {
-  "name": "Mongolsat",
-  "zh": "Mongolsat",
-  "zhHant": "Mongolsat",
+  "names": {
+    "en": "Mongolsat"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "蒙古的卫星通信",

@@ -1,7 +1,9 @@
 {
-  "name": "Tigo Paraguay",
-  "zh": "Tigo 巴拉圭",
-  "zhHant": "Tigo 巴拉圭",
+  "names": {
+    "en": "Tigo Paraguay",
+    "zh-Hans": "Tigo 巴拉圭",
+    "zh-Hant": "Tigo 巴拉圭"
+  },
   "owner": "millicom",
   "category": "lifestyle",
   "type": "telecom",

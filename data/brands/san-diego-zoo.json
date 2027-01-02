@@ -1,7 +1,9 @@
 {
-  "name": "San Diego Zoo",
-  "zh": "圣地亚哥动物园",
-  "zhHant": "聖地亞哥動物園",
+  "names": {
+    "en": "San Diego Zoo",
+    "zh-Hans": "圣地亚哥动物园",
+    "zh-Hant": "聖地亞哥動物園"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "加州的动物园",

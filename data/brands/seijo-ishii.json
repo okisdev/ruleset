@@ -1,7 +1,9 @@
 {
-  "name": "Seijo Ishii",
-  "zh": "成城石井",
-  "zhHant": "成城石井",
+  "names": {
+    "en": "Seijo Ishii",
+    "zh-Hans": "成城石井",
+    "zh-Hant": "成城石井"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "日本的精品超市",

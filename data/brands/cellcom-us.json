@@ -1,7 +1,9 @@
 {
-  "name": "Cellcom US",
-  "zh": "Cellcom 美国",
-  "zhHant": "Cellcom 美國",
+  "names": {
+    "en": "Cellcom US",
+    "zh-Hans": "Cellcom 美国",
+    "zh-Hant": "Cellcom 美國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

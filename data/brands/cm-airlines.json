@@ -1,7 +1,7 @@
 {
-  "name": "CM Airlines",
-  "zh": "CM Airlines",
-  "zhHant": "CM Airlines",
+  "names": {
+    "en": "CM Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "洪都拉斯的航空公司",

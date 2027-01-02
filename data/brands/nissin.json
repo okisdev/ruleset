@@ -1,7 +1,9 @@
 {
-  "name": "Nissin",
-  "zh": "日清食品",
-  "zhHant": "日清食品",
+  "names": {
+    "en": "Nissin",
+    "zh-Hans": "日清食品",
+    "zh-Hant": "日清食品"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "方便面",

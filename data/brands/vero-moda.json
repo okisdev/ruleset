@@ -1,7 +1,7 @@
 {
-  "name": "Vero Moda",
-  "zh": "Vero Moda",
-  "zhHant": "Vero Moda",
+  "names": {
+    "en": "Vero Moda"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "女装",

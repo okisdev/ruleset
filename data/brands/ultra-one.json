@@ -1,7 +1,7 @@
 {
-  "name": "Ultra One",
-  "zh": "Ultra One",
-  "zhHant": "Ultra One",
+  "names": {
+    "en": "Ultra One"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塞拉利昂的宽带",

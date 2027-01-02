@@ -1,7 +1,7 @@
 {
-  "name": "SATENA",
-  "zh": "SATENA",
-  "zhHant": "SATENA",
+  "names": {
+    "en": "SATENA"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "哥伦比亚的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Arome Bakery",
-  "zh": "东海堂",
-  "zhHant": "東海堂",
+  "names": {
+    "en": "Arome Bakery",
+    "zh-Hans": "东海堂",
+    "zh-Hant": "東海堂"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "香港的面包",

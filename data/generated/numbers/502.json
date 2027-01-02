@@ -1,9 +1,9 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Tigo"},
-    {"name":"Telgua"},
-    {"name":"Movistar"}
+    {"names":{"en":"Tigo"}},
+    {"names":{"en":"Telgua"}},
+    {"names":{"en":"Movistar"}}
   ],
   "prefixes": {
     "50230": [null,0],

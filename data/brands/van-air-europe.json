@@ -1,7 +1,7 @@
 {
-  "name": "Van Air Europe",
-  "zh": "Van Air Europe",
-  "zhHant": "Van Air Europe",
+  "names": {
+    "en": "Van Air Europe"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "捷克的航空公司"

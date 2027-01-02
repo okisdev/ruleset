@@ -1,7 +1,9 @@
 {
-  "name": "Ten Fu",
-  "zh": "天福茗茶",
-  "zhHant": "天福茗茶",
+  "names": {
+    "en": "Ten Fu",
+    "zh-Hans": "天福茗茶",
+    "zh-Hant": "天福茗茶"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "茶叶",

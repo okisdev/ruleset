@@ -160,10 +160,10 @@ export function liveReader(
           const found = (await institutionsAt(bic.place)).filter(
             ({ bic: code }) => code.startsWith(bic.code) && !listed.has(code),
           );
-          return found.slice(0, INSTITUTIONS).map(({ bic: code, name, local }, index): Hit => ({
+          return found.slice(0, INSTITUTIONS).map(({ bic: code, names, local }, index): Hit => ({
             key: `bic ${code}`,
             to: { bic: code },
-            subject: { bic: code, name, local, place: bic.place },
+            subject: { bic: code, names, local, place: bic.place },
             fit: code === bic.code ? WHOLE : START,
             weight: -index,
             evidence: marked(code, 0, bic.code.length),

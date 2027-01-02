@@ -1,15 +1,15 @@
 {
-  "ACBYKG22": {"name":"Limited Liability Company \"AVAE Capital\"","local":"Общество с ограниченной ответственностью \"АВАЕ Кэпитал\"","lei":"254900VZYI77F49H3S18"},
-  "ACJSKG22": {"name":"Closed Joint-Stock Company \"Asman Bank\"","local":"\"Асман Банкы\" жабык акционердик коому","lei":"2549000KIQ4DPHTBE746"},
-  "AIYLKG22": {"name":"OJSC \"Aiyl Bank\"","local":"АБанк Ачык акционердик коому","lei":"529900QSMGGZKS41CI95"},
-  "ASCJKG22": {"name":"CJSC Bank of Asia","lei":"529900E6GLTP8Y5KQI59"},
-  "BAKAKG22": {"name":"BAKAI BANK OJSC","local":"\"БАКАЙ БАНК\" ачык акционердик коому","lei":"529900ZSXJ2YEXA3QS56"},
-  "DEMIKG22": {"name":"\"Demir Kyrgyz International Bank\" Closed joint-stock company","local":"\"Демир Кыргыз Эл Аралык Банкы\" жабык акционердик коому","lei":"529900TFQBRPQR2M5C71"},
-  "ENEJKG22": {"name":"\"Optima Bank\" OJSC","local":"Открытое акционерное общество \"Оптима Банк\"","lei":"529900XIC696LPI1WA67"},
-  "FBANKG22": {"name":"CJSC \"Finca Bank\"","local":"\"ФИНКА Банкы\" жабык акционердик коом","lei":"529900JHENZKBB6G6W98"},
-  "KICBKG22": {"name":"CJSC Kyrgyz Investment and Credit Bank","lei":"529900O177OLJOX8DO62"},
-  "KSBCKG22": {"name":"\" KSB Commercial Bank \" Closed Joint-Stock company","local":"\"КСБ Коммерциялык Банк\" Жабык акционердик коому","lei":"253400UB8VXT708U1C76"},
-  "KYRSKG22": {"name":"OJSC \"Mbank\"","local":"ОАО \"Мбанк\"","lei":"529900NODN3Z8J8BO346"},
-  "NBKIKG22": {"name":"National Bank of the Kyrgyz Republic","local":"Кыргыз Республикасынын Улуттук Банкы Кыргыз Республикасынын Борбордук банкы","lei":"253400QJNKYYP2C7PA85"},
-  "SESVKG22": {"name":"OJSC \"Eldik Bank\"","local":"\"Элдик Банк\" ачык акционердик коому","lei":"529900MRXI5QEMS86V46"}
+  "ACBYKG22": {"names":{"en":"Limited Liability Company \"AVAE Capital\"","ky":"Общество с ограниченной ответственностью \"АВАЕ Кэпитал\""},"lei":"254900VZYI77F49H3S18"},
+  "ACJSKG22": {"names":{"en":"Closed Joint-Stock Company \"Asman Bank\"","ky":"\"Асман Банкы\" жабык акционердик коому"},"lei":"2549000KIQ4DPHTBE746"},
+  "AIYLKG22": {"names":{"en":"OJSC \"Aiyl Bank\"","ky":"АБанк Ачык акционердик коому"},"lei":"529900QSMGGZKS41CI95"},
+  "ASCJKG22": {"names":{"en":"CJSC Bank of Asia"},"lei":"529900E6GLTP8Y5KQI59"},
+  "BAKAKG22": {"names":{"en":"BAKAI BANK OJSC","ky":"\"БАКАЙ БАНК\" ачык акционердик коому"},"lei":"529900ZSXJ2YEXA3QS56"},
+  "DEMIKG22": {"names":{"en":"\"Demir Kyrgyz International Bank\" Closed joint-stock company","ky":"\"Демир Кыргыз Эл Аралык Банкы\" жабык акционердик коому"},"lei":"529900TFQBRPQR2M5C71"},
+  "ENEJKG22": {"names":{"en":"\"Optima Bank\" OJSC","ky":"Открытое акционерное общество \"Оптима Банк\""},"lei":"529900XIC696LPI1WA67"},
+  "FBANKG22": {"names":{"en":"CJSC \"Finca Bank\"","ky":"\"ФИНКА Банкы\" жабык акционердик коом"},"lei":"529900JHENZKBB6G6W98"},
+  "KICBKG22": {"names":{"en":"CJSC Kyrgyz Investment and Credit Bank"},"lei":"529900O177OLJOX8DO62"},
+  "KSBCKG22": {"names":{"en":"\" KSB Commercial Bank \" Closed Joint-Stock company","ky":"\"КСБ Коммерциялык Банк\" Жабык акционердик коому"},"lei":"253400UB8VXT708U1C76"},
+  "KYRSKG22": {"names":{"en":"OJSC \"Mbank\"","ky":"ОАО \"Мбанк\""},"lei":"529900NODN3Z8J8BO346"},
+  "NBKIKG22": {"names":{"en":"National Bank of the Kyrgyz Republic","ky":"Кыргыз Республикасынын Улуттук Банкы Кыргыз Республикасынын Борбордук банкы"},"lei":"253400QJNKYYP2C7PA85"},
+  "SESVKG22": {"names":{"en":"OJSC \"Eldik Bank\"","ky":"\"Элдик Банк\" ачык акционердик коому"},"lei":"529900MRXI5QEMS86V46"}
 }

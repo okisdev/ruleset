@@ -1,7 +1,7 @@
 {
-  "name": "Kinetic",
-  "zh": "Kinetic",
-  "zhHant": "Kinetic",
+  "names": {
+    "en": "Kinetic"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

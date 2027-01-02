@@ -1,7 +1,7 @@
 {
-  "name": "Full Data Comunicaciones",
-  "zh": "Full Data Comunicaciones",
-  "zhHant": "Full Data Comunicaciones",
+  "names": {
+    "en": "Full Data Comunicaciones"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "委内瑞拉的宽带",

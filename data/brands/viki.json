@@ -1,7 +1,7 @@
 {
-  "name": "Viki",
-  "zh": "Viki",
-  "zhHant": "Viki",
+  "names": {
+    "en": "Viki"
+  },
   "owner": "rakuten",
   "category": "video",
   "type": "streaming",

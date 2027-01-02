@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { Converter } from 'opencc-js';
 import { kilometers } from '../../distance.ts';
 import type { Names, Station } from '../../formats.ts';
+import { calledIn, type Columns, localTo, simplified } from '../../spelling.ts';
 import { serviceDay } from '../../service-day.ts';
 import { nearestCity } from '../../stations.ts';
 import { Sections, visit } from '../geometry.ts';
@@ -17,7 +18,6 @@ import type {
   Spot,
   SpotKind,
   Timetable,
-  Titles,
   Track,
   TrackCell,
 } from '../model.ts';
@@ -41,7 +41,7 @@ interface Feed {
 }
 interface Infrastructure {
   date: string;
-  lines: (Names & { id: string; kind: string; ref?: string; stops: string[]; distance: number })[];
+  lines: (Columns & { id: string; kind: string; ref?: string; stops: string[]; distance: number })[];
   cells: TrackCell[];
 }
 interface SourceTrack {
@@ -67,17 +67,17 @@ const modeOf = (kind: string): Mode =>
 const depot = /动车所|动车运用所|车辆段|机务段|动车段/;
 
 /** The letter in front of a train number. */
-const kinds: Record<string, Titles> = {
-  G: { name: 'High speed', zh: '高铁', zhHant: '高鐵' },
-  D: { name: 'Electric multiple unit', zh: '动车', zhHant: '動車' },
-  C: { name: 'Intercity', zh: '城际', zhHant: '城際' },
-  Z: { name: 'Nonstop express', zh: '直达特快', zhHant: '直達特快' },
-  T: { name: 'Express', zh: '特快', zhHant: '特快' },
-  K: { name: 'Fast', zh: '快速', zhHant: '快速' },
-  Y: { name: 'Tourist', zh: '旅游', zhHant: '旅遊' },
-  S: { name: 'Suburban', zh: '市郊', zhHant: '市郊' },
-  L: { name: 'Extra', zh: '临客', zhHant: '臨客' },
-  N: { name: 'Ordinary', zh: '普通', zhHant: '普通' },
+const kinds: Record<string, Names> = {
+  G: { en: 'High speed', 'zh-Hans': '高铁', 'zh-Hant': '高鐵' },
+  D: { en: 'Electric multiple unit', 'zh-Hans': '动车', 'zh-Hant': '動車' },
+  C: { en: 'Intercity', 'zh-Hans': '城际', 'zh-Hant': '城際' },
+  Z: { en: 'Nonstop express', 'zh-Hans': '直达特快', 'zh-Hant': '直達特快' },
+  T: { en: 'Express', 'zh-Hans': '特快', 'zh-Hant': '特快' },
+  K: { en: 'Fast', 'zh-Hans': '快速', 'zh-Hant': '快速' },
+  Y: { en: 'Tourist', 'zh-Hans': '旅游', 'zh-Hant': '旅遊' },
+  S: { en: 'Suburban', 'zh-Hans': '市郊', 'zh-Hant': '市郊' },
+  L: { en: 'Extra', 'zh-Hans': '临客', 'zh-Hant': '臨客' },
+  N: { en: 'Ordinary', 'zh-Hans': '普通', 'zh-Hant': '普通' },
 };
 const kindOf = (number: string) => (number[0] in kinds ? number[0] : 'N');
 
@@ -122,20 +122,26 @@ export function cr(id: string, folder: string, { stations, cities }: AdapterCont
     const listed = own.get(key);
     const apart = (other: Point) => stop.position && kilometers(other, stop.position) > 1;
     const former = [...new Set(entries.map(({ name }) => name))].filter((name) => name !== stop.name);
-    if (listed && listed.zh.replace(/站$/, '') !== stop.name && !former.includes(listed.zh.replace(/站$/, '')))
-      throw new Error(`${id}: ${key} is ${listed.zh} in the directory and ${stop.name} in the timetable`);
+    const known = listed?.names['zh-Hans'];
+    if (known && known.replace(/站$/, '') !== stop.name && !former.includes(known.replace(/站$/, '')))
+      throw new Error(`${id}: ${key} is ${known} in the directory and ${stop.name} in the timetable`);
     if (entries.some((entry) => entry.position && apart(entry.position)))
       throw new Error(`${id}: ${key} is in two places`);
     const position = listed && apart(listed.position) ? undefined : (listed?.position ?? stop.position);
     const city = listed?.city ?? (position && nearestCity(inside, position));
-    const zh = listed?.zh ?? `${stop.name}站`;
+    const zh = known ?? `${stop.name}站`;
+    const english = listed?.names.en ?? `${stop.pinyin} Railway Station`;
     proposals.set(key, `=${listed?.id ?? `cn-${key.toLowerCase()}`}`);
     return {
       id: key,
       kind: 'station',
-      name: (listed?.name ?? `${stop.pinyin} Railway Station`).replace(/ railway station$/i, ' Railway Station'),
-      zh,
-      zhHant: listed?.zhHant ?? traditional(zh),
+      names: {
+        ...listed?.names,
+        en: english.replace(/ railway station$/i, ' Railway Station'),
+        'zh-Hans': zh,
+        'zh-Hant': listed?.names['zh-Hant'] ?? traditional(zh),
+      },
+      ...localTo(listed?.region ?? 'cn'),
       ...(position ? { position } : {}),
       ...(city ? { city } : {}),
       ...(former.length ? { aliases: former.map((name) => `${name}站`) } : {}),
@@ -150,15 +156,15 @@ export function cr(id: string, folder: string, { stations, cities }: AdapterCont
   const read = reader(join(folder, 'network'));
   const { lines: sources, cells, date } = read<Infrastructure>('network');
   const positions = new Map(places.map(({ id: key, position }) => [key, position]));
-  const lines = sources.map(({ id: key, kind, ref, stops: served, distance, ...names }): Line => {
+  const lines = sources.map(({ id: key, kind, ref, stops: served, distance, ...columns }): Line => {
     const known = served.flatMap((stop) => keyAt.get(stop) ?? []).filter((stop) => positions.get(stop));
     const order = visit(known.map((stop) => positions.get(stop)!));
-    proposals.set(key, names.name);
+    proposals.set(key, columns.name!);
     return {
       id: key,
       role: 'infrastructure',
       mode: modeOf(kind),
-      ...names,
+      ...calledIn('cn', { ...columns, zh: simplified(columns.zh!) }),
       operators: [],
       ...(ref ? { sign: ref } : {}),
       codes: codesOf('osm', [key]),
@@ -266,13 +272,11 @@ export function cr(id: string, folder: string, { stations, cities }: AdapterCont
           }),
         ),
     },
-    spots: read<(Names & { id: number; type: SpotKind; code: string; position: Point })[]>('locations').map(
-      ({ type, code, name, zh, zhHant, ...spot }): Spot => ({
+    spots: read<(Columns & { id: number; type: SpotKind; code: string; position: Point })[]>('locations').map(
+      ({ type, code, name, zh, zhHant, local: _, ...spot }): Spot => ({
         ...spot,
-        name: readable(name),
-        zh: readable(zh),
-        zhHant: readable(zhHant),
-        kind: type !== 'junction' && type !== 'halt' && depot.test(zh) ? 'depot' : type,
+        ...calledIn('cn', { name: readable(name!), zh: readable(zh!), zhHant: readable(zhHant!) }),
+        kind: type !== 'junction' && type !== 'halt' && depot.test(zh!) ? 'depot' : type,
         ...(code ? { code } : {}),
       }),
     ),

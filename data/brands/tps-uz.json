@@ -1,7 +1,9 @@
 {
-  "name": "TPS Uzbekistan",
-  "zh": "TPS 乌兹别克斯坦",
-  "zhHant": "TPS 烏茲別克",
+  "names": {
+    "en": "TPS Uzbekistan",
+    "zh-Hans": "TPS 乌兹别克斯坦",
+    "zh-Hant": "TPS 烏茲別克"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌兹别克斯坦的宽带",

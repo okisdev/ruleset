@@ -1,7 +1,7 @@
 {
-  "name": "Courts",
-  "zh": "Courts",
-  "zhHant": "Courts",
+  "names": {
+    "en": "Courts"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "新加坡的家电家具",

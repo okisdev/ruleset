@@ -1,7 +1,7 @@
 {
-  "name": "Omaha Steaks",
-  "zh": "Omaha Steaks",
-  "zhHant": "Omaha Steaks",
+  "names": {
+    "en": "Omaha Steaks"
+  },
   "category": "shopping",
   "type": "food-beverage",
   "about": "牛排",

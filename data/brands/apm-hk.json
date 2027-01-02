@@ -1,7 +1,7 @@
 {
-  "name": "apm",
-  "zh": "apm",
-  "zhHant": "apm",
+  "names": {
+    "en": "apm"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的商场",

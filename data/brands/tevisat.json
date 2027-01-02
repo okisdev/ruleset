@@ -1,7 +1,7 @@
 {
-  "name": "Tevisat",
-  "zh": "Tevisat",
-  "zhHant": "Tevisat",
+  "names": {
+    "en": "Tevisat"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

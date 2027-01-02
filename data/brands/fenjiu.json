@@ -1,7 +1,9 @@
 {
-  "name": "Fenjiu",
-  "zh": "汾酒",
-  "zhHant": "汾酒",
+  "names": {
+    "en": "Fenjiu",
+    "zh-Hans": "汾酒",
+    "zh-Hant": "汾酒"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "白酒",

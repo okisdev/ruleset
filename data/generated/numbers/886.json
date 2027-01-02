@@ -1,25 +1,25 @@
 {
   "places": [
-    {"name":"Taipei","zh":"台北","zhHant":"臺北"},
-    {"name":"Taoyuan/Hsinchu/Yilan/Hualien","zh":"桃园、新竹、花莲、宜兰","zhHant":"桃園、新竹、花蓮、宜蘭"},
-    {"name":"Miaoli","zh":"苗栗","zhHant":"苗栗"},
-    {"name":"Taichung/Changhua","zh":"台中、彰化","zhHant":"台中、彰化"},
-    {"name":"Taichung/Changhua","zh":"台中、彰化","zhHant":"臺中、彰化"},
-    {"name":"Nantou","zh":"南投","zhHant":"南投"},
-    {"name":"Chiayi/Yunlin","zh":"嘉义、云林","zhHant":"嘉義、雲林"},
-    {"name":"Tainan/Penghu","zh":"台南、澎湖","zhHant":"臺南、澎湖"},
-    {"name":"Kaohsiung","zh":"高雄","zhHant":"高雄"},
-    {"name":"Pingtung","zh":"屏东","zhHant":"屏東"},
-    {"name":"Kinmen","zh":"金门","zhHant":"金門"},
-    {"name":"Wuqiu","zh":"乌丘","zhHant":"烏坵"},
-    {"name":"Matsu","zh":"马祖","zhHant":"馬祖"},
-    {"name":"Taitung","zh":"台东","zhHant":"臺東"}
+    {"names":{"en":"Taipei","zh-Hans":"台北","zh-Hant":"臺北"}},
+    {"names":{"en":"Taoyuan/Hsinchu/Yilan/Hualien","zh-Hans":"桃园、新竹、花莲、宜兰","zh-Hant":"桃園、新竹、花蓮、宜蘭"}},
+    {"names":{"en":"Miaoli","zh-Hans":"苗栗","zh-Hant":"苗栗"}},
+    {"names":{"en":"Taichung/Changhua","zh-Hans":"台中、彰化","zh-Hant":"台中、彰化"}},
+    {"names":{"en":"Taichung/Changhua","zh-Hans":"台中、彰化","zh-Hant":"臺中、彰化"}},
+    {"names":{"en":"Nantou","zh-Hans":"南投","zh-Hant":"南投"}},
+    {"names":{"en":"Chiayi/Yunlin","zh-Hans":"嘉义、云林","zh-Hant":"嘉義、雲林"}},
+    {"names":{"en":"Tainan/Penghu","zh-Hans":"台南、澎湖","zh-Hant":"臺南、澎湖"}},
+    {"names":{"en":"Kaohsiung","zh-Hans":"高雄","zh-Hant":"高雄"}},
+    {"names":{"en":"Pingtung","zh-Hans":"屏东","zh-Hant":"屏東"}},
+    {"names":{"en":"Kinmen","zh-Hans":"金门","zh-Hant":"金門"}},
+    {"names":{"en":"Wuqiu","zh-Hans":"乌丘","zh-Hant":"烏坵"}},
+    {"names":{"en":"Matsu","zh-Hans":"马祖","zh-Hant":"馬祖"}},
+    {"names":{"en":"Taitung","zh-Hans":"台东","zh-Hant":"臺東"}}
   ],
   "carriers": [
-    {"name":"Chunghwa Telecom"},
-    {"name":"FarEasTone"},
-    {"name":"Taiwan Mobile"},
-    {"name":"T Star"}
+    {"names":{"en":"Chunghwa Telecom"}},
+    {"names":{"en":"FarEasTone"}},
+    {"names":{"en":"Taiwan Mobile"}},
+    {"names":{"en":"T Star"}}
   ],
   "prefixes": {
     "8862": [0,null],

@@ -1,7 +1,7 @@
 {
-  "name": "Eagle Air",
-  "zh": "Eagle Air",
-  "zhHant": "Eagle Air",
+  "names": {
+    "en": "Eagle Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌干达的航空公司",

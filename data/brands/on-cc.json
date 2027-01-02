@@ -1,7 +1,9 @@
 {
-  "name": "Oriental Daily",
-  "zh": "东方日报",
-  "zhHant": "東方日報",
+  "names": {
+    "en": "Oriental Daily",
+    "zh-Hans": "东方日报",
+    "zh-Hant": "東方日報"
+  },
   "category": "news",
   "type": "news",
   "about": "香港的报纸",

@@ -1,6 +1,7 @@
 import { request } from '@okisdev/foundation';
 import { holds } from 'atlas-pipeline/distance';
 import type { PageCity } from 'atlas-pipeline/formats';
+import { titleOf } from 'atlas-pipeline/languages';
 import type { ExpressionSpecification, LayerSpecification } from 'maplibre-gl';
 import { areaRegions, type Area, type AreaFile, type AreaFeature } from '../areas.ts';
 import type { Palette } from './style.ts';
@@ -24,7 +25,8 @@ export async function readAreas(region: string): Promise<AreaFile> {
         (p.level === 'region' || p.level === 'district') &&
         typeof p.id === 'string' &&
         p.id.startsWith(region + '-') &&
-        [p.name, p.zh, p.zhHant].every((name) => typeof name === 'string' && name.length > 0) &&
+        typeof p.names?.en === 'string' &&
+        p.names.en.length > 0 &&
         p.frame?.length === 4 &&
         p.frame.every(Number.isFinite) &&
         p.center?.length === 2 &&
@@ -63,15 +65,15 @@ export function areasAt(areas: AreaFile, city?: string) {
     .filter((area) => area.level === level && (!city || area.city === city));
 }
 
-export function areasForMap(areas?: AreaFile): GeoJSON.FeatureCollection {
+export function areasForMap(areas: AreaFile | undefined, { tag }: Pick<Words, 'tag'>): GeoJSON.FeatureCollection {
   const features: GeoJSON.Feature[] = [];
   for (const { geometry, properties } of areas?.features ?? []) {
-    const { id, level, center, name, zh, zhHant } = properties;
+    const { id, level, center } = properties;
     features.push({ type: 'Feature', geometry, properties: { id, level } });
     features.push({
       type: 'Feature',
       geometry: { type: 'Point', coordinates: center },
-      properties: { id, level, name, zh, zhHant },
+      properties: { id, level, title: titleOf(properties, tag) },
     });
   }
   return { type: 'FeatureCollection', features };
@@ -116,7 +118,7 @@ export const areaLayers = (palette: Palette, words: Words): LayerSpecification[]
         maxzoom: district ? 14 : 8.5,
         filter: ['all', here, ['==', ['geometry-type'], 'Point']],
         layout: {
-          'text-field': ['get', words.field],
+          'text-field': ['get', 'title'],
           'text-font': words.stack,
           'text-size': district ? 12 : 13,
           'text-padding': 12,

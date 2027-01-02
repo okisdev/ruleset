@@ -1,7 +1,9 @@
 {
-  "name": "Niconico",
-  "zh": "N 站",
-  "zhHant": "N 站",
+  "names": {
+    "en": "Niconico",
+    "zh-Hans": "N 站",
+    "zh-Hant": "N 站"
+  },
   "category": "video",
   "type": "streaming",
   "about": "日本的弹幕视频",

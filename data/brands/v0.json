@@ -1,7 +1,7 @@
 {
-  "name": "v0",
-  "zh": "v0",
-  "zhHant": "v0",
+  "names": {
+    "en": "v0"
+  },
   "owner": "vercel",
   "category": "ai",
   "type": "software",

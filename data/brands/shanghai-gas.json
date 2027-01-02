@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Gas",
-  "zh": "上海燃气",
-  "zhHant": "上海燃氣",
+  "names": {
+    "en": "Shanghai Gas",
+    "zh-Hans": "上海燃气",
+    "zh-Hant": "上海燃氣"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "上海的燃气",

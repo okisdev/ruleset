@@ -1,7 +1,7 @@
 {
-  "name": "Can Do",
-  "zh": "Can Do",
-  "zhHant": "Can Do",
+  "names": {
+    "en": "Can Do"
+  },
   "category": "shopping",
   "type": "household",
   "about": "日本的百元店",

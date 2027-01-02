@@ -1,7 +1,9 @@
 {
-  "name": "Bouygues Telecom",
-  "zh": "布依格电信",
-  "zhHant": "布依格電信",
+  "names": {
+    "en": "Bouygues Telecom",
+    "zh-Hans": "布依格电信",
+    "zh-Hant": "布依格電信"
+  },
   "owner": "bouygues",
   "category": "lifestyle",
   "type": "telecom",

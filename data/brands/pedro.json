@@ -1,7 +1,9 @@
 {
-  "name": "Pedro",
-  "zh": "佩德罗",
-  "zhHant": "佩德羅",
+  "names": {
+    "en": "Pedro",
+    "zh-Hans": "佩德罗",
+    "zh-Hant": "佩德羅"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "鞋包",

@@ -1,7 +1,9 @@
 {
-  "name": "Rinkai Line",
-  "zh": "临海线",
-  "zhHant": "臨海線",
+  "names": {
+    "en": "Rinkai Line",
+    "zh-Hans": "临海线",
+    "zh-Hant": "臨海線"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

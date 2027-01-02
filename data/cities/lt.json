@@ -1,8 +1,8 @@
 {
-  "kaunas": {"name":"Kaunas","zh":"考纳斯","zhHant":"考納斯","subdivision":"KU","position":[23.88,54.9504],"timezone":"Europe/Vilnius","population":370000,"wikidata":"Q4115712"},
-  "klaipeda": {"name":"Klaipėda","zh":"克莱佩达","zhHant":"克萊佩達","subdivision":"KL","position":[21.1199,55.7204],"timezone":"Europe/Vilnius","population":190000,"wikidata":"Q776965"},
-  "palanga": {"name":"Palanga","zh":"帕兰加","zhHant":"帕蘭加","subdivision":"KL","position":[21.0667,55.9167],"timezone":"Europe/Vilnius","wikidata":"Q2047414"},
-  "panevezys": {"name":"Panevežys","zh":"帕内韦日斯","zhHant":"帕內韋日斯","subdivision":"PN","position":[24.37,55.74],"timezone":"Europe/Vilnius","population":130000,"wikidata":"Q1719466"},
-  "siauliai": {"name":"Šiauliai","zh":"希奥利艾","zhHant":"希奧利艾","subdivision":"SA","position":[23.325,55.9386],"timezone":"Europe/Vilnius","population":130000,"wikidata":"Q134712"},
-  "vilnius": {"name":"Vilnius","zh":"维尔纽斯","zhHant":"維爾紐斯","subdivision":"VL","position":[25.3166,54.6834],"timezone":"Europe/Vilnius","population":540000,"wikidata":"Q216"}
+  "kaunas": {"names":{"en":"Kaunas","zh-Hans":"考纳斯","zh-Hant":"考納斯"},"subdivision":"KU","position":[23.88,54.9504],"timezone":"Europe/Vilnius","population":370000,"wikidata":"Q4115712"},
+  "klaipeda": {"names":{"en":"Klaipėda","zh-Hans":"克莱佩达","zh-Hant":"克萊佩達"},"subdivision":"KL","position":[21.1199,55.7204],"timezone":"Europe/Vilnius","population":190000,"wikidata":"Q776965"},
+  "palanga": {"names":{"en":"Palanga","zh-Hans":"帕兰加","zh-Hant":"帕蘭加"},"subdivision":"KL","position":[21.0667,55.9167],"timezone":"Europe/Vilnius","wikidata":"Q2047414"},
+  "panevezys": {"names":{"en":"Panevežys","zh-Hans":"帕内韦日斯","zh-Hant":"帕內韋日斯"},"subdivision":"PN","position":[24.37,55.74],"timezone":"Europe/Vilnius","population":130000,"wikidata":"Q1719466"},
+  "siauliai": {"names":{"en":"Šiauliai","zh-Hans":"希奥利艾","zh-Hant":"希奧利艾"},"subdivision":"SA","position":[23.325,55.9386],"timezone":"Europe/Vilnius","population":130000,"wikidata":"Q134712"},
+  "vilnius": {"names":{"en":"Vilnius","zh-Hans":"维尔纽斯","zh-Hant":"維爾紐斯"},"subdivision":"VL","position":[25.3166,54.6834],"timezone":"Europe/Vilnius","population":540000,"wikidata":"Q216"}
 }

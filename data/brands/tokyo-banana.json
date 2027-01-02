@@ -1,7 +1,9 @@
 {
-  "name": "Tokyo Banana",
-  "zh": "东京香蕉",
-  "zhHant": "東京香蕉",
+  "names": {
+    "en": "Tokyo Banana",
+    "zh-Hans": "东京香蕉",
+    "zh-Hant": "東京香蕉"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "日本的伴手礼",

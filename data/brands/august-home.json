@@ -1,7 +1,7 @@
 {
-  "name": "August Home",
-  "zh": "August Home",
-  "zhHant": "August Home",
+  "names": {
+    "en": "August Home"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "智能门锁",

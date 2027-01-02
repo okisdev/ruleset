@@ -1,7 +1,9 @@
 {
-  "name": "FiberSpeed Syria",
-  "zh": "FiberSpeed 叙利亚",
-  "zhHant": "FiberSpeed 敘利亞",
+  "names": {
+    "en": "FiberSpeed Syria",
+    "zh-Hans": "FiberSpeed 叙利亚",
+    "zh-Hant": "FiberSpeed 敘利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "叙利亚的宽带",

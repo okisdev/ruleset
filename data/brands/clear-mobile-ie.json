@@ -1,7 +1,7 @@
 {
-  "name": "Clear Mobile",
-  "zh": "Clear Mobile",
-  "zhHant": "Clear Mobile",
+  "names": {
+    "en": "Clear Mobile"
+  },
   "owner": "vodafone-group",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,6 +1,6 @@
 {
-  "capitol-hill": {"name":"Capitol Hill","zh":"卡皮托尔希尔","zhHant":"卡皮托爾希爾","position":[145.7506,15.2113],"timezone":"Pacific/Saipan","population":2500,"wikidata":"Q3273113"},
-  "rota": {"name":"Rota","zh":"罗塔","zhHant":"羅塔","position":[145.2,14.15],"timezone":"Pacific/Saipan","wikidata":"Q949090"},
-  "saipan": {"name":"Saipan","zh":"塞班","zhHant":"塞班","position":[145.7545,15.2123],"timezone":"Pacific/Saipan","wikidata":"Q49755159"},
-  "tinian": {"name":"Tinian","zh":"天宁岛","zhHant":"天寧島","position":[145.6333,15],"timezone":"Pacific/Saipan","wikidata":"Q325652"}
+  "capitol-hill": {"names":{"en":"Capitol Hill","zh-Hans":"卡皮托尔希尔","zh-Hant":"卡皮托爾希爾"},"position":[145.7506,15.2113],"timezone":"Pacific/Saipan","population":2500,"wikidata":"Q3273113"},
+  "rota": {"names":{"en":"Rota","zh-Hans":"罗塔","zh-Hant":"羅塔"},"position":[145.2,14.15],"timezone":"Pacific/Saipan","wikidata":"Q949090"},
+  "saipan": {"names":{"en":"Saipan","zh-Hans":"塞班","zh-Hant":"塞班"},"position":[145.7545,15.2123],"timezone":"Pacific/Saipan","wikidata":"Q49755159"},
+  "tinian": {"names":{"en":"Tinian","zh-Hans":"天宁岛","zh-Hant":"天寧島"},"position":[145.6333,15],"timezone":"Pacific/Saipan","wikidata":"Q325652"}
 }

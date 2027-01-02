@@ -1,7 +1,7 @@
 {
-  "name": "Kogan Internet",
-  "zh": "Kogan Internet",
-  "zhHant": "Kogan Internet",
+  "names": {
+    "en": "Kogan Internet"
+  },
   "owner": "kogan",
   "category": "lifestyle",
   "type": "telecom",

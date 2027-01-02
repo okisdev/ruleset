@@ -1,7 +1,7 @@
 {
-  "name": "LAOSAT",
-  "zh": "LAOSAT",
-  "zhHant": "LAOSAT",
+  "names": {
+    "en": "LAOSAT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "老挝的卫星通信",

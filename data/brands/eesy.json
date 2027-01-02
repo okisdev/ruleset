@@ -1,7 +1,7 @@
 {
-  "name": "eesy",
-  "zh": "eesy",
-  "zhHant": "eesy",
+  "names": {
+    "en": "eesy"
+  },
   "owner": "tdc-group",
   "category": "lifestyle",
   "type": "telecom",

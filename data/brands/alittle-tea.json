@@ -1,7 +1,9 @@
 {
-  "name": "Alittle Tea",
-  "zh": "1点点",
-  "zhHant": "1點點",
+  "names": {
+    "en": "Alittle Tea",
+    "zh-Hans": "1点点",
+    "zh-Hant": "1點點"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "台式奶茶",

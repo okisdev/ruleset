@@ -1,7 +1,9 @@
 {
-  "name": "Tastien",
-  "zh": "塔斯汀",
-  "zhHant": "塔斯汀",
+  "names": {
+    "en": "Tastien",
+    "zh-Hans": "塔斯汀",
+    "zh-Hant": "塔斯汀"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "中式汉堡",

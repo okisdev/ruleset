@@ -1,7 +1,7 @@
 {
-  "name": "FlyAden",
-  "zh": "FlyAden",
-  "zhHant": "FlyAden",
+  "names": {
+    "en": "FlyAden"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "也门的航空公司"

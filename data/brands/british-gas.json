@@ -1,7 +1,9 @@
 {
-  "name": "British Gas",
-  "zh": "英国燃气",
-  "zhHant": "英國燃氣",
+  "names": {
+    "en": "British Gas",
+    "zh-Hans": "英国燃气",
+    "zh-Hant": "英國燃氣"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "英国的能源",

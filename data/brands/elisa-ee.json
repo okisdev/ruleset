@@ -1,7 +1,9 @@
 {
-  "name": "Elisa Estonia",
-  "zh": "Elisa 爱沙尼亚",
-  "zhHant": "Elisa 愛沙尼亞",
+  "names": {
+    "en": "Elisa Estonia",
+    "zh-Hans": "Elisa 爱沙尼亚",
+    "zh-Hant": "Elisa 愛沙尼亞"
+  },
   "owner": "elisa",
   "category": "lifestyle",
   "type": "telecom",

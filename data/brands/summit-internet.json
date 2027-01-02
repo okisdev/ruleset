@@ -1,7 +1,7 @@
 {
-  "name": "Summit Internet",
-  "zh": "Summit Internet",
-  "zhHant": "Summit Internet",
+  "names": {
+    "en": "Summit Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

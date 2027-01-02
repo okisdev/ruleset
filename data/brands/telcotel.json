@@ -1,7 +1,7 @@
 {
-  "name": "Telcotel",
-  "zh": "Telcotel",
-  "zhHant": "Telcotel",
+  "names": {
+    "en": "Telcotel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "秘鲁的宽带",

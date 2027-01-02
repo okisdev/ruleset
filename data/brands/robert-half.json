@@ -1,7 +1,9 @@
 {
-  "name": "Robert Half",
-  "zh": "罗致恒富",
-  "zhHant": "羅致恆富",
+  "names": {
+    "en": "Robert Half",
+    "zh-Hans": "罗致恒富",
+    "zh-Hant": "羅致恆富"
+  },
   "category": "lifestyle",
   "type": "jobs",
   "about": "猎头",

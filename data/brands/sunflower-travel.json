@@ -1,7 +1,9 @@
 {
-  "name": "Sunflower Travel",
-  "zh": "新华旅游",
-  "zhHant": "新華旅遊",
+  "names": {
+    "en": "Sunflower Travel",
+    "zh-Hans": "新华旅游",
+    "zh-Hant": "新華旅遊"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "香港的旅行社",

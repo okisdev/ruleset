@@ -1,8 +1,8 @@
 {
-  "famagusta": {"name":"Famagusta","zh":"法马古斯塔","zhHant":"法馬古斯塔","position":[33.95,35.125],"timezone":"Asia/Nicosia","population":43000,"wikidata":"Q193190"},
-  "kyrenia": {"name":"Kyrenia","zh":"凯里尼亚","zhHant":"凱里尼亞","position":[33.333,35.326],"timezone":"Asia/Nicosia","population":27000,"wikidata":"Q206760"},
-  "larnaca": {"name":"Larnaca","zh":"拉纳卡","zhHant":"拉納卡","subdivision":"03","position":[33.636,34.917],"timezone":"Asia/Nicosia","population":49000,"wikidata":"Q171882"},
-  "lemosos": {"name":"Lemosos","zh":"利马索尔","zhHant":"利馬索爾","subdivision":"02","position":[33.0333,34.6754],"timezone":"Asia/Nicosia","population":150000,"wikidata":"Q185632"},
-  "nicosia": {"name":"Nicosia","zh":"尼科西亚","zhHant":"尼古西亞","subdivision":"01","position":[33.3666,35.1667],"timezone":"Asia/Nicosia","population":220000,"wikidata":"Q3856"},
-  "paphos": {"name":"Paphos","zh":"帕福斯","zhHant":"帕福士","subdivision":"05","position":[32.4225,34.7559],"timezone":"Asia/Nicosia","population":36000,"wikidata":"Q180918"}
+  "famagusta": {"names":{"en":"Famagusta","zh-Hans":"法马古斯塔","zh-Hant":"法馬古斯塔"},"position":[33.95,35.125],"timezone":"Asia/Nicosia","population":43000,"wikidata":"Q193190"},
+  "kyrenia": {"names":{"en":"Kyrenia","zh-Hans":"凯里尼亚","zh-Hant":"凱里尼亞"},"position":[33.333,35.326],"timezone":"Asia/Nicosia","population":27000,"wikidata":"Q206760"},
+  "larnaca": {"names":{"en":"Larnaca","zh-Hans":"拉纳卡","zh-Hant":"拉納卡"},"subdivision":"03","position":[33.636,34.917],"timezone":"Asia/Nicosia","population":49000,"wikidata":"Q171882"},
+  "lemosos": {"names":{"en":"Lemosos","zh-Hans":"利马索尔","zh-Hant":"利馬索爾"},"subdivision":"02","position":[33.0333,34.6754],"timezone":"Asia/Nicosia","population":150000,"wikidata":"Q185632"},
+  "nicosia": {"names":{"en":"Nicosia","zh-Hans":"尼科西亚","zh-Hant":"尼古西亞"},"subdivision":"01","position":[33.3666,35.1667],"timezone":"Asia/Nicosia","population":220000,"wikidata":"Q3856"},
+  "paphos": {"names":{"en":"Paphos","zh-Hans":"帕福斯","zh-Hant":"帕福士"},"subdivision":"05","position":[32.4225,34.7559],"timezone":"Asia/Nicosia","population":36000,"wikidata":"Q180918"}
 }

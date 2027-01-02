@@ -1,7 +1,9 @@
 {
-  "name": "Dell",
-  "zh": "戴尔",
-  "zhHant": "戴爾",
+  "names": {
+    "en": "Dell",
+    "zh-Hans": "戴尔",
+    "zh-Hant": "戴爾"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "电脑",

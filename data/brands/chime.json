@@ -1,7 +1,7 @@
 {
-  "name": "Chime",
-  "zh": "Chime",
-  "zhHant": "Chime",
+  "names": {
+    "en": "Chime"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

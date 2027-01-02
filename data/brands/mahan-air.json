@@ -1,7 +1,9 @@
 {
-  "name": "Mahan Air",
-  "zh": "马汉航空",
-  "zhHant": "馬漢航空",
+  "names": {
+    "en": "Mahan Air",
+    "zh-Hans": "马汉航空",
+    "zh-Hant": "馬漢航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "伊朗的航空公司",

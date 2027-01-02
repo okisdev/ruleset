@@ -1,7 +1,9 @@
 {
-  "name": "HOT Israel",
-  "zh": "HOT 以色列",
-  "zhHant": "HOT 以色列",
+  "names": {
+    "en": "HOT Israel",
+    "zh-Hans": "HOT 以色列",
+    "zh-Hant": "HOT 以色列"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

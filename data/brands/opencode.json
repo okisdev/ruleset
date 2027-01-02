@@ -1,7 +1,7 @@
 {
-  "name": "opencode",
-  "zh": "opencode",
-  "zhHant": "opencode",
+  "names": {
+    "en": "opencode"
+  },
   "category": "ai",
   "type": "software",
   "domains": [

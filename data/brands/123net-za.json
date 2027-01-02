@@ -1,7 +1,9 @@
 {
-  "name": "123NET South Africa",
-  "zh": "123NET 南非",
-  "zhHant": "123NET 南非",
+  "names": {
+    "en": "123NET South Africa",
+    "zh-Hans": "123NET 南非",
+    "zh-Hant": "123NET 南非"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "南非的宽带",

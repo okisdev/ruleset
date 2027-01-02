@@ -1,7 +1,9 @@
 {
-  "name": "Spectranet Nigeria",
-  "zh": "Spectranet 尼日利亚",
-  "zhHant": "Spectranet 尼日利亞",
+  "names": {
+    "en": "Spectranet Nigeria",
+    "zh-Hans": "Spectranet 尼日利亚",
+    "zh-Hant": "Spectranet 尼日利亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼日利亚的宽带",

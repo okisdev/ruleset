@@ -1,7 +1,9 @@
 {
-  "name": "MTN Sudan",
-  "zh": "MTN 苏丹",
-  "zhHant": "MTN 蘇丹",
+  "names": {
+    "en": "MTN Sudan",
+    "zh-Hans": "MTN 苏丹",
+    "zh-Hant": "MTN 蘇丹"
+  },
   "owner": "mtn-group",
   "category": "lifestyle",
   "type": "telecom",

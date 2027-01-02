@@ -1,7 +1,9 @@
 {
-  "name": "Breville",
-  "zh": "铂富",
-  "zhHant": "鉑富",
+  "names": {
+    "en": "Breville",
+    "zh-Hans": "铂富",
+    "zh-Hant": "鉑富"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "咖啡机",

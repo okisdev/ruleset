@@ -1,7 +1,9 @@
 {
-  "name": "Hawthorn Extended Stay",
-  "zh": "灏沣温德姆酒店",
-  "zhHant": "灝灃溫德姆酒店",
+  "names": {
+    "en": "Hawthorn Extended Stay",
+    "zh-Hans": "灏沣温德姆酒店",
+    "zh-Hant": "灝灃溫德姆酒店"
+  },
   "owner": "wyndham",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "MacPaw",
-  "zh": "MacPaw",
-  "zhHant": "MacPaw",
+  "names": {
+    "en": "MacPaw"
+  },
   "category": "productivity",
   "type": "software",
   "about": "Mac 软件",

@@ -1,7 +1,7 @@
 {
-  "name": "Sticker Mule",
-  "zh": "Sticker Mule",
-  "zhHant": "Sticker Mule",
+  "names": {
+    "en": "Sticker Mule"
+  },
   "category": "lifestyle",
   "type": "photography",
   "about": "贴纸印刷",

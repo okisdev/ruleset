@@ -1,7 +1,7 @@
 {
-  "name": "FSM Telecom",
-  "zh": "FSM Telecom",
-  "zhHant": "FSM Telecom",
+  "names": {
+    "en": "FSM Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "密克罗尼西亚的运营商",

@@ -1,4 +1,4 @@
 {
-  "basseterre": {"name":"Basseterre","zh":"巴斯特尔","zhHant":"巴斯特爾","subdivision":"03","position":[-62.717,17.302],"timezone":"America/St_Kitts","population":22000,"wikidata":"Q41295"},
-  "nevis": {"name":"Nevis","zh":"尼维斯岛","zhHant":"尼維斯島","subdivision":"12","position":[-62.5833,17.15],"timezone":"America/St_Kitts","wikidata":"Q207794"}
+  "basseterre": {"names":{"en":"Basseterre","zh-Hans":"巴斯特尔","zh-Hant":"巴斯特爾"},"subdivision":"03","position":[-62.717,17.302],"timezone":"America/St_Kitts","population":22000,"wikidata":"Q41295"},
+  "nevis": {"names":{"en":"Nevis","zh-Hans":"尼维斯岛","zh-Hant":"尼維斯島"},"subdivision":"12","position":[-62.5833,17.15],"timezone":"America/St_Kitts","wikidata":"Q207794"}
 }

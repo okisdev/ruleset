@@ -1,7 +1,7 @@
 {
-  "name": "TONE Mobile",
-  "zh": "TONE Mobile",
-  "zhHant": "TONE Mobile",
+  "names": {
+    "en": "TONE Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

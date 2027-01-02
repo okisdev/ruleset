@@ -1,7 +1,9 @@
 {
-  "name": "Douyin Shop",
-  "zh": "抖音电商",
-  "zhHant": "抖音電商",
+  "names": {
+    "en": "Douyin Shop",
+    "zh-Hans": "抖音电商",
+    "zh-Hant": "抖音電商"
+  },
   "owner": "bytedance",
   "category": "shopping",
   "type": "online-shopping",

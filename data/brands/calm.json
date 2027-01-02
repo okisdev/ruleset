@@ -1,7 +1,7 @@
 {
-  "name": "Calm",
-  "zh": "Calm",
-  "zhHant": "Calm",
+  "names": {
+    "en": "Calm"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "冥想",

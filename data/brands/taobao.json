@@ -1,7 +1,9 @@
 {
-  "name": "Taobao",
-  "zh": "淘宝",
-  "zhHant": "淘寶",
+  "names": {
+    "en": "Taobao",
+    "zh-Hans": "淘宝",
+    "zh-Hant": "淘寶"
+  },
   "owner": "alibaba",
   "category": "shopping",
   "type": "online-shopping",

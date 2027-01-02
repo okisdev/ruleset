@@ -1,7 +1,7 @@
 {
-  "name": "Ncell",
-  "zh": "Ncell",
-  "zhHant": "Ncell",
+  "names": {
+    "en": "Ncell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "尼泊尔的运营商",

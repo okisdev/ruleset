@@ -1,4 +1,4 @@
 {
-  "001vq2a15": {"name":"University of the South Pacific - Solomon Islands Campus","zh":"南太平洋所罗门群岛大学","zhHant":"南太平洋所羅門羣島大學","aliases":["USP","USP Solomon Islands","University of the South Pacific Solomon Islands"],"place":"Honiara","position":[159.951,-9.4351],"domains":["usp.ac.fj"],"url":"https://www.usp.ac.fj/usp-solomon-islands/","established":1968,"links":1},
-  "050dyr068": {"name":"Solomon Islands National University","aliases":["SICHE","SINU","Solomon Islands College of Higher Education"],"place":"Honiara","position":[159.9512,-9.4351],"domains":["sinu.edu.sb"],"url":"https://www.sinu.edu.sb","established":2013,"links":2}
+  "001vq2a15": {"names":{"en":"University of the South Pacific - Solomon Islands Campus","zh-Hans":"南太平洋所罗门群岛大学","zh-Hant":"南太平洋所羅門羣島大學"},"aliases":["USP","USP Solomon Islands","University of the South Pacific Solomon Islands"],"place":"Honiara","position":[159.951,-9.4351],"domains":["usp.ac.fj"],"url":"https://www.usp.ac.fj/usp-solomon-islands/","established":1968,"links":1},
+  "050dyr068": {"names":{"en":"Solomon Islands National University"},"aliases":["SICHE","SINU","Solomon Islands College of Higher Education"],"place":"Honiara","position":[159.9512,-9.4351],"domains":["sinu.edu.sb"],"url":"https://www.sinu.edu.sb","established":2013,"links":2}
 }

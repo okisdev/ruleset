@@ -1,7 +1,9 @@
 {
-  "name": "Sony",
-  "zh": "索尼",
-  "zhHant": "索尼",
+  "names": {
+    "en": "Sony",
+    "zh-Hans": "索尼",
+    "zh-Hant": "索尼"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "相机、耳机和电视",

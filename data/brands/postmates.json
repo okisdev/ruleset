@@ -1,7 +1,7 @@
 {
-  "name": "Postmates",
-  "zh": "Postmates",
-  "zhHant": "Postmates",
+  "names": {
+    "en": "Postmates"
+  },
   "owner": "uber",
   "category": "lifestyle",
   "type": "food-delivery",

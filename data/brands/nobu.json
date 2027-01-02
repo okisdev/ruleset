@@ -1,7 +1,9 @@
 {
-  "name": "Nobu",
-  "zh": "诺布",
-  "zhHant": "諾布",
+  "names": {
+    "en": "Nobu",
+    "zh-Hans": "诺布",
+    "zh-Hant": "諾布"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "日料",

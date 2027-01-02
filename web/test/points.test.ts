@@ -3,8 +3,11 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import type { Airport, PageDirectory, Station } from 'atlas-pipeline/formats';
 import { airportsOf, citiesOf, locationsOf, pointKey, pointRoute, type MapPoint } from '../src/page/points.ts';
+import { en } from '../src/page/words/en.ts';
+import { LANGUAGES } from '../src/page/words/index.ts';
+import { called } from '../../pipeline/test/transport-sample.ts';
 
-const base: MapPoint = { name: 'Central', id: '42', region: 'hk', type: 'metro', position: [114.16, 22.28] };
+const base: MapPoint = { ...called('Central'), id: '42', region: 'hk', type: 'metro', position: [114.16, 22.28] };
 
 test('coincident places with a shared local ID remain individually selectable', () => {
   const points: MapPoint[] = [
@@ -17,7 +20,7 @@ test('coincident places with a shared local ID remain individually selectable', 
     { ...base, type: 'hospital' },
     { ...base, type: 'university' },
   ];
-  const { features } = locationsOf(points);
+  const { features } = locationsOf(points, en);
   assert.equal(new Set(features.map((feature) => feature.properties?.code)).size, points.length);
   assert.deepEqual(
     features.map((f) => f.properties?.type),
@@ -48,8 +51,8 @@ test('a place or a spot of a network opens there, whatever the directory calls i
 
 test('a position known only to the city contributes neither a pin nor a cluster member', () => {
   const hospital: MapPoint = { ...base, type: 'hospital', near: true };
-  assert.deepEqual(locationsOf([hospital]), locationsOf([]));
-  assert.deepEqual(locationsOf([base, hospital]), locationsOf([base]));
+  assert.deepEqual(locationsOf([hospital], en), locationsOf([], en));
+  assert.deepEqual(locationsOf([base, hospital], en), locationsOf([base], en));
 });
 
 test('city labels and nearby interchange stops carry stable directory identifiers in all three languages', () => {
@@ -57,14 +60,23 @@ test('city labels and nearby interchange stops carry stable directory identifier
   const { stations }: { stations: Station[] } = JSON.parse(
     readFileSync(new URL('../../dist/latest/catalog/stations/cn.json', import.meta.url), 'utf8'),
   );
-  const shanghai = page.cities.find((city) => city.id === 'cn-shanghai')!;
-  const [feature] = citiesOf([shanghai]).features;
-  assert.equal(feature.properties?.code, shanghai.id);
-  for (const key of ['name', 'zh', 'zhHant'] as const) assert.equal(feature.properties?.[key], shanghai[key]);
+  const cities = ['cn-shanghai', 'us-new-york'].map((id) => page.cities.find((city) => city.id === id)!);
+  assert.deepEqual(
+    LANGUAGES.map((words) => citiesOf(cities, words).features.map(({ properties }) => properties?.title)),
+    [
+      ['Shanghai', 'New York'],
+      ['上海', '纽约'],
+      ['上海', '紐約'],
+    ],
+  );
+  assert.deepEqual(
+    citiesOf(cities, en).features.map(({ properties }) => properties?.code),
+    cities.map(({ id }) => id),
+  );
   const interchange = stations.filter(({ id }) => id === 'cn-aoh' || id === 'cn-q997669');
   assert.equal(interchange.length, 2);
   assert.deepEqual(
-    new Set(locationsOf(interchange).features.map((f) => f.properties?.type)),
+    new Set(locationsOf(interchange, en).features.map((f) => f.properties?.type)),
     new Set(['railway', 'metro']),
   );
   for (const station of interchange) assert.equal(pointRoute(station).station, station.id);
@@ -81,13 +93,11 @@ test('an airport is on the map by its own ID and shows its code, which one witho
     ({
       id,
       ...(iata ? { iata } : {}),
-      name: id,
-      zh: id,
-      zhHant: id,
+      ...called(id),
       type: 'large_airport',
       position: [1, 2],
     }) as unknown as Airport;
-  const { features } = airportsOf([airport('hk-kai-tak'), airport('sg-changi', 'SIN')]);
+  const { features } = airportsOf([airport('hk-kai-tak'), airport('sg-changi', 'SIN')], en);
   assert.deepEqual(
     features.map(({ properties }) => [properties?.code, properties?.iata]),
     [

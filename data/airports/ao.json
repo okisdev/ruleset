@@ -1,15 +1,15 @@
 {
-  "albano-machado-airport": {"iata":"NOV","icao":"FNHU","type":"medium","name":"Albano Machado Airport","zh":"万博机场","zhHant":"萬博機場","city":"ao-huambo","timezone":"Africa/Luanda","position":[15.7605,-12.8089]},
-  "cabinda-airport": {"iata":"CAB","icao":"FNCA","type":"medium","name":"Cabinda Airport","zh":"卡宾达机场","zhHant":"卡賓達機場","city":"ao-cabinda","timezone":"Africa/Luanda","position":[12.1881,-5.5984]},
-  "catumbela-airport": {"iata":"CBT","icao":"FNCT","type":"medium","name":"Catumbela Airport","zh":"卡通布拉机场","zhHant":"卡通布拉機場","city":"ao-catumbela","timezone":"Africa/Luanda","position":[13.4869,-12.4792]},
-  "dr-antonio-agostinho-neto-international-airport": {"iata":"NBJ","icao":"FNBJ","type":"large","name":"Dr. Antonio Agostinho Neto International Airport","zh":"罗安达机场","zhHant":"羅安達機場","city":"ao-luanda","timezone":"Africa/Luanda","position":[13.4991,-9.0507]},
-  "dundo-airport": {"iata":"DUE","icao":"FNDU","type":"medium","name":"Dundo Airport","zh":"栋多机场","zhHant":"棟多機場","city":"ao-dundo","timezone":"Africa/Luanda","position":[20.8185,-7.4009]},
-  "lubango-mukanka-international-airport": {"iata":"SDD","icao":"FNUB","type":"medium","name":"Lubango Mukanka International Airport","zh":"卢班戈机场","zhHant":"盧班戈機場","city":"ao-lubango","timezone":"Africa/Luanda","position":[13.5767,-14.9248]},
-  "malanje-airport": {"iata":"MEG","icao":"FNMA","type":"medium","name":"Malanje Airport","zh":"马兰哲机场","zhHant":"馬蘭哲機場","city":"ao-malanje","timezone":"Africa/Luanda","position":[16.3124,-9.5251]},
-  "mbanza-congo-airport": {"iata":"SSY","icao":"FNBC","type":"medium","name":"Mbanza Congo Airport","zh":"姆班扎刚果机场","zhHant":"姆班扎剛果機場","city":"ao-mbanza-congo","timezone":"Africa/Luanda","position":[14.247,-6.2699]},
-  "menongue-airport": {"iata":"SPP","icao":"FNME","type":"medium","name":"Menongue Airport","zh":"梅农盖机场","zhHant":"梅農蓋機場","city":"ao-menongue","timezone":"Africa/Luanda","position":[17.7198,-14.6576]},
-  "negage-airport": {"iata":"GXG","icao":"FNNG","type":"medium","name":"Negage Airport","zh":"内加热机场","zhHant":"內加熱機場","city":"ao-negage","timezone":"Africa/Luanda","position":[15.2877,-7.7545]},
-  "ngjiva-pereira-airport": {"iata":"VPE","icao":"FNGI","type":"medium","name":"Ngjiva Pereira Airport","zh":"翁吉瓦机场","zhHant":"翁吉瓦機場","city":"ao-ondjiva","timezone":"Africa/Luanda","position":[15.6838,-17.0435]},
-  "soyo-airport": {"iata":"SZA","icao":"FNSO","type":"medium","name":"Soyo Airport","zh":"索约机场","zhHant":"索約機場","city":"ao-soyo","timezone":"Africa/Luanda","position":[12.3718,-6.1411]},
-  "welwitschia-mirabilis-international-airport": {"iata":"MSZ","icao":"FNMO","type":"medium","name":"Welwitschia Mirabilis International Airport","zh":"纳米贝机场","zhHant":"納米貝機場","city":"ao-mocamedes","timezone":"Africa/Luanda","position":[12.1468,-15.2612]}
+  "albano-machado-airport": {"iata":"NOV","icao":"FNHU","type":"medium","names":{"en":"Albano Machado Airport","zh-Hans":"万博机场","zh-Hant":"萬博機場"},"city":"ao-huambo","timezone":"Africa/Luanda","position":[15.7605,-12.8089]},
+  "cabinda-airport": {"iata":"CAB","icao":"FNCA","type":"medium","names":{"en":"Cabinda Airport","zh-Hans":"卡宾达机场","zh-Hant":"卡賓達機場"},"city":"ao-cabinda","timezone":"Africa/Luanda","position":[12.1881,-5.5984]},
+  "catumbela-airport": {"iata":"CBT","icao":"FNCT","type":"medium","names":{"en":"Catumbela Airport","zh-Hans":"卡通布拉机场","zh-Hant":"卡通布拉機場"},"city":"ao-catumbela","timezone":"Africa/Luanda","position":[13.4869,-12.4792]},
+  "dr-antonio-agostinho-neto-international-airport": {"iata":"NBJ","icao":"FNBJ","type":"large","names":{"en":"Dr. Antonio Agostinho Neto International Airport","zh-Hans":"罗安达机场","zh-Hant":"羅安達機場"},"city":"ao-luanda","timezone":"Africa/Luanda","position":[13.4991,-9.0507]},
+  "dundo-airport": {"iata":"DUE","icao":"FNDU","type":"medium","names":{"en":"Dundo Airport","zh-Hans":"栋多机场","zh-Hant":"棟多機場"},"city":"ao-dundo","timezone":"Africa/Luanda","position":[20.8185,-7.4009]},
+  "lubango-mukanka-international-airport": {"iata":"SDD","icao":"FNUB","type":"medium","names":{"en":"Lubango Mukanka International Airport","zh-Hans":"卢班戈机场","zh-Hant":"盧班戈機場"},"city":"ao-lubango","timezone":"Africa/Luanda","position":[13.5767,-14.9248]},
+  "malanje-airport": {"iata":"MEG","icao":"FNMA","type":"medium","names":{"en":"Malanje Airport","zh-Hans":"马兰哲机场","zh-Hant":"馬蘭哲機場"},"city":"ao-malanje","timezone":"Africa/Luanda","position":[16.3124,-9.5251]},
+  "mbanza-congo-airport": {"iata":"SSY","icao":"FNBC","type":"medium","names":{"en":"Mbanza Congo Airport","zh-Hans":"姆班扎刚果机场","zh-Hant":"姆班扎剛果機場"},"city":"ao-mbanza-congo","timezone":"Africa/Luanda","position":[14.247,-6.2699]},
+  "menongue-airport": {"iata":"SPP","icao":"FNME","type":"medium","names":{"en":"Menongue Airport","zh-Hans":"梅农盖机场","zh-Hant":"梅農蓋機場"},"city":"ao-menongue","timezone":"Africa/Luanda","position":[17.7198,-14.6576]},
+  "negage-airport": {"iata":"GXG","icao":"FNNG","type":"medium","names":{"en":"Negage Airport","zh-Hans":"内加热机场","zh-Hant":"內加熱機場"},"city":"ao-negage","timezone":"Africa/Luanda","position":[15.2877,-7.7545]},
+  "ngjiva-pereira-airport": {"iata":"VPE","icao":"FNGI","type":"medium","names":{"en":"Ngjiva Pereira Airport","zh-Hans":"翁吉瓦机场","zh-Hant":"翁吉瓦機場"},"city":"ao-ondjiva","timezone":"Africa/Luanda","position":[15.6838,-17.0435]},
+  "soyo-airport": {"iata":"SZA","icao":"FNSO","type":"medium","names":{"en":"Soyo Airport","zh-Hans":"索约机场","zh-Hant":"索約機場"},"city":"ao-soyo","timezone":"Africa/Luanda","position":[12.3718,-6.1411]},
+  "welwitschia-mirabilis-international-airport": {"iata":"MSZ","icao":"FNMO","type":"medium","names":{"en":"Welwitschia Mirabilis International Airport","zh-Hans":"纳米贝机场","zh-Hant":"納米貝機場"},"city":"ao-mocamedes","timezone":"Africa/Luanda","position":[12.1468,-15.2612]}
 }

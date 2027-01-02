@@ -1,7 +1,9 @@
 {
-  "name": "TP-Link",
-  "zh": "普联",
-  "zhHant": "普聯",
+  "names": {
+    "en": "TP-Link",
+    "zh-Hans": "普联",
+    "zh-Hant": "普聯"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "路由器与摄像头",

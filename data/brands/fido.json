@@ -1,7 +1,7 @@
 {
-  "name": "Fido",
-  "zh": "Fido",
-  "zhHant": "Fido",
+  "names": {
+    "en": "Fido"
+  },
   "owner": "rogers",
   "category": "lifestyle",
   "type": "telecom",

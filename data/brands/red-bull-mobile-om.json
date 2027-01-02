@@ -1,7 +1,9 @@
 {
-  "name": "Red Bull MOBILE Oman",
-  "zh": "Red Bull MOBILE 阿曼",
-  "zhHant": "Red Bull MOBILE 阿曼",
+  "names": {
+    "en": "Red Bull MOBILE Oman",
+    "zh-Hans": "Red Bull MOBILE 阿曼",
+    "zh-Hant": "Red Bull MOBILE 阿曼"
+  },
   "owner": "majan-telecommunications",
   "category": "lifestyle",
   "type": "telecom",

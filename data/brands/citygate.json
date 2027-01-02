@@ -1,7 +1,9 @@
 {
-  "name": "Citygate Outlets",
-  "zh": "东荟城",
-  "zhHant": "東薈城",
+  "names": {
+    "en": "Citygate Outlets",
+    "zh-Hans": "东荟城",
+    "zh-Hant": "東薈城"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "香港的奥特莱斯",

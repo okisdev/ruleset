@@ -1,7 +1,7 @@
 {
-  "name": "Wing",
-  "zh": "Wing",
-  "zhHant": "Wing",
+  "names": {
+    "en": "Wing"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

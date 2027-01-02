@@ -1,7 +1,9 @@
 {
-  "name": "Orange Hotel",
-  "zh": "桔子酒店",
-  "zhHant": "桔子酒店",
+  "names": {
+    "en": "Orange Hotel",
+    "zh-Hans": "桔子酒店",
+    "zh-Hant": "桔子酒店"
+  },
   "owner": "huazhu",
   "category": "lifestyle",
   "type": "lodging",

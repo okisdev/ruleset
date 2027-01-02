@@ -1,7 +1,7 @@
 {
-  "name": "Carbon Health",
-  "zh": "Carbon Health",
-  "zhHant": "Carbon Health",
+  "names": {
+    "en": "Carbon Health"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的诊所",

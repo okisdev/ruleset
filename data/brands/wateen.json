@@ -1,7 +1,7 @@
 {
-  "name": "Wateen Telecom",
-  "zh": "Wateen Telecom",
-  "zhHant": "Wateen Telecom",
+  "names": {
+    "en": "Wateen Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴基斯坦的卫星宽带",

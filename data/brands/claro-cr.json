@@ -1,7 +1,9 @@
 {
-  "name": "Claro Costa Rica",
-  "zh": "Claro 哥斯达黎加",
-  "zhHant": "Claro 哥斯達黎加",
+  "names": {
+    "en": "Claro Costa Rica",
+    "zh-Hans": "Claro 哥斯达黎加",
+    "zh-Hant": "Claro 哥斯達黎加"
+  },
   "owner": "america-movil",
   "category": "lifestyle",
   "type": "telecom",

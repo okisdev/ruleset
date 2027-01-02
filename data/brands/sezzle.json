@@ -1,7 +1,7 @@
 {
-  "name": "Sezzle",
-  "zh": "Sezzle",
-  "zhHant": "Sezzle",
+  "names": {
+    "en": "Sezzle"
+  },
   "category": "finance",
   "type": "payment",
   "about": "先买后付",

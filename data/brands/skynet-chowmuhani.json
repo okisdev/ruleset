@@ -1,7 +1,7 @@
 {
-  "name": "Skynet Chowmuhani",
-  "zh": "Skynet Chowmuhani",
-  "zhHant": "Skynet Chowmuhani",
+  "names": {
+    "en": "Skynet Chowmuhani"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "孟加拉国的宽带",

@@ -1,7 +1,7 @@
 {
-  "b8b5": {"region":"us","name":"Faena Miami Beach","city":"Miami Beach","address":"3201 Collins Avenue, 33140 MIAMI BEACH","phone":"+1 305-534-8800","url":"https://all.accor.com/hotel/B8B5/index.en.shtml","position":[-80.1235,25.8074]},
-  "b8d2": {"region":"us","name":"Casa Faena Miami Beach","city":"Miami Beach","address":"3500 Collins Avenue, 33140 MIAMI BEACH","phone":"+1 305-604-8485","url":"https://all.accor.com/hotel/B8D2/index.en.shtml","position":[-80.1239,25.8093]},
-  "b8g3": {"region":"ar","name":"Faena Buenos Aires","city":"Ciudad Autonoma Buenos Aires","address":"MARTHA SALOTTI 445, C1107CMB CIUDAD AUTONOMA BUENOS AIRES","phone":"+54 11 4010-9000","url":"https://all.accor.com/hotel/B8G3/index.en.shtml","position":[-58.3643,-34.6139]},
-  "c0c0": {"region":"sa","name":"Faena The Red Sea","city":"Umluj","address":"7007 King Faisal Road, Ar Rabie District 2177, 48313 UMLUJ","phone":"+966 14 505 0300","url":"https://all.accor.com/hotel/C0C0/index.en.shtml","position":[36.9574,25.4991]},
-  "c0q9": {"region":"us","name":"Faena New York","city":"New York","address":"500A WEST 18TH STREET, 10011 NEW YORK","phone":"+1 212-545-8100","url":"https://all.accor.com/hotel/C0Q9/index.en.shtml","position":[-74.0073,40.7449]}
+  "b8b5": {"region":"us","names":{"en":"Faena Miami Beach"},"city":"Miami Beach","address":"3201 Collins Avenue, 33140 MIAMI BEACH","phone":"+1 305-534-8800","url":"https://all.accor.com/hotel/B8B5/index.en.shtml","position":[-80.1235,25.8074]},
+  "b8d2": {"region":"us","names":{"en":"Casa Faena Miami Beach"},"city":"Miami Beach","address":"3500 Collins Avenue, 33140 MIAMI BEACH","phone":"+1 305-604-8485","url":"https://all.accor.com/hotel/B8D2/index.en.shtml","position":[-80.1239,25.8093]},
+  "b8g3": {"region":"ar","names":{"en":"Faena Buenos Aires"},"city":"Ciudad Autonoma Buenos Aires","address":"MARTHA SALOTTI 445, C1107CMB CIUDAD AUTONOMA BUENOS AIRES","phone":"+54 11 4010-9000","url":"https://all.accor.com/hotel/B8G3/index.en.shtml","position":[-58.3643,-34.6139]},
+  "c0c0": {"region":"sa","names":{"en":"Faena The Red Sea"},"city":"Umluj","address":"7007 King Faisal Road, Ar Rabie District 2177, 48313 UMLUJ","phone":"+966 14 505 0300","url":"https://all.accor.com/hotel/C0C0/index.en.shtml","position":[36.9574,25.4991]},
+  "c0q9": {"region":"us","names":{"en":"Faena New York"},"city":"New York","address":"500A WEST 18TH STREET, 10011 NEW YORK","phone":"+1 212-545-8100","url":"https://all.accor.com/hotel/C0Q9/index.en.shtml","position":[-74.0073,40.7449]}
 }

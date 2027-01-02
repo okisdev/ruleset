@@ -1,7 +1,7 @@
 {
-  "name": "Lynden Air Cargo",
-  "zh": "Lynden Air Cargo",
-  "zhHant": "Lynden Air Cargo",
+  "names": {
+    "en": "Lynden Air Cargo"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的货运航空公司",

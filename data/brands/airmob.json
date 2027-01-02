@@ -1,7 +1,7 @@
 {
-  "name": "Airmob",
-  "zh": "Airmob",
-  "zhHant": "Airmob",
+  "names": {
+    "en": "Airmob"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "法国的虚拟运营商",

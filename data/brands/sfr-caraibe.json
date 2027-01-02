@@ -1,7 +1,7 @@
 {
-  "name": "SFR Caraïbe",
-  "zh": "SFR Caraïbe",
-  "zhHant": "SFR Caraïbe",
+  "names": {
+    "en": "SFR Caraïbe"
+  },
   "owner": "altice",
   "category": "lifestyle",
   "type": "telecom",

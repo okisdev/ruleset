@@ -1,7 +1,9 @@
 {
-  "name": "CSC Telecom Latvia",
-  "zh": "CSC Telecom 拉脱维亚",
-  "zhHant": "CSC Telecom 拉脫維亞",
+  "names": {
+    "en": "CSC Telecom Latvia",
+    "zh-Hans": "CSC Telecom 拉脱维亚",
+    "zh-Hant": "CSC Telecom 拉脫維亞"
+  },
   "owner": "csc-telecom",
   "category": "lifestyle",
   "type": "telecom",

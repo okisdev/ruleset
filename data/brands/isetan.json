@@ -1,7 +1,9 @@
 {
-  "name": "Isetan",
-  "zh": "伊势丹",
-  "zhHant": "伊勢丹",
+  "names": {
+    "en": "Isetan",
+    "zh-Hans": "伊势丹",
+    "zh-Hant": "伊勢丹"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "日本的百货公司",

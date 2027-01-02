@@ -1,7 +1,9 @@
 {
-  "name": "Great Wall Broadband",
-  "zh": "长城宽带",
-  "zhHant": "長城寬帶",
+  "names": {
+    "en": "Great Wall Broadband",
+    "zh-Hans": "长城宽带",
+    "zh-Hant": "長城寬帶"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的宽带",

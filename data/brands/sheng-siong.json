@@ -1,7 +1,9 @@
 {
-  "name": "Sheng Siong",
-  "zh": "昇菘超市",
-  "zhHant": "昇菘超市",
+  "names": {
+    "en": "Sheng Siong",
+    "zh-Hans": "昇菘超市",
+    "zh-Hant": "昇菘超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "新加坡的超市",

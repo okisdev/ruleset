@@ -1,7 +1,9 @@
 {
-  "name": "Air Botswana",
-  "zh": "博茨瓦纳航空",
-  "zhHant": "博茨瓦納航空",
+  "names": {
+    "en": "Air Botswana",
+    "zh-Hans": "博茨瓦纳航空",
+    "zh-Hant": "博茨瓦納航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "博茨瓦纳的航空公司",

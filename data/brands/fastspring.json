@@ -1,7 +1,7 @@
 {
-  "name": "FastSpring",
-  "zh": "FastSpring",
-  "zhHant": "FastSpring",
+  "names": {
+    "en": "FastSpring"
+  },
   "category": "productivity",
   "type": "software",
   "about": "软件收款",

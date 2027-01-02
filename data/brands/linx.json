@@ -1,7 +1,7 @@
 {
-  "name": "LINX",
-  "zh": "LINX",
-  "zhHant": "LINX",
+  "names": {
+    "en": "LINX"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

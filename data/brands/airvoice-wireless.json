@@ -1,7 +1,7 @@
 {
-  "name": "AirVoice Wireless",
-  "zh": "AirVoice Wireless",
-  "zhHant": "AirVoice Wireless",
+  "names": {
+    "en": "AirVoice Wireless"
+  },
   "owner": "hth-communications",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Sourcegraph",
-  "zh": "Sourcegraph",
-  "zhHant": "Sourcegraph",
+  "names": {
+    "en": "Sourcegraph"
+  },
   "category": "ai",
   "type": "software",
   "domains": [

@@ -1,7 +1,7 @@
 {
-  "name": "Hawaiian Telcom",
-  "zh": "Hawaiian Telcom",
-  "zhHant": "Hawaiian Telcom",
+  "names": {
+    "en": "Hawaiian Telcom"
+  },
   "owner": "altafiber",
   "category": "lifestyle",
   "type": "telecom",

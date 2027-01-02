@@ -1,7 +1,9 @@
 {
-  "name": "MediaMarkt",
-  "zh": "万得城",
-  "zhHant": "萬得城",
+  "names": {
+    "en": "MediaMarkt",
+    "zh-Hans": "万得城",
+    "zh-Hant": "萬得城"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "欧洲的家电连锁",

@@ -1,7 +1,7 @@
 {
-  "name": "Grameenphone",
-  "zh": "Grameenphone",
-  "zhHant": "Grameenphone",
+  "names": {
+    "en": "Grameenphone"
+  },
   "owner": "telenor-group",
   "category": "lifestyle",
   "type": "telecom",

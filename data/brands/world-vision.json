@@ -1,7 +1,9 @@
 {
-  "name": "World Vision",
-  "zh": "世界宣明会",
-  "zhHant": "世界宣明會",
+  "names": {
+    "en": "World Vision",
+    "zh-Hans": "世界宣明会",
+    "zh-Hant": "世界宣明會"
+  },
   "category": "lifestyle",
   "type": "charity",
   "about": "儿童",

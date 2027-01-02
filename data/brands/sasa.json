@@ -1,7 +1,9 @@
 {
-  "name": "Sa Sa",
-  "zh": "莎莎",
-  "zhHant": "莎莎",
+  "names": {
+    "en": "Sa Sa",
+    "zh-Hans": "莎莎",
+    "zh-Hant": "莎莎"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "香港的化妆品连锁",

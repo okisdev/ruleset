@@ -1,7 +1,9 @@
 {
-  "name": "CETIN Slovakia",
-  "zh": "CETIN 斯洛伐克",
-  "zhHant": "CETIN 斯洛伐克",
+  "names": {
+    "en": "CETIN Slovakia",
+    "zh-Hans": "CETIN 斯洛伐克",
+    "zh-Hant": "CETIN 斯洛伐克"
+  },
   "owner": "e-and",
   "category": "lifestyle",
   "type": "telecom",

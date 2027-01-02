@@ -1,7 +1,9 @@
 {
-  "name": "Newegg",
-  "zh": "新蛋",
-  "zhHant": "新蛋",
+  "names": {
+    "en": "Newegg",
+    "zh-Hans": "新蛋",
+    "zh-Hant": "新蛋"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "美国的电脑配件电商",

@@ -1,7 +1,9 @@
 {
-  "name": "DTI Japan",
-  "zh": "DTI 日本",
-  "zhHant": "DTI 日本",
+  "names": {
+    "en": "DTI Japan",
+    "zh-Hans": "DTI 日本",
+    "zh-Hant": "DTI 日本"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "日本的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Hongkong Post",
-  "zh": "香港邮政",
-  "zhHant": "香港郵政",
+  "names": {
+    "en": "Hongkong Post",
+    "zh-Hans": "香港邮政",
+    "zh-Hant": "香港郵政"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "邮政",

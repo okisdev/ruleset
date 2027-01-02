@@ -1,7 +1,9 @@
 {
-  "name": "Bentley",
-  "zh": "宾利",
-  "zhHant": "賓利",
+  "names": {
+    "en": "Bentley",
+    "zh-Hans": "宾利",
+    "zh-Hant": "賓利"
+  },
   "owner": "volkswagen-group",
   "category": "lifestyle",
   "type": "automaker",

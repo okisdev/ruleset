@@ -1,6 +1,6 @@
 {
-  "EIKBFOTF": {"name":"P/F BETRI BANKI","lei":"2138009MQOMM5QRC4N88"},
-  "FIFBFOTX": {"name":"P/F Føroya Banki","lei":"5299005W3ZSR35ZYJH59"},
-  "NOYAFO21": {"name":"Spk Norðoya Sparikassi","lei":"5493007CF4BMP2NU7141"},
-  "SUSPFOT1": {"name":"P/F Suðuroyar Sparikassi","lei":"5493007B6KNLLMFKDJ80"}
+  "EIKBFOTF": {"names":{"en":"P/F BETRI BANKI"},"lei":"2138009MQOMM5QRC4N88"},
+  "FIFBFOTX": {"names":{"en":"P/F Føroya Banki"},"lei":"5299005W3ZSR35ZYJH59"},
+  "NOYAFO21": {"names":{"en":"Spk Norðoya Sparikassi"},"lei":"5493007CF4BMP2NU7141"},
+  "SUSPFOT1": {"names":{"en":"P/F Suðuroyar Sparikassi"},"lei":"5493007B6KNLLMFKDJ80"}
 }

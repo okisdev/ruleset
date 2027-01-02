@@ -1,7 +1,7 @@
 {
-  "name": "Rent the Runway",
-  "zh": "Rent the Runway",
-  "zhHant": "Rent the Runway",
+  "names": {
+    "en": "Rent the Runway"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "服装租赁",

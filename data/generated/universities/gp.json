@@ -1,4 +1,4 @@
 {
-  "02ryfmr77": {"name":"University of the French Antilles","zh":"安的列斯大学","zhHant":"安的列斯大學","local":"Université des Antilles","aliases":["UA","University of the French West Indies"],"place":"Pointe-à-Pitre","position":[-61.5293,16.2243],"domains":["univ-ag.fr","univ-antilles.fr"],"url":"https://www.univ-antilles.fr","established":1850,"links":6},
-  "05tpdng73": {"name":"Université des Antilles Pôle Guadeloupe","place":"Pointe-à-Pitre","position":[-61.5346,16.2364],"near":true,"domains":["univ-antilles.fr"],"url":"https://www.univ-antilles.fr/organisation-fonctionnement/pole-guadeloupe","links":0}
+  "02ryfmr77": {"names":{"en":"University of the French Antilles","zh-Hans":"安的列斯大学","zh-Hant":"安的列斯大學","fr":"Université des Antilles"},"aliases":["UA","University of the French West Indies"],"place":"Pointe-à-Pitre","position":[-61.5293,16.2243],"domains":["univ-ag.fr","univ-antilles.fr"],"url":"https://www.univ-antilles.fr","established":1850,"links":6},
+  "05tpdng73": {"names":{"en":"Université des Antilles Pôle Guadeloupe"},"place":"Pointe-à-Pitre","position":[-61.5346,16.2364],"near":true,"domains":["univ-antilles.fr"],"url":"https://www.univ-antilles.fr/organisation-fonctionnement/pole-guadeloupe","links":0}
 }

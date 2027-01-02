@@ -1,7 +1,7 @@
 {
-  "name": "Webflow",
-  "zh": "Webflow",
-  "zhHant": "Webflow",
+  "names": {
+    "en": "Webflow"
+  },
   "category": "productivity",
   "type": "software",
   "about": "建站",

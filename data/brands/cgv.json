@@ -1,7 +1,9 @@
 {
-  "name": "CGV",
-  "zh": "CGV影城",
-  "zhHant": "CGV影城",
+  "names": {
+    "en": "CGV",
+    "zh-Hans": "CGV影城",
+    "zh-Hant": "CGV影城"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "韩国的影院",

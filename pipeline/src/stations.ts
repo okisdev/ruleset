@@ -1,17 +1,17 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { isTerritory, readTerritories } from './directory/territories.ts';
-import { type Checks, isText } from './directory/validation.ts';
+import { type Checks, pairError } from './directory/validation.ts';
 import type { City, Station, StationNames } from './formats.ts';
+import { textsOf } from './languages.ts';
+import { localTo } from './spelling.ts';
 import { shards, shardsOf } from './names.ts';
 import { kilometers } from './distance.ts';
 import { stationTypes } from './subjects/stations.ts';
 import { positionError } from './subjects/subject.ts';
 
 /** What a file in `generated/stations/` holds for an item of Wikidata, before its city is matched. */
-export interface RawStation extends Pick<Station, 'type' | 'name' | 'local' | 'position'> {
-  zh?: string;
-  zhHant?: string;
+export interface RawStation extends Pick<Station, 'type' | 'names' | 'position'> {
   /** How many wikis write about it. One that `data/stations/` lists has nothing else here. */
   links: number;
 }
@@ -43,8 +43,8 @@ export function loadStations(directory: string, listed: Station[], cities: City[
   const seen = new Set<string>();
   if (existsSync(join(directory, folder)))
     for (const { region, key, entry, where } of readTerritories<RawStation>(directory, folder, checks, isTerritory)) {
-      if (!keys(entry, ['type', 'name', 'zh', 'zhHant', 'local', 'position', 'links'], where)) continue;
-      const { type, name, zh, zhHant, local, position } = entry;
+      if (!keys(entry, ['type', 'names', 'position', 'links'], where)) continue;
+      const { type, names, position } = entry;
       const wikidata = key.toUpperCase();
       if (!/^q[1-9]\d*$/.test(key)) fail(`${where}: is not a Wikidata item`);
       if (seen.has(key)) fail(`${where}: stands in two territories`);
@@ -55,12 +55,9 @@ export function loadStations(directory: string, listed: Station[], cities: City[
         continue;
       }
       /* One that left `data/stations/` waits for the next refresh. */
-      if (!name) continue;
+      if (!names) continue;
       if (!stationTypes.includes(type)) fail(`${where}: type is one of ${stationTypes.join(', ')}`);
-      if (![name, zh, zhHant, local].every((text) => text === undefined || isText(text)))
-        fail(`${where}: needs names in one line`);
-      if (!zh !== !zhHant) fail(`${where}: zh and zhHant come together`);
-      const error = positionError(position);
+      const error = pairError(names) ?? positionError(position);
       if (error) fail(`${where}: ${error}`);
       const city = nearestCity(inside.get(region) ?? [], position);
       links.set(
@@ -68,10 +65,8 @@ export function loadStations(directory: string, listed: Station[], cities: City[
           id: `${region}-${key}`,
           region,
           type,
-          name,
-          zh: zh ?? name,
-          zhHant: zhHant ?? name,
-          ...(local ? { local } : {}),
+          names,
+          ...localTo(region),
           ...(city ? { city } : {}),
           position,
           wikidata,
@@ -95,21 +90,20 @@ export function stationFiles({ places, all }: Stations, networks: Map<string, st
     files.set(`catalog/stations/${region}.json`, `${JSON.stringify({ stations: stations.map(joined) }, null, 2)}\n`);
   /* Every file exists, so that a search never asks for one that is missing. */
   const cut = new Map(shards.map((shard): [string, StationNames[]] => [shard, []]));
-  for (const [rank, { id, region, type, code, name, zh, zhHant, local, city }] of all.entries()) {
+  for (const [rank, station] of all.entries()) {
+    const { id, region, type, code, names, local, city } = station;
     const entry: StationNames = {
       id,
       region,
       type,
       code,
-      name,
-      zh: zh === name ? undefined : zh,
-      zhHant: zhHant === name ? undefined : zhHant,
+      names,
       local,
       city,
       networks: networks.get(id),
       rank,
     };
-    const texts = [name, zh, zhHant, local, code].filter((text) => text !== undefined);
+    const texts = [...textsOf(station), ...(code ? [code] : [])];
     for (const shard of new Set(texts.flatMap(shardsOf))) cut.get(shard)!.push(entry);
   }
   for (const [shard, stations] of cut) files.set(`catalog/stations/names/${shard}.json`, JSON.stringify({ stations }));

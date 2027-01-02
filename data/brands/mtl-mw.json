@@ -1,7 +1,7 @@
 {
-  "name": "Malawi Telecommunications",
-  "zh": "Malawi Telecommunications",
-  "zhHant": "Malawi Telecommunications",
+  "names": {
+    "en": "Malawi Telecommunications"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "马拉维的宽带",

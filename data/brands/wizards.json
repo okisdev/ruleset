@@ -1,7 +1,9 @@
 {
-  "name": "Wizards of the Coast",
-  "zh": "威世智",
-  "zhHant": "威世智",
+  "names": {
+    "en": "Wizards of the Coast",
+    "zh-Hans": "威世智",
+    "zh-Hant": "威世智"
+  },
   "owner": "hasbro",
   "category": "gaming",
   "type": "gaming",

@@ -1,7 +1,9 @@
 {
-  "name": "PICC",
-  "zh": "中国人民保险",
-  "zhHant": "中國人民保險",
+  "names": {
+    "en": "PICC",
+    "zh-Hans": "中国人民保险",
+    "zh-Hant": "中國人民保險"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "车险和人身保险",

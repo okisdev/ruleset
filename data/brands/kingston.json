@@ -1,7 +1,9 @@
 {
-  "name": "Kingston",
-  "zh": "金士顿",
-  "zhHant": "金士頓",
+  "names": {
+    "en": "Kingston",
+    "zh-Hans": "金士顿",
+    "zh-Hant": "金士頓"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "内存与闪存",

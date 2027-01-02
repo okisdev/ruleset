@@ -1,7 +1,7 @@
 {
-  "name": "Bunkhouse Hotels",
-  "zh": "Bunkhouse Hotels",
-  "zhHant": "Bunkhouse Hotels",
+  "names": {
+    "en": "Bunkhouse Hotels"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,9 @@
 {
-  "name": "Quickline Switzerland",
-  "zh": "Quickline 瑞士",
-  "zhHant": "Quickline 瑞士",
+  "names": {
+    "en": "Quickline Switzerland",
+    "zh-Hans": "Quickline 瑞士",
+    "zh-Hant": "Quickline 瑞士"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "瑞士的虚拟运营商",

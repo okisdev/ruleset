@@ -1,7 +1,9 @@
 {
-  "name": "Meizu",
-  "zh": "魅族",
-  "zhHant": "魅族",
+  "names": {
+    "en": "Meizu",
+    "zh-Hans": "魅族",
+    "zh-Hant": "魅族"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "手机",

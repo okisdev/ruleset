@@ -1,7 +1,7 @@
 {
-  "name": "Hyatt Zilara",
-  "zh": "Hyatt Zilara",
-  "zhHant": "Hyatt Zilara",
+  "names": {
+    "en": "Hyatt Zilara"
+  },
   "owner": "hyatt",
   "category": "lifestyle",
   "type": "lodging",

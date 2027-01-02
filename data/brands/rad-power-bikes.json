@@ -1,7 +1,7 @@
 {
-  "name": "Rad Power Bikes",
-  "zh": "Rad Power Bikes",
-  "zhHant": "Rad Power Bikes",
+  "names": {
+    "en": "Rad Power Bikes"
+  },
   "category": "shopping",
   "type": "motorcycle",
   "about": "电动自行车",

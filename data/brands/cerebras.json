@@ -1,7 +1,7 @@
 {
-  "name": "Cerebras",
-  "zh": "Cerebras",
-  "zhHant": "Cerebras",
+  "names": {
+    "en": "Cerebras"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

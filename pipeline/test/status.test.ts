@@ -36,10 +36,10 @@ test('notices name the places of the network and the lines by their signs', () =
   assert.deepEqual(observed(network, places, sample, now), {
     updated: now,
     notices: [
-      { kind: 'service', lines: ['NS', 'SE', 'SW'], text: { name: 'Limited service' } },
+      { kind: 'service', lines: ['NS', 'SE', 'SW'], text: { en: 'Limited service' } },
       { kind: 'crowd', place: 'sg-q1', level: 'high', until },
       { kind: 'crowd', place: 'sg-q3', level: 'medium', until },
-      { kind: 'lift', place: 'sg-q1', text: { name: 'Exit 7' } },
+      { kind: 'lift', place: 'sg-q1', text: { en: 'Exit 7' } },
     ],
   });
 });

@@ -1,7 +1,9 @@
 {
-  "name": "Lotus's",
-  "zh": "莲花超市",
-  "zhHant": "蓮花超市",
+  "names": {
+    "en": "Lotus's",
+    "zh-Hans": "莲花超市",
+    "zh-Hant": "蓮花超市"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "泰国与马来西亚的大卖场",

@@ -1,7 +1,9 @@
 {
-  "name": "Onitsuka Tiger",
-  "zh": "鬼塚虎",
-  "zhHant": "鬼塚虎",
+  "names": {
+    "en": "Onitsuka Tiger",
+    "zh-Hans": "鬼塚虎",
+    "zh-Hant": "鬼塚虎"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动鞋",

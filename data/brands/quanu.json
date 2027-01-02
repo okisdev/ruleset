@@ -1,7 +1,9 @@
 {
-  "name": "QuanU",
-  "zh": "全友家居",
-  "zhHant": "全友家居",
+  "names": {
+    "en": "QuanU",
+    "zh-Hans": "全友家居",
+    "zh-Hant": "全友家居"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "家具",

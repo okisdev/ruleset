@@ -1,7 +1,9 @@
 {
-  "name": "Omantel",
-  "zh": "阿曼电信",
-  "zhHant": "阿曼電信",
+  "names": {
+    "en": "Omantel",
+    "zh-Hans": "阿曼电信",
+    "zh-Hant": "阿曼電信"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿曼的运营商",

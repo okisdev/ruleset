@@ -1,7 +1,9 @@
 {
-  "name": "Virgin Mobile UAE",
-  "zh": "Virgin Mobile 阿联酋",
-  "zhHant": "Virgin Mobile 阿聯酋",
+  "names": {
+    "en": "Virgin Mobile UAE",
+    "zh-Hans": "Virgin Mobile 阿联酋",
+    "zh-Hant": "Virgin Mobile 阿聯酋"
+  },
   "owner": "eitc",
   "category": "lifestyle",
   "type": "telecom",

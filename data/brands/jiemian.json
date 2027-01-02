@@ -1,7 +1,9 @@
 {
-  "name": "Jiemian",
-  "zh": "界面新闻",
-  "zhHant": "界面新聞",
+  "names": {
+    "en": "Jiemian",
+    "zh-Hans": "界面新闻",
+    "zh-Hant": "界面新聞"
+  },
   "category": "news",
   "type": "news",
   "about": "新闻",

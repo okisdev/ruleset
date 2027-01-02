@@ -1,7 +1,7 @@
 {
-  "name": "Overstock",
-  "zh": "Overstock",
-  "zhHant": "Overstock",
+  "names": {
+    "en": "Overstock"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "美国的家居电商",

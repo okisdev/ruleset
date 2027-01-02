@@ -1,7 +1,9 @@
 {
-  "name": "Yale Home",
-  "zh": "耶鲁门锁",
-  "zhHant": "耶魯門鎖",
+  "names": {
+    "en": "Yale Home",
+    "zh-Hans": "耶鲁门锁",
+    "zh-Hant": "耶魯門鎖"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "门锁",

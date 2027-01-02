@@ -1,7 +1,9 @@
 {
-  "name": "Dijia",
-  "zh": "迪加",
-  "zhHant": "迪加",
+  "names": {
+    "en": "Dijia",
+    "zh-Hans": "迪加",
+    "zh-Hant": "迪加"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "内地的虚拟运营商",

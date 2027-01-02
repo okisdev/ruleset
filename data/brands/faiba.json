@@ -1,7 +1,7 @@
 {
-  "name": "Faiba",
-  "zh": "Faiba",
-  "zhHant": "Faiba",
+  "names": {
+    "en": "Faiba"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "肯尼亚的运营商",

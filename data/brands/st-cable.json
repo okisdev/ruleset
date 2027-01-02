@@ -1,7 +1,7 @@
 {
-  "name": "ST Cable",
-  "zh": "ST Cable",
-  "zhHant": "ST Cable",
+  "names": {
+    "en": "ST Cable"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "塞尔维亚的虚拟运营商",

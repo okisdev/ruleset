@@ -1,7 +1,9 @@
 {
-  "name": "Vietravel Airlines",
-  "zh": "越旅航空",
-  "zhHant": "越旅航空",
+  "names": {
+    "en": "Vietravel Airlines",
+    "zh-Hans": "越旅航空",
+    "zh-Hant": "越旅航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "越南的航空公司",

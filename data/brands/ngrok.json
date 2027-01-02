@@ -1,7 +1,7 @@
 {
-  "name": "ngrok",
-  "zh": "ngrok",
-  "zhHant": "ngrok",
+  "names": {
+    "en": "ngrok"
+  },
   "category": "developer",
   "type": "software",
   "about": "内网穿透",

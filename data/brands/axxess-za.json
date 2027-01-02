@@ -1,7 +1,9 @@
 {
-  "name": "Axxess South Africa",
-  "zh": "Axxess 南非",
-  "zhHant": "Axxess 南非",
+  "names": {
+    "en": "Axxess South Africa",
+    "zh-Hans": "Axxess 南非",
+    "zh-Hant": "Axxess 南非"
+  },
   "owner": "afrihost",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Kenya Airways",
-  "zh": "肯尼亚航空",
-  "zhHant": "肯尼亞航空",
+  "names": {
+    "en": "Kenya Airways",
+    "zh-Hans": "肯尼亚航空",
+    "zh-Hant": "肯尼亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "肯尼亚的航空公司",

@@ -1,7 +1,9 @@
 {
-  "name": "Manolo Blahnik",
-  "zh": "莫罗·伯拉尼克",
-  "zhHant": "莫羅·伯拉尼克",
+  "names": {
+    "en": "Manolo Blahnik",
+    "zh-Hans": "莫罗·伯拉尼克",
+    "zh-Hant": "莫羅·伯拉尼克"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "鞋履",

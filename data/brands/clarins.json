@@ -1,7 +1,9 @@
 {
-  "name": "Clarins",
-  "zh": "娇韵诗",
-  "zhHant": "嬌韻詩",
+  "names": {
+    "en": "Clarins",
+    "zh-Hans": "娇韵诗",
+    "zh-Hant": "嬌韻詩"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

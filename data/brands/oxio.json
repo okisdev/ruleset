@@ -1,7 +1,9 @@
 {
-  "name": "OXIO US",
-  "zh": "OXIO 美国",
-  "zhHant": "OXIO 美國",
+  "names": {
+    "en": "OXIO US",
+    "zh-Hans": "OXIO 美国",
+    "zh-Hant": "OXIO 美國"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国、墨西哥的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "UQ mobile",
-  "zh": "UQ mobile",
-  "zhHant": "UQ mobile",
+  "names": {
+    "en": "UQ mobile"
+  },
   "owner": "kddi",
   "category": "lifestyle",
   "type": "telecom",

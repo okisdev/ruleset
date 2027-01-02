@@ -1,7 +1,9 @@
 {
-  "name": "Yeti Airlines",
-  "zh": "雪人航空",
-  "zhHant": "雪人航空",
+  "names": {
+    "en": "Yeti Airlines",
+    "zh-Hans": "雪人航空",
+    "zh-Hant": "雪人航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "尼泊尔的航空公司",

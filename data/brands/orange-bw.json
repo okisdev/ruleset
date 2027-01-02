@@ -1,7 +1,9 @@
 {
-  "name": "Orange Botswana",
-  "zh": "Orange 博茨瓦纳",
-  "zhHant": "Orange 博茨瓦納",
+  "names": {
+    "en": "Orange Botswana",
+    "zh-Hans": "Orange 博茨瓦纳",
+    "zh-Hant": "Orange 博茨瓦納"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

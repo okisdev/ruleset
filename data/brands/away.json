@@ -1,7 +1,7 @@
 {
-  "name": "Away",
-  "zh": "Away",
-  "zhHant": "Away",
+  "names": {
+    "en": "Away"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "行李箱",

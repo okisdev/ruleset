@@ -1,7 +1,9 @@
 {
-  "name": "YOXO Romania",
-  "zh": "YOXO 罗马尼亚",
-  "zhHant": "YOXO 羅馬尼亞",
+  "names": {
+    "en": "YOXO Romania",
+    "zh-Hans": "YOXO 罗马尼亚",
+    "zh-Hant": "YOXO 羅馬尼亞"
+  },
   "owner": "orange-group",
   "category": "lifestyle",
   "type": "telecom",

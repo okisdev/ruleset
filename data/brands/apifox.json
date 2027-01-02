@@ -1,7 +1,7 @@
 {
-  "name": "Apifox",
-  "zh": "Apifox",
-  "zhHant": "Apifox",
+  "names": {
+    "en": "Apifox"
+  },
   "category": "developer",
   "type": "software",
   "about": "接口调试",

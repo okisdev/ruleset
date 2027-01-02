@@ -1,7 +1,7 @@
 {
-  "name": "Cocokara Fine",
-  "zh": "Cocokara Fine",
-  "zhHant": "Cocokara Fine",
+  "names": {
+    "en": "Cocokara Fine"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "日本的药妆",

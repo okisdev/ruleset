@@ -1,7 +1,9 @@
 {
-  "name": "Cornerstone EV",
-  "zh": "基石科技",
-  "zhHant": "基石科技",
+  "names": {
+    "en": "Cornerstone EV",
+    "zh-Hans": "基石科技",
+    "zh-Hant": "基石科技"
+  },
   "category": "lifestyle",
   "type": "charging",
   "about": "香港的充电站",

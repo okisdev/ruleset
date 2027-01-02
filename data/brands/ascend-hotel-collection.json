@@ -1,7 +1,7 @@
 {
-  "name": "Ascend Hotel Collection",
-  "zh": "Ascend Hotel Collection",
-  "zhHant": "Ascend Hotel Collection",
+  "names": {
+    "en": "Ascend Hotel Collection"
+  },
   "owner": "choice-hotels",
   "category": "lifestyle",
   "type": "lodging",

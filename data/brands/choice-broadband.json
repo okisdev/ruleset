@@ -1,7 +1,7 @@
 {
-  "name": "Choice Broadband",
-  "zh": "Choice Broadband",
-  "zhHant": "Choice Broadband",
+  "names": {
+    "en": "Choice Broadband"
+  },
   "owner": "atn-international",
   "category": "lifestyle",
   "type": "telecom",

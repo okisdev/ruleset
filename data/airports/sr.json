@@ -1,8 +1,8 @@
 {
-  "drietabbetje-airport": {"iata":"DRJ","icao":"SMDA","type":"small","name":"Drietabbetje Airport","zh":"德里塔贝切机场","zhHant":"德里塔貝切機場","city":"sr-drietabbetje","timezone":"America/Paramaribo","position":[-54.6728,4.1114]},
-  "eduard-alexander-gummels-airport": {"iata":"EAX","icao":"SMEG","type":"medium","name":"Eduard Alexander Gummels Airport","zh":"Eduard Alexander Gummels Airport","zhHant":"Eduard Alexander Gummels Airport","city":"sr-paramaribo","timezone":"America/Paramaribo","position":[-55.1895,5.8638]},
-  "johan-adolf-pengel-international-airport": {"iata":"PBM","icao":"SMJP","type":"large","name":"Johan Adolf Pengel International Airport","zh":"约翰·阿道夫·彭格尔国际机场","zhHant":"約翰·阿道夫·彭格爾國際機場","city":"sr-paramaribo","timezone":"America/Paramaribo","position":[-55.1878,5.4528]},
-  "moengo-airstrip": {"iata":"MOJ","icao":"SMMO","type":"small","name":"Moengo Airstrip","zh":"蒙戈机场","zhHant":"蒙戈機場","city":"sr-moengo","timezone":"America/Paramaribo","position":[-54.4003,5.6076]},
-  "wageningen-airstrip": {"iata":"AGI","icao":"SMWA","type":"small","name":"Wageningen Airstrip","zh":"瓦赫宁恩机场","zhHant":"瓦赫寧恩機場","city":"sr-wageningen","timezone":"America/Paramaribo","position":[-56.6732,5.8413]},
-  "zorg-en-hoop-airport": {"iata":"ORG","icao":"SMZO","type":"small","name":"Zorg en Hoop Airport","zh":"佐格恩胡普机场","zhHant":"關懷與希望機場","city":"sr-paramaribo","timezone":"America/Paramaribo","position":[-55.1923,5.8112]}
+  "drietabbetje-airport": {"iata":"DRJ","icao":"SMDA","type":"small","names":{"en":"Drietabbetje Airport","zh-Hans":"德里塔贝切机场","zh-Hant":"德里塔貝切機場"},"city":"sr-drietabbetje","timezone":"America/Paramaribo","position":[-54.6728,4.1114]},
+  "eduard-alexander-gummels-airport": {"iata":"EAX","icao":"SMEG","type":"medium","names":{"en":"Eduard Alexander Gummels Airport"},"city":"sr-paramaribo","timezone":"America/Paramaribo","position":[-55.1895,5.8638]},
+  "johan-adolf-pengel-international-airport": {"iata":"PBM","icao":"SMJP","type":"large","names":{"en":"Johan Adolf Pengel International Airport","zh-Hans":"约翰·阿道夫·彭格尔国际机场","zh-Hant":"約翰·阿道夫·彭格爾國際機場"},"city":"sr-paramaribo","timezone":"America/Paramaribo","position":[-55.1878,5.4528]},
+  "moengo-airstrip": {"iata":"MOJ","icao":"SMMO","type":"small","names":{"en":"Moengo Airstrip","zh-Hans":"蒙戈机场","zh-Hant":"蒙戈機場"},"city":"sr-moengo","timezone":"America/Paramaribo","position":[-54.4003,5.6076]},
+  "wageningen-airstrip": {"iata":"AGI","icao":"SMWA","type":"small","names":{"en":"Wageningen Airstrip","zh-Hans":"瓦赫宁恩机场","zh-Hant":"瓦赫寧恩機場"},"city":"sr-wageningen","timezone":"America/Paramaribo","position":[-56.6732,5.8413]},
+  "zorg-en-hoop-airport": {"iata":"ORG","icao":"SMZO","type":"small","names":{"en":"Zorg en Hoop Airport","zh-Hans":"佐格恩胡普机场","zh-Hant":"關懷與希望機場"},"city":"sr-paramaribo","timezone":"America/Paramaribo","position":[-55.1923,5.8112]}
 }

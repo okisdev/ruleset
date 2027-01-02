@@ -1,7 +1,9 @@
 {
-  "name": "AirMAX Poland",
-  "zh": "AirMAX 波兰",
-  "zhHant": "AirMAX 波蘭",
+  "names": {
+    "en": "AirMAX Poland",
+    "zh-Hans": "AirMAX 波兰",
+    "zh-Hant": "AirMAX 波蘭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "波兰的宽带",

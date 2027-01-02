@@ -1,7 +1,7 @@
 {
-  "name": "inDrive",
-  "zh": "inDrive",
-  "zhHant": "inDrive",
+  "names": {
+    "en": "inDrive"
+  },
   "category": "lifestyle",
   "type": "ride-hailing",
   "about": "打车",

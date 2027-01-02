@@ -1,7 +1,9 @@
 {
-  "name": "Solomon Airlines",
-  "zh": "所罗门航空",
-  "zhHant": "所羅門航空",
+  "names": {
+    "en": "Solomon Airlines",
+    "zh-Hans": "所罗门航空",
+    "zh-Hant": "所羅門航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "所罗门群岛的航空公司",

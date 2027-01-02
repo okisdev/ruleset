@@ -1,7 +1,7 @@
 {
-  "name": "Corendon Airlines",
-  "zh": "Corendon Airlines",
-  "zhHant": "Corendon Airlines",
+  "names": {
+    "en": "Corendon Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "土耳其的航空公司",

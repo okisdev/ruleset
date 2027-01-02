@@ -1,7 +1,7 @@
 {
-  "name": "vestra ICT",
-  "zh": "vestra ICT",
-  "zhHant": "vestra ICT",
+  "names": {
+    "en": "vestra ICT"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "列支敦士登的宽带",

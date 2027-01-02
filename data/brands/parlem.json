@@ -1,7 +1,7 @@
 {
-  "name": "Parlem Telecom",
-  "zh": "Parlem Telecom",
-  "zhHant": "Parlem Telecom",
+  "names": {
+    "en": "Parlem Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的虚拟运营商",

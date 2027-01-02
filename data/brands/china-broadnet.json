@@ -1,7 +1,9 @@
 {
-  "name": "China Broadnet",
-  "zh": "中国广电",
-  "zhHant": "中國廣電",
+  "names": {
+    "en": "China Broadnet",
+    "zh-Hans": "中国广电",
+    "zh-Hant": "中國廣電"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "NextGenTel",
-  "zh": "NextGenTel",
-  "zhHant": "NextGenTel",
+  "names": {
+    "en": "NextGenTel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "挪威的宽带",

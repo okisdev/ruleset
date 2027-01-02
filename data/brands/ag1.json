@@ -1,7 +1,7 @@
 {
-  "name": "AG1",
-  "zh": "AG1",
-  "zhHant": "AG1",
+  "names": {
+    "en": "AG1"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "营养粉",

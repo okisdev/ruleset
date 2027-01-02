@@ -1,7 +1,7 @@
 {
-  "name": "SmartCash",
-  "zh": "SmartCash",
-  "zhHant": "SmartCash",
+  "names": {
+    "en": "SmartCash"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织"

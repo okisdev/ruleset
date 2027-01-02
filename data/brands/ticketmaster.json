@@ -1,7 +1,7 @@
 {
-  "name": "Ticketmaster",
-  "zh": "Ticketmaster",
-  "zhHant": "Ticketmaster",
+  "names": {
+    "en": "Ticketmaster"
+  },
   "owner": "live-nation",
   "category": "lifestyle",
   "type": "ticketing",

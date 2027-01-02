@@ -1,7 +1,9 @@
 {
-  "name": "Vodafone Papua New Guinea",
-  "zh": "Vodafone 巴布亚新几内亚",
-  "zhHant": "Vodafone 巴布亞新畿內亞",
+  "names": {
+    "en": "Vodafone Papua New Guinea",
+    "zh-Hans": "Vodafone 巴布亚新几内亚",
+    "zh-Hant": "Vodafone 巴布亞新畿內亞"
+  },
   "owner": "ath",
   "category": "lifestyle",
   "type": "telecom",

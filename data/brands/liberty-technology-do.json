@@ -1,7 +1,7 @@
 {
-  "name": "Liberty Technology",
-  "zh": "Liberty Technology",
-  "zhHant": "Liberty Technology",
+  "names": {
+    "en": "Liberty Technology"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "多米尼加共和国的宽带"

@@ -1,7 +1,7 @@
 {
-  "name": "Box",
-  "zh": "Box",
-  "zhHant": "Box",
+  "names": {
+    "en": "Box"
+  },
   "category": "storage",
   "type": "software",
   "about": "网盘",

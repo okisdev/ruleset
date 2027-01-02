@@ -1,7 +1,7 @@
 {
-  "name": "You.com",
-  "zh": "You.com",
-  "zhHant": "You.com",
+  "names": {
+    "en": "You.com"
+  },
   "category": "ai",
   "type": "ai",
   "about": "搜索",

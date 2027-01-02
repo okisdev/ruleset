@@ -1,7 +1,9 @@
 {
-  "name": "Alliance IP Belize",
-  "zh": "Alliance IP 伯利兹",
-  "zhHant": "Alliance IP 伯利茲",
+  "names": {
+    "en": "Alliance IP Belize",
+    "zh-Hans": "Alliance IP 伯利兹",
+    "zh-Hant": "Alliance IP 伯利茲"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "伯利兹的宽带"

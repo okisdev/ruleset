@@ -1,7 +1,9 @@
 {
-  "name": "Apollo Go",
-  "zh": "萝卜快跑",
-  "zhHant": "蘿蔔快跑",
+  "names": {
+    "en": "Apollo Go",
+    "zh-Hans": "萝卜快跑",
+    "zh-Hant": "蘿蔔快跑"
+  },
   "owner": "baidu",
   "category": "lifestyle",
   "type": "ride-hailing",

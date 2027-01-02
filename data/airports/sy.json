@@ -1,5 +1,5 @@
 {
-  "aleppo-international-airport": {"iata":"ALP","icao":"OSAP","type":"large","name":"Aleppo International Airport","zh":"阿勒颇国际机场","zhHant":"阿勒頗國際機場","city":"sy-aleppo","timezone":"Asia/Damascus","position":[37.2269,36.1813]},
-  "damascus-international-airport": {"iata":"DAM","icao":"OSDI","type":"large","name":"Damascus International Airport","zh":"大马士革国际机场","zhHant":"大馬士革國際機場","city":"sy-damascus","timezone":"Asia/Damascus","position":[36.5156,33.4115]},
-  "qamishli-international-airport": {"iata":"KAC","icao":"OSKL","type":"medium","name":"Qamishli International Airport","zh":"卡米什利国际机场","zhHant":"卡米什利國際機場","city":"sy-qamishli","timezone":"Asia/Damascus","position":[41.1914,37.0206]}
+  "aleppo-international-airport": {"iata":"ALP","icao":"OSAP","type":"large","names":{"en":"Aleppo International Airport","zh-Hans":"阿勒颇国际机场","zh-Hant":"阿勒頗國際機場"},"city":"sy-aleppo","timezone":"Asia/Damascus","position":[37.2269,36.1813]},
+  "damascus-international-airport": {"iata":"DAM","icao":"OSDI","type":"large","names":{"en":"Damascus International Airport","zh-Hans":"大马士革国际机场","zh-Hant":"大馬士革國際機場"},"city":"sy-damascus","timezone":"Asia/Damascus","position":[36.5156,33.4115]},
+  "qamishli-international-airport": {"iata":"KAC","icao":"OSKL","type":"medium","names":{"en":"Qamishli International Airport","zh-Hans":"卡米什利国际机场","zh-Hant":"卡米什利國際機場"},"city":"sy-qamishli","timezone":"Asia/Damascus","position":[41.1914,37.0206]}
 }

@@ -1,7 +1,9 @@
 {
-  "name": "Stüssy",
-  "zh": "斯图西",
-  "zhHant": "斯圖西",
+  "names": {
+    "en": "Stüssy",
+    "zh-Hans": "斯图西",
+    "zh-Hant": "斯圖西"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "潮流服装",

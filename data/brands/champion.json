@@ -1,7 +1,9 @@
 {
-  "name": "Champion",
-  "zh": "冠军",
-  "zhHant": "冠軍",
+  "names": {
+    "en": "Champion",
+    "zh-Hans": "冠军",
+    "zh-Hant": "冠軍"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "运动服",

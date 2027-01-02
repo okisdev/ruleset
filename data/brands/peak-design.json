@@ -1,7 +1,9 @@
 {
-  "name": "Peak Design",
-  "zh": "巅峰设计",
-  "zhHant": "巔峯設計",
+  "names": {
+    "en": "Peak Design",
+    "zh-Hans": "巅峰设计",
+    "zh-Hant": "巔峯設計"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "相机包",

@@ -1,7 +1,7 @@
 {
-  "name": "HBO Max",
-  "zh": "HBO Max",
-  "zhHant": "HBO Max",
+  "names": {
+    "en": "HBO Max"
+  },
   "category": "video",
   "type": "streaming",
   "domains": [

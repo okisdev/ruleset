@@ -1,7 +1,7 @@
 {
-  "name": "Sierra Pacific Airlines",
-  "zh": "Sierra Pacific Airlines",
-  "zhHant": "Sierra Pacific Airlines",
+  "names": {
+    "en": "Sierra Pacific Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司"

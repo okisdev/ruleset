@@ -1,7 +1,9 @@
 {
-  "name": "Milwaukee Tool",
-  "zh": "美沃奇",
-  "zhHant": "美沃奇",
+  "names": {
+    "en": "Milwaukee Tool",
+    "zh-Hans": "美沃奇",
+    "zh-Hant": "美沃奇"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "电动工具",

@@ -1,7 +1,7 @@
 {
-  "name": "F45 Training",
-  "zh": "F45 Training",
-  "zhHant": "F45 Training",
+  "names": {
+    "en": "F45 Training"
+  },
   "category": "lifestyle",
   "type": "fitness",
   "about": "团课",

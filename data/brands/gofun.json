@@ -1,7 +1,9 @@
 {
-  "name": "GoFun",
-  "zh": "GoFun 出行",
-  "zhHant": "GoFun 出行",
+  "names": {
+    "en": "GoFun",
+    "zh-Hans": "GoFun 出行",
+    "zh-Hant": "GoFun 出行"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "共享汽车",

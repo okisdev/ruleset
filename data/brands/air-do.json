@@ -1,7 +1,9 @@
 {
-  "name": "Air Do",
-  "zh": "北海道国际航空",
-  "zhHant": "北海道國際航空",
+  "names": {
+    "en": "Air Do",
+    "zh-Hans": "北海道国际航空",
+    "zh-Hant": "北海道國際航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "日本的航空公司",

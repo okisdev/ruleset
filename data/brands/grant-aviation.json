@@ -1,7 +1,7 @@
 {
-  "name": "Grant Aviation",
-  "zh": "Grant Aviation",
-  "zhHant": "Grant Aviation",
+  "names": {
+    "en": "Grant Aviation"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "美国的航空公司",

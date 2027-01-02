@@ -1,7 +1,7 @@
 {
-  "name": "Relatel",
-  "zh": "Relatel",
-  "zhHant": "Relatel",
+  "names": {
+    "en": "Relatel"
+  },
   "owner": "tdc-group",
   "category": "lifestyle",
   "type": "telecom",

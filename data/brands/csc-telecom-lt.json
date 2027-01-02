@@ -1,7 +1,9 @@
 {
-  "name": "CSC Telecom Lithuania",
-  "zh": "CSC Telecom 立陶宛",
-  "zhHant": "CSC Telecom 立陶宛",
+  "names": {
+    "en": "CSC Telecom Lithuania",
+    "zh-Hans": "CSC Telecom 立陶宛",
+    "zh-Hant": "CSC Telecom 立陶宛"
+  },
   "owner": "csc-telecom",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,7 @@
 {
-  "name": "Skyline Express Airlines",
-  "zh": "Skyline Express Airlines",
-  "zhHant": "Skyline Express Airlines",
+  "names": {
+    "en": "Skyline Express Airlines"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "乌克兰的航空公司",

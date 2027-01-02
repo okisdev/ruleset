@@ -1,7 +1,7 @@
 {
-  "name": "O2",
-  "zh": "O2",
-  "zhHant": "O2",
+  "names": {
+    "en": "O2"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的运营商",

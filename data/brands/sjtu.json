@@ -1,7 +1,9 @@
 {
-  "name": "Shanghai Jiao Tong University",
-  "zh": "上海交通大学",
-  "zhHant": "上海交通大學",
+  "names": {
+    "en": "Shanghai Jiao Tong University",
+    "zh-Hans": "上海交通大学",
+    "zh-Hant": "上海交通大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

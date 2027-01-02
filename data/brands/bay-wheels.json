@@ -1,7 +1,7 @@
 {
-  "name": "Bay Wheels",
-  "zh": "Bay Wheels",
-  "zhHant": "Bay Wheels",
+  "names": {
+    "en": "Bay Wheels"
+  },
   "owner": "lyft",
   "category": "lifestyle",
   "type": "bike-sharing",

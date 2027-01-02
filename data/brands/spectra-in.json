@@ -1,7 +1,9 @@
 {
-  "name": "Spectra India",
-  "zh": "Spectra 印度",
-  "zhHant": "Spectra 印度",
+  "names": {
+    "en": "Spectra India",
+    "zh-Hans": "Spectra 印度",
+    "zh-Hant": "Spectra 印度"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

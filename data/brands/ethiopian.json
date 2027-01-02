@@ -1,7 +1,9 @@
 {
-  "name": "Ethiopian Airlines",
-  "zh": "埃塞俄比亚航空",
-  "zhHant": "埃塞俄比亞航空",
+  "names": {
+    "en": "Ethiopian Airlines",
+    "zh-Hans": "埃塞俄比亚航空",
+    "zh-Hant": "埃塞俄比亞航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "航空公司",

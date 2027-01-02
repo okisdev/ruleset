@@ -1,7 +1,7 @@
 {
-  "name": "Recraft",
-  "zh": "Recraft",
-  "zhHant": "Recraft",
+  "names": {
+    "en": "Recraft"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

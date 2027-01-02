@@ -1,7 +1,7 @@
 {
-  "name": "CAVA",
-  "zh": "CAVA",
-  "zhHant": "CAVA",
+  "names": {
+    "en": "CAVA"
+  },
   "category": "lifestyle",
   "type": "restaurant",
   "about": "美国的地中海餐",

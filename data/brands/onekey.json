@@ -1,7 +1,7 @@
 {
-  "name": "OneKey",
-  "zh": "OneKey",
-  "zhHant": "OneKey",
+  "names": {
+    "en": "OneKey"
+  },
   "category": "finance",
   "type": "crypto",
   "domains": [

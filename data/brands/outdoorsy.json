@@ -1,7 +1,7 @@
 {
-  "name": "Outdoorsy",
-  "zh": "Outdoorsy",
-  "zhHant": "Outdoorsy",
+  "names": {
+    "en": "Outdoorsy"
+  },
   "category": "lifestyle",
   "type": "car-rental",
   "about": "房车租赁",

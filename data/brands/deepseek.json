@@ -1,7 +1,7 @@
 {
-  "name": "DeepSeek",
-  "zh": "DeepSeek",
-  "zhHant": "DeepSeek",
+  "names": {
+    "en": "DeepSeek"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

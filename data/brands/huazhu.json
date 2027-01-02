@@ -1,7 +1,9 @@
 {
-  "name": "H World",
-  "zh": "华住会",
-  "zhHant": "華住會",
+  "names": {
+    "en": "H World",
+    "zh-Hans": "华住会",
+    "zh-Hant": "華住會"
+  },
   "owner": "huazhu",
   "category": "lifestyle",
   "type": "lodging",

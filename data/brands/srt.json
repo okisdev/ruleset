@@ -1,7 +1,7 @@
 {
-  "name": "SRT",
-  "zh": "SRT",
-  "zhHant": "SRT",
+  "names": {
+    "en": "SRT"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "韩国的高铁",

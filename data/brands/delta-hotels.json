@@ -1,7 +1,9 @@
 {
-  "name": "Delta Hotels",
-  "zh": "Delta 酒店",
-  "zhHant": "Delta 酒店",
+  "names": {
+    "en": "Delta Hotels",
+    "zh-Hans": "Delta 酒店",
+    "zh-Hant": "Delta 酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

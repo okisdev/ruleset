@@ -1,7 +1,9 @@
 {
-  "name": "Chiba Urban Monorail",
-  "zh": "千叶都市单轨电车",
-  "zhHant": "千葉都市單軌電車",
+  "names": {
+    "en": "Chiba Urban Monorail",
+    "zh-Hans": "千叶都市单轨电车",
+    "zh-Hant": "千葉都市單軌電車"
+  },
   "category": "lifestyle",
   "type": "public-transport",
   "about": "日本的单轨电车",

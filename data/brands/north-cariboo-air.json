@@ -1,7 +1,7 @@
 {
-  "name": "North Cariboo Air",
-  "zh": "North Cariboo Air",
-  "zhHant": "North Cariboo Air",
+  "names": {
+    "en": "North Cariboo Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "加拿大的航空公司",

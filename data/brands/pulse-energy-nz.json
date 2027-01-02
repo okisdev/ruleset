@@ -1,7 +1,7 @@
 {
-  "name": "Pulse Energy",
-  "zh": "Pulse Energy",
-  "zhHant": "Pulse Energy",
+  "names": {
+    "en": "Pulse Energy"
+  },
   "category": "lifestyle",
   "type": "utility",
   "about": "新西兰的能源公司，兼营宽带",

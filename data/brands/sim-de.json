@@ -1,7 +1,7 @@
 {
-  "name": "sim.de",
-  "zh": "sim.de",
-  "zhHant": "sim.de",
+  "names": {
+    "en": "sim.de"
+  },
   "owner": "united-internet",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "SKY Airline",
-  "zh": "智利天空航空",
-  "zhHant": "智利天空航空",
+  "names": {
+    "en": "SKY Airline",
+    "zh-Hans": "智利天空航空",
+    "zh-Hant": "智利天空航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "智利的航空公司",

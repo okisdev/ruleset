@@ -1,7 +1,7 @@
 {
-  "name": "REALLY",
-  "zh": "REALLY",
-  "zhHant": "REALLY",
+  "names": {
+    "en": "REALLY"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的运营商",

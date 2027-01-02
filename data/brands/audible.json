@@ -1,7 +1,7 @@
 {
-  "name": "Audible",
-  "zh": "Audible",
-  "zhHant": "Audible",
+  "names": {
+    "en": "Audible"
+  },
   "owner": "amazon",
   "category": "video",
   "type": "streaming",

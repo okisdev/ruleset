@@ -1,7 +1,7 @@
 {
-  "name": "Sail Internet",
-  "zh": "Sail Internet",
-  "zhHant": "Sail Internet",
+  "names": {
+    "en": "Sail Internet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的宽带",

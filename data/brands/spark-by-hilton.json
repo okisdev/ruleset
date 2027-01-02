@@ -1,7 +1,7 @@
 {
-  "name": "Spark by Hilton",
-  "zh": "Spark by Hilton",
-  "zhHant": "Spark by Hilton",
+  "names": {
+    "en": "Spark by Hilton"
+  },
   "owner": "hilton",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "V2EX",
-  "zh": "V2EX",
-  "zhHant": "V2EX",
+  "names": {
+    "en": "V2EX"
+  },
   "category": "social",
   "type": "social",
   "about": "技术社区",

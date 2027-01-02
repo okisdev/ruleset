@@ -1,7 +1,9 @@
 {
-  "name": "Yinxiang Biji",
-  "zh": "印象笔记",
-  "zhHant": "印象筆記",
+  "names": {
+    "en": "Yinxiang Biji",
+    "zh-Hans": "印象笔记",
+    "zh-Hant": "印象筆記"
+  },
   "category": "productivity",
   "type": "software",
   "about": "笔记",

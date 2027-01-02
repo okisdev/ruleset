@@ -1,7 +1,7 @@
 {
-  "name": "Bul Air",
-  "zh": "Bul Air",
-  "zhHant": "Bul Air",
+  "names": {
+    "en": "Bul Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "保加利亚的航空公司",

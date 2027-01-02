@@ -1,7 +1,9 @@
 {
-  "name": "Phoenix",
-  "zh": "凤凰网",
-  "zhHant": "鳳凰網",
+  "names": {
+    "en": "Phoenix",
+    "zh-Hans": "凤凰网",
+    "zh-Hant": "鳳凰網"
+  },
   "category": "news",
   "type": "news",
   "about": "新闻",

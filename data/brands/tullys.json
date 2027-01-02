@@ -1,7 +1,9 @@
 {
-  "name": "Tully's Coffee",
-  "zh": "塔利咖啡",
-  "zhHant": "塔利咖啡",
+  "names": {
+    "en": "Tully's Coffee",
+    "zh-Hans": "塔利咖啡",
+    "zh-Hant": "塔利咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "日本的咖啡",

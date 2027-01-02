@@ -1,7 +1,7 @@
 {
-  "name": "State Farm",
-  "zh": "State Farm",
-  "zhHant": "State Farm",
+  "names": {
+    "en": "State Farm"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的车险和房屋险",

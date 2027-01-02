@@ -1,7 +1,9 @@
 {
-  "name": "Juejin",
-  "zh": "稀土掘金",
-  "zhHant": "稀土掘金",
+  "names": {
+    "en": "Juejin",
+    "zh-Hans": "稀土掘金",
+    "zh-Hant": "稀土掘金"
+  },
   "owner": "bytedance",
   "category": "developer",
   "type": "social",

@@ -1,7 +1,9 @@
 {
-  "name": "Getui",
-  "zh": "个推",
-  "zhHant": "個推",
+  "names": {
+    "en": "Getui",
+    "zh-Hans": "个推",
+    "zh-Hant": "個推"
+  },
   "category": "platform",
   "type": "software",
   "about": "推送服务",

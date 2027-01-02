@@ -1,7 +1,9 @@
 {
-  "name": "Tim Hortons",
-  "zh": "天好咖啡",
-  "zhHant": "天好咖啡",
+  "names": {
+    "en": "Tim Hortons",
+    "zh-Hans": "天好咖啡",
+    "zh-Hant": "天好咖啡"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "加拿大的咖啡和贝果",

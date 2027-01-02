@@ -1,7 +1,9 @@
 {
-  "name": "Lyca Mobile UK",
-  "zh": "Lyca Mobile 英国",
-  "zhHant": "Lyca Mobile 英國",
+  "names": {
+    "en": "Lyca Mobile UK",
+    "zh-Hans": "Lyca Mobile 英国",
+    "zh-Hant": "Lyca Mobile 英國"
+  },
   "owner": "lycamobile-group",
   "category": "lifestyle",
   "type": "telecom",

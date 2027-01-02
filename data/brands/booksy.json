@@ -1,7 +1,7 @@
 {
-  "name": "Booksy",
-  "zh": "Booksy",
-  "zhHant": "Booksy",
+  "names": {
+    "en": "Booksy"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "美容预约",

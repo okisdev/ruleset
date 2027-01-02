@@ -1,7 +1,9 @@
 {
-  "name": "NVIDIA",
-  "zh": "英伟达",
-  "zhHant": "英偉達",
+  "names": {
+    "en": "NVIDIA",
+    "zh-Hans": "英伟达",
+    "zh-Hant": "英偉達"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "显卡与 GeForce NOW",

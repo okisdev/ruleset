@@ -1,4 +1,4 @@
 {
-  "004dan487": {"name":"Centre Hospitalier Universitaire de La Réunion","zh":"留尼汪大学中心医院","zhHant":"留尼汪大學中心醫院","place":"Saint-Denis","position":[55.444,-20.8908],"domains":["chu-reunion.fr"],"url":"https://www.chu-reunion.fr","established":2011,"links":2},
-  "05sp49d91": {"name":"Clinique Les orchidées","aliases":["Clinique Jeanne d'Arc"],"place":"Le Port","position":[55.2959,-20.9364],"domains":["clinifutur.net"],"url":"https://www.clinifutur.net/fr/clinique-des-orchidees","established":1970,"links":1}
+  "004dan487": {"names":{"en":"Centre Hospitalier Universitaire de La Réunion","zh-Hans":"留尼汪大学中心医院","zh-Hant":"留尼汪大學中心醫院"},"place":"Saint-Denis","position":[55.444,-20.8908],"domains":["chu-reunion.fr"],"url":"https://www.chu-reunion.fr","established":2011,"links":2},
+  "05sp49d91": {"names":{"en":"Clinique Les orchidées"},"aliases":["Clinique Jeanne d'Arc"],"place":"Le Port","position":[55.2959,-20.9364],"domains":["clinifutur.net"],"url":"https://www.clinifutur.net/fr/clinique-des-orchidees","established":1970,"links":1}
 }

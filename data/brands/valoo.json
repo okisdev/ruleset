@@ -1,7 +1,7 @@
 {
-  "name": "Valoo",
-  "zh": "Valoo",
-  "zhHant": "Valoo",
+  "names": {
+    "en": "Valoo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "芬兰的宽带",

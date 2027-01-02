@@ -1,7 +1,7 @@
 {
-  "name": "kernel.org",
-  "zh": "kernel.org",
-  "zhHant": "kernel.org",
+  "names": {
+    "en": "kernel.org"
+  },
   "category": "developer",
   "type": "software",
   "about": "软件源",

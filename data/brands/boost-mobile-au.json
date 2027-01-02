@@ -1,7 +1,9 @@
 {
-  "name": "Boost Mobile Australia",
-  "zh": "Boost Mobile 澳大利亚",
-  "zhHant": "Boost Mobile 澳洲",
+  "names": {
+    "en": "Boost Mobile Australia",
+    "zh-Hans": "Boost Mobile 澳大利亚",
+    "zh-Hant": "Boost Mobile 澳洲"
+  },
   "owner": "telstra-group",
   "category": "lifestyle",
   "type": "telecom",

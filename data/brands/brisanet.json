@@ -1,7 +1,7 @@
 {
-  "name": "Brisanet",
-  "zh": "Brisanet",
-  "zhHant": "Brisanet",
+  "names": {
+    "en": "Brisanet"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴西的运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Airband",
-  "zh": "Airband",
-  "zhHant": "Airband",
+  "names": {
+    "en": "Airband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "英国的宽带",

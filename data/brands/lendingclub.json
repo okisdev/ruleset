@@ -1,7 +1,7 @@
 {
-  "name": "LendingClub",
-  "zh": "LendingClub",
-  "zhHant": "LendingClub",
+  "names": {
+    "en": "LendingClub"
+  },
   "category": "finance",
   "type": "credit",
   "about": "美国的个人贷款",

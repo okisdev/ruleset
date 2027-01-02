@@ -1,8 +1,8 @@
 {
-  "daugavpils": {"name":"Daugavpils","zh":"陶格夫匹尔斯","zhHant":"陶格夫匹爾斯","subdivision":"DGV","position":[26.51,55.88],"timezone":"Europe/Riga","population":110000,"wikidata":"Q80021"},
-  "jelgava": {"name":"Jelgava","zh":"叶尔加瓦","zhHant":"葉爾加瓦","subdivision":"JEL","position":[23.7128,56.6527],"timezone":"Europe/Riga","population":67000,"wikidata":"Q179830"},
-  "liepaga": {"name":"Liepaga","zh":"利耶帕亚","zhHant":"利耶帕亞","subdivision":"LPX","position":[21.01,56.51],"timezone":"Europe/Riga","population":85000,"wikidata":"Q167668"},
-  "rezekne": {"name":"Rēzekne","zh":"雷泽克内","zhHant":"雷澤克內","subdivision":"REZ","position":[27.3166,56.5],"timezone":"Europe/Riga","population":38000,"wikidata":"Q180379"},
-  "riga": {"name":"Riga","zh":"里加","zhHant":"里加","subdivision":"RIX","position":[24.1,56.95],"timezone":"Europe/Riga","population":740000,"wikidata":"Q1773"},
-  "ventspils": {"name":"Ventspils","zh":"文茨皮尔斯","zhHant":"文茨皮爾斯","subdivision":"VEN","position":[21.5606,57.3899],"timezone":"Europe/Riga","population":43000,"wikidata":"Q104036"}
+  "daugavpils": {"names":{"en":"Daugavpils","zh-Hans":"陶格夫匹尔斯","zh-Hant":"陶格夫匹爾斯"},"subdivision":"DGV","position":[26.51,55.88],"timezone":"Europe/Riga","population":110000,"wikidata":"Q80021"},
+  "jelgava": {"names":{"en":"Jelgava","zh-Hans":"叶尔加瓦","zh-Hant":"葉爾加瓦"},"subdivision":"JEL","position":[23.7128,56.6527],"timezone":"Europe/Riga","population":67000,"wikidata":"Q179830"},
+  "liepaga": {"names":{"en":"Liepaga","zh-Hans":"利耶帕亚","zh-Hant":"利耶帕亞"},"subdivision":"LPX","position":[21.01,56.51],"timezone":"Europe/Riga","population":85000,"wikidata":"Q167668"},
+  "rezekne": {"names":{"en":"Rēzekne","zh-Hans":"雷泽克内","zh-Hant":"雷澤克內"},"subdivision":"REZ","position":[27.3166,56.5],"timezone":"Europe/Riga","population":38000,"wikidata":"Q180379"},
+  "riga": {"names":{"en":"Riga","zh-Hans":"里加","zh-Hant":"里加"},"subdivision":"RIX","position":[24.1,56.95],"timezone":"Europe/Riga","population":740000,"wikidata":"Q1773"},
+  "ventspils": {"names":{"en":"Ventspils","zh-Hans":"文茨皮尔斯","zh-Hant":"文茨皮爾斯"},"subdivision":"VEN","position":[21.5606,57.3899],"timezone":"Europe/Riga","population":43000,"wikidata":"Q104036"}
 }

@@ -1,7 +1,7 @@
 {
-  "name": "Circle",
-  "zh": "Circle",
-  "zhHant": "Circle",
+  "names": {
+    "en": "Circle"
+  },
   "category": "finance",
   "type": "crypto",
   "about": "稳定币发行商",

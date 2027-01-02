@@ -1,7 +1,7 @@
 {
-  "name": "Rumble",
-  "zh": "Rumble",
-  "zhHant": "Rumble",
+  "names": {
+    "en": "Rumble"
+  },
   "category": "video",
   "type": "streaming",
   "about": "视频",

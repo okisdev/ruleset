@@ -1,7 +1,7 @@
 {
-  "name": "Garena",
-  "zh": "Garena",
-  "zhHant": "Garena",
+  "names": {
+    "en": "Garena"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "东南亚的游戏平台",

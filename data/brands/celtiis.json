@@ -1,7 +1,7 @@
 {
-  "name": "Celtiis",
-  "zh": "Celtiis",
-  "zhHant": "Celtiis",
+  "names": {
+    "en": "Celtiis"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "贝宁的运营商",

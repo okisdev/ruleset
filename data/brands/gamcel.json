@@ -1,7 +1,7 @@
 {
-  "name": "Gamcel",
-  "zh": "Gamcel",
-  "zhHant": "Gamcel",
+  "names": {
+    "en": "Gamcel"
+  },
   "owner": "gamtel",
   "category": "lifestyle",
   "type": "telecom",

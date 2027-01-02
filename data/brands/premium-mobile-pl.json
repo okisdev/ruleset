@@ -1,7 +1,9 @@
 {
-  "name": "Premium Mobile Poland",
-  "zh": "Premium Mobile 波兰",
-  "zhHant": "Premium Mobile 波蘭",
+  "names": {
+    "en": "Premium Mobile Poland",
+    "zh-Hans": "Premium Mobile 波兰",
+    "zh-Hant": "Premium Mobile 波蘭"
+  },
   "owner": "polsat-plus",
   "category": "lifestyle",
   "type": "telecom",

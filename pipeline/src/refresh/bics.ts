@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { download, downloadTo } from '../download.ts';
 import type { Institution } from '../formats.ts';
+import { languageOf, type Columns, namesOf } from '../spelling.ts';
 import { data } from '../paths.ts';
 import { noticeOf } from '../subjects/bics.ts';
 import type { Institutions } from '../subjects/subject.ts';
@@ -12,7 +13,7 @@ interface OtherName {
   name: string;
   type?: string;
 }
-type Name = Omit<Institution, 'lei'>;
+type Name = Required<Pick<Columns, 'name'>> & Pick<Columns, 'local'>;
 
 const root = join(data, 'generated/bics');
 const page = 'https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files';
@@ -46,7 +47,7 @@ const latin = [
 ];
 
 /** The legal name, and one in Latin letters when the legal one is in another script. */
-export function namesOf({
+export function legalNames({
   legalName,
   otherNames = [],
   transliteratedOtherNames = [],
@@ -83,7 +84,12 @@ export function tableOf(rows: { lei: string; bic: string }[], entities: Map<stri
     const { lei, name, local } = candidates[0];
     const region = code.slice(4, 6).toLowerCase();
     if (!territories.has(region)) territories.set(region, new Map());
-    territories.get(region)!.set(code, { name, ...(local ? { local } : {}), lei });
+    /* A Greek name with more Latin letters than Greek ones is still the one of the place. */
+    const own = local && languageOf(local, region) === 'en' ? { local } : {};
+    territories.get(region)!.set(code, {
+      names: { ...namesOf({ name, ...own }, region), ...(own.local ? {} : namesOf({ name: local }, region)) },
+      lei,
+    });
   }
   return territories;
 }
@@ -107,7 +113,7 @@ async function readEntities(leis: string[]) {
   for (let index = 0; index < leis.length; index += batch) {
     const started = Date.now();
     const { data } = JSON.parse(String(await download(records + leis.slice(index, index + batch).join(','))));
-    for (const { id, attributes } of data) entities.set(id, namesOf(attributes.entity));
+    for (const { id, attributes } of data) entities.set(id, legalNames(attributes.entity));
     await new Promise((resolve) => setTimeout(resolve, Math.max(0, pause - (Date.now() - started))));
   }
   return entities;

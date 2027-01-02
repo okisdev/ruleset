@@ -1,7 +1,7 @@
 {
-  "name": "Simply Broadband",
-  "zh": "Simply Broadband",
-  "zhHant": "Simply Broadband",
+  "names": {
+    "en": "Simply Broadband"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

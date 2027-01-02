@@ -1,7 +1,9 @@
 {
-  "name": "Huolala",
-  "zh": "货拉拉",
-  "zhHant": "貨拉拉",
+  "names": {
+    "en": "Huolala",
+    "zh-Hans": "货拉拉",
+    "zh-Hant": "貨拉拉"
+  },
   "owner": "lalatech",
   "category": "lifestyle",
   "type": "courier",

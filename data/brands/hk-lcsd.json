@@ -1,7 +1,9 @@
 {
-  "name": "LCSD",
-  "zh": "康乐及文化事务署",
-  "zhHant": "康樂及文化事務署",
+  "names": {
+    "en": "LCSD",
+    "zh-Hans": "康乐及文化事务署",
+    "zh-Hant": "康樂及文化事務署"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "香港的场地与图书馆",

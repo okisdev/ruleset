@@ -1,7 +1,9 @@
 {
-  "name": "Moov Africa Mali",
-  "zh": "Moov Africa 马里",
-  "zhHant": "Moov Africa 馬里",
+  "names": {
+    "en": "Moov Africa Mali",
+    "zh-Hans": "Moov Africa 马里",
+    "zh-Hant": "Moov Africa 馬里"
+  },
   "owner": "maroc-telecom-group",
   "category": "lifestyle",
   "type": "telecom",

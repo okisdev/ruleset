@@ -1,7 +1,7 @@
 {
-  "name": "Morrisons",
-  "zh": "Morrisons",
-  "zhHant": "Morrisons",
+  "names": {
+    "en": "Morrisons"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "英国的超市",

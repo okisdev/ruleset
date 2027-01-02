@@ -1,7 +1,7 @@
 {
-  "name": "Tokamóvil",
-  "zh": "Tokamóvil",
-  "zhHant": "Tokamóvil",
+  "names": {
+    "en": "Tokamóvil"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的虚拟运营商",

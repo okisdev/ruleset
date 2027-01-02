@@ -1,7 +1,7 @@
 {
-  "name": "Pure Telecom",
-  "zh": "Pure Telecom",
-  "zhHant": "Pure Telecom",
+  "names": {
+    "en": "Pure Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "爱尔兰的宽带",

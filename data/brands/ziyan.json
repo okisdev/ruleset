@@ -1,7 +1,9 @@
 {
-  "name": "Ziyan",
-  "zh": "紫燕百味鸡",
-  "zhHant": "紫燕百味雞",
+  "names": {
+    "en": "Ziyan",
+    "zh-Hans": "紫燕百味鸡",
+    "zh-Hant": "紫燕百味雞"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "卤味",

@@ -1,7 +1,9 @@
 {
-  "name": "Carter's",
-  "zh": "卡特",
-  "zhHant": "卡特",
+  "names": {
+    "en": "Carter's",
+    "zh-Hans": "卡特",
+    "zh-Hant": "卡特"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "童装",

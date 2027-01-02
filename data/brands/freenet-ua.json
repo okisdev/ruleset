@@ -1,7 +1,9 @@
 {
-  "name": "Freenet Ukraine",
-  "zh": "Freenet 乌克兰",
-  "zhHant": "Freenet 烏克蘭",
+  "names": {
+    "en": "Freenet Ukraine",
+    "zh-Hans": "Freenet 乌克兰",
+    "zh-Hant": "Freenet 烏克蘭"
+  },
   "owner": "neqsol",
   "category": "lifestyle",
   "type": "telecom",

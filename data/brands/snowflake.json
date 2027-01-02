@@ -1,7 +1,7 @@
 {
-  "name": "Snowflake",
-  "zh": "Snowflake",
-  "zhHant": "Snowflake",
+  "names": {
+    "en": "Snowflake"
+  },
   "category": "developer",
   "type": "software",
   "about": "数据仓库",

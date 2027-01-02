@@ -1,7 +1,9 @@
 {
-  "name": "Wanpy",
-  "zh": "顽皮",
-  "zhHant": "頑皮",
+  "names": {
+    "en": "Wanpy",
+    "zh-Hans": "顽皮",
+    "zh-Hant": "頑皮"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "宠物零食",

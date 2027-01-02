@@ -1,7 +1,7 @@
 {
-  "name": "Scorch",
-  "zh": "Scorch",
-  "zhHant": "Scorch",
+  "names": {
+    "en": "Scorch"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "新西兰的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "emnify",
-  "zh": "emnify",
-  "zhHant": "emnify",
+  "names": {
+    "en": "emnify"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

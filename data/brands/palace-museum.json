@@ -1,7 +1,9 @@
 {
-  "name": "The Palace Museum",
-  "zh": "故宫博物院",
-  "zhHant": "故宮博物院",
+  "names": {
+    "en": "The Palace Museum",
+    "zh-Hans": "故宫博物院",
+    "zh-Hant": "故宮博物院"
+  },
   "category": "lifestyle",
   "type": "attraction",
   "about": "北京的博物馆",

@@ -1,7 +1,7 @@
 {
-  "name": "Solidarnost Mobile",
-  "zh": "Solidarnost Mobile",
-  "zhHant": "Solidarnost Mobile",
+  "names": {
+    "en": "Solidarnost Mobile"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "俄罗斯的虚拟运营商",

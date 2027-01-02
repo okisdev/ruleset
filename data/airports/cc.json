@@ -1,3 +1,3 @@
 {
-  "cocos-islands-airport": {"iata":"CCK","icao":"YPCC","type":"large","name":"Cocos Islands Airport","zh":"科科斯机场","zhHant":"科科斯機場","city":"cc-west-island","timezone":"Indian/Cocos","position":[96.8341,-12.1922]}
+  "cocos-islands-airport": {"iata":"CCK","icao":"YPCC","type":"large","names":{"en":"Cocos Islands Airport","zh-Hans":"科科斯机场","zh-Hant":"科科斯機場"},"city":"cc-west-island","timezone":"Indian/Cocos","position":[96.8341,-12.1922]}
 }

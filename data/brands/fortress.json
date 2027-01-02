@@ -1,7 +1,9 @@
 {
-  "name": "Fortress",
-  "zh": "丰泽",
-  "zhHant": "豐澤",
+  "names": {
+    "en": "Fortress",
+    "zh-Hans": "丰泽",
+    "zh-Hant": "豐澤"
+  },
   "owner": "as-watson",
   "category": "shopping",
   "type": "electronics",

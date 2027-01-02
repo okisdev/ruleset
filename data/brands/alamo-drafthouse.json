@@ -1,7 +1,7 @@
 {
-  "name": "Alamo Drafthouse",
-  "zh": "Alamo Drafthouse",
-  "zhHant": "Alamo Drafthouse",
+  "names": {
+    "en": "Alamo Drafthouse"
+  },
   "category": "lifestyle",
   "type": "cinema",
   "about": "美国的影院",

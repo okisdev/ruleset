@@ -1,7 +1,9 @@
 {
-  "name": "COMMUNE",
-  "zh": "幻师",
-  "zhHant": "幻師",
+  "names": {
+    "en": "COMMUNE",
+    "zh-Hans": "幻师",
+    "zh-Hant": "幻師"
+  },
   "category": "lifestyle",
   "type": "bar",
   "about": "餐酒吧",

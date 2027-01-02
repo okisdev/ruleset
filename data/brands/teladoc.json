@@ -1,7 +1,7 @@
 {
-  "name": "Teladoc",
-  "zh": "Teladoc",
-  "zhHant": "Teladoc",
+  "names": {
+    "en": "Teladoc"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "美国的网上问诊",

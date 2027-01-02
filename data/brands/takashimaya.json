@@ -1,7 +1,9 @@
 {
-  "name": "Takashimaya",
-  "zh": "高岛屋",
-  "zhHant": "高島屋",
+  "names": {
+    "en": "Takashimaya",
+    "zh-Hans": "高岛屋",
+    "zh-Hant": "高島屋"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "日本的百货公司",

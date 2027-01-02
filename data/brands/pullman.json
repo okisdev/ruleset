@@ -1,7 +1,9 @@
 {
-  "name": "Pullman",
-  "zh": "铂尔曼酒店",
-  "zhHant": "鉑爾曼酒店",
+  "names": {
+    "en": "Pullman",
+    "zh-Hans": "铂尔曼酒店",
+    "zh-Hant": "鉑爾曼酒店"
+  },
   "owner": "accor",
   "category": "lifestyle",
   "type": "lodging",

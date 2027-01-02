@@ -1,7 +1,9 @@
 {
-  "name": "Chong Hing Bank",
-  "zh": "创兴银行",
-  "zhHant": "創興銀行",
+  "names": {
+    "en": "Chong Hing Bank",
+    "zh-Hans": "创兴银行",
+    "zh-Hant": "創興銀行"
+  },
   "category": "finance",
   "type": "bank",
   "domains": [

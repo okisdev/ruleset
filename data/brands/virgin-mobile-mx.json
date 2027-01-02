@@ -1,7 +1,9 @@
 {
-  "name": "Virgin Mobile Mexico",
-  "zh": "Virgin Mobile 墨西哥",
-  "zhHant": "Virgin Mobile 墨西哥",
+  "names": {
+    "en": "Virgin Mobile Mexico",
+    "zh-Hans": "Virgin Mobile 墨西哥",
+    "zh-Hant": "Virgin Mobile 墨西哥"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "墨西哥的虚拟运营商",

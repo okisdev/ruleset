@@ -1,7 +1,7 @@
 {
-  "name": "Nothing",
-  "zh": "Nothing",
-  "zhHant": "Nothing",
+  "names": {
+    "en": "Nothing"
+  },
   "category": "platform",
   "type": "electronics",
   "domains": [

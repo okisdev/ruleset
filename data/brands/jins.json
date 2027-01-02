@@ -1,7 +1,9 @@
 {
-  "name": "JINS",
-  "zh": "睛姿",
-  "zhHant": "睛姿",
+  "names": {
+    "en": "JINS",
+    "zh-Hans": "睛姿",
+    "zh-Hant": "睛姿"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "日系眼镜",

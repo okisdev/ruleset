@@ -1,7 +1,9 @@
 {
-  "name": "China Airlines",
-  "zh": "中华航空",
-  "zhHant": "中華航空",
+  "names": {
+    "en": "China Airlines",
+    "zh-Hans": "中华航空",
+    "zh-Hant": "中華航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "台湾的航空公司",

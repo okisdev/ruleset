@@ -1,7 +1,9 @@
 {
-  "name": "Moen",
-  "zh": "摩恩",
-  "zhHant": "摩恩",
+  "names": {
+    "en": "Moen",
+    "zh-Hans": "摩恩",
+    "zh-Hant": "摩恩"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "水龙头",

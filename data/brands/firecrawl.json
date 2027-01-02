@@ -1,7 +1,7 @@
 {
-  "name": "Firecrawl",
-  "zh": "Firecrawl",
-  "zhHant": "Firecrawl",
+  "names": {
+    "en": "Firecrawl"
+  },
   "category": "ai",
   "type": "ai",
   "about": "网页抓取",

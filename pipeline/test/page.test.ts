@@ -3,11 +3,11 @@ import test from 'node:test';
 import { buildPage } from '../src/publish/page.ts';
 import { transportFiles } from '../src/publish/transport.ts';
 import { load, sample } from './sample.ts';
-import { city } from './transport-sample.ts';
+import { called, city } from './transport-sample.ts';
 
 const files = sample();
 const { iata: _, icao: __, brand: ___, ...rest } = files['airports/hk.json']['hong-kong-airport'];
-files['airports/hk.json']['kai-tak-airport'] = { ...rest, status: 'closed', name: 'Kai Tak Airport' };
+files['airports/hk.json']['kai-tak-airport'] = { ...rest, status: 'closed', ...called('Kai Tak Airport') };
 files['travel/airport-stations.json'] = [{ place: 'airport', airport: 'hk-hong-kong-airport' }];
 const source = load(files);
 const network = city();
@@ -28,9 +28,7 @@ test('the page knows a network by its names, what it can do, who runs it and the
   const [{ capabilities, ...entry }] = page.transport;
   assert.deepEqual(entry, {
     id: 'xx-city',
-    name: 'Sample City',
-    zh: '样本市',
-    zhHant: '样本市',
+    names: { en: 'Sample City', 'zh-Hans': '样本市', 'zh-Hant': '樣本市' },
     aliases: ['City rail'],
     regions: ['xx'],
     modes: ['metro', 'bus'],

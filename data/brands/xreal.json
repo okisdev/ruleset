@@ -1,7 +1,7 @@
 {
-  "name": "XREAL",
-  "zh": "XREAL",
-  "zhHant": "XREAL",
+  "names": {
+    "en": "XREAL"
+  },
   "category": "shopping",
   "type": "electronics",
   "about": "智能眼镜",

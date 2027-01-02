@@ -1,7 +1,7 @@
 {
-  "name": "Bendigo Telco",
-  "zh": "Bendigo Telco",
-  "zhHant": "Bendigo Telco",
+  "names": {
+    "en": "Bendigo Telco"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "澳大利亚的虚拟运营商",

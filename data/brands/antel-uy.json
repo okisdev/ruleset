@@ -1,7 +1,7 @@
 {
-  "name": "Antel",
-  "zh": "Antel",
-  "zhHant": "Antel",
+  "names": {
+    "en": "Antel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "乌拉圭的运营商",

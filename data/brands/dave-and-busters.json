@@ -1,7 +1,7 @@
 {
-  "name": "Dave & Buster's",
-  "zh": "Dave & Buster's",
-  "zhHant": "Dave & Buster's",
+  "names": {
+    "en": "Dave & Buster's"
+  },
   "category": "lifestyle",
   "type": "entertainment",
   "about": "美国的街机餐厅",

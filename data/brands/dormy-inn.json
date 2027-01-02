@@ -1,7 +1,9 @@
 {
-  "name": "Dormy Inn",
-  "zh": "多美迎酒店",
-  "zhHant": "多美迎酒店",
+  "names": {
+    "en": "Dormy Inn",
+    "zh-Hans": "多美迎酒店",
+    "zh-Hant": "多美迎酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "日本的温泉商务酒店",

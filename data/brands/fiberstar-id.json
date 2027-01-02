@@ -1,7 +1,7 @@
 {
-  "name": "FiberStar",
-  "zh": "FiberStar",
-  "zhHant": "FiberStar",
+  "names": {
+    "en": "FiberStar"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

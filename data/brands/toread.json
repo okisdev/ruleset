@@ -1,7 +1,9 @@
 {
-  "name": "Toread",
-  "zh": "探路者",
-  "zhHant": "探路者",
+  "names": {
+    "en": "Toread",
+    "zh-Hans": "探路者",
+    "zh-Hant": "探路者"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "户外装备",

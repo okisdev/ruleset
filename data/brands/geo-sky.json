@@ -1,7 +1,7 @@
 {
-  "name": "Geo Sky",
-  "zh": "Geo Sky",
-  "zhHant": "Geo Sky",
+  "names": {
+    "en": "Geo Sky"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "格鲁吉亚的货运航空公司",

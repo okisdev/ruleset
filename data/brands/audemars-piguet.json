@@ -1,7 +1,9 @@
 {
-  "name": "Audemars Piguet",
-  "zh": "爱彼",
-  "zhHant": "愛彼",
+  "names": {
+    "en": "Audemars Piguet",
+    "zh-Hans": "爱彼",
+    "zh-Hant": "愛彼"
+  },
   "category": "shopping",
   "type": "jewelry",
   "about": "腕表",

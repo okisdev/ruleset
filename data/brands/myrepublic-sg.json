@@ -1,7 +1,9 @@
 {
-  "name": "MyRepublic Singapore",
-  "zh": "MyRepublic 新加坡",
-  "zhHant": "MyRepublic 新加坡",
+  "names": {
+    "en": "MyRepublic Singapore",
+    "zh-Hans": "MyRepublic 新加坡",
+    "zh-Hant": "MyRepublic 新加坡"
+  },
   "owner": "starhub",
   "category": "lifestyle",
   "type": "telecom",

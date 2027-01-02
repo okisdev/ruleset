@@ -1,3 +1,3 @@
 {
-  "024vfck88": {"name":"Palau Community College","zh":"帛琉社区大学","zhHant":"帛琉社區大學","aliases":["Micronesian Occupational College","PCC"],"place":"Koror","position":[134.4741,7.3429],"domains":["pcc.palau.edu"],"url":"https://pcc.palau.edu","established":1969,"links":8}
+  "024vfck88": {"names":{"en":"Palau Community College","zh-Hans":"帛琉社区大学","zh-Hant":"帛琉社區大學"},"aliases":["Micronesian Occupational College","PCC"],"place":"Koror","position":[134.4741,7.3429],"domains":["pcc.palau.edu"],"url":"https://pcc.palau.edu","established":1969,"links":8}
 }

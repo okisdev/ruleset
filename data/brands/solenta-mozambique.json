@@ -1,7 +1,7 @@
 {
-  "name": "Solenta Aviation Mozambique",
-  "zh": "Solenta Aviation Mozambique",
-  "zhHant": "Solenta Aviation Mozambique",
+  "names": {
+    "en": "Solenta Aviation Mozambique"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "莫桑比克的航空公司",

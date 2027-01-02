@@ -1,7 +1,9 @@
 {
-  "name": "Weave Indonesia",
-  "zh": "Weave 印度尼西亚",
-  "zhHant": "Weave 印尼",
+  "names": {
+    "en": "Weave Indonesia",
+    "zh-Hans": "Weave 印度尼西亚",
+    "zh-Hant": "Weave 印尼"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度尼西亚的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Afghan Telecom",
-  "zh": "Afghan Telecom",
-  "zhHant": "Afghan Telecom",
+  "names": {
+    "en": "Afghan Telecom"
+  },
   "owner": "afghan-telecom",
   "category": "lifestyle",
   "type": "telecom",

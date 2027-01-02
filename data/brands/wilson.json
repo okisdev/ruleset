@@ -1,7 +1,9 @@
 {
-  "name": "Wilson",
-  "zh": "威尔胜",
-  "zhHant": "威爾勝",
+  "names": {
+    "en": "Wilson",
+    "zh-Hans": "威尔胜",
+    "zh-Hant": "威爾勝"
+  },
   "category": "shopping",
   "type": "sporting-goods",
   "about": "网球与篮球",

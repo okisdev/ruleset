@@ -1,7 +1,9 @@
 {
-  "name": "Yami",
-  "zh": "亚米",
-  "zhHant": "亞米",
+  "names": {
+    "en": "Yami",
+    "zh-Hans": "亚米",
+    "zh-Hant": "亞米"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "北美的亚洲食品电商",

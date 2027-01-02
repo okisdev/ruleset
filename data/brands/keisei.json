@@ -1,7 +1,9 @@
 {
-  "name": "Keisei",
-  "zh": "京成电铁",
-  "zhHant": "京成電鐵",
+  "names": {
+    "en": "Keisei",
+    "zh-Hans": "京成电铁",
+    "zh-Hant": "京成電鐵"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "成田机场的私铁",

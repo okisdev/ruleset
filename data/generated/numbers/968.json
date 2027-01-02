@@ -1,14 +1,14 @@
 {
   "places": [
-    {"name":"Dhofar & Al Wusta"},
-    {"name":"Muscat"},
-    {"name":"A’Dakhliyah, Al Sharqiya & A’Dhahira"},
-    {"name":"Al Batinah & Musandam"}
+    {"names":{"en":"Dhofar & Al Wusta"}},
+    {"names":{"en":"Muscat"}},
+    {"names":{"en":"A’Dakhliyah, Al Sharqiya & A’Dhahira"}},
+    {"names":{"en":"Al Batinah & Musandam"}}
   ],
   "carriers": [
-    {"name":"Ooredoo"},
-    {"name":"Omantel"},
-    {"name":"Vodafone Oman"}
+    {"names":{"en":"Ooredoo"}},
+    {"names":{"en":"Omantel"}},
+    {"names":{"en":"Vodafone Oman"}}
   ],
   "prefixes": {
     "9681": [null,0],

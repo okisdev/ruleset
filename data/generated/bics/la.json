@@ -1,15 +1,15 @@
 {
-  "ANZBLALA": {"name":"AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED","lei":"JHE42UYNWWTJB8YTTU19"},
-  "BKCHLALA": {"name":"BANK OF CHINA LIMITED","local":"中国银行股份有限公司","lei":"54930053HGCFWVHYZX42"},
-  "BKKBLALA": {"name":"BANGKOK BANK PUBLIC COMPANY LIMITED","local":"บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)","lei":"549300CCL2BKJGMYXV60"},
-  "FCBKLALA": {"name":"FIRST COMMERCIAL BANK, LTD.","lei":"5493003NOCSC6LUWUF03"},
-  "ICBKLALA": {"name":"Industrial and Commercial Bank of China Limited","local":"中国工商银行股份有限公司","lei":"5493002ERZU2K9PZDL40"},
-  "LAOBLALA": {"name":"LAO BULLION BANK CO., LTD","lei":"254900B30WSY6C7NY138"},
-  "LPDRLALA": {"name":"BANK OF THE LAO PDR","lei":"549300AC3RD9IDVLRC39"},
-  "MBBELALA": {"name":"MALAYAN BANKING BERHAD","lei":"5493004OT3TOY404V310"},
-  "MSCBLALA": {"name":"NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN QUÂN ĐỘI","lei":"5493007XE88E8JRNTJ93"},
-  "PBBELALA": {"name":"PUBLIC BANK BERHAD","lei":"549300L2RSQCVMOHGM20"},
-  "PSVBLALA": {"name":"PHONGSAVANH BANK LIMITED","lei":"213800Z1OEDYC7RETU96"},
-  "SICOLALA": {"name":"THE SIAM COMMERCIAL BANK PUBLIC COMPANY LIMITED","local":"บริษัท ธนาคารไทยพาณิชย์ จำกัด (มหาชน)","lei":"54930068OELHUBHH1U03"},
-  "TACBLALT": {"name":"Taiwan Cooperative Bank Ltd","local":"合作金庫商業銀行股份有限公司","lei":"549300YDSMM4FBAIKF69"}
+  "ANZBLALA": {"names":{"en":"AUSTRALIA AND NEW ZEALAND BANKING GROUP LIMITED"},"lei":"JHE42UYNWWTJB8YTTU19"},
+  "BKCHLALA": {"names":{"en":"BANK OF CHINA LIMITED","zh-Hans":"中国银行股份有限公司"},"lei":"54930053HGCFWVHYZX42"},
+  "BKKBLALA": {"names":{"en":"BANGKOK BANK PUBLIC COMPANY LIMITED","th":"บริษัท ธนาคารกรุงเทพ จำกัด (มหาชน)"},"lei":"549300CCL2BKJGMYXV60"},
+  "FCBKLALA": {"names":{"en":"FIRST COMMERCIAL BANK, LTD."},"lei":"5493003NOCSC6LUWUF03"},
+  "ICBKLALA": {"names":{"en":"Industrial and Commercial Bank of China Limited","zh-Hans":"中国工商银行股份有限公司"},"lei":"5493002ERZU2K9PZDL40"},
+  "LAOBLALA": {"names":{"en":"LAO BULLION BANK CO., LTD"},"lei":"254900B30WSY6C7NY138"},
+  "LPDRLALA": {"names":{"en":"BANK OF THE LAO PDR"},"lei":"549300AC3RD9IDVLRC39"},
+  "MBBELALA": {"names":{"en":"MALAYAN BANKING BERHAD"},"lei":"5493004OT3TOY404V310"},
+  "MSCBLALA": {"names":{"en":"NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN QUÂN ĐỘI"},"lei":"5493007XE88E8JRNTJ93"},
+  "PBBELALA": {"names":{"en":"PUBLIC BANK BERHAD"},"lei":"549300L2RSQCVMOHGM20"},
+  "PSVBLALA": {"names":{"en":"PHONGSAVANH BANK LIMITED"},"lei":"213800Z1OEDYC7RETU96"},
+  "SICOLALA": {"names":{"en":"THE SIAM COMMERCIAL BANK PUBLIC COMPANY LIMITED","th":"บริษัท ธนาคารไทยพาณิชย์ จำกัด (มหาชน)"},"lei":"54930068OELHUBHH1U03"},
+  "TACBLALT": {"names":{"en":"Taiwan Cooperative Bank Ltd","zh-Hant":"合作金庫商業銀行股份有限公司"},"lei":"549300YDSMM4FBAIKF69"}
 }

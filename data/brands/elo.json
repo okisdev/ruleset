@@ -1,7 +1,7 @@
 {
-  "name": "Elo",
-  "zh": "Elo",
-  "zhHant": "Elo",
+  "names": {
+    "en": "Elo"
+  },
   "category": "finance",
   "type": "payment",
   "about": "银行卡组织",

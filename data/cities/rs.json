@@ -1,10 +1,10 @@
 {
-  "belgrade": {"name":"Belgrade","zh":"贝尔格莱德","zhHant":"貝爾格萊德","subdivision":"00","position":[20.466,44.8206],"timezone":"Europe/Belgrade","population":1100000,"wikidata":"Q3711"},
-  "cacak": {"name":"Čačak","zh":"查查克","zhHant":"查查克","subdivision":"17","position":[20.3301,43.8897],"timezone":"Europe/Belgrade","population":170000,"wikidata":"Q208038"},
-  "kragujevac": {"name":"Kragujevac","zh":"克拉古耶瓦茨","zhHant":"克拉古耶瓦茨","subdivision":"12","position":[20.92,44.02],"timezone":"Europe/Belgrade","population":170000,"wikidata":"Q167394"},
-  "kraljevo": {"name":"Kraljevo","zh":"克拉列沃","zhHant":"克拉列沃","subdivision":"18","position":[20.687,43.7234],"timezone":"Europe/Belgrade","wikidata":"Q206317"},
-  "nis": {"name":"Niš","zh":"尼什","zhHant":"尼什","subdivision":"20","position":[21.9,43.3304],"timezone":"Europe/Belgrade","population":250000,"wikidata":"Q129259"},
-  "novi-sad": {"name":"Novi Sad","zh":"诺维萨德","zhHant":"諾維薩德","subdivision":"06","position":[19.8499,45.2504],"timezone":"Europe/Belgrade","population":230000,"wikidata":"Q55630"},
-  "subotica": {"name":"Subotica","zh":"苏博蒂察","zhHant":"蘇博蒂察","subdivision":"01","position":[19.68,46.07],"timezone":"Europe/Belgrade","population":100000,"wikidata":"Q170287"},
-  "zrenjanin": {"name":"Zrenjanin","zh":"兹雷尼亚宁","zhHant":"茲雷尼亞寧","subdivision":"02","position":[20.3995,45.3786],"timezone":"Europe/Belgrade","population":64000,"wikidata":"Q201125"}
+  "belgrade": {"names":{"en":"Belgrade","zh-Hans":"贝尔格莱德","zh-Hant":"貝爾格萊德"},"subdivision":"00","position":[20.466,44.8206],"timezone":"Europe/Belgrade","population":1100000,"wikidata":"Q3711"},
+  "cacak": {"names":{"en":"Čačak","zh-Hans":"查查克","zh-Hant":"查查克"},"subdivision":"17","position":[20.3301,43.8897],"timezone":"Europe/Belgrade","population":170000,"wikidata":"Q208038"},
+  "kragujevac": {"names":{"en":"Kragujevac","zh-Hans":"克拉古耶瓦茨","zh-Hant":"克拉古耶瓦茨"},"subdivision":"12","position":[20.92,44.02],"timezone":"Europe/Belgrade","population":170000,"wikidata":"Q167394"},
+  "kraljevo": {"names":{"en":"Kraljevo","zh-Hans":"克拉列沃","zh-Hant":"克拉列沃"},"subdivision":"18","position":[20.687,43.7234],"timezone":"Europe/Belgrade","wikidata":"Q206317"},
+  "nis": {"names":{"en":"Niš","zh-Hans":"尼什","zh-Hant":"尼什"},"subdivision":"20","position":[21.9,43.3304],"timezone":"Europe/Belgrade","population":250000,"wikidata":"Q129259"},
+  "novi-sad": {"names":{"en":"Novi Sad","zh-Hans":"诺维萨德","zh-Hant":"諾維薩德"},"subdivision":"06","position":[19.8499,45.2504],"timezone":"Europe/Belgrade","population":230000,"wikidata":"Q55630"},
+  "subotica": {"names":{"en":"Subotica","zh-Hans":"苏博蒂察","zh-Hant":"蘇博蒂察"},"subdivision":"01","position":[19.68,46.07],"timezone":"Europe/Belgrade","population":100000,"wikidata":"Q170287"},
+  "zrenjanin": {"names":{"en":"Zrenjanin","zh-Hans":"兹雷尼亚宁","zh-Hant":"茲雷尼亞寧"},"subdivision":"02","position":[20.3995,45.3786],"timezone":"Europe/Belgrade","population":64000,"wikidata":"Q201125"}
 }

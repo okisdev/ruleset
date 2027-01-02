@@ -1,7 +1,9 @@
 {
-  "name": "Goodyear",
-  "zh": "固特异",
-  "zhHant": "固特異",
+  "names": {
+    "en": "Goodyear",
+    "zh-Hans": "固特异",
+    "zh-Hant": "固特異"
+  },
   "category": "lifestyle",
   "type": "car-care",
   "about": "轮胎",

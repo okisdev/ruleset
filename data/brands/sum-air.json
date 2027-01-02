@@ -1,7 +1,7 @@
 {
-  "name": "SUM Air",
-  "zh": "SUM Air",
-  "zhHant": "SUM Air",
+  "names": {
+    "en": "SUM Air"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "韩国的航空公司",

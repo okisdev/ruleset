@@ -1,7 +1,9 @@
 {
-  "name": "Jetnet Spain",
-  "zh": "Jetnet 西班牙",
-  "zhHant": "Jetnet 西班牙",
+  "names": {
+    "en": "Jetnet Spain",
+    "zh-Hans": "Jetnet 西班牙",
+    "zh-Hant": "Jetnet 西班牙"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "西班牙的虚拟运营商",

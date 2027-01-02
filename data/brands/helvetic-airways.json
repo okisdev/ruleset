@@ -1,7 +1,9 @@
 {
-  "name": "Helvetic Airways",
-  "zh": "赫维提克航空",
-  "zhHant": "赫維提克航空",
+  "names": {
+    "en": "Helvetic Airways",
+    "zh-Hans": "赫维提克航空",
+    "zh-Hant": "赫維提克航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "瑞士的航空公司",

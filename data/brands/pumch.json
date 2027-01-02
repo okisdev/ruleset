@@ -1,7 +1,9 @@
 {
-  "name": "Peking Union Medical College Hospital",
-  "zh": "北京协和医院",
-  "zhHant": "北京協和醫院",
+  "names": {
+    "en": "Peking Union Medical College Hospital",
+    "zh-Hans": "北京协和医院",
+    "zh-Hant": "北京協和醫院"
+  },
   "category": "lifestyle",
   "type": "healthcare",
   "about": "公立医院",

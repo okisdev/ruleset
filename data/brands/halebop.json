@@ -1,7 +1,7 @@
 {
-  "name": "Halebop",
-  "zh": "Halebop",
-  "zhHant": "Halebop",
+  "names": {
+    "en": "Halebop"
+  },
   "owner": "telia-company",
   "category": "lifestyle",
   "type": "telecom",

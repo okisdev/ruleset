@@ -1,7 +1,7 @@
 {
-  "name": "Boingo",
-  "zh": "Boingo",
-  "zhHant": "Boingo",
+  "names": {
+    "en": "Boingo"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "机场无线网",

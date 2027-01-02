@@ -1,7 +1,9 @@
 {
-  "name": "Shangri-La",
-  "zh": "香格里拉",
-  "zhHant": "香格里拉",
+  "names": {
+    "en": "Shangri-La",
+    "zh-Hans": "香格里拉",
+    "zh-Hant": "香格里拉"
+  },
   "owner": "shangri-la",
   "category": "lifestyle",
   "type": "lodging",

@@ -1,7 +1,7 @@
 {
-  "name": "Deel",
-  "zh": "Deel",
-  "zhHant": "Deel",
+  "names": {
+    "en": "Deel"
+  },
   "category": "finance",
   "type": "professional-service",
   "about": "跨国雇佣",

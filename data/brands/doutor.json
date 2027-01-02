@@ -1,7 +1,9 @@
 {
-  "name": "Doutor",
-  "zh": "罗多伦",
-  "zhHant": "羅多倫",
+  "names": {
+    "en": "Doutor",
+    "zh-Hans": "罗多伦",
+    "zh-Hant": "羅多倫"
+  },
   "category": "lifestyle",
   "type": "cafe",
   "about": "日本的咖啡",

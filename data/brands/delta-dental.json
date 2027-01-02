@@ -1,7 +1,7 @@
 {
-  "name": "Delta Dental",
-  "zh": "Delta Dental",
-  "zhHant": "Delta Dental",
+  "names": {
+    "en": "Delta Dental"
+  },
   "category": "finance",
   "type": "insurance",
   "about": "美国的牙科保险",

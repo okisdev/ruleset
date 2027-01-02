@@ -1,7 +1,9 @@
 {
-  "name": "By-Health",
-  "zh": "汤臣倍健",
-  "zhHant": "湯臣倍健",
+  "names": {
+    "en": "By-Health",
+    "zh-Hans": "汤臣倍健",
+    "zh-Hant": "湯臣倍健"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "保健品",

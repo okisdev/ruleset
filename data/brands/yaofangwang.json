@@ -1,7 +1,9 @@
 {
-  "name": "Yao Fang Wang",
-  "zh": "药房网",
-  "zhHant": "藥房網",
+  "names": {
+    "en": "Yao Fang Wang",
+    "zh-Hans": "药房网",
+    "zh-Hant": "藥房網"
+  },
   "category": "shopping",
   "type": "pharmacy",
   "about": "网上药房",

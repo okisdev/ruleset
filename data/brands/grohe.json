@@ -1,7 +1,9 @@
 {
-  "name": "Grohe",
-  "zh": "高仪",
-  "zhHant": "高儀",
+  "names": {
+    "en": "Grohe",
+    "zh-Hans": "高仪",
+    "zh-Hant": "高儀"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "卫浴",

@@ -1,7 +1,9 @@
 {
-  "name": "citizenM",
-  "zh": "世民酒店",
-  "zhHant": "世民酒店",
+  "names": {
+    "en": "citizenM",
+    "zh-Hans": "世民酒店",
+    "zh-Hant": "世民酒店"
+  },
   "owner": "marriott",
   "category": "lifestyle",
   "type": "lodging",

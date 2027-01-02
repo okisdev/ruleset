@@ -1,7 +1,9 @@
 {
-  "name": "Zuku Kenya",
-  "zh": "Zuku 肯尼亚",
-  "zhHant": "Zuku 肯尼亞",
+  "names": {
+    "en": "Zuku Kenya",
+    "zh-Hans": "Zuku 肯尼亚",
+    "zh-Hant": "Zuku 肯尼亞"
+  },
   "owner": "wananchi-group",
   "category": "lifestyle",
   "type": "telecom",

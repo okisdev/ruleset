@@ -1,7 +1,9 @@
 {
-  "name": "Enet Guyana",
-  "zh": "Enet 圭亚那",
-  "zhHant": "Enet 圭亞那",
+  "names": {
+    "en": "Enet Guyana",
+    "zh-Hans": "Enet 圭亚那",
+    "zh-Hant": "Enet 圭亞那"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "圭亚那的运营商",

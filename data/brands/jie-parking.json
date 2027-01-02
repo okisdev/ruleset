@@ -1,7 +1,9 @@
 {
-  "name": "Jie Parking",
-  "zh": "捷停车",
-  "zhHant": "捷停車",
+  "names": {
+    "en": "Jie Parking",
+    "zh-Hans": "捷停车",
+    "zh-Hant": "捷停車"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "停车缴费",

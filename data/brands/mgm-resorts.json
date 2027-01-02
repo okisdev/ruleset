@@ -1,7 +1,9 @@
 {
-  "name": "MGM Resorts",
-  "zh": "美高梅度假村",
-  "zhHant": "美高梅度假村",
+  "names": {
+    "en": "MGM Resorts",
+    "zh-Hans": "美高梅度假村",
+    "zh-Hant": "美高梅度假村"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "拉斯维加斯的酒店",

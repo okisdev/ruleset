@@ -1,7 +1,7 @@
 {
-  "name": "Gabb",
-  "zh": "Gabb",
-  "zhHant": "Gabb",
+  "names": {
+    "en": "Gabb"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

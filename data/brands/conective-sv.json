@@ -1,7 +1,7 @@
 {
-  "name": "Conective",
-  "zh": "Conective",
-  "zhHant": "Conective",
+  "names": {
+    "en": "Conective"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "萨尔瓦多的宽带",

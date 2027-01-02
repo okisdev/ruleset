@@ -1,7 +1,7 @@
 {
-  "name": "Mobing",
-  "zh": "Mobing",
-  "zhHant": "Mobing",
+  "names": {
+    "en": "Mobing"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "韩国的虚拟运营商",

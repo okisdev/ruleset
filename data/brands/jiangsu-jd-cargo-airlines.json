@@ -1,7 +1,9 @@
 {
-  "name": "Jiangsu JD Cargo Airlines",
-  "zh": "江苏京东货运航空",
-  "zhHant": "江蘇京東貨運航空",
+  "names": {
+    "en": "Jiangsu JD Cargo Airlines",
+    "zh-Hans": "江苏京东货运航空",
+    "zh-Hant": "江蘇京東貨運航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的货运航空公司",

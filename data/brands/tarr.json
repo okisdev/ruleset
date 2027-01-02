@@ -1,7 +1,7 @@
 {
-  "name": "TARR",
-  "zh": "TARR",
-  "zhHant": "TARR",
+  "names": {
+    "en": "TARR"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "匈牙利的虚拟运营商",

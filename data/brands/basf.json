@@ -1,7 +1,9 @@
 {
-  "name": "BASF",
-  "zh": "巴斯夫",
-  "zhHant": "巴斯夫",
+  "names": {
+    "en": "BASF",
+    "zh-Hans": "巴斯夫",
+    "zh-Hant": "巴斯夫"
+  },
   "category": "shopping",
   "type": "industrial",
   "about": "化工",

@@ -1,7 +1,9 @@
 {
-  "name": "GSK",
-  "zh": "葛兰素史克",
-  "zhHant": "葛蘭素史克",
+  "names": {
+    "en": "GSK",
+    "zh-Hans": "葛兰素史克",
+    "zh-Hant": "葛蘭素史克"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药",

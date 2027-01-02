@@ -1,7 +1,7 @@
 {
-  "name": "Inel Internacional",
-  "zh": "Inel Internacional",
-  "zhHant": "Inel Internacional",
+  "names": {
+    "en": "Inel Internacional"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "北马其顿的宽带",

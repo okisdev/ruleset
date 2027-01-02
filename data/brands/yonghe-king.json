@@ -1,7 +1,9 @@
 {
-  "name": "Yonghe King",
-  "zh": "永和大王",
-  "zhHant": "永和大王",
+  "names": {
+    "en": "Yonghe King",
+    "zh-Hans": "永和大王",
+    "zh-Hant": "永和大王"
+  },
   "category": "lifestyle",
   "type": "fast-food",
   "about": "中式快餐",

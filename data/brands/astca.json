@@ -1,7 +1,7 @@
 {
-  "name": "ASTCA",
-  "zh": "ASTCA",
-  "zhHant": "ASTCA",
+  "names": {
+    "en": "ASTCA"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美属萨摩亚的运营商",

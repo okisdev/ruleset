@@ -1,7 +1,9 @@
 {
-  "name": "Centaline",
-  "zh": "中原地产",
-  "zhHant": "中原地產",
+  "names": {
+    "en": "Centaline",
+    "zh-Hans": "中原地产",
+    "zh-Hant": "中原地產"
+  },
   "category": "lifestyle",
   "type": "real-estate",
   "about": "香港的地产代理",

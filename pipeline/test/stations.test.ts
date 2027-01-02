@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { type Classes, entryOf, type Known, merged } from '../src/refresh/stations.ts';
 import { load, sample } from './sample.ts';
+import { called } from './transport-sample.ts';
 
 test('a station refers to its city and is found by its code', () => {
   const [station] = load(sample()).subjects.stations;
@@ -24,15 +25,20 @@ for (const [name, change, message] of [
 test('Wikidata adds stations to those listed by hand, the best known first', () => {
   const files = sample();
   files['stations/hk.json'].adm.wikidata = 'Q1';
-  const own = { type: 'metro', name: 'Example', position: [126.9, 37.5] };
+  const own = { type: 'metro', ...called('Example'), position: [126.9, 37.5] };
   files['generated/stations/hk.json'] = { q1: { links: 9 } };
-  files['generated/stations/kr.json'] = { q2: { ...own, links: 3 }, q3: { ...own, zh: '例', zhHant: '例', links: 12 } };
+  files['generated/stations/kr.json'] = {
+    q2: { ...own, links: 3 },
+    q3: { ...own, ...called('Example', '例'), links: 12 },
+  };
   const { all, places } = load(files).stations;
   assert.deepEqual(
     all.map(({ id }) => id),
     ['kr-q3', 'hk-adm', 'kr-q2'],
   );
-  assert.deepEqual([places.get('kr')![1].zh, places.get('kr')![1].wikidata], ['Example', 'Q2']);
+  const [first, second] = places.get('kr')!;
+  assert.deepEqual([first.names, first.local], [{ en: 'Example', 'zh-Hans': '例', 'zh-Hant': '例' }, ['ko']]);
+  assert.deepEqual([second.names, second.wikidata], [{ en: 'Example' }, 'Q2']);
   files['generated/stations/jp.json'] = { q2: { ...own, links: 3 } };
   assert.throws(() => load(files), /stands in two territories/);
 });
@@ -56,8 +62,7 @@ const read = (own?: Partial<Known>, region = 'kr') => entryOf(known(own), region
 test('a station counts when it is open', () => {
   assert.deepEqual(read(), {
     type: 'railway',
-    name: 'Example Station',
-    local: '보기역',
+    names: { en: 'Example Station', ko: '보기역' },
     position: [127, 37.5],
     links: 2,
   });
@@ -72,7 +77,9 @@ test('a station counts when it is open', () => {
 
 test('a depot of North America needs a line, and a name drops its state', () => {
   assert.equal(read({}, 'us'), undefined);
-  assert.equal(read({ served: true, labels: { en: 'Example station, Ohio' } }, 'us')?.name, 'Example station');
+  assert.deepEqual(read({ served: true, labels: { en: 'Example station, Ohio' } }, 'us')?.names, {
+    en: 'Example station',
+  });
 });
 
 test('a tram stop is a station only where light rail is meant', () => {
@@ -82,12 +89,15 @@ test('a tram stop is a station only where light rail is meant', () => {
 
 test('stations of one name at one spot are one', () => {
   const at = (longitude: number, links: number, name = 'Example Station') =>
-    ({ type: 'metro', name, position: [longitude, 37.5], links }) as const;
-  const found = merged([
-    ['Q1', { ...at(127, 1), position: [127, 37.5] }],
-    ['Q2', { ...at(127.002, 5, 'Example metro station'), position: [127.002, 37.5] }],
-    ['Q3', { ...at(128, 1), position: [128, 37.5] }],
-  ]);
+    ({ type: 'metro', ...called(name), position: [longitude, 37.5], links }) as const;
+  const found = merged(
+    [
+      ['Q1', { ...at(127, 1), position: [127, 37.5] }],
+      ['Q2', { ...at(127.002, 5, 'Example metro station'), position: [127.002, 37.5] }],
+      ['Q3', { ...at(128, 1), position: [128, 37.5] }],
+    ],
+    'kr',
+  );
   assert.deepEqual(
     found.map(([item]) => item),
     ['Q2', 'Q3'],

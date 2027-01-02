@@ -1,7 +1,9 @@
 {
-  "name": "Joy City",
-  "zh": "大悦城",
-  "zhHant": "大悅城",
+  "names": {
+    "en": "Joy City",
+    "zh-Hans": "大悦城",
+    "zh-Hant": "大悅城"
+  },
   "category": "shopping",
   "type": "mall",
   "about": "商场",

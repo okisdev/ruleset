@@ -1,7 +1,9 @@
 {
-  "name": "AIPARK",
-  "zh": "爱泊车",
-  "zhHant": "愛泊車",
+  "names": {
+    "en": "AIPARK",
+    "zh-Hans": "爱泊车",
+    "zh-Hant": "愛泊車"
+  },
   "category": "lifestyle",
   "type": "parking",
   "about": "停车",

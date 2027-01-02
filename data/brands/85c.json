@@ -1,7 +1,9 @@
 {
-  "name": "85°C Bakery Cafe",
-  "zh": "85 度 C",
-  "zhHant": "85 度 C",
+  "names": {
+    "en": "85°C Bakery Cafe",
+    "zh-Hans": "85 度 C",
+    "zh-Hant": "85 度 C"
+  },
   "category": "lifestyle",
   "type": "bakery",
   "about": "面包",

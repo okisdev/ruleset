@@ -1,7 +1,7 @@
 {
-  "name": "Air Network",
-  "zh": "Air Network",
-  "zhHant": "Air Network",
+  "names": {
+    "en": "Air Network"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "洪都拉斯的宽带",

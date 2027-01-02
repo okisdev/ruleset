@@ -1,7 +1,9 @@
 {
-  "name": "Buick",
-  "zh": "别克",
-  "zhHant": "別克",
+  "names": {
+    "en": "Buick",
+    "zh-Hans": "别克",
+    "zh-Hant": "別克"
+  },
   "owner": "general-motors",
   "category": "lifestyle",
   "type": "automaker",

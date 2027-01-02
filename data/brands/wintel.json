@@ -1,7 +1,7 @@
 {
-  "name": "Wintel",
-  "zh": "Wintel",
-  "zhHant": "Wintel",
+  "names": {
+    "en": "Wintel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "越南的虚拟运营商",

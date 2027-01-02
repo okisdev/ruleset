@@ -1,7 +1,9 @@
 {
-  "name": "JR Kyushu",
-  "zh": "JR 九州",
-  "zhHant": "JR 九州",
+  "names": {
+    "en": "JR Kyushu",
+    "zh-Hans": "JR 九州",
+    "zh-Hant": "JR 九州"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的铁路",

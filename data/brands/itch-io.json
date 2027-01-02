@@ -1,7 +1,7 @@
 {
-  "name": "itch.io",
-  "zh": "itch.io",
-  "zhHant": "itch.io",
+  "names": {
+    "en": "itch.io"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "独立游戏",

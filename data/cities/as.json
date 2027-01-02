@@ -1,4 +1,4 @@
 {
-  "ofu-island": {"name":"Ofu Island","zh":"奥福岛","zhHant":"奧福島","position":[-169.6664,-14.1792],"timezone":"Pacific/Pago_Pago","wikidata":"Q3881068"},
-  "pago-pago": {"name":"Pago Pago","zh":"帕果帕果","zhHant":"巴哥巴哥","position":[-170.7066,-14.2766],"timezone":"Pacific/Pago_Pago","population":13000,"wikidata":"Q51678"}
+  "ofu-island": {"names":{"en":"Ofu Island","zh-Hans":"奥福岛","zh-Hant":"奧福島"},"position":[-169.6664,-14.1792],"timezone":"Pacific/Pago_Pago","wikidata":"Q3881068"},
+  "pago-pago": {"names":{"en":"Pago Pago","zh-Hans":"帕果帕果","zh-Hant":"巴哥巴哥"},"position":[-170.7066,-14.2766],"timezone":"Pacific/Pago_Pago","population":13000,"wikidata":"Q51678"}
 }

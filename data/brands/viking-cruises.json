@@ -1,7 +1,9 @@
 {
-  "name": "Viking",
-  "zh": "维京游轮",
-  "zhHant": "維京遊輪",
+  "names": {
+    "en": "Viking",
+    "zh-Hans": "维京游轮",
+    "zh-Hant": "維京遊輪"
+  },
   "category": "lifestyle",
   "type": "cruise",
   "about": "邮轮",

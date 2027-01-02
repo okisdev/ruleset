@@ -1,16 +1,16 @@
 {
   "places": [
-    {"name":"Port Vila, Shefa"},
-    {"name":"Sanma"},
-    {"name":"Luganville"},
-    {"name":"Penama/Torba"},
-    {"name":"Malampa"},
-    {"name":"Tafea"}
+    {"names":{"en":"Port Vila, Shefa"}},
+    {"names":{"en":"Sanma"}},
+    {"names":{"en":"Luganville"}},
+    {"names":{"en":"Penama/Torba"}},
+    {"names":{"en":"Malampa"}},
+    {"names":{"en":"Tafea"}}
   ],
   "carriers": [
-    {"name":"Digicel"},
-    {"name":"Telecom Vanuatu Ltd"},
-    {"name":"Wan Tok"}
+    {"names":{"en":"Digicel"}},
+    {"names":{"en":"Telecom Vanuatu Ltd"}},
+    {"names":{"en":"Wan Tok"}}
   ],
   "prefixes": {
     "67822": [0,null],

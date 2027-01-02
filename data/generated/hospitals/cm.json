@@ -1,7 +1,7 @@
 {
-  "00gws9676": {"name":"Yaoundé General Hospital","aliases":["HGY","Hôpital Général de Yaoundé"],"place":"Yaoundé","position":[11.5392,3.9082],"established":1985,"links":5},
-  "00rx1ga86": {"name":"Central Hospital of Yaoundé","local":"Hôpital Central de Yaoundé","aliases":["HCY"],"place":"Yaoundé","position":[11.5104,3.8714],"domains":["hopitalcentral.cm"],"url":"https://hopitalcentral.cm/","established":1933,"links":5},
-  "00s3sq827": {"name":"Yaoundé Gynaecology, Obstetrics and Pediatrics Hospital","local":"Hôpital gynéco-obstétrique et pédiatrique de Yaoundé","aliases":["HGOPY"],"place":"Yaoundé","position":[11.5299,3.8752],"established":2002,"links":3},
-  "025p6sg19": {"name":"Limbe Provincial Hospital","aliases":["Limbe Regional Hospital"],"place":"Limbe","position":[9.2167,4.0167],"established":1940,"links":3},
-  "042acmv76": {"name":"University Teaching Hospital of Yaounde","local":"Centre Hospitalier et Universitaire de Yaoundé","aliases":["CHU"],"place":"Yaoundé","position":[11.4966,3.8627],"domains":["kreativ.ca"],"url":"https://kreativ.ca/chu/","established":1965,"links":3}
+  "00gws9676": {"names":{"en":"Yaoundé General Hospital"},"aliases":["HGY","Hôpital Général de Yaoundé"],"place":"Yaoundé","position":[11.5392,3.9082],"established":1985,"links":5},
+  "00rx1ga86": {"names":{"en":"Central Hospital of Yaoundé","fr":"Hôpital Central de Yaoundé"},"aliases":["HCY"],"place":"Yaoundé","position":[11.5104,3.8714],"domains":["hopitalcentral.cm"],"url":"https://hopitalcentral.cm/","established":1933,"links":5},
+  "00s3sq827": {"names":{"en":"Yaoundé Gynaecology, Obstetrics and Pediatrics Hospital","fr":"Hôpital gynéco-obstétrique et pédiatrique de Yaoundé"},"aliases":["HGOPY"],"place":"Yaoundé","position":[11.5299,3.8752],"established":2002,"links":3},
+  "025p6sg19": {"names":{"en":"Limbe Provincial Hospital"},"aliases":["Limbe Regional Hospital"],"place":"Limbe","position":[9.2167,4.0167],"established":1940,"links":3},
+  "042acmv76": {"names":{"en":"University Teaching Hospital of Yaounde","fr":"Centre Hospitalier et Universitaire de Yaoundé"},"aliases":["CHU"],"place":"Yaoundé","position":[11.4966,3.8627],"domains":["kreativ.ca"],"url":"https://kreativ.ca/chu/","established":1965,"links":3}
 }

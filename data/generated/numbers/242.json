@@ -1,19 +1,19 @@
 {
   "places": [
-    {"name":"Cuvette"},
-    {"name":"Likouala/Sangha"},
-    {"name":"Pool"},
-    {"name":"Plateaux"},
-    {"name":"Bouenza/Lekoumou/Niari"},
-    {"name":"Brazzaville"},
-    {"name":"Pointe-Noire"}
+    {"names":{"en":"Cuvette"}},
+    {"names":{"en":"Likouala/Sangha"}},
+    {"names":{"en":"Pool"}},
+    {"names":{"en":"Plateaux"}},
+    {"names":{"en":"Bouenza/Lekoumou/Niari"}},
+    {"names":{"en":"Brazzaville"}},
+    {"names":{"en":"Pointe-Noire"}}
   ],
   "carriers": [
-    {"name":"Equateur Telecom"},
-    {"name":"Congo telecom"},
-    {"name":"Warid"},
-    {"name":"Airtel"},
-    {"name":"MTN"}
+    {"names":{"en":"Equateur Telecom"}},
+    {"names":{"en":"Congo telecom"}},
+    {"names":{"en":"Warid"}},
+    {"names":{"en":"Airtel"}},
+    {"names":{"en":"MTN"}}
   ],
   "prefixes": {
     "24201": [null,0],

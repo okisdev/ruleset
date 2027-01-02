@@ -1,7 +1,9 @@
 {
-  "name": "Africell DR Congo",
-  "zh": "Africell 刚果（金）",
-  "zhHant": "Africell 剛果（金）",
+  "names": {
+    "en": "Africell DR Congo",
+    "zh-Hans": "Africell 刚果（金）",
+    "zh-Hant": "Africell 剛果（金）"
+  },
   "owner": "africell-group",
   "category": "lifestyle",
   "type": "telecom",

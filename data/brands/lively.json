@@ -1,7 +1,7 @@
 {
-  "name": "Lively",
-  "zh": "Lively",
-  "zhHant": "Lively",
+  "names": {
+    "en": "Lively"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "美国的虚拟运营商",

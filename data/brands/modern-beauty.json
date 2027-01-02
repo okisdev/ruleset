@@ -1,7 +1,9 @@
 {
-  "name": "Modern Beauty",
-  "zh": "现代美容",
-  "zhHant": "現代美容",
+  "names": {
+    "en": "Modern Beauty",
+    "zh-Hans": "现代美容",
+    "zh-Hant": "現代美容"
+  },
   "category": "lifestyle",
   "type": "salon",
   "about": "香港的美容",

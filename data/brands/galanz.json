@@ -1,7 +1,9 @@
 {
-  "name": "Galanz",
-  "zh": "格兰仕",
-  "zhHant": "格蘭仕",
+  "names": {
+    "en": "Galanz",
+    "zh-Hans": "格兰仕",
+    "zh-Hant": "格蘭仕"
+  },
   "category": "shopping",
   "type": "furniture",
   "about": "微波炉",

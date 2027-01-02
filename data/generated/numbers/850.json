@@ -1,21 +1,21 @@
 {
   "places": [
-    {"name":"Pyongyang"},
-    {"name":"Nampo"},
-    {"name":"Sariwon"},
-    {"name":"Haeju"},
-    {"name":"Kaesong"},
-    {"name":"Hamhung"},
-    {"name":"Wonsan"},
-    {"name":"Sinuiju"},
-    {"name":"Kanggye"},
-    {"name":"Chongjin"},
-    {"name":"Hyesan"},
-    {"name":"Rason"}
+    {"names":{"en":"Pyongyang"}},
+    {"names":{"en":"Nampo"}},
+    {"names":{"en":"Sariwon"}},
+    {"names":{"en":"Haeju"}},
+    {"names":{"en":"Kaesong"}},
+    {"names":{"en":"Hamhung"}},
+    {"names":{"en":"Wonsan"}},
+    {"names":{"en":"Sinuiju"}},
+    {"names":{"en":"Kanggye"}},
+    {"names":{"en":"Chongjin"}},
+    {"names":{"en":"Hyesan"}},
+    {"names":{"en":"Rason"}}
   ],
   "carriers": [
-    {"name":"Koryolink"},
-    {"name":"KPTC"}
+    {"names":{"en":"Koryolink"}},
+    {"names":{"en":"KPTC"}}
   ],
   "prefixes": {
     "850191": [null,0],

@@ -1,7 +1,7 @@
 {
-  "name": "Dandemutande",
-  "zh": "Dandemutande",
-  "zhHant": "Dandemutande",
+  "names": {
+    "en": "Dandemutande"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "津巴布韦的卫星宽带",

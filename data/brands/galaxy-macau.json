@@ -1,7 +1,9 @@
 {
-  "name": "Galaxy Macau",
-  "zh": "澳门银河",
-  "zhHant": "澳門銀河",
+  "names": {
+    "en": "Galaxy Macau",
+    "zh-Hans": "澳门银河",
+    "zh-Hant": "澳門銀河"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "澳门的度假村",

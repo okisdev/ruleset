@@ -1,7 +1,9 @@
 {
-  "name": "Dingdong",
-  "zh": "叮咚买菜",
-  "zhHant": "叮咚買菜",
+  "names": {
+    "en": "Dingdong",
+    "zh-Hans": "叮咚买菜",
+    "zh-Hant": "叮咚買菜"
+  },
   "category": "shopping",
   "type": "fresh-food",
   "about": "生鲜配送",

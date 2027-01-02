@@ -1,7 +1,9 @@
 {
-  "name": "Giganet Paraguay",
-  "zh": "Giganet 巴拉圭",
-  "zhHant": "Giganet 巴拉圭",
+  "names": {
+    "en": "Giganet Paraguay",
+    "zh-Hans": "Giganet 巴拉圭",
+    "zh-Hant": "Giganet 巴拉圭"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "巴拉圭的宽带",

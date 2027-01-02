@@ -1,7 +1,9 @@
 {
-  "name": "Roland",
-  "zh": "罗兰",
-  "zhHant": "羅蘭",
+  "names": {
+    "en": "Roland",
+    "zh-Hans": "罗兰",
+    "zh-Hant": "羅蘭"
+  },
   "category": "shopping",
   "type": "instruments",
   "about": "电子乐器",

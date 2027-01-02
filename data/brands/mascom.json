@@ -1,7 +1,7 @@
 {
-  "name": "Mascom",
-  "zh": "Mascom",
-  "zhHant": "Mascom",
+  "names": {
+    "en": "Mascom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "博茨瓦纳的运营商",

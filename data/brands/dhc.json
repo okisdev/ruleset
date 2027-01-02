@@ -1,7 +1,9 @@
 {
-  "name": "DHC",
-  "zh": "蝶翠诗",
-  "zhHant": "蝶翠詩",
+  "names": {
+    "en": "DHC",
+    "zh-Hans": "蝶翠诗",
+    "zh-Hant": "蝶翠詩"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

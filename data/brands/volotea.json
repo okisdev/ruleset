@@ -1,7 +1,7 @@
 {
-  "name": "Volotea",
-  "zh": "Volotea",
-  "zhHant": "Volotea",
+  "names": {
+    "en": "Volotea"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的航空公司",

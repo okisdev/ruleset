@@ -1,7 +1,9 @@
 {
-  "name": "Kirin",
-  "zh": "麒麟",
-  "zhHant": "麒麟",
+  "names": {
+    "en": "Kirin",
+    "zh-Hans": "麒麟",
+    "zh-Hant": "麒麟"
+  },
   "category": "shopping",
   "type": "alcohol",
   "about": "啤酒与饮料",

@@ -1,7 +1,9 @@
 {
-  "name": "Brussels Airlines",
-  "zh": "布鲁塞尔航空",
-  "zhHant": "布魯塞爾航空",
+  "names": {
+    "en": "Brussels Airlines",
+    "zh-Hans": "布鲁塞尔航空",
+    "zh-Hant": "布魯塞爾航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "比利时的航空公司",

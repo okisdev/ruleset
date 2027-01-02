@@ -1,7 +1,9 @@
 {
-  "name": "Qinbaobao",
-  "zh": "亲宝宝",
-  "zhHant": "親寶寶",
+  "names": {
+    "en": "Qinbaobao",
+    "zh-Hans": "亲宝宝",
+    "zh-Hant": "親寶寶"
+  },
   "category": "shopping",
   "type": "baby",
   "about": "育儿记录",

@@ -1,7 +1,7 @@
 {
-  "name": "Obsidian",
-  "zh": "Obsidian",
-  "zhHant": "Obsidian",
+  "names": {
+    "en": "Obsidian"
+  },
   "category": "productivity",
   "type": "software",
   "about": "笔记",

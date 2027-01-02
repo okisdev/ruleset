@@ -1,7 +1,7 @@
 {
-  "name": "Qobuz",
-  "zh": "Qobuz",
-  "zhHant": "Qobuz",
+  "names": {
+    "en": "Qobuz"
+  },
   "category": "music",
   "type": "streaming",
   "about": "无损音乐",

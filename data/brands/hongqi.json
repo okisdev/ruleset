@@ -1,7 +1,9 @@
 {
-  "name": "Hongqi Chain",
-  "zh": "红旗连锁",
-  "zhHant": "紅旗連鎖",
+  "names": {
+    "en": "Hongqi Chain",
+    "zh-Hans": "红旗连锁",
+    "zh-Hant": "紅旗連鎖"
+  },
   "category": "shopping",
   "type": "convenience-store",
   "about": "成都的便利店",

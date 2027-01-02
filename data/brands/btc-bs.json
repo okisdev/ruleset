@@ -1,7 +1,9 @@
 {
-  "name": "BTC Bahamas",
-  "zh": "BTC 巴哈马",
-  "zhHant": "BTC 巴哈馬",
+  "names": {
+    "en": "BTC Bahamas",
+    "zh-Hans": "BTC 巴哈马",
+    "zh-Hant": "BTC 巴哈馬"
+  },
   "owner": "liberty-latin-america",
   "category": "lifestyle",
   "type": "telecom",

@@ -1,7 +1,9 @@
 {
-  "name": "Bayer",
-  "zh": "拜耳",
-  "zhHant": "拜耳",
+  "names": {
+    "en": "Bayer",
+    "zh-Hans": "拜耳",
+    "zh-Hant": "拜耳"
+  },
   "category": "shopping",
   "type": "medicine",
   "about": "医药",

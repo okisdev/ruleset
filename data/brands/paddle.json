@@ -1,7 +1,7 @@
 {
-  "name": "Paddle",
-  "zh": "Paddle",
-  "zhHant": "Paddle",
+  "names": {
+    "en": "Paddle"
+  },
   "category": "finance",
   "type": "software",
   "about": "软件的代收款方",

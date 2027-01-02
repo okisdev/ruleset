@@ -1,7 +1,9 @@
 {
-  "name": "TAAG Angola Airlines",
-  "zh": "安哥拉航空",
-  "zhHant": "安哥拉航空",
+  "names": {
+    "en": "TAAG Angola Airlines",
+    "zh-Hans": "安哥拉航空",
+    "zh-Hant": "安哥拉航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "安哥拉的航空公司",

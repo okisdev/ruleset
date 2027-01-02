@@ -1,7 +1,9 @@
 {
-  "name": "Mogujie",
-  "zh": "蘑菇街",
-  "zhHant": "蘑菇街",
+  "names": {
+    "en": "Mogujie",
+    "zh-Hans": "蘑菇街",
+    "zh-Hant": "蘑菇街"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "女装电商",

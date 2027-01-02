@@ -1,7 +1,9 @@
 {
-  "name": "Uniqlo",
-  "zh": "优衣库",
-  "zhHant": "優衣庫",
+  "names": {
+    "en": "Uniqlo",
+    "zh-Hans": "优衣库",
+    "zh-Hant": "優衣庫"
+  },
   "owner": "fast-retailing",
   "category": "shopping",
   "type": "clothing",

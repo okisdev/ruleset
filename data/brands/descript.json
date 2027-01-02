@@ -1,7 +1,7 @@
 {
-  "name": "Descript",
-  "zh": "Descript",
-  "zhHant": "Descript",
+  "names": {
+    "en": "Descript"
+  },
   "category": "productivity",
   "type": "software",
   "about": "音视频剪辑",

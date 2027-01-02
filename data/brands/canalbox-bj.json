@@ -1,7 +1,9 @@
 {
-  "name": "CanalBox Benin",
-  "zh": "CanalBox 贝宁",
-  "zhHant": "CanalBox 貝寧",
+  "names": {
+    "en": "CanalBox Benin",
+    "zh-Hans": "CanalBox 贝宁",
+    "zh-Hant": "CanalBox 貝寧"
+  },
   "owner": "canal-plus",
   "category": "lifestyle",
   "type": "telecom",

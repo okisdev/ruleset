@@ -1,7 +1,7 @@
 {
-  "name": "Chess.com",
-  "zh": "Chess.com",
-  "zhHant": "Chess.com",
+  "names": {
+    "en": "Chess.com"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "国际象棋",

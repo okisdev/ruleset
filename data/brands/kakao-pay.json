@@ -1,7 +1,7 @@
 {
-  "name": "KakaoPay",
-  "zh": "KakaoPay",
-  "zhHant": "KakaoPay",
+  "names": {
+    "en": "KakaoPay"
+  },
   "owner": "kakao",
   "category": "finance",
   "type": "payment",

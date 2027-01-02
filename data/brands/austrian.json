@@ -1,7 +1,9 @@
 {
-  "name": "Austrian Airlines",
-  "zh": "奥地利航空",
-  "zhHant": "奧地利航空",
+  "names": {
+    "en": "Austrian Airlines",
+    "zh-Hans": "奥地利航空",
+    "zh-Hant": "奧地利航空"
+  },
   "owner": "lufthansa-group",
   "category": "lifestyle",
   "type": "airline",

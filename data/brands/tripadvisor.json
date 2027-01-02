@@ -1,7 +1,9 @@
 {
-  "name": "Tripadvisor",
-  "zh": "猫途鹰",
-  "zhHant": "貓途鷹",
+  "names": {
+    "en": "Tripadvisor",
+    "zh-Hans": "猫途鹰",
+    "zh-Hant": "貓途鷹"
+  },
   "category": "lifestyle",
   "type": "travel",
   "about": "旅行点评",

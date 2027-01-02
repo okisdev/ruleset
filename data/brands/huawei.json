@@ -1,7 +1,9 @@
 {
-  "name": "Huawei",
-  "zh": "华为",
-  "zhHant": "華為",
+  "names": {
+    "en": "Huawei",
+    "zh-Hans": "华为",
+    "zh-Hant": "華為"
+  },
   "owner": "huawei",
   "category": "platform",
   "type": "electronics",

@@ -1,7 +1,7 @@
 {
-  "name": "Flyplus",
-  "zh": "Flyplus",
-  "zhHant": "Flyplus",
+  "names": {
+    "en": "Flyplus"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "埃及的航空公司",

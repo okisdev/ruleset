@@ -1,7 +1,7 @@
 {
-  "name": "BT One Phone",
-  "zh": "BT One Phone",
-  "zhHant": "BT One Phone",
+  "names": {
+    "en": "BT One Phone"
+  },
   "owner": "bt-group",
   "category": "lifestyle",
   "type": "telecom",

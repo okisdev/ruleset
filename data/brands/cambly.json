@@ -1,7 +1,7 @@
 {
-  "name": "Cambly",
-  "zh": "Cambly",
-  "zhHant": "Cambly",
+  "names": {
+    "en": "Cambly"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "英语外教",

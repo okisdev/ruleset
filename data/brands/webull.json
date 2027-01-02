@@ -1,7 +1,9 @@
 {
-  "name": "Webull",
-  "zh": "微牛",
-  "zhHant": "微牛",
+  "names": {
+    "en": "Webull",
+    "zh-Hans": "微牛",
+    "zh-Hant": "微牛"
+  },
   "category": "finance",
   "type": "broker",
   "domains": [

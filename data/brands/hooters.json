@@ -1,7 +1,9 @@
 {
-  "name": "Hooters",
-  "zh": "猫头鹰餐厅",
-  "zhHant": "貓頭鷹餐廳",
+  "names": {
+    "en": "Hooters",
+    "zh-Hans": "猫头鹰餐厅",
+    "zh-Hant": "貓頭鷹餐廳"
+  },
   "category": "lifestyle",
   "type": "bar",
   "about": "美国的酒吧餐厅",

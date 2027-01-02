@@ -1,7 +1,7 @@
 {
-  "name": "Tata Play Fiber",
-  "zh": "Tata Play Fiber",
-  "zhHant": "Tata Play Fiber",
+  "names": {
+    "en": "Tata Play Fiber"
+  },
   "owner": "tata-group",
   "category": "lifestyle",
   "type": "telecom",

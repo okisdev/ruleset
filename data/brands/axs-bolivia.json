@@ -1,7 +1,9 @@
 {
-  "name": "AXS Bolivia",
-  "zh": "AXS 玻利维亚",
-  "zhHant": "AXS 玻利維亞",
+  "names": {
+    "en": "AXS Bolivia",
+    "zh-Hans": "AXS 玻利维亚",
+    "zh-Hant": "AXS 玻利維亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "玻利维亚的宽带",

@@ -1,7 +1,7 @@
 {
-  "name": "Terrakom",
-  "zh": "Terrakom",
-  "zhHant": "Terrakom",
+  "names": {
+    "en": "Terrakom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "克罗地亚的宽带",

@@ -1,7 +1,9 @@
 {
-  "name": "Air Europa",
-  "zh": "欧罗巴航空",
-  "zhHant": "歐羅巴航空",
+  "names": {
+    "en": "Air Europa",
+    "zh-Hans": "欧罗巴航空",
+    "zh-Hant": "歐羅巴航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "西班牙的航空公司",

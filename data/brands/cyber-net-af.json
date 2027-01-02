@@ -1,7 +1,9 @@
 {
-  "name": "Cyber Net Afghanistan",
-  "zh": "Cyber Net 阿富汗",
-  "zhHant": "Cyber Net 阿富汗",
+  "names": {
+    "en": "Cyber Net Afghanistan",
+    "zh-Hans": "Cyber Net 阿富汗",
+    "zh-Hant": "Cyber Net 阿富汗"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "阿富汗的宽带"

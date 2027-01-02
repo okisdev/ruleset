@@ -1,7 +1,7 @@
 {
-  "name": "YouPrice",
-  "zh": "YouPrice",
-  "zhHant": "YouPrice",
+  "names": {
+    "en": "YouPrice"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "法国的虚拟运营商",

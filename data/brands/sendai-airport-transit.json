@@ -1,7 +1,9 @@
 {
-  "name": "Sendai Airport Transit",
-  "zh": "仙台机场铁道",
-  "zhHant": "仙台機場鐵道",
+  "names": {
+    "en": "Sendai Airport Transit",
+    "zh-Hans": "仙台机场铁道",
+    "zh-Hant": "仙台機場鐵道"
+  },
   "category": "lifestyle",
   "type": "railway",
   "about": "日本的地方铁路",

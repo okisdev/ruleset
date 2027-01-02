@@ -1,7 +1,9 @@
 {
-  "name": "HoT Slovenia",
-  "zh": "HoT 斯洛文尼亚",
-  "zhHant": "HoT 斯洛文尼亞",
+  "names": {
+    "en": "HoT Slovenia",
+    "zh-Hans": "HoT 斯洛文尼亚",
+    "zh-Hant": "HoT 斯洛文尼亞"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "斯洛文尼亚的虚拟运营商",

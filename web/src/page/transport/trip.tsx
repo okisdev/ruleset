@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import { ChevronLeftIcon, ChevronRightIcon } from '@mokiea/react/icon';
 import { tripKey } from 'atlas-pipeline/transport/model';
 import { otherDay } from 'atlas-pipeline/transport/timetable';
@@ -37,7 +38,7 @@ function Days({ view, route, go, found }: Props & { found: FoundTrip }) {
 /** One trip with its calls, the track under it and the other trips of its number. */
 export function TripPage(props: Props & { open: string }) {
   const words = useWords();
-  const { transport: l, field } = words;
+  const { transport: l, tag } = words;
   const { view, route, go, open } = props;
   const { net, trips, found, sections } = view;
   if (!trips.value) return <Waiting {...trips} />;
@@ -60,7 +61,8 @@ export function TripPage(props: Props & { open: string }) {
   const last = pattern.calls.length - 1;
   const path = pattern.path ?? [];
   const known = path.filter((number) => number !== null).length;
-  const ends = (calls: string[]) => [calls[0], calls.at(-1)!].map((id) => net.place(id)?.[field] ?? id).join(' → ');
+  const ends = (calls: string[]) =>
+    [calls[0], calls.at(-1)!].map((id) => titleOf(net.place(id), tag) ?? id).join(' → ');
   if (open === 'others')
     return (
       <ul className="rows">

@@ -1,3 +1,4 @@
+import { titleOf } from 'atlas-pipeline/languages';
 import type { PageDirectory as Directory, Viewport } from 'atlas-pipeline/formats';
 import { IconButton } from '@mokiea/react/button';
 import { DatabaseIcon, LanguagesIcon, NetworkIcon, SearchIcon, XIcon } from '@mokiea/react/icon';
@@ -239,8 +240,7 @@ export function Page() {
     if (!located || !directory) return hotel ?? (shop && pointOf(shop)) ?? organization ?? airport ?? station ?? city;
     const { place, city: near } = locate(located, directory);
     if (!place) return;
-    const { name, zh, zhHant } = near ?? { name: place.name, zh: place.name, zhHant: place.name };
-    return { name, zh, zhHant, position: place.position, approximate: true };
+    return { names: near?.names ?? { en: place.name }, position: place.position, approximate: true };
   }, [directory, hotel, shop, organization, airport, station, city, located, number, origin.value, entry]);
 
   useEffect(() => {
@@ -582,13 +582,13 @@ export function Page() {
             <button
               type="button"
               className="origin"
-              aria-label={words.transport.notFrom(start[words.field])}
+              aria-label={words.transport.notFrom(titleOf(start, words.tag))}
               onClick={() => {
                 depart(undefined);
                 field.current?.focus();
               }}
             >
-              {start[words.field]} →
+              {titleOf(start, words.tag)} →
             </button>
           )}
           <input
@@ -598,7 +598,7 @@ export function Page() {
             aria-label={words.search}
             placeholder={
               start
-                ? words.transport.toFrom(start[words.field])
+                ? words.transport.toFrom(titleOf(start, words.tag))
                 : transport.active
                   ? words.transport.search
                   : words.hint

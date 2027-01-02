@@ -1,7 +1,9 @@
 {
-  "name": "Xiaoxiang Supermarket",
-  "zh": "小象超市",
-  "zhHant": "小象超市",
+  "names": {
+    "en": "Xiaoxiang Supermarket",
+    "zh-Hans": "小象超市",
+    "zh-Hant": "小象超市"
+  },
   "owner": "meituan",
   "category": "shopping",
   "type": "fresh-food",

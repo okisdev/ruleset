@@ -1,7 +1,7 @@
 {
-  "name": "Air Atlanta Icelandic",
-  "zh": "Air Atlanta Icelandic",
-  "zhHant": "Air Atlanta Icelandic",
+  "names": {
+    "en": "Air Atlanta Icelandic"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "冰岛的航空公司",

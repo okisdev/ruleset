@@ -1,7 +1,9 @@
 {
-  "name": "Lidl",
-  "zh": "历德",
-  "zhHant": "歷德",
+  "names": {
+    "en": "Lidl",
+    "zh-Hans": "历德",
+    "zh-Hant": "歷德"
+  },
   "category": "shopping",
   "type": "supermarket",
   "about": "德国的折扣超市",

@@ -1,7 +1,7 @@
 {
-  "name": "CLEAR",
-  "zh": "CLEAR",
-  "zhHant": "CLEAR",
+  "names": {
+    "en": "CLEAR"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "机场快速安检",

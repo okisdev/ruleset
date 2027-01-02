@@ -1,7 +1,9 @@
 {
-  "name": "Tigo Uruguay",
-  "zh": "Tigo 乌拉圭",
-  "zhHant": "Tigo 烏拉圭",
+  "names": {
+    "en": "Tigo Uruguay",
+    "zh-Hans": "Tigo 乌拉圭",
+    "zh-Hant": "Tigo 烏拉圭"
+  },
   "owner": "millicom",
   "category": "lifestyle",
   "type": "telecom",

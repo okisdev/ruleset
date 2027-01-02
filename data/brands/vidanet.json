@@ -1,7 +1,7 @@
 {
-  "name": "Vidanet",
-  "zh": "Vidanet",
-  "zhHant": "Vidanet",
+  "names": {
+    "en": "Vidanet"
+  },
   "owner": "telekom-group",
   "category": "lifestyle",
   "type": "telecom",

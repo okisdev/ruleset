@@ -1,7 +1,7 @@
 {
-  "name": "Vortex Netsol",
-  "zh": "Vortex Netsol",
-  "zhHant": "Vortex Netsol",
+  "names": {
+    "en": "Vortex Netsol"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

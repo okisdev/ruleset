@@ -1,7 +1,7 @@
 {
-  "name": "LIWEST",
-  "zh": "LIWEST",
-  "zhHant": "LIWEST",
+  "names": {
+    "en": "LIWEST"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "奥地利的虚拟运营商",

@@ -1,7 +1,9 @@
 {
-  "name": "Black+Decker",
-  "zh": "百得",
-  "zhHant": "百得",
+  "names": {
+    "en": "Black+Decker",
+    "zh-Hans": "百得",
+    "zh-Hant": "百得"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "电动工具",

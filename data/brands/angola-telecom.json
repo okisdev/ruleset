@@ -1,7 +1,7 @@
 {
-  "name": "Angola Telecom",
-  "zh": "Angola Telecom",
-  "zhHant": "Angola Telecom",
+  "names": {
+    "en": "Angola Telecom"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "安哥拉的宽带",

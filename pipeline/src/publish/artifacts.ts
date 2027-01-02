@@ -20,13 +20,11 @@ interface ListEntry
 const targets = { surge, mihomo };
 const json = (value: unknown) => JSON.stringify(value, null, 2) + '\n';
 
-/** The catalog states a Chinese name only where it differs from the English one. */
 const catalogEntry =
   (icons: Map<string, Icon>) =>
-  ({ zh, zhHant, id, name, ...rest }: Owner) => ({
+  ({ id, names, ...rest }: Owner) => ({
     id,
-    name,
-    ...(zh !== name ? { zh } : {}),
+    names,
     ...(icons.has(id) ? { icon: icons.get(id)!.path } : {}),
     ...rest,
   });
@@ -64,11 +62,9 @@ export function buildArtifacts({
     if (list.kind !== 'legacy') lists.push(entry);
   }
   const { types, owners, icons } = directory;
-  const services = directory.brands.map(({ id, name, zh, zhHant, owner, category, domains }): Service => ({
+  const services = directory.brands.map(({ id, names, owner, category, domains }): Service => ({
     id,
-    name,
-    zh,
-    zhHant,
+    names,
     ...(owner ? { owner } : {}),
     category,
     ...routing.placements.get(id),

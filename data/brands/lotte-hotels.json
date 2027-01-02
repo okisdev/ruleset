@@ -1,7 +1,9 @@
 {
-  "name": "Lotte Hotels",
-  "zh": "乐天酒店",
-  "zhHant": "樂天酒店",
+  "names": {
+    "en": "Lotte Hotels",
+    "zh-Hans": "乐天酒店",
+    "zh-Hant": "樂天酒店"
+  },
   "category": "lifestyle",
   "type": "lodging",
   "about": "韩国的酒店",

@@ -1,7 +1,7 @@
 {
-  "name": "eSIM4Travel",
-  "zh": "eSIM4Travel",
-  "zhHant": "eSIM4Travel",
+  "names": {
+    "en": "eSIM4Travel"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "全球的虚拟运营商",

@@ -1,7 +1,7 @@
 {
-  "name": "Vivint",
-  "zh": "Vivint",
-  "zhHant": "Vivint",
+  "names": {
+    "en": "Vivint"
+  },
   "category": "lifestyle",
   "type": "home-service",
   "about": "家庭安防",

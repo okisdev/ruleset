@@ -1,7 +1,7 @@
 {
-  "name": "KFON",
-  "zh": "KFON",
-  "zhHant": "KFON",
+  "names": {
+    "en": "KFON"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "印度的宽带",

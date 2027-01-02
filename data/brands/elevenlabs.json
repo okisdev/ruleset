@@ -1,7 +1,7 @@
 {
-  "name": "ElevenLabs",
-  "zh": "ElevenLabs",
-  "zhHant": "ElevenLabs",
+  "names": {
+    "en": "ElevenLabs"
+  },
   "category": "ai",
   "type": "ai",
   "domains": [

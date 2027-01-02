@@ -1,7 +1,7 @@
 {
-  "name": "Telekom Slovenije",
-  "zh": "Telekom Slovenije",
-  "zhHant": "Telekom Slovenije",
+  "names": {
+    "en": "Telekom Slovenije"
+  },
   "owner": "telekom-slovenije",
   "category": "lifestyle",
   "type": "telecom",

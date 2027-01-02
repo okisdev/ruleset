@@ -1,7 +1,9 @@
 {
-  "name": "Schlage",
-  "zh": "西勒奇",
-  "zhHant": "西勒奇",
+  "names": {
+    "en": "Schlage",
+    "zh-Hans": "西勒奇",
+    "zh-Hant": "西勒奇"
+  },
   "category": "shopping",
   "type": "home-improvement",
   "about": "门锁",

@@ -1,7 +1,7 @@
 {
-  "name": "CSC ServiceWorks",
-  "zh": "CSC ServiceWorks",
-  "zhHant": "CSC ServiceWorks",
+  "names": {
+    "en": "CSC ServiceWorks"
+  },
   "category": "shopping",
   "type": "vending",
   "about": "投币洗衣",

@@ -1,7 +1,9 @@
 {
-  "name": "Johnson & Johnson",
-  "zh": "强生",
-  "zhHant": "強生",
+  "names": {
+    "en": "Johnson & Johnson",
+    "zh-Hans": "强生",
+    "zh-Hant": "強生"
+  },
   "owner": "johnson-johnson",
   "category": "shopping",
   "type": "medicine",

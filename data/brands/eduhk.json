@@ -1,7 +1,9 @@
 {
-  "name": "The Education University of Hong Kong",
-  "zh": "香港教育大学",
-  "zhHant": "香港教育大學",
+  "names": {
+    "en": "The Education University of Hong Kong",
+    "zh-Hans": "香港教育大学",
+    "zh-Hant": "香港教育大學"
+  },
   "category": "lifestyle",
   "type": "education",
   "about": "大学",

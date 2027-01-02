@@ -1,7 +1,9 @@
 {
-  "name": "SPCA",
-  "zh": "爱护动物协会",
-  "zhHant": "愛護動物協會",
+  "names": {
+    "en": "SPCA",
+    "zh-Hans": "爱护动物协会",
+    "zh-Hant": "愛護動物協會"
+  },
   "category": "shopping",
   "type": "pet",
   "about": "香港的动物保护",

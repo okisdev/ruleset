@@ -1,7 +1,7 @@
 {
-  "name": "Carta",
-  "zh": "Carta",
-  "zhHant": "Carta",
+  "names": {
+    "en": "Carta"
+  },
   "category": "finance",
   "type": "fund",
   "about": "股权管理",

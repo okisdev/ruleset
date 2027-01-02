@@ -1,7 +1,7 @@
 {
-  "name": "Backblaze",
-  "zh": "Backblaze",
-  "zhHant": "Backblaze",
+  "names": {
+    "en": "Backblaze"
+  },
   "category": "cloud",
   "type": "software",
   "domains": [

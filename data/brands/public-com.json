@@ -1,7 +1,7 @@
 {
-  "name": "Public",
-  "zh": "Public",
-  "zhHant": "Public",
+  "names": {
+    "en": "Public"
+  },
   "category": "finance",
   "type": "broker",
   "about": "美国的券商",

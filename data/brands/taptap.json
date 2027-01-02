@@ -1,7 +1,7 @@
 {
-  "name": "TapTap",
-  "zh": "TapTap",
-  "zhHant": "TapTap",
+  "names": {
+    "en": "TapTap"
+  },
   "category": "gaming",
   "type": "gaming",
   "about": "手机游戏平台",

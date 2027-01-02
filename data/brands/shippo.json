@@ -1,7 +1,7 @@
 {
-  "name": "Shippo",
-  "zh": "Shippo",
-  "zhHant": "Shippo",
+  "names": {
+    "en": "Shippo"
+  },
   "category": "lifestyle",
   "type": "courier",
   "about": "运单软件",

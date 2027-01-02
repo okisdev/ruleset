@@ -1,7 +1,9 @@
 {
-  "name": "Window of the World",
-  "zh": "世界之窗",
-  "zhHant": "世界之窗",
+  "names": {
+    "en": "Window of the World",
+    "zh-Hans": "世界之窗",
+    "zh-Hant": "世界之窗"
+  },
   "owner": "oct",
   "category": "lifestyle",
   "type": "attraction",

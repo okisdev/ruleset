@@ -1,7 +1,7 @@
 {
-  "name": "Adobe",
-  "zh": "Adobe",
-  "zhHant": "Adobe",
+  "names": {
+    "en": "Adobe"
+  },
   "category": "productivity",
   "type": "software",
   "about": "设计软件",

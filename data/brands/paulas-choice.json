@@ -1,7 +1,9 @@
 {
-  "name": "Paula's Choice",
-  "zh": "宝拉珍选",
-  "zhHant": "寶拉珍選",
+  "names": {
+    "en": "Paula's Choice",
+    "zh-Hans": "宝拉珍选",
+    "zh-Hant": "寶拉珍選"
+  },
   "category": "shopping",
   "type": "health-beauty",
   "about": "护肤",

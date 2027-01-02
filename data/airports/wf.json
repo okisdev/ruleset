@@ -1,4 +1,4 @@
 {
-  "hihifo-airport": {"iata":"WLS","icao":"NLWW","type":"large","name":"Hihifo Airport","zh":"马塔乌图机场","zhHant":"馬塔烏圖機場","city":"wf-wallis-island","timezone":"Pacific/Wallis","position":[-176.1986,-13.2394]},
-  "pointe-vele-airport": {"iata":"FUT","icao":"NLWF","type":"small","name":"Pointe Vele Airport","zh":"富图纳机场","zhHant":"富圖納機場","city":"wf-futuna-island","timezone":"Pacific/Wallis","position":[-178.0665,-14.3116]}
+  "hihifo-airport": {"iata":"WLS","icao":"NLWW","type":"large","names":{"en":"Hihifo Airport","zh-Hans":"马塔乌图机场","zh-Hant":"馬塔烏圖機場"},"city":"wf-wallis-island","timezone":"Pacific/Wallis","position":[-176.1986,-13.2394]},
+  "pointe-vele-airport": {"iata":"FUT","icao":"NLWF","type":"small","names":{"en":"Pointe Vele Airport","zh-Hans":"富图纳机场","zh-Hant":"富圖納機場"},"city":"wf-futuna-island","timezone":"Pacific/Wallis","position":[-178.0665,-14.3116]}
 }

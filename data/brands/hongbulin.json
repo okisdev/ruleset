@@ -1,7 +1,9 @@
 {
-  "name": "Hongbulin",
-  "zh": "红布林",
-  "zhHant": "紅布林",
+  "names": {
+    "en": "Hongbulin",
+    "zh-Hans": "红布林",
+    "zh-Hant": "紅布林"
+  },
   "category": "shopping",
   "type": "online-shopping",
   "about": "二手奢侈品",

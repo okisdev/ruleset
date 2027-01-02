@@ -1,7 +1,7 @@
 {
-  "name": "Flumobile",
-  "zh": "Flumobile",
-  "zhHant": "Flumobile",
+  "names": {
+    "en": "Flumobile"
+  },
   "owner": "dry-telecom",
   "category": "lifestyle",
   "type": "telecom",

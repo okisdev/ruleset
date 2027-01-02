@@ -1,7 +1,9 @@
 {
-  "name": "Ministry of Manpower",
-  "zh": "新加坡人力部",
-  "zhHant": "新加坡人力部",
+  "names": {
+    "en": "Ministry of Manpower",
+    "zh-Hans": "新加坡人力部",
+    "zh-Hant": "新加坡人力部"
+  },
   "category": "lifestyle",
   "type": "government",
   "about": "工作准证",

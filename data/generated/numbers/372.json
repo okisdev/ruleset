@@ -1,9 +1,9 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Telia Eesti AS"},
-    {"name":"Elisa"},
-    {"name":"Tele 2"}
+    {"names":{"en":"Telia Eesti AS"}},
+    {"names":{"en":"Elisa"}},
+    {"names":{"en":"Tele 2"}}
   ],
   "prefixes": {
     "37250": [null,0],

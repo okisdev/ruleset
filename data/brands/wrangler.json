@@ -1,7 +1,9 @@
 {
-  "name": "Wrangler",
-  "zh": "威格",
-  "zhHant": "威格",
+  "names": {
+    "en": "Wrangler",
+    "zh-Hans": "威格",
+    "zh-Hant": "威格"
+  },
   "category": "shopping",
   "type": "clothing",
   "about": "牛仔服",

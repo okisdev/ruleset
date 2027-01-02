@@ -1,7 +1,9 @@
 {
-  "name": "EssilorLuxottica",
-  "zh": "依视路陆逊梯卡",
-  "zhHant": "依視路陸遜梯卡",
+  "names": {
+    "en": "EssilorLuxottica",
+    "zh-Hans": "依视路陆逊梯卡",
+    "zh-Hant": "依視路陸遜梯卡"
+  },
   "owner": "luxottica",
   "category": "shopping",
   "type": "eyewear",

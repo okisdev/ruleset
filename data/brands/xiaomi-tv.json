@@ -1,7 +1,9 @@
 {
-  "name": "Xiaomi TV",
-  "zh": "小米电视",
-  "zhHant": "小米電視",
+  "names": {
+    "en": "Xiaomi TV",
+    "zh-Hans": "小米电视",
+    "zh-Hant": "小米電視"
+  },
   "owner": "xiaomi",
   "category": "video",
   "type": "streaming",

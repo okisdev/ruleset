@@ -1,7 +1,9 @@
 {
-  "name": "Dunkin'",
-  "zh": "唐恩都乐",
-  "zhHant": "唐恩都樂",
+  "names": {
+    "en": "Dunkin'",
+    "zh-Hans": "唐恩都乐",
+    "zh-Hant": "唐恩都樂"
+  },
   "owner": "inspire-brands",
   "category": "lifestyle",
   "type": "cafe",

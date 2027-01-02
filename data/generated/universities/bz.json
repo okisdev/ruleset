@@ -1,5 +1,5 @@
 {
-  "00fbm6g50": {"name":"Central America Health Sciences University","aliases":["Belize Medical College","CAHSU"],"place":"Belize City","position":[-88.1976,17.4995],"near":true,"domains":["cahsu.edu"],"url":"https://www.cahsu.edu/","established":1996,"links":0},
-  "00fgcap50": {"name":"University of Belize","zh":"贝里斯大学","zhHant":"貝里斯大學","aliases":["UB"],"place":"Belmopan","position":[-88.7602,17.2436],"domains":["ub.edu.bz"],"url":"https://www.ub.edu.bz/","established":2000,"links":10},
-  "00vnste75": {"name":"Galen University","aliases":["GU"],"place":"San Ignacio","position":[-89.0696,17.1588],"near":true,"domains":["galen.edu.bz"],"url":"https://www.galen.edu.bz/","established":2003,"links":3}
+  "00fbm6g50": {"names":{"en":"Central America Health Sciences University"},"aliases":["Belize Medical College","CAHSU"],"place":"Belize City","position":[-88.1976,17.4995],"near":true,"domains":["cahsu.edu"],"url":"https://www.cahsu.edu/","established":1996,"links":0},
+  "00fgcap50": {"names":{"en":"University of Belize","zh-Hans":"贝里斯大学","zh-Hant":"貝里斯大學"},"aliases":["UB"],"place":"Belmopan","position":[-88.7602,17.2436],"domains":["ub.edu.bz"],"url":"https://www.ub.edu.bz/","established":2000,"links":10},
+  "00vnste75": {"names":{"en":"Galen University"},"aliases":["GU"],"place":"San Ignacio","position":[-89.0696,17.1588],"near":true,"domains":["galen.edu.bz"],"url":"https://www.galen.edu.bz/","established":2003,"links":3}
 }

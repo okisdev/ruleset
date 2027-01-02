@@ -1,7 +1,7 @@
 {
-  "name": "Solitair",
-  "zh": "Solitair",
-  "zhHant": "Solitair",
+  "names": {
+    "en": "Solitair"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "阿联酋的货运航空公司"

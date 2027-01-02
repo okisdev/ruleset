@@ -1,7 +1,9 @@
 {
-  "name": "SpiceJet",
-  "zh": "香料航空",
-  "zhHant": "香料航空",
+  "names": {
+    "en": "SpiceJet",
+    "zh-Hans": "香料航空",
+    "zh-Hant": "香料航空"
+  },
   "category": "lifestyle",
   "type": "airline",
   "about": "印度的航空公司",

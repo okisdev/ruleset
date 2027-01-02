@@ -1,7 +1,9 @@
 {
-  "name": "Wallstreetcn",
-  "zh": "华尔街见闻",
-  "zhHant": "華爾街見聞",
+  "names": {
+    "en": "Wallstreetcn",
+    "zh-Hans": "华尔街见闻",
+    "zh-Hant": "華爾街見聞"
+  },
   "category": "news",
   "type": "news",
   "about": "财经新闻",

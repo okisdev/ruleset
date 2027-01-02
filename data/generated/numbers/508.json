@@ -1,12 +1,12 @@
 {
   "places": [],
   "carriers": [
-    {"name":"Globaltel"},
-    {"name":"Orange"},
-    {"name":"Diabolocom"},
-    {"name":"Keyyo"},
-    {"name":"SPM Telecom"},
-    {"name":"Kav El International"}
+    {"names":{"en":"Globaltel"}},
+    {"names":{"en":"Orange"}},
+    {"names":{"en":"Diabolocom"}},
+    {"names":{"en":"Keyyo"}},
+    {"names":{"en":"SPM Telecom"}},
+    {"names":{"en":"Kav El International"}}
   ],
   "prefixes": {
     "50840": [null,0],

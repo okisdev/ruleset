@@ -1,7 +1,7 @@
 {
-  "name": "Pttcell",
-  "zh": "Pttcell",
-  "zhHant": "Pttcell",
+  "names": {
+    "en": "Pttcell"
+  },
   "category": "lifestyle",
   "type": "telecom",
   "about": "土耳其的虚拟运营商",

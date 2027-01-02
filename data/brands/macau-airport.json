@@ -1,7 +1,9 @@
 {
-  "name": "Macau International Airport",
-  "zh": "澳门国际机场",
-  "zhHant": "澳門國際機場",
+  "names": {
+    "en": "Macau International Airport",
+    "zh-Hans": "澳门国际机场",
+    "zh-Hant": "澳門國際機場"
+  },
   "category": "lifestyle",
   "type": "airport",
   "about": "机场",

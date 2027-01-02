@@ -1,7 +1,7 @@
 {
-  "name": "Vons",
-  "zh": "Vons",
-  "zhHant": "Vons",
+  "names": {
+    "en": "Vons"
+  },
   "owner": "albertsons",
   "category": "shopping",
   "type": "supermarket",
