@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { request } from '@okisdev/foundation';
 import type { Airline, Airport, FlightFeed, Leg, Subjects, USFlight } from '../formats.ts';
-import { readTable } from './airports.ts';
+import { readTable } from '../csv.ts';
 
 const table = 'https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FJE&QO_fu146_anzr=Nv4%20Pn44vr45';
 const fields = [

@@ -1,7 +1,7 @@
 {
-  "GDT": {"icao":"MBGT","type":"medium","name":"JAGS McCartney International Airport","zh":"科伯恩城机场","zhHant":"科伯恩城機場","city":"tc-cockburn-town","timezone":"America/Grand_Turk","position":[-71.1423,21.4445]},
-  "NCA": {"icao":"MBNC","type":"medium","name":"North Caicos Airport","zh":"北凯科斯岛机场","zhHant":"北凱科斯島機場","city":"tc-north-caicos","timezone":"America/Grand_Turk","position":[-71.943,21.9161]},
-  "PLS": {"icao":"MBPV","type":"large","name":"Providenciales International Airport","zh":"普罗维登西亚莱斯国际机场","zhHant":"普羅維登西亞萊斯國際機場","city":"tc-providenciales","timezone":"America/Grand_Turk","position":[-72.2683,21.7737]},
-  "SLX": {"icao":"MBSY","type":"small","name":"Salt Cay Airport","zh":"索尔特岛机场","zhHant":"索爾特島機場","city":"tc-salt-cay","timezone":"America/Grand_Turk","position":[-71.2,21.333]},
-  "XSC": {"icao":"MBSC","type":"medium","name":"South Caicos Airport","zh":"南凯科斯岛机场","zhHant":"南凱科斯島機場","city":"tc-south-caicos","timezone":"America/Grand_Turk","position":[-71.5285,21.5157]}
+  "jags-mccartney-international-airport": {"iata":"GDT","icao":"MBGT","type":"medium","name":"JAGS McCartney International Airport","zh":"科伯恩城机场","zhHant":"科伯恩城機場","city":"tc-cockburn-town","timezone":"America/Grand_Turk","position":[-71.1423,21.4445]},
+  "north-caicos-airport": {"iata":"NCA","icao":"MBNC","type":"medium","name":"North Caicos Airport","zh":"北凯科斯岛机场","zhHant":"北凱科斯島機場","city":"tc-north-caicos","timezone":"America/Grand_Turk","position":[-71.943,21.9161]},
+  "providenciales-international-airport": {"iata":"PLS","icao":"MBPV","type":"large","name":"Providenciales International Airport","zh":"普罗维登西亚莱斯国际机场","zhHant":"普羅維登西亞萊斯國際機場","city":"tc-providenciales","timezone":"America/Grand_Turk","position":[-72.2683,21.7737]},
+  "salt-cay-airport": {"iata":"SLX","icao":"MBSY","type":"small","name":"Salt Cay Airport","zh":"索尔特岛机场","zhHant":"索爾特島機場","city":"tc-salt-cay","timezone":"America/Grand_Turk","position":[-71.2,21.333]},
+  "south-caicos-airport": {"iata":"XSC","icao":"MBSC","type":"medium","name":"South Caicos Airport","zh":"南凯科斯岛机场","zhHant":"南凱科斯島機場","city":"tc-south-caicos","timezone":"America/Grand_Turk","position":[-71.5285,21.5157]}
 }

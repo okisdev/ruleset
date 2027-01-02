@@ -1,6 +1,6 @@
 {
-  "BQT": {"icao":"UMBB","type":"large","name":"Brest International Airport","zh":"布列斯特机场","zhHant":"布列斯特機場","city":"by-brest","timezone":"Europe/Minsk","position":[23.8968,52.1081]},
-  "GME": {"icao":"UMGG","type":"medium","name":"Gomel Airport","zh":"戈梅利机场","zhHant":"戈梅利機場","city":"by-gomel","timezone":"Europe/Minsk","position":[31.0167,52.527]},
-  "MSQ": {"icao":"UMMS","type":"large","name":"Minsk National Airport","zh":"明斯克国际机场","zhHant":"明斯克國際機場","city":"by-minsk","timezone":"Europe/Minsk","position":[28.04,53.8881]},
-  "MVQ": {"icao":"UMOO","type":"medium","name":"Mogilev Airport","zh":"莫吉廖夫机场","zhHant":"莫吉廖夫機場","city":"by-mogilev","timezone":"Europe/Minsk","position":[30.0951,53.9549]}
+  "brest-international-airport": {"iata":"BQT","icao":"UMBB","type":"large","name":"Brest International Airport","zh":"布列斯特机场","zhHant":"布列斯特機場","city":"by-brest","timezone":"Europe/Minsk","position":[23.8968,52.1081]},
+  "gomel-airport": {"iata":"GME","icao":"UMGG","type":"medium","name":"Gomel Airport","zh":"戈梅利机场","zhHant":"戈梅利機場","city":"by-gomel","timezone":"Europe/Minsk","position":[31.0167,52.527]},
+  "minsk-national-airport": {"iata":"MSQ","icao":"UMMS","type":"large","name":"Minsk National Airport","zh":"明斯克国际机场","zhHant":"明斯克國際機場","city":"by-minsk","timezone":"Europe/Minsk","position":[28.04,53.8881]},
+  "mogilev-airport": {"iata":"MVQ","icao":"UMOO","type":"medium","name":"Mogilev Airport","zh":"莫吉廖夫机场","zhHant":"莫吉廖夫機場","city":"by-mogilev","timezone":"Europe/Minsk","position":[30.0951,53.9549]}
 }

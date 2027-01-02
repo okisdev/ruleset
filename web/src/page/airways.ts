@@ -4,16 +4,20 @@ import type { Route } from './route.ts';
 
 type Service = Pick<FlightFeed, 'start' | 'end' | 'source'> & { sample: boolean } & FlightFeed['flights'][number];
 
+/** Flight tables know an airport by its code alone. */
+export type CodedAirport = Airport & { iata: string };
+const isCoded = (airport: Airport): airport is CodedAirport => airport.iata !== undefined;
+
 export interface Connection {
   code: string;
-  from: Airport;
-  to: Airport;
+  from: CodedAirport;
+  to: CodedAirport;
   services: Service[];
   planned: Planned[];
 }
 
 export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { airport, id, place, flight }: Route) {
-  const airports = new Map(directory.airports.map((a) => [a.iata, a]));
+  const airports = new Map(directory.airports.filter(isCoded).map((airport) => [airport.iata, airport]));
   const airlines = directory.airlines.filter((a) => !a.cargo && a.id === id && (!place || a.region === place));
   const wanted = flight && flightKey(flight);
   const issuers = wanted ? directory.airlines.filter((a) => !a.cargo && a.iata.includes(wanted.slice(0, 2))) : [];
@@ -21,7 +25,7 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
   const hubs = new Set(airlines.flatMap((a) => a.hubs ?? []));
   const connections = new Map<string, Connection>();
   const latest = new Map<string, Service>();
-  const served = new Set<Airport>();
+  const served = new Set<CodedAirport>();
   const carriers = new Set<string>();
   const sources = new Set<FlightFeed['source']>();
   let itinerary: string[] | undefined;
@@ -46,8 +50,8 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
         !flight &&
         (airport
           ? dest.iata === airport
-          : hubs.has(dest.iata) !== hubs.has(origin.iata)
-            ? hubs.has(dest.iata)
+          : hubs.has(dest.id) !== hubs.has(origin.id)
+            ? hubs.has(dest.id)
             : dest.iata < origin.iata);
       const [from, to] = reverse ? [dest, origin] : [origin, dest];
       const code = from.iata + '-' + to.iata;
@@ -88,7 +92,7 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
       for (const row of scheduleOf(pair.planned, [], wanted)) for (const source of row.evidence) sources.add(source);
     }
   const pairs = [...connections.values()].sort(
-    (a, b) => Number(hubs.has(b.from.iata)) - Number(hubs.has(a.from.iata)) || a.code.localeCompare(b.code, 'en'),
+    (a, b) => Number(hubs.has(b.from.id)) - Number(hubs.has(a.from.id)) || a.code.localeCompare(b.code, 'en'),
   );
   if (itinerary) {
     const order = new Map(itinerary.map((code, i) => [code, i]));

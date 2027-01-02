@@ -1,4 +1,4 @@
 {
-  "PCP": {"icao":"FPPR","type":"medium","name":"Principe Airport","zh":"普林西比机场","zhHant":"普林西比機場","city":{"name":"Principe Island","zh":"普林西比岛","zhHant":"普林西比島"},"timezone":"Africa/Sao_Tome","position":[7.4111,1.6612]},
-  "TMS": {"icao":"FPST","type":"large","name":"São Tomé International Airport","zh":"圣多美国际机场","zhHant":"聖多美國際機場","city":"st-sao-tome","timezone":"Africa/Sao_Tome","position":[6.7122,0.3782]}
+  "principe-airport": {"iata":"PCP","icao":"FPPR","type":"medium","name":"Principe Airport","zh":"普林西比机场","zhHant":"普林西比機場","city":{"name":"Principe Island","zh":"普林西比岛","zhHant":"普林西比島"},"timezone":"Africa/Sao_Tome","position":[7.4111,1.6612]},
+  "sao-tome-international-airport": {"iata":"TMS","icao":"FPST","type":"large","name":"São Tomé International Airport","zh":"圣多美国际机场","zhHant":"聖多美國際機場","city":"st-sao-tome","timezone":"Africa/Sao_Tome","position":[6.7122,0.3782]}
 }

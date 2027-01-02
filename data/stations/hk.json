@@ -166,7 +166,7 @@
   "uni": {"code":"UNI","type":"metro","name":"University Station","zh":"大学站","zhHant":"大學站","city":"hk-hong-kong","position":[114.2102,22.4134],"wikidata":"Q996480"},
   "wac": {"code":"WAC","type":"metro","name":"Wan Chai Station","zh":"湾仔站","zhHant":"灣仔站","city":"hk-hong-kong","position":[114.1728,22.2773],"wikidata":"Q15811"},
   "wch": {"code":"WCH","type":"metro","name":"Wong Chuk Hang Station","zh":"黄竹坑站","zhHant":"黃竹坑站","city":"hk-hong-kong","position":[114.168,22.248],"wikidata":"Q8031972"},
-  "wek": {"code":"WEK","type":"metro","name":"Hong Kong West Kowloon railway Station","zh":"香港西九龙站","zhHant":"香港西九龍站","city":"hk-hong-kong","position":[114.165,22.3036],"wikidata":"Q2130136"},
+  "wek": {"code":"WEK","type":"railway","name":"Hong Kong West Kowloon Station","zh":"香港西九龙站","zhHant":"香港西九龍站","city":"hk-hong-kong","position":[114.165,22.3036],"wikidata":"Q2130136"},
   "wha": {"code":"WHA","type":"metro","name":"Whampoa Station","zh":"黄埔站","zhHant":"黃埔站","city":"hk-hong-kong","position":[114.19,22.305],"wikidata":"Q7990601"},
   "wks": {"code":"WKS","type":"metro","name":"Wu Kai Sha Station","zh":"乌溪沙站","zhHant":"烏溪沙站","city":"hk-hong-kong","position":[114.2438,22.4291],"wikidata":"Q839586"},
   "wts": {"code":"WTS","type":"metro","name":"Wong Tai Sin Station","zh":"黄大仙站","zhHant":"黃大仙站","city":"hk-hong-kong","position":[114.1939,22.3417],"wikidata":"Q838377"},

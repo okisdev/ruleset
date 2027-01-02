@@ -7,7 +7,7 @@ Open an issue to report a wrong entry or to ask for a removal. Open a pull reque
 - A public source: the brand, its regulator or the standards body that assigns the code. A search result, another directory or a guess is not a source.
 - Facts about companies and networks. Never add a person, a private number, or a name known only from someone's own payments.
 - Data that may be passed on. Read the terms of a new source first and add it to [`data/sources.json`](data/sources.json). Data under terms that forbid redistribution stays out.
-- An `id` that stays. Other projects refer to it, so never rename or reuse one. Published paths and fields are only ever added.
+- An `id` that stays the same when its source renames or renumbers the entry. Never give it to something else. Published paths and fields follow the current shape of the data and can change.
 
 ## Removals
 

@@ -120,8 +120,8 @@
     ],
     "alliance": "skyteam",
     "hubs": [
-      "CGK",
-      "DPS"
+      "id-soekarno-hatta-international-airport",
+      "id-denpasar-i-gusti-ngurah-rai-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",

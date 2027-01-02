@@ -11,13 +11,22 @@ const directory = join(data, 'airports');
 const airports = new Set(
   readdirSync(directory)
     .filter((file) => file.endsWith('.json'))
-    .flatMap((file) => Object.keys(JSON.parse(readFileSync(join(directory, file), 'utf8')))),
+    .flatMap((file) =>
+      Object.keys(JSON.parse(readFileSync(join(directory, file), 'utf8'))).map((key) => `${file.slice(0, -5)}-${key}`),
+    ),
 );
 const lounge = rows.find((row) => row.kind === 'lounge')!;
 
 test('each hub has a lounge with entry conditions and every facility belongs to a listed airport', () => {
   checkFacilities(rows, airports);
-  for (const airport of ['HKG', 'ICN', 'KIX', 'NRT', 'SIN', 'TPE'])
+  for (const airport of [
+    'hk-hong-kong-international-airport',
+    'jp-kansai-international-airport',
+    'jp-narita-international-airport',
+    'kr-incheon-international-airport',
+    'sg-singapore-changi-airport',
+    'tw-taiwan-taoyuan-international-airport',
+  ])
     assert.ok(
       rows.some((row) => row.airport === airport && row.kind === 'lounge' && row.eligibility),
       airport,
@@ -58,7 +67,7 @@ test('lounge hours lead to the published source even when access rules are on a 
 
 test('a transfer passenger can distinguish the transit hotel from the public capsule hotel in each Incheon terminal', () => {
   for (const terminal of ['T1', 'T2']) {
-    const here = rows.filter((row) => row.airport === 'ICN' && row.terminal === terminal);
+    const here = rows.filter((row) => row.airport === 'kr-incheon-international-airport' && row.terminal === terminal);
     assert.ok(here.some((row) => row.kind === 'transit-hotel' && row.side === 'airside'));
     assert.ok(here.some((row) => row.kind === 'rest-pod' && row.side === 'landside'));
   }
@@ -73,7 +82,7 @@ test('a facility needs a distinct ID, three names, a known airport and a valid l
     name: '贵宾室',
     zh: '',
     zhHant: 'two\nlines',
-    airport: 'hkg',
+    airport: 'HKG',
     terminal: ' ',
     level: 4,
     nearGate: '',

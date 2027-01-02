@@ -1,11 +1,11 @@
 {
-  "AEY": {"icao":"BIAR","type":"large","name":"Akureyri International Airport","zh":"阿克雷里机场","zhHant":"阿克雷里機場","city":"is-akureyri","timezone":"Atlantic/Reykjavik","position":[-18.072,65.6566]},
-  "EGS": {"icao":"BIEG","type":"medium","name":"Egilsstaðir Airport","zh":"埃伊尔斯塔济机场","zhHant":"埃伊爾斯塔濟機場","city":"is-egilsstadir","timezone":"Atlantic/Reykjavik","position":[-14.4014,65.2833]},
-  "GRY": {"icao":"BIGR","type":"medium","name":"Grímsey Airport","zh":"格里姆塞岛机场","zhHant":"格里姆塞島機場","city":"is-grimsey","timezone":"Atlantic/Reykjavik","position":[-18.0173,66.5458]},
-  "HFN": {"icao":"BIHN","type":"medium","name":"Hornafjörður Airport","zh":"赫本机场","zhHant":"赫本機場","city":"is-hofn","timezone":"Atlantic/Reykjavik","position":[-15.2272,64.2956]},
-  "IFJ": {"icao":"BIIS","type":"medium","name":"Ísafjörður Airport","zh":"伊萨菲厄泽机场","zhHant":"伊薩菲厄澤機場","city":"is-isafjordur","timezone":"Atlantic/Reykjavik","position":[-23.1353,66.0581]},
-  "KEF": {"icao":"BIKF","type":"large","name":"Keflavik International Airport","zh":"凯夫拉维克国际机场","zhHant":"凱夫拉維克國際機場","city":"is-reykjavik","timezone":"Atlantic/Reykjavik","position":[-22.6056,63.985]},
-  "RKV": {"icao":"BIRK","type":"medium","name":"Reykjavík Domestic Airport","zh":"雷克雅未克机场","zhHant":"雷克雅未克機場","city":"is-reykjavik","timezone":"Atlantic/Reykjavik","position":[-21.9376,64.1287]},
-  "THO": {"icao":"BITN","type":"small","name":"Þórshöfn Airport","zh":"索尔斯港机场","zhHant":"索爾斯港機場","city":"is-orshofn","timezone":"Atlantic/Reykjavik","position":[-15.3347,66.2185]},
-  "VPN": {"icao":"BIVO","type":"medium","name":"Vopnafjörður Airport","zh":"沃普纳菲厄泽机场","zhHant":"沃普納菲厄澤機場","city":"is-vopnafjordur","timezone":"Atlantic/Reykjavik","position":[-14.8506,65.7206]}
+  "akureyri-international-airport": {"iata":"AEY","icao":"BIAR","type":"large","name":"Akureyri International Airport","zh":"阿克雷里机场","zhHant":"阿克雷里機場","city":"is-akureyri","timezone":"Atlantic/Reykjavik","position":[-18.072,65.6566]},
+  "egilssta-ir-airport": {"iata":"EGS","icao":"BIEG","type":"medium","name":"Egilsstaðir Airport","zh":"埃伊尔斯塔济机场","zhHant":"埃伊爾斯塔濟機場","city":"is-egilsstadir","timezone":"Atlantic/Reykjavik","position":[-14.4014,65.2833]},
+  "grimsey-airport": {"iata":"GRY","icao":"BIGR","type":"medium","name":"Grímsey Airport","zh":"格里姆塞岛机场","zhHant":"格里姆塞島機場","city":"is-grimsey","timezone":"Atlantic/Reykjavik","position":[-18.0173,66.5458]},
+  "hornafjor-ur-airport": {"iata":"HFN","icao":"BIHN","type":"medium","name":"Hornafjörður Airport","zh":"赫本机场","zhHant":"赫本機場","city":"is-hofn","timezone":"Atlantic/Reykjavik","position":[-15.2272,64.2956]},
+  "isafjor-ur-airport": {"iata":"IFJ","icao":"BIIS","type":"medium","name":"Ísafjörður Airport","zh":"伊萨菲厄泽机场","zhHant":"伊薩菲厄澤機場","city":"is-isafjordur","timezone":"Atlantic/Reykjavik","position":[-23.1353,66.0581]},
+  "keflavik-international-airport": {"iata":"KEF","icao":"BIKF","type":"large","name":"Keflavik International Airport","zh":"凯夫拉维克国际机场","zhHant":"凱夫拉維克國際機場","city":"is-reykjavik","timezone":"Atlantic/Reykjavik","position":[-22.6056,63.985]},
+  "orshofn-airport": {"iata":"THO","icao":"BITN","type":"small","name":"Þórshöfn Airport","zh":"索尔斯港机场","zhHant":"索爾斯港機場","city":"is-orshofn","timezone":"Atlantic/Reykjavik","position":[-15.3347,66.2185]},
+  "reykjavik-domestic-airport": {"iata":"RKV","icao":"BIRK","type":"medium","name":"Reykjavík Domestic Airport","zh":"雷克雅未克机场","zhHant":"雷克雅未克機場","city":"is-reykjavik","timezone":"Atlantic/Reykjavik","position":[-21.9376,64.1287]},
+  "vopnafjor-ur-airport": {"iata":"VPN","icao":"BIVO","type":"medium","name":"Vopnafjörður Airport","zh":"沃普纳菲厄泽机场","zhHant":"沃普納菲厄澤機場","city":"is-vopnafjordur","timezone":"Atlantic/Reykjavik","position":[-14.8506,65.7206]}
 }

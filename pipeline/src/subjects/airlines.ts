@@ -1,5 +1,5 @@
 import { isTerritory, readTerritories } from '../directory/territories.ts';
-import { isDate, isList, isOfficialSource } from '../directory/validation.ts';
+import { isDate, isId, isList, isOfficialSource } from '../directory/validation.ts';
 import type { Airline } from '../formats.ts';
 import { byBrand, type Subject } from './subject.ts';
 
@@ -52,8 +52,7 @@ export const airlines: Subject<Airline> = {
       }
       if (alliance !== undefined && !['oneworld', 'star', 'skyteam'].includes(alliance))
         fail(`${where}: unknown alliance`);
-      if (hubs !== undefined && !isList(hubs, (value) => typeof value === 'string' && icaoCode.test(value)))
-        fail(`${where}: hubs must be distinct airport codes`);
+      if (hubs !== undefined && !isList(hubs, isId)) fail(`${where}: hubs must be distinct airport IDs`);
       if (callsigns !== undefined && keys(callsigns, Array.isArray(icao) ? icao : [], where)) {
         if (
           !Object.keys(callsigns).length ||

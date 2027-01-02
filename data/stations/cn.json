@@ -1855,7 +1855,6 @@
   "xhp": {"code":"XHP","type":"railway","name":"Xuanhua Railway Station","zh":"宣化站","zhHant":"宣化站","city":"cn-xuanhua","position":[115.05,40.5961],"wikidata":"Q5944515"},
   "xhy": {"code":"XHY","type":"railway","name":"Xuanhan Railway Station","zh":"宣汉站","zhHant":"宣漢站","position":[107.6542,31.5446],"wikidata":"Q24834782"},
   "xif": {"code":"XIF","type":"railway","name":"Xixia Railway Station","zh":"西峡站","zhHant":"西峽站","position":[111.5064,33.2725],"wikidata":"Q28409512"},
-  "xja": {"code":"XJA","type":"railway","name":"Hong Kong West Kowloon Railway Station","zh":"香港西九龙站","zhHant":"香港西九龍站","position":[114.165,22.3036],"wikidata":"Q2130136"},
   "xjb": {"code":"XJB","type":"railway","name":"Xuajia Railway Station","zh":"徐家站","zhHant":"徐家站","position":[126.644,45.9095],"wikidata":"Q15922496"},
   "xjn": {"code":"XJN","type":"railway","name":"Xiaogan North Railway Station","zh":"孝感北站","zhHant":"孝感北站","city":"cn-xiaogan","position":[114.2162,31.5882],"wikidata":"Q8044254"},
   "xjq": {"code":"XJQ","type":"railway","name":"Xuwen Railway Station","zh":"徐闻站","zhHant":"徐聞站","position":[110.1415,20.3485],"wikidata":"Q18383945"},

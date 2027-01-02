@@ -5,11 +5,9 @@ import { GeoJSONVT } from '@maplibre/geojson-vt';
 import type { Airport, FlightCatalog, PageDirectory } from 'atlas-pipeline/formats';
 import { flightsOf } from '../src/page/flights.ts';
 
-const airports = ['hk', 'tw', 'jp', 'us'].flatMap((region) => {
-  const file = new URL(`../../data/airports/${region}.json`, import.meta.url);
-  const entries: Record<string, Pick<Airport, 'position'>> = JSON.parse(readFileSync(file, 'utf8'));
-  return Object.entries(entries).map(([iata, { position }]) => ({ iata, position }));
-});
+const { airports }: { airports: Airport[] } = JSON.parse(
+  readFileSync(new URL('../../dist/latest/catalog/airports.json', import.meta.url), 'utf8'),
+);
 
 test('a network has one dot per endpoint and a separate frame for each selectable leg', () => {
   const { data, routes, bounds, stops } = flightsOf(airports, ['HKG-TPE', 'TPE-SFO', 'HKG-TPE', 'HKG-HKG', 'TPE-???']);
@@ -176,6 +174,48 @@ test('through flights follow stop order in either direction and match leading ze
     airlines: [...directory.airlines, { id: 'duplicate', region: 'xx', iata: ['JL'], icao: [] }],
   };
   assert.deepEqual(networkOf(ambiguous, catalog, { id: 'jal', flight: 'JL7054' }).legs, []);
+});
+
+test('the legs of a through flight follow its itinerary where the alphabet does not', async () => {
+  const { networkOf } = await import('../src/page/airways.ts');
+  const directory: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+  const period = { start: '2026-12-15', end: '2026-12-15' };
+  const leg = { ...period, id: 'cathay-pacific', region: 'hk', number: 'CX566', departure: '08:30' };
+  const itinerary = ['TPE', 'KIX', 'ICN'];
+  const catalog: FlightCatalog = {
+    notice: 'sample',
+    feeds: [
+      {
+        source: 'tpe',
+        ...period,
+        dateBasis: 'departure',
+        coverage: 'partial',
+        checked: '2026-12-16',
+        sources: ['https://example.org/'],
+        flights: [
+          { ...leg, from: 'KIX', to: 'ICN', itinerary },
+          { ...leg, from: 'TPE', to: 'KIX', itinerary },
+        ],
+      },
+    ],
+  };
+  const { pairs } = networkOf(directory, catalog, { id: 'cathay-pacific', flight: 'CX566' });
+  assert.deepEqual(
+    pairs.map(({ code }) => code),
+    ['TPE-KIX', 'KIX-ICN'],
+  );
+});
+
+test('an airport without a code has no flights, and one with a code is known by its own ID', async () => {
+  const { networkOf } = await import('../src/page/airways.ts');
+  const read = (file: string) => JSON.parse(readFileSync(new URL('../../dist/' + file, import.meta.url), 'utf8'));
+  const directory: PageDirectory = read('page.json');
+  const catalog: FlightCatalog = read('latest/catalog/flights.json');
+  const { pairs, legs } = networkOf(directory, catalog, { airport: 'HKG' });
+  assert.ok(pairs.every(({ from, to }) => [from, to].some(({ id }) => id === 'hk-hong-kong-international-airport')));
+  assert.ok(legs.length > 50 && legs.every(({ from }) => from === 'HKG'));
+  const closed = { ...directory, airports: directory.airports.map(({ iata: _, ...airport }) => airport) };
+  assert.deepEqual(networkOf(closed, catalog, { airport: 'HKG' }).legs, []);
 });
 
 test('adjacent weeks with identical service show once without merging different aircraft or mutating source dates', async () => {

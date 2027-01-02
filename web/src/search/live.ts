@@ -5,6 +5,7 @@ import type {
   PageDirectory as Directory,
   StationNames,
 } from 'atlas-pipeline/formats';
+import type { TransportName } from 'atlas-pipeline/transport/model';
 import { readAddress, readSpans } from '../lookup/address.ts';
 import { originOf, readNumbers } from '../lookup/numbers.ts';
 import { addressOf, type Holder, holderAt, holdersIn, type ReadTable, type Share } from '../lookup/tables.ts';
@@ -15,21 +16,19 @@ import { brandKey, brandRoute, placeKey } from './names.ts';
 import { isNamed, organizationHits } from './organizations.ts';
 import type { Entry } from './read.ts';
 import { shardsIn, stationHits } from './stations.ts';
-import { transitQuery } from './transit.ts';
-import { jpQuery } from './jp-rail.ts';
 import { marked } from './text.ts';
+import { nameShards, numberedIn, transportHits } from './transport.ts';
 
 export interface Files {
-  localTransit?: boolean;
-  localJpRail?: boolean;
-  transitHits?: (text: string) => Promise<Hit[]>;
-  railHits?: (text: string) => Promise<Hit[]>;
-  jpRailHits?: (text: string) => Promise<Hit[]>;
+  /** The ID of the open network. */
+  network?: string;
   readTable: ReadTable;
   readNumberTable: ReadTable;
   institutionsAt: (place: string) => Promise<Entry[]>;
   organizationNames: (kind: OrganizationKind) => Promise<OrganizationNames[]>;
   stationNames: (shard: string) => Promise<StationNames[]>;
+  transportNames: (shard: string) => Promise<TransportName[]>;
+  tripHits: (network: string, text: string) => Promise<Hit[]>;
 }
 /** What a file has to say about the text. A span over too many files is `wide`. */
 export type Live = Hit[] | 'wide';
@@ -70,14 +69,13 @@ export function liveReader(
     institutionsAt,
     organizationNames,
     stationNames,
-    railHits,
-    localTransit,
-    localJpRail,
-    transitHits,
-    jpRailHits,
+    transportNames,
+    tripHits,
+    network,
   }: Files,
 ) {
   const brands = new Map(directory.brands.map((brand) => [brand.id, brand]));
+  const networks = new Map(directory.transport.map((network) => [network.id, network]));
   const behind = ({ service, carrier }: Holder) =>
     [...new Set([service, carrier])].flatMap((id): Brand[] => (id && brands.has(id) ? [brands.get(id)!] : []));
 
@@ -113,7 +111,6 @@ export function liveReader(
         ];
       };
 
-    if (railHits && query === '12306') return () => railHits(query);
     const numbers = query.includes('.') ? [] : readNumbers(query);
     if (numbers.length)
       return async () =>
@@ -175,7 +172,7 @@ export function liveReader(
       : undefined;
     const named = isNamed(query)
       ? [
-          ...shardsIn(query).map((shard) => async () => stationHits(await stationNames(shard), query)),
+          ...shardsIn(query).map((shard) => async () => stationHits(await stationNames(shard), query, network)),
           ...ORGANIZATIONS.map(
             ({ kind }) =>
               async () =>
@@ -183,17 +180,17 @@ export function liveReader(
           ),
         ]
       : [];
-    const railway =
-      railHits &&
-      (/^[GCDZTKVNSY]\d{1,5}$/i.test(query) ||
-        /[\p{Script=Han}]/u.test(query) ||
-        /^[a-z]{3}$/i.test(query) ||
-        /railway|station|high.speed/i.test(query))
-        ? () => railHits(query)
-        : undefined;
-    const city = transitHits && (localTransit || transitQuery(query)) ? () => transitHits(query) : undefined;
-    const jpRail = jpRailHits && (localJpRail || jpQuery(query)) ? () => jpRailHits(query) : undefined;
-    const asked = [holders, ...named, railway, city, jpRail].filter((read) => read !== undefined);
+    const transport = [
+      ...nameShards(query).map(
+        (shard) => async () => transportHits(await transportNames(shard), query, networks, network),
+      ),
+      ...numberedIn(directory.transport, query).map(
+        ({ id }) =>
+          () =>
+            tripHits(id, query),
+      ),
+    ];
+    const asked = [holders, ...named, ...transport].filter((read) => read !== undefined);
     if (asked.length)
       return async () => {
         const answers = await Promise.allSettled(asked.map((read) => read()));

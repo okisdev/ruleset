@@ -4,10 +4,11 @@ import test from 'node:test';
 import type { PageDirectory } from 'atlas-pipeline/formats';
 import { readAddress, readSpans } from '../src/lookup/address.ts';
 import { holderAt } from '../src/lookup/tables.ts';
-import type { Hit } from '../src/search/hit.ts';
+import { type Hit, START, WHOLE } from '../src/search/hit.ts';
 import { ranked } from '../src/search/index.ts';
 import { organizationHits } from '../src/search/organizations.ts';
 import { type Live, liveReader } from '../src/search/live.ts';
+import { stationHits } from '../src/search/stations.ts';
 
 const published = new URL('../../dist/latest/', import.meta.url);
 const json = (path: string) => JSON.parse(readFileSync(new URL(path, published), 'utf8'));
@@ -30,6 +31,14 @@ const files = {
     return json(`catalog/stations/names/${shard}.json`).stations;
   },
   institutionsAt: async (place: string) => json(`catalog/bics/${place}.json`).bics,
+  transportNames: async (shard: string) => {
+    asked.push(`transport ${shard}`);
+    return json(`catalog/transport/names/${shard}.json`);
+  },
+  tripHits: async (network: string) => {
+    asked.push(`trips ${network}`);
+    return [];
+  },
 };
 const live = liveReader(directory, files);
 const found = async (text: string): Promise<Live | undefined> => live(text)?.();
@@ -141,7 +150,8 @@ test('an unfinished number has an answer from its first digits on, and a short c
   const typed = '+8613016681234';
   for (let length = 7; length <= typed.length; length++)
     assert.equal((await keys(typed.slice(0, length))).length, 1, typed.slice(0, length));
-  for (const text of ['95580', '10086', '46000', '454 00', '+86']) assert.equal(live(text), undefined, text);
+  for (const text of ['95580', '10086', '46000', '454 00', '+86'])
+    assert.ok(!(await keys(text)).some((key) => key.startsWith('number ')), text);
 });
 
 test('a university is found by its name, its short name, its Chinese name and its domain', async () => {
@@ -170,12 +180,33 @@ test('a university that is a brand stands in the list once', async () => {
   assert.ok(!(await keys('university of hong kong')).includes('universities 02zhqgq86'));
 });
 
-test('a letter or two do not load the names of every university, and an address never does', () => {
+test('a letter or two do not load the names of every university, and an address never does', async () => {
   for (const text of ['ab', '清', '8.8.8.8', '10.', '2001:db8::1', '955']) {
     asked.length = 0;
-    void live(text)?.();
+    await live(text)?.();
     assert.ok(!asked.includes('universities') && !asked.includes('hospitals'), text);
   }
+});
+
+test('an address and a phone number ask no network, and only what looks like a train number asks for trains', async () => {
+  const networks = async (text: string) => {
+    asked.length = 0;
+    await live(text)?.();
+    return asked.filter((name) => /^(transport|trips) /.test(name));
+  };
+  for (const text of ['8.8.8.8', '203.198', '2001:db8::1', '+86 130 1668 1234', 'station'])
+    assert.deepEqual(await networks(text), [], text);
+  assert.equal((await networks('83139')).length, 1);
+  assert.deepEqual((await networks('G1')).slice(1), ['trips cn-rail']);
+});
+
+test('a file that fails leaves the hits of the others, and no answer at all is an error', async () => {
+  const down = async () => Promise.reject(new Error('down'));
+  const partly = liveReader(directory, { ...files, transportNames: down, organizationNames: down });
+  const hits = (await partly('金鐘')?.()) as Hit[];
+  assert.equal(hits[0].key, 'station hk-adm');
+  const none = liveReader(directory, { ...files, transportNames: down, organizationNames: down, stationNames: down });
+  await assert.rejects(none('金鐘')!(), /Search unavailable/);
 });
 
 test('the names of every university are read within two frames', () => {
@@ -193,6 +224,15 @@ test('the names of every university are read within two frames', () => {
   assert.ok(Math.max(...times) < 32, times.map((time) => time.toFixed(1)).join(' '));
 });
 
+test('a station is named whole with or without the word for a station, and not by the start of its name', () => {
+  const station = { id: 'x', region: 'hk', type: 'railway', rank: 0 } as const;
+  const fit = (name: string, text: string) => stationHits([{ ...station, name }], text)[0]?.fit;
+  for (const text of ['villa', 'Villa Station', 'station of villa'])
+    assert.equal(fit('Villa Station', text), WHOLE, text);
+  assert.equal(fit('中环站', '中环'), WHOLE);
+  assert.equal(fit('Villa', 'vil'), START);
+});
+
 test('a station is found by its name in every language, its code and its territory', async () => {
   for (const [text, id] of [
     ['北京南站', 'cn-vnp'],
@@ -205,11 +245,9 @@ test('a station is found by its name in every language, its code and its territo
     ['台北車站', 'tw-q700588'],
     ['station of berlin hauptbahnhof', 'de-q1097'],
     ['gare de lyon', 'fr-q614049'],
-    ['京南', 'cn-vnp'],
   ])
     assert.ok((await keys(text)).slice(0, 3).includes(`station ${id}`), `${text}: ${(await keys(text)).join(', ')}`);
-  assert.deepEqual(
-    (await keys('station')).filter((key) => key.startsWith('station ')),
-    [],
-  );
+  const stations = async (text: string) => (await keys(text)).filter((key) => key.startsWith('station '));
+  assert.equal((await stations('京南'))[0], 'station cn-vnp');
+  assert.deepEqual(await stations('station'), []);
 });

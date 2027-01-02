@@ -1,9 +1,10 @@
 import { Converter } from 'opencc-js/cn2t';
 import { tradeOf } from '../directory/descriptions.ts';
 import { callingCodes, spaced } from '../directory/phones.ts';
-import type { Cards, Evidence, Names, PageDirectory, PageSubjects } from '../formats.ts';
+import type { Cards, Evidence, Names, PageDirectory, PageNetwork, PageSubjects } from '../formats.ts';
 import type { Source } from '../load.ts';
 import type { Stores } from '../stores.ts';
+import type { NamedOperator, TransportIndex } from '../transport/model.ts';
 import { needsPlate } from './plates.ts';
 
 const convert = Converter({ from: 'cn', to: 'hk' });
@@ -49,13 +50,30 @@ export function buildPage(
           { file, total: String(content).split('\n').length - 1 },
         ]),
     );
+  const read = <T>(path: string): T => JSON.parse(String(files.get(path)));
+  const transport = read<TransportIndex>('catalog/transport/index.json').networks.map(
+    ({ id, name, zh, zhHant, aliases, regions, modes, capabilities, numbers, timezone, airports }): PageNetwork => ({
+      id,
+      name,
+      zh,
+      zhHant,
+      aliases,
+      regions,
+      modes,
+      capabilities,
+      numbers,
+      timezone,
+      airports,
+      operators: read<NamedOperator[]>(`catalog/transport/${id}/operators.json`).map((operator) => operator.id),
+    }),
+  );
   const plates = new Set(
     [...files]
       .filter(([path, content]) => /^icons\/.*(?<!\.mono)\.(svg|png)$/.test(path) && needsPlate(content))
       .map(([path]) => path),
   );
   const owned = [ranges('carriers'), ranges('services')];
-  const { books }: Cards = JSON.parse(String(files.get('contacts/cards.json')));
+  const { books } = read<Cards>('contacts/cards.json');
   const carried = new Map<string, string[]>();
   const { stations: _, ...shown } = subjects;
   const { cities, ...run } = shown;
@@ -87,6 +105,7 @@ export function buildPage(
   for (const { id, owner } of directory.brands) if (owner && hotels.has(id)) (groups[owner] ??= []).push(id);
 
   return {
+    transport,
     equipment: aircraft.aircraftTypes.map(withoutEvidence),
     registrations: profiles.airframes.map(({ id, aircraftType, registrations, msn }) => ({
       id,
@@ -103,25 +122,19 @@ export function buildPage(
     ],
     aircraftRecords: profiles.models.length + profiles.fleets.length + profiles.airframes.length,
     guide: {
-      airports: [
-        ...new Set([
-          ...guide.terminals.map((t) => t.airport),
-          ...guide.facilities.map((t) => t.airport),
-          ...guide.connections.flatMap((c) => c.airports),
-        ]),
-      ],
-      stations: [...new Set([...guide.stations.map((s) => s.id), ...Object.keys(guide.stopPositions)])],
+      airports: [...new Set([...guide.terminals.map((t) => t.airport), ...guide.facilities.map((t) => t.airport)])],
+      stations: guide.stations.map((s) => s.id),
       airlines: [
         ...new Set([
           ...guide.services.map((r) => r.id),
           ...guide.terminals.flatMap((t) => t.checkIn.map((c) => c.brand)),
         ]),
       ],
-      total: guide.terminals.length + guide.facilities.length + guide.services.length + guide.connections.length,
+      total: guide.terminals.length + guide.facilities.length + guide.services.length,
     },
     aircraftTypes: aircraft.aircraftTypes.length,
     flightArchives: archive.length,
-    flightDays: JSON.parse(String(files.get('catalog/flight-days.json'))).total,
+    flightDays: read<{ total: number }>('catalog/flight-days.json').total,
     flightLegs: new Set(
       flights.flatMap((feed) => feed.flights.map(({ id, region, from, to }) => [id, region, from, to].join(' '))),
     ).size,

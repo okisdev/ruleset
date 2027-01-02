@@ -1,3 +1,3 @@
 {
-  "FDF": {"icao":"TFFF","type":"large","name":"Martinique Aimé Césaire International Airport","zh":"马丁尼克-亚米-凯萨国际机场","zhHant":"馬丁尼克-亞米-凱薩國際機場","city":"mq-fort-de-france","timezone":"America/Martinique","position":[-61.0032,14.591]}
+  "martinique-aime-cesaire-international-airport": {"iata":"FDF","icao":"TFFF","type":"large","name":"Martinique Aimé Césaire International Airport","zh":"马丁尼克-亚米-凯萨国际机场","zhHant":"馬丁尼克-亞米-凱薩國際機場","city":"mq-fort-de-france","timezone":"America/Martinique","position":[-61.0032,14.591]}
 }

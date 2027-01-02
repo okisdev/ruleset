@@ -2,7 +2,7 @@ import type { StationNames } from 'atlas-pipeline/formats';
 import { isCommon, shardOf } from 'atlas-pipeline/names';
 import { placeName, standardName } from '../page/directory.ts';
 import { LANGUAGES } from '../page/words/index.ts';
-import { type Hit, INSIDE, START, WHOLE, WORD } from './hit.ts';
+import { type Hit, INSIDE, OPEN, START, WHOLE, WORD } from './hit.ts';
 import { isHan, marked, plain, wordsOf } from './text.ts';
 
 const MOST = 8;
@@ -10,7 +10,7 @@ interface Entry {
   station: StationNames;
   names: string[];
   words: string[];
-  code?: string;
+  codes: string[];
   weight: number;
 }
 const read = new WeakMap<StationNames[], Entry[]>();
@@ -24,7 +24,7 @@ function entriesOf(list: StationNames[]) {
         station,
         names,
         words: names.flatMap(wordsOf),
-        code: code?.toLowerCase(),
+        codes: code ? [code] : [],
         weight: 1 / (1 + rank / 1000),
       };
     });
@@ -52,45 +52,65 @@ export const shardsIn = (text: string) => {
   return [...new Set(words.slice(0, 4).flatMap((word) => shardOf(word) ?? []))];
 };
 
-/** Finds stations by their names and codes, the best known first. A word can also name the territory, as in `seoul station korea`. */
-export function stationHits(list: StationNames[], text: string): Hit[] {
+/** What an entry is called: its names, the words in them, its codes as they are written and the territories it is in. */
+export interface Called {
+  names: string[];
+  words: string[];
+  codes: string[];
+  regions: string[];
+}
+
+/** How well a text fits what something is called. A word can also name the territory, as in `seoul station korea`. */
+export function fitting(text: string) {
   const query = plain(text.trim()).replace(/\s+/g, ' ');
-  const tokens = wordsOf(query);
-  const telling = tokens.filter((token) => !isCommon(token));
-  if (!telling.length) return [];
+  const telling = wordsOf(query).filter((token) => !isCommon(token));
   const short = telling.join(' ');
-  const hits: Hit[] = [];
-  for (const { station, names, words, code, weight } of entriesOf(list)) {
-    const { id, region } = station;
-    const starts = (own: string[], token: string) => own.some((word) => word.startsWith(token));
-    const coded = code?.startsWith(query);
+  const starts = (own: string[], token: string) => own.some((word) => word.startsWith(token));
+  const whole = (name: string) =>
+    name === query ||
+    (name.startsWith(short) &&
+      wordsOf(name.slice(short.length)).every(isCommon) &&
+      !/^[^\s站駅역车車火地]/.test(name.slice(short.length)));
+  return ({ names, words, codes, regions }: Called): Pick<Hit, 'fit' | 'evidence'> | undefined => {
+    if (!telling.length) return;
+    const code = codes.find((code) => code.toLowerCase().startsWith(query));
     const fit =
-      code === query ||
-      names.some(
-        (name) =>
-          name === query ||
-          (name.startsWith(short) &&
-            wordsOf(name.slice(short.length)).every(isCommon) &&
-            !/^[^\s站駅역车車火地]/.test(name.slice(short.length))),
-      )
+      code?.length === query.length || names.some(whole)
         ? WHOLE
-        : coded || names.some((name) => name.startsWith(query))
+        : code || names.some((name) => name.startsWith(query))
           ? START
           : telling.some((token) => starts(words, token)) &&
-              telling.every((token) => starts(words, token) || starts(placeWords(region), token))
+              telling.every(
+                (token) => starts(words, token) || regions.some((region) => starts(placeWords(region), token)),
+              )
             ? WORD
             : isHan(query) && names.some((name) => name.includes(query))
               ? INSIDE
               : undefined;
-    if (fit === undefined) continue;
-    hits.push({
-      key: `station ${id}`,
-      to: { place: region, station: id },
-      subject: { station },
-      fit,
-      weight,
-      ...(coded ? { evidence: marked(station.code!, 0, query.length) } : {}),
-    });
-  }
-  return hits.sort((a, b) => a.fit - b.fit || b.weight - a.weight).slice(0, MOST);
+    return fit === undefined ? undefined : { fit, ...(code ? { evidence: marked(code, 0, query.length) } : {}) };
+  };
+}
+
+/** Finds stations by their names and codes, the best known first. */
+export function stationHits(list: StationNames[], text: string, open?: string): Hit[] {
+  const fit = fitting(text);
+  return entriesOf(list)
+    .flatMap(({ station, weight, ...called }): Hit[] => {
+      const { id, region, networks } = station;
+      const found = fit({ ...called, regions: [region] });
+      if (!found) return [];
+      const here = open !== undefined && networks?.includes(open);
+      return [
+        {
+          key: `station ${id}`,
+          to: here ? { network: open, stop: id } : { place: region, station: id },
+          subject: { station },
+          /* Before the stops that are named after it. */
+          weight: here ? OPEN + 10 + weight : weight,
+          ...found,
+        },
+      ];
+    })
+    .sort((a, b) => a.fit - b.fit || b.weight - a.weight)
+    .slice(0, MOST);
 }

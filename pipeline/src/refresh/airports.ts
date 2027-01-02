@@ -1,40 +1,31 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { type Row, readTable } from '../csv.ts';
 import { download } from '../download.ts';
 import { loadSource } from '../load.ts';
 import { data } from '../paths.ts';
 import type { Airport } from '../formats.ts';
 
-type Row = Record<string, string>;
-
 const listing = 'https://davidmegginson.github.io/ourairports-data/airports.csv';
 /** Degrees of latitude and longitude, about five kilometers. */
 const near = 0.05;
 
-/** The rows of a CSV file by the names of its columns. A quoted cell may hold commas, quotes and line breaks. */
-export function readTable(text: string): Row[] {
-  const rows: string[][] = [[]];
-  for (const [, quoted, plain, end] of text.matchAll(/(?:"((?:[^"]|"")*)"|([^",\r\n]*))(,|\r?\n|$)/g)) {
-    rows.at(-1)!.push(quoted?.replaceAll('""', '"') ?? plain);
-    if (end !== ',') rows.push([]);
-  }
-  const [names, ...cells] = rows;
-  return cells
-    .filter((row) => row.length === names.length)
-    .map((row) => Object.fromEntries(names.map((name, index) => [name, row[index]])));
-}
-
 /** What the listing says about the airports of the directory, and the ones it has that the directory does not. */
-export function compare(airports: Pick<Airport, 'iata' | 'icao' | 'region' | 'name' | 'position'>[], rows: Row[]) {
+export function compare(
+  airports: Pick<Airport, 'id' | 'iata' | 'icao' | 'status' | 'region' | 'name' | 'position'>[],
+  rows: Row[],
+) {
   const byIata = new Map(rows.filter((row) => row.iata_code).map((row) => [row.iata_code, row]));
   const byIcao = new Map(rows.filter((row) => row.icao_code).map((row) => [row.icao_code, row]));
   const listed = new Set(airports.flatMap(({ iata, icao }) => [iata, icao]));
   const gone = [];
   const moved = [];
-  for (const { iata, icao, region, name, position } of airports) {
-    const row = byIata.get(iata) ?? byIcao.get(icao ?? '');
+  for (const { id, iata, icao, status, region, name, position } of airports) {
+    if (status) continue;
+    const row = byIata.get(iata ?? '') ?? byIcao.get(icao ?? '');
     if (row?.scheduled_service !== 'yes' || row.type === 'closed')
       gone.push({
+        id,
         iata,
         region,
         name,
@@ -47,7 +38,7 @@ export function compare(airports: Pick<Airport, 'iata' | 'icao' | 'region' | 'na
     if (row.iso_country.toLowerCase() !== region) change.region = [region, row.iso_country.toLowerCase()];
     const place = [Number(row.longitude_deg), Number(row.latitude_deg)];
     if (place.some((value, index) => Math.abs(value - position[index]) > near)) change.position = [position, place];
-    if (Object.keys(change).length) moved.push({ iata, region, name, ...change });
+    if (Object.keys(change).length) moved.push({ id, iata, region, name, ...change });
   }
   const missing = rows
     .filter(

@@ -13,7 +13,6 @@ import type {
 import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
 import {
-  BusIcon,
   BanknoteIcon,
   BoardingPassIcon,
   CarIcon,
@@ -43,6 +42,7 @@ import {
   cityMark,
   emergencyOf,
   isAt,
+  networksAt,
   NOWHERE,
   operators,
   placeName,
@@ -50,19 +50,21 @@ import {
   stationsIn,
   typeName,
 } from './directory.ts';
+import { airportRoute } from '../search/names.ts';
 import type { Asked } from './address.tsx';
 import { StationRow, StationRows } from './stations.tsx';
 import { OrganizationRows } from './organizations.tsx';
 import { type Shop, StoreList, useMore } from './stores.tsx';
 import { GroupBrands, hotelCounts, HotelList, type Stay } from './hotels.tsx';
 import { AIRPORT, ALL_KINDS, kindOf, ORGANIZATIONS, PUBLIC, RAILWAY, TRAVEL, type Kind } from './kinds.ts';
-import { AirportIcon, Flag, KindIcon } from './icons.tsx';
+import { AirportIcon, Flag, KindIcon, ModeIcon } from './icons.tsx';
 import { useWords } from './language.ts';
 import { AirlineFacts, RouteLink, type Routes, Serving } from './flight-panel.tsx';
 import { Mark, Sign } from './mark.tsx';
 import { None } from './none.tsx';
 import { hrefOf, markNow, type Route } from './route.ts';
 import { tellCopied } from './tell.ts';
+import { AirportLines } from './transport/airport.tsx';
 
 export interface Shared {
   directory: Directory;
@@ -293,18 +295,12 @@ export function Kinds({ directory, route, go }: Shared) {
         />
       )}
       <nav className="chips" aria-label={words.kinds}>
-        {(place === 'sg' || place === 'hk') && (
-          <Go to={{ place, transit: place }} go={go}>
-            <BusIcon />
-            {words.transit.network}
+        {networksAt(directory, place).map((network) => (
+          <Go key={network.id} to={{ network: network.id }} go={go}>
+            <ModeIcon mode={network.modes[0]} />
+            {network[words.field]}
           </Go>
-        )}
-        {place === 'jp' && (
-          <Go to={{ place: 'jp', rail: 'jp' }} go={go}>
-            <KindIcon kind="travel" type="railway" />
-            {words.jpRail.title}
-          </Go>
-        )}
+        ))}
         {ALL_KINDS.filter((kind) => counts.has(kind)).map((kind, index) => (
           <Go key={kind.id} style={turn(index)} to={{ place, kind: kind.id }} go={go}>
             <KindIcon kind={kind.id} />
@@ -325,7 +321,6 @@ export function Kinds({ directory, route, go }: Shared) {
 }
 
 const cityRoute = ({ id, region }: City): Route => ({ place: region, city: id });
-const airportRoute = ({ region, iata }: Airport): Route => ({ place: region, kind: TRAVEL.id, airport: iata });
 function AirportRow({ airport, go }: { airport: Airport; go: Shared['go'] }) {
   const words = useWords();
   return (
@@ -335,7 +330,7 @@ function AirportRow({ airport, go }: { airport: Airport; go: Shared['go'] }) {
           <AirportIcon airport={airport} />
         </i>
         <b>{airport[words.field]}</b>
-        <small>{airport.iata}</small>
+        <small>{airport.iata ?? (airport.status && words.transport[airport.status])}</small>
       </Go>
     </li>
   );
@@ -372,15 +367,17 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
         .filter(({ total }) => total),
     [directory, kind, type, place],
   );
+  const travels = kind === TRAVEL && (!type || type === RAILWAY) ? networksAt(directory, place) : [];
+  const railway = stations > 0 || travels.length > 0;
   const groups = useMemo(() => {
     const byType = new Map<string, Brand[]>();
-    if (stations) byType.set(RAILWAY, []);
+    if (railway) byType.set(RAILWAY, []);
     if (airports.length) byType.set(AIRPORT, []);
     for (const { set } of sets) byType.set(set.type, []);
     for (const brand of members) byType.set(brand.type ?? '', [...(byType.get(brand.type ?? '') ?? []), brand]);
     const rank = (type: string) => (kind.types.includes(type) ? kind.types.indexOf(type) : 99);
     return [...byType].sort(([a], [b]) => rank(a) - rank(b));
-  }, [members, kind, airports, stations, sets]);
+  }, [members, kind, airports, railway, sets]);
   if (!place) {
     const shown = type ? members.filter((brand) => brand.type === type) : members;
     const loose = shown.filter(({ regions }) => !regions.length).length;
@@ -450,7 +447,7 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
             {id === AIRPORT &&
               airports
                 .slice(0, type || airports.length <= FEW + 1 ? undefined : FEW)
-                .map((airport) => <AirportRow key={airport.iata} airport={airport} go={go} />)}
+                .map((airport) => <AirportRow key={airport.id} airport={airport} go={go} />)}
             {id === AIRPORT && !type && airports.length > FEW + 1 && (
               <li>
                 <Go to={{ place, kind: kind.id, type: AIRPORT }} go={go}>
@@ -483,41 +480,19 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
                   go={go}
                 />
               ))}
-            {id === RAILWAY && (place === 'sg' || place === 'hk') && (
-              <li>
-                <Go go={go} to={{ place, transit: place }}>
-                  <i>
-                    <BusIcon />
-                  </i>
-                  <b>{place === 'hk' ? words.transit.hk : words.transit.title}</b>
-                  <ChevronRightIcon />
-                </Go>
-              </li>
-            )}
-            {id === RAILWAY && place === 'jp' && (
-              <li>
-                <Go go={go} to={{ rail: 'jp', place: 'jp' }}>
-                  <i>
-                    <KindIcon kind="travel" type="railway" />
-                  </i>
-                  <b>{words.jpRail.title}</b>
-                  <small>{words.jpRail.subtitle}</small>
-                  <ChevronRightIcon />
-                </Go>
-              </li>
-            )}
-            {id === RAILWAY && (place === 'cn' || place === 'hk') && (
-              <li>
-                <Go go={go} to={{ rail: 'cn', place: 'cn' }}>
-                  <i>
-                    <KindIcon kind="travel" type="railway" />
-                  </i>
-                  <b>{words.rail.network}</b>
-                  <small>{words.rail.travel}</small>
-                  <ChevronRightIcon />
-                </Go>
-              </li>
-            )}
+            {id === RAILWAY &&
+              travels.map((network) => (
+                <li key={network.id}>
+                  <Go go={go} to={{ network: network.id }}>
+                    <i aria-hidden>
+                      <ModeIcon mode={network.modes[0]} />
+                    </i>
+                    <b>{network[words.field]}</b>
+                    <small>{words.transport.network}</small>
+                    <ChevronRightIcon />
+                  </Go>
+                </li>
+              ))}
             {id === RAILWAY && stations > 0 && (
               <StationRows
                 key={place}
@@ -605,6 +580,7 @@ export function Profile({
     flies.find(({ region }) => region === code)?.iata[0] ??
     banks.find(({ region }) => region === code)?.bics[0];
   const airports = directory.airports.filter((airport) => airport.brand === brand.id);
+  const serves = directory.transport.filter(({ operators }) => operators.includes(brand.id));
   const stays = useMemo(() => hotelCounts(directory, brand.id), [directory, brand]);
   const stores = directory.stores[brand.id] ?? {};
   const selling = place ? (stores[place] ?? 0) : Object.values(stores).reduce((sum, total) => sum + total, 0);
@@ -626,6 +602,16 @@ export function Profile({
         go={go}
       />
       {network && <RouteLink network={network} route={route} go={go} />}
+      {serves.length > 0 && (
+        <nav className="chips">
+          {serves.map((served) => (
+            <Go key={served.id} to={{ network: served.id, operator: brand.id }} go={go}>
+              <ModeIcon mode={served.modes[0]} />
+              {served[words.field]}
+            </Go>
+          ))}
+        </nav>
+      )}
       <dl className="facts">
         {flies.length > 0 && <AirlineFacts directory={directory} route={route} go={go} />}
         <Fact
@@ -669,7 +655,7 @@ export function Profile({
       {airports.length > 0 && (
         <ul className="rows">
           {airports.map((airport) => (
-            <AirportRow key={airport.iata} airport={airport} go={go} />
+            <AirportRow key={airport.id} airport={airport} go={go} />
           ))}
         </ul>
       )}
@@ -720,7 +706,7 @@ export function AirportCard({
   network,
 }: Shared & { airport: Airport; network: Routes }) {
   const words = useWords();
-  const { region, iata, icao, city, position } = airport;
+  const { id, region, iata, icao, status, city, position } = airport;
   const brand = directory.brands.find(({ id }) => id === airport.brand);
   const listed = directory.cities.find(({ id }) => id === city.id);
   const title = airport[words.field];
@@ -739,7 +725,7 @@ export function AirportCard({
             </Sign>
           )
         }
-        note={[airport.name !== title && airport.name, city[words.field], place]
+        note={[status && words.transport[status], airport.name !== title && airport.name, city[words.field], place]
           .filter((part, index, all) => part && all.indexOf(part) === index)
           .join(' · ')}
         back={{ place: region, kind: TRAVEL.id, type: AIRPORT }}
@@ -750,7 +736,11 @@ export function AirportCard({
         <Fact sign={<ClockIcon />} label={words.localTime} values={local ? [local] : []} />
         <Fact sign={<GlobeIcon />} label={words.timezone} values={airport.timezone ? [airport.timezone] : []} />
         {airport.metro && <Fact sign={<GlobeIcon />} label={words.metroCode} values={[airport.metro]} />}
-        <Fact sign={<BoardingPassIcon />} label={words.airportCode} values={[iata, ...(icao ? [icao] : [])]} />
+        <Fact
+          sign={<BoardingPassIcon />}
+          label={words.airportCode}
+          values={[iata, icao].filter((code) => code !== undefined)}
+        />
         <Fact
           sign={<GlobeIcon />}
           label={words.website}
@@ -764,7 +754,8 @@ export function AirportCard({
           <CityRow city={listed} go={go} />
         </ul>
       )}
-      <Guide directory={directory} go={go} airport={iata} />
+      <AirportLines airport={id} networks={directory.transport} go={go} />
+      <Guide directory={directory} go={go} airport={id} />
       {network.value && <Serving network={network.value} directory={directory} go={go} />}
     </>
   );
@@ -842,7 +833,7 @@ export function CityCard({
       {airports.length + stations.length > 0 && (
         <ul className="rows">
           {airports.map((airport) => (
-            <AirportRow key={airport.iata} airport={airport} go={go} />
+            <AirportRow key={airport.id} airport={airport} go={go} />
           ))}
           {stations.slice(0, shown).map((station) => (
             <StationRow key={station.id} station={station} go={go} />

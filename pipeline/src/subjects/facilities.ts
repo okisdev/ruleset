@@ -60,7 +60,7 @@ export function checkFacilities(rows: Facility[], airports: Set<string>): void {
     ids.add(id);
     const error = nameError(row);
     if (error) fail(`${where}: ${error}`);
-    if (!/^[A-Z]{3}$/.test(airport) || !airports.has(airport)) fail(`${where}: unknown airport ${airport}`);
+    if (!airports.has(airport)) fail(`${where}: unknown airport ${airport}`);
     if (row.terminal !== undefined && (!isText(row.terminal) || !terminal.test(row.terminal)))
       fail(`${where}: invalid terminal`);
     for (const field of ['level', 'nearGate'] as const)

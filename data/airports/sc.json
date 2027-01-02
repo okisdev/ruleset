@@ -1,4 +1,4 @@
 {
-  "PRI": {"icao":"FSPP","type":"medium","name":"Praslin Island Airport","zh":"普拉兰岛机场","zhHant":"普拉蘭島機場","city":"sc-praslin-island","timezone":"Indian/Mahe","position":[55.6916,-4.3193]},
-  "SEZ": {"icao":"FSIA","type":"large","name":"Seychelles International Airport","zh":"塞舌尔国际机场","zhHant":"塞舌爾國際機場","city":"sc-victoria","timezone":"Indian/Mahe","position":[55.5218,-4.6743]}
+  "praslin-island-airport": {"iata":"PRI","icao":"FSPP","type":"medium","name":"Praslin Island Airport","zh":"普拉兰岛机场","zhHant":"普拉蘭島機場","city":"sc-praslin-island","timezone":"Indian/Mahe","position":[55.6916,-4.3193]},
+  "seychelles-international-airport": {"iata":"SEZ","icao":"FSIA","type":"large","name":"Seychelles International Airport","zh":"塞舌尔国际机场","zhHant":"塞舌爾國際機場","city":"sc-victoria","timezone":"Indian/Mahe","position":[55.5218,-4.6743]}
 }

@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadDirectory } from './directory/brands.ts';
 import { isRegion } from './directory/territories.ts';
@@ -11,6 +12,7 @@ import { loadUpstreams } from './sources.ts';
 import { loadStations } from './stations.ts';
 import { loadSubjects } from './subjects/index.ts';
 import { loadProfiles } from './subjects/aircraft.ts';
+import { servedAirports } from './subjects/airport-stations.ts';
 import { loadGuide } from './subjects/guide.ts';
 import { loadMetros } from './subjects/airports.ts';
 import { loadFlights } from './subjects/flights.ts';
@@ -45,6 +47,12 @@ export function loadSource(data: string) {
   const stations = loadStations(data, subjects.stations, subjects.cities, checks);
   const profiles = loadProfiles(data, new Set(subjects.airlines.map((a) => a.id)), flightDirectory.equipment);
   const guide = loadGuide(data, subjects, stations.all);
+  const served = servedAirports(
+    JSON.parse(readFileSync(join(data, 'travel/airport-stations.json'), 'utf8')),
+    guide.terminals,
+    new Set(subjects.airports.map(({ id }) => id)),
+    checks,
+  );
   const ids = new Set(directory.brands.map(({ id }) => id));
   for (const path of networks.keys()) {
     const [kind, id] = path.split('/');
@@ -65,6 +73,7 @@ export function loadSource(data: string) {
     metros,
     profiles,
     guide,
+    served,
     flightDirectory,
     bics,
     hotels,

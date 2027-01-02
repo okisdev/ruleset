@@ -15,8 +15,9 @@ Read a whole file once instead of asking for one entry at a time. The files chan
 - [Flight archives](https://atlas.harisfox.com/latest/catalog/flights/history.json) list earlier snapshots with their dates and paths.
 - [Aircraft](https://atlas.harisfox.com/latest/catalog/aircraft.json) links specifications, cabin layouts and dated registrations to aircraft types. Preserve notices and source dates.
 - [Aircraft types](https://atlas.harisfox.com/latest/catalog/aircraft-types.json) lists aircraft models, families and equipment codes under its own license.
-- [Airport guide](https://atlas.harisfox.com/latest/catalog/airport-guide.json) connects terminals, passenger services, facilities, stations, trains and ferries. Check access restrictions and dates.
-- [Airports](https://atlas.harisfox.com/latest/catalog/airports.json) lists current and historical codes, metropolitan airport groups, cities, time zones and positions.
+- [Airport guide](https://atlas.harisfox.com/latest/catalog/airport-guide.json) connects terminals, airline services, facilities and stations. Check access restrictions and dates.
+- [Airports](https://atlas.harisfox.com/latest/catalog/airports.json) lists current, planned and closed airports with their codes over time, metropolitan groups, cities, time zones and positions.
+- [Transport networks](https://atlas.harisfox.com/latest/catalog/transport/index.json) lists every rail, metro, tram, bus and ferry network with its capabilities, sources and terms. The files of a network are beside it under its ID, in the format that https://github.com/okisdev/atlas/blob/main/docs/transport.md describes.
 - [Territories](https://atlas.harisfox.com/latest/catalog/territories.json): currencies, emergency numbers, sockets and the side of the road
 - [Stations of a territory](https://atlas.harisfox.com/latest/catalog/stations/kr.json): its railway, metro and light rail stations, with names, city and position
 - [Stations with codes](https://atlas.harisfox.com/latest/catalog/stations.json): railway stations of mainland China and the Shinkansen, and the MTR

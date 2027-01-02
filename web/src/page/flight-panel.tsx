@@ -52,9 +52,9 @@ export function AirlineFacts({ directory, route: { id, place }, go }: Shared) {
           </dt>
           <dd>
             {directory.airports
-              .filter((a) => hubs.has(a.iata))
+              .filter((a) => hubs.has(a.id))
               .map((a) => (
-                <span key={a.iata}>
+                <span key={a.id}>
                   <Go go={go} to={airportRoute(a)}>
                     {a.city[words.field]} · {a.iata}
                   </Go>

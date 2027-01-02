@@ -1,6 +1,6 @@
 {
-  "BSZ": {"icao":"UCFM","type":"large","name":"Manas International Airport","zh":"玛纳斯国际机场","zhHant":"瑪納斯國際機場","city":"kg-bishkek","timezone":"Asia/Bishkek","position":[74.4776,43.0613]},
-  "IKG": {"icao":"UCFK","type":"medium","name":"Karakol International Airport","zh":"卡拉科尔机场","zhHant":"卡拉科爾機場","city":"kg-karakol","timezone":"Asia/Bishkek","position":[78.4078,42.5081]},
-  "IKU": {"icao":"UCFL","type":"large","name":"Issyk-Kul International Airport","zh":"伊塞克湖国际机场","zhHant":"伊塞克湖國際機場","city":"kg-tamchy","timezone":"Asia/Bishkek","position":[76.7012,42.5856]},
-  "OSS": {"icao":"UCFO","type":"large","name":"Osh International Airport","zh":"奥什机场","zhHant":"奧什機場","city":"kg-osh","timezone":"Asia/Bishkek","position":[72.7933,40.609]}
+  "issyk-kul-international-airport": {"iata":"IKU","icao":"UCFL","type":"large","name":"Issyk-Kul International Airport","zh":"伊塞克湖国际机场","zhHant":"伊塞克湖國際機場","city":"kg-tamchy","timezone":"Asia/Bishkek","position":[76.7012,42.5856]},
+  "karakol-international-airport": {"iata":"IKG","icao":"UCFK","type":"medium","name":"Karakol International Airport","zh":"卡拉科尔机场","zhHant":"卡拉科爾機場","city":"kg-karakol","timezone":"Asia/Bishkek","position":[78.4078,42.5081]},
+  "manas-international-airport": {"iata":"BSZ","icao":"UCFM","type":"large","name":"Manas International Airport","zh":"玛纳斯国际机场","zhHant":"瑪納斯國際機場","city":"kg-bishkek","timezone":"Asia/Bishkek","position":[74.4776,43.0613]},
+  "osh-international-airport": {"iata":"OSS","icao":"UCFO","type":"large","name":"Osh International Airport","zh":"奥什机场","zhHant":"奧什機場","city":"kg-osh","timezone":"Asia/Bishkek","position":[72.7933,40.609]}
 }

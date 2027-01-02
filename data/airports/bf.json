@@ -1,4 +1,4 @@
 {
-  "BOY": {"icao":"DFOO","type":"large","name":"Bobo Dioulasso Airport","zh":"博博迪乌拉索机场","zhHant":"博博迪烏拉索機場","city":"bf-bobo-dioulasso","timezone":"Africa/Ouagadougou","position":[-4.331,11.1601]},
-  "OUA": {"icao":"DFFD","type":"large","name":"Ouagadougou Thomas Sankara International Airport","zh":"瓦加杜古国际机场","zhHant":"瓦加杜古國際機場","city":"bf-ouagadougou","timezone":"Africa/Ouagadougou","position":[-1.5124,12.3532]}
+  "bobo-dioulasso-airport": {"iata":"BOY","icao":"DFOO","type":"large","name":"Bobo Dioulasso Airport","zh":"博博迪乌拉索机场","zhHant":"博博迪烏拉索機場","city":"bf-bobo-dioulasso","timezone":"Africa/Ouagadougou","position":[-4.331,11.1601]},
+  "ouagadougou-thomas-sankara-international-airport": {"iata":"OUA","icao":"DFFD","type":"large","name":"Ouagadougou Thomas Sankara International Airport","zh":"瓦加杜古国际机场","zhHant":"瓦加杜古國際機場","city":"bf-ouagadougou","timezone":"Africa/Ouagadougou","position":[-1.5124,12.3532]}
 }

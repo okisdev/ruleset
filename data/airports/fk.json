@@ -1,4 +1,4 @@
 {
-  "MPN": {"icao":"EGYP","type":"medium","name":"Mount Pleasant Airport","zh":"快活岭皇家空军基地","zhHant":"快活嶺皇家空軍基地","city":{"name":"Mount Pleasant","zh":"芒特普莱森特","zhHant":"芒特普萊森特"},"timezone":"Atlantic/Stanley","position":[-58.4458,-51.8226]},
-  "PSY": {"icao":"SFAL","type":"small","name":"Port Stanley Airport","zh":"斯坦利机场","zhHant":"史丹利機場","city":"fk-stanley","timezone":"Atlantic/Stanley","position":[-57.7776,-51.6857]}
+  "mount-pleasant-airport": {"iata":"MPN","icao":"EGYP","type":"medium","name":"Mount Pleasant Airport","zh":"快活岭皇家空军基地","zhHant":"快活嶺皇家空軍基地","city":{"name":"Mount Pleasant","zh":"芒特普莱森特","zhHant":"芒特普萊森特"},"timezone":"Atlantic/Stanley","position":[-58.4458,-51.8226]},
+  "port-stanley-airport": {"iata":"PSY","icao":"SFAL","type":"small","name":"Port Stanley Airport","zh":"斯坦利机场","zhHant":"史丹利機場","city":"fk-stanley","timezone":"Atlantic/Stanley","position":[-57.7776,-51.6857]}
 }

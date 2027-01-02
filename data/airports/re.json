@@ -1,4 +1,4 @@
 {
-  "RUN": {"icao":"FMEE","type":"large","name":"Roland Garros Airport","zh":"罗兰加洛斯机场","zhHant":"羅蘭加洛斯機場","city":"re-saint-denis","timezone":"Indian/Reunion","position":[55.5189,-20.8901]},
-  "ZSE": {"icao":"FMEP","type":"large","name":"Saint-Pierre Pierrefonds Airport","zh":"圣皮埃尔机场","zhHant":"聖皮埃爾機場","city":"re-saint-pierre","timezone":"Indian/Reunion","position":[55.4225,-21.3194]}
+  "roland-garros-airport": {"iata":"RUN","icao":"FMEE","type":"large","name":"Roland Garros Airport","zh":"罗兰加洛斯机场","zhHant":"羅蘭加洛斯機場","city":"re-saint-denis","timezone":"Indian/Reunion","position":[55.5189,-20.8901]},
+  "saint-pierre-pierrefonds-airport": {"iata":"ZSE","icao":"FMEP","type":"large","name":"Saint-Pierre Pierrefonds Airport","zh":"圣皮埃尔机场","zhHant":"聖皮埃爾機場","city":"re-saint-pierre","timezone":"Indian/Reunion","position":[55.4225,-21.3194]}
 }

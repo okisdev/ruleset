@@ -1,6 +1,6 @@
 {
-  "ABJ": {"icao":"DIAP","type":"large","name":"Félix-Houphouët-Boigny International Airport","zh":"阿比让国际机场","zhHant":"阿比讓國際機場","city":"ci-abidjan","timezone":"Africa/Abidjan","position":[-3.9263,5.2614]},
-  "BYK": {"icao":"DIBK","type":"medium","name":"Bouaké Airport","zh":"布瓦凯机场","zhHant":"布瓦凱機場","city":"ci-bouake","timezone":"Africa/Abidjan","position":[-5.0737,7.7388]},
-  "HGO": {"icao":"DIKO","type":"medium","name":"Korhogo Airport","zh":"科霍戈机场","zhHant":"科霍戈機場","city":"ci-korhogo","timezone":"Africa/Abidjan","position":[-5.5567,9.3872]},
-  "SPY": {"icao":"DISP","type":"medium","name":"San Pedro Airport","zh":"圣佩德罗机场","zhHant":"聖佩德羅機場","city":"ci-san-pedro","timezone":"Africa/Abidjan","position":[-6.6608,4.7467]}
+  "bouake-airport": {"iata":"BYK","icao":"DIBK","type":"medium","name":"Bouaké Airport","zh":"布瓦凯机场","zhHant":"布瓦凱機場","city":"ci-bouake","timezone":"Africa/Abidjan","position":[-5.0737,7.7388]},
+  "felix-houphouet-boigny-international-airport": {"iata":"ABJ","icao":"DIAP","type":"large","name":"Félix-Houphouët-Boigny International Airport","zh":"阿比让国际机场","zhHant":"阿比讓國際機場","city":"ci-abidjan","timezone":"Africa/Abidjan","position":[-3.9263,5.2614]},
+  "korhogo-airport": {"iata":"HGO","icao":"DIKO","type":"medium","name":"Korhogo Airport","zh":"科霍戈机场","zhHant":"科霍戈機場","city":"ci-korhogo","timezone":"Africa/Abidjan","position":[-5.5567,9.3872]},
+  "san-pedro-airport": {"iata":"SPY","icao":"DISP","type":"medium","name":"San Pedro Airport","zh":"圣佩德罗机场","zhHant":"聖佩德羅機場","city":"ci-san-pedro","timezone":"Africa/Abidjan","position":[-6.6608,4.7467]}
 }

@@ -1,10 +1,10 @@
 {
-  "BZL": {"icao":"VGBR","type":"medium","name":"Barisal Airport","zh":"巴里萨尔机场","zhHant":"巴里薩爾機場","city":"bd-barisal","timezone":"Asia/Dhaka","position":[90.3012,22.801]},
-  "CGP": {"icao":"VGEG","type":"large","name":"Shah Amanat International Airport","zh":"沙赫阿马纳国际机场","zhHant":"沙阿·阿馬納特國際機場","city":"bd-chittagong","timezone":"Asia/Dhaka","position":[91.8133,22.2496]},
-  "CXB": {"icao":"VGCB","type":"medium","name":"Cox's Bazar Airport","zh":"科克斯巴扎尔机场","zhHant":"科克斯巴扎爾機場機場","city":"bd-coxs-bazar","timezone":"Asia/Dhaka","position":[91.9633,21.4575]},
-  "DAC": {"icao":"VGHS","type":"hub","name":"Hazrat Shahjalal International Airport","zh":"沙阿贾拉勒国际机场","zhHant":"沙阿賈拉勒國際機場","city":"bd-dhaka","timezone":"Asia/Dhaka","position":[90.3978,23.8433]},
-  "JSR": {"icao":"VGJR","type":"medium","name":"Jessore Airport","zh":"杰索尔机场","zhHant":"傑索爾機場","city":"bd-jashore","timezone":"Asia/Dhaka","position":[89.1608,23.1838]},
-  "RJH": {"icao":"VGRJ","type":"medium","name":"Shah Makhdum Airport","zh":"沙马赫杜机场","zhHant":"沙馬赫杜機場","city":"bd-rajshahi","timezone":"Asia/Dhaka","position":[88.6165,24.4372]},
-  "SPD": {"icao":"VGSD","type":"medium","name":"Saidpur Airport","zh":"赛德普尔机场","zhHant":"賽德普爾機場","city":"bd-saidpur","timezone":"Asia/Dhaka","position":[88.9089,25.7592]},
-  "ZYL": {"icao":"VGSY","type":"large","name":"Osmany International Airport","zh":"欧西玛尼国际机场","zhHant":"歐西瑪尼國際機場","city":"bd-sylhet","timezone":"Asia/Dhaka","position":[91.8647,24.964]}
+  "barisal-airport": {"iata":"BZL","icao":"VGBR","type":"medium","name":"Barisal Airport","zh":"巴里萨尔机场","zhHant":"巴里薩爾機場","city":"bd-barisal","timezone":"Asia/Dhaka","position":[90.3012,22.801]},
+  "coxs-bazar-airport": {"iata":"CXB","icao":"VGCB","type":"medium","name":"Cox's Bazar Airport","zh":"科克斯巴扎尔机场","zhHant":"科克斯巴扎爾機場機場","city":"bd-coxs-bazar","timezone":"Asia/Dhaka","position":[91.9633,21.4575]},
+  "hazrat-shahjalal-international-airport": {"iata":"DAC","icao":"VGHS","type":"hub","name":"Hazrat Shahjalal International Airport","zh":"沙阿贾拉勒国际机场","zhHant":"沙阿賈拉勒國際機場","city":"bd-dhaka","timezone":"Asia/Dhaka","position":[90.3978,23.8433]},
+  "jessore-airport": {"iata":"JSR","icao":"VGJR","type":"medium","name":"Jessore Airport","zh":"杰索尔机场","zhHant":"傑索爾機場","city":"bd-jashore","timezone":"Asia/Dhaka","position":[89.1608,23.1838]},
+  "osmany-international-airport": {"iata":"ZYL","icao":"VGSY","type":"large","name":"Osmany International Airport","zh":"欧西玛尼国际机场","zhHant":"歐西瑪尼國際機場","city":"bd-sylhet","timezone":"Asia/Dhaka","position":[91.8647,24.964]},
+  "saidpur-airport": {"iata":"SPD","icao":"VGSD","type":"medium","name":"Saidpur Airport","zh":"赛德普尔机场","zhHant":"賽德普爾機場","city":"bd-saidpur","timezone":"Asia/Dhaka","position":[88.9089,25.7592]},
+  "shah-amanat-international-airport": {"iata":"CGP","icao":"VGEG","type":"large","name":"Shah Amanat International Airport","zh":"沙赫阿马纳国际机场","zhHant":"沙阿·阿馬納特國際機場","city":"bd-chittagong","timezone":"Asia/Dhaka","position":[91.8133,22.2496]},
+  "shah-makhdum-airport": {"iata":"RJH","icao":"VGRJ","type":"medium","name":"Shah Makhdum Airport","zh":"沙马赫杜机场","zhHant":"沙馬赫杜機場","city":"bd-rajshahi","timezone":"Asia/Dhaka","position":[88.6165,24.4372]}
 }

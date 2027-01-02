@@ -130,13 +130,13 @@
     ],
     "alliance": "oneworld",
     "hubs": [
-      "SEA",
-      "ANC",
-      "LAX",
-      "PDX",
-      "SAN",
-      "SFO",
-      "HNL"
+      "us-seattle-tacoma-international-airport",
+      "us-ted-stevens-anchorage-international-airport",
+      "us-los-angeles-international-airport",
+      "us-portland-international-airport",
+      "us-san-diego-international-airport",
+      "us-san-francisco-international-airport",
+      "us-daniel-k-inouye-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -237,16 +237,16 @@
     ],
     "alliance": "oneworld",
     "hubs": [
-      "DFW",
-      "CLT",
-      "ORD",
-      "LAX",
-      "MIA",
-      "JFK",
-      "LGA",
-      "PHL",
-      "PHX",
-      "DCA"
+      "us-dallas-fort-worth-international-airport",
+      "us-charlotte-douglas-international-airport",
+      "us-chicago-ohare-international-airport",
+      "us-los-angeles-international-airport",
+      "us-miami-international-airport",
+      "us-john-f-kennedy-international-airport",
+      "us-laguardia-airport",
+      "us-philadelphia-international-airport",
+      "us-phoenix-sky-harbor-international-airport",
+      "us-ronald-reagan-washington-national-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -543,14 +543,14 @@
     ],
     "alliance": "skyteam",
     "hubs": [
-      "ATL",
-      "BOS",
-      "DTW",
-      "LAX",
-      "MSP",
-      "JFK",
-      "SLC",
-      "SEA"
+      "us-hartsfield-jackson-atlanta-international-airport",
+      "us-boston-logan-international-airport",
+      "us-detroit-metropolitan-wayne-county-airport",
+      "us-los-angeles-international-airport",
+      "us-minneapolis-saint-paul-international-airport",
+      "us-john-f-kennedy-international-airport",
+      "us-salt-lake-city-international-airport",
+      "us-seattle-tacoma-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -783,7 +783,7 @@
     ],
     "alliance": "oneworld",
     "hubs": [
-      "HNL"
+      "us-daniel-k-inouye-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -803,8 +803,8 @@
       "QXE"
     ],
     "hubs": [
-      "SEA",
-      "PDX"
+      "us-seattle-tacoma-international-airport",
+      "us-portland-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -1410,14 +1410,14 @@
     ],
     "alliance": "star",
     "hubs": [
-      "ORD",
-      "DEN",
-      "IAH",
-      "LAX",
-      "EWR",
-      "SFO",
-      "IAD",
-      "GUM"
+      "us-chicago-ohare-international-airport",
+      "us-denver-international-airport",
+      "us-george-bush-intercontinental-airport",
+      "us-los-angeles-international-airport",
+      "us-newark-liberty-international-airport",
+      "us-san-francisco-international-airport",
+      "us-washington-dulles-international-airport",
+      "gu-antonio-b-won-pat-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",

@@ -1,6 +1,6 @@
 {
-  "BUD": {"icao":"LHBP","type":"hub","name":"Budapest Liszt Ferenc International Airport","zh":"布达佩斯李斯特·费伦茨国际机场","zhHant":"布達佩斯李斯特·費倫茨國際機場","city":"hu-budapest","timezone":"Europe/Budapest","position":[19.2624,47.4302]},
-  "DEB": {"icao":"LHDC","type":"large","name":"Debrecen International Airport","zh":"德布勒森国际机场","zhHant":"德布勒森國際機場","city":"hu-debrecen","timezone":"Europe/Budapest","position":[21.6163,47.4895]},
-  "PEV": {"icao":"LHPP","type":"large","name":"Pécs-Pogány International Airport","zh":"佩奇机场","zhHant":"佩奇機場","city":"hu-pecs","timezone":"Europe/Budapest","position":[18.242,45.9889]},
-  "SOB": {"icao":"LHSM","type":"medium","name":"Hévíz–Balaton Airport","zh":"赫维什-巴拉顿国际机场","zhHant":"赫維什-巴拉頓國際機場","city":"hu-sarmellek","timezone":"Europe/Budapest","position":[17.1591,46.6864]}
+  "budapest-liszt-ferenc-international-airport": {"iata":"BUD","icao":"LHBP","type":"hub","name":"Budapest Liszt Ferenc International Airport","zh":"布达佩斯李斯特·费伦茨国际机场","zhHant":"布達佩斯李斯特·費倫茨國際機場","city":"hu-budapest","timezone":"Europe/Budapest","position":[19.2624,47.4302]},
+  "debrecen-international-airport": {"iata":"DEB","icao":"LHDC","type":"large","name":"Debrecen International Airport","zh":"德布勒森国际机场","zhHant":"德布勒森國際機場","city":"hu-debrecen","timezone":"Europe/Budapest","position":[21.6163,47.4895]},
+  "heviz-balaton-airport": {"iata":"SOB","icao":"LHSM","type":"medium","name":"Hévíz–Balaton Airport","zh":"赫维什-巴拉顿国际机场","zhHant":"赫維什-巴拉頓國際機場","city":"hu-sarmellek","timezone":"Europe/Budapest","position":[17.1591,46.6864]},
+  "pecs-pogany-international-airport": {"iata":"PEV","icao":"LHPP","type":"large","name":"Pécs-Pogány International Airport","zh":"佩奇机场","zhHant":"佩奇機場","city":"hu-pecs","timezone":"Europe/Budapest","position":[18.242,45.9889]}
 }

@@ -36,7 +36,7 @@ export const empty = (): Files => ({
   'travel/models.json': [],
   'travel/metros.json': [],
   'travel/terminals.json': [],
-  'travel/connections.json': [],
+  'travel/airport-stations.json': [],
   'travel/facilities.json': [],
   'travel/airline-services.json': [],
   'code-history.json': { airports: [], airlines: [] },
@@ -166,13 +166,14 @@ export const sample = (): Files => ({
     },
   },
   'airports/hk.json': {
-    HKG: {
+    'hong-kong-airport': {
+      iata: 'HKG',
       icao: 'VHHH',
       timezone: 'Asia/Hong_Kong',
       type: 'hub',
-      name: 'Hong Kong',
-      zh: '香港',
-      zhHant: '香港',
+      name: 'Hong Kong Airport',
+      zh: '香港机场',
+      zhHant: '香港機場',
       city: 'hk-hong-kong',
       position: [113.9145, 22.3089],
       brand: 'hkia',

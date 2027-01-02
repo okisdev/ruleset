@@ -1,3 +1,3 @@
 {
-  "DZA": {"icao":"FMCZ","type":"large","name":"Dzaoudzi Pamandzi International Airport","zh":"藻德济-帕芒济国际机场","zhHant":"藻德濟-帕芒濟國際機場","city":"yt-dzaoudzi","timezone":"Indian/Mayotte","position":[45.2818,-12.8093]}
+  "dzaoudzi-pamandzi-international-airport": {"iata":"DZA","icao":"FMCZ","type":"large","name":"Dzaoudzi Pamandzi International Airport","zh":"藻德济-帕芒济国际机场","zhHant":"藻德濟-帕芒濟國際機場","city":"yt-dzaoudzi","timezone":"Indian/Mayotte","position":[45.2818,-12.8093]}
 }

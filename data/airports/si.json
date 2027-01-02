@@ -1,4 +1,4 @@
 {
-  "LJU": {"icao":"LJLJ","type":"large","name":"Ljubljana Jože Pučnik Airport","zh":"卢布尔雅那机场","zhHant":"盧布林雅那機場","city":"si-ljubljana","timezone":"Europe/Ljubljana","position":[14.4576,46.2237]},
-  "MBX": {"icao":"LJMB","type":"medium","name":"Maribor Edvard Rusjan Airport","zh":"马里博尔爱德华·鲁斯扬机场","zhHant":"馬里博爾愛德華·魯斯揚機場","city":"si-maribor","timezone":"Europe/Ljubljana","position":[15.6861,46.4799]}
+  "ljubljana-joze-pucnik-airport": {"iata":"LJU","icao":"LJLJ","type":"large","name":"Ljubljana Jože Pučnik Airport","zh":"卢布尔雅那机场","zhHant":"盧布林雅那機場","city":"si-ljubljana","timezone":"Europe/Ljubljana","position":[14.4576,46.2237]},
+  "maribor-edvard-rusjan-airport": {"iata":"MBX","icao":"LJMB","type":"medium","name":"Maribor Edvard Rusjan Airport","zh":"马里博尔爱德华·鲁斯扬机场","zhHant":"馬里博爾愛德華·魯斯揚機場","city":"si-maribor","timezone":"Europe/Ljubljana","position":[15.6861,46.4799]}
 }

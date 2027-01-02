@@ -74,6 +74,16 @@ test('keeps the hashed files of the site for good and never a miss', async () =>
   assert.equal(missing.headers.get('Cache-Control'), null);
 });
 
+test('never keeps what a deployment last saw of a network', async () => {
+  const observed = '/latest/catalog/transport/somewhere/status.json';
+  const places = '/latest/catalog/transport/somewhere/places.json';
+  const binding = assets({ [observed]: '{}', [places]: '[]' });
+  const kept = async (path) =>
+    (await worker.fetch(new Request(origin + path), { ASSETS: binding })).headers.get('Cache-Control');
+  assert.equal(await kept(observed), 'no-store');
+  assert.equal(await kept(places), 'public, max-age=300');
+});
+
 test('rejects invalid routes and traversal before fetching assets', async () => {
   const binding = assets();
   for (const path of [
@@ -147,6 +157,7 @@ test('a client over the limit waits for answers that run code and never for file
     worker.fetch(new Request(origin + path, { method, headers: { 'CF-Connecting-IP': address } }), env);
   for (const [path, method] of [
     ['/ip/1.1.1.1', 'GET'],
+    ['/live/somewhere/status', 'GET'],
     ['/dav/hk/', 'PROPFIND'],
     ['/.well-known/carddav', 'PROPFIND'],
   ]) {
@@ -156,7 +167,7 @@ test('a client over the limit waits for answers that run code and never for file
   }
   await ask('/ip/1.1.1.1', '2001:db8:1:2:3::1');
   await ask('/ip/1.1.1.1', '2001:db8:1:2:4::9');
-  assert.deepEqual(keys, ['cb007107', 'cb007107', 'cb007107', '20010db800010002', '20010db800010002']);
+  assert.deepEqual(keys, [...Array(4).fill('cb007107'), '20010db800010002', '20010db800010002']);
   assert.equal((await ask('/latest/manifest.json', '203.0.113.7')).status, 200);
 });
 

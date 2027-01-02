@@ -1,13 +1,13 @@
 {
-  "AAL": {"icao":"EKYT","type":"large","name":"Aalborg Airport","zh":"奥尔堡机场","zhHant":"奧爾堡機場","city":"dk-aalborg","timezone":"Europe/Copenhagen","position":[9.8499,57.0948]},
-  "AAR": {"icao":"EKAH","type":"large","name":"Aarhus Airport","zh":"奥胡斯机场","zhHant":"奧胡斯機場","city":"dk-aarhus","timezone":"Europe/Copenhagen","position":[10.6183,56.3033]},
-  "BLL": {"icao":"EKBI","type":"large","name":"Billund Airport","zh":"比隆机场","zhHant":"比隆機場","city":"dk-billund","timezone":"Europe/Copenhagen","position":[9.157,55.7403]},
-  "BYR": {"icao":"EKLS","type":"small","name":"Læsø Airport","zh":"莱斯机场","zhHant":"萊斯機場","city":"dk-laeso","timezone":"Europe/Copenhagen","position":[11.0001,57.2772]},
-  "CPH": {"icao":"EKCH","type":"hub","name":"Copenhagen Kastrup Airport","zh":"哥本哈根凯斯楚普机场","zhHant":"哥本哈根凱斯楚普機場","city":"dk-copenhagen","timezone":"Europe/Copenhagen","position":[12.656,55.6179]},
-  "EBJ": {"icao":"EKEB","type":"medium","name":"Esbjerg Airport","zh":"埃斯比约机场","zhHant":"埃斯比約機場","city":"dk-esbjerg","timezone":"Europe/Copenhagen","position":[8.5534,55.5259]},
-  "KRP": {"icao":"EKKA","type":"medium","name":"Midtjyllands Airport","zh":"中日德兰机场","zhHant":"中日德蘭機場","city":"dk-karup","timezone":"Europe/Copenhagen","position":[9.1043,56.2971]},
-  "ODE": {"icao":"EKOD","type":"large","name":"Odense Hans Christian Andersen Airport","zh":"欧登塞机场","zhHant":"歐登塞機場","city":"dk-odense","timezone":"Europe/Copenhagen","position":[10.3272,55.4753]},
-  "RKE": {"icao":"EKRK","type":"medium","name":"Copenhagen Roskilde Airport","zh":"哥本哈根罗斯基勒机场","zhHant":"哥本哈根羅斯基勒機場","city":"dk-copenhagen","timezone":"Europe/Copenhagen","position":[12.1314,55.5856]},
-  "RNN": {"icao":"EKRN","type":"medium","name":"Bornholm Airport","zh":"波恩霍姆岛机场","zhHant":"波恩霍姆島機場","city":"dk-bornholm","timezone":"Europe/Copenhagen","position":[14.7596,55.0633]},
-  "SGD": {"icao":"EKSB","type":"medium","name":"Sønderborg Airport","zh":"森讷堡机场","zhHant":"森訥堡機場","city":"dk-sonderborg","timezone":"Europe/Copenhagen","position":[9.7917,54.9644]}
+  "aalborg-airport": {"iata":"AAL","icao":"EKYT","type":"large","name":"Aalborg Airport","zh":"奥尔堡机场","zhHant":"奧爾堡機場","city":"dk-aalborg","timezone":"Europe/Copenhagen","position":[9.8499,57.0948]},
+  "aarhus-airport": {"iata":"AAR","icao":"EKAH","type":"large","name":"Aarhus Airport","zh":"奥胡斯机场","zhHant":"奧胡斯機場","city":"dk-aarhus","timezone":"Europe/Copenhagen","position":[10.6183,56.3033]},
+  "billund-airport": {"iata":"BLL","icao":"EKBI","type":"large","name":"Billund Airport","zh":"比隆机场","zhHant":"比隆機場","city":"dk-billund","timezone":"Europe/Copenhagen","position":[9.157,55.7403]},
+  "bornholm-airport": {"iata":"RNN","icao":"EKRN","type":"medium","name":"Bornholm Airport","zh":"波恩霍姆岛机场","zhHant":"波恩霍姆島機場","city":"dk-bornholm","timezone":"Europe/Copenhagen","position":[14.7596,55.0633]},
+  "copenhagen-kastrup-airport": {"iata":"CPH","icao":"EKCH","type":"hub","name":"Copenhagen Kastrup Airport","zh":"哥本哈根凯斯楚普机场","zhHant":"哥本哈根凱斯楚普機場","city":"dk-copenhagen","timezone":"Europe/Copenhagen","position":[12.656,55.6179]},
+  "copenhagen-roskilde-airport": {"iata":"RKE","icao":"EKRK","type":"medium","name":"Copenhagen Roskilde Airport","zh":"哥本哈根罗斯基勒机场","zhHant":"哥本哈根羅斯基勒機場","city":"dk-copenhagen","timezone":"Europe/Copenhagen","position":[12.1314,55.5856]},
+  "esbjerg-airport": {"iata":"EBJ","icao":"EKEB","type":"medium","name":"Esbjerg Airport","zh":"埃斯比约机场","zhHant":"埃斯比約機場","city":"dk-esbjerg","timezone":"Europe/Copenhagen","position":[8.5534,55.5259]},
+  "l-s-airport": {"iata":"BYR","icao":"EKLS","type":"small","name":"Læsø Airport","zh":"莱斯机场","zhHant":"萊斯機場","city":"dk-laeso","timezone":"Europe/Copenhagen","position":[11.0001,57.2772]},
+  "midtjyllands-airport": {"iata":"KRP","icao":"EKKA","type":"medium","name":"Midtjyllands Airport","zh":"中日德兰机场","zhHant":"中日德蘭機場","city":"dk-karup","timezone":"Europe/Copenhagen","position":[9.1043,56.2971]},
+  "odense-hans-christian-andersen-airport": {"iata":"ODE","icao":"EKOD","type":"large","name":"Odense Hans Christian Andersen Airport","zh":"欧登塞机场","zhHant":"歐登塞機場","city":"dk-odense","timezone":"Europe/Copenhagen","position":[10.3272,55.4753]},
+  "s-nderborg-airport": {"iata":"SGD","icao":"EKSB","type":"medium","name":"Sønderborg Airport","zh":"森讷堡机场","zhHant":"森訥堡機場","city":"dk-sonderborg","timezone":"Europe/Copenhagen","position":[9.7917,54.9644]}
 }

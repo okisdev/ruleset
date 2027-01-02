@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import type { Airport } from '../src/formats.ts';
-import { compare, readTable } from '../src/refresh/airports.ts';
+import { readTable } from '../src/csv.ts';
+import { compare } from '../src/refresh/airports.ts';
+import { load, sample } from './sample.ts';
 
 const row = (rest = {}) => ({
   type: 'large_airport',
@@ -15,6 +17,7 @@ const row = (rest = {}) => ({
   ...rest,
 });
 const airport = {
+  id: 'hk-example-airport',
   iata: 'HKG',
   icao: 'VHHH',
   region: 'hk',
@@ -35,7 +38,11 @@ test('an unchanged airport is left out of the review', () => {
 
 test('a review finds airports that closed, changed or are new', () => {
   const { gone, moved, missing } = compare(
-    [airport, { ...airport, iata: 'AAA', icao: 'VAAA' }, { ...airport, iata: 'BBB', icao: undefined }],
+    [
+      airport,
+      { ...airport, id: 'hk-first', iata: 'AAA', icao: 'VAAA' },
+      { ...airport, id: 'hk-second', iata: 'BBB', icao: undefined },
+    ],
     [
       row({ latitude_deg: '22.9' }),
       row({ iata_code: 'AAA', icao_code: 'VAAB', type: 'closed' }),
@@ -44,10 +51,10 @@ test('a review finds airports that closed, changed or are new', () => {
     ],
   );
   assert.deepEqual(
-    gone.map(({ iata, now }) => [iata, now]),
+    gone.map(({ id, iata, now }) => [id, iata, now]),
     [
-      ['AAA', 'Example Airport, closed'],
-      ['BBB', null],
+      ['hk-first', 'AAA', 'Example Airport, closed'],
+      ['hk-second', 'BBB', null],
     ],
   );
   assert.deepEqual(
@@ -72,4 +79,29 @@ test('a review finds airports that closed, changed or are new', () => {
 
 test('an airport whose IATA code changed is found by its ICAO code', () => {
   assert.deepEqual(compare([{ ...airport, iata: 'ZZZ' }], [row()]), { gone: [], moved: [], missing: [] });
+});
+
+test('an airport that is closed or not open yet needs no scheduled flights, and its codes are known', () => {
+  const closed = { ...airport, status: 'closed' as const };
+  const planned = { ...airport, id: 'hk-planned', iata: undefined, icao: 'VHXX', status: 'planned' as const };
+  assert.deepEqual(
+    compare([closed, planned], [row({ type: 'closed' }), row({ iata_code: 'XXA', icao_code: 'VHXX' })]),
+    {
+      gone: [],
+      moved: [],
+      missing: [],
+    },
+  );
+});
+
+test('an airport is known by its name and has codes only while it holds them', () => {
+  const files = sample();
+  const [open] = load(files).subjects.airports;
+  assert.deepEqual([open.id, open.iata, open.region, open.status], ['hk-hong-kong-airport', 'HKG', 'hk', undefined]);
+  const { iata: _, icao: __, ...rest } = files['airports/hk.json']['hong-kong-airport'];
+  for (const status of ['planned', 'construction', 'closed']) {
+    files['airports/hk.json']['new-airport'] = { ...rest, status };
+    const added = load(files).subjects.airports.find(({ id }) => id === 'hk-new-airport')!;
+    assert.deepEqual([added.status, 'iata' in added, 'icao' in added], [status, false, false]);
+  }
 });

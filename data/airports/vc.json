@@ -1,7 +1,7 @@
 {
-  "BQU": {"icao":"TVSB","type":"medium","name":"J F Mitchell Airport","zh":"贝基亚岛机场","zhHant":"貝基亞島機場","city":"vc-bequia","timezone":"America/St_Vincent","position":[-61.262,12.9884]},
-  "CIW": {"icao":"TVSC","type":"medium","name":"Canouan Airport","zh":"卡努安机场","zhHant":"卡努安機場","city":"vc-canouan","timezone":"America/St_Vincent","position":[-61.3424,12.699]},
-  "MQS": {"icao":"TVSM","type":"medium","name":"Mustique Airport","zh":"马斯蒂克岛机场","zhHant":"馬斯蒂克島機場","city":"vc-mustique","timezone":"America/St_Vincent","position":[-61.1802,12.8879]},
-  "SVD": {"icao":"TVSA","type":"large","name":"Argyle International Airport","zh":"雅盖国际机场","zhHant":"雅蓋國際機場","city":"vc-kingstown","timezone":"America/St_Vincent","position":[-61.1488,13.1597]},
-  "UNI": {"icao":"TVSU","type":"medium","name":"Union Island International Airport","zh":"尤宁岛机场","zhHant":"尤寧島機場","city":"vc-union-island","timezone":"America/St_Vincent","position":[-61.4119,12.6001]}
+  "argyle-international-airport": {"iata":"SVD","icao":"TVSA","type":"large","name":"Argyle International Airport","zh":"雅盖国际机场","zhHant":"雅蓋國際機場","city":"vc-kingstown","timezone":"America/St_Vincent","position":[-61.1488,13.1597]},
+  "canouan-airport": {"iata":"CIW","icao":"TVSC","type":"medium","name":"Canouan Airport","zh":"卡努安机场","zhHant":"卡努安機場","city":"vc-canouan","timezone":"America/St_Vincent","position":[-61.3424,12.699]},
+  "j-f-mitchell-airport": {"iata":"BQU","icao":"TVSB","type":"medium","name":"J F Mitchell Airport","zh":"贝基亚岛机场","zhHant":"貝基亞島機場","city":"vc-bequia","timezone":"America/St_Vincent","position":[-61.262,12.9884]},
+  "mustique-airport": {"iata":"MQS","icao":"TVSM","type":"medium","name":"Mustique Airport","zh":"马斯蒂克岛机场","zhHant":"馬斯蒂克島機場","city":"vc-mustique","timezone":"America/St_Vincent","position":[-61.1802,12.8879]},
+  "union-island-international-airport": {"iata":"UNI","icao":"TVSU","type":"medium","name":"Union Island International Airport","zh":"尤宁岛机场","zhHant":"尤寧島機場","city":"vc-union-island","timezone":"America/St_Vincent","position":[-61.4119,12.6001]}
 }

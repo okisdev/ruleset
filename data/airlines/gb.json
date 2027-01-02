@@ -59,7 +59,7 @@
     ],
     "alliance": "oneworld",
     "hubs": [
-      "LHR"
+      "gb-london-heathrow-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -271,8 +271,8 @@
     ],
     "alliance": "skyteam",
     "hubs": [
-      "LHR",
-      "MAN"
+      "gb-london-heathrow-airport",
+      "gb-manchester-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",

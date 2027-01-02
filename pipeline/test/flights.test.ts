@@ -7,11 +7,11 @@ import { observations, saveSchedule, timetable, withWeekdays } from '../src/refr
 import { snapshotName, snapshotOf } from '../src/subjects/flights.ts';
 import { load, sample, airline, pngOf } from './sample.ts';
 
-const airport = sample()['airports/hk.json'].HKG;
+const airport = sample()['airports/hk.json']['hong-kong-airport'];
 const subjects = load({
   ...sample(),
-  'airports/tw.json': { TPE: { ...airport, icao: 'RCTP' } },
-  'airports/jp.json': { KIX: { ...airport, icao: 'RJBB' } },
+  'airports/tw.json': { 'taoyuan-airport': { ...airport, iata: 'TPE', icao: 'RCTP' } },
+  'airports/jp.json': { 'kansai-airport': { ...airport, iata: 'KIX', icao: 'RJBB' } },
 }).subjects;
 const outbound = {
   time: '08:30',
@@ -129,7 +129,7 @@ test('airline metadata stays tied to the right issuer, designator and airport', 
     icao: ['CPA'],
     prefixes: ['001'],
     callsigns: { CPA: 'CATHAY' },
-    hubs: ['HKG'],
+    hubs: ['hk-hong-kong-airport'],
     alliance: 'oneworld',
   });
   const loadWith = (rest = {}) =>
@@ -139,7 +139,8 @@ test('airline metadata stays tied to the right issuer, designator and airport', 
     { prefixes: ['1'] },
     { prefixes: [123] },
     { callsigns: { ABC: 'CATHAY' } },
-    { hubs: ['XXX'] },
+    { hubs: ['hk-none'] },
+    { hubs: ['HKG'] },
     { alliance: 'unknown' },
   ])
     assert.throws(() => loadWith(bad));
@@ -289,7 +290,11 @@ test('unknown aircraft, impossible offsets, malformed terminals or dates and edi
   };
   const feed = snapshotOf({ source: 'tpe', start: date, end: date, flights: [row] }, date);
   const f = 'generated/flights/tpe.json';
-  const base = { ...sample(), 'airports/tw.json': { TPE: { ...airport, icao: 'RCTP' } }, [f]: feed };
+  const base = {
+    ...sample(),
+    'airports/tw.json': { 'taoyuan-airport': { ...airport, iata: 'TPE', icao: 'RCTP' } },
+    [f]: feed,
+  };
   assert.equal(load(base).flights.length, 1);
   for (const entry of [
     { departureTerminal: 'Bad terminal' },
@@ -314,6 +319,27 @@ test('unknown aircraft, impossible offsets, malformed terminals or dates and edi
       /invalid date basis|missing snapshot metadata|missing flight source/,
     );
   }
+  const taipei = { ...airport, iata: undefined, icao: undefined, status: 'closed', name: 'Former Airport' };
+  const holders = (start: string) => ({
+    ...base,
+    'airports/tw.json': { ...base['airports/tw.json'], 'former-airport': taipei },
+    'code-history.json': {
+      airlines: [],
+      airports: [
+        { id: 'tw-former-airport', end: start },
+        { id: 'tw-taoyuan-airport', start },
+      ].map((period) => ({
+        kind: 'iata',
+        code: 'TPE',
+        region: 'tw',
+        checked: date,
+        sources: ['https://example.com/'],
+        ...period,
+      })),
+    },
+  });
+  assert.equal(load(holders('2026-01-01')).flights.length, 1);
+  assert.throws(() => load(holders('2026-12-16')), /airport code outside its assignment/);
   const hk = snapshotOf({ source: 'hk', start: date, end: date, flights: [row] }, date);
   assert.throws(() => load({ ...base, 'generated/flights/hk.json': hk }), /Hong Kong side/);
   const file = 'generated/flights/history/' + snapshotName(feed);

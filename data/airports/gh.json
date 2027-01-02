@@ -1,7 +1,7 @@
 {
-  "ACC": {"icao":"DGAA","type":"large","name":"Kotoka International Airport","zh":"科托卡国际机场","zhHant":"科托卡國際機場","city":"gh-accra","timezone":"Africa/Accra","position":[-0.1668,5.6052]},
-  "KMS": {"icao":"DGSI","type":"large","name":"Prempeh I International Airport","zh":"库马西机场","zhHant":"庫馬西機場","city":"gh-kumasi","timezone":"Africa/Accra","position":[-1.5908,6.7146]},
-  "NYI": {"icao":"DGSN","type":"medium","name":"Sunyani Airport","zh":"苏尼亚尼机场","zhHant":"蘇尼亞尼機場","city":"gh-sunyani","timezone":"Africa/Accra","position":[-2.3288,7.3618]},
-  "TKD": {"icao":"DGTK","type":"medium","name":"Takoradi Airport","zh":"塔科拉迪机场","zhHant":"塔科拉迪機場","city":"gh-sekondi-takoradi","timezone":"Africa/Accra","position":[-1.7748,4.8961]},
-  "TML": {"icao":"DGLE","type":"large","name":"Yakubu Tali International Airport","zh":"塔马利机场","zhHant":"塔馬利機場","city":"gh-tamale","timezone":"Africa/Accra","position":[-0.8661,9.5539]}
+  "kotoka-international-airport": {"iata":"ACC","icao":"DGAA","type":"large","name":"Kotoka International Airport","zh":"科托卡国际机场","zhHant":"科托卡國際機場","city":"gh-accra","timezone":"Africa/Accra","position":[-0.1668,5.6052]},
+  "prempeh-i-international-airport": {"iata":"KMS","icao":"DGSI","type":"large","name":"Prempeh I International Airport","zh":"库马西机场","zhHant":"庫馬西機場","city":"gh-kumasi","timezone":"Africa/Accra","position":[-1.5908,6.7146]},
+  "sunyani-airport": {"iata":"NYI","icao":"DGSN","type":"medium","name":"Sunyani Airport","zh":"苏尼亚尼机场","zhHant":"蘇尼亞尼機場","city":"gh-sunyani","timezone":"Africa/Accra","position":[-2.3288,7.3618]},
+  "takoradi-airport": {"iata":"TKD","icao":"DGTK","type":"medium","name":"Takoradi Airport","zh":"塔科拉迪机场","zhHant":"塔科拉迪機場","city":"gh-sekondi-takoradi","timezone":"Africa/Accra","position":[-1.7748,4.8961]},
+  "yakubu-tali-international-airport": {"iata":"TML","icao":"DGLE","type":"large","name":"Yakubu Tali International Airport","zh":"塔马利机场","zhHant":"塔馬利機場","city":"gh-tamale","timezone":"Africa/Accra","position":[-0.8661,9.5539]}
 }

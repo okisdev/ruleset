@@ -1,7 +1,7 @@
 {
-  "ACH": {"icao":"LSZR","type":"medium","name":"Sankt Gallen Altenrhein Airport","zh":"圣加伦-阿尔滕海恩机场","zhHant":"聖加倫-阿爾滕海恩機場","city":"ch-st-gallen","timezone":"Europe/Zurich","position":[9.5608,47.485]},
-  "BRN": {"icao":"LSZB","type":"medium","name":"Bern Airport","zh":"伯尔尼-贝尔普机场","zhHant":"伯爾尼-貝爾普機場","city":"ch-bern","timezone":"Europe/Zurich","position":[7.4988,46.9127]},
-  "GVA": {"icao":"LSGG","type":"hub","name":"Geneva International Airport","zh":"日内瓦国际机场","zhHant":"日內瓦國際機場","city":"ch-geneva","timezone":"Europe/Zurich","position":[6.109,46.2381]},
-  "LUG": {"icao":"LSZA","type":"medium","name":"Lugano Airport","zh":"卢加诺机场","zhHant":"盧加諾機場","city":"ch-lugano","timezone":"Europe/Zurich","position":[8.9106,46.0043]},
-  "ZRH": {"icao":"LSZH","type":"hub","name":"Zürich Airport","zh":"苏黎世机场","zhHant":"蘇黎世機場","city":"ch-zurich","timezone":"Europe/Zurich","position":[8.5481,47.4581]}
+  "bern-airport": {"iata":"BRN","icao":"LSZB","type":"medium","name":"Bern Airport","zh":"伯尔尼-贝尔普机场","zhHant":"伯爾尼-貝爾普機場","city":"ch-bern","timezone":"Europe/Zurich","position":[7.4988,46.9127]},
+  "geneva-international-airport": {"iata":"GVA","icao":"LSGG","type":"hub","name":"Geneva International Airport","zh":"日内瓦国际机场","zhHant":"日內瓦國際機場","city":"ch-geneva","timezone":"Europe/Zurich","position":[6.109,46.2381]},
+  "lugano-airport": {"iata":"LUG","icao":"LSZA","type":"medium","name":"Lugano Airport","zh":"卢加诺机场","zhHant":"盧加諾機場","city":"ch-lugano","timezone":"Europe/Zurich","position":[8.9106,46.0043]},
+  "sankt-gallen-altenrhein-airport": {"iata":"ACH","icao":"LSZR","type":"medium","name":"Sankt Gallen Altenrhein Airport","zh":"圣加伦-阿尔滕海恩机场","zhHant":"聖加倫-阿爾滕海恩機場","city":"ch-st-gallen","timezone":"Europe/Zurich","position":[9.5608,47.485]},
+  "zurich-airport": {"iata":"ZRH","icao":"LSZH","type":"hub","name":"Zürich Airport","zh":"苏黎世机场","zhHant":"蘇黎世機場","city":"ch-zurich","timezone":"Europe/Zurich","position":[8.5481,47.4581]}
 }

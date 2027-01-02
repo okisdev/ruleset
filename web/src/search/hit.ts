@@ -4,38 +4,26 @@ import type {
   PageCity as City,
   OrganizationKind,
   OrganizationNames,
+  PageNetwork,
   StationNames,
 } from 'atlas-pipeline/formats';
+import type { TransportName } from 'atlas-pipeline/transport/model';
 import type { Holder } from '../lookup/tables.ts';
 import type { Origin } from '../lookup/numbers.ts';
 import type { Route } from '../page/route.ts';
 
 /** What a hit is about. A row names it, and the route opens it. */
 export type Subject =
-  | {
-      region: 'sg' | 'hk';
-      transit: 'network' | 'bus' | 'metro' | 'line';
-      name: string;
-      zh?: string;
-      zhHant?: string;
-      code?: string;
-    }
+  | { network: PageNetwork }
+  /** A line or a place of a network. */
+  | { transport: TransportName }
+  /** The number of a train. */
+  | { trip: string; network: string }
   | { brand: Brand; place?: string }
   | { airport: Airport }
   | { model: string; mark?: string }
   | { city: City }
   | { station: StationNames }
-  | {
-      rail: 'train' | 'line' | 'station' | 'network';
-      label: { name: string; zh: string; zhHant: string };
-      code?: string;
-    }
-  | {
-      jpRail: 'network' | 'operator' | 'service' | 'hub' | 'station';
-      label: { name: string; zh: string; zhHant: string };
-      code?: string;
-      local?: string;
-    }
   | { place: string }
   | { kind: string; type?: string }
   /** An address, or the first of a network among those that an unfinished one can still become. */
@@ -51,6 +39,8 @@ export const START = 1;
 export const WORD = 2;
 export const AROUND = 3;
 export const INSIDE = 4;
+/** Added to the weight in the open network, which answers before the rest of the world. */
+export const OPEN = 10_000;
 
 export interface Hit {
   /** One subject has one key, whatever led to it. */

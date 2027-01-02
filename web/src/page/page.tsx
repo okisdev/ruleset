@@ -1,6 +1,3 @@
-import { TransitPanel, TransitLinks } from './transit-panel.tsx';
-import { useCityTransit } from './transit-data.ts';
-import { stopRoute, patternRoute, transitRegion } from '../search/transit.ts';
 import type { PageDirectory as Directory, Viewport } from 'atlas-pipeline/formats';
 import { IconButton } from '@mokiea/react/button';
 import { DatabaseIcon, LanguagesIcon, NetworkIcon, SearchIcon, XIcon } from '@mokiea/react/icon';
@@ -12,7 +9,7 @@ import type { Hit } from '../search/hit.ts';
 import { isQuery } from '../search/text.ts';
 import { again } from './again.ts';
 import { Address, locate, readHolder, useAsked } from './address.tsx';
-import { operators, territoryOf } from './directory.ts';
+import { networksAt, operators, territoryOf } from './directory.ts';
 import { Contacts, Files } from './files.tsx';
 import { useFound } from './find.ts';
 import { Fold } from './fold.tsx';
@@ -25,6 +22,7 @@ import { AIRPORT, ALL_KINDS, kindOf, ORGANIZATIONS, PUBLIC, RAILWAY, TRAVEL } fr
 import { choose, useWords } from './language.ts';
 import { AirportCard, CityCard, Kinds, Listing, Profile } from './panel.tsx';
 import { StationCard } from './stations.tsx';
+import { airportRoute } from '../search/names.ts';
 import { readFlights, stationsAt } from '../search/read.ts';
 import { connectionOf, networkOf } from './airways.ts';
 import { readAccess } from '../access.ts';
@@ -32,24 +30,20 @@ import { useViewportPoints } from '../search/viewport.ts';
 import { AccessCard, AccessLinks, accessRegion, accessPoints } from './access.tsx';
 import { inArea } from './area-map.ts';
 import { AreaCard, useAreas } from './areas.tsx';
-import { readTransit, TransitCard } from './guide.tsx';
 import { AircraftCard } from './aircraft.tsx';
 import { FlightPanel } from './flight-panel.tsx';
 import { Failed, Looking, None } from './none.tsx';
 import { pointOf, readShops, StoreCard } from './stores.tsx';
 import { useQuery } from './query.ts';
 import { LIST, placesOf, Results, rowId } from './results.tsx';
-import { hrefOf, push, type Route, useRoute } from './route.ts';
+import { hrefOf, push, type Route, useRoute, within } from './route.ts';
 import { LANGUAGES } from './words/index.ts';
 import { pointRoute, type MapPoint } from './points.ts';
 import type { MapStatus } from './basemap.ts';
-import { useRail } from './rail-map.ts';
-import type { Playback } from './rail-player.tsx';
-import { RailPanel } from './rail-panel.tsx';
-import { national, lineLink, boardLink } from '../search/rail.ts';
-import { useJpRail } from './jp-rail-map.ts';
-import { JpRailPanel } from './jp-rail-panel.tsx';
-import { jpServiceLink, jpStationLink } from '../search/jp-rail.ts';
+import { Nearby } from './transport/nearby.tsx';
+import { TransportPanel } from './transport/panel.tsx';
+import type { Playback } from './transport/player.tsx';
+import { useTransport } from './transport/view.ts';
 import { World } from './world.tsx';
 
 function Language() {
@@ -129,18 +123,13 @@ export function Page() {
   const [under, setUnder] = useState<Route>(route.q ? {} : route);
   if (!route.q && hrefOf(route) !== hrefOf(under)) setUnder(route);
   const here = route.q ? under : route;
-  const found = useFound(
-    directory,
-    query,
-    transitRegion(here.transit ?? here.place),
-    here.rail === 'jp' || here.place === 'jp',
-  );
+  const found = useFound(directory, query, here.network);
   const brand = useMemo(
     () => (here.id ? directory?.brands.find(({ id }) => id === here.id) : undefined),
     [directory, here.id],
   );
   const airport = useMemo(
-    () => (here.airport ? directory?.airports.find(({ iata }) => iata === here.airport) : undefined),
+    () => (here.airport ? directory?.airports.find(({ id }) => id === here.airport) : undefined),
     [directory, here.airport],
   );
   const city = useMemo(
@@ -152,11 +141,7 @@ export function Page() {
   const kind = ALL_KINDS.find(({ id }) => id === here.kind);
   const airline =
     brand && directory?.airlines.some((a) => !a.cargo && a.id === brand.id && (!here.place || a.region === here.place));
-  const transit = useAsked(here.connection, readTransit);
-  const catalog = useAsked(
-    !here.connection && !here.airframe && !here.model && (airline || airport) ? 'flights' : undefined,
-    readFlights,
-  );
+  const catalog = useAsked(!here.airframe && !here.model && (airline || airport) ? 'flights' : undefined, readFlights);
   const network = useMemo(
     () =>
       directory && catalog.value
@@ -170,11 +155,10 @@ export function Page() {
     [directory, catalog.value, airport, brand, here.place, here.flight],
   );
   const routes = { ...catalog, value: network };
-  const travel = !here.connection && !here.area && Boolean(here.station || city || airport);
+  const travel = !here.area && Boolean(here.station || city || airport);
   const stationRegion = airport?.region ?? city?.region ?? here.place;
   const stops = useAsked(
-    !here.connection &&
-      stationRegion &&
+    stationRegion &&
       directory?.stations[stationRegion] &&
       (travel || (kind === TRAVEL && !brand && (!here.type || here.type === RAILWAY)))
       ? stationRegion
@@ -215,20 +199,9 @@ export function Page() {
   const [mapStatus, setMapStatus] = useState<MapStatus>('loading');
   const [viewport, setViewport] = useState<Viewport>();
   const [playback, display] = useState<Playback>();
-  const railway = useRail(here, viewport);
-  const jpRail = useJpRail(here, viewport);
-  const urban = useCityTransit(here, viewport);
-  const transitPlace = transitRegion(airport?.region ?? station?.region ?? here.place);
+  const transport = useTransport(here, viewport);
   const visible =
-    urban.active ||
-    railway.active ||
-    jpRail.active ||
-    legs?.length ||
-    here.connection ||
-    here.area === 'all' ||
-    here.model ||
-    here.airframe ||
-    here.data
+    transport.active || legs?.length || here.area === 'all' || here.model || here.airframe || here.data
       ? undefined
       : viewport;
   const district = areas.value?.features.find(
@@ -279,6 +252,7 @@ export function Page() {
     event.preventDefault();
     field.current?.select();
   });
+  const served = useMemo(() => directory?.airports.filter(({ status }) => !status), [directory]);
   const totals = useMemo(() => {
     const counts = new Map<string, number>();
     if (!directory) return counts;
@@ -290,7 +264,7 @@ export function Page() {
       member.regions.forEach(count);
     }
     if (kind === TRAVEL && (!here.type || here.type === AIRPORT))
-      for (const { region } of directory.airports) count(region);
+      for (const { region, status } of directory.airports) if (!status) count(region);
     if (kind === TRAVEL && (!here.type || here.type === RAILWAY))
       for (const [region, total] of Object.entries(directory.stations))
         counts.set(region, (counts.get(region) ?? 0) + total);
@@ -371,14 +345,8 @@ export function Page() {
     ) : (
       <None>{words.missing}</None>
     )
-  ) : urban.active ? (
-    <TransitPanel {...shared} view={urban} />
-  ) : jpRail.active ? (
-    <JpRailPanel route={here} go={visit} view={jpRail} />
-  ) : railway.active ? (
-    <RailPanel {...shared} viewport={viewport} display={display} asked={railway.asked} path={railway.path} />
-  ) : here.connection ? (
-    <TransitCard {...shared} asked={transit} />
+  ) : transport.active ? (
+    <TransportPanel {...shared} view={transport} viewport={viewport} display={display} />
   ) : here.access && here.place ? (
     <AccessCard {...shared} asked={access} point={entry} />
   ) : here.model || here.airframe ? (
@@ -402,7 +370,7 @@ export function Page() {
   ) : airport ? (
     <>
       <AirportCard {...shared} airport={airport} network={routes} />
-      <AccessLinks asked={access} go={visit} region={airport.region} airport={airport.iata} />
+      <AccessLinks asked={access} go={visit} region={airport.region} airport={airport.id} />
     </>
   ) : here.station && here.place ? (
     <>
@@ -425,22 +393,18 @@ export function Page() {
     (here.place || active) && <Kinds {...shared} />
   );
   const steps = [
-    here.transit,
+    here.network,
     here.stop,
-    here.pattern,
-    here.layer,
-    here.rail,
-    here.operator,
-    here.hub,
-    here.from,
     here.to,
-    here.train,
+    here.operator,
     here.line,
-    here.facility,
+    here.pattern,
+    here.trip,
+    here.layer,
+    here.spot,
     here.place,
     here.area,
     here.access,
-    here.connection,
     here.kind,
     here.type,
     here.id,
@@ -462,94 +426,55 @@ export function Page() {
   ];
   const searching = Boolean(directory ? found : query.trim());
   const view = !content ? undefined : searching ? 'search' : `at ${steps.join(' ')}`;
-  const chosen = jpRail.active
-    ? ['jp']
-    : railway.active
-      ? ['cn']
-      : here.place
-        ? [here.place]
-        : airport
-          ? [airport.region]
-          : ip
-            ? holder.value?.country
-              ? [holder.value.country]
-              : []
-            : number
-              ? [origin.value?.region ?? (directory && territoryOf(number, directory))].filter(
-                  (code) => code !== undefined,
-                )
-              : bic
-                ? [bic.slice(4, 6).toLowerCase()]
-                : (brand?.regions ?? []);
+  const networks = networksAt(directory ?? { transport: [] }, airport?.region ?? station?.region ?? here.place);
+  const chosen = here.network
+    ? (directory?.transport.find(({ id }) => id === here.network)?.regions ?? [])
+    : here.place
+      ? [here.place]
+      : airport
+        ? [airport.region]
+        : ip
+          ? holder.value?.country
+            ? [holder.value.country]
+            : []
+          : number
+            ? [origin.value?.region ?? (directory && territoryOf(number, directory))].filter(
+                (code) => code !== undefined,
+              )
+            : bic
+              ? [bic.slice(4, 6).toLowerCase()]
+              : (brand?.regions ?? []);
   return (
     <main>
       <World
         totals={totals}
         counted={Boolean(kind) && !brand && !here.place}
-        airports={directory?.airports}
+        airports={served}
         legs={legs}
-        transit={transit.value?.path}
-        onStop={(id) =>
-          visit(
-            jpRail.active
-              ? jpStationLink(id)
-              : urban.active
-                ? stopRoute(id, here)
-                : railway.active
-                  ? boardLink(id, here.day)
-                  : { station: id, place: id.split('-')[0] },
-          )
-        }
+        onStop={(id) => visit(transport.active ? within(here, { stop: id }) : { station: id, place: id.split('-')[0] })}
         selectedLeg={connectionOf(network, here.leg)?.code}
         onLeg={(leg) => visit({ ...here, leg, day: undefined })}
-        playback={
-          jpRail.active ? jpRail.playback : urban.active ? urban.playback : railway.active ? playback : undefined
-        }
-        onTrain={(train, run, day) => {
-          if (jpRail.active) return;
-          if (urban.active) {
-            if (run) visit(patternRoute(run, here));
-            return;
-          }
-          visit({ ...national, train, run, day });
-        }}
-        railway={jpRail.active ? jpRail.tracks : urban.active ? urban.tracks : railway.tracks}
-        journey={jpRail.active ? jpRail.journey : railway.journey?.data}
-        railBounds={
-          jpRail.active
-            ? jpRail.bounds
-            : urban.active
-              ? urban.drawing?.bounds
-              : (railway.journey?.bounds ?? railway.bounds)
-        }
-        onRailLine={
-          jpRail.active
-            ? (id) => visit(jpServiceLink(id))
-            : urban.active
-              ? (id) => visit(patternRoute(id, here))
-              : railway.active
-                ? (id) => visit(lineLink(id, here.day))
-                : undefined
-        }
-        spot={jpRail.active ? jpRail.spot : urban.active ? urban.spot : railway.active ? railway.spot : spot}
+        playback={transport.active ? (playback ?? transport.vehicles) : undefined}
+        onVehicle={(part) => visit(within(here, part))}
+        railway={transport.tracks}
+        journey={transport.trip}
+        railBounds={transport.bounds}
+        onRailLine={transport.active ? (id) => visit(within(here, { line: id })) : undefined}
+        spot={transport.active ? transport.focus : spot}
         spotZoom={
-          jpRail.active
-            ? 14
-            : urban.active
-              ? 15
-              : railway.active
-                ? 14
-                : entry
-                  ? 16
-                  : airport
-                    ? 12
-                    : station
-                      ? 14
-                      : hotel || shop || (organization && !organization.near)
-                        ? 15
-                        : city
-                          ? 10
-                          : 8
+          transport.active
+            ? transport.focusZoom
+            : entry
+              ? 16
+              : airport
+                ? 12
+                : station
+                  ? 14
+                  : hotel || shop || (organization && !organization.near)
+                    ? 15
+                    : city
+                      ? 10
+                      : 8
         }
         areas={areas.value}
         area={here.area}
@@ -557,7 +482,7 @@ export function Page() {
         onArea={({ region, id }) => visit({ place: region, area: id })}
         cities={directory?.cities}
         onCity={({ region, id }) => visit({ place: region, city: id })}
-        points={jpRail.active ? jpRail.pins : urban.active ? urban.pins : railway.active ? railway.points : drawn}
+        points={transport.active ? transport.pins : drawn}
         onViewport={(next) =>
           setViewport((prev) =>
             prev &&
@@ -573,24 +498,16 @@ export function Page() {
         onStatus={setMapStatus}
         onPoint={(point) =>
           visit(
-            jpRail.active
-              ? point.type === 'entrance'
+            !transport.active
+              ? pointRoute(point)
+              : point.type === 'entrance'
                 ? { ...here, exit: point.id }
-                : jpStationLink(point.id)
-              : urban.active
-                ? point.type === 'entrance'
-                  ? { ...here, exit: point.id }
-                  : stopRoute(point.id, here)
-                : railway.active
-                  ? point.id.startsWith('osm-')
-                    ? { ...national, facility: point.id.slice(4), day: here.day }
-                    : boardLink(point.id, here.day)
-                  : pointRoute(point),
+                : within(here, pointRoute(point)),
           )
         }
-        onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
+        onAirport={(chosen) => visit(airportRoute(chosen))}
         chosen={chosen}
-        lit={hits.length ? placesOf(hits[current]) : chosen}
+        lit={hits.length ? placesOf(hits[current], directory!) : chosen}
         layers={travel ? TRAVEL.layers : kind?.layers}
         onPlace={(code) => visit(code || here.place ? { place: code, kind: here.kind, type: here.type } : {})}
       >
@@ -598,14 +515,9 @@ export function Page() {
           status={mapStatus}
           loading={(!directory && !failed) || nearby.pending || !!(accessPlace && !access.value && !access.failed)}
           retry={
-            jpRail.failed ||
-            railway.failed ||
-            nearby.failed ||
-            (access.failed && !here.access) ||
-            (areas.failed && !here.area)
+            transport.failed || nearby.failed || (access.failed && !here.access) || (areas.failed && !here.area)
               ? () => {
-                  jpRail.failed?.retry();
-                  railway.failed?.retry();
+                  transport.failed?.retry();
                   if (nearby.failed) nearby.retry();
                   if (areas.failed) areas.retry();
                   if (access.failed) access.retry();
@@ -645,21 +557,12 @@ export function Page() {
         >
           {content}
           {!searching &&
-            !jpRail.active &&
-            !urban.active &&
-            !railway.active &&
-            transitPlace &&
+            !transport.active &&
             (station || airport || hotel || shop || organization) &&
             !here.leg &&
-            !here.connection &&
-            !(spot && 'approximate' in spot && spot.approximate) && (
-              <TransitLinks
-                network={transitPlace}
-                airport={airport?.iata}
-                go={visit}
-                station={station?.id}
-                position={spot?.position}
-              />
+            spot &&
+            !('approximate' in spot && spot.approximate) && (
+              <Nearby key={spot.position.join()} networks={networks} position={spot.position} go={visit} />
             )}
         </Fold>
         <form

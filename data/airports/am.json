@@ -1,4 +1,4 @@
 {
-  "EVN": {"icao":"UDYZ","type":"large","name":"Zvartnots International Airport","zh":"兹瓦尔特诺茨国际机场","zhHant":"茲瓦爾特諾茨國際機場","city":"am-yerevan","timezone":"Asia/Yerevan","position":[44.3979,40.1489]},
-  "LWN": {"icao":"UDSG","type":"large","name":"Shirak International Airport","zh":"希拉克机场","zhHant":"希拉克機場","city":"am-gyumri","timezone":"Asia/Yerevan","position":[43.8593,40.7504]}
+  "shirak-international-airport": {"iata":"LWN","icao":"UDSG","type":"large","name":"Shirak International Airport","zh":"希拉克机场","zhHant":"希拉克機場","city":"am-gyumri","timezone":"Asia/Yerevan","position":[43.8593,40.7504]},
+  "zvartnots-international-airport": {"iata":"EVN","icao":"UDYZ","type":"large","name":"Zvartnots International Airport","zh":"兹瓦尔特诺茨国际机场","zhHant":"茲瓦爾特諾茨國際機場","city":"am-yerevan","timezone":"Asia/Yerevan","position":[44.3979,40.1489]}
 }

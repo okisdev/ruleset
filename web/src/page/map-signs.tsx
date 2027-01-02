@@ -25,6 +25,7 @@ export const signs = {
   entrance: DoorOpenIcon,
   gate: TicketIcon,
   facility: CircleInfoIcon,
+  spot: CircleInfoIcon,
   airport: PlaneIcon,
   station: LocomotiveIcon,
   railway: LocomotiveIcon,
@@ -76,10 +77,11 @@ export interface MapChoice {
 export function MapChoices({ items, close }: { items: MapChoice[]; close: () => void }) {
   const words = useWords();
   const labels = {
-    bus: words.transit.bus,
+    bus: words.transport.modes.bus,
     entrance: words.entrances,
     gate: words.boardingGate,
     facility: words.guide.facilities,
+    spot: words.transport.network,
     airport: words.airports(1),
     city: words.city,
     hotel: words.kind.stay,

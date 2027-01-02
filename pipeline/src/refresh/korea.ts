@@ -6,7 +6,7 @@ import type { CodeHistory, Flight, Subjects } from '../formats.ts';
 import { data } from '../paths.ts';
 import { permits } from '../subjects/code-history.ts';
 import { clock, flightNumber } from '../subjects/flights.ts';
-import { readTable } from './airports.ts';
+import { readTable } from '../csv.ts';
 
 const international = 'https://www.data.go.kr/data/15003087/fileData.do';
 const domestic = 'https://www.data.go.kr/data/15043890/fileData.do';
@@ -81,6 +81,7 @@ function koreanSchedule({ airlines, airports }: Directory, csv: string, count: n
     (r) => r.code,
   );
   const regions = new Map(airports.map((a) => [a.iata, a.region]));
+  const holders = new Map(airports.map((a) => [a.iata, a.id]));
   const flights: Flight[] = [];
   const legs = Map.groupBy(rows, (r) => [r.항공사, r.운항편명, r.출발공항, r.도착공항].join(' '));
   for (const records of legs.values()) {
@@ -140,7 +141,10 @@ function koreanSchedule({ airlines, airports }: Directory, csv: string, count: n
       for (const period of periods(operating)) {
         const { start, end } = period;
         if (!permits(history.airlines, number.slice(0, 2), id, region, start, end)) continue;
-        if (![from, to].every((code) => permits(history.airports, code, code, undefined, start, end))) continue;
+        if (
+          ![from, to].every((code) => permits(history.airports, code, holders.get(code) ?? '', undefined, start, end))
+        )
+          continue;
         flights.push({ id, region, from, to, number, ...period, departure, arrival });
       }
     }

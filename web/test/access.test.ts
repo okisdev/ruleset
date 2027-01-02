@@ -34,7 +34,7 @@ test('access points stay inside their coverage and link to real stations or airp
         }
       } else {
         assert.ok(
-          airports.some((a: { iata: string; region: string }) => a.iata === p.airport && a.region === region),
+          airports.some((a: { id: string; region: string }) => a.id === p.airport && a.region === region),
           p.id,
         );
         if (p.kind === 'gate') assert.ok(p.ref);

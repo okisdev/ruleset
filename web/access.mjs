@@ -20,14 +20,23 @@ const cities = {
   us: [40.54, -74.05, 40.91, -73.7],
 };
 const airports = {
-  cn: { SHA: [31.181, 121.32, 31.21, 121.347], PVG: [31.12, 121.783, 31.166, 121.828] },
-  hk: { HKG: [22.293, 113.9, 22.332, 113.948] },
-  jp: { HND: [35.537, 139.761, 35.56, 139.796], NRT: [35.756, 140.378, 35.783, 140.399] },
-  tw: { TPE: [25.065, 121.21, 25.094, 121.254], TSA: [25.063, 121.546, 25.076, 121.565] },
+  cn: {
+    'cn-shanghai-hongqiao-international-airport': [31.181, 121.32, 31.21, 121.347],
+    'cn-shanghai-pudong-international-airport': [31.12, 121.783, 31.166, 121.828],
+  },
+  hk: { 'hk-hong-kong-international-airport': [22.293, 113.9, 22.332, 113.948] },
+  jp: {
+    'jp-tokyo-haneda-international-airport': [35.537, 139.761, 35.56, 139.796],
+    'jp-narita-international-airport': [35.756, 140.378, 35.783, 140.399],
+  },
+  tw: {
+    'tw-taiwan-taoyuan-international-airport': [25.065, 121.21, 25.094, 121.254],
+    'tw-taipei-songshan-international-airport': [25.063, 121.546, 25.076, 121.565],
+  },
   us: {
-    JFK: [40.627, -73.811, 40.662, -73.747],
-    EWR: [40.675, -74.195, 40.705, -74.158],
-    LGA: [40.762, -73.888, 40.78, -73.852],
+    'us-john-f-kennedy-international-airport': [40.627, -73.811, 40.662, -73.747],
+    'us-newark-liberty-international-airport': [40.675, -74.195, 40.705, -74.158],
+    'us-laguardia-airport': [40.762, -73.888, 40.78, -73.852],
   },
 };
 

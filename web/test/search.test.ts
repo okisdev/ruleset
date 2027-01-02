@@ -36,17 +36,17 @@ for (const [text, wanted, from, within] of [
   ['玉林', 'city cn-yulin-guangxi', 2, 3],
   ['shanghai', 'city cn-shanghai', 5, 6],
   ['kyoto', 'city jp-kyoto', 5, 3],
-  ['tokyo airport', 'airport HND', 4, 3],
-  ['东京机场', 'airport HND', 2, 3],
-  ['Nain机场', 'airport YDP', 4, 5],
+  ['tokyo airport', 'airport jp-tokyo-haneda-international-airport', 4, 3],
+  ['东京机场', 'airport jp-tokyo-haneda-international-airport', 2, 3],
+  ['Nain机场', 'airport ca-nain-airport', 4, 5],
   ['香港银行', 'brand hsbc-hk', 4, 40],
   ['hk bank', 'brand hsbc-hk', 4, 40],
   ['hong kong', 'place hk', 4, 3],
-  ['hkg', 'airport HKG', 3, 3],
+  ['hkg', 'airport hk-hong-kong-international-airport', 3, 3],
   ['cx 520', 'brand cathay-pacific', 2, 3],
   ['汇丰', 'brand hsbc-hk', 1, 5],
-  ['são paulo', 'airport GRU', 4, 6],
-  ['sao paulo', 'airport GRU', 4, 6],
+  ['são paulo', 'airport br-sao-paulo-guarulhos-governor-andre-franco-montoro-international-airport', 4, 6],
+  ['sao paulo', 'airport br-sao-paulo-guarulhos-governor-andre-franco-montoro-international-airport', 4, 6],
 ] as const) {
   test(`${text} finds ${wanted} while it is typed`, () => {
     for (let length = 1; length <= text.length; length++) {
@@ -216,18 +216,39 @@ test('a passenger flight number skips the cargo holder while a bare code still l
   assert.ok(keys('DOT 19779').includes('brand cathay-pacific'));
 });
 
+const airportAt = new Map(directory.airports.map((airport) => [airport.iata, airport]));
+
 test('a metropolitan code finds its airports while preserving direct airport lookup', () => {
   for (const [code, members] of [
     ['TYO', ['HND', 'NRT']],
     ['NYC', ['JFK', 'EWR', 'LGA']],
     ['SEL', ['ICN', 'GMP']],
   ] as const) {
-    for (const airport of members) {
-      const hit = search(code).find((h) => h.to.airport === airport);
+    for (const iata of members) {
+      const { id, region } = airportAt.get(iata)!;
+      const hit = search(code).find(({ to }) => to.airport === id);
       assert.equal(hit?.evidence?.text, code);
-      assert.ok(keys(airport).includes('airport ' + airport));
+      assert.equal(hit.to.place, region);
+      assert.ok(keys(iata).includes(`airport ${id}`));
     }
   }
+});
+
+test('an airport without a code is found by its names and opens by its ID', () => {
+  const uncoded = directory.airports.filter(({ iata }) => !iata);
+  assert.ok(uncoded.length && uncoded.every(({ status }) => status));
+  const missing = uncoded
+    .flatMap(({ id, name, zh, zhHant }) => [name, zh, zhHant].map((text) => [text, id]))
+    .filter(([text, id]) => !search(text).some(({ to }) => to.airport === id));
+  assert.deepEqual(missing, []);
+});
+
+test('a network is found by every name that people give it, and lists its modes and territories', () => {
+  for (const { id, name, zh, zhHant, aliases = [] } of directory.transport)
+    for (const text of [name, zh, zhHant, ...aliases]) assert.equal(keys(text)[0], `network ${id}`, text);
+  assert.equal(search('MTR')[0].to.network, 'hk-transit');
+  assert.ok(keys('hong kong tram').includes('network hk-transit'));
+  assert.ok(keys('日本 地铁').includes('network jp-rail'));
 });
 
 test('registrations, manufacturer numbers and hex addresses identify the individual aircraft', () => {

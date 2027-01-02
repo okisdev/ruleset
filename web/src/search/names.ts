@@ -1,6 +1,6 @@
 import type { Airport, PageBrand as Brand, PageCity as City, PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { isTerritoryItself, NOWHERE, placeName, sizeOf, standardName } from '../page/directory.ts';
-import { AIRPORT, KINDS, kindOf, TRAVEL } from '../page/kinds.ts';
+import { AIRPORT, KINDS, kindOf, RAILWAY, TRAVEL } from '../page/kinds.ts';
 import type { Route } from '../page/route.ts';
 import { LANGUAGES } from '../page/words/index.ts';
 import { AROUND, type Hit, INSIDE, START, type Subject, WHOLE, WORD } from './hit.ts';
@@ -23,7 +23,7 @@ interface Entry extends Pick<Hit, 'key' | 'to' | 'subject' | 'weight'> {
 }
 
 const unique = (values: string[]) => [...new Set(values.map(plain))];
-export const airportRoute = ({ region, iata }: Airport): Route => ({ place: region, kind: TRAVEL.id, airport: iata });
+export const airportRoute = ({ region, id }: Airport): Route => ({ place: region, kind: TRAVEL.id, airport: id });
 export const cityRoute = ({ id, region }: Pick<City, 'id' | 'region'>): Route => ({ place: region, city: id });
 export const brandRoute = (brand: Brand, place?: string): Route => ({
   place: place ?? (brand.regions.length === 1 ? brand.regions[0] : undefined),
@@ -33,14 +33,15 @@ const WEIGHTS = [60, 25, 1, 0, 0, 0];
 export const airportWeight = (airport: Airport) => WEIGHTS[sizeOf(airport)];
 export const brandWeight = (brand: Brand) => brand.regions.length + (brand.icon ? 1 : 0) + (brand.phones ? 1 : 0);
 export const brandKey = ({ id }: Pick<Brand, 'id'>) => `brand ${id}`;
-export const airportKey = ({ iata }: Airport) => `airport ${iata}`;
+export const airportKey = ({ id }: Airport) => `airport ${id}`;
 export const cityKey = ({ id }: Pick<City, 'id'>) => `city ${id}`;
 export const placeKey = (place: string) => `place ${place}`;
+export const networkKey = (network: string) => `network ${network}`;
 
 /** What people call a territory besides its names. */
 const CALLED: Record<string, string[]> = { ae: ['uae'], gb: ['uk', 'britain', 'england'], us: ['usa', 'america'] };
 
-/** Finds places, categories, airports and brands by their names in any language. */
+/** Finds places, categories, airports, transport networks and brands by their names in any language. */
 export function nameReader(directory: Directory) {
   const spellings = new Map<string, string[]>();
   const placeNames = (code: string) => {
@@ -152,6 +153,23 @@ export function nameReader(directory: Directory) {
         100,
       );
     }),
+    ...directory.transport.map((network) =>
+      entry(
+        networkKey(network.id),
+        { network: network.id },
+        { network },
+        unique([network.name, network.zh, network.zhHant, ...(network.aliases ?? [])]),
+        [
+          aroundType(RAILWAY),
+          aroundOf(`modes ${network.id}`, () =>
+            network.modes.flatMap((mode) => LANGUAGES.map(({ transport }) => plain(transport.modes[mode]))),
+          ),
+        ],
+        150,
+        900,
+        network.regions.map(aroundPlace),
+      ),
+    ),
     ...directory.brands.map((brand) =>
       entry(
         brandKey(brand),

@@ -12,9 +12,9 @@
     ],
     "alliance": "star",
     "hubs": [
-      "YYZ",
-      "YUL",
-      "YVR"
+      "ca-toronto-pearson-international-airport",
+      "ca-montreal-pierre-elliott-trudeau-international-airport",
+      "ca-vancouver-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -546,9 +546,9 @@
       "838"
     ],
     "hubs": [
-      "YYC",
-      "YYZ",
-      "YVR"
+      "ca-calgary-international-airport",
+      "ca-toronto-pearson-international-airport",
+      "ca-vancouver-international-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",

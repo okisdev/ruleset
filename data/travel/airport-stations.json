@@ -1,0 +1,15 @@
+[
+  {"place":"hk-skypier","airport":"hk-hong-kong-international-airport","terminals":["SkyPier Terminal"]},
+  {"place":"jp-q3968801","airport":"jp-osaka-itami-international-airport"},
+  {"place":"jp-q843397","airport":"jp-fukuoka-airport"},
+  {"place":"jp-q844023","airport":"jp-kansai-international-airport"},
+  {"place":"kr-q54263","airport":"kr-seoul-gimpo-international-airport"},
+  {"place":"mo-q38877804","airport":"mo-macau-international-airport"},
+  {"place":"my-q19646176","airport":"my-kuala-lumpur-international-airport","terminals":["2"]},
+  {"place":"my-q4383982","airport":"my-kuala-lumpur-international-airport","terminals":["1"]},
+  {"place":"th-q35596136","airport":"th-don-mueang-international-airport"},
+  {"place":"tw-q11673235","airport":"tw-kaohsiung-international-airport"},
+  {"place":"us-q7702622","airport":"us-john-f-kennedy-international-airport","terminals":["T4"]},
+  {"place":"us-q7702624","airport":"us-john-f-kennedy-international-airport","terminals":["T5","T6"]},
+  {"place":"us-q7702629","airport":"us-john-f-kennedy-international-airport","terminals":["T8"]}
+]

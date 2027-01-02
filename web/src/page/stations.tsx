@@ -86,6 +86,7 @@ export function StationCard({
   const station = asked.value?.find((station) => station.id === id);
   const title = station?.[words.field] ?? words.station;
   const city = directory.cities.find((city) => city.id === station?.city);
+  const networks = directory.transport.filter(({ id }) => station?.networks?.includes(id));
   return (
     <>
       <Head
@@ -107,22 +108,15 @@ export function StationCard({
           <Fact sign={<MapPinIcon />} label={words.position} values={[station.position.toReversed().join(', ')]} />
         </dl>
       )}
-      {station && ((station.region === 'cn' && station.type === 'railway') || station.id === 'hk-wek') && (
+      {station && networks.length > 0 && (
         <nav className="chips rail-link">
-          <Go to={{ place: 'cn', rail: 'cn', from: station.id }} go={go}>
-            <StationIcon station={station} />
-            {words.rail.board}
-            <ChevronRightIcon />
-          </Go>
-        </nav>
-      )}
-      {station && station.region === 'jp' && (
-        <nav className="chips rail-link">
-          <Go to={{ place: 'jp', rail: 'jp', station: station.id }} go={go}>
-            <StationIcon station={station} />
-            {words.jpRail.title}
-            <ChevronRightIcon />
-          </Go>
+          {networks.map((network) => (
+            <Go key={network.id} to={{ network: network.id, stop: station.id }} go={go}>
+              <StationIcon station={station} />
+              {network[words.field]}
+              <ChevronRightIcon />
+            </Go>
+          ))}
         </nav>
       )}
       {station && <Guide directory={directory} go={go} station={station.id} />}

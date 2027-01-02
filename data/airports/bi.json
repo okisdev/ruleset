@@ -1,5 +1,5 @@
 {
-  "BJM": {"icao":"HBBA","type":"large","name":"Bujumbura Melchior Ndadaye International Airport","zh":"布琼布拉国际机场","zhHant":"布瓊布拉國際機場","city":"bi-bujumbura","timezone":"Africa/Bujumbura","position":[29.3185,-3.324]},
-  "GID": {"icao":"HBBE","type":"medium","name":"Gitega Airport","zh":"基特加机场","zhHant":"基特加機場","city":"bi-gitega","timezone":"Africa/Bujumbura","position":[29.9113,-3.4172]},
-  "KRE": {"icao":"HBBO","type":"small","name":"Kirundo Airport","zh":"基龙多机场","zhHant":"基龍多機場","city":"bi-kirundo","timezone":"Africa/Bujumbura","position":[30.0946,-2.5448]}
+  "bujumbura-melchior-ndadaye-international-airport": {"iata":"BJM","icao":"HBBA","type":"large","name":"Bujumbura Melchior Ndadaye International Airport","zh":"布琼布拉国际机场","zhHant":"布瓊布拉國際機場","city":"bi-bujumbura","timezone":"Africa/Bujumbura","position":[29.3185,-3.324]},
+  "gitega-airport": {"iata":"GID","icao":"HBBE","type":"medium","name":"Gitega Airport","zh":"基特加机场","zhHant":"基特加機場","city":"bi-gitega","timezone":"Africa/Bujumbura","position":[29.9113,-3.4172]},
+  "kirundo-airport": {"iata":"KRE","icao":"HBBO","type":"small","name":"Kirundo Airport","zh":"基龙多机场","zhHant":"基龍多機場","city":"bi-kirundo","timezone":"Africa/Bujumbura","position":[30.0946,-2.5448]}
 }

@@ -1,5 +1,5 @@
 {
-  "BEG": {"icao":"LYBE","type":"large","name":"Belgrade Nikola Tesla Airport","zh":"贝尔格莱德尼古拉·特斯拉机场","zhHant":"貝爾格萊德國際機場","city":"rs-belgrade","timezone":"Europe/Belgrade","position":[20.3091,44.8184]},
-  "INI": {"icao":"LYNI","type":"large","name":"Niš Constantine the Great Airport","zh":"尼什机场","zhHant":"尼什機場","city":"rs-nis","timezone":"Europe/Belgrade","position":[21.8562,43.3365]},
-  "KVO": {"icao":"LYKV","type":"medium","name":"Morava Airport","zh":"克拉列沃机场","zhHant":"克拉列沃機場","city":"rs-kraljevo","timezone":"Europe/Belgrade","position":[20.5867,43.8175]}
+  "belgrade-nikola-tesla-airport": {"iata":"BEG","icao":"LYBE","type":"large","name":"Belgrade Nikola Tesla Airport","zh":"贝尔格莱德尼古拉·特斯拉机场","zhHant":"貝爾格萊德國際機場","city":"rs-belgrade","timezone":"Europe/Belgrade","position":[20.3091,44.8184]},
+  "morava-airport": {"iata":"KVO","icao":"LYKV","type":"medium","name":"Morava Airport","zh":"克拉列沃机场","zhHant":"克拉列沃機場","city":"rs-kraljevo","timezone":"Europe/Belgrade","position":[20.5867,43.8175]},
+  "nis-constantine-the-great-airport": {"iata":"INI","icao":"LYNI","type":"large","name":"Niš Constantine the Great Airport","zh":"尼什机场","zhHant":"尼什機場","city":"rs-nis","timezone":"Europe/Belgrade","position":[21.8562,43.3365]}
 }

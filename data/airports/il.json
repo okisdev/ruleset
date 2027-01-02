@@ -1,5 +1,5 @@
 {
-  "ETM": {"icao":"LLER","type":"large","name":"Ramon International Airport","zh":"拉蒙机场","zhHant":"拉蒙機場","city":"il-eilat","timezone":"Asia/Jerusalem","position":[35.0141,29.727]},
-  "HFA": {"icao":"LLHA","type":"medium","name":"Uri Michaeli Haifa International Airport","zh":"海法机场","zhHant":"海法機場","city":"il-haifa","timezone":"Asia/Jerusalem","position":[35.0437,32.8102]},
-  "TLV": {"icao":"LLBG","type":"hub","name":"Ben Gurion International Airport","zh":"本-古里安国际机场","zhHant":"本-古里安國際機場","city":"il-tel-aviv","timezone":"Asia/Jerusalem","position":[34.8867,32.0114]}
+  "ben-gurion-international-airport": {"iata":"TLV","icao":"LLBG","type":"hub","name":"Ben Gurion International Airport","zh":"本-古里安国际机场","zhHant":"本-古里安國際機場","city":"il-tel-aviv","timezone":"Asia/Jerusalem","position":[34.8867,32.0114]},
+  "ramon-international-airport": {"iata":"ETM","icao":"LLER","type":"large","name":"Ramon International Airport","zh":"拉蒙机场","zhHant":"拉蒙機場","city":"il-eilat","timezone":"Asia/Jerusalem","position":[35.0141,29.727]},
+  "uri-michaeli-haifa-international-airport": {"iata":"HFA","icao":"LLHA","type":"medium","name":"Uri Michaeli Haifa International Airport","zh":"海法机场","zhHant":"海法機場","city":"il-haifa","timezone":"Asia/Jerusalem","position":[35.0437,32.8102]}
 }

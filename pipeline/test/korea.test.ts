@@ -7,7 +7,8 @@ const korean = { id: 'korean-air', region: 'kr', iata: ['KE'], icao: ['KAL'], so
 const subjects = {
   airlines: [korean, { ...korean, id: 'cargo', cargo: true as const, iata: ['5Y'], icao: ['GTI'] }],
   airports: ['ICN', 'PUS', 'GMP', 'PEK', 'HET'].map((iata) => ({
-    ...sample()['airports/hk.json'].HKG,
+    ...sample()['airports/hk.json']['hong-kong-airport'],
+    id: `airport-${iata.toLowerCase()}`,
     iata,
     region: ['PEK', 'HET'].includes(iata) ? 'cn' : 'kr',
   })),

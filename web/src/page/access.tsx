@@ -93,16 +93,22 @@ export function AccessCard({
 }: Shared & { asked: Asked<AccessFile>; point?: AccessPoint }) {
   const words = useWords();
   const place = route.place;
-  const airport = point?.airport && directory.airports.find((a) => a.iata === point.airport);
+  const airport = point?.airport && directory.airports.find(({ id }) => id === point.airport);
   const stations = useAsked(point?.station ? place : undefined, stationsAt);
   const station = stations.value?.find((s) => s.id === point?.station);
+  const network =
+    point?.kind === 'entrance'
+      ? directory.transport.find(
+          ({ id, capabilities }) => station?.networks?.includes(id) && capabilities.includes('exits'),
+        )
+      : undefined;
   const back = airport ? airportRoute(airport) : { place, station: point?.station };
   const Icon = point ? icons[point.kind] : MapPinIcon;
   return (
     <>
       <Head
         title={point?.[words.field] ?? words.map}
-        note={[point?.airport, point?.terminal].filter(Boolean).join(' · ')}
+        note={[airport && (airport.iata ?? airport[words.field]), point?.terminal].filter(Boolean).join(' · ')}
         mark={
           <Sign>
             <Icon />
@@ -121,10 +127,10 @@ export function AccessCard({
             {point.level && <Fact sign={<CircleInfoIcon />} label={words.floor} values={point.level.split(';')} />}
             <Fact sign={<MapPinIcon />} label={words.position} values={[point.position.toReversed().join(', ')]} />
           </dl>
-          {place === 'hk' && point.station && point.kind === 'entrance' && (
+          {network && (
             <nav className="chips">
-              <Go go={go} to={{ place, transit: 'hk', stop: point.station, exit: point.ref }}>
-                {words.transit.indoor} · {point.ref}
+              <Go go={go} to={{ network: network.id, stop: point.station, exit: point.ref }}>
+                {network[words.field]} · {point.ref}
               </Go>
             </nav>
           )}

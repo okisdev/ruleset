@@ -1,10 +1,10 @@
 {
-  "AAN": {"icao":"OMAL","type":"large","name":"Al Ain International Airport","zh":"艾因国际机场","zhHant":"艾因國際機場","city":"ae-al-ain","timezone":"Asia/Dubai","position":[55.6092,24.2617]},
-  "AUH": {"icao":"OMAA","type":"hub","name":"Zayed International Airport","zh":"扎耶德国际机场","zhHant":"扎耶德國際機場","city":"ae-abu-dhabi","timezone":"Asia/Dubai","position":[54.6492,24.441]},
-  "DWC": {"icao":"OMDW","type":"large","name":"Al Maktoum International Airport","zh":"阿勒马克图姆国际机场","zhHant":"阿勒馬克圖姆國際機場","city":"ae-dubai","timezone":"Asia/Dubai","position":[55.1624,24.8962]},
-  "DXB": {"icao":"OMDB","type":"hub","name":"Dubai International Airport","zh":"迪拜国际机场","zhHant":"杜拜國際機場","city":"ae-dubai","timezone":"Asia/Dubai","position":[55.371,25.2498]},
-  "FJR": {"icao":"OMFJ","type":"large","name":"Fujairah International Airport","zh":"富查伊拉国际机场","zhHant":"富查伊拉國際機場","city":"ae-fujairah","timezone":"Asia/Dubai","position":[56.3281,25.1084]},
-  "RKT": {"icao":"OMRK","type":"large","name":"Ras Al Khaimah International Airport","zh":"哈伊马角国际机场","zhHant":"哈伊馬角國際機場","city":"ae-ras-al-khaimah","timezone":"Asia/Dubai","position":[55.9388,25.6135]},
-  "SHJ": {"icao":"OMSJ","type":"hub","name":"Sharjah International Airport","zh":"沙迦国际机场","zhHant":"沙迦國際機場","city":"ae-sharjah","timezone":"Asia/Dubai","position":[55.5172,25.3286]},
-  "ZDY": {"icao":"OMDL","type":"small","name":"Delma Airport","zh":"代勒马岛机场","zhHant":"代勒馬島機場","city":{"name":"Delma Island","zh":"代勒马岛","zhHant":"代勒馬島"},"timezone":"Asia/Dubai","position":[52.3352,24.51]}
+  "al-ain-international-airport": {"iata":"AAN","icao":"OMAL","type":"large","name":"Al Ain International Airport","zh":"艾因国际机场","zhHant":"艾因國際機場","city":"ae-al-ain","timezone":"Asia/Dubai","position":[55.6092,24.2617]},
+  "al-maktoum-international-airport": {"iata":"DWC","icao":"OMDW","type":"large","name":"Al Maktoum International Airport","zh":"阿勒马克图姆国际机场","zhHant":"阿勒馬克圖姆國際機場","city":"ae-dubai","timezone":"Asia/Dubai","position":[55.1624,24.8962]},
+  "delma-airport": {"iata":"ZDY","icao":"OMDL","type":"small","name":"Delma Airport","zh":"代勒马岛机场","zhHant":"代勒馬島機場","city":{"name":"Delma Island","zh":"代勒马岛","zhHant":"代勒馬島"},"timezone":"Asia/Dubai","position":[52.3352,24.51]},
+  "dubai-international-airport": {"iata":"DXB","icao":"OMDB","type":"hub","name":"Dubai International Airport","zh":"迪拜国际机场","zhHant":"杜拜國際機場","city":"ae-dubai","timezone":"Asia/Dubai","position":[55.371,25.2498]},
+  "fujairah-international-airport": {"iata":"FJR","icao":"OMFJ","type":"large","name":"Fujairah International Airport","zh":"富查伊拉国际机场","zhHant":"富查伊拉國際機場","city":"ae-fujairah","timezone":"Asia/Dubai","position":[56.3281,25.1084]},
+  "ras-al-khaimah-international-airport": {"iata":"RKT","icao":"OMRK","type":"large","name":"Ras Al Khaimah International Airport","zh":"哈伊马角国际机场","zhHant":"哈伊馬角國際機場","city":"ae-ras-al-khaimah","timezone":"Asia/Dubai","position":[55.9388,25.6135]},
+  "sharjah-international-airport": {"iata":"SHJ","icao":"OMSJ","type":"hub","name":"Sharjah International Airport","zh":"沙迦国际机场","zhHant":"沙迦國際機場","city":"ae-sharjah","timezone":"Asia/Dubai","position":[55.5172,25.3286]},
+  "zayed-international-airport": {"iata":"AUH","icao":"OMAA","type":"hub","name":"Zayed International Airport","zh":"扎耶德国际机场","zhHant":"扎耶德國際機場","city":"ae-abu-dhabi","timezone":"Asia/Dubai","position":[54.6492,24.441]}
 }

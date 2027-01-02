@@ -1,5 +1,5 @@
 {
-  "FTI": {"icao":"NSFQ","type":"small","name":"Fitiuta Airport","zh":"菲图塔机场","zhHant":"菲圖塔機場","city":{"name":"Fitiuta","zh":"菲图塔","zhHant":"菲圖塔"},"timezone":"Pacific/Pago_Pago","position":[-169.4238,-14.2161]},
-  "OFU": {"icao":"NSAS","type":"small","name":"Ofu Airport","zh":"奥福机场","zhHant":"奧福機場","city":"as-ofu-island","timezone":"Pacific/Pago_Pago","position":[-169.67,-14.1844]},
-  "PPG": {"icao":"NSTU","type":"large","name":"Pago Pago International Airport","zh":"帕果帕果国际机场","zhHant":"帕果帕果國際機場","city":"as-pago-pago","timezone":"Pacific/Pago_Pago","position":[-170.71,-14.331]}
+  "fitiuta-airport": {"iata":"FTI","icao":"NSFQ","type":"small","name":"Fitiuta Airport","zh":"菲图塔机场","zhHant":"菲圖塔機場","city":{"name":"Fitiuta","zh":"菲图塔","zhHant":"菲圖塔"},"timezone":"Pacific/Pago_Pago","position":[-169.4238,-14.2161]},
+  "ofu-airport": {"iata":"OFU","icao":"NSAS","type":"small","name":"Ofu Airport","zh":"奥福机场","zhHant":"奧福機場","city":"as-ofu-island","timezone":"Pacific/Pago_Pago","position":[-169.67,-14.1844]},
+  "pago-pago-international-airport": {"iata":"PPG","icao":"NSTU","type":"large","name":"Pago Pago International Airport","zh":"帕果帕果国际机场","zhHant":"帕果帕果國際機場","city":"as-pago-pago","timezone":"Pacific/Pago_Pago","position":[-170.71,-14.331]}
 }

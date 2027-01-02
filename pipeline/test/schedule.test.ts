@@ -123,7 +123,8 @@ test('published days exclude observations and statistics and only count resolved
 });
 
 test('airport groups reject unverified, unknown, single or repeated members', () => {
-  for (const airports of [['XXX', 'ABC'], ['HKG'], ['HKG', 'HKG']]) {
+  const one = 'hk-hong-kong-airport';
+  for (const airports of [['hk-none', one], ['HKG', one], [one], [one, one]]) {
     const files = sample();
     files['travel/metros.json'] = [{ code: 'XYZ', airports, sources: ['https://example.com'], checked: '2026-01-01' }];
     assert.throws(() => load(files), /distinct known airports/);

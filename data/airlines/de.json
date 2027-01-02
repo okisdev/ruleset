@@ -40,7 +40,7 @@
       "CFG"
     ],
     "hubs": [
-      "FRA"
+      "de-frankfurt-main-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -155,8 +155,8 @@
     ],
     "alliance": "star",
     "hubs": [
-      "FRA",
-      "MUC"
+      "de-frankfurt-main-airport",
+      "de-munich-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -201,8 +201,8 @@
       "LHX"
     ],
     "hubs": [
-      "MUC",
-      "FRA"
+      "de-munich-airport",
+      "de-frankfurt-main-airport"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
